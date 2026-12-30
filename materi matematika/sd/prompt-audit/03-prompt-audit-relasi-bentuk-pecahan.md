@@ -100,3 +100,42 @@ Gunakan salinan HTML repo sebagai bahan telusur yang tersedia; catat RAW BYTE BE
 
 ## Batas tindakan
 Jangan mengubah HTML sumber; jangan membuat branch selain main; jangan deploy, membuat H5P, atau provision cloud. Jangan membuat laporan audit terpisah. Setelah mengedit, fetch ulang file target dan prompt, verifikasi branch main, heading, kunci, dan status.
+
+
+---
+
+## ADDENDUM WAJIB — Audit Three-Step Solutive Learning dan Head-to-Head
+
+Instruksi ini mengungguli ketentuan lama yang bertentangan. Jangan meminta pilot/uji siswa; jangan menandai “BELUM DIUJI PADA SISWA” sebagai blocker.
+
+### 1. Urutan awal
+Setiap tipe soal dimulai dengan **DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR**. Siswa menentukan bentuk tujuan terlebih dahulu (pecahan/desimal/persen/campuran), lalu memilih data yang relevan dan memperhatikan apakah hasil diminta eksak atau pendekatan.
+
+### 2. Peta prasyarat
+Audit pembilang/penyebut, pecahan senilai, pembagian bilangan asli, nilai tempat desimal, perkalian/pembagian dengan 10/100/1.000, serta makna persen sebagai per seratus. Pecah prasyarat yang belum siap menjadi subbab kecil dengan contoh tiga langkah, latihan, PASS, dan remediasi.
+
+### 3. Metode dasar tiga langkah
+Untuk tiap arah konversi yang relevan (pecahan↔desimal↔persen dan pecahan tak wajar↔campuran), tampilkan:
+1. target dan informasi yang tersedia;
+2. transformasi yang menjaga nilai;
+3. bentuk akhir, interpretasi, dan cek.
+
+Jelaskan desimal berhingga vs berulang; jangan menyebut pendekatan sebagai nilai eksak.
+
+### 4. PASS
+PASS jika siswa dapat menjelaskan persen sebagai per seratus, mengonversi pecahan sederhana ke desimal/persen dan sebaliknya, memahami nilai tempat, dan membedakan eksak dari pendekatan. Jika pembagian atau nilai tempat belum dikuasai, lakukan remediasi prasyarat.
+
+### 5. Riset dan head-to-head
+Lakukan riset eksternal aktual serta analisis independen. Bandingkan pada soal yang sama:
+- membuat penyebut 10/100;
+- pembagian pembilang oleh penyebut;
+- perkalian pecahan dengan 100%;
+- menggunakan desimal sebagai perantara.
+
+Uji pecahan seperti 2/5, 3/8, 1/4, serta satu contoh desimal berulang. Bandingkan akurasi, keeksakan, jumlah keputusan, prasyarat, risiko salah, visualisasi, dan efisiensi struktural. Catat sumber yang benar-benar dibaca; jangan mengarang bukti atau klaim waktu.
+
+### 6. Teknik cepat setelah PASS
+Sajikan teknik yang dipilih dalam tiga tahap utama. Berikan alasan, domain, contoh valid, kontra-contoh, dan cek. Jangan menjadikan “geser koma” mantra tanpa mengaitkannya dengan nilai tempat dan faktor 10.
+
+### 7. Keluaran
+Revisi materi langsung; buat peta prasyarat, tabel head-to-head, referensi riset, keputusan metode, dan contoh penjelasan siswa. Audit seluruh hitungan, pembulatan, kunci, serta konsistensi satuan. Uji siswa/pilot bukan acceptance criterion.
