@@ -149,6 +149,8 @@ Pertanyaan:
 | Sederhanakan struktur dulu | Distributif/gabung suku sejenis | Variabel pada dua ruas atau tanda kurung | Pastikan distribusi benar | Kembangkan kembali |
 | Inspeksi/penalaran balik | Menguji kandidat yang wajar | Koefisien kecil atau konteks sederhana | Tidak efisien untuk kandidat banyak | Substitusi penuh |
 
+**Inspeksi untuk kandidat kecil:** pada (3x+2=11), siswa dapat menguji x=3 karena (3(3)+2=11). Cara ini berguna untuk memeriksa kandidat bilangan kecil, tetapi tidak menggantikan penyelesaian umum jika kandidat tidak jelas.
+
 **Head-to-head:** (4x+8=2x+20)
 
 - **Kurangi suku x dahulu:** kurangi 2x pada kedua ruas → 2x+8=20 → kurangi 8 → 2x=12 → x=6.
