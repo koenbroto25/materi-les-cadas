@@ -579,6 +579,9 @@ Jumlah langkah dibandingkan secara struktural; tidak ada klaim waktu nyata lebih
 | Kesulitan mengurutkan | Samakan penyebut dua pecahan dahulu, lalu tambah pecahan ketiga | Mengurutkan tiga pecahan dan memeriksa urutan |
 | Mengandalkan kali silang tanpa makna | Hentikan algoritma itu selama remediasi; kembali ke model dan benchmark | Dapat memberi alasan magnitude tanpa kali silang |
 
+### 17.5 Aset visual yang sudah dibuat
+File SVG: `materi matematika/sd/aset-visual/02-perbandingan-pecahan.svg`. Aset menampilkan 2/5 dan 2/7 pada batang berpanjang sama serta benchmark 1/2 pada garis bilangan untuk 3/8 dan 5/9. File sudah dibuat di main; pemeriksaan sumber SVG dilakukan, tetapi pemeriksaan rendering lintas perangkat belum dilakukan.
+
 ### 17.5 Spesifikasi aset visual
 1. **Batang pecahan:** panjang keseluruhan sama untuk 5/9 vs 7/9 dan 2/5 vs 2/7; partisi harus sama besar pada setiap batang.
 2. **Garis bilangan 0–1:** beri tanda 0, 1/2, 1; tempatkan 3/8 di kiri dan 5/9 di kanan; beri label pecahan.
