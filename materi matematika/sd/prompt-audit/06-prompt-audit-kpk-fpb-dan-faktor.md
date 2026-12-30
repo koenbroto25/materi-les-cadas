@@ -1,0 +1,63 @@
+# PROMPT AUDIT BAB 1.6 — KPK, FPB, DAN FAKTOR
+
+## Dokumen target dan acuan wajib
+Audit: `materi matematika/sd/materi-final/06-kpk-fpb-dan-faktor.md`.
+
+Baca lebih dahulu acuan utama terkini:
+`materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`
+Prioritaskan §4, §6.1, §8, §18.1, §28, dan §30.
+
+Sumber resmi:
+- Perka BSKAP 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
+- Portal TKA SD dan contoh resmi: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
+- CP Matematika Fase C, Kepka BSKAP 046/H/KR/2025: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
+
+Sumber internal: `materi matematika/rangkuman materi tka matematika SD.html`, subbab 1.6. Blob GitHub bukan bukti bahwa HTML mentah/orisinal telah diverifikasi.
+
+## Mandat
+Audit faktor, kelipatan, KPK, dan FPB bilangan asli. Fokus pada pemahaman makna, pemilihan model yang tepat, dan interpretasi hasil dalam konteks. Jangan menjadikan kata kunci cerita sebagai satu-satunya penentu KPK atau FPB.
+
+## Prosedur audit wajib
+1. Baca acuan utama; cocokkan cakupan dengan §18.1.
+2. Bedakan inti TKA eksplisit dari prasyarat/pengayaan. Faktorisasi prima boleh menjadi metode pendukung, tetapi jangan menambahkan batas angka resmi yang tidak dinyatakan.
+3. Periksa definisi faktor, kelipatan, faktor persekutuan, kelipatan persekutuan, FPB, KPK, dan bilangan prima.
+4. Hitung ulang semua daftar faktor/kelipatan, faktorisasi prima, KPK, FPB, jawaban soal, dan kunci.
+5. Periksa metode daftar faktor/kelipatan dan faktorisasi prima. Untuk faktorisasi prima, FPB menggunakan faktor prima yang sama dengan pangkat terkecil; KPK menggunakan seluruh faktor prima dengan pangkat terbesar.
+6. Pastikan KPK merupakan kelipatan semua bilangan yang diminta dan paling kecil.
+7. Pastikan FPB membagi habis semua bilangan dan paling besar di antara faktor persekutuan.
+8. Audit konteks KPK: kejadian berulang, waktu awal, interval, dan pertanyaan “berapa lama lagi” harus jelas. Bedakan waktu awal (sudah bersama sekarang) dari waktu pertemuan berikutnya.
+9. Audit konteks FPB: pastikan pembagian identik, isi tiap kelompok sesuai syarat, tidak ada sisa, dan jumlah kelompok/ukuran kelompok yang ditanya tidak tertukar.
+10. Periksa visual garis waktu, tabel kelipatan, pasangan faktor, pohon faktor, dan model kelompok.
+11. Audit prasyarat, diagnostik, naskah guru, worked examples, latihan bertahap, miskonsepsi, remediasi, dan retrieval practice.
+12. Petakan soal ke tiga level kognitif berdasarkan proses yang diperlukan.
+13. Verifikasi contoh resmi pada portal SD; contoh tiga sekolah dengan interval 2, 3, dan 4 minggu memiliki KPK 12 minggu. Jangan mengklaim simulasi sebagai soal resmi.
+14. Periksa rentang desain bilangan dan jumlah operand. Pisahkan CP, rentang desain sementara, pengayaan, dan batas resmi.
+15. Jangan menyatakan metode paling cepat/efektif tanpa uji.
+
+## Fokus khusus
+- Bedakan faktor dan kelipatan secara eksplisit.
+- KPK tidak selalu hasil perkalian semua bilangan; periksa kelipatan persekutuan.
+- FPB bukan otomatis bilangan terkecil atau jumlah terkecil.
+- Dalam konteks keranjang, jelaskan mengapa jumlah keranjang harus membagi habis setiap jenis benda dan mengapa FPB memaksimalkan jumlahnya.
+- Dalam konteks jadwal, tentukan apakah yang dicari kejadian pertama setelah saat ini atau kejadian pada waktu tertentu.
+- Contoh HTML awal: KPK(6,8)=24; FPB(24,36)=12; KPK(4,6,8)=24. Verifikasi ulang semua langkah.
+- Soal portal resmi: tiga sekolah berolahraga setiap 2, 3, 4 minggu; verifikasi kembali jawaban 12 minggu.
+
+## Keluaran audit
+Edit dokumen materi target yang sama. Tambahkan status audit, peta cakupan, inventaris sumber, hasil hitung ulang semua butir, koreksi konsep/representasi, keputusan mempertahankan atau merevisi metode, kebutuhan visual, kisi-kisi, remediasi, batas kompleksitas, dan riwayat revisi. Jangan buat laporan audit terpisah.
+
+Status: LULUS AUDIT DESAIN / LULUS BERSYARAT / BELUM LULUS. “TERUJI PADA SISWA” hanya bila ada bukti nyata.
+
+## Batas tindakan
+Jangan mengubah HTML, membuat branch baru, membuat laporan audit terpisah, H5P, cloud provisioning, atau deployment. Jangan mengubah acuan utama kecuali indeks/status yang didukung. Gunakan branch main dan fetch ulang file untuk verifikasi.
+
+## Checklist
+- [ ] Definisi faktor dan kelipatan tidak tertukar.
+- [ ] Semua faktor, kelipatan, KPK, FPB dihitung ulang.
+- [ ] Faktorisasi prima dan pangkat minimum/maksimum tepat.
+- [ ] Pemodelan KPK/FPB sesuai struktur konteks.
+- [ ] Jawaban akhir diinterpretasikan sesuai pertanyaan.
+- [ ] Soal resmi dan simulasi dibedakan.
+- [ ] Visual dan penjelasan guru memadai.
+- [ ] Status audit terpisah dari uji siswa.
+- [ ] File diverifikasi di main.
