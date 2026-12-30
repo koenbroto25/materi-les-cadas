@@ -2572,3 +2572,42 @@ Ketiga materi ditulis ulang menjadi satu alur ajar yang lebih utuh. Lapisan adde
 | HTML sumber, H5P, deployment, cloud, branch tambahan | TIDAK DIUBAH | Tidak dilakukan pada sesi ini. |
 
 **Catatan penerimaan:** pengguna akan melakukan audit manual pada satu bab dan satu prompt yang dipilih secara acak. Karena itu, ketiga pasangan tetap ON PROGRESS dan tidak boleh diberi status LULUS AUDIT DESAIN sebelum review manual serta penutupan gap substantif.
+
+
+
+---
+
+## 30.26 — Audit sumber pedagogi, strategi, dan rekonsiliasi CP SD 1.1–1.3 (30 Desember 2026)
+
+### 30.26.1 Sumber normatif TKA dan CP
+
+- Kerangka TKA Matematika SD/MI yang aktif pada halaman Pusmendik mencantumkan secara eksplisit: pecahan senilai menggunakan gambar dan simbol; perbandingan dan pengurutan pecahan; serta relasi pecahan sederhana, desimal, dan persen. Perka BSKAP 047/H/AN/2025, matriks SD hlm. 13, menguatkan cakupan yang sama. Sumber: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/ dan https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf.
+- Keputusan Kepala BSKAP 046/H/KR/2025 tentang CP Matematika membedakan kedalaman fase. Fase B (umumnya kelas III–IV) memuat pecahan senilai, intuisi pecahan/desimal, pecahan sebagai desimal/persen, perbandingan pecahan berpembilang satu, serta pecahan berpenyebut sama. Fase C (umumnya kelas V–VI) memperluas ke berbagai pecahan termasuk campuran, operasi pecahan, perubahan berbagai bentuk, dan pengurutan desimal satu angka di belakang koma. CP dipakai untuk urutan/prasyarat, bukan sebagai batas maksimum TKA. Sumber salinan keputusan: https://www.usmart.id/assets/upload_file/CP%202025%20Keputusan%20Kepala%20BSKAP%20No%20046%20H%20KR%202025.pdf.
+- Catatan pemetaan: 1.1 dan 1.3 memiliki pijakan fase B yang eksplisit. Materi 1.2 saat ini mengajarkan pecahan berbeda penyebut dan pengurutan lebih luas sebagai pengembangan fase C; bagian ini harus diberi penjenjangan yang jelas agar siswa tidak menganggap seluruh teknik sebagai prasyarat awal fase B. Ini bukan alasan menghapusnya dari persiapan TKA karena kerangka TKA mencantumkan perbandingan/pengurutan pecahan tanpa batasan numerik yang lebih rinci pada matriks tersebut.
+
+### 30.26.2 Riset pedagogi yang benar-benar diperiksa
+
+1. Fuchs dkk., IES/What Works Clearinghouse, *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades* (Maret 2021; WWC 2021006). Dibaca bagian Recommendation 1–4, terutama representasi (hlm. 21–28) dan garis bilangan (hlm. 29–39). Rekomendasi 4, hlm. 35, secara khusus menyarankan benchmark 0, 1/2, dan 1 untuk menilai magnitudo pecahan; hlm. 39 menyatakan perkalian silang tidak membantu pemahaman bermakna dan tidak seharusnya menjadi strategi selama intervensi. Ruang lingkupnya intervensi K–6 di AS, bukan regulasi kurikulum Indonesia. Tautan: https://ies.ed.gov/ncee/wwc/PracticeGuide/26 dan https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/WWC2021006-Math-PG.pdf.
+2. Education Endowment Foundation, *Improving Mathematics in Key Stages 2 and 3* (pembaruan November 2022). Dibaca ringkasan rekomendasi hlm. 6, Recommendation 2–4 hlm. 10–17. Panduan menekankan representasi yang dipilih dengan tujuan, perbandingan beberapa pendekatan, worked examples, pengaitan konsep-prosedur, dan pemilihan strategi secara sadar. Ruang lingkupnya Inggris KS2–KS3 dan dipakai sebagai prinsip desain, bukan ketentuan TKA Indonesia. Tautan: https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3 dan https://d2tic4wvo1iusb.cloudfront.net/eef-guidance-reports/maths-ks-2-3/EEF-Improving-Mathematics-in-Key-Stages-2-and-3-2022-Update.pdf.
+3. Tidak ada sumber yang diklaim membuktikan bahwa metode tertentu lebih cepat bagi seluruh siswa Les Cadas. Head-to-head dalam materi adalah analisis matematis/struktural, bukan eksperimen waktu atau klaim efektivitas empiris.
+
+### 30.26.3 Keputusan strategi setelah telaah
+
+- SD 1.1: model area/pita menjadi pengantar makna; faktor pengali sama menjadi metode utama; FPB menjadi cara ringkas setelah siswa menguasai faktor; hasil kali silang bukan alat utama memahami kesetaraan pecahan.
+- SD 1.2: benchmark dan garis bilangan menjadi pusat penalaran; penyebut sama menjadi alternatif yang dapat ditelusuri; perkalian silang hanya alternatif simbolik setelah PASS, bukan metode utama atau remediasi. Prompt audit 1.2 dan materi 1.2 telah diperbarui agar membedakan penggunaan kelas umum setelah konsep dipahami dari konteks intervensi K–6 yang secara eksplisit tidak menganjurkan perkalian silang.
+- SD 1.3: makna per seratus dan nilai tempat mendahului prosedur; penyebut 10/100 dan pembagian dibandingkan berdasarkan bentuk bilangan; desimal berulang dibedakan dari pendekatan.
+
+### 30.26.4 Status aktif dan gap
+
+| Komponen | Status | Pekerjaan aktif/gap |
+|---|---|---|
+| Materi SD 1.1 | ON PROGRESS / BELUM LULUS | Telaah sumber dan pemetaan pedagogi diperjelas; audit semua butir dan konsistensi jenjang fase masih perlu diselesaikan. |
+| Materi SD 1.2 | ON PROGRESS / BELUM LULUS | Batas strategi kali silang diperbaiki; perlu pemetaan fase/prasyarat yang lebih jelas dan audit semua butir. |
+| Materi SD 1.3 | ON PROGRESS / BELUM LULUS | Telaah sumber diperjelas; audit seluruh butir dan urutan nilai tempat masih perlu diselesaikan. |
+| Prompt audit 1.2 | DIREVISI | Larangan menggunakan kali silang sebagai remediasi ditambahkan dengan konteks sumber WWC. |
+| Prompt audit 1.1 dan 1.3 | DIREVISI | Kendali editorial dan standar audit tetap berlaku; belum ditinjau manual oleh pengguna. |
+| Visual/SVG | DITUNDA | Tidak menjadi fokus sesi; jangan mengklaim verifikasi rendering visual telah selesai. |
+
+### 30.26.5 Batas klaim dan langkah berikutnya
+
+Audit sumber dan telaah pedagogi ini tidak otomatis meluluskan materi. Pemeriksaan contoh/latihan yang dicatat sebelumnya harus dibedakan dari verifikasi item-level formal atas setiap soal, seluruh opsi, kunci, alasan, dan stimulus. Tidak ada uji siswa/pilot sebagai gerbang. Tidak ada perubahan HTML sumber, H5P, deployment, cloud provisioning, atau branch selain main. Tahap berikutnya adalah audit item-level penuh, penjenjangan prasyarat fase B/C, pemeriksaan editorial final, dan fetch ulang seluruh file terkait dari main.
