@@ -1,6 +1,6 @@
 # 2.3 Satuan Panjang
 
-**Jenjang:** SD/MI — materi TKA SD; konsep sifat bangun datar beririsan dengan CP Fase B menurut Panduan Matematika 2025  
+**Jenjang:** SD/MI — Fase B (pengukuran panjang dengan satuan baku dan hubungan antarsatuan); materi tetap dipetakan ke cakupan TKA SD  
 **Status:** DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN; BELUM DIUJI PADA SISWA  
 **Versi:** 0.1  
 **Cakupan TKA:** panjang benda menggunakan satuan baku dan hubungan satuan mm, dm, cm, m, dam, hm, km.
