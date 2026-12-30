@@ -1254,5 +1254,187 @@ Teknik baru hanya boleh masuk jika memiliki manfaat yang jelas, syarat yang dapa
 - Jacqueline J. Sack (2013), *Development of a top-view numeric coding teaching-learning trajectory within an elementary grades 3-D visualization design research project*: https://www.sciencedirect.com/science/article/abs/pii/S0732312313000205
 - Studi kelas V Indonesia, *Geometry from coastal life: A grounded theory of primary students’ 3D geometry understanding in Northern Coastal West Java*: https://www.journal.foundae.com/index.php/jasme/article/view/813
 - Murray, Horner & Göbel (2025), *A Meta-Analytic Review of the Effectiveness of Spacing and Retrieval Practice for Mathematics Learning*: https://eric.ed.gov/?id=EJ1478558
+## 27. Audit Mendalam Cara Cepat per Subbab — Standar, Metode, dan Keputusan
 
+**Keputusan pemilik materi (30 Desember 2026):** seluruh cara cepat pada materi TKA Matematika SD dan SMP wajib diaudit per subbab, bukan hanya ditinjau secara umum. Audit mencakup strategi yang sudah tertulis di HTML sumber maupun usulan pemantapan/upgrade Markdown. Tujuannya memastikan strategi benar secara matematis, dapat diajarkan, efisien untuk tipe soal yang sesuai, memiliki jumlah langkah yang wajar, serta tidak membutuhkan prasyarat yang belum diajarkan.
 
+**Status saat bagian ini ditambahkan:** standar dan rancangan audit ditetapkan; audit terperinci per butir untuk seluruh 32 subbab **BELUM SELESAI**. Materi Markdown SD/SMP yang sudah ditingkatkan sebelumnya belum boleh dianggap sebagai hasil audit efektivitas. Tidak ada klaim strategi paling cepat/terefektif sebelum pengujian siswa.
+
+### 27.1 Pertanyaan wajib untuk setiap strategi
+
+Untuk setiap cara cepat, auditor wajib menjawab dan mencatat:
+
+1. **Benar secara matematis?** Sifat, definisi, rumus, operasi, dan transformasi yang dipakai valid atau tidak?
+2. **Langkahnya tepat?** Apakah setiap transisi sah; adakah langkah yang dilewati sehingga siswa berisiko salah memahami?
+3. **Efisien?** Dibandingkan prosedur standar dan alternatif lain, apakah strategi benar-benar mengurangi operasi, beban kognitif, atau waktu?
+4. **Berapa langkahnya?** Berapa langkah inti minimum dan berapa langkah penjelasan/pemeriksaan yang tetap perlu ditampilkan?
+5. **Mudah diajarkan?** Apakah bahasa, representasi, dan notasi sesuai tingkat SD/SMP?
+6. **Prasyaratnya apa?** Apakah siswa perlu menguasai konsep, fakta bilangan, rumus, atau keterampilan lain terlebih dahulu?
+7. **Kapan berlaku/tidak berlaku?** Apa syarat, batas, asumsi, pengecualian, dan contoh kontra?
+8. **Bagaimana memeriksa hasil?** Apakah tersedia pemeriksaan independen melalui operasi balik, substitusi, estimasi, satuan, diagram, atau uji nilai?
+9. **Apakah sesuai cakupan TKA?** Apakah strategi untuk materi inti, prasyarat/pendukung, atau pengayaan?
+10. **Apakah efektif bagi siswa sasaran?** Adakah data ketepatan, waktu, kesalahan, pemahaman, retensi, dan transfer? Jika belum ada, status harus tetap “belum diuji”.
+
+### 27.2 Standar jumlah langkah
+
+Tidak ada jumlah langkah universal untuk semua soal. Target awal untuk menyunting contoh dan mengajarkan prosedur:
+
+| Kompleksitas prosedur | Target langkah inti | Catatan |
+|---|---:|---|
+| Sangat sederhana | 1–2 | Pengenalan fakta/pola atau satu operasi langsung |
+| Rutin sederhana | 2–3 | Prosedur dengan satu keputusan dan satu/dua operasi |
+| Menengah | 3–4 | Beberapa operasi atau transformasi yang saling terkait |
+| Kompleks/penalaran | 4–5 atau lebih | Pemodelan, beberapa konsep, kondisi, dan interpretasi |
+
+Ketentuan:
+- Angka di atas adalah **panduan editorial**, bukan batas wajib atau target waktu resmi TKA.
+- Satu “langkah” harus mewakili satu tindakan/keputusan matematis yang bermakna; jangan memecah satu operasi menjadi banyak langkah kosmetik atau menggabungkan beberapa keputusan berbeda menjadi satu langkah.
+- Pisahkan **langkah inti penyelesaian**, **alasan matematis**, dan **langkah pemeriksaan** agar jumlah langkah dapat dibandingkan secara adil.
+- Jangan menghapus alasan, syarat, atau pemeriksaan penting hanya demi mengurangi jumlah langkah.
+- Jika strategi ringkas hanya cocok untuk bilangan/struktur tertentu, sebutkan syaratnya secara eksplisit.
+- Sajikan cara konseptual terlebih dahulu; strategi ringkas dapat diperkenalkan setelah konsep dan prosedur dasar dikuasai.
+
+### 27.3 Rubrik penilaian strategi
+
+Nilai tiap dimensi 0–2. Skor ini membantu memprioritaskan revisi, bukan menggantikan pertimbangan ahli atau uji siswa.
+
+| Dimensi | 0 | 1 | 2 |
+|---|---|---|---|
+| Ketepatan matematis | Salah/tidak sah | Benar dengan syarat yang belum jelas | Benar dan syarat dinyatakan |
+| Kelengkapan langkah | Ada lompatan/kekeliruan | Dapat diikuti tetapi ada alasan yang hilang | Langkah dan alasan cukup jelas |
+| Efisiensi | Tidak efisien/menambah beban | Setara atau hanya kadang lebih ringkas | Ada keuntungan jelas pada tipe soal yang ditentukan |
+| Kesesuaian jenjang | Terlalu sulit/tidak sesuai | Perlu scaffolding tambahan | Bahasa dan prasyarat sesuai jenjang |
+| Prasyarat | Prasyarat penting tidak diajarkan | Prasyarat disebut tetapi belum dipastikan | Prasyarat diajarkan/terpenuhi |
+| Batas penggunaan | Tidak disebut/menyesatkan | Sebagian disebut | Kondisi, kontra-contoh, dan pengecualian cukup |
+| Pemeriksaan hasil | Tidak tersedia | Pemeriksaan terbatas | Ada pemeriksaan independen yang tepat |
+| Kesesuaian cakupan | Di luar cakupan tanpa label | Status cakupan belum jelas | Diberi label inti/pendukung/pengayaan dengan tepat |
+
+Interpretasi skor maksimum 16:
+- **14–16:** layak secara desain untuk masuk tahap uji; bukan bukti efektivitas empiris.
+- **10–13:** perlu revisi terarah sebelum uji.
+- **0–9:** desain strategi perlu dirancang ulang atau dipindahkan ke pengayaan/dihapus setelah verifikasi.
+- **Gagal kritis:** kesalahan matematis, syarat penggunaan yang membahayakan pemahaman, atau jawaban salah membuat strategi otomatis berstatus **REVISI/DITOLAK**, tanpa memandang skor total.
+
+### 27.4 Matriks audit per subbab — SD (15 subbab)
+
+| Subbab | Fokus audit cara cepat | Prasyarat/materi tambahan yang perlu diperiksa | Risiko yang harus diuji |
+|---|---|---|---|
+| SD 1.1 Pecahan Senilai | Faktor pengali/pembagi yang sama; penyederhanaan; uji kali silang | Makna pembilang/penyebut, satuan utuh, faktor dan FPB | Membagi dengan faktor yang bukan pembagi keduanya; mengira tampilan berbeda berarti nilai berbeda |
+| SD 1.2 Perbandingan Pecahan | Pecahan acuan, penyebut sama, pembilang sama, perkalian silang | Pecahan senilai, garis bilangan, pecahan acuan 0, 1/2, 1 | Kali silang tanpa syarat penyebut positif; memilih metode tidak efisien |
+| SD 1.3 Relasi Bentuk Pecahan | Konversi pecahan–desimal–persen dan pemilihan representasi | Pembagian, nilai tempat desimal, persen sebagai per seratus | Desimal berulang, salah geser koma, menyamakan persen dengan angka biasa |
+| SD 1.4 Operasi Bilangan Cacah | Kompensasi, pengelompokan, distributif, algoritma standar | Nilai tempat, fakta dasar operasi, sifat operasi | Kompensasi tidak menjaga nilai; strategi mental menambah beban |
+| SD 1.5 Operasi Bilangan Pecahan | Penyebut sama/KPK, model bagian, kali/bagi dengan bilangan asli sesuai batas SD | Pecahan senilai, makna operasi, pembagian dan perkalian bilangan asli | Menggunakan aturan kali/bagi pecahan tanpa memahami konteks; materi di luar batas inti SD |
+| SD 1.6 KPK, FPB, dan Faktor | Daftar kelipatan/faktor, faktorisasi prima, pemilihan KPK vs FPB | Kelipatan, faktor, bilangan prima, pembagian habis | Salah memilih KPK/FPB hanya dari kata kunci; daftar menjadi panjang/tidak efisien |
+| SD 2.1 Bangun Datar | Klasifikasi sifat, dekomposisi, pengenalan simetri/sisi/sudut | Garis, ruas, sudut, sejajar, tegak lurus | Mengandalkan bentuk gambar prototipe; definisi trapesium tidak konsisten |
+| SD 2.2 Bangun Ruang dan Visualisasi | Tampak depan/atas/samping, kubus satuan, lapisan dan susunan | Orientasi spasial, tampak ortogonal, hitung per posisi | Menebak kubus tersembunyi; gambar tidak cukup menentukan satu jawaban |
+| SD 2.3 Satuan Panjang | Faktor konversi, tabel satuan, estimasi ukuran | Nilai tempat, perkalian/pembagian 10 dan pangkatnya | Arah konversi salah; hasil tidak masuk akal; satuan hilang |
+| SD 2.4 Satuan Volume dan Berat | Konversi kapasitas/volume dan massa; analisis satuan | Hubungan L–mL dan kg–g serta tangga satuan sesuai kerangka | Menyamakan massa dengan volume; menganggap 1 mL=1 g untuk semua zat |
+| SD 2.5 Waktu dan Kecepatan | Garis waktu, lompatan bertahap, rumus segitiga jarak–kecepatan–waktu | Konversi jam/menit/detik dan km/m | Salah pinjam waktu atau mencampur satuan; menganggap kecepatan konstan tanpa informasi |
+| SD 2.6 Keliling, Luas, dan Volume | Dekomposisi/komposisi, kompensasi luas, rumus sesuai bangun | Satuan panjang/luas/volume, sifat bangun, luas alas | Tertukar keliling-luas-volume; menghitung bagian tumpang tindih dua kali |
+| SD 2.7 Sudut dan Penaksiran | Sudut acuan 90°/180°, estimasi, penggunaan alat ukur | Garis, sudut, satuan derajat | Mengukur panjang kaki alih-alih bukaan; gambar tidak berskala/ambigu |
+| SD 3.1 Penyajian Data | Baca skala, legenda, piktogram, tabel frekuensi, diagram batang | Hitung dasar, kategori, skala dan satuan | Salah baca skala/ikon; sumbu terpotong atau stimulus tidak lengkap |
+| SD 3.2 Interpretasi Data | Total, selisih, perbandingan, kesimpulan berbasis bukti | Membaca tabel/grafik, operasi dasar | Menarik kesimpulan yang tidak didukung data; memasukkan statistik pengayaan sebagai inti |
+
+### 27.5 Matriks audit per subbab — SMP (17 subbab)
+
+| Subbab | Fokus audit cara cepat | Prasyarat/materi tambahan yang perlu diperiksa | Risiko yang harus diuji |
+|---|---|---|---|
+| SMP 1.1 Sifat Bilangan | Komutatif/asosiatif/distributif, kompensasi, faktorisasi, operasi bilangan | Bilangan bulat/rasional/irasional, faktor prima, pangkat dan akar sesuai cakupan | Menerapkan sifat pada operasi yang tidak memenuhi; trik angka khusus digeneralisasi |
+| SMP 1.2 Estimasi | Angka kompatibel, pembulatan terarah, rentang batas, cek kewajaran | Nilai tempat, pembulatan, operasi dan satuan | Estimasi terlalu kasar/berbias; tidak menyatakan tingkat ketelitian |
+| SMP 1.3 Rasio | Unit rate, tabel rasio, garis bilangan ganda, skala, senilai/berbalik nilai | Pecahan, proporsi, satuan, laju | Menganggap dua besaran proporsional tanpa syarat; cross-multiplication tanpa pemodelan |
+| SMP 2.1 Persamaan Linear | Operasi setara, isolasi variabel, penyederhanaan struktur | Bilangan negatif, distributif, pecahan, kesetaraan | “Pindah ruas” sebagai mantra tanpa operasi setara; pembatalan tidak sah |
+| SMP 2.2 Pertidaksamaan | Operasi setara, pembalikan tanda, garis bilangan, uji nilai | Operasi bilangan negatif, interval, domain kontekstual | Membalik tanda hanya karena melihat bilangan negatif; lupa syarat variabel |
+| SMP 2.3 SPLDV | Eliminasi langsung, penyamaan koefisien, substitusi, pemilihan metode | Persamaan linear, operasi aljabar, pemodelan | Salah mengalikan seluruh ruas; hanya memeriksa satu persamaan |
+| SMP 2.4 Operasi Aljabar | Suku sejenis, distributif, pengelompokan, faktorisasi | Variabel, koefisien, pangkat, operasi bilangan | Menggabungkan suku tak sejenis; salah tanda saat membuka kurung |
+| SMP 2.5 Fungsi | Substitusi, tabel input-output, representasi, domain-kodomain-range | Operasi aljabar, koordinat dan relasi | Menyamakan range dengan kodomain; salah menangani tanda negatif/pangkat |
+| SMP 2.6 Barisan Bilangan | Selisih/rasio, suku ke-n, jumlah deret berhingga | Operasi pangkat, pola, persamaan sederhana | Menebak pola dari terlalu sedikit suku; salah membedakan suku dan jumlah |
+| SMP 3.1 Sudut | Pasangan sudut, garis sejajar/transversal, sudut segitiga | Jenis sudut, garis sejajar, jumlah sudut | Menggunakan relasi sudut tanpa memastikan garis sejajar; salah identifikasi posisi |
+| SMP 3.2 Pythagoras | Kenali sisi miring, tripel, estimasi kuadrat, akar | Kuadrat, akar, segitiga siku-siku | Memakai pada segitiga bukan siku-siku; sisi miring salah ditentukan |
+| SMP 3.3 Kesebangunan dan Kekongruenan | Korespondensi, AA/SAS/SSS, faktor skala, rasio luas | Sudut, rasio, operasi pecahan | Pasangan sisi tidak bersesuaian; menerapkan rasio luas pada bangun yang tidak sebangun |
+| SMP 3.4 Bangun Ruang | Jaring-jaring, lipat-buka, unsur prisma/tabung/limas/kerucut sesuai cakupan | Poligon, lingkaran, luas, visualisasi 3D | Jaring-jaring tidak dapat dilipat; selimut kerucut dianggap selalu setengah lingkaran |
+| SMP 3.5 Transformasi Geometri | Aturan koordinat, vektor, refleksi, rotasi, dilatasi | Koordinat Kartesius, bilangan negatif, skala dan sudut | Rumus dipakai tanpa menyebut pusat/garis/sudut/faktor; cakupan inti belum terkonfirmasi |
+| SMP 3.6 Luas dan Volume | Dekomposisi luas, luas lingkaran/gabungan, volume prisma/limas/bola sesuai kerangka | Luas alas, tinggi tegak, satuan kuadrat/kubik, π | Rumus bangun salah; memasukkan tabung/kerucut sebagai fokus inti tanpa dasar kerangka |
+| SMP 4.1 Statistika | Mean, median, modus, range; perbandingan pusat dan sebaran | Urutan data, operasi, tabel/diagram | Mean saja dipakai untuk menyimpulkan; data belum diurutkan untuk median |
+| SMP 4.2 Peluang | Ruang sampel, peluang teoretis, frekuensi relatif/empiris | Pecahan, rasio, pencacahan sederhana | Menganggap frekuensi relatif harus sama dengan peluang teoretis; asumsi kejadian adil tidak disebut |
+
+### 27.6 Protokol pengujian strategi
+
+Untuk setiap strategi yang akan dipertahankan:
+
+1. **Uji rutin:** minimal dua butir dengan struktur langsung untuk memeriksa prosedur.
+2. **Uji variasi:** minimal dua butir dengan angka, susunan, representasi, atau konteks berbeda.
+3. **Uji kontra/batas:** minimal satu butir yang tampak mirip tetapi syarat strategi tidak terpenuhi, atau strategi tersebut bukan pilihan yang efisien.
+4. **Uji transfer/penalaran:** minimal satu butir yang meminta siswa memilih strategi, memodelkan, menjelaskan, atau menilai jawaban.
+5. **Verifikasi jawaban:** hitung ulang secara independen; periksa satuan, domain, pembulatan, stimulus, dan semua opsi.
+6. **Perbandingan metode:** bandingkan strategi cepat dengan prosedur standar pada butir setara. Catat langkah inti, waktu, kesalahan, dan penjelasan siswa.
+
+Minimum di atas merupakan desain audit per strategi, bukan kuota resmi TKA. Jika satu subbab memuat beberapa strategi yang berbeda, tiap strategi harus diuji pada kondisi yang relevan; satu set soal tidak otomatis memvalidasi semua strategi.
+
+### 27.7 Ukuran efektivitas dan tingkat klaim
+
+Catat sekurang-kurangnya:
+- akurasi/jawaban benar;
+- waktu penyelesaian;
+- jumlah langkah inti dan kesalahan prosedural;
+- jenis miskonsepsi;
+- kemampuan menjelaskan alasan dan syarat penggunaan;
+- keberhasilan memilih strategi yang tepat;
+- transfer ke soal baru;
+- retensi pada pengukuran tertunda;
+- tingkat keyakinan/kesulitan yang dirasakan siswa sebagai data pendukung, bukan ukuran tunggal.
+
+Pisahkan tiga tingkat kesimpulan:
+- **Valid secara matematis:** ditentukan melalui pemeriksaan konsep dan bukti.
+- **Layak secara pedagogis/desain:** langkah, bahasa, prasyarat, batas, dan contoh sudah memadai.
+- **Terbukti efektif pada siswa:** hanya boleh dinyatakan setelah pilot dengan siswa sasaran, prosedur pengukuran yang jelas, dan hasil yang dianalisis. Perbandingan waktu harus memperhatikan akurasi; strategi yang lebih cepat tetapi meningkatkan kesalahan tidak dinyatakan unggul.
+
+Target latihan mudah sekitar 1 menit, sedang sekitar 1,5 menit, dan sulit maksimal sekitar 2 menit tetap hanya target simulasi operasional yang pernah dibahas; bukan batas waktu resmi dan bukan kriteria tunggal lulus strategi. Jangan menjadikan target tersebut tekanan bagi siswa sebelum penguasaan konsep.
+
+### 27.8 Klasifikasi materi tambahan
+
+Setiap kebutuhan tambahan yang ditemukan dalam audit diberi salah satu label:
+
+- **WAJIB/PRASYARAT:** konsep yang diperlukan untuk memahami atau menjalankan strategi dan harus diajarkan sebelum strategi digunakan.
+- **PENGUAT STRATEGI:** representasi, fakta dasar, atau prosedur yang membantu kelancaran dan mengurangi kesalahan.
+- **PENGAYAAN:** materi di luar kompetensi inti eksplisit yang dapat ditawarkan terpisah jika manfaatnya jelas.
+
+Materi tambahan tidak otomatis ditambahkan ke inti TKA. Periksa kembali kerangka resmi dan tujuan pembelajaran; jelaskan alasan penambahan serta konsekuensi waktu belajar. Bila materi berada di luar cakupan eksplisit, labeli dengan jelas dan jangan mengaburkan prioritas.
+
+### 27.9 Format catatan hasil audit setiap strategi
+
+Gunakan format seragam berikut di dalam pembaruan dokumen acuan:
+
+| Kolom | Isi |
+|---|---|
+| ID | Jenjang, subbab, dan nomor strategi |
+| Sumber | HTML sumber, upgrade Markdown, atau usulan baru |
+| Tipe soal | Struktur soal tempat strategi digunakan |
+| Prosedur awal | Langkah asli persis sebelum revisi |
+| Temuan | Kesalahan, lompatan, redundansi, atau batas yang hilang |
+| Prasyarat | Pengetahuan yang harus sudah dikuasai |
+| Strategi revisi | Prosedur yang direkomendasikan |
+| Jumlah langkah | Langkah inti, alasan, dan cek dipisahkan |
+| Alternatif | Metode standar/alternatif dan kondisi pemilihannya |
+| Batas penggunaan | Kondisi berlaku, tidak berlaku, dan kontra-contoh |
+| Hasil uji | Butir uji dan hasil verifikasi jawaban |
+| Efektivitas | Data waktu, akurasi, kesalahan, transfer, retensi jika tersedia |
+| Skor | Rubrik §27.3 dan catatan kualitatif |
+| Status | BELUM DIAUDIT / REVISI / LULUS DESAIN / LULUS MATEMATIS / TERUJI PADA SISWA |
+
+### 27.10 Urutan pelaksanaan dan status awal
+
+| Tahap | Kegiatan | Status awal |
+|---|---|---|
+| A | Inventarisasi seluruh strategi pada 15 subbab SD | BELUM DIAUDIT TERPERINCI |
+| B | Inventarisasi seluruh strategi pada 17 subbab SMP | BELUM DIAUDIT TERPERINCI |
+| C | Audit matematis dan verifikasi semua contoh/jawaban | BELUM SELESAI |
+| D | Audit jumlah langkah dan perbandingan efisiensi alternatif | BELUM SELESAI |
+| E | Pemetaan prasyarat dan materi tambahan | STANDAR DITETAPKAN; PEMETAAN PER STRATEGI BELUM SELESAI |
+| F | Uji variasi, kontra, dan transfer untuk tiap strategi | BELUM DILAKSANAKAN |
+| G | Pilot siswa untuk waktu, akurasi, pemahaman, dan retensi | BELUM DILAKSANAKAN |
+| H | Revisi final Markdown SD/SMP berdasarkan temuan | MENUNGGU HASIL AUDIT |
+| I | Revisi HTML sumber | BELUM DIOTORISASI; JANGAN DIUBAH |
+
+**Urutan prioritas audit:** mulai dari strategi yang berisiko salah konsep atau salah cakupan; lanjutkan ke strategi yang sering dipakai dan berpotensi menimbulkan miskonsepsi; kemudian strategi efisiensi/mental math; terakhir strategi pengayaan. Semua 32 subbab tetap harus tercakup.
+
+**Keputusan pemeliharaan dokumen:** seluruh hasil audit, koreksi, keputusan strategi, materi tambahan, dan status pengujian wajib ditulis di dokumen acuan tunggal ini. Jangan membuat dokumen audit terpisah, checklist terpisah, roadmap terpisah, atau file tambahan tanpa persetujuan eksplisit. Jangan mengubah dua HTML sumber, membuat branch baru, atau melakukan deployment tanpa izin.
