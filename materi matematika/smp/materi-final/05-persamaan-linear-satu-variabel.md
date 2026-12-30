@@ -244,9 +244,30 @@ Siswa siap jika dapat menjelaskan kesetaraan, menerapkan operasi yang sama pada 
 3. Buat satu persamaan yang memiliki semua bilangan real sebagai solusi dan satu persamaan yang tidak memiliki solusi.
 4. Jelaskan mengapa persamaan 2x+4=2(x+2) tidak dapat digunakan untuk menentukan satu nilai x tertentu.
 
+## 14.1 Panduan jawaban transfer
+
+1. (4b+6.000=50.000); 4b=44.000; b=Rp11.000/barang.
+2. (3x+6=30); x=8; panjang sisi = x+2 = 10 cm.
+3. Identitas: (x+2=x+2). Kontradiksi: (x+2=x+3).
+4. Karena (2x+4=2(x+2)) benar untuk setiap x; tidak ada satu nilai khusus yang dapat dipilih.
+
 ## 15. Riset pedagogi dan keputusan desain
 
 IES/WWC *Teaching Strategies for Improving Algebra Knowledge* merekomendasikan worked examples untuk menganalisis penalaran, mengenali struktur representasi, dan membandingkan strategi. IES/REL Algebra Toolkit mencontohkan penggunaan solusi benar dan salah berdampingan serta bahasa presisi seperti “kurangi 5 pada kedua ruas”, bukan sekadar “pindahkan 5”. Bab ini menerapkan model timbangan, operasi dua ruas, analisis kesalahan, dan perbandingan urutan operasi invers. Riset mendukung pilihan desain pembelajaran; tidak ada klaim efektivitas empiris di Les Cadas.
+
+## 16. Audit desain — delapan pertanyaan dan kartu 12 komponen
+
+### 16.1 Audit strategi menurut §27.3 dan §27.6
+
+Skor desk-review desain (0–2 per dimensi; maksimum 16), bukan hasil uji siswa:
+
+| Strategi | Benar | Langkah | Efisiensi struktural | Jenjang | Prasyarat | Batas | Cek | Cakupan | Total | Status |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Operasi invers dua ruas | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
+| Sederhanakan struktur dulu | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
+| Inspeksi/penalaran balik | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 15/16 | Layak dengan batas |
+
+Pemetaan butir: operasi invers (contoh 1–5, latihan 1–11; variasi #8–11; kontra #12–13; transfer #1 dan #4); penyederhanaan struktur (contoh 3–4, latihan 9 dan 11, kontra distribusi salah pada latihan 16); inspeksi hanya untuk kandidat kecil dan harus dikonfirmasi substitusi. Uji waktu/akurasi siswa, retensi, dan transfer empiris **BELUM DILAKSANAKAN**; ini audit desain dan verifikasi matematis naskah.
 
 ## 16. Audit desain — delapan pertanyaan dan kartu 12 komponen
 
