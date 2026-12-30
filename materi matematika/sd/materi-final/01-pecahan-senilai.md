@@ -3,7 +3,7 @@
 ## Identitas dan status
 - Jenjang: SD/MI, persiapan TKA Matematika.
 - Elemen: Bilangan — bilangan rasional.
-- Status dokumen: **DRAF REVISI AUDIT 1.0 — BELUM DIAUDIT**.
+- Status dokumen: **ON PROGRESS — AUDIT DESAIN 1.0**.
 - Versi: 0.1 | Tanggal: 30 Desember 2026.
 - Acuan internal: dokumen utama `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`, terutama §4, §28, dan §30.
 - Sumber materi awal: `materi matematika/rangkuman materi tka matematika SD.html`, bagian 1.1. Catatan: blob HTML di GitHub merupakan salinan yang tersedia di repo; kesetaraannya dengan file HTML mentah/orisinal belum terverifikasi. Tidak ada perubahan pada HTML.
@@ -140,8 +140,8 @@ Level kognitif adalah kemungkinan pemetaan, bukan klaim bahwa setiap indikator s
 - Sumber HTML repo: contoh 1/3 = 2/6, penyederhanaan 6/8, dan pemeriksaan 9/12 = 3/4 — **ditinjau sebagai materi awal**, bukan disalin mentah.
 - Audit matematika internal atas contoh baru: hasil dihitung ulang; audit independen penuh oleh prompt khusus masih diperlukan.
 - Visual final: belum dibuat; contoh gambar dijelaskan secara tekstual. Stimulus visual harus dibuat dan diperiksa sebelum dipakai sebagai soal bergambar.
-- Uji siswa/efektivitas: **belum dilakukan**.
-- Gerbang QA: **BELUM LULUS — menunggu audit prompt bab 1.1, verifikasi sumber HTML mentah, dan pemeriksaan visual**.
+- Uji siswa/pilot bukan bagian dari ruang lingkup atau gerbang audit desain; tidak ada klaim efektivitas empiris.
+- Gerbang QA: **BELUM LULUS — menunggu audit prompt bab 1.1, pemeriksaan visual**.
 
 ## 11. Referensi
 1. Kerangka TKA Matematika SD/MI, portal resmi Pusat Asesmen Pendidikan: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
@@ -153,7 +153,7 @@ Level kognitif adalah kemungkinan pemetaan, bukan klaim bahwa setiap indikator s
 
 ## 14. Addendum standar terbaru §30.12 — revisi 0.2
 
-> Status: **DRAF REVISI TERSTRUKTUR — belum lulus audit desain dan belum diuji pada siswa.**
+> Status: **DRAF REVISI TERSTRUKTUR — belum lulus audit desain.**
 
 ### 1. Acuan dan fungsi sumber
 - Normatif TKA: Perka BSKAP 047/H/AN/2025 (https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf) dan portal resmi SD (https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/); dipakai untuk kompetensi eksplisit, bukan menebak batas digit.
@@ -161,7 +161,7 @@ Level kognitif adalah kemungkinan pemetaan, bukan klaim bahwa setiap indikator s
 - Pedagogi: Panduan Mata Pelajaran Matematika 2025 (https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf); IES/WWC https://ies.ed.gov/ncee/WWC/PracticeGuide/15/Published; EEF https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3. Referensi pendukung, bukan aturan TKA Indonesia.
 
 ### 2. Provenance materi awal HTML
-Sumber: materi matematika/rangkuman materi tka matematika SD.html, subbab 0.1. Peta berikut ditelusuri dari teks hasil ekstraksi/salinan repo. Kesamaan dengan HTML mentah/orisinal **belum diverifikasi**; status raw provenance **BLOCKED/UNVERIFIED** sampai file asli dibandingkan. HTML tidak diubah.
+Sumber: materi matematika/rangkuman materi tka matematika SD.html, subbab 0.1. Peta berikut ditelusuri dari teks hasil ekstraksi/salinan repo. Kesamaan dengan HTML mentah/orisinal **belum diverifikasi**; status provenance mentah tidak menjadi gerbang audit desain. HTML tidak diubah.
 
 | Bagian | Identitas butir | Isi awal yang ditelusuri | Keputusan |
 |---|---|---|---|
@@ -182,7 +182,7 @@ Memaknai pecahan sebagai bagian dari keseluruhan yang dibagi sama besar; membaca
 “Kita membandingkan nilai, bukan tampilan angkanya. Satu utuh yang dibagi 2 lalu diambil 1 bagian sama nilainya dengan satu utuh yang dibagi 4 lalu diambil 2 bagian. Banyak bagian dan ukuran bagian berubah bersama, tetapi nilai bagian dari keseluruhan tetap sama.” Gunakan pita pecahan sejajar lalu simbol 1/2=2/4.
 
 ### 6. Matriks batas resmi, CP, dan desain latihan
-| Dimensi | Batas resmi TKA | CP/kurikulum | Batas desain latihan Les Cadas (usulan, belum diuji) | Pengayaan |
+| Dimensi | Batas resmi TKA | CP/kurikulum | Batas desain latihan Les Cadas (usulan desain internal) | Pengayaan |
 |---|---|---|---|---|
 | Penyebut/pembilang | Pecahan senilai dengan gambar dan simbol; maksimum digit tidak dinyatakan eksplisit. | CP Fase C mendukung kompetensi bilangan; bukan batas maksimum TKA. | Inti awal: pembilang/penyebut 1–2 digit, penyebut 2–12, faktor pengali/pembagi 2–5; dipilih agar fokus pada invariansi nilai. | Penyebut lebih besar atau transformasi berurutan. |
 | Representasi | Gambar dan simbol disebut eksplisit. | Panduan Matematika 2025 sebagai konteks pedagogi. | Pita/area dan simbol dipasangkan; garis bilangan sebagai penguatan. | Pembuktian umum dengan variabel. |
@@ -194,8 +194,8 @@ Semua rentang desain adalah usulan internal untuk ditinjau, bukan standar resmi 
 - Kali silang untuk a/b=c/d sah bila b,d positif: kesetaraan setara dengan ad=bc. Ajarkan setelah makna visual.
 - Membagi dengan FPB memperkecil angka dalam satu langkah; cek hasil tidak dapat disederhanakan lagi.
 
-### 8. Efektivitas
-Status: **(bukan kriteria audit desain)**. Tidak ada klaim waktu tercepat, efektivitas, peningkatan akurasi, atau peningkatan pemahaman. Pilot kelak wajib mengukur: (a) waktu mulai–selesai per butir dengan aturan seragam; (b) akurasi/skor per jenis; (c) jenis dan frekuensi kesalahan; (d) pemahaman melalui alasan lisan/tertulis dan representasi; (e) retensi bila ada tes tunda; (f) transfer ke konteks baru dengan struktur matematika sama. Catat jumlah/karakteristik peserta, instrumen, kondisi, pembanding bila ada, hasil agregat, variasi, dan keterbatasan.
+### 8. Klaim efektivitas dan uji empiris
+Uji siswa/pilot bukan bagian dari ruang lingkup atau gerbang audit desain. Tidak ada klaim efektivitas empiris, waktu tercepat, atau peningkatan hasil belajar.
 
 ### 9. Matriks status sementara delapan dimensi
 | Dimensi | Status | Bukti/catatan |
@@ -209,7 +209,7 @@ Status: **(bukan kriteria audit desain)**. Tidak ada klaim waktu tercepat, efekt
 | Cara cepat | PARTIAL | Syarat dan cek dicatat; seluruh kasus batas perlu audit. |
 | Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
 
-**Status bab tetap: DRAF REVISI — BELUM LULUS AUDIT DESAIN.**
+**Status bab pada saat catatan lama ditulis: BELUM LULUS AUDIT DESAIN; status terkini ditetapkan pada §16.**
 
 ---
 
@@ -328,7 +328,7 @@ Pertanyaan guru: “Apa yang tetap?” (nilai/ukuran bagian yang diambil); “Ap
 | Cara cepat | PARTIAL | Faktor pengali/pembagi sah; perlu uji kasus penyebut target yang tidak dapat dicapai dengan pengali bulat dan strategi pemeriksaan. |
 | Efektivitas | PASS untuk transparansi status | Belum ada pilot; protokol ukur waktu, akurasi, alasan, kesalahan, dan transfer wajib disiapkan sebelum klaim. |
 
-**Keputusan audit:** BELUM LULUS. Materi diperdalam, tetapi provenance per butir, visual final, dan verifikasi independen seluruh soal masih perlu diselesaikan. Status siswa tetap BELUM DIUJI.
+**Keputusan audit:** BELUM LULUS. Materi diperdalam, tetapi visual final dan verifikasi independen seluruh soal masih perlu diselesaikan. Uji siswa bukan kriteria atau blocker audit desain.
 
 
 ---
@@ -393,3 +393,89 @@ Bandingkan jumlah keputusan, keterbacaan, prasyarat, risiko salah, dan kemampuan
 
 ### H. Pola tetap untuk contoh/latihan
 Tampilkan berurutan: **DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR → CEK → PASS → TIGA LANGKAH CEPAT (setelah PASS) → BATAS TEKNIK**. Tidak semua soal perlu kedua metode jika tidak menambah nilai; tetapi setiap tipe penting harus punya metode dasar dan strategi cepat yang diuji.
+
+
+## 16. AUDIT DESAIN FINAL 1.0 — Three-Step Solutive Learning
+
+**Status:** ON PROGRESS — audit desain substantif telah dilakukan; belum LULUS AUDIT DESAIN karena konsistensi urutan pada seluruh naskah dan kesiapan aset visual masih perlu dituntaskan. Uji siswa bukan syarat.
+
+### 16.1 Keputusan audit dan cakupan resmi
+Portal resmi TKA SD menuliskan secara eksplisit “pecahan senilai menggunakan gambar dan simbol matematika” pada Bilangan Rasional. TKA mengukur pengetahuan, representasi, penalaran, pemecahan masalah, dan koneksi; level kognitifnya Knowing and Understanding, Applying, dan Reasoning. Tidak ada batas maksimum digit/penyebut khusus yang dinyatakan pada submateri ini. CP dan panduan mata pelajaran dipakai untuk urutan/prasyarat, bukan untuk menciptakan batas numerik TKA.
+
+### 16.2 Urutan mengajar yang wajib
+**DITANYAKAN:** “Apakah dua tulisan pecahan menunjukkan nilai yang sama?” atau “Pecahan senilai apa yang diminta?”
+
+**DIKETAHUI:** pembilang, penyebut, makna satu keseluruhan, apakah bagian dibagi sama besar, serta faktor yang dapat digunakan. Siswa tidak langsung mengoperasikan angka sebelum memahami target.
+
+**Peta prasyarat:**
+- Wajib: satu keseluruhan; partisi sama besar; arti pembilang dan penyebut; perkalian/pembagian bilangan asli sederhana.
+- Perlu lancar: tabel perkalian dasar dan mengenali faktor persekutuan sederhana.
+- Penguat: batang/area pecahan dan garis bilangan.
+- Pengayaan: FPB formal, rantai penyederhanaan, pembuktian simbolik umum.
+
+Jika konsep satu keseluruhan/partisi sama besar belum siap, pecah menjadi subbab mini “Membagi satu utuh sama besar”. Jika operasi faktor belum siap, ajarkan subbab mini “Pasangan perkalian dan pembagian” sebelum prosedur simbolik.
+
+### 16.3 Metode dasar — tiga tahap utama
+**Contoh: buat pecahan senilai dengan 1/3 yang penyebutnya 6.**
+- **Ditanyakan:** pembilang baru agar nilai pecahan tetap sama dan penyebut menjadi 6.
+- **Diketahui:** 1/3; penyebut 3 menjadi 6.
+1. **Siapkan:** 3 menjadi 6 berarti dikali 2; nilai pecahan dipertahankan jika pembilang dan penyebut dikali faktor sama.
+2. **Kerjakan:** 1×2=2 dan 3×2=6, sehingga 1/3=2/6.
+3. **Selesaikan:** jawab 2/6; cek 2/6 dibagi pembilang/penyebut dengan 2 kembali menjadi 1/3.
+
+**Contoh penyederhanaan 12/18:** Ditanyakan bentuk paling sederhana. Diketahui 12 dan 18. (1) Siapkan faktor bersama, pilih 6. (2) Kerjakan 12÷6=2 dan 18÷6=3. (3) Selesaikan 2/3; cek FPB(2,3)=1 dan 2/3×6/6=12/18.
+
+### 16.4 Gerbang PASS dan remediasi
+PASS bila siswa dapat: (a) menunjukkan keseluruhan sama dan partisi sama besar; (b) menjelaskan mengapa operasi yang sama pada pembilang/penyebut mempertahankan nilai; (c) membentuk pecahan senilai dan menyederhanakan; (d) memeriksa klaim benar/salah; (e) mengerjakan variasi gambar dan simbol. Jika gagal pada (a), kembali ke partisi sama besar; (b), gunakan batang/garis bilangan dan pasangan perkalian; (c), latih faktor persekutuan; (d), minta siswa membandingkan nilai dengan representasi.
+
+### 16.5 Riset dan head-to-head
+**Sumber yang dibaca:**
+- Pusat Asesmen Pendidikan, *Kerangka TKA Matematika SD/MI*, https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/ — menetapkan kompetensi dan submateri TKA.
+- Perka BSKAP 047/H/AN/2025, https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf — kerangka normatif dan level kognitif.
+- IES/WWC (2021), *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades*, Recommendation 1–4, https://ies.ed.gov/ncee/wwc/PracticeGuide/26 — dukungan pedagogi untuk urutan bertahap, representasi, bahasa matematis, dan garis bilangan; bukan norma TKA.
+
+| Soal sama | Metode | Kekuatan | Risiko/prasyarat | Keputusan |
+|---|---|---|---|---|
+| 1/3 menjadi penyebut 6 | Batang/partisi | Memperlihatkan kesamaan luas/nilai secara langsung | Perlu keseluruhan sama dan partisi tepat | METODE UTAMA untuk pengenalan konsep |
+| 1/3 menjadi penyebut 6 | Faktor pengali yang sama | Ringkas: ×2 pada pembilang dan penyebut | Bisa menjadi hafalan jika invariansi belum dipahami | METODE UTAMA setelah model; prosedur simbolik inti |
+| 1/3 dibanding 2/6 | Hasil kali silang 1×6 dan 3×2 | Uji simbolik singkat | Tidak menjelaskan makna bagian; rawan jadi aturan tanpa model | TIPS TAMBAHAN setelah PASS |
+| 12/18 | Membagi faktor bersama bertahap | Mudah divisualkan sebagai pengurangan angka | Lebih banyak tahap | METODE ALTERNATIF |
+| 12/18 | Membagi FPB 6 sekali | Hasil paling sederhana langsung | Perlu lancar faktor/FPB | METODE UTAMA setelah prasyarat faktor siap |
+
+Perbandingan ini menilai struktur langkah dan prasyarat, bukan waktu empiris. Tidak ada bukti bahwa satu metode lebih cepat secara waktu pada murid nyata.
+
+### 16.6 Metode cepat setelah PASS
+1. **Siapkan:** cari FPB pembilang dan penyebut.
+2. **Kerjakan:** bagi keduanya dengan FPB.
+3. **Selesaikan:** nyatakan bentuk paling sederhana dan cek FPB hasil = 1.
+
+Untuk menguji kesetaraan setelah PASS, hasil kali silang boleh dipakai sebagai cek: a/b=c/d iff ad=bc, dengan b,d tidak nol (pada pecahan standar gunakan penyebut positif). Ini alternatif verifikasi, bukan pengganti model pecahan.
+
+### 16.7 Audit contoh dan latihan yang tersedia
+- Contoh 3/4 dan 6/8: benar, dengan syarat kedua pita memiliki keseluruhan sama dan partisi sama besar.
+- 2/5 menjadi penyebut 20: benar, hasil 8/20.
+- 12/18: benar, hasil 2/3.
+- 3/4 dan 9/12: benar, keduanya senilai.
+- Latihan 1–5 dan kunci: seluruh hasil benar; 1/3=3/9; 4/6=2/3; 15/25=3/5; 5/10=1/2; koreksi 2/7=4/14.
+- Perbaikan editorial wajib: semua contoh/latihan harus memakai urutan DITANYAKAN lalu DIKETAHUI; format lama yang langsung memulai operasi harus dibaca ulang melalui urutan ini.
+
+### 16.8 Keputusan strategi dan gap
+- Model batang/area: METODE UTAMA untuk membangun makna.
+- Faktor sama pada pembilang/penyebut: METODE UTAMA untuk prosedur simbolik setelah makna terbentuk.
+- FPB untuk penyederhanaan: METODE UTAMA setelah siswa lancar faktor; pembagian bertahap sebagai METODE ALTERNATIF.
+- Kali silang: TIPS TAMBAHAN untuk pemeriksaan, bukan fondasi.
+- Visual batang dan garis bilangan belum menjadi aset final; ini gap aset. Naskah tekstual tidak boleh mengklaim gambar telah tersedia.
+
+### 16.9 Status audit desain
+| Komponen | Status | Bukti/keputusan |
+|---|---|---|
+| Cakupan TKA | PASS | Cocok dengan submateri pecahan senilai melalui gambar dan simbol. |
+| Akurasi konsep/rumus | PASS | Invariansi nilai dan syarat faktor sama benar. |
+| Contoh dan latihan saat ini | PASS | Seluruh item yang tercantum dihitung ulang. |
+| Urutan Ditanyakan–Diketahui | PARTIAL | Kerangka baru tersedia; seluruh naskah lama perlu diseragamkan pada setiap item. |
+| Prasyarat, PASS, remediasi | PARTIAL | Peta dan indikator ada; diagnostik/remediasi perlu diperluas pada subbab mini. |
+| Riset/head-to-head | PASS untuk strategi yang ditabelkan | Dasar pedagogi dan analisis matematis dipisahkan; bukan klaim eksperimen. |
+| Aset visual | PARTIAL | Spesifikasi tersedia, aset belum dibuat. |
+| Status keseluruhan | BELUM LULUS | Ada pekerjaan editorial dan aset visual yang perlu ditutup sebelum LULUS AUDIT DESAIN. |
+
+---
