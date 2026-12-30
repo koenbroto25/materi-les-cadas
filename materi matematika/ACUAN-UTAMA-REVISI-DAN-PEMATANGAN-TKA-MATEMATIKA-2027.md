@@ -2339,3 +2339,96 @@ Setiap dokumen materi memuat 18 latihan berjenjang, contoh kerja, kunci pembahas
 - Semua latihan merupakan soal buatan Les Cadas, bukan soal resmi TKA. Contoh resmi yang ditampilkan pada portal hanya menjadi referensi kompetensi dan karakteristik, bukan disalin sebagai bank soal.
 - Langkah berikutnya mengikuti keputusan pengguna untuk menyelesaikan generasi seluruh bab TKA terlebih dahulu; audit tidak boleh dijadikan alasan menghentikan generasi bab berikutnya.
 - Tidak ada H5P, deployment, cloud provisioning, atau perubahan HTML sumber.
+
+
+---
+
+## 30.21 — Standar pedagogis baru: Three-Step Solutive Learning (30 Desember 2026)
+
+**Status:** Standar desain wajib untuk revisi seluruh materi SD dan SMP mulai batch ini. Standar ini menggantikan arahan lama yang menempatkan “cara cepat” sebagai salah satu strategi sejajar tanpa urutan penguasaan. Standar tidak mengubah HTML sumber.
+
+### A. Filosofi dan janji belajar
+Tujuan desain adalah mengurangi beban mental awal dan memberi siswa jalur mulai yang jelas. Materi harus membuat matematika terasa dapat dipelajari tanpa mengurangi kebenaran, kedalaman, atau tuntutan penalaran.
+
+Janji editorial: **Pahami dahulu. Selesaikan dengan sederhana.** “Tiga langkah” adalah tiga tahap utama yang terlihat dan konsisten, bukan larangan terhadap sub-operasi, alasan, atau pemeriksaan yang memang diperlukan.
+
+### B. Urutan wajib
+1. **DITANYAKAN** — baca tuntutan soal lebih dahulu: apa yang harus ditemukan/diputuskan/dibuktikan?
+2. **DIKETAHUI** — pilih data yang relevan, satuan, hubungan, dan informasi yang belum tersedia. Jangan memasukkan semua angka tanpa memahami fungsinya.
+3. **TIGA LANGKAH DASAR** — modelkan dan selesaikan dengan prosedur konseptual yang paling mudah diikuti.
+4. **GERBANG PASS** — pastikan siswa memahami konsep, dapat mengikuti prosedur, akurat, dan mampu mengerjakan variasi representatif. PASS adalah kriteria desain/penguasaan dalam materi, bukan klaim bahwa siswa nyata telah diuji.
+5. **TIGA LANGKAH CEPAT** — baru setelah PASS, perkenalkan strategi lebih efisien. Jelaskan alasan, prasyarat, kondisi, batas, kontra-contoh, dan cara memeriksa.
+6. **TRANSFER** — berikan variasi agar siswa memilih strategi sesuai struktur masalah, bukan menghafal satu pola.
+
+Untuk soal non-kontekstual yang tidak mempunyai data cerita, “Ditanyakan” tetap berarti mengidentifikasi target matematis; “Diketahui” berarti mengenali ekspresi, relasi, atau informasi yang tersedia.
+
+### C. Tiga langkah utama
+Setiap tipe soal harus dikemas dalam tiga tahap utama:
+- **Langkah 1 — Siapkan:** identifikasi relasi/model/representasi dan tentukan operasi atau strategi.
+- **Langkah 2 — Kerjakan:** lakukan operasi inti; tampilkan jawaban antara yang diperlukan.
+- **Langkah 3 — Selesaikan:** nyatakan jawaban, satuan/interpretasi, lalu lakukan cek ringkas.
+
+Urutan ini dapat disesuaikan dengan struktur matematika bab, tetapi harus tetap tepat tiga tahap utama yang mudah dipindai. Jangan menyembunyikan sub-operasi penting demi memenuhi angka tiga.
+
+### D. Pecah materi bila tiga langkah belum dapat dicapai
+Jika satu subtopik memerlukan banyak kemampuan prasyarat atau siswa harus mengingat terlalu banyak prosedur, jangan memaksakan tiga langkah dengan menghapus penjelasan. Petakan rantai prasyarat, pecah menjadi subbab kecil yang masing-masing mempunyai tujuan, diagnostik, contoh, latihan, dan kriteria PASS. Subbab utama baru diajarkan setelah prasyarat yang diperlukan dikuasai.
+
+Klasifikasi prasyarat:
+- **Wajib:** tanpa ini siswa tidak dapat memahami atau menyelesaikan tugas.
+- **Perlu lancar:** kemampuan yang harus cukup otomatis agar beban mental tidak berlebihan.
+- **Penguat:** representasi/strategi yang membantu.
+- **Pengayaan:** tidak menjadi penghalang untuk mempelajari inti.
+
+### E. Gerbang PASS
+PASS diberikan pada rancangan materi/indikator penguasaan jika bukti yang disediakan menunjukkan siswa dapat:
+1. menyatakan apa yang ditanyakan dan memilih data relevan;
+2. menjelaskan ide/representasi utama;
+3. menyelesaikan contoh rutin dengan tiga tahap;
+4. mempertahankan akurasi dan satuan;
+5. menyelesaikan sekurang-kurangnya variasi penting dan menjelaskan alasan.
+
+Materi harus menyediakan remediasi spesifik jika indikator belum tercapai. Jangan menulis bahwa siswa sudah PASS secara empiris tanpa data. Jangan meminta pilot atau pengujian siswa sebagai syarat audit desain.
+
+### F. Riset strategi cepat dan head-to-head
+AI auditor wajib melakukan riset eksternal yang relevan dan dapat diverifikasi, serta analisis matematis mandiri. Untuk tiap tipe soal penting:
+1. petakan strategi standar dari materi;
+2. temukan kandidat alternatif yang benar-benar relevan;
+3. pilih soal yang sama dan selesaikan dengan metode setara;
+4. bandingkan kebenaran, jumlah keputusan/langkah, beban kognitif perkiraan, kemudahan visual, prasyarat, risiko kesalahan, fleksibilitas, dan kecepatan struktural;
+5. buktikan syarat/domain dan sediakan kontra-contoh/batas;
+6. putuskan METODE UTAMA, METODE ALTERNATIF, TIPS TAMBAHAN, atau TIDAK DIREKOMENDASIKAN;
+7. masukkan metode yang dipilih ke materi dalam tiga langkah cepat setelah PASS.
+
+Jangan mengklaim teknik “paling cepat”, “paling mudah”, atau “paling efektif” secara empiris tanpa studi yang tepat. Perbandingan jumlah operasi/langkah boleh disebut efisiensi struktural, bukan hasil uji waktu. Jika tidak ada alternatif lebih baik, nyatakan demikian.
+
+### G. Arsitektur setiap bab
+1. pembukaan sederhana/analogi;
+2. tujuan dan gambaran “apa yang akan bisa dilakukan”;
+3. Ditanyakan → Diketahui;
+4. peta prasyarat dan diagnostik;
+5. konsep melalui konkret–representasi–abstrak sesuai kebutuhan;
+6. metode dasar tiga langkah;
+7. latihan dan kriteria PASS;
+8. remediasi jika belum PASS;
+9. riset/head-to-head dan metode cepat tiga langkah;
+10. batas dan kontra-contoh;
+11. latihan transfer dan pemilihan strategi;
+12. kunci pembahasan, miskonsepsi, catatan guru, dan referensi.
+
+### H. Standar prompt audit
+Semua prompt audit harus:
+- mengaudit urutan pedagogis dan keberhasilan tiga langkah, bukan sekadar keberadaan heading;
+- memeriksa apakah pertanyaan dipahami sebelum data dipilih;
+- menemukan prasyarat tersembunyi dan memecahnya jika diperlukan;
+- melakukan riset strategi dan head-to-head pada soal yang sama;
+- memeriksa bukti matematis, syarat, kontra-contoh, dan pemeriksaan;
+- merevisi materi langsung;
+- melaporkan keputusan per strategi dan bukti sumber;
+- tidak menjadikan pilot/uji siswa sebagai syarat penerimaan;
+- tidak menandai “BELUM DIUJI PADA SISWA” sebagai blocker atau status audit.
+
+### I. Status dan kendali klaim
+Gunakan status: DRAF GENERASI; ON PROGRESS; BELUM DIAUDIT; BELUM LULUS; LULUS AUDIT DESAIN. Status PASS dalam materi adalah target penguasaan/gerbang pedagogis, bukan status audit file. Audit desain tetap memerlukan verifikasi sumber, matematika, contoh, latihan, kunci, strategi, dan kejelasan penyajian.
+
+### J. Batch revisi pertama
+Revisi desain pertama mencakup SD 1.1 Pecahan Senilai, SD 1.2 Perbandingan dan Pengurutan Pecahan, SD 1.3 Relasi Bentuk Pecahan beserta prompt audit pasangannya. Tiga materi saling menjadi rantai: makna pecahan/prasyarat → pecahan senilai → perbandingan/pengurutan → relasi representasi. Periksa ketergantungan ini dan jangan mengulang penjelasan panjang tanpa alasan.
