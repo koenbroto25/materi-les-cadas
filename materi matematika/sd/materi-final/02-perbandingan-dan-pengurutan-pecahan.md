@@ -68,24 +68,48 @@ Gunakan model batang dengan panjang keseluruhan yang sama. Tampilkan pecahan pad
 
 ### Contoh 1 — penyebut sama
 Bandingkan 5/9 dan 7/9.
+
+**DITANYAKAN:** pecahan mana yang lebih besar?
+
+**DIKETAHUI:** 5/9 dan 7/9; penyebut keduanya 9.
+
+**TIGA LANGKAH DASAR —**
 1. Kedua pecahan memiliki penyebut 9, sehingga ukuran satu bagian sama.
 2. Pecahan pertama mengambil 5 bagian; pecahan kedua mengambil 7 bagian.
 3. Karena 7 > 5, maka 7/9 > 5/9.
 
 ### Contoh 2 — pembilang sama
 Bandingkan 2/5 dan 2/7.
+
+**DITANYAKAN:** pecahan mana yang lebih besar?
+
+**DIKETAHUI:** 2/5 dan 2/7; pembilang sama dan kedua pecahan positif.
+
+**TIGA LANGKAH DASAR —**
 1. Kedua pecahan mengambil 2 bagian.
 2. Jika keseluruhan dibagi 5, setiap bagian lebih besar daripada jika dibagi 7.
 3. Jadi 2/5 > 2/7.
 
 ### Contoh 3 — memakai pecahan acuan
 Bandingkan 3/8 dan 5/9.
+
+**DITANYAKAN:** pecahan mana yang lebih besar?
+
+**DIKETAHUI:** 3/8 dan 5/9; keduanya positif; acuan 1/2.
+
+**TIGA LANGKAH DASAR —**
 1. 3/8 lebih kecil dari 1/2 karena 1/2 = 4/8.
 2. 5/9 lebih besar dari 1/2 karena 1/2 = 4,5/9; atau karena 5/9 + 5/9 > 1.
 3. Jadi 3/8 < 5/9.
 
 ### Contoh 4 — menyamakan penyebut
 Urutkan 1/2, 3/4, dan 2/5 dari yang terkecil.
+
+**DITANYAKAN:** urutan ketiga pecahan dari yang terkecil.
+
+**DIKETAHUI:** 1/2, 3/4, dan 2/5.
+
+**TIGA LANGKAH DASAR —**
 1. KPK dari 2, 4, dan 5 adalah 20.
 2. 1/2 = 10/20; 3/4 = 15/20; 2/5 = 8/20.
 3. Urutkan pembilang: 8 < 10 < 15.
@@ -95,6 +119,12 @@ Pemeriksaan: 2/5 = 0,4; 1/2 = 0,5; 3/4 = 0,75, sehingga urutan masuk akal.
 
 ### Contoh 5 — perkalian silang dengan penjelasan
 Bandingkan 3/5 dan 2/3.
+
+**DITANYAKAN:** bandingkan 3/5 dan 2/3.
+
+**DIKETAHUI:** 3/5 dan 2/3; penyebut 5 dan 3 positif. Metode ini hanya alternatif setelah PASS.
+
+**TIGA LANGKAH DASAR —**
 1. Hitung 3 × 3 = 9 dan 2 × 5 = 10.
 2. Karena 9 < 10, maka 3/5 < 2/3.
 3. Pemeriksaan dengan penyebut sama 15: 3/5 = 9/15 dan 2/3 = 10/15.
