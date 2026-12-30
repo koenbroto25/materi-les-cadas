@@ -145,10 +145,8 @@ Pertanyaan pemandu:
 - d+2a=23.000
 
 1. **Siapkan:** kalikan persamaan kedua dengan 2 agar koefisien d sama.
-2. **Kerjakan:** 2d+4a=46.000. Kurangkan persamaan pertama: a=7.000/2=3.500. Substitusi: d+2(3.500)=23.000, sehingga d=16.000.
-3. **Selesaikan:** tiket dewasa Rp16.000 dan tiket anak Rp3.500. Cek: 2(16.000)+3(3.500)=42.500? Nilai ini tidak sama dengan Rp39.000, sehingga ada kesalahan model hitung yang harus diperiksa.
-
-**Koreksi perhitungan:** dari (2d+4a)−(2d+3a)=46.000−39.000 diperoleh a=7.000, bukan 3.500. Maka d+2(7.000)=23.000, d=9.000. Solusi yang benar: tiket dewasa Rp9.000 dan tiket anak Rp7.000. Cek: 2(9.000)+3(7.000)=39.000; 9.000+2(7.000)=23.000.
+2. **Kerjakan:** 2d+4a=46.000. Kurangkan persamaan pertama: a=7.000. Substitusi ke d+2a=23.000: d+14.000=23.000, sehingga d=9.000.
+3. **Selesaikan:** tiket dewasa Rp9.000 dan tiket anak Rp7.000. Cek: 2(9.000)+3(7.000)=39.000; 9.000+2(7.000)=23.000.
 
 ### Contoh 5 — Membaca solusi sebagai titik potong
 
@@ -212,7 +210,7 @@ Kedua metode sah. Eliminasi lebih langsung karena koefisien y berlawanan; substi
 14. Tentukan banyak solusi: 3x−6y=12 dan x−2y=4.
 
 ### C. Penalaran dan transfer
-15. Seorang siswa mengurangkan 2x+y=9 dari x+y=6 dan memperoleh x=3. Temukan kesalahan tanda dan selesaikan sistem tersebut.
+15. Seorang siswa mengurangkan persamaan x+y=6 dari 2x+y=9, tetapi menulis −x=−3 lalu menyimpulkan x=−3. Temukan kesalahan tanda dan selesaikan sistem tersebut.
 16. Apakah (3,2) solusi dari 2x+y=8 dan x+2y=7? Jelaskan dengan menguji kedua persamaan.
 17. Dua garis memiliki persamaan 2x+3y=12 dan 4x+6y=24. Jelaskan banyak solusi tanpa mencari satu pasangan tertentu.
 18. Buat satu konteks sederhana yang dapat dimodelkan oleh SPLDV, tulis dua persamaan, dan jelaskan makna solusi serta cara memeriksanya.
@@ -233,7 +231,7 @@ Kedua metode sah. Eliminasi lebih langsung karena koefisien y berlawanan; substi
 12. Misal a+b=18 dan a−b=4. Jumlahkan: 2a=22, a=11; b=7. Bilangan 11 dan 7.
 13. Persamaan pertama dibagi 2 menjadi x+2y=4, bertentangan dengan x+2y=5. Tidak ada solusi.
 14. Persamaan pertama dibagi 3 menjadi x−2y=4, sama dengan persamaan kedua. Tak hingga solusi.
-15. Jika persamaan pertama dikurangi kedua: (2x+y)−(x+y)=9−6, sehingga x=3. Lalu y=3. Jawaban siswa x=3 benar, tetapi uraian operasi harus menunjukkan pengurangan yang konsisten; cek: 2(3)+3=9 dan 3+3=6.
+15. Jika persamaan kedua dikurangi pertama: (x+y)−(2x+y)=6−9, sehingga −x=−3 dan x=3. Kesalahan siswa adalah menyimpulkan x=−3 dari −x=−3. Lalu y=3. Cek: 2(3)+3=9 dan 3+3=6.
 16. Ya. 2(3)+2=8 dan 3+2(2)=7.
 17. Persamaan kedua adalah dua kali persamaan pertama; keduanya garis yang sama, sehingga tak hingga solusi.
 18. Jawaban bervariasi. Contoh: 2 tiket dewasa dan 1 tiket anak berharga Rp25.000; 1 tiket dewasa dan 1 tiket anak Rp15.000. Model 2d+a=25.000 dan d+a=15.000; selisih memberi d=10.000 dan a=5.000. Cek kedua total.
