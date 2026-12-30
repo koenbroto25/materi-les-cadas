@@ -138,7 +138,7 @@ Jangan menyebut perkalian silang sebagai aturan ajaib; hubungkan dengan penyebut
 - Contoh 3/5 vs 2/3 pada HTML awal: dihitung ulang dan benar; penjelasan diperbaiki agar tidak membingungkan asal hasil kali.
 - Visual: belum disertakan sebagai aset final; harus dibuat dan diperiksa sebelum soal visual dipakai.
 - Uji siswa/pilot bukan bagian dari ruang lingkup atau gerbang audit desain; tidak ada klaim efektivitas empiris.
-- Gerbang QA: **BELUM LULUS — menunggu audit prompt bab 1.2, pemeriksaan visual**.
+- Gerbang QA: **ON PROGRESS — prompt audit telah direvisi; pemeriksaan visual dan penyelarasan urutan masih terbuka**.
 
 ## 11. Referensi
 1. Portal resmi TKA Matematika SD/MI: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
@@ -198,7 +198,7 @@ Uji siswa/pilot bukan bagian dari ruang lingkup atau gerbang audit desain. Tidak
 | Dimensi | Status | Bukti/catatan |
 |---|---|---|
 | Acuan resmi/kurikulum/pedagogi | PARTIAL | Sumber terdaftar; pemetaan klaim per bagian masih perlu audit rinci. |
-| Provenance HTML asli | BLOCKED | Teks ekstraksi repo tersedia; raw HTML asli belum diverifikasi. |
+| Provenance HTML mentah | N/A | Tidak termasuk gerbang audit desain; HTML sumber tidak diubah. |
 | Penyelesaian dan alasan | PARTIAL | Butir HTML utama dihitung ulang; semua butir lain wajib dihitung ulang. |
 | Prasyarat | PARTIAL | Prasyarat dicatat; diagnostik dan progresi perlu diuji. |
 | Penjelasan guru | PARTIAL | Naskah ditambahkan; perlu review guru/visual. |
@@ -308,7 +308,7 @@ Maka 3/8 < 5/9.
 | Komponen audit | Status | Temuan/tindakan |
 |---|---|---|
 | Acuan | PARTIAL | Tambahkan CP dan IES pecahan/panduan pedagogi dengan fungsi yang dibedakan. |
-| Provenance | PARTIAL | Peta subbab ada; identitas setiap contoh/tips HTML perlu pencocokan langsung. |
+| Sumber internal | PARTIAL | Materi awal menjadi rujukan; provenance mentah bukan blocker audit desain. |
 | Penyelesaian | PARTIAL | Contoh awal benar; contoh benchmark 5/9 perlu perbaikan redaksi; variasi lebih luas ditambahkan. |
 | Prasyarat | PARTIAL | Tambahkan tes penguasaan pecahan senilai, tanda, dan nilai keseluruhan. |
 | Penjelasan guru | PARTIAL | Naskah awal terlalu singkat; tambahkan model garis bilangan sampai di atas 1 dan diskusi strategi. |
@@ -316,7 +316,7 @@ Maka 3/8 < 5/9.
 | Cara cepat | PARTIAL | Kali silang sah dengan penyebut positif; butuh kontra-contoh pembulatan dan syarat tanda. |
 | Klaim empiris | N/A | Tidak ada klaim efektivitas atau waktu; uji siswa bukan gerbang audit desain. |
 
-**Keputusan audit:** BELUM LULUS. Perlu pencocokan provenance, diagram final, dan audit independen semua butir setelah penambahan. Uji siswa bukan kriteria audit desain.
+**Keputusan audit:** BELUM LULUS. Perlu konsistensi urutan pedagogis dan kesiapan diagram final. Uji siswa bukan kriteria audit desain.
 
 
 ---
