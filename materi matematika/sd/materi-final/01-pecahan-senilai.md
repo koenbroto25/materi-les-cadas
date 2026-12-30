@@ -65,6 +65,12 @@ Tekankan bahwa gambar harus menunjukkan **keseluruhan yang sama ukuran** dan bag
 ### Contoh 1 — membaca model
 Satu pita dibagi menjadi 4 bagian sama panjang. Tiga bagian diarsir. Pita lain yang sama panjang dibagi menjadi 8 bagian sama panjang. Enam bagian diarsir. Apakah daerah yang diarsir sama?
 
+**DITANYAKAN:** apakah bagian yang diarsir pada kedua pita sama nilainya?
+
+**DIKETAHUI:** pita pertama 3/4; pita kedua 6/8; panjang keseluruhan kedua pita sama.
+
+**TIGA LANGKAH DASAR —**
+
 **Penyelesaian**
 1. Pita pertama menunjukkan 3/4.
 2. Pita kedua menunjukkan 6/8.
@@ -76,6 +82,12 @@ Pemeriksaan: kedua gambar harus memiliki panjang total yang sama dan bagian sama
 ### Contoh 2 — membentuk pecahan senilai
 Tentukan pecahan senilai dengan 2/5 yang penyebutnya 20.
 
+**DITANYAKAN:** pecahan senilai 2/5 dengan penyebut 20.
+
+**DIKETAHUI:** 2/5; penyebut sasaran 20.
+
+**TIGA LANGKAH DASAR —**
+
 **Penyelesaian**
 1. Penyebut 5 harus menjadi 20, sehingga dikalikan 4.
 2. Pembilang juga dikalikan 4: 2 × 4 = 8.
@@ -85,6 +97,12 @@ Pemeriksaan: 8/20 dapat disederhanakan dengan membagi 4 menjadi 2/5.
 
 ### Contoh 3 — menyederhanakan pecahan
 Sederhanakan 12/18.
+
+**DITANYAKAN:** bentuk paling sederhana dari 12/18.
+
+**DIKETAHUI:** pembilang 12 dan penyebut 18.
+
+**TIGA LANGKAH DASAR —**
 
 **Penyelesaian**
 1. Cari faktor persekutuan 12 dan 18; salah satunya 6.
@@ -96,6 +114,12 @@ Pemeriksaan: 2/3 × 6/6 = 12/18.
 
 ### Contoh 4 — memeriksa dua pecahan
 Apakah 3/4 senilai dengan 9/12?
+
+**DITANYAKAN:** apakah 3/4 dan 9/12 senilai?
+
+**DIKETAHUI:** dua pecahan 3/4 dan 9/12.
+
+**TIGA LANGKAH DASAR —**
 
 **Penyelesaian**
 1. Sederhanakan 9/12 dengan membagi pembilang dan penyebut oleh 3.
