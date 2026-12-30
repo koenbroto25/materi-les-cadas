@@ -2112,7 +2112,13 @@ Sembilan prompt lama diganti menjadi prompt audit substantif khusus topik. Setia
 - mengedit dokumen materi yang sama, bukan membuat laporan audit terpisah;
 - menjaga status efektivitas BELUM DIUJI PADA SISWA dan tidak memberi status final sebelum gap kritis ditutup.
 
-Prompt batch 3 juga diperbaiki agar path target masing-masing tepat:
+Seluruh sembilan prompt diperiksa ulang dan path target masing-masing telah dikoreksi serta diverifikasi tepat terhadap nama dokumen materi:
+- 01 prompt → 01-pecahan-senilai.md
+- 02 prompt → 02-perbandingan-dan-pengurutan-pecahan.md
+- 03 prompt → 03-relasi-bentuk-pecahan.md
+- 04 prompt → 04-operasi-bilangan-cacah.md
+- 05 prompt → 05-operasi-bilangan-pecahan.md
+- 06 prompt → 06-kpk-fpb-dan-faktor.md
 - 07 prompt → 07-bangun-datar.md
 - 08 prompt → 08-bangun-ruang-dan-visualisasi.md
 - 09 prompt → 09-satuan-panjang.md
@@ -2140,3 +2146,13 @@ Prompt batch 3 juga diperbaiki agar path target masing-masing tepat:
 5. Untuk bab geometri/pengukuran, buat dan periksa aset visual setelah spesifikasinya disetujui/tersedia; jangan mengklaim gambar telah diverifikasi sebelum ada aset.
 6. Provenance raw byte tetap catatan keterlacakan, bukan alasan menunda audit desain.
 7. Tidak ada branch lain, deployment, cloud provisioning, atau H5P yang dilakukan.
+
+
+### 30.15.7 Verifikasi repositori setelah revisi
+
+- Kesembilan dokumen materi dan kesembilan prompt berhasil di-fetch ulang dari branch `main`; tidak ada path yang gagal.
+- Seluruh prompt memiliki delapan pertanyaan §30.12 dan kartu audit 12 komponen §28.2 secara eksplisit.
+- Kesembilan path target prompt cocok persis dengan nama file materi pasangannya; tidak ada akhiran ganda `.md.md`.
+- Pencarian branch repo hanya mengembalikan `main`.
+- Dokumen induk terbaru telah di-fetch ulang setelah pembaruan; HTML sumber tetap tidak diubah.
+- Verifikasi ini membuktikan keberadaan dan isi file pada `main`, bukan kelulusan audit matematis seluruh butir.
