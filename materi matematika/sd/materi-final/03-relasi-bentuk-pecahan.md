@@ -501,3 +501,102 @@ PASS bila siswa dapat menjelaskan persen sebagai per seratus; mengubah pecahan s
 | Status keseluruhan | BELUM LULUS | Koreksi notasi ×100 telah diterapkan pada rumus yang terdeteksi; tetap lakukan pemeriksaan konsistensi akhir dan penyelarasan urutan seluruh contoh. |
 
 ---
+
+
+---
+
+## 17. Rekonsiliasi audit lanjutan — penyelarasan contoh, latihan, dan remediasi
+
+**Status:** ON PROGRESS — enam latihan dan lima contoh pada badan utama telah dihitung ulang. Bagian ini menegaskan Ditanyakan–Diketahui, ketepatan notasi, remediasi nilai tempat, serta spesifikasi aset. Aset visual belum dibuat.
+
+### 17.1 Pola wajib setiap soal
+**DITANYAKAN:** bentuk target dan apakah hasil harus eksak atau dibulatkan.  
+**DIKETAHUI:** bentuk awal, nilai tempat, pembagian/perkalian yang diperlukan, dan ketelitian yang diminta.  
+**Tiga langkah dasar:** (1) Siapkan representasi/relasi; (2) Kerjakan konversi; (3) Selesaikan dengan bentuk akhir dan cek balik.  
+Gunakan tanda = hanya untuk kesetaraan eksak dan ≈ untuk pendekatan.
+
+### 17.2 Penyelarasan lima contoh utama
+
+**Contoh 1 — 3/4 ke desimal dan persen**
+- Ditanyakan: bentuk desimal dan persen yang setara dengan 3/4.
+- Diketahui: 3/4; penyebut dapat diubah menjadi 100.
+1. Siapkan: kalikan penyebut 4 dengan 25.
+2. Kerjakan: 3/4=75/100=0,75.
+3. Selesaikan: 3/4=0,75=75%.
+- Cek: 75% berarti 75/100=0,75.
+
+**Contoh 2 — 0,4 ke pecahan dan persen**
+- Ditanyakan: pecahan paling sederhana dan persen dari 0,4.
+- Diketahui: 0,4=4/10.
+1. Siapkan: tulis desimal sebagai pecahan persepuluhan.
+2. Kerjakan: 4/10=2/5; lalu 0,4×100=40.
+3. Selesaikan: 0,4=2/5=40%.
+- Cek: 40%=40/100=0,4.
+
+**Contoh 3 — 35% ke pecahan**
+- Ditanyakan: pecahan paling sederhana yang setara dengan 35%.
+- Diketahui: persen berarti per seratus.
+1. Siapkan: 35%=35/100.
+2. Kerjakan: bagi pembilang dan penyebut dengan 5 menjadi 7/20.
+3. Selesaikan: 35%=7/20.
+- Cek: 7/20=0,35=35%.
+
+**Contoh 4 — 3/8 ke desimal dan persen**
+- Ditanyakan: desimal dan persen eksak dari 3/8.
+- Diketahui: pembagian 3÷8.
+1. Siapkan: pilih pembagian pembilang oleh penyebut.
+2. Kerjakan: 3÷8=0,375; 0,375×100=37,5.
+3. Selesaikan: 3/8=0,375=37,5%.
+- Cek: 37,5/100=0,375=3/8.
+
+**Contoh 5 — 125% (pendukung/pengayaan)**
+- Ditanyakan: bentuk pecahan dan desimal dari 125%.
+- Diketahui: 125%=125/100.
+1. Siapkan: ubah persen menjadi per seratus.
+2. Kerjakan: 125/100=5/4; 125%=1,25.
+3. Selesaikan: 125%=1,25=5/4=1 1/4.
+- Cek: 1,25×100=125; soal ini tetap berlabel pendukung/pengayaan, bukan inti eksplisit TKA.
+
+### 17.3 Pembahasan enam latihan dengan Ditanyakan–Diketahui
+
+| No. | Ditanyakan | Diketahui dan penyelesaian | Jawaban/cek |
+|---|---|---|---|
+| 1 | Desimal dan persen dari 7/10 | 7/10=0,7; 0,7×100=70 | 0,7 dan 70% |
+| 2 | Pecahan dan persen dari 0,25 | 0,25=25/100=1/4; 0,25×100=25 | 1/4 dan 25% |
+| 3 | Pecahan dan desimal dari 60% | 60%=60/100=3/5; 60/100=0,6 | 3/5 dan 0,6 |
+| 4 | Desimal dan persen dari 3/5 | 3÷5=0,6; 0,6×100=60 | 0,6 dan 60% |
+| 5 | Uji klaim 0,08=8% | 0,08 adalah 8 perseratus; 8/100=8% | Benar |
+| 6 | Bentuk campuran 9/4 (pendukung) | 9÷4=2 sisa 1 | 2 1/4 |
+
+### 17.4 Koreksi notasi dan batas eksak
+- **Benar:** 0,35×100=35, lalu tulis 35%; 0,4×100=40, lalu tulis 40%.
+- **Salah:** 0,35×100%=35% karena 100%=1 dan hasil perkalian sebenarnya tetap 0,35.
+- **Benar:** 3/8=0,375=37,5% (semua eksak).
+- **Benar:** 1/3=0,333… dan 1/3=33,333…%; jika dibulatkan dua desimal, tulis 1/3≈0,33 dan 1/3≈33,33%.
+- Persen ke pecahan: p%=p/100; jangan menghilangkan simbol % sebelum menjelaskan arti “per seratus”.
+
+### 17.5 Remediasi operasional dan PASS
+| Indikator belum tercapai | Remediasi mini | Bukti PASS |
+|---|---|---|
+| Nilai tempat tertukar | Bandingkan 0,4; 0,04; 0,4% pada tabel nilai tempat | Dapat menjelaskan 0,4=40% dan 0,4%=0,004 |
+| Tidak paham persen | Gunakan kisi 10×10: arsir 25 dari 100 | Menjelaskan 25%=25/100 |
+| Pembagian belum lancar | Latih pembagian sederhana sebagai pecahan/pembagian | Mengubah 3/8 menjadi 0,375 dengan langkah benar |
+| Menyamakan 0,33 dengan 1/3 | Tampilkan 1÷3=0,333… dan batas pembulatan | Memilih = atau ≈ secara tepat |
+| Konversi persen salah skala | Gunakan contoh 0,35×100=35 lalu beri satuan % | Tidak lagi menulis perkalian dengan 100% untuk konversi |
+
+### 17.6 Spesifikasi aset visual
+1. **Petak 10×10:** 100 sel identik; versi 25/100, 40/100, dan 75/100; jumlah sel harus tepat.
+2. **Tabel nilai tempat:** kolom satuan, persepuluhan, perseratusan, perseribuan; contoh 0,4; 0,04; 0,375.
+3. **Garis bilangan 0–1:** tempatkan 1/2=0,5=50%, 3/4=0,75=75%, dan 3/8=0,375=37,5% secara proporsional.
+4. **Desimal berulang:** anotasi 1/3=0,333… dan tanda ≈ untuk 0,33.
+5. Semua aset masih berupa spesifikasi; belum dibuat atau diperiksa sebagai file gambar.
+
+### 17.7 Keputusan strategi
+- Pecahan berpenyebut 10/100 dan pecahan senilai: **METODE UTAMA** jika faktor basis 10 mudah digunakan.
+- Pembagian pembilang oleh penyebut: **METODE UTAMA** untuk konversi umum pecahan ke desimal.
+- Persen sebagai per seratus: **METODE UTAMA** untuk persen ke pecahan.
+- ×100 lalu menambahkan simbol %: **METODE UTAMA** untuk desimal ke persen, dengan alasan nilai tempat.
+- “Geser koma” tanpa penjelasan: **TIDAK DIREKOMENDASIKAN**.
+- Desimal pendekatan: **TIPS TAMBAHAN** hanya bila hasil berulang dan ketelitian disebutkan.
+
+**Gap yang masih mencegah LULUS AUDIT DESAIN:** aset visual belum dibuat; format DITANYAKAN/DIKETAHUI belum disisipkan langsung pada setiap butir badan utama. Pemeriksaan nilai seluruh contoh dan latihan yang tercantum sudah dilakukan.
