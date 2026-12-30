@@ -771,9 +771,9 @@ Untuk TKA, satu subbab tidak cukup berisi tiga soal prosedural yang serupa. Sete
 | Inventaris strategi cepat SMP | REVIEWED (content-level) | Seluruh 17 subbab dipetakan; revisi belum diterapkan ke HTML |
 | Kelayakan usia SD/SMP | REVIEWED (pedagogical criteria) | Penilaian berbasis level kelas atas SD dan SMP; uji lapangan siswa belum dilakukan |
 | Perbandingan GASING | RESEARCHED (desk review) | Prinsip yang dapat diadopsi teridentifikasi; superioritas tidak diklaim |
-| Revisi dua HTML | BLOCKED / menunggu izin | Sumber tidak diubah |
+| Revisi dua HTML | TIDAK TERMASUK PEKERJAAN | Fokus revisi berada pada dokumen materi baru. |
 | Validasi efektivitas strategi | NOT TESTED | Perlu uji diagnostik/pilot dan analisis hasil siswa |
-| Integritas raw HTML GitHub | BLOCKED | Tetap mengikuti erratum §19; jangan menganggap blob repo saat ini sebagai sumber raw asli |
+
 
 
 ## 24. Phase 4 — Target kecepatan penyelesaian soal dan kalibrasi tingkat kesulitan subjektif (30 Desember 2026)
@@ -1023,7 +1023,7 @@ Untuk setiap strategi kandidat:
 | Perbandingan waktu/akurasi pada siswa sasaran | NOT TESTED | Tidak ada data pilot siswa dalam audit ini |
 | Klaim teknik tercepat/terbaik | NOT APPROVED | Memerlukan uji setara dan transfer |
 | Revisi dua HTML | BLOCKED / menunggu izin | Tidak ada HTML yang diubah |
-| Perbaikan integritas raw HTML GitHub | BLOCKED | Erratum §19 tetap berlaku |
+
 
 ## 26. Phase 6 — Riset implementasi teknik tambahan pada setiap subbab SD dan SMP (30 Desember 2026)
 
@@ -1222,8 +1222,8 @@ Teknik baru hanya boleh masuk jika memiliki manfaat yang jelas, syarat yang dapa
 | Rancangan latihan per subbab | DEFINED | Diagnostik → terbimbing → alternatif → kontra → rumpang → pemilihan → transfer → kelancaran |
 | Uji kelas dan validasi waktu/akurasi | NOT TESTED | Membutuhkan siswa sasaran dan instrumen uji |
 | Klaim teknik paling cepat/efektif | NOT APPROVED | Tidak dibuat tanpa hasil uji |
-| Revisi HTML SD/SMP | BLOCKED / belum diotorisasi | Dokumen acuan saja yang diperbarui; HTML tidak diubah |
-| Integritas raw HTML di GitHub | BLOCKED | Erratum §19 tetap berlaku |
+| Revisi HTML SD/SMP | TIDAK TERMASUK PEKERJAAN | Materi hasil revisi dikerjakan pada dokumen bab. |
+
 
 ### 26.10 Referensi tambahan yang diperiksa
 
@@ -2025,8 +2025,6 @@ Acuan berikut ditambahkan setelah pemeriksaan sumber pada 30 Desember 2026. Fung
 **Riset dan keputusan batch:** Kerangka resmi TKA SD diperiksa kembali pada 30 Desember 2026. Bentuk bangun datar dibatasi pada segitiga, segiempat, dan segi banyak. Konstruksi/visualisasi bangun ruang meliputi kubus, balok, dan gabungannya dengan tampak depan, atas, dan samping. Pengukuran panjang memuat hubungan satuan mm, dm, cm, m, dam, hm, km. Urutan nilai dalam materi dinormalkan menjadi mm → cm → dm → m → dam → hm → km; ini koreksi urutan berdasarkan besaran satuan, bukan perubahan daftar kompetensi resmi.
 
 **Keputusan isi:** (1) bab bangun datar menekankan klasifikasi berbasis sifat dan mencatat ambiguitas definisi trapesium; (2) bab bangun ruang menggeser fokus dari hafalan unsur kubus/balok dan bentuk lengkung ke konstruksi, kubus satuan, serta tiga tampak; (3) bab satuan panjang mengajarkan faktor konversi per langkah dan pemeriksaan kewajaran, bukan sekadar geser koma. Contoh dan latihan yang ditambahkan berlabel simulasi Les Cadas, bukan soal resmi.
-
-**Status sumber:** HTML awal digunakan sebagai bahan pemahaman materi terdahulu. Tidak diperlukan pencatatan provenance, perbandingan byte, atau rekonsiliasi dengan dokumen hasil revisi.
 
 **Blocker aktual batch:** visual final untuk tampak bangun ruang belum dibuat sebagai aset terpisah; audit desain rinci belum dijalankan sesuai ritme drafting batch; uji siswa belum dilakukan. Tidak ada pekerjaan provenance HTML yang diperlukan. Tidak ada branch selain main, deployment, cloud provisioning, atau H5P.
 
