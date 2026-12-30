@@ -475,3 +475,93 @@ Jumlah langkah dibandingkan secara struktural; tidak ada klaim waktu nyata lebih
 | Status keseluruhan | BELUM LULUS | Penyelarasan naskah dan aset visual masih terbuka. |
 
 ---
+
+
+---
+
+## 17. Rekonsiliasi audit lanjutan — penyelarasan contoh, latihan, dan remediasi
+
+**Status:** ON PROGRESS — seluruh lima contoh dan lima latihan pada badan utama telah dihitung ulang; bagian ini menata penyelesaian dan prasyaratnya dengan urutan DITANYAKAN–DIKETAHUI serta tiga tahap utama. Aset visual belum dibuat.
+
+### 17.1 Pola wajib setiap soal
+**DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR → CEK.** Untuk membandingkan pecahan, data penting meliputi tanda/nilai pecahan, penyebut, pembilang, dan apakah pecahan positif. Jangan memakai aturan “penyebut lebih besar” tanpa syarat domain.
+
+### 17.2 Penyelarasan lima contoh utama
+
+**Contoh 1 — penyebut sama: 5/9 dan 7/9**
+- Ditanyakan: pecahan mana yang lebih besar?
+- Diketahui: penyebut keduanya 9.
+1. Siapkan: ukuran satu bagian sama karena penyebut sama.
+2. Kerjakan: bandingkan 5 bagian dengan 7 bagian.
+3. Selesaikan: 5/9<7/9.
+- Cek: pada batang dengan panjang utuh sama, tujuh bagian kesembilan lebih panjang daripada lima bagian kesembilan.
+
+**Contoh 2 — pembilang sama: 2/5 dan 2/7**
+- Ditanyakan: pecahan mana yang lebih besar?
+- Diketahui: pembilang sama-sama 2; kedua pecahan positif.
+1. Siapkan: keseluruhan sama dan masing-masing mengambil dua bagian.
+2. Kerjakan: pembagian menjadi 5 bagian menghasilkan potongan lebih besar daripada pembagian menjadi 7 bagian.
+3. Selesaikan: 2/5>2/7.
+- Cek: 2/5=14/35 dan 2/7=10/35.
+
+**Contoh 3 — benchmark: 3/8 dan 5/9**
+- Ditanyakan: urutkan/kaitkan kedua pecahan.
+- Diketahui: pecahan positif; benchmark 1/2.
+1. Siapkan: bandingkan masing-masing dengan 1/2.
+2. Kerjakan: 3/8<4/8=1/2; sedangkan 5/9>4,5/9=1/2, atau buktikan 5/9+5/9=10/9>1.
+3. Selesaikan: 3/8<1/2<5/9, sehingga 3/8<5/9.
+- Cek: model garis bilangan menempatkan 3/8 di kiri 1/2 dan 5/9 di kanan 1/2. Catatan 4,5/9 adalah perbandingan numerik, bukan gambar 4,5 potongan diskret.
+
+**Contoh 4 — mengurutkan 1/2, 3/4, 2/5**
+- Ditanyakan: urutan dari terkecil.
+- Diketahui: 1/2, 3/4, 2/5.
+1. Siapkan: pilih penyebut bersama KPK(2,4,5)=20.
+2. Kerjakan: 1/2=10/20; 3/4=15/20; 2/5=8/20.
+3. Selesaikan: 8/20<10/20<15/20, sehingga 2/5<1/2<3/4.
+- Cek: 0,4<0,5<0,75; desimal hanya pemeriksaan karena ketiganya berhingga.
+
+**Contoh 5 — kali silang: 3/5 dan 2/3 (alternatif setelah PASS)**
+- Ditanyakan: bandingkan 3/5 dan 2/3.
+- Diketahui: penyebut 5 dan 3 positif.
+1. Siapkan: dasar pembuktian adalah mengalikan kedua sisi dengan 5×3 yang positif.
+2. Kerjakan: 3×3=9 dan 2×5=10; karena 9<10, maka 3/5<2/3.
+3. Selesaikan: nyatakan 3/5<2/3.
+- Cek: 3/5=9/15 dan 2/3=10/15.
+- Batas: bukan metode remediasi atau pengenalan konsep; WWC menganjurkan fokus pada magnitude dan benchmark selama intervensi pecahan.
+
+### 17.3 Pembahasan latihan dengan Ditanyakan–Diketahui
+
+| No. | Ditanyakan | Diketahui dan penyelesaian | Jawaban/cek |
+|---|---|---|---|
+| 1 | Bandingkan 4/7 dan 6/7 | Penyebut sama; bandingkan 4 dan 6 | 4/7<6/7 |
+| 2 | Bandingkan 3/4 dan 3/5 | Pembilang sama dan positif; 3/4=15/20, 3/5=12/20 | 3/4>3/5 |
+| 3 | Urutkan 1/3, 3/6, 2/3 | Ubah ke penyebut 6: 2/6, 3/6, 4/6 | 1/3<3/6<2/3 |
+| 4 | Mana lebih dekat ke 1: 7/8 atau 5/6? | Jarak ke 1: 1−7/8=1/8; 1−5/6=1/6; 1/8<1/6 | 7/8 lebih dekat |
+| 5 | Evaluasi klaim 2/9>2/5 | Pembilang sama dan positif; 2/9=10/45, 2/5=18/45 | Klaim salah; 2/9<2/5 |
+
+### 17.4 Remediasi operasional dan PASS
+| Indikator belum tercapai | Remediasi mini | Bukti PASS |
+|---|---|---|
+| Belum memahami besar bagian | Bandingkan 1/2, 1/3, 1/4 pada keseluruhan identik | Dapat menjelaskan ukuran satu bagian |
+| Keliru saat penyebut sama | Gunakan batang berpartisi sama | Membandingkan pembilang dengan alasan |
+| Keliru saat pembilang sama | Gunakan pita dengan dua bagian yang diambil dari keseluruhan sama | Menjelaskan syarat pecahan positif |
+| Belum memahami benchmark | Tandai 0, 1/2, 1 pada garis bilangan; tempatkan 3/8 dan 5/9 | Menjelaskan posisi relatif terhadap 1/2 |
+| Kesulitan mengurutkan | Samakan penyebut dua pecahan dahulu, lalu tambah pecahan ketiga | Mengurutkan tiga pecahan dan memeriksa urutan |
+| Mengandalkan kali silang tanpa makna | Hentikan algoritma itu selama remediasi; kembali ke model dan benchmark | Dapat memberi alasan magnitude tanpa kali silang |
+
+### 17.5 Spesifikasi aset visual
+1. **Batang pecahan:** panjang keseluruhan sama untuk 5/9 vs 7/9 dan 2/5 vs 2/7; partisi harus sama besar pada setiap batang.
+2. **Garis bilangan 0–1:** beri tanda 0, 1/2, 1; tempatkan 3/8 di kiri dan 5/9 di kanan; beri label pecahan.
+3. **Pengurutan:** tiga titik pada garis 0–1 untuk 2/5, 1/2, 3/4; jarak proporsional dan skala konsisten.
+4. Visual belum dibuat; spesifikasi ini bukan bukti keberadaan aset.
+
+### 17.6 Keputusan strategi
+- Penyebut sama: **METODE UTAMA** bila penyebut memang sama.
+- Pembilang sama: **METODE UTAMA** untuk pecahan positif.
+- Benchmark/garis bilangan: **METODE UTAMA** untuk membangun magnitude dan alasan.
+- Penyebut bersama: **METODE UTAMA** untuk pengurutan umum.
+- Kali silang: **METODE ALTERNATIF** setelah PASS; bukan remediasi.
+- Desimal berulang: **TIPS TAMBAHAN** hanya bila tidak membulatkan diam-diam.
+- Aturan verbal tanpa syarat domain: **TIDAK DIREKOMENDASIKAN**.
+
+**Gap yang masih mencegah LULUS AUDIT DESAIN:** aset visual belum dibuat; badan utama masih perlu penyuntingan langsung agar setiap contoh dan latihan menampilkan label DITANYAKAN/DIKETAHUI sebelum prosedur. Pemeriksaan matematis nilai dan kunci untuk seluruh item yang terdaftar sudah dilakukan.
