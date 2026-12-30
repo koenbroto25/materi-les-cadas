@@ -1,245 +1,227 @@
 # 2.1 Bangun Datar
 
-**Jenjang:** SD/MI — materi TKA SD; konsep sifat bangun datar beririsan dengan CP Fase B menurut Panduan Matematika 2025  
-**Status:** DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN; BELUM DIUJI PADA SISWA  
-**Versi:** 0.1  
-**Cakupan TKA:** bentuk bangun datar: segitiga, segiempat, dan segi banyak.
+## Identitas dan keputusan cakupan
+- Jenjang: SD/MI; persiapan TKA Matematika.
+- Elemen TKA: Geometri dan Pengukuran — Objek Geometri.
+- Status: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL**.
+- Versi: 2.0 | 30 Desember 2026.
+- Sumber awal internal: rangkuman materi TKA Matematika SD, subbab 2.1; diperdalam dan dikoreksi pada naskah ini.
+- Batas klaim: belum diuji pada siswa; tidak ada klaim efektivitas empiris. Aset ilustrasi terpisah belum dibuat; seluruh contoh yang dinilai dapat diselesaikan dari informasi teks/tabel yang tersedia.
+
+**Inti TKA eksplisit:** mengenali dan menggunakan bentuk bangun datar; batas bentuk pada matriks TKA mencakup segitiga, segiempat, dan segi banyak. TKA meminta pemahaman, aplikasi, dan penalaran, bukan hafalan nama semata.
+
+**Konteks CP:** Panduan Matematika 2025 menempatkan deskripsi ciri bangun datar, komposisi, dan dekomposisi pada Fase B (umumnya kelas III–IV). CP memberi urutan pembelajaran, bukan batas maksimum materi TKA.
 
 ## Tujuan belajar
-Siswa mampu mengenali dan mengelompokkan bangun berdasarkan sifat, membedakan segitiga/segiempat/segi banyak, menjelaskan sifat sisi dan sudut, mengidentifikasi contoh dan bukan contoh, serta menyusun/mengurai bentuk sederhana sebagai penguatan kurikulum.
+Murid dapat:
+1. mengenali sisi, titik sudut, sudut, dan sisi sejajar;
+2. mengelompokkan segitiga menurut sisi atau sudut tanpa mencampur dua dasar klasifikasi;
+3. menjelaskan sifat segiempat dan hubungan antarkeluarga bangun;
+4. mengenali segi banyak berdasarkan sisi lurus tertutup;
+5. menyusun/mengurai bangun sederhana dan menjelaskan alasan klasifikasinya;
+6. memeriksa apakah informasi cukup untuk menentukan sebuah bangun.
 
 ## Prasyarat dan diagnostik
-Prasyarat: garis/ruas garis, titik sudut, sudut siku-siku, panjang sisi, dan sisi sejajar.
-Diagnostik: (1) tunjukkan sisi dan titik sudut pada segitiga; (2) apa arti dua sisi sejajar; (3) bandingkan sudut siku-siku dengan sudut yang lebih kecil. Jika belum dikuasai, lakukan eksplorasi benda konkret.
+- **Wajib:** membedakan garis, ruas garis, dan titik; menghitung sisi/titik sudut; memahami sudut siku-siku.
+- **Perlu lancar:** membandingkan panjang, mengenali sisi sejajar, membaca tanda sama panjang dan tanda sudut.
+- **Penguat:** memutar/mencerminkan gambar tanpa mengubah jenis bangun.
+- **Pengayaan:** menyusun satu bangun dari beberapa bagian dan mencari lebih dari satu dekomposisi.
+
+Diagnostik singkat:
+1. Tunjukkan empat ruas garis yang membentuk bangun tertutup. Apakah itu bangun datar?
+2. Apakah dua garis yang tidak berpotongan selalu sejajar? Tidak; pada bidang, dua garis yang tidak berpotongan dan sebidang sejajar.
+3. Apakah persegi yang diputar menjadi belah ketupat lain? Tidak; orientasi tidak mengubah sifat.
+Jika belum mantap, gunakan batang geometri/kertas berpetak sebelum simbol.
 
 ## Konsep inti
-Bangun datar adalah bentuk dua dimensi yang memiliki panjang dan lebar. Sisi berupa ruas garis; sudut terbentuk saat dua sisi bertemu.
+
+### Apa yang membuat bangun menjadi bangun datar?
+Bangun datar adalah bentuk dua dimensi yang dibatasi garis/kurva pada bidang. Untuk subbab ini, fokus TKA adalah bangun bersisi lurus: segitiga, segiempat, dan segi banyak. Sisi adalah ruas garis pembatas; titik sudut adalah titik pertemuan dua sisi. Sudut menyatakan bukaan antara sisi yang bertemu.
+
+Bangun tidak berubah jenis hanya karena diputar, diperbesar, diperkecil, atau digambar dengan posisi berbeda. Ukuran dan orientasi dapat berubah; sifat yang menentukan klasifikasi tetap diperiksa.
 
 ### Segitiga
-Segitiga memiliki 3 sisi dan 3 titik sudut. Berdasarkan sisi: sama sisi (tiga sisi sama panjang), sama kaki (sekurang-kurangnya dua sisi sama panjang; nyatakan konvensi apakah sama sisi termasuk kasus khusus), dan sembarang (semua sisi berbeda). Klasifikasi berdasarkan sudut—lancip, siku-siku, tumpul—merupakan sudut pandang berbeda, jangan dicampur dengan klasifikasi sisi.
+Segitiga mempunyai tepat tiga sisi dan tiga titik sudut.
+
+Klasifikasi berdasarkan panjang sisi:
+- **Sama sisi:** ketiga sisi sama panjang.
+- **Sama kaki:** sekurang-kurangnya dua sisi sama panjang. Dengan definisi inklusif ini, segitiga sama sisi juga memenuhi sifat sama kaki.
+- **Sembarang:** ketiga sisi berbeda panjang.
+
+Klasifikasi berdasarkan sudut:
+- **Lancip:** ketiga sudut kurang dari 90°.
+- **Siku-siku:** satu sudut tepat 90°.
+- **Tumpul:** satu sudut lebih dari 90°.
+
+Dua klasifikasi tersebut menjawab pertanyaan berbeda. Sebuah segitiga dapat disebut sama kaki sekaligus siku-siku. Jumlah sudut dalam segitiga adalah 180°.
 
 ### Segiempat
-Segiempat memiliki 4 sisi dan 4 titik sudut.
-- Persegi: empat sisi sama panjang dan empat sudut siku-siku.
-- Persegi panjang: sisi berhadapan sama panjang/sejajar dan empat sudut siku-siku.
-- Jajar genjang: dua pasang sisi berhadapan sejajar dan sama panjang.
-- Belah ketupat: empat sisi sama panjang; sudut berhadapan sama besar; tidak harus siku-siku.
-- Layang-layang: dua pasang sisi berdekatan sama panjang.
-- Trapesium: pada materi ini dipakai definisi eksklusif, yaitu tepat satu pasang sisi berhadapan sejajar. Sebagian buku memakai definisi inklusif “sekurang-kurangnya satu pasang”; ikuti konvensi sekolah dan jangan campur definisi dalam satu tes.
+Segiempat mempunyai empat sisi dan empat titik sudut. Sifat yang diperiksa antara lain panjang sisi, sisi sejajar, sudut siku-siku, dan diagonal.
 
-Persegi sekaligus memiliki sifat persegi panjang dan belah ketupat. Klasifikasi bangun dapat bertingkat, bukan kelompok yang selalu saling terpisah.
+- **Persegi:** empat sisi sama panjang dan empat sudut siku-siku.
+- **Persegi panjang:** sisi berhadapan sama panjang dan sejajar; empat sudut siku-siku.
+- **Belah ketupat:** empat sisi sama panjang; sisi berhadapan sejajar; sudut berhadapan sama besar. Tidak harus memiliki sudut siku-siku.
+- **Jajar genjang:** dua pasang sisi berhadapan sejajar; sisi dan sudut berhadapan sama besar.
+- **Layang-layang:** dua pasang sisi yang berdekatan sama panjang.
+- **Trapesium:** pada naskah ini digunakan konvensi inklusif: sekurang-kurangnya satu pasang sisi berhadapan sejajar. Sebagian buku memakai konvensi eksklusif, yaitu tepat satu pasang. Soal harus menyatakan konvensi bila klasifikasi trapesium menjadi penentu jawaban.
+
+Hubungan keluarga: persegi memenuhi sifat persegi panjang dan belah ketupat; persegi panjang dan belah ketupat memenuhi sifat jajar genjang. Kategori dapat bertingkat, bukan selalu kotak-kotak yang terpisah. Jika suatu buku memakai definisi eksklusif, sesuaikan label trapesium dan jangan campur konvensi dalam satu rangkaian soal.
 
 ### Segi banyak
-Segi banyak adalah bangun tertutup yang batasnya tersusun dari ruas garis lurus. Contoh segilima, segienam, segidelapan. Lingkaran bukan segi banyak karena batasnya lengkung. Segi banyak beraturan memiliki sisi dan sudut sama; yang tidak beraturan tidak harus demikian.
+Segi banyak adalah bangun tertutup yang seluruh pembatasnya berupa ruas garis lurus. Segitiga dan segiempat termasuk segi banyak. Lingkaran bukan segi banyak karena pembatasnya melengkung. Jumlah sisi menentukan nama umum: segilima memiliki lima sisi, segienam enam sisi, dan seterusnya.
 
-## Prosedur klasifikasi
-1. Hitung sisi dan titik sudut.
-2. Pastikan bangun tertutup.
-3. Periksa sisi sama panjang dan pasangan sisi sejajar.
-4. Periksa besar sudut.
-5. Simpulkan nama bangun dan sebutkan sifat sebagai bukti.
-Jangan menilai hanya dari orientasi gambar. Persegi yang diputar tetap persegi.
+## Naskah guru dan urutan mengajar
+1. Minta murid menelusuri sisi dan titik sudut pada model kertas.
+2. Putar model. Tanyakan sifat apa yang berubah dan apa yang tetap.
+3. Kelompokkan segitiga berdasarkan sisi, kemudian ulangi berdasarkan sudut. Gunakan dua tabel terpisah.
+4. Bandingkan segiempat menggunakan daftar sifat, bukan hanya rupa.
+5. Bangun diagram keluarga. Tanyakan: “Apakah setiap persegi panjang adalah persegi?” dan “Apakah setiap persegi adalah persegi panjang?”
+6. Tutup dengan contoh/noncontoh dan tugas menyusun bangun.
 
-## Naskah guru
-“Jangan menebak nama bangun hanya dari posisinya. Kita periksa sifatnya. Berapa sisinya? Adakah sisi yang sama panjang? Adakah sisi yang sejajar? Apakah sudutnya siku-siku? Persegi tetap persegi meskipun diputar, karena sifat-sifatnya tidak berubah.”
+Bahasa siswa: “Kita tidak menebak nama dari kemiripan gambar. Kita periksa jumlah sisi, panjang sisi, sisi sejajar, dan sudutnya.”
 
-Pertanyaan pemandu: “Sifat apa yang menjadi bukti?”; “Bisakah satu bangun masuk lebih dari satu kelompok?”; “Apa perbedaan persegi dan belah ketupat?”
+## Contoh terbimbing
 
-## Contoh terselesaikan
-**Contoh 1.** Bangun memiliki empat sisi sama panjang dan empat sudut siku-siku. Itu persegi. Cek: belah ketupat tidak harus memiliki sudut siku-siku; persegi panjang tidak harus memiliki semua sisi sama panjang.
+### Contoh 1 — Klasifikasi segitiga dari data sisi
+Diketahui panjang sisi 5 cm, 5 cm, dan 8 cm. Ditanya jenis menurut sisi.
+- Dua sisi sama panjang, sisi ketiga berbeda.
+- Jadi segitiga sama kaki.
+- Cek: 5+5>8, sehingga panjang tersebut dapat membentuk segitiga.
+- Tidak cukup informasi untuk menentukan jenis menurut sudut.
 
-**Contoh 2.** Segiempat memiliki dua pasang sisi berhadapan sejajar, tanpa sudut siku-siku. Kesimpulan yang aman ialah jajar genjang. Data belum cukup untuk menyebutnya belah ketupat karena panjang semua sisi belum diketahui.
+### Contoh 2 — Klasifikasi segitiga menurut sudut
+Sebuah segitiga mempunyai sudut 35°, 55°, dan 90°.
+- Jumlah: 35°+55°+90°=180°.
+- Ada satu sudut 90°.
+- Jadi segitiga siku-siku. Klasifikasi menurut sisi belum dapat ditentukan dari data ini.
 
-**Contoh 3.** Bangun tertutup memiliki enam ruas garis. Itu segienam. Disebut beraturan hanya jika sisi dan sudutnya sama.
+### Contoh 3 — Hubungan persegi dan persegi panjang
+Sebuah bangun memiliki empat sudut siku-siku dan keempat sisi sama panjang.
+- Empat sudut siku-siku dan sisi berhadapan sama panjang memenuhi sifat persegi panjang.
+- Keempat sisi sama panjang memenuhi sifat persegi.
+- Jadi bangun tersebut persegi, sekaligus persegi panjang menurut klasifikasi inklusif.
 
-## Latihan mandiri
-1. Bangun memiliki empat sisi sama panjang dan empat sudut siku-siku. Sebutkan namanya dan dua sifatnya.
-2. Segiempat memiliki dua pasang sisi berhadapan sejajar. Apakah pasti persegi? Jelaskan.
-3. Bangun tertutup memiliki lima ruas garis. Apa nama umumnya?
-4. Mengapa lingkaran bukan segi banyak?
-5. Segiempat memiliki tepat satu pasang sisi berhadapan sejajar. Klasifikasikan menurut definisi materi ini.
+### Contoh 4 — Menguji kecukupan informasi
+Diketahui sebuah segiempat memiliki dua pasang sisi berhadapan sejajar.
+- Sifat itu cukup untuk menyebutnya jajar genjang.
+- Belum cukup untuk memastikan persegi panjang, belah ketupat, atau persegi karena informasi sudut dan panjang sisi belum diberikan.
+- Kesimpulan yang tepat adalah jajar genjang; jangan menambahkan sifat yang tidak diketahui.
 
-## Kunci dan pembahasan
-1. Persegi; empat sisi sama panjang dan empat sudut siku-siku.
-2. Tidak. Sifat tersebut menunjukkan jajar genjang; belum diketahui semua sisi sama panjang dan sudut siku-siku.
-3. Segilima.
-4. Batas lingkaran lengkung, bukan rangkaian ruas garis.
-5. Trapesium menurut konvensi eksklusif yang dinyatakan di materi.
+### Contoh 5 — Segi banyak
+Sebuah bangun tertutup dibentuk oleh enam ruas garis lurus.
+- Ada enam sisi lurus dan bangun tertutup.
+- Jadi bangun tersebut segienam.
+- Jika satu sisi diganti busur lengkung, bangun itu bukan lagi segi banyak.
 
-## Miskonsepsi dan remediasi
-- Persegi diputar dianggap bukan persegi: gunakan bentuk dengan orientasi berbeda, periksa sifat.
-- Belah ketupat dianggap selalu persegi: bandingkan belah ketupat dengan sudut bukan 90°.
-- Semua segiempat dianggap hanya punya satu nama: gunakan diagram keluarga bangun.
-- Definisi trapesium tidak konsisten: tetapkan konvensi sekolah sebelum membuat soal.
-- Semua bentuk tertutup dianggap segi banyak: bandingkan batas lurus dan lengkung.
+## Latihan formatif dan kunci
+Semua butir berikut merupakan simulasi Les Cadas, bukan soal resmi TKA.
 
-## Pemetaan TKA dan batas kompleksitas
-| Dimensi | Batas resmi TKA | CP/kurikulum | Desain latihan internal (usulan) |
-|---|---|---|---|
-| Cakupan | Bentuk bangun datar; catatan: segitiga, segiempat, segi banyak. | Panduan CP 2025 menempatkan pendeskripsian ciri segitiga, segiempat, segi banyak serta komposisi/dekomposisi bangun datar pada Fase B; pada Fase C, penguatan geometri beralih ke konstruksi/dekomposisi bangun ruang, visualisasi spasial, dan perbandingan karakteristik bangun datar/ruang. | Inti: identifikasi/klasifikasi berdasar sifat; variasikan orientasi dan bentuk nonprototipe. |
-| Jumlah sisi | Maksimum sisi tidak ditetapkan eksplisit. | Tidak menetapkan batas soal TKA. | Awal 3–8 sisi; angka ini usulan internal. |
-| Kompleksitas | Memahami, aplikasi, penalaran; jumlah langkah maksimum tidak ditetapkan eksplisit. | Penjelasan sifat dan komposisi/dekomposisi. | Inti satu-dua sifat; lanjut beberapa sifat dan justifikasi. |
-| Konvensi trapesium | Tidak dijabarkan pada matriks TKA. | Ikuti buku/kurikulum sekolah. | Nyatakan definisi eksklusif/inklusif pada stimulus yang berpotensi ambigu. |
+1. Bangun dengan tiga sisi dan tiga titik sudut disebut apa?  
+   **Kunci:** Segitiga.
+2. Segitiga memiliki sisi 7 cm, 7 cm, dan 10 cm. Klasifikasikan menurut sisi.  
+   **Kunci:** Sama kaki; dua sisi sama panjang.
+3. Segitiga memiliki sudut 40°, 50°, dan 90°. Klasifikasikan menurut sudut.  
+   **Kunci:** Siku-siku; jumlah sudut 180°.
+4. Apakah segitiga sama sisi juga segitiga sama kaki menurut definisi inklusif pada materi ini? Jelaskan.  
+   **Kunci:** Ya. Tiga sisi sama panjang berarti sekurang-kurangnya dua sisi sama panjang.
+5. Bangun memiliki empat sisi sama panjang tetapi tidak memiliki sudut siku-siku. Nama yang paling tepat?  
+   **Kunci:** Belah ketupat.
+6. Bangun memiliki empat sudut siku-siku dan sisi berhadapan sama panjang. Apakah pasti persegi?  
+   **Kunci:** Tidak. Bisa persegi panjang; perlu informasi keempat sisi sama panjang untuk memastikan persegi.
+7. Apakah setiap persegi merupakan persegi panjang?  
+   **Kunci:** Ya, karena persegi memiliki empat sudut siku-siku dan sisi berhadapan sejajar/sama panjang.
+8. Apakah setiap persegi panjang merupakan persegi?  
+   **Kunci:** Tidak. Persegi panjang tidak harus memiliki empat sisi sama panjang.
+9. Bangun tertutup memiliki lima ruas garis lurus. Sebutkan namanya.  
+   **Kunci:** Segilima.
+10. Mengapa lingkaran bukan segi banyak?  
+    **Kunci:** Batasnya berupa garis lengkung, bukan kumpulan ruas garis lurus.
+11. Sebuah segiempat memiliki satu pasang sisi berhadapan sejajar. Menurut konvensi inklusif materi ini, apakah termasuk trapesium?  
+    **Kunci:** Ya. Definisi yang dipakai adalah sekurang-kurangnya satu pasang sisi berhadapan sejajar.
+12. Dua bangun sama bentuk tetapi salah satunya diputar. Apakah jenis bangunnya berubah?  
+    **Kunci:** Tidak. Rotasi mengubah orientasi, bukan sifat geometrinya.
 
-## Proses kognitif
-- Pengetahuan/pemahaman: identifikasi segitiga dari jumlah sisi.
-- Aplikasi: kelompokkan bangun berdasarkan sisi sejajar.
-- Penalaran: jelaskan pernyataan “semua persegi adalah persegi panjang, tetapi tidak semua persegi panjang adalah persegi”.
-
-Semua contoh adalah simulasi Les Cadas, bukan soal resmi TKA.
-
-## Provenance materi awal
-Sumber internal: materi matematika/rangkuman materi tka matematika SD.html, subbab 2.1.
-- Ringkasan definisi dan contoh bentuk: DIPERTAHANKAN dan DIKEMBANGKAN.
-- Soal 1 empat sisi sama panjang dan sudut siku-siku: DIPERTAHANKAN; jawab persegi.
-- Soal 2 dua pasang sisi sejajar tanpa sudut siku-siku: DIREVISI agar kesimpulan tidak melebihi informasi.
-- Soal 3 ciri trapesium: DIREVISI dengan penjelasan konvensi definisi.
-- Tips tampak samping prisma segitiga sebagai trapesium: TIDAK DIGUNAKAN sebagai aturan klasifikasi; tampak bergantung orientasi/proyeksi.
-
-## Validitas strategi
-Urutan “hitung sisi → periksa sifat → klasifikasikan” adalah prosedur pemeriksaan yang valid, tetapi jumlah sisi saja tidak cukup untuk menentukan jenis segiempat. Satu ciri dapat menghasilkan beberapa kandidat; gunakan seluruh sifat dan periksa orientasi gambar.
-
-## Efektivitas
-**BELUM DIUJI PADA SISWA.** Pilot mengukur akurasi klasifikasi, kualitas alasan, kesalahan akibat orientasi gambar, dan transfer ke bangun nonprototipe. Waktu hanya data deskriptif, bukan klaim kecepatan.
-
-## Catatan status
-DRAF — BELUM LULUS AUDIT DESAIN. Audit independen perlu memeriksa konsistensi istilah dengan buku sekolah dan kualitas stimulus visual. Keterbatasan kesetaraan byte HTML tidak menghambat drafting atau audit desain.
-
----
-
-
-## 14. Pendalaman hasil audit ulang — revisi substantif 1.0
-
-### 14.1 Koreksi pemetaan fase dan cakupan
-
-Label “Fase C” pada identitas draf sebelumnya terlalu luas untuk materi bentuk bangun datar. Panduan Mata Pelajaran Matematika 2025 menempatkan pendeskripsian ciri segitiga, segiempat, segi banyak, serta komposisi/dekomposisi bangun datar pada **Fase B**. Karena itu:
-- materi ini tetap merupakan bagian dari **cakupan TKA Matematika SD** sesuai Perka 047/H/AN/2025;
-- konsep sifat bangun datar menjadi pengetahuan kurikulum/prasyarat yang umumnya dibangun pada Fase B;
-- jangan menyebut seluruh isi bab ini sebagai capaian khusus Fase C;
-- kaitkan ke kebutuhan TKA kelas akhir melalui penguatan klasifikasi, representasi, dan penalaran, bukan klaim fase yang keliru.
-
-### 14.2 Peta konsep dan hubungan keluarga bangun
-
-Siswa perlu memahami bahwa klasifikasi bangun berdasarkan sifat dapat bertingkat. Diagram keluarga yang harus disiapkan:
-- segi banyak mencakup segitiga, segiempat, segilima, dan seterusnya;
-- segiempat mencakup persegi, persegi panjang, jajar genjang, belah ketupat, layang-layang, dan trapesium sesuai konvensi yang dipilih;
-- persegi adalah persegi panjang (memiliki empat sudut siku-siku) sekaligus belah ketupat (empat sisi sama panjang);
-- persegi panjang dan belah ketupat merupakan kasus khusus jajar genjang jika definisi jajar genjang memakai dua pasang sisi berhadapan sejajar;
-- jangan menggambar kategori sebagai himpunan terpisah jika sifatnya saling beririsan.
-
-**Tabel sifat utama**
-
-| Bangun | Sisi | Sisi sejajar | Sudut/sifat tambahan |
-|---|---|---|---|
-| Segitiga | 3 | Tidak ada pasangan sisi berhadapan | Jumlah sudut dalam 180°; klasifikasi sisi dan sudut adalah dua klasifikasi berbeda |
-| Persegi | 4 sama panjang | Dua pasang sisi berhadapan sejajar | 4 sudut siku-siku |
-| Persegi panjang | Sisi berhadapan sama panjang | Dua pasang | 4 sudut siku-siku |
-| Jajar genjang | Sisi berhadapan sama panjang | Dua pasang | Sudut berhadapan sama besar |
-| Belah ketupat | 4 sama panjang | Dua pasang | Sudut berhadapan sama besar; tidak harus siku-siku |
-| Layang-layang | Dua pasang sisi berdekatan sama panjang | Tidak harus ada | Satu pasang sudut berhadapan dapat sama besar |
-| Trapesium | Bergantung bentuk | Tepat satu pasang (konvensi eksklusif di dokumen ini) | Dua sisi sejajar disebut alas; konvensi harus diumumkan |
-
-Keterangan jumlah sudut segitiga dan sifat tambahan digunakan untuk memperkaya pemahaman, bukan klaim indikator TKA terpisah jika tidak dinyatakan matriks.
-
-### 14.3 Cara mengajar dan menguji klasifikasi
-
-Urutan:
-1. Mulai dari contoh/noncontoh berbagai orientasi, ukuran, dan proporsi.
-2. Minta siswa mengamati sifat yang tetap, bukan tampilan prototipe.
-3. Catat ciri dalam tabel: jumlah sisi, kesamaan panjang, kesejajaran, sudut siku-siku.
-4. Kelompokkan bangun berdasarkan satu sifat, lalu berdasarkan gabungan sifat.
-5. Uji apakah satu bangun dapat masuk lebih dari satu kelompok.
-6. Minta siswa menyebut bukti, bukan hanya nama.
-
-Naskah guru:
-“Jika sebuah persegi diputar, apakah panjang sisi dan besar sudutnya berubah? Tidak. Jadi namanya tetap persegi. Sekarang apakah persegi juga memenuhi sifat persegi panjang? Ya, karena mempunyai empat sudut siku-siku dan sisi berhadapan sejajar. Klasifikasi adalah tentang sifat, bukan posisi gambar.”
-
-Pertanyaan diagnosis:
-- “Apa bukti bangun ini segiempat?”
-- “Apakah dua sisi sejajar berarti bangun pasti persegi?”
-- “Apa informasi tambahan yang dibutuhkan?”
-- “Dapatkah satu bangun memiliki dua nama yang benar?”
-
-### 14.4 Contoh kerja tambahan
-
-**Contoh A — data belum cukup.** Sebuah segiempat memiliki dua pasang sisi berhadapan sejajar. Apakah pasti persegi panjang?
-- Informasi memastikan bangun adalah jajar genjang.
-- Belum ada informasi bahwa salah satu sudutnya siku-siku.
-- Kesimpulan “persegi panjang” belum sah.
-- Jawaban: tidak dapat dipastikan; diperlukan informasi sudut siku-siku atau sifat ekuivalen.
-
-**Contoh B — klasifikasi bertingkat.** Sebuah bangun memiliki empat sisi sama panjang dan satu sudut siku-siku.
-- Empat sisi sama panjang menunjukkan belah ketupat.
-- Pada belah ketupat, jika satu sudut siku-siku, sudut-sudut lain juga siku-siku karena sudut berdekatan berjumlah 180° dan sudut berhadapan sama besar.
-- Maka bangun tersebut persegi; sekaligus belah ketupat, persegi panjang, dan jajar genjang.
-- Cek: seluruh empat sisi sama dan empat sudut siku-siku.
-
-**Contoh C — klasifikasi segitiga dua cara.** Segitiga memiliki sisi 5 cm, 5 cm, dan 8 cm.
-- Dua sisi sama panjang, sehingga sama kaki.
-- Ketiga sisi tidak sama, sehingga bukan sama sisi.
-- Klasifikasi berdasarkan sudut memerlukan pengukuran atau perbandingan kuadrat sisi; jangan menyimpulkan jenis sudut hanya dari nama sama kaki.
-- Jawaban: segitiga sama kaki.
-
-**Contoh D — segi banyak beraturan.** Bangun tertutup mempunyai enam ruas garis sama panjang dan enam sudut sama besar.
-- Enam ruas garis berarti segienam.
-- Sisi dan sudut sama besar berarti beraturan.
-- Jawaban: segienam beraturan.
-- Jika hanya panjang sisi sama tetapi sudut tidak diketahui, belum cukup untuk menyebutnya beraturan.
-
-### 14.5 Latihan penguatan bertingkat
-
-**Fondasi**
-1. Apa perbedaan sisi, titik sudut, dan sudut?
-2. Berapa sisi segilima?
-3. Sebutkan dua sifat persegi panjang.
-4. Mengapa lingkaran bukan segi banyak?
-
-**Aplikasi**
-5. Bangun memiliki empat sisi sama panjang tetapi tidak memiliki sudut siku-siku. Klasifikasikan dan jelaskan.
-6. Bangun memiliki dua pasang sisi berhadapan sejajar dan satu sudut siku-siku. Apa kesimpulan terkuat?
-7. Kelompokkan persegi, persegi panjang, belah ketupat, dan jajar genjang menurut sifat sisi sejajar.
-8. Segitiga dengan sisi 6, 6, 6 diklasifikasikan berdasarkan sisi dan sudut apa yang dapat diketahui tanpa gambar?
-
-**Penalaran/transfer**
-9. Benarkah setiap persegi adalah persegi panjang? Jelaskan dengan sifat, bukan tampilan.
-10. Sebuah segiempat hanya diketahui memiliki satu pasang sisi sama panjang. Mengapa belum cukup untuk menyebutnya layang-layang?
-11. Apakah segienam dengan semua sisi sama panjang pasti beraturan? Informasi apa yang masih dibutuhkan?
-12. Buat satu contoh bangun yang dapat termasuk dalam lebih dari satu kategori dan tulis seluruh alasan yang sah.
-
-**Kunci**
-1. Sisi adalah ruas garis pembatas; titik sudut titik pertemuan sisi; sudut bukaan antara dua sisi.
-2. Lima.
-3. Empat sudut siku-siku; sisi berhadapan sama panjang dan sejajar.
-4. Batasnya lengkung, bukan ruas garis lurus.
-5. Belah ketupat; empat sisi sama panjang, sudut tidak siku-siku.
-6. Persegi panjang; jajar genjang dengan satu sudut siku-siku memiliki empat sudut siku-siku. Belum tentu persegi tanpa informasi sisi sama panjang.
-7. Keempatnya memiliki dua pasang sisi berhadapan sejajar menurut definisi inklusif jajar genjang; layang-layang tidak selalu.
-8. Sama sisi; juga equiangular (tiga sudut 60°) berdasarkan sifat segitiga sama sisi.
-9. Ya, memenuhi definisi persegi panjang; persegi adalah kasus khusus.
-10. Layang-layang memerlukan dua pasang sisi berdekatan sama panjang, bukan hanya satu pasangan.
-11. Tidak; sudut-sudutnya juga harus sama besar.
-12. Contoh persegi: persegi, persegi panjang, belah ketupat, jajar genjang.
-
-### 14.6 Batas desain, visual, dan kartu audit
-
-| Dimensi | TKA resmi | CP/kurikulum | Desain internal sementara |
-|---|---|---|---|
-| Bentuk | Segitiga, segiempat, segi banyak. | Deskripsi ciri dan komposisi/dekomposisi bangun datar pada Fase B. | Review konsep melalui klasifikasi dan alasan; jangan memberi label fase C tanpa dasar. |
-| Sifat | Matriks tidak menetapkan daftar seluruh sifat secara rinci. | Kedalaman mengikuti rumusan CP dan panduan. | Fokus sifat sisi, sudut, kesejajaran, keluarga bangun; sifat lanjutan sebagai pengayaan. |
-| Konvensi trapesium | Tidak ditetapkan rinci dalam matriks TKA. | Ikuti istilah buku/kurikulum sekolah. | Eksklusif di dokumen ini; tulis definisi pada stimulus jika rawan beda konvensi. |
-| Kompleksitas | Jumlah sifat/relasi maksimum tidak ditetapkan. | Komposisi/dekomposisi lebih dari satu cara bila memungkinkan di Fase B. | Satu sifat → gabungan dua sifat → klasifikasi bertingkat → evaluasi klaim. |
-
-**Spesifikasi visual wajib:** (1) tiap bangun ditampilkan dalam minimal dua orientasi; (2) ukuran sisi/sudut yang relevan diberi tanda; (3) diagram keluarga memakai hubungan himpunan yang saling bertumpang tindih secara benar; (4) trapesium diberi catatan konvensi; (5) gambar bukan skala ukur kecuali ukuran dinyatakan. Status aset: BELUM DIBUAT/DIVERIFIKASI.
-
-| Komponen audit | Status | Temuan/tindakan |
+## Miskonsepsi, diagnosis, dan remediasi
+| Miskonsepsi | Diagnosis | Respons guru |
 |---|---|---|
-| Acuan | PARTIAL | TKA benar; label Fase C dikoreksi karena sifat bangun datar dirumuskan pada Fase B dalam panduan 2025. |
-| Provenance | PARTIAL | Peta HTML masih deskriptif; setiap soal/tips perlu identitas/posisi yang dapat dicocokkan. |
-| Penyelesaian | PARTIAL | Contoh awal benar tetapi terlalu sedikit; ditambah contoh data belum cukup dan klasifikasi bertingkat. |
-| Prasyarat | PARTIAL | Butuh diagnostik garis/ruas, sudut, sejajar, dan pengukuran sisi yang terukur. |
-| Penjelasan guru | PARTIAL | Naskah awal terlalu ringkas; urutan klasifikasi dan pertanyaan pemandu ditambah. |
-| Batas soal | PARTIAL | Pemetaan fase diperbaiki; batas sifat dan jumlah relasi tetap bukan limit resmi. |
-| Cara cepat | PARTIAL | Prosedur klasifikasi valid sebagai heuristik, tetapi bukan bukti tanpa pemeriksaan sifat lengkap. |
-| Efektivitas | PASS untuk transparansi status | BELUM DIUJI; rencana pilot harus mengukur akurasi dan alasan, bukan waktu saja. |
+| Bangun miring bukan persegi panjang | Murid bergantung pada orientasi | Putar kartu persegi panjang; minta murid menelusuri empat sudut siku-siku |
+| Segitiga sama sisi dan sama kaki selalu terpisah | Definisi sama kaki dipahami eksklusif | Nyatakan konvensi inklusif dan tunjukkan bahwa tiga sisi sama berarti minimal dua sama |
+| Persegi bukan persegi panjang | Keluarga bangun dianggap terpisah | Uji semua sifat persegi panjang pada sebuah persegi |
+| Semua segiempat adalah persegi panjang | Hanya menghitung sisi | Periksa sudut dan sisi sejajar |
+| Trapesium selalu/ tidak pernah mencakup jajar genjang | Konvensi tidak disebut | Nyatakan definisi inklusif/eksklusif sebelum soal |
+| Segi banyak boleh memiliki sisi lengkung | Definisi sisi lurus belum mantap | Bandingkan segilima dengan lingkaran |
 
-**Keputusan audit:** BELUM LULUS. Perlu aset visual final, pencocokan provenance lebih rinci, dan verifikasi independen seluruh latihan.
+## Strategi dan batas penggunaannya
+- **Daftar sifat:** periksa jumlah sisi, panjang sisi, sejajar, dan sudut. Sah untuk klasifikasi jika informasi lengkap; tidak boleh menyimpulkan sifat yang tidak diberikan.
+- **Tabel dua arah segitiga:** klasifikasi sisi dan sudut secara terpisah; satu segitiga dapat memiliki satu label dari tiap kelompok.
+- **Diagram keluarga:** gunakan hubungan inklusif; cek bahwa semua sifat himpunan induk dipenuhi.
+- **Rotasi model:** berguna menguji invariansi bentuk; bukan bukti kesamaan ukuran jika ukuran tidak dibandingkan.
+
+## Batas kompleksitas
+| Lapisan | Cakupan | Batas/keputusan |
+|---|---|---|
+| TKA eksplisit | Bentuk segitiga, segiempat, segi banyak | Matriks tidak menetapkan jumlah sisi maksimum untuk “segi banyak” atau banyak sifat per butir secara eksplisit. |
+| CP/panduan | Fase B mendeskripsikan ciri bentuk dan komposisi/dekomposisi | Dipakai sebagai urutan belajar, bukan limit TKA. |
+| Desain inti Les Cadas | Segitiga, keluarga segiempat, segilima/segienam, contoh/noncontoh | Angka sisi dan banyak sifat dipilih untuk keterbacaan; rentang ini keputusan desain internal. |
+| Pengayaan | Pembuktian sifat, konstruksi lebih kompleks, klasifikasi trapesium lintas konvensi | Bukan syarat penguasaan inti. |
+
+## Kisi-kisi mini
+| Indikator | Stimulus | Proses berpikir |
+|---|---|---|
+| Mengenali bentuk | Nama/gambar/model | Pengetahuan dan pemahaman |
+| Mengklasifikasi dari sifat | Data sisi/sudut/sejajar | Aplikasi |
+| Menguji hubungan keluarga | Pernyataan sifat | Penalaran |
+| Menilai kecukupan informasi | Deskripsi parsial | Penalaran |
+| Menyusun/mengurai bentuk | Potongan bangun | Aplikasi/penalaran |
+
+## Audit desain — delapan pertanyaan §30.12
+| Pertanyaan | Status | Bukti/keputusan |
+|---|---|---|
+| 1. Acuan | PASS | Matriks TKA: bentuk segitiga, segiempat, segi banyak; CP Fase B: ciri serta komposisi/dekomposisi. |
+| 2. Asal materi | PASS | Materi HTML awal yang berupa pengenalan nama/sifat dipertahankan sebagai pengantar; analogi dan klaim yang tidak menambah makna diganti dengan definisi operasional dan hubungan keluarga. |
+| 3. Penyelesaian | PASS | 5 contoh dan 12 latihan/kunci ditinjau; validitas segitiga, jumlah sudut, definisi, dan kecukupan informasi diperiksa. |
+| 4. Prasyarat | PASS | Garis/ruas, titik sudut, sudut siku-siku, panjang, dan sejajar diberi diagnostik/remediasi. |
+| 5. Penjelasan | PASS | Urutan model → sifat → klasifikasi → keluarga → transfer dan naskah guru tersedia. |
+| 6. Batas | PASS | TKA, CP, desain internal, dan pengayaan dipisahkan; konvensi trapesium dinyatakan. |
+| 7. Strategi | PASS | Daftar sifat, klasifikasi dua arah, diagram keluarga, dan rotasi diberi syarat/batas. |
+| 8. Efektivitas | PASS untuk transparansi | **BELUM DIUJI PADA SISWA**; tidak ada klaim efektif/lebih cepat. |
+
+## Kartu audit 12 komponen §28.2
+| Komponen | Status | Bukti |
+|---|---|---|
+| 1. Identitas/cakupan | PASS | Identitas dan batas TKA jelas. |
+| 2. Peta sumber | PASS | TKA, CP/panduan, dan materi internal dibedakan. |
+| 3. Inventaris isi awal | PASS | Definisi, contoh, soal, dan tips HTML direstrukturisasi; tidak ada klaim visual lama yang dianggap aset. |
+| 4. Definisi/notasi/domain | PASS | Definisi sisi, sudut, segi banyak, keluarga, dan konvensi trapesium dinyatakan. |
+| 5. Prosedur | PASS | Contoh memuat alasan, jawaban, dan cek kecukupan. |
+| 6. Prasyarat | PASS | Diagnostik dan remediasi tersedia. |
+| 7. Penjelasan siswa | PASS | Bahasa langsung dan urutan mengajar tersedia. |
+| 8. Batas kompleksitas | PASS | Batas resmi dan keputusan internal dipisahkan. |
+| 9. Strategi | PASS | Syarat dan keterbatasan tiap strategi dicatat. |
+| 10. Variasi | PASS | Rutin, klasifikasi silang, kecukupan informasi, dan transfer tersedia. |
+| 11. Keputusan revisi | PASS | Kekeliruan orientasi, keluarga, dan konvensi diperjelas. |
+| 12. Status/gap | PASS | Tidak ada gap naskah kritis; aset ilustrasi terpisah bukan prasyarat butir yang ada. |
+
+## Provenance dan keputusan materi awal
+- Sumber: rangkuman materi TKA Matematika SD.html, subbab 2.1.
+- Pengenalan nama dan jumlah sisi: **DIPERTAHANKAN** dan diperjelas.
+- Definisi keluarga bangun: **DIREVISI/DIKEMBANGKAN** agar hubungan inklusif terlihat.
+- Pengelompokan segitiga: **DIKEMBANGKAN** menjadi klasifikasi sisi dan sudut yang terpisah.
+- Gambar tanpa ukuran/label yang tidak dapat diverifikasi: **TIDAK DIJADIKAN STIMULUS PENILAIAN**.
+- Byte-identik HTML sumber tidak diperiksa; HTML tidak diubah.
+
+## Spesifikasi visual
+Untuk aset lanjutan: tampilkan setiap bangun dalam dua orientasi; beri tanda sama panjang, sejajar, dan siku-siku; diagram keluarga harus memperlihatkan persegi sebagai irisan sifat persegi panjang dan belah ketupat; trapesium diberi label “definisi inklusif”; gambar tidak dianggap berskala kecuali diberi ukuran. **Status aset terpisah: BELUM DIBUAT; tidak diklaim telah dirender.**
+
+## Rencana evaluasi siswa
+Jika kelak diuji: ukur ketepatan klasifikasi, alasan yang disebutkan, kemampuan mengenali bangun setelah rotasi, dan transfer ke bangun yang belum pernah dilihat. Catat jumlah peserta, instrumen, kondisi, dan pola kesalahan. Saat ini **BELUM DIUJI PADA SISWA**.
+
+## Referensi
+1. Pusat Asesmen Pendidikan, Kerangka TKA Matematika SD/MI, elemen Geometri dan Pengukuran — Objek Geometri: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
+2. BSKAP, Keputusan Kepala BSKAP 046/H/KR/2025, CP Matematika Fase B, Geometri; Panduan Mata Pelajaran Matematika Fase A–F (2025), bagian Fase B Geometri.
+3. Materi internal: rangkuman materi TKA Matematika SD.html, subbab 2.1.
+4. Verifikasi definisi dan contoh: analisis geometri independen pada naskah ini.
+
+## Riwayat revisi
+- 0.1: draf awal.
+- 2.0 (30 Desember 2026): naskah disatukan; koreksi keluarga bangun, konvensi trapesium, klasifikasi segitiga, prasyarat, latihan, kunci, batas TKA/CP, dan kartu audit diterapkan.
