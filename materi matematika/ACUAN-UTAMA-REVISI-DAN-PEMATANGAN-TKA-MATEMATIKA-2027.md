@@ -3087,7 +3087,7 @@ Enam file materi/prompt di-fetch ulang dari branch `main`. Semua berisi struktur
 - Prompt SMP 1.1: `c221b538c2ce00463a0e5fa1ec5b5c609ade661a`
 - Prompt SMP 1.2: `5299bbc2a4baa2e326a20041635f3a9dd165333e`
 - Prompt SMP 1.3: `b96335b6e4e3c9c5c143dc5d729016076f53c0fa`
-- Materi SMP 1.1: `d99403b59710fa3de28a9a91ba470519612b2523` (dilengkapi cakupan operasi aritmetika pada commit `76592a974c3b376763a6a2445bf2e5c06d6c43de`)
+- Materi SMP 1.1: `d99403b59710fa3de28a9a91ba470519612b2523` (cakupan operasi aritmetika dilengkapi pada `76592a974c3b376763a6a2445bf2e5c06d6c43de`; notasi matematika dinormalisasi dan diverifikasi pada `ec38759755159929b36bd1bba7d550cd9414ff07`)
 - Materi SMP 1.2: `8b1433633379840c9a040f1d0651274543826096`
 - Materi SMP 1.3: `f781fa46c84c48b81393aa2bb2869c0f7bfe9c0d`
 
