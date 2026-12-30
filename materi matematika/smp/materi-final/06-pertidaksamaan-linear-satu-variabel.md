@@ -132,7 +132,7 @@ Pertanyaan:
 
 1. **Siapkan:** kurangi 1 pada ketiga bagian, lalu bagi 2.
 2. **Kerjakan:** 2 ≤ 2x < 8; 1 ≤ x < 4.
-3. **Selesaikan:** (1le x<4). Cek x=1 memenuhi batas kiri; x=4 tidak memenuhi batas kanan.
+3. **Selesaikan:** 1 ≤ x < 4. Cek x=1 memenuhi batas kiri; x=4 tidak memenuhi batas kanan.
 
 ### Contoh 6 — Uji titik dan representasi
 
