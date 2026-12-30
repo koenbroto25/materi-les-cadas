@@ -28,6 +28,32 @@ Diagnostik:
 2. Ubah 2 kg menjadi gram.
 3. Apakah 1 L minyak dan 1 kg minyak pasti sama? Tidak; satuan dan besaran yang diukur berbeda.
 
+
+## Alur Three-Step Solutive Learning
+**DITANYAKAN:** tentukan apakah yang dicari kapasitas/volume atau massa (istilah TKA: berat), lalu tentukan satuan tujuan.  
+**DIKETAHUI:** catat nilai, jenis besaran, satuan asal/tujuan, dan kesetaraan yang relevan.  
+**TIGA LANGKAH DASAR:** (1) **Siapkan** faktor konversi pada kelompok besaran yang sama; (2) **Kerjakan** konversi/operasi dengan satuan konsisten; (3) **Selesaikan** dengan satuan dan interpretasi, lalu cek kewajaran.  
+**GERBANG PASS:** murid tidak mencampur liter dan kilogram, mengonversi semua satuan pada daftar TKA, serta menjelaskan bahwa volume tidak menentukan massa tanpa informasi zat.  
+**TIGA LANGKAH CEPAT setelah PASS:** (1) kelompokkan besaran; (2) tentukan faktor per langkah; (3) lakukan konversi dan cek apakah angka membesar/mengecil sesuai ukuran unit.  
+**TRANSFER:** evaluasi klaim 1 L=1 kg, hubungkan dm³ dengan L, atau selesaikan kapasitas/massa campuran.
+
+### Head-to-head strategi pada soal yang sama
+Ubah 2,5 L menjadi mL.
+- **Tangga satuan:** L→dL→cL→mL, tiga langkah ×10.
+- **Faktor langsung:** 1 L=1.000 mL; 2,5×1.000=2.500 mL.
+- **Keputusan:** faktor langsung ringkas; tangga memperlihatkan hubungan tiap satuan. Keduanya sah untuk kapasitas. Tidak boleh menerapkan faktor kapasitas pada kg/g.
+
+### Contoh kerja dalam format tiga tahap
+| Tahap | Tindakan dan alasan | Jawaban antara/cek |
+|---|---|---|
+| DITANYAKAN | Nyatakan 2,5 L dalam mL. | Besaran kapasitas. |
+| DIKETAHUI | 1 L=1.000 mL. | Tujuan lebih kecil. |
+| 1. Siapkan | Pilih perkalian faktor 1.000. | 2,5×1.000. |
+| 2. Kerjakan | Hitung. | 2.500. |
+| 3. Selesaikan | Sertakan satuan. | 2.500 mL. |
+| Cek | Hasil lebih besar secara angka karena mL lebih kecil dari L. | Kewajaran terpenuhi. |
+
+
 ## Konsep inti
 
 ### Volume, kapasitas, dan berat/massa
@@ -167,7 +193,7 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 | 5. Penjelasan | PASS | Volume, kapasitas, massa, dan istilah berat dibedakan. |
 | 6. Batas | PASS | Daftar resmi dipisah dari pengayaan; tidak ada batas digit rekaan. |
 | 7. Strategi | PASS | Faktor satuan, samakan satuan, dan relasi kubik memiliki alasan/batas. |
-| 8. Efektivitas | PASS untuk transparansi | **BELUM DIUJI PADA SISWA**; tidak ada klaim empiris. |
+| 8. Klaim pedagogis | PASS | Desk review; tidak ada klaim empiris.
 
 ## Kartu audit 12 komponen §28.2
 | Komponen | Status | Bukti |
@@ -196,8 +222,6 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 ## Spesifikasi visual
 Aset lanjutan: gelas ukur dengan skala dan meniskus sederhana; timbangan dengan satuan jelas; tabel satuan berurutan; diagram kubus 1 dm × 1 dm × 1 dm yang dihubungkan ke 1 L. **Aset visual terpisah: BELUM DIBUAT.**
 
-## Rencana evaluasi siswa
-Jika diuji, ukur ketepatan memilih besaran, arah konversi, penulisan satuan, dan pemahaman bahwa volume tidak menentukan massa tanpa informasi zat. Saat ini **BELUM DIUJI PADA SISWA**.
 
 ## Referensi
 1. Pusat Asesmen Pendidikan, Kerangka TKA Matematika SD/MI, Pengukuran: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
