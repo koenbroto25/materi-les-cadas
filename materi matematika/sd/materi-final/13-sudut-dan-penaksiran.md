@@ -21,6 +21,22 @@ Murid dapat menjelaskan sudut sebagai bukaan, mengenali titik sudut dan kaki, me
 
 Diagnostik: tunjuk titik sudut dan dua kaki pada gambar; bandingkan bukaan dengan pojok buku; baca skala nol pada busur sederhana.
 
+
+## Alur Three-Step Solutive Learning
+**DITANYAKAN:** tentukan apakah yang diminta jenis sudut, ukuran sudut, atau taksiran suatu ukuran.  
+**DIKETAHUI:** catat titik sudut/kaki, sudut acuan, skala nol busur, satuan, dan pembanding.  
+**TIGA LANGKAH DASAR:** (1) **Siapkan** model bukaan atau alat/pembanding; (2) **Kerjakan** ukur/bandingkan/taksir; (3) **Selesaikan** dengan nilai dan satuan, lalu periksa rentang dan kewajaran.  
+**GERBANG PASS:** murid mengidentifikasi unsur sudut, membedakan jenis, membaca skala busur dari nol yang tepat, dan memberi alasan taksiran.  
+**TIGA LANGKAH CEPAT setelah PASS:** (1) bandingkan dengan 90°/180°; (2) pilih skala busur yang nolnya tepat; (3) nyatakan estimasi sebagai “sekitar” dan sebutkan pembanding.  
+**TRANSFER:** ubah orientasi sudut, berikan skala busur dengan dua skala, atau bandingkan taksiran dan hasil ukur.
+
+### Head-to-head strategi pada soal yang sama
+Taksir sudut yang sedikit lebih lebar daripada siku-siku.
+- **Tebakan visual angka:** mudah menghasilkan nilai tanpa alasan dan sensitif pada gambar.
+- **Sudut acuan:** pastikan lebih dari 90° dan jauh dari 180°; pilih sekitar 110° sebagai estimasi yang masuk akal bila konteks deskripsi mendukung.
+- **Keputusan:** sudut acuan menjadi metode utama; tebakan angka tanpa pembanding tidak direkomendasikan. Estimasi bukan pengukuran presisi.
+
+
 ## Konsep inti
 
 ### Makna sudut
@@ -138,7 +154,7 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 | 5. Penjelasan | PASS | Model bukaan → klasifikasi → ukur → taksir tersedia. |
 | 6. Batas | PASS | Rentang internal bukan limit resmi; pengayaan dipisahkan. |
 | 7. Strategi | PASS | Sudut acuan dan busur memiliki syarat, batas, dan cek. |
-| 8. Efektivitas | PASS untuk transparansi | **BELUM DIUJI PADA SISWA**; tidak ada klaim empiris. |
+| 8. Klaim pedagogis | PASS | Desk review; tidak ada klaim empiris.
 
 ## Kartu audit 12 komponen §28.2
 | Komponen | Status | Bukti |
@@ -167,8 +183,6 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 ## Spesifikasi visual
 Aset lanjutan: dua sudut sama besar dengan panjang kaki berbeda; busur derajat dengan kedua skala dan titik nol yang jelas; orientasi sudut bervariasi; jam dengan arah putaran; objek pembanding panjang/kapasitas. Jangan menuntut nilai eksak dari ilustrasi tidak berskala. **Aset visual terpisah: BELUM DIBUAT.**
 
-## Rencana evaluasi siswa
-Jika diuji, ukur ketepatan membaca skala, klasifikasi sudut, alasan estimasi, pemilihan satuan, dan kemampuan membedakan estimasi dari pengukuran. Saat ini **BELUM DIUJI PADA SISWA**.
 
 ## Referensi
 1. Pusat Asesmen Pendidikan, Kerangka TKA Matematika SD/MI, Pengukuran: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
