@@ -204,9 +204,9 @@ Uji siswa/pilot bukan bagian dari ruang lingkup atau gerbang audit desain. Tidak
 | Penjelasan guru | PARTIAL | Naskah ditambahkan; perlu review guru/visual. |
 | Batas kompleksitas | PARTIAL | Batas resmi dipisahkan dari CP dan usulan desain; usulan belum disahkan/uji. |
 | Cara cepat | PARTIAL | Syarat dan cek dicatat; seluruh kasus batas perlu audit. |
-| Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
+| Klaim empiris | N/A | Uji siswa bukan gerbang audit desain; tidak ada klaim efektivitas empiris. |
 
-**Status bab pada saat catatan lama ditulis: BELUM LULUS AUDIT DESAIN; status terkini ditetapkan pada §16.**
+**Catatan historis:** status lama digantikan oleh status audit pada §16.
 
 ---
 
@@ -316,14 +316,14 @@ Maka 3/8 < 5/9.
 | Cara cepat | PARTIAL | Kali silang sah dengan penyebut positif; butuh kontra-contoh pembulatan dan syarat tanda. |
 | Klaim empiris | N/A | Tidak ada klaim efektivitas atau waktu; uji siswa bukan gerbang audit desain. |
 
-**Keputusan audit:** BELUM LULUS. Perlu konsistensi urutan pedagogis dan kesiapan diagram final. Uji siswa bukan kriteria audit desain.
+**Catatan keputusan audit versi sebelumnya (digantikan §16):** BELUM LULUS. Alasan aktif dan status terkini hanya mengikuti §16; uji siswa bukan blocker.
 
 
 ---
 
 ## 12. Revisi desain pedagogis 2.0 — Tiga Langkah Solutif
 
-**Status:** REVISI DESAIN 2.0 — BELUM DIAUDIT. Alur di bawah diprioritaskan untuk penyajian siswa; bagian lama menjadi bahan isi yang harus direkonsiliasi.
+**Status historis:** REVISI DESAIN 2.0; bagian ini telah ditinjau dalam audit §16 dan bukan status aktif. Alur di bawah diprioritaskan untuk penyajian siswa; bagian lama menjadi bahan isi yang harus direkonsiliasi.
 
 ### A. Mulai dari pertanyaan
 **Ditanyakan:** Pecahan mana lebih besar/kecil? Bagaimana urutannya? Pecahan mana paling dekat ke 1?
