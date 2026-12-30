@@ -1860,17 +1860,17 @@ Tabel tersebut adalah format penjelasan, bukan kewajiban bahwa setiap soal memil
 | Matriks cakupan SD §18.1 | VERIFIED sebagai baseline | Tidak berarti 15 subbab materi sumber sudah lulus audit. |
 | Matriks cakupan SMP §18.2 | VERIFIED sebagai baseline | Tidak berarti 17 subbab materi sumber sudah lulus audit. |
 | CP 046/H/KR/2025 | DITETAPKAN SEBAGAI SUMBER PENDUKUNG | Perlu pemetaan fase/elemen/rumusan per bab; bukan pengganti matriks TKA. |
-| Inventaris dan temuan HTML SD | IN_REVIEW | Raw HTML GitHub tidak valid sebagai salinan asli menurut §19; provenance dan akses raw perlu dijaga. |
+| Inventaris dan temuan HTML SD | IN_REVIEW | Salinan repo ditelusuri; raw byte belum diverifikasi. Sesuai §30.14, ini bukan blocker audit desain. |
 | Inventaris dan temuan HTML SMP | IN_REVIEW | Sama; jangan mengandalkan blob ekstraksi GitHub sebagai raw HTML. |
 | Audit matematis seluruh butir | NOT COMPLETE | Sampel dan temuan tersedia; belum seluruh contoh/opsi/jawaban diverifikasi satu per satu. |
 | Audit pedagogi semua subbab | NOT COMPLETE | Kerangka dan matriks strategi tersedia; implementasi per bab belum dilakukan. |
 | Uji efektivitas/waktu pada siswa | NOT TESTED | Tidak ada klaim metode tercepat atau paling efektif. |
-| Materi bab SD 1.1–1.6 | DRAF DIBUAT — BELUM FINAL | Enam dokumen awal telah dibuat dalam dua batch; belum lulus audit rinci per bab, provenance HTML mentah masih blocker, dan visual belum final. Lihat indeks batch 1 dan 2 di bawah. |
+| Materi bab SD 1.1–1.6 | DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN | Sembilan bab 1.1–1.6 dan 2.1–2.3 telah menerima pendalaman awal; audit rinci item-level masih berjalan. Lihat §30.15. |
 | Prompt audit SD 1.1–1.6 | DIBUAT | Enam prompt khusus tersedia di `sd/prompt-audit/`; prompt bukan bukti bahwa audit sudah dilaksanakan. |
 | Materi final SMP per bab | NOT STARTED | Dikerjakan setelah alur SD atau sesuai keputusan pengguna. |
 | Bank soal final terintegrasi | NOT STARTED | Harus diturunkan dari dokumen final bab dan diverifikasi. |
 | H5P/LMS | NOT STARTED | Tetap menunggu persetujuan terpisah. |
-| Integritas raw HTML di GitHub | BLOCKED | Tetap mengikuti §19; jangan mengklaim file sumber repo identik dengan unggahan. |
+| Integritas raw HTML di GitHub | RAW BYTE BELUM DIVERIFIKASI | Tetap ikuti §19; jangan mengklaim file sumber repo identik dengan unggahan. Bukan blocker audit desain menurut §30.14. |
 
 ### 30.9.1 Indeks batch awal SD — 1.1 sampai 1.3
 
@@ -2061,3 +2061,82 @@ Acuan berikut ditambahkan setelah pemeriksaan sumber pada 30 Desember 2026. Fung
 5. Seluruh sembilan bab SD masih berstatus draf dan belum lulus audit desain. Status efektivitas: BELUM DIUJI PADA SISWA.
 6. Langkah berikutnya: susun batch SD 2.4–2.6 (Satuan Volume dan Berat; Waktu dan Kecepatan; Keliling, Luas, dan Volume), kemudian lanjut 2.7 dan 3.1–3.2. Setelah seluruh materi awal SD selesai, jalankan audit rinci bab per bab dengan prompt khusus.
 7. Tidak ada perubahan pada HTML sumber, tidak ada branch selain main, tidak ada H5P, cloud provisioning, atau deployment.
+
+ 
+## 30.15 Audit ulang substantif seluruh materi dan prompt SD 1.1–2.3 (30 Desember 2026)
+
+### 30.15.1 Ruang lingkup dan metode
+
+Audit ulang ini mencakup sembilan dokumen materi SD 1.1–1.6 dan 2.1–2.3 serta sembilan prompt audit pasangannya. Acuan utama dibaca ulang, khususnya §4, §6.1, §7–§10, §13, §18.1, §22–§25, §28, dan §30.5–§30.12. Seluruh dokumen target dan salinan HTML SD pada branch `main` diambil ulang untuk pemeriksaan.
+
+Audit dilakukan sebagai **desk review substantif dan revisi awal**, bukan sertifikasi akhir per butir. Setiap bab menerima pendalaman materi, temuan dan status audit delapan pertanyaan. Pemeriksaan aritmetika pada contoh/latihan tambahan dilakukan saat penyusunan; audit independen lengkap atas seluruh butir sumber, opsi, visual, dan kunci masih menjadi pekerjaan lanjutan. Tidak ada bab yang dinaikkan ke LULUS AUDIT DESAIN.
+
+### 30.15.2 Koreksi penting hasil baca ulang acuan dan sumber
+
+1. **Standar audit bukan hanya delapan pertanyaan.** §28.2 mewajibkan kartu audit 12 komponen; §30.12 mewajibkan delapan pertanyaan eksplisit. Keduanya berlaku bersama. Prompt lama batch 3 belum mengoperasionalkan keduanya secara memadai.
+2. **Kedalaman materi.** Dokumen yang hanya berisi definisi ringkas, beberapa contoh, dan sekitar lima latihan belum memenuhi arsitektur materi final §30.6–§30.7. Materi perlu naskah guru, representasi, jawaban antara, alasan tiap langkah, variasi soal, pembahasan, diagnosis/remediasi, rubrik penguasaan, batas kompleksitas, kisi-kisi, dan spesifikasi visual.
+3. **Pemetaan fase CP diperbaiki berdasarkan Panduan Matematika 2025.**
+   - 2.1 Bangun Datar: pendeskripsian ciri segitiga, segiempat, segi banyak, dan komposisi/dekomposisi bangun datar dipetakan ke Fase B; bukan klaim khusus Fase C.
+   - 2.2 Bangun Ruang dan Visualisasi: konstruksi/dekomposisi kubus, balok, gabungannya dan visualisasi depan/atas/samping dipetakan ke Fase C.
+   - 2.3 Satuan Panjang: pengukuran panjang dan berat dengan satuan baku serta hubungan satuan dipetakan ke Fase B.
+   - Tiga topik tersebut tetap dipetakan ke cakupan TKA SD sesuai matriks TKA; fase CP digunakan untuk kedalaman/prasyarat, bukan untuk mengubah batas TKA.
+4. **Cakupan operasi pecahan 1.5 tetap dijaga:** inti hanya penjumlahan/pengurangan pecahan serta perkalian/pembagian pecahan dengan bilangan asli. Perkalian pecahan dengan pecahan dan pembagian pecahan dengan pecahan tidak boleh kembali masuk sebagai contoh inti.
+5. **Visualisasi ruang:** tampak depan/samping adalah proyeksi profil; tinggi proyeksi menggunakan maksimum pada arah pandang yang sesuai, bukan menjumlahkan tampak. Denah tinggi harus memiliki orientasi dan legenda.
+6. **Pengukuran panjang:** urutan satuan ditulis menurut nilai dari kecil ke besar (mm → cm → dm → m → dam → hm → km). Faktor konversi harus dijelaskan, bukan sekadar mnemonic geser koma.
+
+### 30.15.3 Perubahan yang sudah diterapkan pada sembilan materi
+
+| Bab | Pendalaman/revisi yang diterapkan | Temuan/gap yang masih terbuka |
+|---|---|---|
+| 1.1 Pecahan Senilai | Makna kesetaraan, invariant nilai, model pita/garis bilangan, penyederhanaan, penyebut target, missing number, contoh kesalahan, latihan fondasi–transfer. | Visual final, provenance per unsur HTML, audit independen semua butir. |
+| 1.2 Perbandingan dan Pengurutan Pecahan | Pemilihan strategi berdasarkan struktur, benchmark, pecahan di atas 1, jarak ke 1, alasan perkalian silang, kontra-contoh pembulatan desimal. | Visual garis bilangan, audit seluruh urutan/opsi dan provenance per butir. |
+| 1.3 Relasi Bentuk Pecahan | Nilai tempat, konversi dua arah, desimal berhingga/berulang, persen desimal, eksak vs pendekatan, konteks persentase. | Visual petak 100/nilai tempat, audit penuh contoh sumber dan batas pengayaan. |
+| 1.4 Operasi Bilangan Cacah | Makna empat operasi, partitif vs kuotitif, algoritma nilai tempat, distributif, operasi kombinasi, sisa vs wadah minimum. | Audit penuh semua hitungan/opsi dan pemetaan setiap contoh HTML. |
+| 1.5 Operasi Bilangan Pecahan | Makna unit pecahan, empat operasi yang diizinkan, hasil melewati satu, pembagian oleh bilangan asli positif, latihan penalaran. | Audit penuh seluruh butir; pastikan operasi di luar batas inti tetap terpisah. |
+| 1.6 KPK, FPB, dan Faktor | Model faktor vs kelipatan, daftar/faktorisasi prima, identitas FPB×KPK untuk dua bilangan positif, jadwal dengan fase awal berbeda, paket identik. | Verifikasi seluruh soal/opsi dan stimulus resmi; provenance per unsur HTML. |
+| 2.1 Bangun Datar | Koreksi fase B, keluarga bangun, klasifikasi bertingkat, data tidak cukup, sifat segitiga, trapesium dan visual yang dibutuhkan. | Diagram keluarga dan variasi orientasi belum menjadi aset; perlu cek istilah buku sekolah. |
+| 2.2 Bangun Ruang dan Visualisasi | Koreksi fase C, orientasi depan-belakang, denah tinggi, proyeksi maksimum, konstruksi/dekomposisi, kubus tersembunyi, ambiguitas. | Aset tampak 3D/2D belum dibuat dan diuji; perlu audit visual penuh. |
+| 2.3 Satuan Panjang | Koreksi fase B, faktor satuan, satuan campuran, multi-konversi, estimasi, ketelitian alat, presisi palsu. | Diagram ukur/penggaris dan audit seluruh soal sumber belum selesai. |
+
+Pendalaman ditambahkan pada bagian akhir masing-masing dokumen materi (revisi 1.0) dan tidak mengganti HTML sumber.
+
+### 30.15.4 Perubahan pada sembilan prompt audit
+
+Sembilan prompt lama diganti menjadi prompt audit substantif khusus topik. Setiap prompt sekarang memerintahkan:
+- membaca ulang bagian acuan induk dan seluruh dokumen bab;
+- menjawab delapan pertanyaan §30.12 secara eksplisit;
+- mengisi kartu audit 12 komponen §28.2 dengan PASS/PARTIAL/FAIL/BLOCKED dan bukti;
+- menghitung ulang setiap contoh, latihan, opsi, jawaban antara, dan kunci;
+- membuat matriks batas TKA vs CP vs desain internal;
+- memeriksa prasyarat, naskah guru, visual, strategi, kontra-contoh, transfer, dan efektivitas;
+- mengedit dokumen materi yang sama, bukan membuat laporan audit terpisah;
+- menjaga status efektivitas BELUM DIUJI PADA SISWA dan tidak memberi status final sebelum gap kritis ditutup.
+
+Prompt batch 3 juga diperbaiki agar path target masing-masing tepat:
+- 07 prompt → 07-bangun-datar.md
+- 08 prompt → 08-bangun-ruang-dan-visualisasi.md
+- 09 prompt → 09-satuan-panjang.md
+
+### 30.15.5 Status audit gabungan
+
+| Dimensi | Status keseluruhan | Alasan |
+|---|---|---|
+| Delapan pertanyaan §30.12 | PARTIAL pada seluruh sembilan bab | Sudah dibuat matriks dan tindakan pendalaman; sumber/provenance, seluruh penyelesaian, dan visual belum seluruhnya diverifikasi. |
+| Kartu audit 12 komponen §28.2 | PARTIAL pada seluruh sembilan bab | Kartu awal tersedia; inventaris item-level dan uji variasi lengkap masih perlu dilanjutkan. |
+| Kedalaman materi | DITINGKATKAN; BELUM FINAL | Setiap materi menerima pendalaman dan latihan bertingkat; naskah/visual dan pemeriksaan lengkap tetap perlu diperiksa. |
+| Kebenaran hitungan | PARTIAL | Contoh dan latihan tambahan diperiksa saat penyusunan; belum ada audit independen menyeluruh terhadap semua butir sumber dan opsi. |
+| Provenance HTML | TERLACAK PADA SALINAN REPO; RAW BYTE BELUM DIVERIFIKASI | Catatan keterlacakan tetap jujur. Sesuai §30.14, ini bukan blocker audit desain. |
+| Visual final | NOT COMPLETE | Spesifikasi visual ditulis; aset final belum dibuat/diverifikasi. |
+| Uji siswa dan efektivitas | NOT TESTED | Belum ada pilot, tidak ada klaim kecepatan/efektivitas. |
+| Prompt audit | REVISED 1.0 | Sembilan prompt diperkuat; prompt adalah instruksi audit, bukan bukti audit akhir sudah selesai. |
+| Status materi | BELUM LULUS AUDIT DESAIN | Tidak ada bab dinyatakan final. |
+
+### 30.15.6 Keputusan dan langkah berikutnya
+
+1. Sembilan materi dan sembilan prompt telah direvisi pada branch `main`; HTML tidak diubah.
+2. Semua materi tetap **DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN — BELUM DIUJI PADA SISWA**.
+3. Lanjutkan audit rinci per batch maksimal tiga bab sesuai §28.7. Jalankan prompt 1.1–1.3 terlebih dahulu, kemudian 1.4–1.6, lalu 2.1–2.3; jangan menyatakan selesai hanya berdasarkan keberadaan prompt.
+4. Audit rinci wajib menginventarisasi semua soal/contoh/tips HTML yang benar-benar tersedia, memeriksa opsi dan kunci, dan memperbaiki naskah materi sampai seluruh gerbang kritis tertutup.
+5. Untuk bab geometri/pengukuran, buat dan periksa aset visual setelah spesifikasinya disetujui/tersedia; jangan mengklaim gambar telah diverifikasi sebelum ada aset.
+6. Provenance raw byte tetap catatan keterlacakan, bukan alasan menunda audit desain.
+7. Tidak ada branch lain, deployment, cloud provisioning, atau H5P yang dilakukan.
