@@ -1480,7 +1480,7 @@ Setiap bab/subbab baru boleh dinyatakan selesai diaudit jika kartu berikut teris
 9. **Strategi dan alternatif:** cara standar, cara cepat, kondisi pemilihan, jumlah langkah, kontra-contoh, serta cek jawaban.
 10. **Uji variasi:** soal rutin, variasi, batas penggunaan, dan transfer/penalaran beserta verifikasi jawaban.
 11. **Keputusan revisi:** pertahankan, perbaiki, pindahkan ke pengayaan, atau hapus setelah dasar keputusan dijelaskan.
-12. **Status dan gap:** yang sudah diverifikasi, belum memiliki sumber, belum diuji, atau memerlukan keputusan lanjutan.
+12. **Status dan gap:** yang sudah diverifikasi, sumber yang belum tersedia, kekurangan isi/desain, atau keputusan lanjutan yang benar-benar memengaruhi mutu materi. Uji siswa tidak dicatat sebagai gap audit.
 
 ### 28.3 Cara menyusun langkah penyelesaian
 
@@ -1954,7 +1954,7 @@ Ketentuan ini berlaku untuk **seluruh bab SD dan SMP**, baik dokumen materi maup
 | 5. Bagaimana menjelaskannya? | Penjelasan sederhana yang dapat langsung diucapkan guru kepada siswa; urutan konkret → gambar/model → simbol bila sesuai; pertanyaan pemandu; contoh kerja; miskonsepsi dan respons guru. | Uji keterbacaan, ketepatan bahasa, konsistensi istilah, kualitas representasi, dan apakah guru dapat menggunakannya tanpa harus menebak langkah yang hilang. |
 | 6. Seberapa jauh batas soalnya? | Matriks kompleksitas: domain/topik, digit atau besar bilangan, banyak suku/operasi, pembilang/penyebut, tanda bilangan, koefisien, bentuk akar, jumlah bangun/informasi, panjang konteks, representasi, dan tuntutan kognitif—pilih dimensi yang relevan untuk bab. | Pisahkan secara eksplisit batas resmi TKA, batas kurikulum/CP, dan batas desain latihan Les Cadas. Verifikasi setiap klaim terhadap sumber. |
 | 7. Apakah cara cepatnya sahih? | Untuk setiap trik/strategi cepat: dasar atau bukti matematis, syarat penggunaan, contoh valid, contoh ketika tidak berlaku, batas, metode alternatif yang lebih umum, dan cara memeriksa jawaban. | Uji validitas dan domain berlakunya; cari kasus batas/kontra-contoh; pastikan cara cepat tidak menggantikan pemahaman konsep atau dipakai di luar syaratnya. |
-| 8. Apakah efektif? | Rencana atau hasil evaluasi yang mencakup waktu, akurasi, pola kesalahan, pemahaman konseptual, retensi bila diukur, dan transfer ke soal/konteks baru. Bedakan hipotesis desain, hasil uji terbatas, dan bukti pilot siswa. | Periksa data, instrumen, jumlah/pemilihan peserta, prosedur, definisi metrik, pembanding, dan keterbatasan. Tanpa uji siswa, tulis NOT TESTED; jangan menyebut metode tercepat/terefektif atau mengklaim peningkatan hasil. |
+| 8. Apakah klaim pedagogis dapat dipertanggungjawabkan? | Tinjau koherensi desain pembelajaran berdasarkan konsep matematika, prasyarat, urutan penjelasan, representasi, contoh, variasi latihan, miskonsepsi, dan referensi pedagogi yang tersedia. Bedakan alasan desain berbasis sumber dari klaim empiris. | Periksa apakah setiap keputusan pedagogis memiliki alasan yang jelas dan sesuai jenjang. Audit desain ini tidak mensyaratkan pilot, pengumpulan data siswa, atau pengukuran efektivitas lapangan. Jangan membuat klaim empiris seperti “terbukti meningkatkan hasil”, “paling cepat”, atau “paling efektif” tanpa bukti yang memang mendukung klaim tersebut. |
 
 #### 30.12.2 Aturan batas resmi versus batas desain latihan
 
@@ -1978,13 +1978,13 @@ Ketentuan ini berlaku untuk **seluruh bab SD dan SMP**, baik dokumen materi maup
 - Kutipan, gambar, tips, atau contoh yang tidak dapat dicocokkan dengan sumber asli harus dinyatakan belum terverifikasi.
 - Bila raw HTML asli belum tersedia, bab tetap dapat dikembangkan dari sumber resmi dan referensi yang valid, tetapi provenance HTML tidak boleh dinyatakan lulus.
 
-#### 30.12.4 Ketentuan efektivitas dan klaim pedagogis
+#### 30.12.4 Ketentuan kelayakan desain dan batas klaim
 
-- Kelayakan matematis/desain tidak sama dengan efektivitas pada siswa.
-- Sebelum pilot, tulis **BELUM DIUJI PADA SISWA** dan nyatakan metrik yang kelak akan dikumpulkan.
-- Minimal metrik pilot: waktu pengerjaan (dengan definisi awal/akhir), akurasi, jenis/pola kesalahan, bukti pemahaman (misalnya penjelasan alasan atau representasi), serta transfer ke butir/konteks baru.
-- Laporkan ukuran dan karakteristik kelompok, kondisi pelaksanaan, instrumen, hasil agregat, variasi, dan keterbatasan. Jangan menggeneralisasi hasil kelompok kecil.
-- Klaim “lebih cepat”, “lebih mudah”, “efektif”, atau “meningkatkan pemahaman” harus disertai data yang relevan. Jika belum ada data, gunakan bahasa hipotesis atau tujuan desain.
+- Audit materi berfokus pada kelayakan desain: kebenaran matematika, kesesuaian TKA/CP, kecukupan prasyarat, kejelasan pengajaran, mutu contoh/latihan, validitas strategi, dan konsistensi editorial.
+- **Uji siswa, pilot kelas, pengukuran waktu/akurasi siswa, dan evaluasi efektivitas lapangan bukan bagian dari ruang lingkup atau gerbang penerimaan audit materi ini.** Itu merupakan kegiatan operasional manual Les Cadas dan tidak boleh dijadikan blocker, status tertunda, syarat prompt, atau prasyarat MATERI FINAL.
+- Auditor boleh menilai koherensi dan kelayakan pedagogis melalui desk review, analisis matematis, acuan kurikulum, serta referensi pedagogi. Cukup nyatakan alasan desain dan batas bukti yang tersedia.
+- Jangan membuat klaim empiris yang tidak didukung, seperti “terbukti meningkatkan hasil”, “paling cepat”, atau “paling efektif”. Ketiadaan klaim empiris bukan kekurangan materi dan tidak perlu diisi dengan rencana pilot.
+- Hapus label operasional “BELUM DIUJI PADA SISWA”, “NOT TESTED”, “menunggu pilot”, dan rencana pengukuran siswa dari dokumen final dan prompt audit. Jika terdapat catatan historis, tandai sebagai catatan lama yang sudah tidak berlaku, bukan gap aktif.
 
 #### 30.12.5 Format wajib untuk prompt audit per bab
 
@@ -1996,13 +1996,13 @@ Setiap prompt audit harus memerintahkan auditor untuk:
 5. menghitung ulang contoh, latihan, opsi, dan kunci secara independen;
 6. menguji validitas trik/cara cepat, syarat, batas, kontra-contoh, alternatif, dan pemeriksaan jawaban;
 7. menilai kesiapan penjelasan guru dan prasyarat siswa;
-8. memisahkan status audit desain dari status uji efektivitas siswa;
+8. memeriksa koherensi pedagogis melalui desk review dan referensi; uji siswa/pilot tidak termasuk audit dan bukan syarat penerimaan;
 9. mengedit dokumen materi bab secara langsung dan mencatat hasil/gap di dokumen tersebut, bukan membuat laporan audit terpisah kecuali diminta;
 10. menyatakan setiap gap sebagai PASS, PARTIAL, FAIL, atau BLOCKED beserta bukti dan tindakan lanjut.
 
 #### 30.12.6 Gerbang penerimaan tambahan
 
-Sebelum bab berstatus MATERI FINAL, seluruh delapan pertanyaan harus dijawab dan diverifikasi. Untuk setiap pertanyaan, statusnya harus PASS atau memiliki pengecualian yang secara eksplisit diterima pemilik materi; provenance yang terhalang tidak boleh disamarkan sebagai PASS. Efektivitas siswa dapat tetap berstatus NOT TESTED dan tidak boleh diklaim, tetapi rencana pengukuran wajib tersedia. Prompt audit juga harus memuat delapan dimensi tersebut secara eksplisit agar tidak ada standar yang hanya muncul di materi tetapi tidak diuji oleh prompt.
+Sebelum bab berstatus MATERI FINAL, seluruh delapan pertanyaan harus dijawab dan diverifikasi. Untuk setiap pertanyaan, statusnya harus PASS atau memiliki pengecualian yang secara eksplisit diterima pemilik materi; provenance yang terhalang tidak boleh disamarkan sebagai PASS. Penerimaan didasarkan pada mutu desain dan isi yang dapat diperiksa melalui desk review. Uji siswa/pilot dan rencana pengukuran lapangan bukan syarat penerimaan. Prompt audit harus memuat delapan dimensi tersebut secara eksplisit.
 
 
 ### 30.13 Acuan tambahan untuk pematangan materi SD/SMP
@@ -2110,7 +2110,7 @@ Sembilan prompt lama diganti menjadi prompt audit substantif khusus topik. Setia
 - membuat matriks batas TKA vs CP vs desain internal;
 - memeriksa prasyarat, naskah guru, visual, strategi, kontra-contoh, transfer, dan efektivitas;
 - mengedit dokumen materi yang sama, bukan membuat laporan audit terpisah;
-- menjaga status efektivitas BELUM DIUJI PADA SISWA dan tidak memberi status final sebelum gap kritis ditutup.
+- tidak menjadikan uji siswa/pilot sebagai syarat atau blocker kelulusan audit desain.
 
 Seluruh sembilan prompt diperiksa ulang dan path target masing-masing telah dikoreksi serta diverifikasi tepat terhadap nama dokumen materi:
 - 01 prompt → 01-pecahan-senilai.md
@@ -2133,14 +2133,14 @@ Seluruh sembilan prompt diperiksa ulang dan path target masing-masing telah diko
 | Kebenaran hitungan | PARTIAL | Contoh dan latihan tambahan diperiksa saat penyusunan; belum ada audit independen menyeluruh terhadap semua butir sumber dan opsi. |
 | Provenance HTML | TERLACAK PADA SALINAN REPO; RAW BYTE BELUM DIVERIFIKASI | Catatan keterlacakan tetap jujur. Sesuai §30.14, ini bukan blocker audit desain. |
 | Visual final | NOT COMPLETE | Spesifikasi visual ditulis; aset final belum dibuat/diverifikasi. |
-| Uji siswa dan efektivitas | NOT TESTED | Belum ada pilot, tidak ada klaim kecepatan/efektivitas. |
+| Kelayakan pedagogis/desain | DINILAI MELALUI DESK REVIEW | Tidak mensyaratkan pilot; klaim empiris yang tidak didukung tidak dibuat. |
 | Prompt audit | REVISED 1.0 | Sembilan prompt diperkuat; prompt adalah instruksi audit, bukan bukti audit akhir sudah selesai. |
 | Status materi | BELUM LULUS AUDIT DESAIN | Tidak ada bab dinyatakan final. |
 
 ### 30.15.6 Keputusan dan langkah berikutnya
 
 1. Sembilan materi dan sembilan prompt telah direvisi pada branch `main`; HTML tidak diubah.
-2. Semua materi tetap **DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN — BELUM DIUJI PADA SISWA**.
+2. Semua materi tetap **DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN** sampai kekurangan isi, matematika, cakupan, visual, dan editorial ditutup. Status uji siswa tidak dicantumkan karena berada di luar ruang lingkup.
 3. Lanjutkan audit rinci per batch maksimal tiga bab sesuai §28.7. Jalankan prompt 1.1–1.3 terlebih dahulu, kemudian 1.4–1.6, lalu 2.1–2.3; jangan menyatakan selesai hanya berdasarkan keberadaan prompt.
 4. Audit rinci wajib menginventarisasi semua soal/contoh/tips HTML yang benar-benar tersedia, memeriksa opsi dan kunci, dan memperbaiki naskah materi sampai seluruh gerbang kritis tertutup.
 5. Untuk bab geometri/pengukuran, buat dan periksa aset visual setelah spesifikasinya disetujui/tersedia; jangan mengklaim gambar telah diverifikasi sebelum ada aset.
@@ -2156,3 +2156,31 @@ Seluruh sembilan prompt diperiksa ulang dan path target masing-masing telah diko
 - Pencarian branch repo hanya mengembalikan `main`.
 - Dokumen induk terbaru telah di-fetch ulang setelah pembaruan; HTML sumber tetap tidak diubah.
 - Verifikasi ini membuktikan keberadaan dan isi file pada `main`, bukan kelulusan audit matematis seluruh butir.
+
+
+## 30.16 Keputusan pemilik materi: uji siswa bukan blocker finalisasi (30 Desember 2026)
+
+Keputusan ini merupakan koreksi operasional yang mengikat dan **menggantikan semua ketentuan terdahulu yang bertentangan** di dokumen ini, termasuk catatan historis yang masih menyebut pilot/uji siswa sebagai blocker, rencana pengukuran wajib, atau gerbang penerimaan.
+
+### 30.16.1 Batas ruang lingkup
+
+1. Pekerjaan ChatGPT pada materi Les Cadas berakhir pada **LULUS AUDIT DESAIN**: isi benar, lengkap, sesuai acuan, dapat diajarkan, dan telah diverifikasi secara substantif.
+2. Uji siswa, pilot kelas, pengumpulan data waktu/akurasi siswa, dan evaluasi efektivitas lapangan adalah urusan operasional manual Les Cadas di luar ruang lingkup finalisasi dokumen.
+3. Tidak boleh menahan materi, prompt, roadmap, atau status MATERI FINAL karena kegiatan tersebut belum dilakukan, belum dijadwalkan, atau tidak memiliki data.
+4. Tidak perlu menambahkan rencana pilot, instrumen uji siswa, metrik kelas, atau label NOT TESTED/BELUM DIUJI PADA SISWA ke materi dan prompt audit.
+5. Tidak membuat klaim empiris tanpa bukti. Ini aturan integritas klaim, bukan kewajiban menjalankan penelitian lapangan.
+
+### 30.16.2 Delapan pertanyaan audit yang berlaku
+
+Pertanyaan kedelapan pada §30.12 dibaca sebagai **“Apakah klaim pedagogis dapat dipertanggungjawabkan?”** Auditor menilai koherensi rancangan berdasarkan matematika, prasyarat, urutan penjelasan, representasi, contoh, latihan, miskonsepsi, serta sumber pedagogi yang tersedia. Tidak diperlukan pembuktian melalui pilot siswa.
+
+### 30.16.3 Gerbang penerimaan final yang berlaku
+
+Materi dapat berstatus **LULUS AUDIT DESAIN / MATERI FINAL** apabila seluruh gerbang isi dan desain pada §28.2 dan §30.12 telah lulus atau pengecualian eksplisit telah diterima pemilik materi. Tidak ada gerbang uji siswa. Catatan historis yang masih menyebut NOT TESTED, BELUM DIUJI PADA SISWA, pilot, uji kelas, atau rencana pengukuran tidak boleh ditafsirkan sebagai blocker aktif dan harus dibersihkan dari dokumen materi/prompt ketika dokumen tersebut disentuh untuk revisi.
+
+### 30.16.4 Status dan urutan prioritas
+
+- Prioritas audit: kebenaran matematika → kesesuaian TKA/CP → kelengkapan konsep dan prosedur → penjelasan guru/siswa → latihan dan kunci → strategi dan batas → visual/stimulus → provenance → konsistensi editorial.
+- Provenance raw byte tetap catatan keterlacakan, bukan blocker apabila isi sumber yang tersedia dapat diperiksa dan keterbatasannya dinyatakan jujur sesuai §30.14.
+- Audit desain yang belum lengkap, kesalahan hitung, materi dangkal, cakupan keliru, visual yang diperlukan tetapi tidak tersedia/ambigu, atau prompt yang tidak memeriksa standar tetap merupakan gap nyata.
+- Semua rujukan lama tentang uji siswa/pilot yang bertentangan dengan keputusan ini dianggap **SUPERSEDED BY §30.16**.
