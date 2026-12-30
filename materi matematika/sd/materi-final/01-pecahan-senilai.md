@@ -3,7 +3,7 @@
 ## Identitas dan status
 - Jenjang: SD/MI, persiapan TKA Matematika.
 - Elemen: Bilangan — bilangan rasional.
-- Status dokumen: **DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN; BELUM DIUJI PADA SISWA**.
+- Status dokumen: **DRAF REVISI AUDIT 1.0 — BELUM DIAUDIT**.
 - Versi: 0.1 | Tanggal: 30 Desember 2026.
 - Acuan internal: dokumen utama `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`, terutama §4, §28, dan §30.
 - Sumber materi awal: `materi matematika/rangkuman materi tka matematika SD.html`, bagian 1.1. Catatan: blob HTML di GitHub merupakan salinan yang tersedia di repo; kesetaraannya dengan file HTML mentah/orisinal belum terverifikasi. Tidak ada perubahan pada HTML.
@@ -195,7 +195,7 @@ Semua rentang desain adalah usulan internal untuk ditinjau, bukan standar resmi 
 - Membagi dengan FPB memperkecil angka dalam satu langkah; cek hasil tidak dapat disederhanakan lagi.
 
 ### 8. Efektivitas
-Status: **BELUM DIUJI PADA SISWA**. Tidak ada klaim waktu tercepat, efektivitas, peningkatan akurasi, atau peningkatan pemahaman. Pilot kelak wajib mengukur: (a) waktu mulai–selesai per butir dengan aturan seragam; (b) akurasi/skor per jenis; (c) jenis dan frekuensi kesalahan; (d) pemahaman melalui alasan lisan/tertulis dan representasi; (e) retensi bila ada tes tunda; (f) transfer ke konteks baru dengan struktur matematika sama. Catat jumlah/karakteristik peserta, instrumen, kondisi, pembanding bila ada, hasil agregat, variasi, dan keterbatasan.
+Status: **(bukan kriteria audit desain)**. Tidak ada klaim waktu tercepat, efektivitas, peningkatan akurasi, atau peningkatan pemahaman. Pilot kelak wajib mengukur: (a) waktu mulai–selesai per butir dengan aturan seragam; (b) akurasi/skor per jenis; (c) jenis dan frekuensi kesalahan; (d) pemahaman melalui alasan lisan/tertulis dan representasi; (e) retensi bila ada tes tunda; (f) transfer ke konteks baru dengan struktur matematika sama. Catat jumlah/karakteristik peserta, instrumen, kondisi, pembanding bila ada, hasil agregat, variasi, dan keterbatasan.
 
 ### 9. Matriks status sementara delapan dimensi
 | Dimensi | Status | Bukti/catatan |
@@ -329,3 +329,67 @@ Pertanyaan guru: “Apa yang tetap?” (nilai/ukuran bagian yang diambil); “Ap
 | Efektivitas | PASS untuk transparansi status | Belum ada pilot; protokol ukur waktu, akurasi, alasan, kesalahan, dan transfer wajib disiapkan sebelum klaim. |
 
 **Keputusan audit:** BELUM LULUS. Materi diperdalam, tetapi provenance per butir, visual final, dan verifikasi independen seluruh soal masih perlu diselesaikan. Status siswa tetap BELUM DIUJI.
+
+
+---
+
+## 12. Revisi desain pedagogis 2.0 — Tiga Langkah Solutif
+
+**Status:** REVISI DESAIN 2.0 — BELUM DIAUDIT. Bagian ini menjadi alur belajar siswa yang diprioritaskan atas penyajian prosedur lama. Materi lama tetap menjadi referensi isi dan perlu direkonsiliasi saat audit.
+
+### A. Tujuan sederhana
+“Saya bisa menunjukkan dua pecahan yang nilainya sama, karena bagian yang diambil tetap mewakili bagian yang sama dari satu keseluruhan.”
+
+### B. Mulai dari pertanyaan
+**Ditanyakan:** Apakah dua pecahan menunjukkan nilai yang sama? Atau pecahan senilai apa yang harus melengkapi bagian kosong?
+
+**Diketahui:** pembilang, penyebut, gambar/model, dan apakah keseluruhan pada gambar sama ukuran. Untuk pecahan a/b, b tidak boleh nol dan bagian harus sama besar.
+
+### C. Peta prasyarat
+1. Wajib: memahami satu keseluruhan; membagi menjadi bagian sama besar; membaca pembilang dan penyebut.
+2. Perlu lancar: perkalian/pembagian bilangan asli sederhana.
+3. Penguat: mengenali faktor persekutuan dan FPB.
+4. Pengayaan: uji silang sebagai pemeriksaan simbolik; jangan jadikan pintu masuk sebelum makna pecahan dipahami.
+
+Jika siswa belum dapat membagi satu keseluruhan menjadi bagian sama besar, mulai dari kertas lipat/batang pecahan. Jika belum memahami pembilang/penyebut, pecah menjadi subbab mikro “membaca pecahan”. Jangan lanjut ke aturan simbolik sebelum prasyarat PASS.
+
+### D. Metode dasar — tiga langkah
+**Contoh:** Tentukan pecahan senilai dengan 1/3 yang penyebutnya 6.
+
+1. **Siapkan:** penyebut 3 harus menjadi 6; berarti dikalikan 2.
+2. **Kerjakan:** pembilang juga dikalikan 2: 1 × 2 = 2.
+3. **Selesaikan:** 1/3 = 2/6. Cek dengan model: satu dari tiga bagian sama dengan dua dari enam bagian pada keseluruhan sama.
+
+**Contoh penyederhanaan 6/8:**
+1. Ditanyakan bentuk paling sederhana; diketahui 6/8.
+2. Cari faktor bersama terbesar 2; bagi pembilang dan penyebut dengan 2.
+3. 6/8 = 3/4; cek 3/4 × 2/2 = 6/8 dan FPB(3,4)=1.
+
+### E. Gerbang PASS
+PASS jika siswa dapat:
+- menunjukkan 1/2 = 2/4 dengan gambar/penjelasan;
+- melengkapi sekurang-kurangnya satu pecahan senilai dengan faktor yang sama pada atas dan bawah;
+- menyederhanakan pecahan sederhana dan menjelaskan mengapa nilai tetap;
+- menemukan kesalahan ketika hanya pembilang atau penyebut yang diubah.
+
+Jika belum PASS, kembali ke prasyarat spesifik; jangan mengulang seluruh bab tanpa diagnosis.
+
+### F. Setelah PASS — metode cepat tiga langkah
+**Tipe soal:** memeriksa apakah 3/4 senilai dengan 9/12.
+
+1. **Siapkan:** identifikasi pasangan pecahan dan pastikan penyebut positif.
+2. **Kerjakan:** uji silang: 3 × 12 = 36 dan 4 × 9 = 36.
+3. **Selesaikan:** hasil sama, maka pecahan senilai. Pemeriksaan alternatif: 9/12 disederhanakan menjadi 3/4.
+
+**Kapan digunakan:** pemeriksaan cepat dua pecahan dengan penyebut positif. **Batas:** kali silang bukan pengganti pemahaman gambar dan bukan alasan untuk mengubah satu penyebut saja. Metode konseptual utama tetap model keseluruhan sama/batang pecahan.
+
+### G. Head-to-head wajib saat audit
+Gunakan butir yang sama, misalnya 3/4 dan 9/12:
+- model batang/luas;
+- penyederhanaan 9/12;
+- perkalian silang.
+
+Bandingkan jumlah keputusan, keterbacaan, prasyarat, risiko salah, dan kemampuan menjelaskan makna. Jangan klaim paling cepat berdasarkan waktu tanpa data. Keputusan awal editorial: model visual untuk pengenalan; penyederhanaan untuk memahami kesetaraan; kali silang sebagai pemeriksaan cepat setelah konsep dikuasai.
+
+### H. Pola tetap untuk contoh/latihan
+Tampilkan berurutan: **DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR → CEK → PASS → TIGA LANGKAH CEPAT (setelah PASS) → BATAS TEKNIK**. Tidak semua soal perlu kedua metode jika tidak menambah nilai; tetapi setiap tipe penting harus punya metode dasar dan strategi cepat yang diuji.
