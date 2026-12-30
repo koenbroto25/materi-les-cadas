@@ -6,7 +6,7 @@
 - Status: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL**.
 - Versi: 2.0 | 30 Desember 2026.
 - Sumber internal: rangkuman materi TKA Matematika SD.html, subbab 2.7; stimulus dan cara ukur diperjelas.
-- Batas klaim: belum diuji pada siswa; tidak ada klaim efektivitas empiris.
+- Batas klaim: penilaian dilakukan melalui desk review; tidak ada klaim empiris tentang efektivitas atau kecepatan.
 
 **Inti TKA eksplisit:** besar sudut dan penaksiran ukuran. CP Fase C memberi konteks mengukur besar sudut pada bangun datar atau yang dibentuk dua garis berpotongan. Matriks TKA tidak menetapkan rentang sudut, ketelitian alat, atau batas angka secara eksplisit.
 
