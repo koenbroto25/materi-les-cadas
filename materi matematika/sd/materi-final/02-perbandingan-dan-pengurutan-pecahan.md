@@ -314,7 +314,7 @@ Maka 3/8 < 5/9.
 | Penjelasan guru | PARTIAL | Naskah awal terlalu singkat; tambahkan model garis bilangan sampai di atas 1 dan diskusi strategi. |
 | Batas soal | PARTIAL | Jumlah pecahan, tanda, dan desimal dipisahkan dari batas resmi. |
 | Cara cepat | PARTIAL | Kali silang sah dengan penyebut positif; butuh kontra-contoh pembulatan dan syarat tanda. |
-| Efektivitas | PASS untuk status transparan | BELUM DIUJI; belum ada klaim kecepatan. |
+| Klaim empiris | N/A | Tidak ada klaim efektivitas atau waktu; uji siswa bukan gerbang audit desain. |
 
 **Keputusan audit:** BELUM LULUS. Perlu pencocokan provenance, diagram final, dan audit independen semua butir setelah penambahan. Uji siswa bukan kriteria audit desain.
 
