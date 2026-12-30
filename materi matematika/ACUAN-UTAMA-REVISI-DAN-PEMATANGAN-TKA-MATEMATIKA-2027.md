@@ -2494,3 +2494,37 @@ Status pada bagian lama seperti §10, §14, §15, atau tabel audit terdahulu mer
 
 ### 30.23.5 Batas pekerjaan yang belum dilakukan
 Belum ada aset gambar final, H5P, perubahan HTML sumber, deployment, cloud provisioning, atau branch baru. Ketiga materi tetap **BELUM LULUS** sampai urutan benar-benar konsisten di badan utama dan seluruh stimulus yang diperlukan tersedia serta diperiksa.
+
+
+---
+
+## 30.24 Audit progres berikutnya: penerapan langsung dan aset SVG (30 Desember 2026)
+
+### 30.24.1 Penyuntingan langsung pada contoh utama
+Label **DITANYAKAN**, **DIKETAHUI**, dan **TIGA LANGKAH DASAR** kini telah disisipkan langsung pada:
+- SD 1.1: keempat contoh utama;
+- SD 1.2: kelima contoh utama;
+- SD 1.3: kelima contoh utama.
+Bagian §17 tetap memuat rekonsiliasi lengkap latihan dan remediasi. Penyelarasan format setiap soal latihan pada badan utama masih perlu ditinjau; jangan menganggap penyisipan pada contoh utama menutup seluruh kebutuhan editorial.
+
+### 30.24.2 Aset SVG dibuat pada main
+| Aset | File | Isi |
+|---|---|---|
+| SD 1.1 | `materi matematika/sd/aset-visual/01-pecahan-senilai.svg` | Batang 3/4 dan 6/8 dengan panjang keseluruhan sama; titik pecahan pada garis bilangan |
+| SD 1.2 | `materi matematika/sd/aset-visual/02-perbandingan-pecahan.svg` | Batang 2/5 dan 2/7; garis bilangan benchmark 1/2 untuk 3/8 dan 5/9 |
+| SD 1.3 | `materi matematika/sd/aset-visual/03-relasi-bentuk-pecahan.svg` | Petak 10×10 dengan 25 dari 100 kotak diarsir; ringkasan nilai tempat |
+
+Ketiga file dibuat pada branch main dan ditautkan dari materi masing-masing. Sumber SVG diperiksa secara tekstual. **Belum dilakukan pemeriksaan rendering lintas perangkat/browser**, sehingga status aset adalah dibuat dan terhubung, tetapi verifikasi visual final masih terbuka.
+
+### 30.24.3 Koreksi tambahan dan status aktif
+- Contoh 3/8 dibandingkan 5/9 pada SD 1.2 diperjelas: 5/9>1/2 karena 5/9+5/9=10/9>1. Penjelasan 4,5/9 yang dapat mengaburkan model bagian diskret tidak lagi dipakai pada contoh utama.
+- SD 1.3 menggunakan bentuk konversi desimal ke persen: kalikan nilai dengan 100, kemudian tulis simbol %. Perkalian dengan 100% tidak digunakan sebagai prosedur konversi.
+- Ketiga materi masih **ON PROGRESS / BELUM LULUS AUDIT DESAIN** sampai semua latihan pada badan utama konsisten, aset dirender dan diperiksa, dan pemeriksaan akhir selesai.
+
+### 30.24.4 Pemeriksaan akhir yang masih diperlukan
+1. Render ketiga SVG dan periksa proporsi, teks, keterbacaan, jumlah kotak, serta posisi titik.
+2. Periksa seluruh latihan/opsi/kunci di badan utama; pastikan Ditanyakan–Diketahui terlihat sebelum solusi, bukan hanya pada lampiran rekonsiliasi.
+3. Jalankan pemeriksaan lintas-file untuk notasi, status historis, referensi, dan tautan aset.
+4. Fetch ulang seluruh tujuh dokumen dan tiga aset dari main sebelum memberi keputusan akhir.
+
+Tidak ada uji siswa/pilot sebagai gerbang. Tidak ada perubahan HTML sumber, H5P, deployment, cloud provisioning, atau branch tambahan.
