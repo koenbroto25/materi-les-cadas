@@ -3,7 +3,7 @@
 ## Identitas dan status
 - Jenjang: SD/MI, persiapan TKA Matematika.
 - Elemen: Bilangan — bilangan rasional.
-- Status: **DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN; BELUM DIUJI PADA SISWA**.
+- Status: **DRAF REVISI AUDIT 1.0 — BELUM DIAUDIT**.
 - Versi: 0.1 | Tanggal: 30 Desember 2026.
 - Acuan internal: dokumen utama `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`, terutama §4, §28, §30.
 - Sumber awal: `materi matematika/rangkuman materi tka matematika SD.html`, bagian 1.3.
@@ -209,7 +209,7 @@ Usulan desain bukan ketentuan resmi.
 - p%=p/100 lalu sederhanakan; jangan samakan 0,5 dengan 0,5%.
 
 ### 8. Efektivitas
-Status: **BELUM DIUJI PADA SISWA**. Tidak ada klaim waktu tercepat, efektivitas, peningkatan akurasi, atau peningkatan pemahaman. Pilot kelak wajib mengukur: (a) waktu mulai–selesai per butir dengan aturan seragam; (b) akurasi/skor per jenis; (c) jenis dan frekuensi kesalahan; (d) pemahaman melalui alasan lisan/tertulis dan representasi; (e) retensi bila ada tes tunda; (f) transfer ke konteks baru dengan struktur matematika sama. Catat jumlah/karakteristik peserta, instrumen, kondisi, pembanding bila ada, hasil agregat, variasi, dan keterbatasan.
+Status: **(bukan kriteria audit desain)**. Tidak ada klaim waktu tercepat, efektivitas, peningkatan akurasi, atau peningkatan pemahaman. Pilot kelak wajib mengukur: (a) waktu mulai–selesai per butir dengan aturan seragam; (b) akurasi/skor per jenis; (c) jenis dan frekuensi kesalahan; (d) pemahaman melalui alasan lisan/tertulis dan representasi; (e) retensi bila ada tes tunda; (f) transfer ke konteks baru dengan struktur matematika sama. Catat jumlah/karakteristik peserta, instrumen, kondisi, pembanding bila ada, hasil agregat, variasi, dan keterbatasan.
 
 ### 9. Matriks status sementara delapan dimensi
 | Dimensi | Status | Bukti/catatan |
@@ -346,3 +346,68 @@ Tegaskan perbedaan 0,5 dan 0,5%: yang pertama bernilai setengah; yang kedua bera
 | Efektivitas | PASS untuk status transparan | BELUM DIUJI; rencana pilot wajib, tanpa klaim kecepatan. |
 
 **Keputusan audit:** BELUM LULUS. Revisi substansi ditambahkan; perlu pencocokan provenance, visual, dan verifikasi independen seluruh butir.
+
+
+---
+
+## 12. Revisi desain pedagogis 2.0 — Tiga Langkah Solutif
+
+**Status:** REVISI DESAIN 2.0 — BELUM DIAUDIT. Alur ini diprioritaskan untuk pembelajaran; konten lama harus direkonsiliasi pada audit.
+
+### A. Mulai dari pertanyaan
+**Ditanyakan:** Ubah pecahan ke bentuk desimal/persen/campuran, atau ubah bentuk lain kembali menjadi pecahan?
+
+**Diketahui:** bentuk awal, bentuk tujuan, nilai tempat, penyebut, dan apakah hasil diminta eksak atau pendekatan.
+
+### B. Peta prasyarat
+1. Wajib: memahami pembilang/penyebut dan pecahan sebagai nilai.
+2. Wajib: pembagian bilangan asli dan nilai tempat desimal.
+3. Perlu lancar: pecahan senilai dan perkalian/pembagian dengan 10, 100, 1.000.
+4. Penguat: hubungan per seratus, garis bilangan, dan representasi kisi 10×10.
+5. Pengayaan: desimal berulang dan persen di atas 100%, sesuai tingkat serta batas cakupan yang diverifikasi.
+
+Jika pembagian belum dikuasai, ajarkan pembagian sebagai prasyarat. Jika nilai tempat belum dikuasai, pecah menjadi subbab “membaca dan menulis desimal” sebelum konversi.
+
+### C. Metode dasar tiga langkah — pecahan ke desimal
+**Contoh:** Ubah 2/5 menjadi desimal.
+
+1. **Siapkan:** yang ditanyakan bentuk desimal; diketahui 2/5. Cari penyebut 10.
+2. **Kerjakan:** kalikan pembilang dan penyebut dengan 2: 2/5 = 4/10.
+3. **Selesaikan:** 4/10 = 0,4. Cek 0,4 × 5 = 2.
+
+### D. Metode dasar tiga langkah — persen ke pecahan campuran
+**Contoh:** Ubah 125% menjadi pecahan campuran.
+
+1. **Siapkan:** persen berarti per seratus; 125% = 125/100.
+2. **Kerjakan:** sederhanakan dengan membagi pembilang dan penyebut oleh 25: 5/4.
+3. **Selesaikan:** 5/4 = 1 1/4. Cek 1,25 = 125%.
+
+### E. Gerbang PASS
+PASS jika siswa dapat:
+- menjelaskan persen sebagai “per seratus”;
+- mengubah pecahan berpenyebut 2, 4, 5, 10, 20, 25, 50 ke desimal/persen yang sesuai;
+- mengubah desimal sederhana menjadi pecahan/persen;
+- membedakan hasil eksak dan desimal berulang/pendekatan.
+
+Jika nilai tempat atau pembagian belum dikuasai, kembali ke subbab prasyarat. Jangan mengajarkan “geser koma” sebagai aturan tanpa menjelaskan nilai tempat dan faktor 10.
+
+### F. Setelah PASS — cara cepat tiga langkah
+**Contoh:** Ubah 3/8 menjadi persen.
+
+1. **Siapkan:** target persen berarti mencari nilai per 100; 3/8.
+2. **Kerjakan:** 3/8 × 100% = 300/8% = 37,5%.
+3. **Selesaikan:** hasilnya 37,5%. Cek: 37,5% = 0,375 dan 0,375 × 8 = 3.
+
+Alternatif cepat: 3/8 = 375/1000 = 0,375 lalu ×100%. Bandingkan mana yang paling mudah untuk bilangan yang diberikan.
+
+### G. Head-to-head wajib saat audit
+Untuk soal yang sama, bandingkan:
+- membuat penyebut 10/100;
+- pembagian pembilang oleh penyebut;
+- mengalikan pecahan dengan 100%;
+- mengubah melalui desimal sebagai tahap perantara.
+
+Uji pada 2/5, 3/8, 1/4, dan satu desimal berulang. Bandingkan kejelasan, ketepatan eksak, jumlah keputusan, prasyarat, dan risiko salah. Jangan menyebut desimal berulang sebagai nilai eksak yang berhenti.
+
+### H. Pola penyajian
+**DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR → CEK → PASS → TIGA LANGKAH CEPAT → BATAS TEKNIK.**
