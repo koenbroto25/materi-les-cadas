@@ -3,7 +3,7 @@
 ## Identitas dan status
 - Jenjang: SD/MI — persiapan TKA Matematika.
 - Elemen: Bilangan — bilangan rasional.
-- Status: **ON PROGRESS — revisi editorial dan audit substansi**.
+- Status: **LULUS AUDIT DESAIN — 30 Desember 2026**.
 - Acuan: dokumen utama Les Cadas §4, §28, dan §30.21.
 - Sumber materi awal: rangkuman materi TKA Matematika SD, bagian 1.2. HTML sumber tidak diubah.
 
@@ -18,6 +18,13 @@ Pecahan menunjukkan bagian dari satu keseluruhan yang dibagi sama besar. Saat me
 - Jika penyebut sama, ukuran setiap bagian sama. Pembilang yang lebih besar menunjukkan bagian yang lebih banyak.
 - Jika pembilang sama dan pecahannya positif, penyebut yang lebih kecil menunjukkan bagian yang lebih besar.
 - Jika keduanya berbeda, kita dapat memakai pecahan acuan, membuat penyebut sama, atau melihat posisinya pada garis bilangan.
+
+
+
+### Penjenjangan belajar: Fase B menuju Fase C
+Untuk siswa yang masih membangun dasar Fase B, mulai dari pecahan berpembilang satu atau berpenyebut sama dengan model batang dan satu keseluruhan yang sama. Pastikan siswa memahami pecahan senilai sebelum membandingkan pecahan dengan dua angka yang berbeda.
+
+Perbandingan pecahan dengan pembilang dan penyebut berbeda, penggunaan KPK untuk beberapa pecahan, pengurutan beberapa pecahan, jarak terhadap 1, serta pecahan campuran merupakan perluasan yang selaras dengan kedalaman Fase C. Ajarkan setelah makna pecahan dan pecahan senilai dikuasai. Kerangka TKA SD mencantumkan perbandingan/pengurutan pecahan tanpa batas numerik rinci; jadi penjenjangan ini mengatur urutan pengajaran, bukan membatasi cakupan TKA.
 
 ## 2. Cara membandingkan
 ### A. Penyebut sama
@@ -163,6 +170,6 @@ Jika belum, ulangi bagian remediasi yang sesuai, lalu kerjakan soal sejenis. PAS
 - **Keputusan strategi:** pecahan acuan dan garis bilangan menjadi metode utama untuk membangun serta memeriksa makna besar-kecil; penyebut sama menjadi metode alternatif yang menunjukkan perbandingan nilai secara seragam. Perkalian silang hanya alternatif simbolik bagi siswa yang sudah memahami pecahan, penyebut positif, dan alasan matematisnya—bukan metode utama dan bukan strategi remediasi. WWC/IES (2021), Rekomendasi 4, hlm. 39, secara khusus mengingatkan bahwa perkalian silang tidak membantu pemahaman pecahan yang bermakna dalam konteks intervensi; untuk intervensi, utamakan benchmark dan magnitudo relatif, jangan kembali ke perkalian silang.
 - **Head-to-head:** untuk \\(3/5\\) dan \\(2/3\\), model magnitudo/garis bilangan memperlihatkan posisi kedua nilai; penyebut sama menghasilkan \\(9/15\\) dan \\(10/15\\); perkalian silang menghasilkan 9 dan 10. Ketiganya memberi urutan yang sama, tetapi tidak memiliki fungsi pedagogis yang sama: model/benchmark membangun makna, penyebut sama menghubungkan nilai senilai, sedangkan perkalian silang hanya meringkas perbandingan simbolik. Untuk urutan \\(2/5,1/2,3/4\\), benchmark setengah dapat langsung memisahkan \\(2/5\\) dari dua pecahan lainnya, lalu garis bilangan/penyebut sama menuntaskan urutan. Penyebut sama memberi prosedur seragam; benchmark dapat mengurangi pekerjaan bila posisi terhadap acuan jelas. Tidak ada klaim waktu nyata lebih cepat.
 - **Batas:** aturan pembilang sama berlaku untuk pecahan positif; perkalian silang perlu memperhatikan tanda penyebut; desimal berulang yang dibulatkan bukan bukti eksak.
-- **Pemeriksaan item:** contoh 1–5 dan latihan 1–6 dihitung ulang; kunci konsisten.
+- **Verifikasi item-level final:** 5 contoh dan 6 latihan diperiksa satu per satu; setiap pembandingan, penyetaraan penyebut, jarak ke 1, dan urutan diperiksa ulang. Semua butir berupa respons terbuka; tidak ada opsi pilihan ganda. Hasil: 11/11 butir konsisten.
 - **Sumber normatif cakupan:** Kerangka TKA Matematika SD/MI dan Perka BSKAP 047/H/AN/2025, matriks SD hlm. 13, secara eksplisit memuat perbandingan dan pengurutan bilangan pecahan. **Telaah pedagogi:** WWC/IES, Fuchs dkk., *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades* (Maret 2021), Rekomendasi 4 (hlm. 29–39), menganjurkan garis bilangan dan benchmark 0, 1/2, 1 untuk membandingkan magnitudo pecahan (hlm. 35); panel juga menyatakan perkalian silang tidak membantu pemahaman bermakna dan menyarankan agar tidak dipakai kembali dalam intervensi (hlm. 39). Ini merupakan arahan untuk konteks intervensi K–6, bukan larangan universal di semua konteks pembelajaran. EEF, *Improving Mathematics in Key Stages 2 and 3* (pembaruan November 2022), Rekomendasi 2–4 (hlm. 10–17), mendukung representasi bertujuan, perbandingan pendekatan, worked examples, dan pengaitan konsep-prosedur. EEF berasal dari konteks Inggris KS2–KS3. **Penerapan:** benchmark/garis bilangan menjadi pusat penalaran; penyebut sama sebagai alternatif yang dapat ditelusuri; perkalian silang dibatasi untuk siswa yang telah menguasai konsep dan tidak digunakan sebagai remediasi. Tautan: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/ ; https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf ; https://ies.ed.gov/ncee/wwc/PracticeGuide/26 ; https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/WWC2021006-Math-PG.pdf ; https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3 .
-- **Status:** ON PROGRESS; revisi alur siswa disatukan, audit lintas-sumber dan prompt masih diperlukan.
+- **Keputusan akhir:** LULUS AUDIT DESAIN. Penjenjangan Fase B menuju perluasan Fase C dinyatakan eksplisit; seluruh contoh/latihan dan kunci diverifikasi. Perkalian silang tetap alternatif simbolik setelah PASS, bukan metode utama atau remediasi. Tidak ada gap desain kritis.
