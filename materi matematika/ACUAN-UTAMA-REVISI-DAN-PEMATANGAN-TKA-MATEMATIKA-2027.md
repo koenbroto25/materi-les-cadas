@@ -3498,3 +3498,128 @@ Semua file dibuat pada branch main. Branch search mengembalikan hanya branch mai
 - **Belum dilakukan:** pilot siswa, pengukuran empiris waktu/akurasi/retensi/transfer, aset SVG/diagram terpisah, integrasi LMS/H5P, deployment, dan provisioning cloud.
 - HTML sumber tidak diubah. Tidak ada branch tambahan.
 - Batch berikutnya mengikuti urutan bab geometri pada acuan; sebelum generasi, periksa kembali matriks resmi dan sumber HTML serta pola materi/prompt terbaru.
+
+
+## 30.38 Generasi dan auto-audit desain SMP batch keenam — 3.4 Bangun Ruang, 3.5 Transformasi Geometri, 3.6 Luas dan Volume Bangun Ruang (31 Desember 2026)
+
+**Status batch: SELESAI — 3/3 materi dan 3/3 prompt audit dibuat, di-fetch ulang dari main, dan lolos auto-audit struktur serta desk audit matematis.** Status ini adalah audit desain, bukan validasi empiris siswa.
+
+### 30.38.1 Acuan dan pemeriksaan sebelum generasi
+
+1. Dokumen acuan utama dibaca terlebih dahulu, termasuk standar sumber/cakupan, §27 strategi cepat, §28 kartu audit 12 komponen, §30.12, §30.21, §30.32, dan hasil batch §30.36–§30.37.
+2. Materi dan prompt terbaru 3.3 Kekongruenan dan Kesebangunan serta 3.2 Pythagoras dibaca sebagai pattern. Pola yang diterapkan: status/cakupan, diagnostik adaptif SIAP/HAMPIR SIAP/PERLU PEMATANGAN, remediasi selektif, naskah guru, Three-Step, strategi cepat setelah PASS, miskonsepsi, batas, kisi-kisi, transfer, riset, delapan pertanyaan audit, dan kartu 12 komponen.
+3. HTML asli rangkuman materi TKA Matematika SMP diperiksa pada 3.4–3.6. Bagian 3.4 memuat unsur bangun ruang dan jaring-jaring secara singkat, tetapi menyatakan selimut kerucut selalu setengah lingkaran; dikoreksi menjadi juring lingkaran dengan panjang busur sama dengan keliling alas. Bagian 3.5 memuat translasi/refleksi/dilatasi tetapi belum memberi aturan rotasi yang lengkap; materi melengkapi pusat, sudut, arah, dan aturan koordinat. Bagian 3.6 memuat tabung, kerucut, bola; prioritas materi direkonsiliasi terhadap matriks TKA aktif. HTML tidak diubah.
+4. Matriks resmi Pusmendik TKA SMP diperiksa kembali. Klasifikasi yang digunakan:
+   - **3.4:** jaring-jaring prisma, tabung, limas, dan kerucut adalah muatan eksplisit TKA.
+   - **3.5:** transformasi tunggal berupa refleksi, translasi, rotasi, dan dilatasi pada titik, garis, dan bangun datar adalah muatan eksplisit TKA.
+   - **3.6:** volume prisma, limas, dan bola adalah muatan eksplisit TKA. Matriks yang diperiksa tidak menyebut luas permukaan bangun ruang atau volume tabung/kerucut sebagai butir eksplisit pada sub-elemen Pengukuran.
+5. Panduan Matematika Fase A–F 2025 lebih luas: mencakup luas permukaan dan volume prisma, tabung, bola, limas, dan kerucut serta perubahan proporsional. Materi menandai cakupan CP/pendukung ini secara terpisah, tidak menyatakannya sebagai daftar inti eksplisit TKA.
+
+Sumber:
+- Pusmendik, Kerangka TKA Matematika SMP: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+- Perka BSKAP Nomor 47 Tahun 2025, tabel elemen Geometri dan Pengukuran: https://pusmendik.kemendikdasmen.go.id/tka/page/download_file/700298_47
+- Kepka BSKAP 046/H/KR/2025, Panduan Matematika Fase A–F 2025: https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
+- Minnesota STEM Teacher Center, Geometric Transformations: https://stemtc.scimathmn.org/frameworks/433-geometric-transformations
+- Fife et al., A Learning Progression for Geometric Transformations (2019): https://onlinelibrary.wiley.com/doi/full/10.1002/ets2.12236
+
+### 30.38.2 Hasil generasi
+
+| Subbab | Materi final | Prompt audit | Contoh | Latihan + kunci | Transfer | Status |
+|---|---|---|---:|---:|---:|---|
+| 3.4 Jaring-Jaring Bangun Ruang | smp/materi-final/13-jaring-jaring-bangun-ruang.md | smp/prompt-audit/13-prompt-audit-jaring-jaring-bangun-ruang.md | 6 | 18 | 4 | LULUS AUDIT DESAIN |
+| 3.5 Transformasi Geometri | smp/materi-final/14-transformasi-geometri.md | smp/prompt-audit/14-prompt-audit-transformasi-geometri.md | 6 | 18 | 4 | LULUS AUDIT DESAIN |
+| 3.6 Luas dan Volume Bangun Ruang | smp/materi-final/15-luas-dan-volume-bangun-ruang.md | smp/prompt-audit/15-prompt-audit-luas-dan-volume-bangun-ruang.md | 6 | 18 | 4 | LULUS AUDIT DESAIN |
+
+Total batch: **18 contoh kerja, 54 latihan dengan 54 kunci, dan 12 tugas transfer dengan panduan jawaban.** Setiap materi mempunyai diagnostik adaptif, naskah guru, Three-Step, strategi cepat bersyarat, miskonsepsi/remediasi, batas kompleksitas, kisi-kisi, gerbang PASS, riset/keputusan desain, delapan pertanyaan audit, dan kartu 12 komponen.
+
+### 30.38.3 Keputusan cakupan dan pedagogi
+
+**3.4 Jaring-jaring Bangun Ruang**
+- Prisma: dua alas kongruen dan bidang sisi tegak sesuai jumlah sisi alas.
+- Limas: satu alas dan segitiga sisi tegak sebanyak sisi alas.
+- Tabung: dua lingkaran dan satu persegi panjang; panjang persegi panjang sama dengan keliling lingkaran alas.
+- Kerucut: satu lingkaran dan satu juring; busur juring sama dengan keliling alas. Selimut tidak selalu setengah lingkaran.
+- Jumlah komponen saja tidak cukup untuk membuktikan susunan merupakan jaring-jaring sah; pertemuan rusuk, celah, dan tumpang tindih harus diuji.
+
+**3.5 Transformasi Geometri**
+- Translasi menerapkan vektor sama pada semua titik.
+- Refleksi membedakan sumbu-X, sumbu-Y, dan garis y=x.
+- Rotasi harus menyebut pusat, sudut, dan arah; rumus pusat O tidak dipakai untuk pusat lain.
+- Dilatasi harus menyebut pusat dan faktor k; panjang berubah dengan |k| dan luas dengan k².
+- Transformasi tunggal menjadi inti; komposisi dan matriks merupakan pengayaan.
+
+**3.6 Luas dan Volume Bangun Ruang**
+- Prioritas eksplisit TKA: volume prisma (L_alas×tinggi tegak), limas (1/3×L_alas×tinggi tegak), dan bola (4/3πr³).
+- Luas permukaan menggunakan satuan persegi; volume menggunakan satuan kubik.
+- Diameter bola harus dibagi dua untuk memperoleh jari-jari.
+- Luas permukaan serta volume tabung/kerucut dan luas permukaan bangun lain ditempatkan sebagai CP/pendukung, tidak disamakan dengan daftar volume eksplisit TKA.
+- Perubahan semua ukuran linear dengan faktor k mengubah volume dengan faktor k³.
+
+### 30.38.4 Pemeriksaan matematis dan auto-audit
+
+**Pemeriksaan jaring-jaring**
+- Prisma segitiga: 2 segitiga + 3 persegi panjang; prisma segienam: 2 segienam + 6 persegi panjang.
+- Limas segitiga: 4 bidang; limas segiempat: 1 persegi + 4 segitiga.
+- Tabung r=7 cm: keliling alas dan panjang selimut 44 cm; r=3 cm: panjang 6π cm.
+- Kerucut r=3 cm, garis pelukis 5 cm: busur 6π cm dan sudut pusat 216°; bukan 180°.
+- Jaring-jaring tabung dengan panjang selimut 30 cm dan keliling alas 31,4 cm tidak cocok.
+
+**Pemeriksaan transformasi**
+- Translasi T(−4,5) pada (3,−2) menghasilkan (−1,3).
+- Refleksi sumbu-Y pada (−3,4) menghasilkan (3,4); refleksi y=x pada (2,−5) menghasilkan (−5,2).
+- Rotasi 90° berlawanan arah jarum jam pada (4,1) menghasilkan (−1,4); rotasi 180° pada (−2,3) menghasilkan (2,−3).
+- Dilatasi k=1/2 pada (−2,3) menghasilkan (−1,3/2); k=−1/2 pada (−4,2) menghasilkan (2,−1).
+- Segitiga latihan dengan luas awal 2 satuan² dan k=3 memiliki luas bayangan 18 satuan².
+- Seluruh 18 kunci transformasi diperiksa terhadap aturan dan parameter yang dinyatakan.
+
+**Pemeriksaan volume**
+- Prisma 24×10=240 cm³; prisma segitiga L_alas=24 cm² dan tinggi 12 cm menghasilkan 288 cm³.
+- Limas 1/3×60×9=180 cm³; limas persegi 1/3×36×10=120 cm³.
+- Bola r=3 cm menghasilkan 36π cm³; bola d=14 cm, r=7 cm menghasilkan 1372π/3 cm³ = 4312/3 cm³ jika π=22/7.
+- Prisma segitiga latihan: L_alas=30 cm², tinggi 8 cm, volume 240 cm³.
+- Limas alas persegi sisi 8 cm, tinggi 12 cm, volume 256 cm³.
+- Bola r=5 cm: 500π/3 cm³ ≈ 523,33 cm³ untuk π=3,14.
+- Rasio jari-jari bola 2:4 menghasilkan rasio volume 1:8; skala linear 3 menghasilkan volume 27 kali.
+- Seluruh 18 kunci volume diperiksa; satuan luas/volume dibedakan.
+
+**Auto-audit struktur:** keenam file di-fetch ulang dari branch main. Ketiga materi masing-masing terdeteksi memiliki tepat 6 contoh, 18 latihan, 18 kunci, dan 4 transfer. Semua materi memuat komponen diagnostik, naskah guru, strategi cepat, miskonsepsi, batas kompleksitas, kisi-kisi, PASS, riset, audit 8 pertanyaan, dan kartu 12 komponen. Ketiga prompt memuat hierarki sumber, cakupan, fokus audit matematis, delapan pertanyaan, rubrik strategi §27, kartu 12 komponen §28, dan gerbang larangan branch/HTML/H5P/deploy/cloud.
+
+### 30.38.5 Skor strategi desk review
+
+Skor 0–2 per dimensi (ketepatan, langkah, efisiensi, jenjang, prasyarat, batas, cek, cakupan; maksimum 16). Ini penilaian desain, bukan data hasil siswa.
+
+| Materi | Strategi | Skor | Status |
+|---|---|---:|---|
+| Jaring-jaring | Hitung komponen | 16/16 | Layak desain |
+| Jaring-jaring | Cocokkan keliling | 16/16 | Layak desain |
+| Jaring-jaring | Uji lipatan/rusuk | 16/16 | Layak desain |
+| Jaring-jaring | Visualisasi model | 15/16 | Layak dengan manipulatif |
+| Transformasi | Translasi vektor | 16/16 | Layak desain |
+| Transformasi | Refleksi | 16/16 | Layak desain |
+| Transformasi | Rotasi pusat O | 15/16 | Layak dengan penegasan arah |
+| Transformasi | Dilatasi pusat O | 16/16 | Layak desain |
+| Volume | Prisma L_alas×t | 16/16 | Layak desain |
+| Volume | Limas sepertiga prisma | 16/16 | Layak desain |
+| Volume | Bola 4/3πr³ | 16/16 | Layak desain |
+| Volume | Skala volume k³ | 16/16 | Layak desain |
+
+### 30.38.6 Verifikasi repositori dan commit
+
+Seluruh enam file dibuat pada branch main. Branch search setelah pembuatan hanya mengembalikan branch main.
+
+**Materi**
+- 3.4 Jaring-jaring: commit b5f14282e9a30e9846bad96eb4f292102fb51677; blob final ca6180a91ea41345f5b09697b88f7f942648ca95.
+- 3.5 Transformasi: commit 4946857ee2868d215253df0c625e5ede89e24014; blob final 111384ecdb3e4ac81f0d16007e84e82c1a8db015.
+- 3.6 Luas/Volume: commit 66b73acc7c76f8135ececb85102bda4c1975a1dc; blob final 69d67a86e676f70eb5a985c0ce42aec417ab59dc.
+
+**Prompt audit**
+- 3.4 Jaring-jaring: commit 6a048b33fc50180ddef3f5637d86ff4f76f59fbd; blob final 8615ad996d26f5da9181ec586b4ed0c3352af43f.
+- 3.5 Transformasi: commit d562300aa64bbdeb3699aa5fbbdf7fddf95551ff; blob final 3e35c66fc5eaf41769a78f1e0491bdbc63782bf5.
+- 3.6 Luas/Volume: commit 2ac9e409e1aa47307b502c2a0705fb2899501070; blob final bb7c78cc338766b279d8c0dcd7efb4b88393d9ec.
+
+### 30.38.7 Batas dan tindak lanjut
+
+- **Selesai:** 3 materi, 3 prompt audit, pemeriksaan matematis, auto-audit struktur, rekonsiliasi cakupan TKA/CP, dan pembaruan acuan utama.
+- **Belum dilakukan:** pilot siswa, pengukuran empiris waktu/akurasi/retensi/transfer, validasi visual fisik oleh siswa/guru, aset SVG terpisah, integrasi LMS/H5P, deployment, dan provisioning cloud.
+- HTML sumber tidak diubah. Tidak ada branch tambahan.
+- Batch geometri 3.4–3.6 telah selesai pada tingkat desain. Sebelum aktivitas visual diproduksi untuk LMS, uji lipatan jaring-jaring dengan model fisik dan uji diagram koordinat/transformasi agar representasi tidak ambigu.
