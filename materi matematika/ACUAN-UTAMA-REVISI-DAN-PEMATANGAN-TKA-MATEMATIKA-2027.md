@@ -1038,3 +1038,221 @@ Untuk setiap strategi kandidat:
 | Revisi dua HTML | BLOCKED / menunggu izin | Tidak ada HTML yang diubah |
 | Perbaikan integritas raw HTML GitHub | BLOCKED | Erratum §19 tetap berlaku |
 
+## 26. Phase 6 — Riset implementasi teknik tambahan pada setiap subbab SD dan SMP (30 Desember 2026)
+
+### 26.1 Kesimpulan riset: daftar teknik belum cukup; yang harus dikembangkan adalah sistem pengajarannya
+
+**Jawaban:** tambahan teknik yang diusulkan di §25 belum cukup jika hanya ditempelkan ke HTML sebagai kotak “tips cepat”. Yang perlu dikembangkan lebih lanjut adalah cara siswa membangun pemahaman, mengenali pola, memilih strategi, dan mengevaluasi hasil. Pengembangan berikutnya bukan menambah sebanyak mungkin trik, melainkan membangun **repertoar strategi yang terstruktur dan dapat dipilih**.
+
+Temuan riset utama:
+
+1. **Representasi konkret/semi-konkret dan garis bilangan.** WWC/IES 2021 memberi tingkat bukti kuat untuk instruksi sistematis, bahasa matematika yang jelas, representasi konkret/semi-konkret yang dipilih dengan baik, penggunaan garis bilangan, pengajaran soal cerita, dan aktivitas berwaktu singkat sebagai salah satu komponen kelancaran pada konteks intervensi SD. Aktivitas berwaktu 1–5 menit ditempatkan setelah konsep diajarkan selama beberapa pelajaran; bukan untuk memperkenalkan konsep. Lembar kerja berwaktu tanpa dukungan, umpan balik, dan kenaikan kesulitan bertahap tidak direkomendasikan.
+   Sumber: https://ies.ed.gov/ncee/wwc/PracticeGuide/26 dan bagian Recommendation 6 https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC2021006-Math-PG.pdf#page=58
+
+2. **Strategi pecahan harus dibangun dari magnitude dan representasi.** Practice Guide WWC untuk pecahan K–8 menganjurkan penggunaan garis bilangan untuk memaknai pecahan sebagai bilangan/magnitudo serta menghubungkan pecahan, desimal, dan persen. Riset intervensi pecahan menunjukkan kombinasi beberapa komponen—representasi konkret/visual, rentang dan urutan contoh—lebih masuk akal daripada mengandalkan satu trik. Review intervensi pecahan 2019 menemukan peningkatan pada ukuran hasil yang dekat dengan materi intervensi, tetapi efek pada ukuran generalisasi dan hasil jangka jauh lebih beragam; artinya transfer tetap harus diuji.
+   Sumber: https://ies.ed.gov/ncee/wwc/docs/practiceguide/fractions_pg_093010.pdf ; https://eric.ed.gov/?id=EJ1204830 ; https://journals.sagepub.com/doi/10.1177/07319487241288823
+
+3. **Strategi rasio harus dimulai dari hubungan multiplikatif, bukan prosedur kali silang.** IES/REL fractions toolkit menyarankan pemahaman strategi seperti buildup dan unit ratio, serta representasi tabel rasio, double number line, dan tape diagram sebelum cross-multiplication. Panduan kurikulum Connected Mathematics juga memperlihatkan bahwa unit rate, tabel, grafik, dan persamaan saling terhubung; cross-multiplication bukan metode universal dan kadang tidak lebih singkat. Siswa harus terlebih dahulu memeriksa apakah situasinya benar-benar proporsional.
+   Sumber: https://ies.ed.gov/ncee/rel/fractions-grade-6/intro ; https://connectedmath.msu.edu/teacher-guide/comparing-and-scaling.aspx ; https://stemtc.scimathmn.org/frameworks/722a-represent-proportional-relationships
+
+4. **Siswa SMP perlu diajar memilih strategi, tetapi tidak dibanjiri banyak metode sekaligus.** WWC/IES Algebra Practice Guide (revisi 2019) memberi dukungan moderat untuk mengajarkan pemilihan strategi aljabar alternatif. Panduan menyarankan siswa menjelaskan alasan pemilihan, membandingkan validitas/efisiensi/kecocokan, dan menganalisis contoh terselesaikan serta contoh salah. Strategi alternatif paling bermanfaat setelah siswa memiliki pengetahuan prosedural dasar; kenalkan satu strategi pada satu waktu dan beri latihan sebelum menambah strategi baru.
+   Sumber: https://ies.ed.gov/ncee/wwc/practiceguide/20 ; toolkit implementasi: https://ies.ed.gov/ncee/rel/algebra-middle-and-high-school/intro
+
+5. **Representasi visual membantu pemecahan masalah kelas 4–8.** WWC/IES memberi dukungan kuat pada pengajaran representasi visual untuk pemecahan masalah dan dukungan moderat pada paparan beberapa strategi. Diagram harus dipilih sesuai struktur soal (misalnya strip diagram untuk perbandingan, tabel untuk rasio), digunakan konsisten untuk jenis soal serupa, dan dihubungkan ke notasi matematika.
+   Sumber: https://ies.ed.gov/ncee/wwc/practiceguide/16 ; https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/wwc_mps_pg_vr.pdf
+
+6. **Latihan bersela membantu retensi, bukan bukti kecepatan satu trik.** Meta-analisis 2025 menemukan efek kecil hingga sedang latihan bersela dibanding latihan yang dipadatkan (g=0,28; 27 studi; 53 effect sizes). Terapkan kuis kumulatif singkat pada beberapa sesi dan variasikan soal; jangan menafsirkan hasil ini sebagai bukti bahwa strategi mental tertentu lebih cepat.
+   Sumber: https://eric.ed.gov/?id=EJ1478558
+
+7. **Visualisasi ruang membutuhkan transisi konkret–gambar–representasi abstrak.** Studi desain pembelajaran visualisasi bangun kubus kelas dasar mengembangkan lintasan dari model kubus konkret, gambar 2D, sampai kode numerik tampak atas. Studi kelas V di Indonesia (sampel 26 siswa usia 11–12) juga mengidentifikasi perlunya menghubungkan visual, verbal, dan simbolik; konteks sehari-hari saja tidak otomatis menghasilkan visualisasi spasial.
+   Sumber: https://www.sciencedirect.com/science/article/abs/pii/S0732312313000205 ; https://www.journal.foundae.com/index.php/jasme/article/view/813
+
+**Batas bukti:** sumber-sumber di atas mendukung prinsip pengajaran dan beberapa representasi. Sumber tersebut tidak membuktikan bahwa teknik yang diusulkan adalah teknik tercepat untuk siswa TKA Indonesia atau bahwa target 1/1,5/2 menit sudah optimal. Klaim waktu tetap memerlukan uji lokal.
+
+### 26.2 Arsitektur penjelasan kepada siswa
+
+Untuk mencegah “cara cepat” menjadi hafalan tanpa makna, setiap subbab memakai pola penjelasan berikut. Ini adalah pola penyajian materi, bukan kewajiban memakai semua model dalam setiap soal.
+
+1. **Masalah/tujuan:** “Apa yang diminta soal?” Siswa menyebutkan besaran, bentuk, atau hubungan yang dicari.
+2. **Makna:** guru menunjukkan objek, garis bilangan, gambar, tabel, diagram, atau konteks yang relevan.
+3. **Metode dasar:** satu penyelesaian yang benar dan dapat diikuti.
+4. **Strategi alternatif:** perkenalkan satu strategi yang mengurangi langkah pada pola tertentu.
+5. **Alasan:** siswa melengkapi kalimat “Cara ini bekerja karena …”.
+6. **Batas:** tunjukkan satu contoh ketika strategi tidak cocok atau membutuhkan syarat tambahan.
+7. **Pilih dan cek:** siswa memilih strategi dan memeriksa jawaban dengan cara independen.
+8. **Latihan bertahap:** contoh lengkap → contoh rumpang → latihan mandiri → soal transfer.
+9. **Kelancaran:** setelah pemahaman stabil, gunakan latihan singkat berwaktu dengan umpan balik, bukan tekanan waktu ketika konsep baru diperkenalkan.
+
+Pertanyaan guru yang dapat dipakai:
+- “Apa yang kamu ketahui dan apa yang ditanyakan?”
+- “Hubungan apa yang terlihat pada angka/gambar?”
+- “Adakah cara yang lebih sederhana untuk angka ini?”
+- “Mengapa langkah itu sah?”
+- “Pada soal seperti apa cara ini tidak cocok?”
+- “Bagaimana kamu tahu jawabanmu masuk akal?”
+- “Bisakah kamu menyelesaikan soal yang sama dengan cara lain?”
+- “Apa yang berubah jika angkanya atau konteksnya diubah?”
+
+### 26.3 Matriks implementasi SD — 15 subbab
+
+| Subbab | Teknik tambahan/prioritas | Cara menjelaskan kepada siswa | Contoh penerapan dan batas |
+|---|---|---|---|
+| SD 1.1 Pecahan Senilai | Strip pecahan, garis bilangan, faktor pengali/pembagi bersama; kali silang hanya sebagai cek lanjutan. | “Dua pecahan senilai menempati titik yang sama pada garis bilangan atau menutupi bagian yang sama dari satu utuh.” Minta siswa tunjukkan dengan dua representasi sebelum menulis simbol. | 1/2 = 2/4 = 4/8. Tunjukkan bahwa pembilang dan penyebut dikali bilangan sama. Kali silang tidak perlu menjadi langkah pertama. |
+| SD 1.2 Perbandingan dan Pengurutan Pecahan | Benchmark 0, 1/2, 1; pecahan satuan; penyebut sama; perbandingan pembilang/penyebut dengan alasan; kali silang kondisional. | “Pecahan mana yang lebih dekat ke satu utuh atau setengah?” Ajarkan siswa membuat perkiraan posisi, lalu memilih cara pembuktian. | Bandingkan 5/8 dan 3/4: 5/8=0,625 dan 3/4=0,75; atau ubah ke penyebut 8: 5/8<6/8. Benchmark membantu, tetapi jika kedua pecahan berada pada sisi patokan yang sama, perlu strategi lain. |
+| SD 1.3 Relasi Bentuk Pecahan | Peta hubungan pecahan–desimal–persen; garis bilangan dan kisi 10×10; nilai tempat. | “Penyebut 100 berarti berapa dari seratus bagian? Bagaimana nilai yang sama ditulis sebagai desimal?” Hindari aturan “kali 100” tanpa menjelaskan perubahan representasi. | 3/4=75/100=0,75=75%. Jangan menganggap semua pecahan mudah diubah menjadi desimal berhingga; bedakan nilai eksak dan pembulatan. |
+| SD 1.4 Operasi Bilangan Cacah | Kompensasi, make-a-ten/make-a-hundred, dekomposisi, distributif, bilangan kompatibel, estimasi. | “Apakah angka ini bisa dibuat menjadi puluhan/ratusan penuh, lalu selisihnya dikembalikan?” Gunakan garis bilangan atau array sebelum strategi mental. | 98+35=100+33=133; 18×5=(20×5)−(2×5)=90. Strategi dipilih menurut bentuk angka, bukan dipaksakan pada semua operasi. |
+| SD 1.5 Operasi Bilangan Pecahan | Model strip/garis bilangan; penyebut sama; make-a-whole; pecahan × bilangan asli; pecahan ÷ bilangan asli; penyederhanaan faktor sebelum mengalikan. | “Satuan bagiannya harus sama sebelum dijumlahkan. Perkalian pecahan dengan bilangan asli berarti mengambil beberapa kelompok pecahan.” Untuk pembagian, jelaskan makna membagi sama rata atau berapa kelompok yang terbentuk sesuai operasi pada kerangka. | 1/4+2/4=3/4; 3/5×2=6/5; 3/4÷3=1/4. Jangan menjadikan pecahan ÷ pecahan sebagai inti TKA SD berdasarkan matriks yang diperiksa. |
+| SD 1.6 KPK, FPB, dan Faktor | Daftar kelipatan/faktor untuk bilangan kecil; faktorisasi prima untuk bilangan lebih besar; pengelompokan faktor. | “Apakah kita mencari waktu bertemu kembali, atau ukuran kelompok terbesar yang sama?” Minta siswa menggambar garis waktu/kelompok sebelum memilih KPK atau FPB. | Jadwal berulang 4 dan 6 hari → KPK 12; 24 benda dibagi ke kelompok sama maksimum → gunakan FPB dengan jumlah kelompok/isi yang ditafsirkan benar. Jangan memilih hanya dari kata “bersama” atau “paling banyak”. |
+| SD 2.1 Bangun Datar | Klasifikasi berdasarkan sifat, diagram keluarga bangun, contoh/noncontoh, dekomposisi. | “Bangun ini termasuk keluarga apa? Sifat mana yang membuatnya masuk kelompok itu?” Ajarkan sifat sisi sejajar, sama panjang, dan sudut; bukan hanya penampilan. | Persegi juga merupakan persegi panjang dan belah ketupat menurut klasifikasi inklusif yang digunakan. Nyatakan konvensi trapesium secara konsisten. |
+| SD 2.2 Bangun Ruang dan Visualisasi | Kubus satuan; susun-bongkar; tampak depan/atas/samping; kode angka tampak atas; hitung lapisan. | “Jika kita melihat dari atas, berapa kubus terlihat pada setiap posisi? Berapa tinggi tumpukannya?” Siswa membangun model, menggambar tampak, baru membaca kode. | Susunan kubus bertingkat: tabel tampak atas menuliskan tinggi tiap posisi. Jangan menebak kubus tersembunyi bila gambar tidak memberi informasi cukup. Fokus inti pada kubus, balok, dan gabungannya. |
+| SD 2.3 Satuan Panjang | Analisis satuan/faktor konversi, tabel nilai tempat, perkiraan ukuran sebelum konversi. | “Satuan tujuan lebih kecil atau lebih besar? Apakah angka hasil harus lebih besar atau lebih kecil?” Tulis faktor 10/100/1.000 dan satuannya. | 2,4 km=2.400 m. Jangan hanya menggeser koma tanpa menunjukkan arah dan alasan. |
+| SD 2.4 Satuan Volume dan Berat | Tangga lengkap satuan kapasitas/volume dan massa; faktor konversi; pasangan angka kompatibel; analisis satuan. | “Besaran apa yang diukur: kapasitas/volume atau massa?” Siswa menyebut satuan awal, satuan tujuan, dan faktor konversinya. | 1,5 L=1.500 ml; 2,4 kg=2.400 g. Jangan menyatakan ml=gram secara umum; pendekatan 1 ml≈1 g hanya untuk air pada kondisi biasa. |
+| SD 2.5 Waktu dan Kecepatan | Garis waktu, lompatan bertahap, tabel jarak–waktu–kecepatan, penyamaan satuan. | “Berapa lama sampai jam bulat berikutnya? Berapa lama dari sana ke waktu akhir?” Untuk kecepatan, “satuan waktunya sudah sama belum?” | 08.45→09.00 (15 menit)→11.00 (2 jam)→11.20 (20 menit), total 2 jam 35 menit. Untuk kecepatan, samakan jam/menit dan km/m terlebih dahulu. |
+| SD 2.6 Keliling, Luas, dan Volume | Dekomposisi/komposisi bangun, grid, kompensasi luas, pengelompokan perkalian; rumus dipetakan per bentuk. | “Apakah lebih mudah memecah bangun atau melengkapinya lalu mengurangi bagian kosong?” Bedakan panjang tepi, daerah yang ditutupi, dan ruang yang diisi. | Bangun L dipecah menjadi dua persegi panjang; volume gabungan kubus/balok dijumlahkan bagian yang tidak tumpang tindih. V=p×l×t hanya untuk balok; kubus V=s³. |
+| SD 2.7 Sudut dan Penaksiran | Sudut acuan 90°/180°; pojok kertas; membandingkan bukaan; estimasi sebelum pengukuran. | “Apakah bukaan lebih kecil, sama, atau lebih besar dari sudut siku-siku?” Tekankan bahwa panjang kaki sudut tidak menentukan besar sudut. | Perkirakan sudut 35° sebagai kurang dari 90°, lalu cocokkan dengan gambar/alat ukur. Stimulus harus jelas dan tidak boleh hanya berupa deskripsi verbal ambigu. |
+| SD 3.1 Penyajian Data | Baca judul, kategori, skala, legenda; tabel frekuensi; piktogram dan diagram batang; estimasi selisih. | “Apa yang dihitung? Satu gambar mewakili berapa? Skala sumbu naik berapa?” Minta siswa menyebut data sebelum menyimpulkan. | Jika satu gambar mewakili 5 benda, tiga gambar berarti 15, bukan 3. Bentuk inti mengikuti matriks: gambar, piktogram, diagram batang, tabel frekuensi. |
+| SD 3.2 Interpretasi Data | Strategi pertanyaan–bukti–kesimpulan; perbandingan kategori; identifikasi informasi yang tidak didukung data. | “Kesimpulan mana yang benar-benar didukung tabel/grafik? Angka mana yang menjadi buktinya?” | Dari tabel penjualan, siswa menyebut kategori terbanyak dan selisihnya. Mean/median/modus tetap pengayaan, bukan inti eksplisit SD pada matriks yang diperiksa. |
+
+### 26.4 Matriks implementasi SMP — 17 subbab
+
+| Subbab | Teknik tambahan/prioritas | Cara menjelaskan kepada siswa | Contoh penerapan dan batas |
+|---|---|---|---|
+| SMP 1.1 Sifat Bilangan | Kompensasi, distributif, pengelompokan faktor, angka kompatibel, estimasi dan pemeriksaan balik. | “Sifat operasi mana yang membuat pengelompokan ini lebih mudah tanpa mengubah nilai?” Minta siswa menandai sifat komutatif/asosiatif/distributif yang digunakan. | 99×15=(100−1)×15=1.485; 25×16=(25×4)×4=400. Tidak semua pemfaktoran mengurangi langkah. |
+| SMP 1.2 Estimasi | Angka kompatibel; pembulatan terarah; batas atas/bawah; estimasi dua tingkat (kasar dan representatif). | “Kita butuh perkiraan seberapa teliti? Apakah pembulatan membuat hasil terlalu besar atau kecil?” Siswa menyatakan tujuan dan arah estimasi. | 48×53≈50×50=2.500; nilai eksak 2.544. Estimasi Rp200.000 dari 23×Rp12.500 terlalu kasar bila digunakan sebagai perkiraan dekat; tunjukkan kisaran atau angka kompatibel. |
+| SMP 1.3 Rasio | Unit rate, tabel rasio, double number line, tape diagram, scaling/buildup; cross-multiplication sebagai algoritma lanjutan. | “Apa arti setiap satu unit? Apakah rasio tetap? Jika satu besaran dikali 3, apakah yang lain juga?” Bedakan rasio senilai dari hubungan yang hanya sama-sama naik/turun. | 3 barang Rp18.000 → Rp6.000/barang → 7 barang Rp42.000 jika harga per barang tetap. Pekerja×hari konstan hanya dengan pekerjaan dan produktivitas tetap. |
+| SMP 2.1 Persamaan Linear | Relational thinking, operasi setara, struktur faktor, substitusi/cek. | “Operasi apa yang sama-sama bisa dilakukan pada kedua ruas? Adakah faktor yang bisa disederhanakan lebih dahulu?” Pindah ruas diperkenalkan setelah siswa memahami kesetaraan. | 4(x+2)=12 → x+2=3 → x=1. Siswa memeriksa dengan substitusi. Jangan membatalkan faktor jika syaratnya tidak terpenuhi. |
+| SMP 2.2 Pertidaksamaan Linear | Garis bilangan, uji nilai, operasi setara, interpretasi domain kontekstual. | “Bilangan mana yang memenuhi? Jika kedua ruas dibagi bilangan negatif, apa yang berubah pada urutan?” | −2x<6 → x>−3; uji x=0. Tanda dibalik hanya saat mengalikan/membagi kedua ruas dengan bilangan negatif. |
+| SMP 2.3 SPLDV | Pilih eliminasi dari koefisien; penyamaan koefisien; substitusi bila satu variabel mudah diisolasi; cek dua persamaan. | “Variabel mana yang paling mudah dihilangkan? Apakah koefisiennya sudah sama atau berlawanan?” | x+y=10 dan x−y=4 → jumlahkan langsung. Untuk koefisien lain, samakan kelipatan dahulu; jangan memaksakan eliminasi langsung. |
+| SMP 2.4 Operasi Aljabar | Suku sejenis dengan model simbolik; distributif; faktorisasi sederhana; error analysis. | “Apa yang membuat dua suku sejenis? Bagian mana koefisien dan mana variabel?” Bandingkan contoh benar dan salah. | 3x+2x=5x, tetapi 3x+2y tidak dapat menjadi 5xy. Pangkat variabel harus diperhatikan. |
+| SMP 2.5 Fungsi | Tabel input-output, aturan fungsi, domain-kodomain-range, substitusi, representasi verbal/grafik/pasangan. | “Jika input berubah, bagaimana output berubah? Apakah setiap input punya tepat satu output?” Hubungkan tabel ke aturan simbolik. | f(x)=3x−5; f(4)=7. Bedakan (−3)² dan −3²; tanda kurung penting. |
+| SMP 2.6 Barisan Bilangan | Tabel selisih/rasio, rekonstruksi suku, rumus suku ke-n, deret berhingga melalui pasangan/struktur. | “Apa yang tetap: selisih atau rasio? Bagaimana membuktikan pola berlaku untuk suku yang diminta?” | Aritmetika 2,5,8,… beda 3; geometri 3,6,12,… rasio 2. Untuk deret, tunjukkan pasangan suku atau rumus jumlah; jangan menebak pola dari dua suku saja. |
+| SMP 3.1 Sudut | Tandai garis sejajar/transversal, beri kode sudut, gunakan pasangan sudut dan jumlah 180°/jumlah sudut segitiga. | “Garis mana yang sejajar? Sudut mana yang sehadap/berseberangan/dalam sepihak? Apa alasan hubungannya?” | X/Z/F hanya mnemonic setelah diagram dan syarat sejajar dikenali. |
+| SMP 3.2 Pythagoras | Kenali sisi miring, cek tripel, estimasi kuadrat, gunakan akar bila perlu. | “Sisi mana berhadapan dengan sudut 90°? Apakah angka membentuk tripel? Bagaimana mengecek kuadratnya?” | 6-8-10 dapat dikenali sebagai 3-4-5 dikali 2. Jika tidak cocok tripel, gunakan a²+b²=c² dan akar. |
+| SMP 3.3 Kesebangunan | Korespondensi sisi/sudut, faktor skala, AA/SAS/SSS, rasio luas kuadrat rasio sisi; kongruensi. | “Sudut/sisi mana yang bersesuaian? Faktor pengalinya berapa? Mengapa luas berubah dengan kuadrat?” | Rasio sisi 2:3 → rasio luas 4:9 hanya bila bangun sebangun. Sertakan diagram panah korespondensi. |
+| SMP 3.4 Bangun Ruang | Jaring-jaring dengan potong-lipat, identifikasi sisi alas/tutup/selimut, hitung elemen dengan struktur prisma/limas. | “Sisi mana yang bertemu ketika dilipat? Apakah ukuran dan posisi sisi cocok?” Minta siswa membayangkan lipatan dari bentuk 2D ke 3D. | Selimut kerucut adalah juring, tidak selalu setengah lingkaran. Prisma segiempat bukan selalu balok. Cakupan jaring-jaring: prisma, tabung, limas, kerucut. |
+| SMP 3.5 Transformasi Geometri | Grid koordinat, vektor perpindahan, garis cermin, pusat dan sudut rotasi, pusat/faktor dilatasi; titik uji. | “Apa yang tetap dan apa yang berubah: jarak, arah, ukuran, atau orientasi?” Gunakan satu titik uji untuk memeriksa aturan. | Translasi mempertahankan ukuran; refleksi membalik orientasi; rotasi perlu pusat/arah/sudut; dilatasi perlu pusat/faktor. Terapkan pada titik, garis, bangun datar. |
+| SMP 3.6 Luas dan Volume Bangun Ruang | Dekomposisi/komposisi luas poligon dan lingkaran; volume prisma/limas/bola; estimasi satuan kubik dan hubungan dimensi. | “Bangun gabungan bisa dipecah menjadi apa? Untuk volume, apa luas alas dan tinggi tegaknya?” Siswa menulis satuan kuadrat/kubik. | Volume prisma = luas alas×tinggi; limas = 1/3 luas alas×tinggi; bola sesuai rumus. Selaraskan latihan inti dengan matriks: keliling/luas poligon, lingkaran, gabungan; volume prisma, limas, bola. Jangan menggeser fokus ke volume tabung/kerucut yang tidak disebut pada daftar volume resmi yang diperiksa. |
+| SMP 4.1 Statistika | Bandingkan kelompok melalui tabel/plot; mean dengan deviasi dari acuan; median dan range; jelaskan pusat serta sebaran. | “Kelompok mana yang lebih tinggi pusatnya? Mana yang lebih bervariasi? Apakah mean saja cukup?” | Dua kelompok bisa memiliki mean sama tetapi sebaran berbeda. Jangan menyimpulkan karakter seluruh data dari satu ukuran. |
+| SMP 4.2 Peluang | Ruang sampel eksplisit, peluang teoretis, tabel frekuensi eksperimen, frekuensi relatif, perbandingan empiris-teoretis. | “Berapa kali kejadian muncul dibanding jumlah percobaan? Apakah frekuensi relatif sama dengan peluang teoretis atau hanya mendekatinya?” | 18 kali muncul dari 60 percobaan → frekuensi relatif 0,3. Hasil eksperimen dapat berbeda; frekuensi harapan bukan hasil yang dijamin. |
+
+### 26.5 Teknik tambahan lintas topik yang masih diperlukan
+
+Tambahan strategi pada §25 perlu dilengkapi dengan komponen berikut agar seluruh kompetensi TKA terlayani:
+
+| Komponen | Mengapa diperlukan | Implementasi |
+|---|---|---|
+| Diagram batang/tape diagram dan tabel | Membantu soal cerita, perbandingan bagian-keseluruhan, dan rasio. | Ajarkan memilih diagram sesuai hubungan, bukan menggambar cerita secara dekoratif. |
+| Double number line | Menjaga dua kuantitas berbeda satuan tetap terhubung. | Gunakan pada skala, kecepatan, harga per unit, dan rasio. |
+| Estimasi batas atas/bawah | Menghindari estimasi yang terlalu kasar dan membantu memeriksa hasil. | Minta siswa memberi kisaran, bukan hanya satu angka pembulatan, pada soal yang sesuai. |
+| Analisis kesalahan (worked-example errors) | Mengubah kesalahan umum menjadi kesempatan memahami syarat strategi. | Sajikan solusi salah yang ditandai jelas; siswa menemukan langkah salah, alasan, dan perbaikannya. |
+| Strategi cek independen | Mencegah kecepatan mengorbankan akurasi. | Operasi balik, substitusi, estimasi, uji nilai, cek satuan, dan pemeriksaan diagram. |
+| Pemilihan strategi berdasarkan struktur | Mencegah penggunaan satu trik untuk semua soal. | Siswa membandingkan dua metode pada soal setara dan menyebut validitas, efisiensi, serta kecocokannya. |
+| Visualisasi 3D/transformasi | Kompetensi spasial dan transformasi tidak dapat dipenuhi dengan hafalan rumus saja. | Gunakan model kubus, tampak ortogonal, grid koordinat, lipat-jaring, dan titik uji. |
+| Interpretasi data dan variasi | Mengembangkan penalaran, bukan hanya hitung statistik. | Gunakan pertanyaan “apa yang didukung data/tidak didukung data?” dan bandingkan dua kelompok. |
+
+### 26.6 Contoh format penjelasan langsung kepada siswa
+
+**Contoh SD — kompensasi 98 + 35**
+
+- Cara biasa: 98 + 35.
+- Guru bertanya: “98 kurang berapa agar menjadi 100?”
+- Siswa: “Kurang 2.”
+- Guru: “Kalau 98 kita tambah 2, apa yang harus dilakukan pada 35 agar jumlah tetap?”
+- Siswa: “35 dikurangi 2.”
+- Strategi: 98+35 = 100+33 = 133.
+- Cek: 100+33 memang 133; perkiraan 100+35 sedikit lebih besar.
+
+Kalimat konsep: **“Kita memindahkan 2 dari satu bilangan ke bilangan lain. Jumlah total tidak berubah, tetapi hitungannya menjadi lebih mudah.”**
+
+**Contoh SD — membandingkan 5/8 dan 3/4**
+
+- Guru: “Mana yang lebih dekat ke satu utuh?”
+- Siswa dapat melihat 3/4 = 6/8.
+- Jadi 5/8 < 6/8 = 3/4.
+- Guru: “Mengapa kita boleh mengubah 3/4 menjadi 6/8?”
+- Siswa: “Karena pembilang dan penyebut dikali 2, jadi nilainya tetap.”
+
+Kalimat konsep: **“Pecahan senilai menunjukkan besar yang sama, hanya jumlah bagian yang digunakan berbeda.”**
+
+**Contoh SMP — rasio unit rate**
+
+- Soal: 3 buku berharga Rp18.000. Berapa harga 7 buku dengan harga per buku tetap?
+- Guru: “Apa yang kita cari dahulu agar mudah?”
+- Siswa: “Harga satu buku.”
+- Hitung: Rp18.000÷3=Rp6.000 per buku; 7×Rp6.000=Rp42.000.
+- Cek: 3 buku kembali menghasilkan Rp18.000.
+- Guru memberi contoh tandingan: harga paket 3 buku mungkin diskon; jika harga per buku berubah, proporsi tidak otomatis berlaku.
+
+Kalimat konsep: **“Unit rate adalah nilai untuk satu unit. Kita boleh mengalikan jika nilai per unit tetap.”**
+
+**Contoh SMP — memilih strategi SPLDV**
+
+- Sistem: x+y=10 dan x−y=4.
+- Guru: “Koefisien variabel mana yang sudah saling menghilangkan?”
+- Siswa: “+y dan −y.”
+- Maka jumlahkan persamaan: 2x=14, sehingga x=7 dan y=3.
+- Cek kedua persamaan.
+- Contoh tandingan: jika koefisien y tidak berlawanan, samakan koefisien terlebih dahulu atau gunakan substitusi.
+
+Kalimat konsep: **“Kita memilih eliminasi langsung karena satu variabel sudah memiliki koefisien yang berlawanan.”**
+
+### 26.7 Rekomendasi struktur latihan per subbab
+
+Jangan hanya menambahkan satu contoh cara cepat. Setiap subbab idealnya memiliki urutan latihan:
+
+1. **Diagnostik konsep:** 1–2 butir untuk memastikan prasyarat.
+2. **Contoh dasar terbimbing:** guru/model menunjukkan alasan setiap langkah.
+3. **Contoh strategi alternatif:** satu pola yang memang cocok untuk teknik cepat.
+4. **Contoh kontra:** soal yang tampak mirip tetapi tidak cocok dengan teknik tersebut.
+5. **Latihan rumpang:** siswa melengkapi sebagian langkah dan menjelaskan alasannya.
+6. **Latihan pemilihan:** dua atau tiga soal campuran; siswa memilih strategi sendiri.
+7. **Latihan transfer/penalaran:** angka, konteks, atau representasi berbeda.
+8. **Latihan kelancaran:** setelah penguasaan konsep, latihan singkat dengan umpan balik dan target bertahap.
+9. **Cek retensi:** kuis bersela pada sesi berikutnya.
+
+Jumlah butir di atas adalah rancangan struktur, bukan ketentuan jumlah soal resmi TKA. Sesuaikan beban dengan waktu belajar dan kebutuhan siswa.
+
+### 26.8 Apakah perlu teknik lebih banyak lagi?
+
+**Tidak perlu menambah trik tanpa batas.** Penambahan yang paling bernilai setelah tahap ini adalah:
+- membangun *strategy selection*: kapan memilih strategi A atau B;
+- membangun *error diagnosis*: mengapa siswa memilih teknik yang salah;
+- mengembangkan *worked examples* dan contoh kontra;
+- menghubungkan tiap strategi dengan representasi dan notasi;
+- menguji transfer pada soal baru;
+- menguji waktu dan akurasi per tingkat penguasaan siswa.
+
+Teknik baru hanya boleh masuk jika memiliki manfaat yang jelas, syarat yang dapat dijelaskan, dan tidak menduplikasi strategi yang sudah ada. Jika dua strategi sama-sama benar, materi sebaiknya menunjukkan perbandingan dan kondisi pemilihan, bukan menetapkan satu sebagai pemenang tanpa data.
+
+### 26.9 Keputusan tahap dan status
+
+| Area | Status | Catatan |
+|---|---|---|
+| Riset mendalam representasi, pecahan, rasio, aljabar, visualisasi ruang, kelancaran | COMPLETED (desk research) | Sumber primer WWC/IES, National Academies, dan riset peer-reviewed ditelaah |
+| Implementasi teknik tambahan pada 15 subbab SD | COMPLETED (design proposal) | Strategi, cara menjelaskan, contoh, batas penggunaan dicantumkan |
+| Implementasi teknik tambahan pada 17 subbab SMP | COMPLETED (design proposal) | Strategi, cara menjelaskan, contoh, batas penggunaan dicantumkan |
+| Naskah penjelasan siswa | COMPLETED (sample scripts) | Contoh SD dan SMP disertakan; belum seluruh kartu HTML |
+| Rancangan latihan per subbab | DEFINED | Diagnostik → terbimbing → alternatif → kontra → rumpang → pemilihan → transfer → kelancaran |
+| Uji kelas dan validasi waktu/akurasi | NOT TESTED | Membutuhkan siswa sasaran dan instrumen uji |
+| Klaim teknik paling cepat/efektif | NOT APPROVED | Tidak dibuat tanpa hasil uji |
+| Revisi HTML SD/SMP | BLOCKED / belum diotorisasi | Dokumen acuan saja yang diperbarui; HTML tidak diubah |
+| Integritas raw HTML di GitHub | BLOCKED | Erratum §19 tetap berlaku |
+
+### 26.10 Referensi tambahan yang diperiksa
+
+- WWC/IES, *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades* (2021): https://ies.ed.gov/ncee/wwc/PracticeGuide/26
+- WWC/IES, Recommendation 6 — Timed Activities: https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC2021006-Math-PG.pdf#page=58
+- WWC/IES, *Developing Effective Fractions Instruction for Kindergarten Through 8th Grade*: https://ies.ed.gov/ncee/wwc/docs/practiceguide/fractions_pg_093010.pdf
+- Roesslein & Codding (2019), *Fraction Interventions for Struggling Elementary Math Learners: A Review of the Literature*: https://eric.ed.gov/?id=EJ1204830
+- Systematic review/meta-analysis, *Identifying Key Instructional Practices in Rational Number Interventions*: https://journals.sagepub.com/doi/10.1177/07319487241288823
+- IES/REL, *Teaching Fractions Toolkit*, Module 5 — ratio, rate, proportion: https://ies.ed.gov/ncee/rel/fractions-grade-6/intro
+- Connected Mathematics Project, *Comparing and Scaling*: https://connectedmath.msu.edu/teacher-guide/comparing-and-scaling.aspx
+- Minnesota STEM Teacher Center, *Represent Proportional Relationships*: https://stemtc.scimathmn.org/frameworks/722a-represent-proportional-relationships
+- WWC/IES, *Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students*: https://ies.ed.gov/ncee/wwc/practiceguide/20
+- IES/REL, *Toolkit to Support Evidence-Based Algebra Instruction in Middle and High School*: https://ies.ed.gov/ncee/rel/algebra-middle-and-high-school/intro
+- WWC/IES, *Improving Mathematical Problem Solving in Grades 4 Through 8*: https://ies.ed.gov/ncee/wwc/practiceguide/16
+- Jacqueline J. Sack (2013), *Development of a top-view numeric coding teaching-learning trajectory within an elementary grades 3-D visualization design research project*: https://www.sciencedirect.com/science/article/abs/pii/S0732312313000205
+- Studi kelas V Indonesia, *Geometry from coastal life: A grounded theory of primary students’ 3D geometry understanding in Northern Coastal West Java*: https://www.journal.foundae.com/index.php/jasme/article/view/813
+- Murray, Horner & Göbel (2025), *A Meta-Analytic Review of the Effectiveness of Spacing and Retrieval Practice for Mathematics Learning*: https://eric.ed.gov/?id=EJ1478558
+
+
