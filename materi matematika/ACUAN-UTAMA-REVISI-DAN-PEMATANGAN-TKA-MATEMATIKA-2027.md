@@ -2108,7 +2108,7 @@ Sembilan prompt lama diganti menjadi prompt audit substantif khusus topik. Setia
 - mengisi kartu audit 12 komponen §28.2 dengan PASS/PARTIAL/FAIL/BLOCKED dan bukti;
 - menghitung ulang setiap contoh, latihan, opsi, jawaban antara, dan kunci;
 - membuat matriks batas TKA vs CP vs desain internal;
-- memeriksa prasyarat, naskah guru, visual, strategi, kontra-contoh, transfer, dan efektivitas;
+- memeriksa prasyarat, naskah guru, visual, strategi, kontra-contoh, transfer, dan alasan pedagogis berbasis sumber;
 - mengedit dokumen materi yang sama, bukan membuat laporan audit terpisah;
 - tidak menjadikan uji siswa/pilot sebagai syarat atau blocker kelulusan audit desain.
 
@@ -2128,7 +2128,7 @@ Seluruh sembilan prompt diperiksa ulang dan path target masing-masing telah diko
 | Dimensi | Status keseluruhan | Alasan |
 |---|---|---|
 | Delapan pertanyaan §30.12 | PARTIAL pada seluruh sembilan bab | Sudah dibuat matriks dan tindakan pendalaman; sumber/provenance, seluruh penyelesaian, dan visual belum seluruhnya diverifikasi. |
-| Kartu audit 12 komponen §28.2 | PARTIAL pada seluruh sembilan bab | Kartu awal tersedia; inventaris item-level dan uji variasi lengkap masih perlu dilanjutkan. |
+| Kartu audit 12 komponen §28.2 | PARTIAL pada seluruh sembilan bab | Kartu awal tersedia; inventaris item-level dan variasi soal lengkap masih perlu dilanjutkan. |
 | Kedalaman materi | DITINGKATKAN; BELUM FINAL | Setiap materi menerima pendalaman dan latihan bertingkat; naskah/visual dan pemeriksaan lengkap tetap perlu diperiksa. |
 | Kebenaran hitungan | PARTIAL | Contoh dan latihan tambahan diperiksa saat penyusunan; belum ada audit independen menyeluruh terhadap semua butir sumber dan opsi. |
 | Provenance HTML | TERLACAK PADA SALINAN REPO; RAW BYTE BELUM DIVERIFIKASI | Catatan keterlacakan tetap jujur. Sesuai §30.14, ini bukan blocker audit desain. |
