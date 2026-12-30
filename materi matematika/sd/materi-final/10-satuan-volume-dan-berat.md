@@ -331,7 +331,7 @@ Rubrik:
 | Keputusan revisi | PARTIAL | Selesaikan setelah audit item-level. |
 | Status dan gap | PARTIAL | Belum diaudit independen secara menyeluruh. |
 
-## 16. Referensi
+## 17. Referensi
 
 1. Pusat Asesmen Pendidikan, **Kerangka TKA Matematika SD/MI**, elemen Geometri dan Pengukuran: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
 2. BSKAP, **Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran**, Fase B, elemen Pengukuran: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
