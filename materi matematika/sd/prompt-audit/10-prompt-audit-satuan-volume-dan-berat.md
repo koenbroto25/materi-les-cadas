@@ -12,9 +12,8 @@ Lakukan audit desain matematis, kurikuler, pedagogis, visual, dan editorial seca
 ## Ruang lingkup dan keputusan yang wajib dipatuhi
 
 - Nilai langsung dokumen hasil revisi; tidak perlu melakukan provenance tracking, pencocokan dengan HTML, atau pelaporan selisih sumber.
-- Uji siswa, pilot, dan pengukuran efektivitas lapangan bukan bagian audit dan bukan blocker.
 - Jangan membuat klaim empiris “terbukti efektif/lebih cepat” tanpa bukti.
-- Jangan mengubah HTML sumber, membuat branch lain, deploy, membuat H5P, atau provision cloud.
+- Jangan membuat branch lain, deploy, membuat H5P, atau provision cloud.
 - Audit dan catatan keputusan ditempatkan di dokumen materi target; jangan membuat laporan audit terpisah.
 
 ## Sumber yang wajib diperiksa
