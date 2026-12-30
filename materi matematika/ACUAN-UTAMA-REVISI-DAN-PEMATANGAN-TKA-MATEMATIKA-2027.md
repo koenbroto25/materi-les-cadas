@@ -3177,8 +3177,8 @@ Commit penting:
 - Prompt 2.4: `da283f0b738636525caf9252093f6502f667b54f`
 - Prompt 2.1: `5b7fdd781e33b54debc62e7b8a5f8d5a878d5514`
 - Prompt 2.2: `3319507ab3f2e8b9d9a71d46d7bc763652ba2db8`
-- Materi 2.4: `cb988a417a713ea3196e0b3337cc504e39225260`
+- Materi 2.4: `1158c7827419c74dcc95ac42cb614c8048a1feae`
 - Materi 2.1: `eda4dcae0cff6f42ea01f94a8ab0704781d8de92`
-- Materi 2.2: `375f14d4dfbbbbf16fa7eb24d88ddd4c4a70a852`
+- Materi 2.2: `549fe503a45ffe292cf63334b17ea4f023439010`
 
 **Batas:** aset SVG terpisah, LMS/H5P, deployment, cloud provisioning, dan pilot siswa tidak dikerjakan. HTML sumber tidak diubah. Branch tambahan tidak dibuat.
