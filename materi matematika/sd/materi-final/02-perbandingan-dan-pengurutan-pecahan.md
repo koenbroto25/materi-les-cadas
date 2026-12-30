@@ -99,7 +99,7 @@ Bandingkan 3/8 dan 5/9.
 
 **TIGA LANGKAH DASAR —**
 1. 3/8 lebih kecil dari 1/2 karena 1/2 = 4/8.
-2. 5/9 lebih besar dari 1/2 karena 1/2 = 4,5/9; atau karena 5/9 + 5/9 > 1.
+2. 5/9 lebih besar dari 1/2 karena 5/9 + 5/9 = 10/9 > 1. (Kesimpulan ini tidak memerlukan pembagian 9 menjadi 4,5 bagian.)
 3. Jadi 3/8 < 5/9.
 
 ### Contoh 4 — menyamakan penyebut
