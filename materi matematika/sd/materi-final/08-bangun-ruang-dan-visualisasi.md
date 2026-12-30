@@ -147,6 +147,13 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 - **Bangun dari bagian:** jumlah bagian boleh dijumlah jika tidak tumpang tindih; jika ada bagian bersama, hitung sekali.
 - **Rekonstruksi:** jika data tidak cukup, nyatakan banyak kemungkinan atau “tidak dapat ditentukan”; jangan menebak.
 
+
+## Riset pedagogi dan keputusan penerapan
+1. **IES/What Works Clearinghouse (2021), _Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades_**, Recommendation 1–3: instruksi sistematis, bahasa matematika yang jelas, dan representasi konkret/semi-konkret yang dipilih sesuai konsep. Sumber ini khususnya membahas intervensi K–6; digunakan sebagai dukungan pedagogi, bukan norma cakupan TKA. https://ies.ed.gov/ncee/wwc/PracticeGuide/26
+2. **Education Endowment Foundation (2022 update), _Improving Mathematics in Key Stages 2 and 3_**, Recommendation 2–4: penggunaan representasi/manipulatif dengan tujuan dan sebagai scaffold yang dapat dilepas; strategi pemecahan masalah dan worked examples; koneksi fakta, prosedur, dan konsep serta pemilihan strategi. Sumber ini berasal dari konteks Inggris KS2–KS3 dan diadaptasi secara kritis, bukan aturan TKA Indonesia. https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3
+3. **Penerapan pada bab ini:** Penerapan: mulai dari kubus satuan nyata, lanjutkan ke denah tinggi/kisi dan tampak 2D, lalu notasi jumlah/proyeksi. Worked example membandingkan penjumlahan denah dengan maksimum proyeksi; representasi dipilih untuk menyingkap struktur, bukan sekadar dekorasi.
+
+
 ## Batas kompleksitas
 | Lapisan | Cakupan | Keputusan |
 |---|---|---|
