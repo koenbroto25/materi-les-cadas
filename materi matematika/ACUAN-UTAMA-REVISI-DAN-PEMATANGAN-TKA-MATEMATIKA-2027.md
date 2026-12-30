@@ -1,0 +1,445 @@
+# ACUAN UTAMA REVISI DAN PEMATANGAN MATERI TKA MATEMATIKA SD & SMP 2027
+
+> **ATURAN DOKUMEN — WAJIB DIPATUHI:** Untuk saat ini hanya boleh ada **SATU DOKUMEN ACUAN**, kecuali ada izin eksplisit dari pengguna. Dokumen ini adalah satu-satunya dokumen acuan. Semua analisis, temuan, gap, keputusan, roadmap, koreksi, status pekerjaan, dan hasil QA wajib dicatat dengan memperbarui dokumen ini. Jangan membuat README, roadmap terpisah, changelog terpisah, dokumen mapping, QA report, checklist, spesifikasi H5P, issue, maupun dokumen lain tanpa izin. Dua file HTML yang diunggah pengguna adalah **file sumber materi**, bukan dokumen acuan tambahan, dan harus tetap disimpan apa adanya. Jangan mengubah HTML, membuat H5P, menambah file lain, memecah materi, membuat branch lain, atau melakukan deployment tanpa izin pengguna.
+>
+> **Kaidah repo:** gunakan satu branch `main`; folder semua materi ini adalah `materi matematika/`; jangan pisahkan SD dan SMP ke folder tingkat atas berbeda. Satu dokumen acuan ini adalah sumber status/keputusan untuk seluruh pekerjaan berikutnya.
+
+**Repository:** https://github.com/koenbroto25/materi-les-cadas  
+**Branch:** `main`  
+**Folder:** `materi matematika/`  
+**Tanggal baseline:** 30 Desember 2026  
+**Status:** Acuan revisi dan pematangan; belum merupakan materi final atau persetujuan produksi.
+
+---
+
+## 1. Tujuan
+
+Mengembangkan materi Matematika TKA SD dan SMP yang tepat cakupan, benar secara matematika, mudah dipahami, melatih pengetahuan/pemahaman, aplikasi dan penalaran, serta siap dikembangkan menjadi LMS/H5P setelah melalui verifikasi dan persetujuan.
+
+Prinsip utama:
+- konsep dipahami sebelum trik/cara cepat;
+- representasi konkret, visual, tabel, diagram, dan simbol dihubungkan secara eksplisit;
+- setiap rumus dijelaskan makna serta syarat penggunaannya;
+- semua hasil perhitungan diperiksa independen;
+- setiap topik melatih pemahaman, aplikasi, dan penalaran sesuai kerangka;
+- konten induk tervalidasi dahulu, baru diproduksi menjadi aktivitas LMS/H5P.
+
+## 2. Berkas sumber
+
+Dua file HTML harus disimpan persis seperti diunggah, tidak diedit dalam fase baseline ini.
+
+| File | Keterangan | Ukuran asli |
+|---|---|---:|
+| `rangkuman materi tka matematika SD.html` | Master Matematika TKA SD, daftar dan uraian 15 subbab | 68.191 byte |
+| `rangkuman materi tka matematika SMP.html` | Master Matematika TKA SMP, uraian subbab | 71.015 byte |
+
+Pemeriksaan sumber: keduanya UTF-8. File SD mencantumkan 15 subbab dan daftar aktualnya 15. File SMP menyebut “15 Sub Bab Lengkap” tetapi daftar aktual berisi **17 subbab** (1.1–1.3, 2.1–2.6, 3.1–3.6, 4.1–4.2). Perbaiki judul/jumlah tersebut hanya pada tahap revisi yang diizinkan.
+
+## 3. Sumber resmi dan ketentuan TKA
+
+### 3.1 Acuan primer yang diperiksa
+
+1. Halaman resmi Pusmendik — kerangka TKA Matematika SD: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
+2. Halaman resmi Pusmendik — kerangka TKA Matematika SMP: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+3. Peraturan Kepala BSKAP Nomor 47 Tahun 2025 tentang Kerangka Asesmen TKA SD/MI dan SMP/MTs: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
+4. Buletin Asesmen Pusmendik Vol. 27 Tahun 2025: https://pusmendik.kemendikdasmen.go.id/uploads/buletin/2025_12_Buletin_Asesmen_Vol_27_2025.pdf
+5. Siaran pers Kemendikdasmen tentang TKA 2027: https://www.kemendikdasmen.go.id/download/file/2391
+
+### 3.2 Muatan dan kompetensi
+
+**SD:** elemen Bilangan, Geometri dan Pengukuran, serta Data. Kerangka menyatakan kemampuan pengetahuan matematika, representasi matematis, penalaran, pemecahan masalah, dan koneksi matematis. Materi disajikan dalam konteks matematika maupun keseharian.
+
+**SMP:** elemen Bilangan, Aljabar, Geometri dan Pengukuran, serta Data dan Peluang. Penggunaan logika matematika diintegrasikan pada tiap elemen; soal dapat memakai konteks matematika dan keseharian.
+
+TKA tidak hanya menguji hitung rutin. Perlu latihan pada level Pengetahuan dan Pemahaman, Aplikasi, dan Penalaran. Proses berpikir dapat meliputi menghitung, memahami informasi, mengidentifikasi/mengelompokkan, memodelkan, memecahkan masalah, mengevaluasi strategi, menyimpulkan, dan melakukan generalisasi sesuai jenjang dan sub-elemen.
+
+### 3.3 Jadwal TKA 2027
+
+Siaran pers resmi Kemendikdasmen yang diperiksa pada 30 Desember 2026 menyatakan:
+- SMP/MTs: **29 Maret–1 April 2027**;
+- SD/MI: **5–8 April 2027**;
+- pengumuman hasil: **10 Mei 2027**.
+
+Sumber: https://www.kemendikdasmen.go.id/download/file/2391
+
+Tanggal ini menggantikan tanggal yang sempat disebut di analisis percakapan sebelumnya. Verifikasi ulang sumber pemerintah sebelum menyusun kalender rinci karena jadwal bisa diperbarui. Jangan menyebut adanya kisi-kisi khusus 2027 yang menggantikan kerangka resmi tanpa menemukan dokumen resmi yang eksplisit.
+
+## 4. Audit cakupan materi SD
+
+| Subbab sumber SD | Status awal | Temuan dan arahan |
+|---|---|---|
+| 1.1 Pecahan Senilai | Sesuai | Perkuat gambar, batang pecahan, garis bilangan, dan simbol. |
+| 1.2 Perbandingan dan Pengurutan Pecahan | Sesuai | Ajarkan alasan perbandingan, bukan hanya kali silang. |
+| 1.3 Relasi Bentuk Pecahan | Sesuai | Hubungkan pecahan sederhana, desimal, persen melalui representasi. |
+| 1.4 Operasi Bilangan Cacah | Sesuai | Tambah operasi kombinasi, interpretasi sisa, dan konteks. |
+| 1.5 Operasi Bilangan Pecahan | Perlu revisi batasan | Kerangka SD menyebut tambah/kurang pecahan serta kali/bagi pecahan dengan bilangan asli. Contoh pecahan × pecahan dan pecahan ÷ pecahan bukan contoh utama keterampilan eksplisit tersebut. |
+| 1.6 KPK, FPB, dan Faktor | Sesuai | Perkaya pemodelan kontekstual dan interpretasi. |
+| 2.1 Bangun Datar | Sebagian sesuai | Pastikan ragam bentuk dan sifat yang perlu dikenali tertangani. |
+| 2.2 Bangun Ruang dan Visualisasi | Perlu penguatan besar | Kompetensi eksplisit mencakup konstruksi bangun ruang dan visualisasi spasial dari depan, atas, samping. Sumber lebih banyak menghafal sisi/rusuk/titik sudut. |
+| 2.3 Satuan Panjang | Sesuai, perlu integrasi | Hubungkan konversi dengan estimasi dan masalah pengukuran. |
+| 2.4 Satuan Volume dan Berat | Tidak lengkap | Lengkapi satuan pengukuran yang relevan; bedakan massa dan berat secara ilmiah. Liter/ml bukan satu-satunya representasi volume. |
+| 2.5 Waktu dan Kecepatan | Sesuai, perlu pendalaman | Perkuat pemodelan durasi dan laju dalam konteks. |
+| 2.6 Keliling, Luas, dan Volume | Tidak lengkap | Pemetaan rumus/konteks bangun datar dan bangun ruang belum cukup; periksa per bagian terhadap kerangka aktif. |
+| 2.7 Sudut dan Penaksiran | Sebagian sesuai | Soal penaksiran membutuhkan gambar/stimulus visual yang nyata dan jelas. |
+| 3.1 Penyajian Data | Tidak lengkap | Perkuat tabel, piktogram, diagram batang, dan representasi eksplisit lain pada matriks aktif. |
+| 3.2 Interpretasi Data | Perlu pendalaman | Lebihkan membaca, membandingkan, menyimpulkan, dan menggunakan data; jangan otomatis memasukkan seluruh statistik SMP ke inti SD. |
+
+### 4.1 Batasan khusus operasi pecahan SD
+
+Kerangka resmi mencantumkan:
+- pecahan senilai menggunakan gambar dan simbol;
+- perbandingan dan pengurutan pecahan;
+- relasi pecahan sederhana, desimal, dan persen;
+- operasi empat hitung bilangan cacah;
+- tambah/kurang pecahan;
+- kali/bagi pecahan dengan bilangan asli;
+- kelipatan, faktor, KPK, FPB bilangan asli.
+
+Arahan: pertahankan tambah pecahan; tambah pengurangan; tambah contoh pecahan dikali bilangan asli dan pecahan dibagi bilangan asli. Contoh (2/5 	imes 3/4) serta (3/4 div 1/2) benar secara matematika, tetapi jangan dipakai sebagai contoh inti kompetensi pecahan TKA SD yang dinyatakan eksplisit. Bila ingin dipertahankan, labeli sebagai pengayaan dan minta persetujuan pemilik materi.
+
+### 4.2 Visualisasi spasial SD
+
+Buat stimulus yang menguji:
+- tampak depan, atas, dan samping;
+- membangun atau membaca susunan kubus satuan;
+- jumlah kubus jika seluruh informasi memadai;
+- hubungan representasi 3D dan 2D.
+
+Gambar harus disertakan, tidak ambigu, dan semua informasi yang dibutuhkan terlihat.
+
+## 5. Audit cakupan materi SMP
+
+| Subbab sumber SMP | Status awal | Temuan dan arahan |
+|---|---|---|
+| 1.1 Sifat Bilangan | Tidak lengkap | Tambahkan perbandingan/sifat bilangan, operasi, faktorisasi prima, bilangan rasional/irasional, pangkat bulat, bentuk akar, notasi ilmiah. |
+| 1.2 Estimasi | Sesuai, perlu pendalaman | Tambah angka kompatibel, pemeriksaan kewajaran, estimasi batas, alasan pemilihan pembulatan. |
+| 1.3 Rasio | Perlu perluasan | Cakup skala, proporsi, laju perubahan, senilai dan berbalik nilai. |
+| 2.1 Persamaan Linear | Sesuai | Pastikan fokus pada persamaan linear satu variabel dan pemodelan. |
+| 2.2 Pertidaksamaan Linear | Sesuai | Fokus satu variabel; perhatikan domain/arti variabel di soal kontekstual. |
+| 2.3 SPLDV | Sesuai | Tambah interpretasi solusi dan pemodelan. |
+| 2.4 Operasi Aljabar | Perlu konsistensi | Cakup bentuk aljabar dan sifat komutatif, asosiatif, distributif; tambah contoh non-rutin. |
+| 2.5 Fungsi | Tidak lengkap | Tambahkan relasi, domain, kodomain, range, diagram panah, tabel, pasangan berurutan, grafik/representasi sesuai matriks. |
+| 2.6 Barisan Bilangan | Tidak lengkap | Kerangka mencantumkan barisan berhingga dan deret berhingga; sumber hanya mengajarkan pola/suku ke-n. |
+| 3.1 Sudut | Sesuai, perlu kelengkapan visual | Perkuat sudut garis berpotongan, sejajar/transversal, sudut segitiga, notasi dan diagram. |
+| 3.2 Pythagoras | Sesuai | Tambah konteks/pemodelan dan verifikasi kecukupan variasi soal. |
+| 3.3 Kesebangunan | Perlu revisi konsep | Tambahkan kekongruenan; kriteria kesebangunan AA, SAS, SSS dengan korespondensi yang benar. |
+| 3.4 Bangun Ruang | Tidak lengkap | Kerangka menyebut jaring-jaring prisma, tabung, limas, kerucut. Sumber dominan unsur sisi/rusuk/titik sudut. |
+| 3.5 Transformasi Geometri | Perlu verifikasi batasan | Jangan memberi porsi inti tanpa memeriksa matriks TKA aktif. Jika tidak eksplisit, pertimbangkan prasyarat/pengayaan. |
+| 3.6 Luas dan Volume Bangun Ruang | Perlu verifikasi cakupan | Rumus umum tabung, kerucut, bola pada prinsipnya benar; verifikasi bagian yang termasuk batasan TKA aktif sebelum menjadikannya inti. |
+| 4.1 Statistika | Perlu perluasan | Perkuat interpretasi/perbandingan dua kelompok data bila tercantum pada matriks aktif. |
+| 4.2 Peluang | Perlu pendalaman | Tambahkan frekuensi relatif/empiris; bedakan peluang teoretis dan hasil percobaan. |
+
+Setiap subtopik nantinya harus diberi klasifikasi: **inti TKA eksplisit**, **prasyarat/pendukung**, atau **pengayaan**. Materi kurikulum sekolah yang lebih luas tidak otomatis menjadi kisi-kisi eksplisit TKA, namun juga tidak otomatis harus dihapus.
+
+## 6. Audit teori, definisi, soal, dan hitungan — temuan konkret
+
+Banyak hitungan yang tercantum telah menghasilkan jawaban benar, tetapi belum ada sertifikasi bahwa seluruh butir telah diverifikasi secara formal satu per satu. Daftar di bawah ini mencatat temuan awal.
+
+### 6.1 SD
+
+| Topik | Temuan | Arahan |
+|---|---|---|
+| Relasi bentuk pecahan | Kalimat pecahan campuran “dipakai kalau pembilang lebih besar dari penyebut” terlalu sederhana. | Jelaskan pecahan tak wajar dan bentuk campuran sebagai representasi nilai yang sama. |
+| Operasi pecahan | Contoh × pecahan dan ÷ pecahan tidak sesuai sebagai contoh utama batasan eksplisit TKA SD. | Ganti dengan operasi pecahan terhadap bilangan asli atau pindahkan ke pengayaan setelah persetujuan. |
+| Bangun datar | Definisi trapesium “tepat satu pasang sisi sejajar” bergantung konvensi inklusif/eksklusif. | Nyatakan dan gunakan konvensi yang konsisten dengan sumber kurikulum rujukan. |
+| Bangun ruang | Istilah rusuk tabung/kerucut bergantung definisi rusuk lengkung pada konvensi sekolah. | Nyatakan istilah secara konsisten; bedakan rusuk lengkung dan garis lurus bila relevan. |
+| Volume/massa | 1 ml = 1 gram hanya pendekatan untuk air dalam kondisi biasa; tidak berlaku umum untuk minyak atau benda lain. Massa dan berat tercampur. | Nyatakan batas pendekatan air; gunakan istilah massa secara ilmiah dan jelaskan bahasa sehari-hari. |
+| Taksiran sudut | “L terbalik sedikit melebar” tidak dapat diverifikasi tanpa gambar. | Sertakan stimulus visual atau ubah menjadi pertanyaan konseptual. |
+| Penyajian data | Soal “diagram batang yang benar” tidak menyertakan gambar/pilihan diagram; ada salah ketik “Digram Garis”. | Lengkapi diagram/pilihan dan perbaiki ejaan. |
+| Interpretasi data | Perhitungan mean/median/modus pada contoh benar, tetapi interpretasi dan kesimpulan dari data sedikit. | Tambahkan soal mengambil kesimpulan yang didukung/tidak didukung data. |
+
+Pemeriksaan hitung SD yang sudah dilakukan:
+- (24	imes15=360) benar.
+- (156div12=13) benar.
+- sisa (48div7=6) benar.
+- (1/3+1/4=7/12) benar.
+- (2/5	imes3/4=3/10) benar secara matematika, tetapi bukan contoh inti TKA SD yang sesuai batasan tersebut.
+- (3/4div1/2=3/2) benar secara matematika, tetapi bukan contoh inti TKA SD yang sesuai batasan tersebut.
+- KPK(4,6,8)=24; FPB(24,36)=12 benar.
+- jumlah panjang semua rusuk balok 6×4×3: (4(6+4+3)=52) cm benar.
+- 2,5 L=2.500 ml; 3.500 kg=3,5 ton benar.
+- durasi 08.45–11.20=2 jam 35 menit benar.
+- volume akuarium 50×30×40=60.000 cm³=60 L benar.
+- 25% dari 80=20; total penjualan buah=100 kg benar.
+- mean 70,80,60,90,75=75; median data tinggi 149 cm benar.
+
+### 6.2 SMP
+
+| Topik | Temuan | Arahan |
+|---|---|---|
+| Estimasi harga | 23 kg dibulatkan ke 20 kg dan Rp12.500 ke Rp10.000 menghasilkan Rp200.000, sedangkan nilai sebenarnya Rp287.500. Terlalu kasar/bias tanpa penjelasan tujuan. | Pilih pembulatan yang lebih representatif atau jelaskan sebagai estimasi kasar/batas bawah. |
+| Estimasi penjumlahan | Pembulatan masing-masing 7.506→7.500 dan 2.491→2.500 menghasilkan 10.000. Benar untuk estimasi per bilangan; jumlah eksak 9.997 yang dibulatkan ke ratusan juga 10.000. | Perjelas redaksi: pembulatan masing-masing bilangan sebelum menjumlahkan. |
+| Pertidaksamaan geometri | Hasil (x<4) benar secara aljabar, tetapi lebar (x) dan panjang (2x+3) harus positif. | Jawaban lengkap: (0<x<4). |
+| Aturan tanda pertidaksamaan | “Kalau ketemu negatif, tanda harus dibalik” terlalu umum. | Nyatakan pembalikan hanya terjadi ketika kedua ruas dikali/dibagi bilangan negatif. |
+| Kesebangunan | “Sisi sebanding” harus menyebut seluruh sisi yang bersesuaian; korespondensi sudut harus tepat. | Ajarkan AA, SAS, SSS dan pasangan yang bersesuaian. Bedakan kongruen dan sebangun. |
+| Jaring-jaring kerucut | Selimut kerucut bukan selalu setengah lingkaran. Secara umum selimut menjadi juring lingkaran. | Perbaiki definisi dan jelaskan sudut pusat bergantung ukuran kerucut. |
+| Transformasi | Rotasi disebut tetapi tidak ada rumus/contoh. | Lengkapi hanya bila diputuskan relevan terhadap kerangka aktif atau beri label pengayaan. |
+| Luas/volume | Contoh hanya volume tabung, volume kerucut, luas permukaan bola. | Petakan tiap rumus terhadap kerangka aktif; hindari klaim seluruhnya inti tanpa bukti. |
+| Statistika | Contoh mean/median/modus/range satu dataset; belum ada pembandingan dua kelompok. | Tambah analisis komparatif jika sesuai kerangka aktif. |
+| Peluang | Peluang teoritis dan frekuensi harapan ada; frekuensi relatif/empiris belum ada. | Tambahkan data percobaan dan bandingkan frekuensi relatif dengan peluang teoretis. |
+| Jumlah subbab | Judul menyebut 15, daftar aktual 17. | Rekonsiliasi judul/metadata pada revisi yang diizinkan. |
+
+Pemeriksaan hitung SMP yang sudah dilakukan:
+- 25×17×4=1.700 benar.
+- 99×15=1.485 benar.
+- 48×53≈50×50=2.500 benar sebagai estimasi pembulatan puluhan; nilai eksak 2.544.
+- 8 buku dari harga 5 buku Rp25.000 = Rp40.000 benar.
+- 12 pekerja×10 hari=120 hari-orang; 15 pekerja memerlukan 8 hari, dengan asumsi produktivitas tetap, benar.
+- skala 1:500.000, jarak peta 4 cm=20 km benar.
+- 5x−12=3x+4 menghasilkan x=8 benar.
+- SPLDV x+y=10 dan x−y=4 menghasilkan x=7,y=3 benar.
+- SPLDV 2x+3y=12 dan x+y=5 menghasilkan x=3,y=2 benar.
+- 4x(x+3)=4x²+12x benar.
+- f(4)=7 untuk 3x−5; a=4 untuk f(a)=9 pada 2a+1; h(−3)=11 benar.
+- aritmetika U10=39; geometri U6=486; 55 adalah suku ke-11 benar.
+- sudut dalam sepihak 70° menghasilkan 110°; sudut segitiga ketiga 70° benar.
+- Pythagoras 6-8-10, 5-12-13, dan tangga 3-4-5 benar.
+- rasio sisi 2:3 membuat rasio luas 4:9; luas besar 45 cm² jika luas kecil 20 cm² benar.
+- tinggi pohon dari bayangan 15 m benar.
+- EF=15 cm benar jika korespondensi A↔D, B↔E, C↔F dinyatakan.
+- prisma segiempat 6 sisi/12 rusuk/8 titik; limas segitiga 4/6/4; limas 5 sisi =8 rusuk/5 titik benar.
+- translasi (5,1), refleksi terhadap Y menjadi (2,4), dilatasi koordinat faktor 2 benar.
+- volume tabung 1.540 cm³; volume kerucut 301,44 cm³; luas permukaan bola 2.464 cm² benar.
+- mean 80; median 162,5; modus 12; range 3 benar.
+- peluang dadu genap 1/2; bola biru 3/10; frekuensi harapan koin 50 dari 100 benar dengan asumsi adil.
+
+**Batas audit:** temuan hitung ini adalah pemeriksaan contoh yang terbaca dan struktur isi, bukan bukti semua butir sudah diuji otomatis. Fase QA harus memeriksa setiap butir, termasuk jawaban, satuan, pembulatan, stimulus, dan kemungkinan multi-tafsir.
+
+## 7. Standar validasi cara cepat
+
+Setiap cara cepat harus mencantumkan:
+1. prinsip/sifat matematika yang mendasari;
+2. kondisi/batas penggunaan;
+3. penjelasan atau bukti singkat;
+4. contoh penggunaan;
+5. potensi kondisi saat metode tidak tepat/tidak efisien;
+6. cara mengecek hasil;
+7. metode konseptual/alternatif.
+
+Metode yang pada prinsipnya sahih, dengan syarat tepat:
+- kali silang membandingkan pecahan dengan penyebut positif;
+- penyamaan penyebut memakai KPK;
+- pengelompokan perkalian memakai komutatif/asosiatif;
+- 99=100−1 memakai distributif;
+- membagi pecahan dengan mengalikan kebalikan pembagi (pembagi bukan nol);
+- KPK untuk jadwal berulang dengan periode tetap;
+- FPB untuk pembagian maksimum sama rata;
+- total kerja tetap pada perbandingan berbalik nilai hanya jika produktivitas dan kondisi konstan;
+- eliminasi/substitusi SPLDV;
+- substitusi fungsi;
+- tripel Pythagoras;
+- rasio luas adalah kuadrat rasio sisi pada bangun sebangun.
+
+Perbaikan redaksi:
+- tanda pertidaksamaan dibalik hanya ketika kedua ruas dikali/dibagi bilangan negatif;
+- pecahan campuran dijelaskan melalui pecahan tak wajar;
+- estimasi harus mempertimbangkan tujuan dan ketelitian;
+- 1 ml≈1 g hanya sebagai pendekatan massa air;
+- kali silang bukan pengganti pemahaman visual pecahan;
+- rasio kesebangunan harus menetapkan korespondensi.
+
+## 8. Riset pedagogi dan metode pengajaran
+
+### 8.1 Concrete–Representational–Abstract (CRA)
+Urutan:
+1. Concrete: benda/manipulatif (kertas lipat, fraction strips, kubus satuan, alat ukur).
+2. Representational: gambar, diagram, garis bilangan, tabel, jaring-jaring.
+3. Abstract: simbol, operasi, rumus, notasi formal.
+
+CRA bukan aturan bahwa semua soal harus memakai benda fisik; pilih representasi yang membantu dan kurangi dukungan bertahap.
+
+### 8.2 Worked examples dan faded guidance
+- Tampilkan contoh lengkap dengan alasan tiap langkah.
+- Berikan contoh kedua dengan beberapa langkah dikosongkan.
+- Lanjutkan latihan mandiri.
+- Variasikan konteks setelah prosedur dipahami.
+
+### 8.3 Error analysis
+Berikan contoh kesalahan siswa yang realistis. Minta siswa menentukan salah/benar, menunjukkan langkah salah, menerangkan miskonsepsi, memperbaiki dan memeriksa kembali. Misalnya (1/2+1/3=2/5), gunakan gambar untuk menjelaskan mengapa penyebut tidak dijumlah langsung.
+
+### 8.4 Retrieval practice dan spaced review
+- Sisipkan kuis singkat materi lama pada sesi berikutnya.
+- Campur materi terdahulu dengan materi baru secara bertahap.
+- Gunakan kuis kumulatif per rumpun.
+- Ulangi prasyarat yang sering terlupakan, dengan umpan balik bermakna.
+
+### 8.5 Penalaran dan konteks
+Setiap topik idealnya mempunyai soal representasi/identifikasi, prosedural, aplikasi konteks, penalaran/non-rutin, serta evaluasi strategi atau analisis kesalahan. Sesuaikan proporsi dengan kompetensi, bukan kuota tetap.
+
+### 8.6 Referensi pedagogi
+- EEF, *Improving Mathematics in Key Stages 2 and 3*: https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/maths-ks-2-3
+- IES, *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades*: https://ies.ed.gov/ncee/wwc/PracticeGuide/26
+- EEF Teaching and Learning Toolkit — Maths: https://educationendowmentfoundation.org.uk/education-evidence/teaching-learning-toolkit/maths
+
+Metode ini adalah rekomendasi pedagogis berbasis riset, bukan jaminan peningkatan skor tanpa evaluasi. Pilih sesuai usia, prasyarat, dan tujuan.
+
+## 9. Standar struktur satu unit materi
+
+Pada tahap revisi yang diizinkan, setiap subbab sebaiknya berisi:
+1. Identitas topik, elemen, sub-elemen dan status cakupan.
+2. Tujuan belajar terukur.
+3. Prasyarat.
+4. Pemantik/konteks.
+5. Konsep inti dalam bahasa siswa.
+6. Representasi visual/model.
+7. Definisi, sifat, rumus dan syarat penggunaan.
+8. Contoh penyelesaian dengan alasan setiap langkah.
+9. Cara cepat yang terbukti dan memiliki batasan.
+10. Kesalahan umum/miskonsepsi.
+11. Latihan pemahaman, aplikasi, dan penalaran.
+12. Pembahasan dan umpan balik.
+13. Ringkasan dan retrieval practice.
+14. Status QA.
+
+Panjang materi boleh berbeda. Akurasi dan tujuan belajar lebih penting daripada jumlah halaman.
+
+## 10. Standar bank soal
+
+Setiap butir nantinya mempunyai:
+- ID;
+- jenjang, elemen, sub-elemen, topik;
+- tujuan belajar;
+- label inti TKA/prasyarat/pengayaan;
+- level kognitif;
+- stimulus/informasi lengkap;
+- tipe soal dan opsi;
+- kunci;
+- pembahasan;
+- alasan pengecoh;
+- kesulitan/waktu internal jika dibutuhkan;
+- sumber atau dasar konstruksi;
+- status pemeriksaan matematika dan editorial.
+
+Kriteria:
+- soal dapat dijawab dari informasi yang tersedia;
+- gambar yang dirujuk harus benar-benar ada;
+- satuan, notasi, tanda desimal, dan pembulatan konsisten;
+- kunci tidak ambigu;
+- pengecoh merepresentasikan miskonsepsi masuk akal;
+- soal penalaran meminta analisis, evaluasi, generalisasi, atau kesimpulan, bukan sekadar hitungan panjang;
+- kunci dan pembahasan dihitung/verifikasi secara independen.
+
+## 11. Rencana H5P/LMS — belum dimulai dan perlu persetujuan
+
+H5P belum dibuat. Setelah materi induk disetujui dan lulus QA, opsi:
+- Interactive Book untuk satu unit;
+- Course Presentation untuk penjelasan bertahap;
+- Drag and Drop untuk relasi/klasifikasi;
+- Image Hotspots untuk geometri;
+- Fill in the Blanks untuk melengkapi langkah;
+- Multiple Choice untuk cek pemahaman dan miskonsepsi;
+- Question Set untuk evaluasi campuran;
+- Interactive Video untuk checkpoint.
+
+Aktivitas harus mempunyai tujuan belajar dan umpan balik yang menjelaskan alasan. Visual perlu jelas, kontras, label terbaca, tidak hanya mengandalkan warna. Uji keyboard, teks alternatif, navigasi, skor, pelaporan, dan kompatibilitas LMS pada tahap integrasi. H5P adalah lapisan interaksi; materi induk tervalidasi tetap sumber kebenaran.
+
+## 12. Roadmap terpadu (dipelihara di dokumen ini; jangan dibuat file roadmap terpisah)
+
+| Fase | Pekerjaan | Catatan/keluaran di dokumen ini | Gerbang |
+|---|---|---|---|
+| Phase 0 — Baseline | Inventaris, simpan sumber, mapping awal, audit gap | Audit dan daftar temuan di atas | Berkas sumber utuh dan temuan awal tercatat |
+| Phase 1 — Kurikulum | Rekonsiliasi setiap topik dengan matriks resmi | Perbarui tabel cakupan | Status inti/prasyarat/pengayaan jelas |
+| Phase 2 — Mathematical QA | Periksa semua teori, definisi, rumus, cara cepat dan hitungan | Catat koreksi dan bukti | Tidak ada kesalahan kritis; setiap butir punya status |
+| Phase 3 — Pedagogy | Perbaiki penjelasan, urutan konsep dan visual | Catat hasil review topik | Sesuai usia/prasyarat dan dapat dipahami |
+| Phase 4 — Assessment | Susun/perbaiki soal dan pembahasan | Catat mutu bank soal | Stimulus, kunci, pengecoh, level tervalidasi |
+| Phase 5 — H5P preparation | Storyboard dan pemetaan aktivitas | Catat spesifikasi/status di sini | Disetujui pengguna sebelum produksi |
+| Phase 6 — Acceptance | Audit kurikulum, matematika, pedagogi, soal, aksesibilitas, LMS | Catat hasil final di sini | Semua gate lulus dan pengguna menyetujui |
+
+Pekerjaan paralel setelah struktur dan batasan disepakati: stream kurikulum SD/SMP, QA matematika SD/SMP, pedagogi, dan asesmen. Ketergantungan harus dihormati: finalisasi konten menunggu cakupan resmi dan definisi topik.
+
+## 13. Kriteria penerimaan topik
+
+| Pemeriksaan | Kriteria lulus |
+|---|---|
+| Kurikulum | Ada acuan resmi; label inti/prasyarat/pengayaan jelas |
+| Tujuan | Terukur |
+| Prasyarat | Dinyatakan dan tidak ada lompatan konsep |
+| Definisi | Benar dan tidak ambigu |
+| Rumus/sifat | Benar; simbol, satuan, dan syarat jelas |
+| Hitungan | Dicek ulang independen |
+| Cara cepat | Sahih, dibuktikan dan dibatasi syaratnya |
+| Representasi | Visual/diagram konsisten dengan simbol |
+| Contoh | Menjelaskan alasan, bukan hanya prosedur |
+| Latihan | Memuat pemahaman, aplikasi, penalaran |
+| Kunci | Pembahasan dan distraktor konsisten |
+| Bahasa | Sederhana dan istilah konsisten |
+| Aksesibilitas | Visual terbaca, label/alt text, tidak hanya warna |
+| H5P | Tujuan, interaksi, feedback, tracking benar (tahap produksi) |
+| Status | Reviewer/tanggal/bukti dicatat |
+
+Status: `NOT_STARTED`, `IN_REVIEW`, `REVISION_REQUIRED`, `VERIFIED`, `READY_FOR_LMS`, `BLOCKED`. Status kurikulum, matematika, pedagogi dan produksi harus dilaporkan terpisah.
+
+## 14. Prioritas
+
+**P0 — wajib sebelum klaim sesuai TKA**
+
+SD:
+1. Perbaiki batasan operasi pecahan.
+2. Lengkapi visualisasi spasial tampak depan/atas/samping.
+3. Tambahkan representasi/konstruksi bangun ruang.
+4. Lengkapi pengukuran dan satuan volume/massa.
+5. Petakan luas/keliling/volume dengan benar sesuai matriks.
+6. Pastikan data dan interpretasinya lengkap.
+
+SMP:
+1. Lengkapi bilangan real, faktorisasi prima, pangkat bulat, akar dan notasi ilmiah.
+2. Lengkapi rasio: skala, proporsi, laju perubahan, senilai/berbalik nilai.
+3. Lengkapi domain/kodomain/range dan representasi fungsi.
+4. Lengkapi barisan dan deret berhingga.
+5. Lengkapi kekongruenan/kesebangunan, Pythagoras, relasi sudut, jaring-jaring bangun ruang.
+6. Lengkapi data/peluang sesuai matriks aktif.
+
+**P1 — matematika dan pedagogi**
+1. Koreksi jaring-jaring kerucut menjadi juring, bukan selalu setengah lingkaran.
+2. Perbaiki domain pertidaksamaan.
+3. Perjelas kriteria kesebangunan/kekongruenan.
+4. Perbaiki estimasi terlalu kasar dan redaksi.
+5. Perjelas pecahan campuran, massa/berat, dan pendekatan ml-gram.
+6. Lengkapi stimulus visual hilang.
+7. Perbaiki ejaan, notasi, satuan.
+8. Terapkan CRA, worked examples, faded guidance, error analysis dan spaced review.
+
+**P2 — produksi mutu (belum dilakukan)**
+1. Bank soal terstruktur dan pembahasan.
+2. Aset visual orisinal.
+3. Storyboard H5P.
+4. Uji aksesibilitas dan UX.
+5. Uji integrasi LMS hanya setelah diizinkan.
+
+## 15. Status baseline
+
+| Area | Status | Catatan |
+|---|---|---|
+| Repository | Tersedia | Repo baru/kosong saat baseline; default branch `main` |
+| Folder materi matematika | Baseline | Semua file ditempatkan di folder tunggal |
+| HTML SD | Sumber tersimpan | Tidak diedit |
+| HTML SMP | Sumber tersimpan | Tidak diedit |
+| Audit kerangka TKA | IN_REVIEW | Halaman resmi/regulasi diperiksa 30 Desember 2026 |
+| Audit hitungan | IN_REVIEW | Banyak sampel benar, belum seluruh butir diuji formal |
+| Teori/definisi | REVISION_REQUIRED | Temuan SD dan SMP dicatat |
+| Cakupan SD | REVISION_REQUIRED | Batasan pecahan, visualisasi, pengukuran, data |
+| Cakupan SMP | REVISION_REQUIRED | Sejumlah sub-elemen resmi belum cukup |
+| Pedagogi | REVISION_REQUIRED | Bahasa komunikatif baik; perlu visual, penalaran dan error analysis |
+| Bank soal | NOT_STARTED | Contoh saat ini belum merupakan bank soal terstruktur |
+| H5P | NOT_STARTED | Belum diproduksi |
+| Integrasi LMS | NOT_STARTED | Belum dimulai |
+| Persetujuan revisi/publikasi | BLOCKED | Belum diberikan |
+
+## 16. Keputusan terbuka
+
+1. Topik yang tidak disebut eksplisit dalam matriks TKA aktif akan diputuskan sebagai prasyarat/pengayaan atau dipertahankan berdasarkan bukti resmi.
+2. Tetapkan konvensi definisi trapesium sesuai buku/kurikulum rujukan.
+3. Tetapkan bahasa massa/berat yang akurat sekaligus sesuai tingkat SD.
+4. Tetapkan rumus luas/volume inti berdasarkan matriks aktif, bukan asumsi.
+5. Tetapkan blueprint jumlah/komposisi soal setelah cakupan final.
+6. Tentukan format sumber konten jangka panjang; jangan membuat format/file baru sebelum izin.
+7. Tentukan gerbang persetujuan sebelum HTML direvisi dan H5P diproduksi.
+
+## 17. Catatan perubahan (bagian dari dokumen ini; bukan file terpisah)
+
+- **30 Desember 2026 — Baseline awal:** catat dua HTML sumber, batas satu dokumen acuan, hasil audit cakupan SD/SMP, temuan teori/hitungan, metode pedagogi, sumber resmi, prioritas, roadmap, dan QA.
+- Pembaruan selanjutnya ditambahkan di bagian ini dan pada tabel/status terkait. Dilarang membuat changelog lain.
+
+---
+
+**Instruksi operasional:** Sebelum melanjutkan pekerjaan, baca dokumen ini. Semua pembaruan dicatat di sini. Jangan menambah dokumen/file lain, mengedit HTML sumber, membuat H5P, membuat branch, atau deploy tanpa persetujuan eksplisit pengguna.
