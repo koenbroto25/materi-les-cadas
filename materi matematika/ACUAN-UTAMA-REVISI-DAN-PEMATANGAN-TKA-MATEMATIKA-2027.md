@@ -2432,3 +2432,36 @@ Gunakan status: DRAF GENERASI; ON PROGRESS; BELUM DIAUDIT; BELUM LULUS; LULUS AU
 
 ### J. Batch revisi pertama
 Revisi desain pertama mencakup SD 1.1 Pecahan Senilai, SD 1.2 Perbandingan dan Pengurutan Pecahan, SD 1.3 Relasi Bentuk Pecahan beserta prompt audit pasangannya. Tiga materi saling menjadi rantai: makna pecahan/prasyarat → pecahan senilai → perbandingan/pengurutan → relasi representasi. Periksa ketergantungan ini dan jangan mengulang penjelasan panjang tanpa alasan.
+
+
+## 30.22 Audit prompt dan materi acuan regenerasi SD 1.1–1.3 (30 Desember 2026)
+
+### 30.22.1 Urutan audit
+Audit dilakukan dengan urutan yang ditetapkan pengguna: **audit prompt terlebih dahulu, lalu audit materi menggunakan prompt yang telah direvisi**. Ketiga prompt diganti menjadi prompt final yang konsisten dengan §30.21; addendum yang bertentangan tidak lagi menjadi instruksi aktif.
+
+### 30.22.2 Pasangan dokumen acuan
+| Subbab | Prompt audit acuan | Materi acuan | Status audit desain |
+|---|---|---|---|
+| SD 1.1 Pecahan Senilai | `materi matematika/sd/prompt-audit/01-prompt-audit-pecahan-senilai.md` | `materi matematika/sd/materi-final/01-pecahan-senilai.md` | BELUM LULUS — audit substantif dan metode dibandingkan; penyelarasan penuh urutan dan aset visual masih terbuka |
+| SD 1.2 Perbandingan dan Pengurutan Pecahan | `materi matematika/sd/prompt-audit/02-prompt-audit-perbandingan-pengurutan-pecahan.md` | `materi matematika/sd/materi-final/02-perbandingan-dan-pengurutan-pecahan.md` | BELUM LULUS — audit substantif dan metode dibandingkan; penyelarasan penuh urutan dan aset visual masih terbuka |
+| SD 1.3 Relasi Bentuk Pecahan | `materi matematika/sd/prompt-audit/03-prompt-audit-relasi-bentuk-pecahan.md` | `materi matematika/sd/materi-final/03-relasi-bentuk-pecahan.md` | BELUM LULUS — koreksi notasi ×100 diterapkan; penyelarasan penuh urutan dan aset visual masih terbuka |
+
+### 30.22.3 Temuan audit penting
+1. Ketiga prompt lama mengandung ketentuan uji siswa/pilot atau status “BELUM DIUJI PADA SISWA”; ketentuan tersebut dihapus dan diganti larangan menjadikan uji siswa sebagai acceptance criterion.
+2. Ketiga prompt sekarang mensyaratkan urutan DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR → CEK → PASS → TIGA LANGKAH CEPAT → TRANSFER, pemecahan prasyarat, riset eksternal aktual, analisis matematis mandiri, dan head-to-head pada soal yang sama.
+3. Materi 1.1: contoh dan latihan yang tersedia benar secara hitung. Metode batang/area menjadi fondasi; faktor sama menjadi prosedur simbolik; FPB digunakan setelah prasyarat siap; kali silang hanya pemeriksaan tambahan.
+4. Materi 1.2: contoh dan latihan yang tersedia benar. Perkalian silang dibatasi pada penyebut positif; aturan pembilang/penyebut sama hanya untuk pecahan positif. Desimal berulang tidak boleh dipakai sebagai bukti eksak setelah pembulatan.
+5. Materi 1.3: seluruh nilai contoh/latihan yang tersedia benar, tetapi ditemukan kesalahan notasi konversi: `0,35 × 100% = 35%` dan `0,4 × 100% = 40%`. Karena 100% bernilai 1, rumus konversi harus ditulis `nilai × 100`, lalu hasil diberi simbol persen. Koreksi ini diterapkan pada bentuk yang ditemukan dan dicatat sebagai aturan pemeriksaan menyeluruh.
+6. Status “belum diuji pada siswa”, rencana pilot, dan provenance byte mentah bukan lagi blocker audit desain. Tidak ada klaim empiris tentang efektivitas atau waktu.
+
+### 30.22.4 Standar penggunaan untuk regenerasi berikutnya
+- Ketiga prompt final menjadi **template wajib** untuk membuat prompt audit subbab SD berikutnya: sesuaikan fokus matematika khusus bab, soal head-to-head, prasyarat, batas domain, dan contoh.
+- Ketiga materi menjadi **benchmark struktur pedagogis**, bukan sumber untuk menyalin isi matematika lintas bab. Pertahankan urutan pertanyaan lebih dahulu, data relevan, tiga tahap utama, PASS/remediasi, metode cepat setelah PASS, transfer, dan keputusan strategi.
+- Jangan menganggap ketiga materi sudah LULUS AUDIT DESAIN. Statusnya tetap BELUM LULUS sampai konsistensi seluruh contoh/latihan, arsitektur, remediasi, dan aset visual ditutup.
+- Tidak ada kewajiban uji siswa, pilot, pengukuran efektivitas, atau provenance raw byte untuk menerima desain.
+- Semua regenerasi berikutnya tetap di branch `main`; jangan mengubah HTML sumber, membuat H5P, deploy, atau provision cloud tanpa otorisasi terpisah.
+
+### 30.22.5 Riset pedagogi yang dipakai
+IES/WWC, *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades* (2021), Recommendation 1–4, mendukung instruksi sistematis, bahasa matematis yang jelas, representasi konkret/semi-konkret yang dipilih dengan sengaja, dan garis bilangan. Rekomendasi ini menjadi dukungan desain pedagogi, bukan standar cakupan TKA Indonesia: https://ies.ed.gov/ncee/wwc/PracticeGuide/26.
+
+**Kesimpulan:** batch SD 1.1–1.3 telah menghasilkan tiga prompt audit final dan tiga materi audit desain versi 1.0 sebagai rujukan regenerasi. Statusnya adalah benchmark proses/desain yang masih memiliki gap terbuka, bukan materi final yang sudah lulus.
