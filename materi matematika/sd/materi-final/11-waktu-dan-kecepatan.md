@@ -4,7 +4,7 @@
 - Jenjang: SD/MI — persiapan TKA Matematika.
 - Elemen TKA: Geometri dan Pengukuran — Pengukuran.
 - Status: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL**.
-- Versi: 2.0 | 30 Desember 2026.
+- Versi: 2.1 | 31 Desember 2026.
 - Sumber internal: rangkuman materi TKA Matematika SD.html, subbab 2.5; aturan durasi dan kecepatan diperjelas.
 - Batas klaim: penilaian dilakukan melalui desk review; tidak ada klaim empiris tentang efektivitas atau kecepatan.
 
@@ -35,6 +35,18 @@ Hitung durasi 08.35–10.10.
 - **Pengurangan waktu langsung:** 10.10−08.35; perlu meminjam 1 jam karena 10<35 pada menit.
 - **Garis waktu/hitung maju:** 08.35→09.00=25 menit; →10.00=1 jam; →10.10=10 menit; total 1 jam 35 menit.
 - **Keputusan:** garis waktu menjadi metode utama untuk membangun makna durasi; pengurangan langsung menjadi alternatif setelah murid memahami peminjaman 60 menit. Tidak ada klaim waktu empiris.
+
+### Contoh kerja dalam format tiga tahap
+Contoh lintas tengah malam: perjalanan mulai 22.40 dan berakhir 01.15 hari berikutnya.
+
+| Tahap | Tindakan dan alasan | Jawaban antara/cek |
+|---|---|---|
+| DITANYAKAN | Berapa durasi perjalanan? | Yang dicari durasi, bukan jam selesai dikurangi jam mulai terpisah. |
+| DIKETAHUI | Mulai 22.40; selesai 01.15 **hari berikutnya**; 1 jam=60 menit. | Ada pergantian hari. |
+| 1. Siapkan | Pecah interval pada 24.00/00.00 agar tidak ada waktu negatif. | Dua bagian: 22.40→24.00 dan 00.00→01.15. |
+| 2. Kerjakan | 22.40→24.00=1 jam 20 menit; 00.00→01.15=1 jam 15 menit. | 1 j 20 m + 1 j 15 m. |
+| 3. Selesaikan | Jumlahkan kedua bagian dan nyatakan tanggal. | **2 jam 35 menit**, tanggal berikutnya. |
+| Cek | Hitung mundur: 01.15−2 j 35 m=22.40. | Cocok dengan waktu mulai. |
 
 
 ## Konsep inti
@@ -90,6 +102,8 @@ Waktu=150÷50=**3 jam**.
 ### Contoh 5 — Kecepatan rata-rata
 Seseorang menempuh 60 km dalam 1 jam dan 40 km dalam 1 jam. Total jarak=100 km; total waktu=2 jam. Kecepatan rata-rata=100÷2=**50 km/jam**. Bukan rata-rata aritmetika kecepatan per tahap tanpa memperhatikan waktu.
 
+Perhatikan: pada contoh ini durasi kedua tahap sama, sehingga hasilnya sama dengan rata-rata aritmetika 60 dan 40. Jika durasi tahap berbeda, hasil total jarak÷total waktu berbeda dari rata-rata aritmetika (lihat latihan 14).
+
 ## Latihan formatif dan kunci
 Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 
@@ -104,9 +118,9 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 9. Jarak 180 km ditempuh dengan kecepatan tetap 60 km/jam. Berapa waktu? **Kunci:** 3 jam.
 10. Pelari menempuh 12 km dalam 2 jam. Berapa kecepatan rata-ratanya? **Kunci:** 6 km/jam.
 11. Jarak 2,4 km ditempuh dalam 30 menit. Berapa kecepatan dalam km/jam? **Kunci:** 30 menit=0,5 jam; 2,4÷0,5=4,8 km/jam.
-12. Bus menempuh 80 km dalam 2 jam, berhenti 30 menit, lalu menempuh 60 km dalam 1 jam. Berapa kecepatan rata-rata termasuk berhenti? **Kunci:** total jarak 140 km; total waktu 3,5 jam; 140÷3,5=40 km/jam.
-13. Mengapa 1 bulan tidak selalu sama dengan 30 hari? **Kunci:** jumlah hari bulan kalender berbeda, yaitu 28/29/30/31.
-14. Seseorang menyatakan rata-rata kecepatan 40 km/jam dan 60 km/jam selalu 50 km/jam. Apakah selalu benar? **Kunci:** Tidak. Kecepatan rata-rata dihitung dari total jarak dibagi total waktu; durasi tiap tahap memengaruhi hasil.
+12. (Transfer) Bus menempuh 80 km dalam 2 jam, berhenti 30 menit, lalu menempuh 60 km dalam 1 jam. Berapa kecepatan rata-rata termasuk berhenti? **Kunci:** total jarak 140 km; total waktu 3,5 jam; 140÷3,5=40 km/jam.
+13. (Penalaran) Mengapa 1 bulan tidak selalu sama dengan 30 hari? **Kunci:** jumlah hari bulan kalender berbeda, yaitu 28/29/30/31.
+14. (Transfer) Seseorang menyatakan rata-rata kecepatan 40 km/jam dan 60 km/jam selalu 50 km/jam. Apakah selalu benar? **Kunci:** Tidak. Kecepatan rata-rata dihitung dari total jarak dibagi total waktu; durasi tiap tahap memengaruhi hasil.
 
 ## Miskonsepsi dan remediasi
 | Miskonsepsi | Diagnosis | Respons guru |
@@ -154,19 +168,19 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 |---|---|---|
 | 1. Acuan | PASS | TKA mencantumkan satuan waktu dan kecepatan; CP Fase C memberi konteks durasi. |
 | 2. Asal materi | PASS | Konversi 60/24 dan rumus dasar dipertahankan; kalender dan rata-rata diperjelas. |
-| 3. Penyelesaian | PASS | 5 contoh dan 14 latihan/kunci diperiksa; durasi, lintas hari, kalender, dan satuan kecepatan dihitung ulang. |
+| 3. Penyelesaian | PASS | 5 contoh dan 14 latihan/kunci diperiksa; durasi, lintas hari, kalender, dan satuan kecepatan dihitung ulang. Audit ulang 31 Desember 2026: 27 pemeriksaan aritmetika independen atas seluruh contoh, kunci, diagnostik, dan head-to-head lulus tanpa kegagalan. |
 | 4. Prasyarat | PASS | Membaca jam, operasi 60, dan satuan jarak diuji. |
 | 5. Penjelasan | PASS | Garis waktu, tanggal berikutnya, dan tabel jarak-waktu menjadi urutan utama. |
 | 6. Batas | PASS | Bulan tidak disederhanakan menjadi 30 hari; batas TKA/CP/desain dipisahkan. |
 | 7. Strategi | PASS | Garis waktu, rumus, dan kecepatan rata-rata memiliki syarat/batas. |
-| 8. Klaim pedagogis | PASS | Desk review; tidak ada klaim empiris.
+| 8. Klaim pedagogis | PASS | Desk review; tidak ada klaim empiris. |
 
 ## Kartu audit 12 komponen §28.2
 | Komponen | Status | Bukti |
 |---|---|---|
 | 1. Identitas/cakupan | PASS | Waktu, satuan, dan kecepatan eksplisit. |
 | 2. Peta sumber | PASS | TKA, CP, panduan, dan HTML dipisahkan. |
-| 3. Inventaris isi awal | PASS | Durasi, jam 12/24, dan rumus HTML ditinjau. |
+| 3. Inventaris isi awal | PASS | Durasi, jam 12/24, dan rumus HTML ditinjau; contoh kerja dalam format tiga tahap ditambahkan mengikuti pola batch 2.x. |
 | 4. Definisi/notasi/domain | PASS | Durasi, kalender, laju, dan rata-rata dibedakan. |
 | 5. Prosedur | PASS | Contoh menyertakan garis waktu dan satuan. |
 | 6. Prasyarat | PASS | Diagnostik membaca jam dan konversi tersedia. |
@@ -175,7 +189,7 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 | 9. Strategi | PASS | Hitung maju, konversi, dan rumus dibatasi dengan syarat. |
 | 10. Variasi | PASS | Durasi, tengah malam, kalender, kecepatan, rata-rata. |
 | 11. Keputusan revisi | PASS | Bulan 30 hari dan rata-rata kecepatan diluruskan. |
-| 12. Status/gap | PASS | Tidak ada gap naskah kritis. |
+| 12. Status/gap | PASS | Tidak ada gap naskah kritis. Audit ulang 31 Desember 2026 dengan prompt final; klaim konten Panduan Matematika Fase A–F pada Referensi tidak diverifikasi ulang langsung (dokumen penuh tidak terjangkau dari lingkungan audit), sedangkan kerangka TKA Pengukuran (waktu, hubungan satuan, laju perubahan) diverifikasi ulang langsung. |
 
 ## Provenance dan keputusan materi awal
 - Sumber: rangkuman materi TKA Matematika SD.html, subbab 2.5.
@@ -198,3 +212,4 @@ Aset lanjutan: jam analog/digital dengan label 12/24 jam; garis waktu dengan tan
 ## Riwayat revisi
 - 1.0: draf generasi awal.
 - 2.0 (30 Desember 2026): kalender, durasi lintas hari, satuan kecepatan, rata-rata, latihan, kunci, dan audit diperjelas.
+- 2.1 (31 Desember 2026): audit substantif dengan prompt final — contoh kerja dalam format tiga tahap ditambahkan (pola batch 2.x), klarifikasi rata-rata aritmetika pada Contoh 5, label transfer/penalaran pada latihan 12–14, perbaikan format tabel audit, 27 pemeriksaan aritmetika independen lulus, dan kerangka TKA Pengukuran diverifikasi ulang langsung.
