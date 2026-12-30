@@ -6,7 +6,7 @@
 - Status: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL**.
 - Versi: 2.0 | 30 Desember 2026.
 - Sumber internal: rangkuman materi TKA Matematika SD.html, subbab 2.5; aturan durasi dan kecepatan diperjelas.
-- Batas klaim: belum diuji pada siswa; tidak ada klaim efektivitas empiris.
+- Batas klaim: penilaian dilakukan melalui desk review; tidak ada klaim empiris tentang efektivitas atau kecepatan.
 
 **Inti TKA eksplisit:** waktu; hubungan detik, menit, jam, hari, pekan, bulan, tahun; laju perubahan (kecepatan). CP Fase C memberi konteks penghitungan durasi waktu dan penalaran proporsional; matriks TKA menjadi acuan cakupan.
 
