@@ -2031,5 +2031,33 @@ Acuan berikut ditambahkan setelah pemeriksaan sumber pada 30 Desember 2026. Fung
 - Status semua bab tetap **DRAF REVISI — BELUM LULUS AUDIT DESAIN**. Status raw HTML tetap **BLOCKED/UNVERIFIED** sampai file HTML asli dibandingkan.
 - Penambahan rentang latihan dalam addendum merupakan **usulan desain internal awal**, belum disahkan sebagai standar final dan belum diuji pada siswa. Audit rinci harus menguji kesesuaian rentang dengan progresi pembelajaran dan beban kognitif.
 - Efektivitas seluruh materi berstatus **BELUM DIUJI PADA SISWA**. Tidak boleh ada klaim efektivitas atau kecepatan.
-- Ritme kerja tetap: selesaikan drafting seluruh bab SD terlebih dahulu, kemudian jalankan audit rinci menggunakan prompt khusus.
+- Ritme kerja tetap: selesaikan drafting seluruh bab SD terlebih dahulu, kemudian jalankan audit rinci menggunakan prompt khusus. Provenance dicatat sebagai catatan keterlacakan, bukan blocker.
 
+
+
+### 30.9.3 Indeks batch ketiga SD — 2.1 sampai 2.3
+
+| Subbab | Dokumen materi | Prompt audit | Status kerja |
+|---|---|---|---|
+| 2.1 Bangun Datar | [07-bangun-datar.md](sd/materi-final/07-bangun-datar.md) | [07-prompt-audit-bangun-datar.md](sd/prompt-audit/07-prompt-audit-bangun-datar.md) | DRAF DIBUAT; audit rinci ditunda sampai drafting SD selesai |
+| 2.2 Bangun Ruang dan Visualisasi | [08-bangun-ruang-dan-visualisasi.md](sd/materi-final/08-bangun-ruang-dan-visualisasi.md) | [08-prompt-audit-bangun-ruang-dan-visualisasi.md](sd/prompt-audit/08-prompt-audit-bangun-ruang-dan-visualisasi.md) | DRAF DIBUAT; audit rinci ditunda sampai drafting SD selesai |
+| 2.3 Satuan Panjang | [09-satuan-panjang.md](sd/materi-final/09-satuan-panjang.md) | [09-prompt-audit-satuan-panjang.md](sd/prompt-audit/09-prompt-audit-satuan-panjang.md) | DRAF DIBUAT; audit rinci ditunda sampai drafting SD selesai |
+
+**Riset dan keputusan batch:** Kerangka resmi TKA SD diperiksa kembali pada 30 Desember 2026. Bentuk bangun datar dibatasi pada segitiga, segiempat, dan segi banyak. Konstruksi/visualisasi bangun ruang meliputi kubus, balok, dan gabungannya dengan tampak depan, atas, dan samping. Pengukuran panjang memuat hubungan satuan mm, dm, cm, m, dam, hm, km. Urutan nilai dalam materi dinormalkan menjadi mm → cm → dm → m → dam → hm → km; ini koreksi urutan berdasarkan besaran satuan, bukan perubahan daftar kompetensi resmi.
+
+**Keputusan isi:** (1) bab bangun datar menekankan klasifikasi berbasis sifat dan mencatat ambiguitas definisi trapesium; (2) bab bangun ruang menggeser fokus dari hafalan unsur kubus/balok dan bentuk lengkung ke konstruksi, kubus satuan, serta tiga tampak; (3) bab satuan panjang mengajarkan faktor konversi per langkah dan pemeriksaan kewajaran, bukan sekadar geser koma. Contoh dan latihan yang ditambahkan berlabel simulasi Les Cadas, bukan soal resmi.
+
+**Status provenance dan kebijakan blocker:** salinan materi sumber pada repo tersedia untuk penelusuran isi subbab 2.1–2.3. Kesetaraan byte dengan file HTML mentah tidak diverifikasi dan tidak dijadikan blocker untuk drafting, audit desain, atau revisi. Catat keterbatasan bila relevan; jangan mengklaim verifikasi raw byte. HTML sumber tetap tidak diubah.
+
+**Blocker aktual batch:** visual final untuk tampak bangun ruang belum dibuat sebagai aset terpisah; audit desain rinci belum dijalankan sesuai ritme drafting batch; uji siswa belum dilakukan. Provenance bukan blocker. Tidak ada branch selain main, deployment, cloud provisioning, atau H5P.
+
+
+### 30.14 Keputusan operasional provenance dan status batch SD
+
+1. **Provenance HTML tidak menjadi blocker** untuk drafting, audit desain, atau revisi materi. Gunakan isi sumber yang tersedia, acuan resmi, dan referensi pendukung. Catat dengan jujur bila yang diakses merupakan salinan ekstraksi dan bukan verifikasi byte-for-byte raw HTML.
+2. Provenance tetap wajib dicatat untuk keterlacakan dan mencegah klaim palsu, tetapi ketidaktersediaan raw HTML tidak boleh menghentikan pekerjaan atau menurunkan status audit desain menjadi BLOCKED jika substansi dapat diperiksa dari sumber yang ada.
+3. Status provenance dan status kualitas desain adalah dua dimensi berbeda. Gunakan status provenance seperti TERLACAK PADA SALINAN REPO / RAW BYTE BELUM DIVERIFIKASI; gunakan PASS/PARTIAL/FAIL untuk kualitas materi berdasarkan bukti yang tersedia.
+4. Batch SD 1.1–1.6 telah mendapat addendum standar §30.12. Batch SD 2.1–2.3 telah dibuat bersama tiga prompt audit khusus.
+5. Seluruh sembilan bab SD masih berstatus draf dan belum lulus audit desain. Status efektivitas: BELUM DIUJI PADA SISWA.
+6. Langkah berikutnya: susun batch SD 2.4–2.6 (Satuan Volume dan Berat; Waktu dan Kecepatan; Keliling, Luas, dan Volume), kemudian lanjut 2.7 dan 3.1–3.2. Setelah seluruh materi awal SD selesai, jalankan audit rinci bab per bab dengan prompt khusus.
+7. Tidak ada perubahan pada HTML sumber, tidak ada branch selain main, tidak ada H5P, cloud provisioning, atau deployment.
