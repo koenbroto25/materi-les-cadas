@@ -188,3 +188,68 @@ Dua operasi terakhir tidak menjadi contoh inti bab ini. Keputusan ini mengikuti 
 **QA awal:** contoh 1/3 + 1/4 = 7/12; 5/6 − 1/3 = 1/2; 4 × 3/8 = 3/2; 3/4 ÷ 3 = 1/4; 4/5 ÷ 2 = 2/5 dihitung ulang saat penyusunan. Belum merupakan audit formal independen seluruh butir.
 
 **Status gerbang:** DRAF DIBUAT; belum lulus audit rinci per bab, belum verifikasi HTML mentah/orisinal, belum uji siswa. Operasi pecahan × pecahan dan pecahan ÷ pecahan tidak dimasukkan dalam inti sesuai batas TKA.
+
+
+---
+
+## 14. Addendum standar terbaru §30.12 — revisi 0.2
+
+> Status: **DRAF REVISI TERSTRUKTUR — belum lulus audit desain dan belum diuji pada siswa.**
+
+### 1. Acuan dan fungsi sumber
+- Normatif TKA: Perka BSKAP 047/H/AN/2025 (https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf) dan portal resmi SD (https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/); dipakai untuk kompetensi eksplisit, bukan menebak batas digit.
+- Kurikulum: CP Matematika Fase C, Kepka BSKAP 046/H/KR/2025 (https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf); konteks CP, bukan batas maksimum TKA.
+- Pedagogi: Panduan Mata Pelajaran Matematika 2025 (https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf); IES/WWC https://ies.ed.gov/ncee/WWC/PracticeGuide/15/Published; EEF https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3. Referensi pendukung, bukan aturan TKA Indonesia.
+
+### 2. Provenance materi awal HTML
+Sumber: materi matematika/rangkuman materi tka matematika SD.html, subbab 0.5. Peta berikut ditelusuri dari teks hasil ekstraksi/salinan repo. Kesamaan dengan HTML mentah/orisinal **belum diverifikasi**; status raw provenance **BLOCKED/UNVERIFIED** sampai file asli dibandingkan. HTML tidak diubah.
+
+| Bagian | Identitas butir | Isi awal yang ditelusuri | Keputusan |
+|---|---|---|---|
+| Ringkasan materi | Ringkasan | Tambah/kurang penyebut sama; KPK bila beda; juga memuat kali pecahan×pecahan dan bagi pecahan÷pecahan | DIREVISI: inti eksplisit hanya kali/bagi pecahan dengan bilangan asli. |
+| Soal 1 | Soal 1 | 1/3+1/4; KPK 12; 4/12+3/12=7/12; tips kali silang | DIPERTAHANKAN; shortcut diberi derivasi dan batas. |
+| Soal 2 | Soal 2 | 2/5×3/4=3/10 | TIDAK DIGUNAKAN sebagai inti; benar matematis tetapi bukan cakupan eksplisit. |
+| Soal 3 | Soal 3 | 3/4÷1/2=3/2 | TIDAK DIGUNAKAN sebagai inti; pembaginya pecahan, bukan bilangan asli. |
+
+### 3. Penyelesaian lengkap dan alasan matematis untuk butir HTML
+1. HTML Soal 1: KPK(3,4)=12; 1/3=4/12 dan 1/4=3/12. Maka 4/12+3/12=7/12 karena satuan bagian sama. Cek perkiraan 7/12≈0,5833 sesuai 1/3+1/4.
+2. HTML Soal 2: 2/5×3/4=6/20=3/10 benar matematis, tetapi bukan contoh inti TKA SD; dicatat TIDAK DIGUNAKAN dalam inti.
+3. HTML Soal 3: 3/4÷1/2=3/4×2=6/4=3/2 benar matematis, tetapi pembagi pecahan bukan bilangan asli; dicatat TIDAK DIGUNAKAN dalam inti.
+
+### 4. Prasyarat
+Makna pecahan dan bagian sama besar; pecahan senilai; KPK/kelipatan; operasi bilangan asli; interpretasi satu keseluruhan.
+
+### 5. Penjelasan guru siap disampaikan
+“Saat menambah atau mengurangi pecahan, ukuran bagian harus sama, jadi samakan penyebut dan operasikan pembilang. Saat mengalikan pecahan dengan bilangan asli, hitung beberapa kelompok pecahan. Saat membagi pecahan dengan bilangan asli positif, bagi ukuran pecahan menjadi beberapa bagian sama besar.”
+
+### 6. Matriks batas resmi, CP, dan desain latihan
+| Dimensi | Batas resmi TKA | CP/kurikulum | Batas desain latihan Les Cadas (usulan, belum diuji) | Pengayaan |
+|---|---|---|---|---|
+| Operasi | Tambah/kurang pecahan; kali/bagi pecahan dengan bilangan asli. Kali pecahan×pecahan dan bagi pecahan÷pecahan bukan contoh inti eksplisit. | CP Fase C mendukung operasi terkait; bukan batas digit TKA. | Inti: pembilang/penyebut 1 digit hingga 2 digit kecil; tambah/kurang penyebut sama/berbeda; kali/bagi dengan bilangan asli 1 digit. | Bilangan asli 2 digit; hasil tak wajar; KPK penyebut lebih besar. |
+| Penyebut | Maksimum tidak dinyatakan. | — | Penyebut 2–12; target KPK ≤60 untuk beban hitung awal. | Penyebut lebih besar. |
+| Langkah | Jumlah operasi maksimum tidak dinyatakan. | — | Satu operasi inti; dua langkah pada aplikasi. | Multioperasi lintas konteks. |
+Usulan desain internal, bukan ketentuan resmi.
+
+### 7. Validitas strategi/cara cepat
+- Samakan penyebut dengan KPK: ubah pecahan melalui faktor sama; KPK adalah penyebut bersama terkecil positif, tetapi bukan satu-satunya penyebut sah.
+- Rumus tambah/kurang a/b±c/d=(ad±bc)/bd untuk b,d≠0; jangan menjumlahkan penyebut. Sederhanakan dan cek dengan model/estimasi.
+- (a/b)×n=(an)/b untuk n bilangan asli; makna n kelompok a/b.
+- (a/b)÷n=a/(bn) untuk n bilangan asli positif; n=0 tidak terdefinisi.
+- Jangan memakai aturan “balik pecahan pembagi” pada cakupan inti ini.
+
+### 8. Efektivitas
+Status: **BELUM DIUJI PADA SISWA**. Tidak ada klaim waktu tercepat, efektivitas, peningkatan akurasi, atau peningkatan pemahaman. Pilot kelak wajib mengukur: (a) waktu mulai–selesai per butir dengan aturan seragam; (b) akurasi/skor per jenis; (c) jenis dan frekuensi kesalahan; (d) pemahaman melalui alasan lisan/tertulis dan representasi; (e) retensi bila ada tes tunda; (f) transfer ke konteks baru dengan struktur matematika sama. Catat jumlah/karakteristik peserta, instrumen, kondisi, pembanding bila ada, hasil agregat, variasi, dan keterbatasan.
+
+### 9. Matriks status sementara delapan dimensi
+| Dimensi | Status | Bukti/catatan |
+|---|---|---|
+| Acuan resmi/kurikulum/pedagogi | PARTIAL | Sumber terdaftar; pemetaan klaim per bagian masih perlu audit rinci. |
+| Provenance HTML asli | BLOCKED | Teks ekstraksi repo tersedia; raw HTML asli belum diverifikasi. |
+| Penyelesaian dan alasan | PARTIAL | Butir HTML utama dihitung ulang; semua butir lain wajib dihitung ulang. |
+| Prasyarat | PARTIAL | Prasyarat dicatat; diagnostik dan progresi perlu diuji. |
+| Penjelasan guru | PARTIAL | Naskah ditambahkan; perlu review guru/visual. |
+| Batas kompleksitas | PARTIAL | Batas resmi dipisahkan dari CP dan usulan desain; usulan belum disahkan/uji. |
+| Cara cepat | PARTIAL | Syarat dan cek dicatat; seluruh kasus batas perlu audit. |
+| Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
+
+**Status bab tetap: DRAF REVISI — BELUM LULUS AUDIT DESAIN.**
