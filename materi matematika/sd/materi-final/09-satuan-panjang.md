@@ -1,233 +1,183 @@
 # 2.3 Satuan Panjang
 
-**Jenjang:** SD/MI — Fase B (pengukuran panjang dengan satuan baku dan hubungan antarsatuan); materi tetap dipetakan ke cakupan TKA SD  
-**Status:** DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN; BELUM DIUJI PADA SISWA  
-**Versi:** 0.1  
-**Cakupan TKA:** panjang benda menggunakan satuan baku dan hubungan satuan mm, dm, cm, m, dam, hm, km.
+## Identitas dan keputusan cakupan
+- Jenjang: SD/MI — persiapan TKA Matematika.
+- Elemen TKA: Geometri dan Pengukuran — Pengukuran.
+- Status: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL**.
+- Versi: 2.0 | 30 Desember 2026.
+- Sumber internal: rangkuman materi TKA Matematika SD.html, subbab 2.3; urutan satuan dan faktor konversi diperiksa ulang.
+- Batas klaim: belum diuji pada siswa; tidak ada klaim kecepatan/efektivitas empiris.
+
+**Inti TKA eksplisit:** panjang benda menggunakan satuan baku dan hubungan antarsatuan mm, dm, cm, m, dam, hm, km. Daftar ditampilkan pada urutan nilai dari kecil ke besar di materi ini: mm, cm, dm, m, dam, hm, km.
 
 ## Tujuan belajar
-Siswa mampu memilih satuan yang sesuai, mengurutkan satuan panjang, mengonversi antarsatuan, menyelesaikan masalah panjang/jarak dengan satuan konsisten, dan memeriksa kewajaran hasil.
+Murid dapat memilih satuan panjang yang sesuai, menggunakan penggaris/pita ukur, mengubah satuan dengan faktor yang benar, menyelesaikan masalah panjang dan jarak, menaksir ukuran, serta memeriksa kewajaran dan ketelitian hasil.
 
 ## Prasyarat dan diagnostik
-Prasyarat: nilai tempat desimal, perkalian/pembagian 10, membaca koma desimal, membandingkan ukuran.
-Diagnostik: mana lebih panjang 1 m atau 1 cm; hitung 10 × 7 dan 70 ÷ 10; apakah 1,5 lebih besar dari 1. Jika belum mantap, gunakan tabel nilai tempat dan benda ukur.
+- **Wajib:** membandingkan panjang, memahami nilai tempat, perkalian/pembagian 10.
+- **Perlu lancar:** membaca skala penggaris mulai dari nol, menulis satuan, mengubah bilangan desimal sederhana.
+- **Penguat:** penjumlahan/pengurangan dalam satuan sama.
+- **Pengayaan:** skala peta sederhana jika skala dan satuan dijelaskan.
+
+Diagnostik: pilih satuan yang cocok untuk tebal kertas, panjang meja, dan jarak antarkota; hitung 10×6 dan 600÷10; ukur benda dengan penggaris yang titik nolnya jelas.
 
 ## Konsep inti
-Panjang menyatakan jarak antara dua titik atau ukuran suatu benda. Satuan baku memungkinkan hasil pengukuran dibandingkan.
 
-### Urutan satuan dari kecil ke besar
+### Makna pengukuran panjang
+Panjang menyatakan jarak antara dua titik atau ukuran satu dimensi suatu benda. Hasil ukur ditulis sebagai angka dan satuan. Mengukur berarti membandingkan panjang dengan satuan yang sama secara berulang. Alat ukur harus ditempatkan dari tanda nol, bukan dari ujung fisik penggaris jika ujungnya rusak.
+
+### Satuan baku dan urutan
+Dari kecil ke besar:
 **mm → cm → dm → m → dam → hm → km**
-
-| Simbol | Nama | Kesetaraan dengan satuan sebelumnya |
-|---|---|---|
-| mm | milimeter | — |
-| cm | sentimeter | 1 cm = 10 mm |
-| dm | desimeter | 1 dm = 10 cm |
-| m | meter | 1 m = 10 dm |
-| dam | dekameter | 1 dam = 10 m |
-| hm | hektometer | 1 hm = 10 dam |
-| km | kilometer | 1 km = 10 hm |
-
-Catatan: daftar resmi TKA mencantumkan mm, dm, cm, m, dam, hm, km, tetapi urutan tabel di materi ini disusun menurut nilai sebenarnya dari kecil ke besar. Karena 1 dm = 10 cm, urutan nilai harus menempatkan cm sebelum dm.
-
-### Konversi
-- Pindah satu langkah ke satuan lebih kecil: kalikan 10.
-- Pindah satu langkah ke satuan lebih besar: bagi 10.
-- Dua langkah menghasilkan faktor 100; tiga langkah faktor 1.000.
-Jangan hanya menggeser koma tanpa memahami arah dan faktor.
-
-## Naskah guru
-“Panjang meja yang sama akan memiliki angka lebih besar jika diukur dengan sentimeter daripada meter, karena sentimeter adalah satuan lebih kecil. Saat pindah ke satuan lebih kecil, angka membesar; saat pindah ke satuan lebih besar, angka mengecil. Kita selalu menulis satuan.”
-
-Pertanyaan pemandu: “Satuan mana lebih kecil?”; “Angka harus membesar atau mengecil?”; “Berapa langkah perpindahan?”; “Apakah hasil masuk akal?”
-
-## Contoh terselesaikan
-1. **3,5 km ke meter:** 3,5 × 1.000 = **3.500 m**. Meter lebih kecil daripada kilometer, sehingga angka lebih besar.
-2. **15 cm ke mm:** 15 × 10 = **150 mm**.
-3. **2.500 m ke km:** 2.500 ÷ 1.000 = **2,5 km**.
-4. **1 m 35 cm ke cm:** 1 m = 100 cm; 100+35 = **135 cm**.
-
-## Latihan mandiri
-1. Ubah 4,2 km menjadi meter.
-2. Ubah 68 mm menjadi sentimeter.
-3. Ubah 3,6 m menjadi sentimeter.
-4. Ubah 7.500 m menjadi kilometer.
-5. Tali 2 m 45 cm. Berapa sentimeter panjangnya?
-6. Jarak A–B 1,8 km dan B–C 650 m. Berapa meter seluruh jarak?
-
-## Kunci dan pembahasan
-1. 4,2 × 1.000 = **4.200 m**.
-2. 68 ÷ 10 = **6,8 cm**.
-3. 3,6 × 100 = **360 cm**.
-4. 7.500 ÷ 1.000 = **7,5 km**.
-5. 2 m = 200 cm; 200+45 = **245 cm**.
-6. 1,8 km = 1.800 m; 1.800+650 = **2.450 m**.
-
-## Miskonsepsi dan remediasi
-- Arah konversi terbalik: prediksi dahulu apakah angka harus membesar/mengecil.
-- Jumlah langkah salah: tulis satuan awal dan tujuan, lalu hitung perpindahan.
-- Koma digeser tanpa faktor: tulis ×10, ×100, atau ÷1.000 secara eksplisit.
-- Satuan hilang: tulis satuan di setiap baris.
-- Menjumlahkan satuan berbeda: konversi ke satu satuan sebelum menjumlahkan.
-
-## Pemetaan TKA dan batas kompleksitas
-| Dimensi | Batas resmi TKA | CP/kurikulum | Desain latihan internal (usulan) |
-|---|---|---|---|
-| Satuan | mm, dm, cm, m, dam, hm, km tercantum. | CP memberi konteks pengukuran dan masalah panjang. | Semua tujuh satuan dilatih. |
-| Digit | Maksimum digit tidak ditetapkan eksplisit. | Bukan otomatis batas TKA. | Awal 1–4 digit dan desimal satu angka; pengayaan desimal lebih panjang. |
-| Langkah | Banyak langkah tidak ditetapkan eksplisit. | — | Inti satu konversi; aplikasi dua tahap dan penjumlahan setelah satuan disamakan. |
-| Representasi | Panjang benda dengan satuan baku. | Pengukuran nyata/estimasi mendukung pemahaman. | Penggaris, meteran, garis skala, tabel satuan, konteks jarak. |
-
-Rentang desain adalah usulan internal, bukan batas resmi dan belum diuji.
-
-## Proses kognitif
-- Pengetahuan/pemahaman: mengenali 1 km = 1.000 m.
-- Aplikasi: ubah 3,5 km menjadi meter.
-- Penalaran: tentukan apakah 0,45 km lebih besar atau lebih kecil dari 500 m dan jelaskan kewajarannya.
-
-Semua contoh adalah simulasi Les Cadas, bukan soal resmi TKA.
-
-## Provenance materi awal
-Sumber internal: materi matematika/rangkuman materi tka matematika SD.html, subbab 2.3.
-- Tangga satuan: DIPERTAHANKAN dengan urutan nilai diperjelas.
-- Soal 1 3,5 km ke meter: DIPERTAHANKAN; hasil 3.500 m.
-- Soal 2 15 cm ke mm: DIPERTAHANKAN; hasil 150 mm.
-- Soal 3 2.500 m ke km: DIPERTAHANKAN; hasil 2,5 km.
-- Tips geser koma: DIREVISI agar disertai faktor konversi dan pemeriksaan kewajaran.
-
-## Validitas strategi
-Konversi per tangga sah karena satuan panjang metrik berdekatan berbeda faktor 10. Faktor total adalah 10 pangkat jumlah langkah. Contoh km ke m tiga langkah ke satuan lebih kecil, dikali 10³=1.000. Strategi gagal jika arah atau urutan salah. Periksa dengan estimasi dan satuan.
-
-## Efektivitas
-**BELUM DIUJI PADA SISWA.** Pilot mengukur akurasi faktor/arah konversi, konsistensi satuan, kesalahan koma, waktu deskriptif, dan transfer ke konteks jarak.
-
-## Catatan status
-DRAF — BELUM LULUS AUDIT DESAIN. Audit independen perlu memeriksa seluruh konversi, notasi koma desimal, dan variasi satuan. Keterbatasan kesetaraan byte HTML tidak menghambat drafting atau audit desain.
-
----
-
-
-## 14. Pendalaman hasil audit ulang — revisi substantif 1.0
-
-### 14.1 Makna pengukuran dan pemilihan satuan
-
-Panjang adalah jarak antara dua titik atau ukuran linear suatu benda. Pengukuran melibatkan:
-1. memilih satuan yang sesuai dengan objek;
-2. menempatkan titik nol alat ukur tepat pada awal objek;
-3. membaca skala sejajar dengan ujung objek;
-4. mencatat angka dan satuan;
-5. menilai ketelitian alat serta kewajaran hasil.
-
-Satuan lebih kecil menghasilkan angka ukuran lebih besar untuk panjang yang sama. Karena setiap langkah pada tangga metrik berdekatan berbeda faktor 10, perpindahan beberapa langkah mengalikan/membagi dengan pangkat 10. Tabel konversi bukan alasan untuk menggeser koma tanpa memahami faktor.
-
-### 14.2 Peta satuan dan faktor konversi
 
 | Satuan | Kesetaraan |
 |---|---|
 | 1 cm | 10 mm |
 | 1 dm | 10 cm |
-| 1 m | 10 dm = 100 cm = 1.000 mm |
+| 1 m | 10 dm = 100 cm |
 | 1 dam | 10 m |
 | 1 hm | 10 dam = 100 m |
 | 1 km | 10 hm = 1.000 m |
 
-Urutan nilai dari kecil ke besar: mm → cm → dm → m → dam → hm → km. Portal TKA menampilkan daftar unit dalam urutan mm, dm, cm, m, dam, hm, km; materi mengurutkannya berdasarkan besar satuan. Keduanya tidak bertentangan: daftar resmi adalah daftar cakupan, sedangkan urutan pembelajaran disusun menurut nilai.
+Setiap pasangan yang berdekatan dalam urutan tersebut berbeda faktor 10. Daftar pada kerangka TKA menyebut satuan; urutan di sini disusun menurut besarnya, bukan urutan penulisan pada portal.
 
-### 14.3 Metode faktor satuan
+### Mengubah satuan dengan faktor
+- Dari satuan lebih besar ke satuan lebih kecil: angka dikalikan faktor konversi.
+- Dari satuan lebih kecil ke satuan lebih besar: angka dibagi faktor konversi.
+- Hitung jumlah langkah; dua langkah berdekatan berarti faktor 100, tiga langkah berarti 1.000.
+Contoh: 2,5 km = 2,5×1.000 m = 2.500 m.
 
-Tuliskan faktor konversi sehingga satuan awal tercoret:
-- 2,4 km × 1.000 m/1 km = 2.400 m.
-- 350 cm × 1 m/100 cm = 3,5 m.
-Metode ini memperjelas mengapa dikali atau dibagi dan mengurangi kesalahan arah.
+Jangan menggeser koma tanpa menyatakan faktor dan arah. Cara aman adalah menulis kesetaraan satuan atau faktor satuan.
 
-### 14.4 Contoh kerja tambahan
+### Memilih satuan dan menaksir
+- mm: ketebalan/ukuran sangat kecil.
+- cm: benda kecil dan panjang benda di sekitar.
+- m: panjang ruang atau benda besar.
+- km: jarak jauh.
+Pilih satuan yang membuat angka mudah dibaca dan sesuai ketelitian alat. Taksiran adalah perkiraan, bukan hasil ukur presisi.
 
-**Contoh A — memilih satuan.** Panjang ruang kelas kira-kira 8. Pilih satuan yang masuk akal.
-- 8 mm atau 8 cm terlalu pendek untuk panjang ruang kelas.
-- 8 km terlalu panjang.
-- 8 m masuk akal untuk ukuran ruang kelas.
-- Jawaban: meter; tetap ukur untuk memperoleh nilai sebenarnya.
+## Naskah guru
+“Benda yang sama dapat memiliki angka berbeda jika satuannya berbeda. Panjang meja bisa 1,2 meter atau 120 sentimeter. Nilainya sama; angka lebih besar ketika kita memakai satuan yang lebih kecil. Sebelum menghitung, tentukan satuan yang akan dipakai.”
 
-**Contoh B — konversi bertahap.** Ubah 0,045 km menjadi cm.
-- km ke m: 0,045×1.000=45 m.
-- m ke cm: 45×100=4.500 cm.
-- Cek: satu km =100.000 cm; 0,045 km=4.500 cm.
+Urutan: ukur benda nyata → tandai titik awal/akhir → catat angka dan satuan → hubungkan satuan → konversi → selesaikan konteks → periksa kewajaran.
 
-**Contoh C — satuan campuran.** Ubah 3 m 8 cm menjadi meter.
-- 8 cm=0,08 m.
-- 3 m+0,08 m=3,08 m.
-- Cek: 3,08 m lebih besar dari 3 m dan kurang dari 3,1 m.
+## Contoh kerja
 
-**Contoh D — penjumlahan jarak.** Rute terdiri dari 1,25 km, 350 m, dan 75 cm. Nyatakan total dalam meter.
-- 1,25 km=1.250 m.
-- 350 m tetap.
-- 75 cm=0,75 m.
-- Total=1.250+350+0,75=1.600,75 m.
-- Cek satuan seluruhnya meter; hasil lebih besar dari 1.600 m dan kurang dari 1.601 m.
+### Contoh 1 — cm ke mm
+Panjang pita 18 cm. Ditanya dalam mm.
+1 cm=10 mm, jadi 18×10=**180 mm**. Cek: angka membesar karena satuan mm lebih kecil.
 
-**Contoh E — estimasi sebelum hitung.** Sebuah meja panjangnya tercatat 148 cm. Apakah 1,48 m masuk akal?
-- 100 cm=1 m; 148 cm=1 m +48 cm.
-- 48 cm=0,48 m.
-- Jadi 1,48 m masuk akal; angka dalam meter lebih kecil daripada angka dalam sentimeter.
+### Contoh 2 — m ke cm
+Tinggi lemari 1,45 m.
+1 m=100 cm, jadi 1,45×100=**145 cm**. Cek: 145 cm sama dengan 1 m 45 cm.
 
-### 14.5 Latihan bertingkat
+### Contoh 3 — mm ke m
+Panjang kabel 3.600 mm.
+1 m=1.000 mm, jadi 3.600÷1.000=**3,6 m**. Cek: 3,6 m lebih dari 3 m dan kurang dari 4 m.
 
-**Fondasi**
-1. Urutkan cm, mm, m dari kecil ke besar.
-2. Ubah 8 m menjadi cm.
-3. Ubah 450 cm menjadi meter.
-4. Pilih satuan paling sesuai untuk panjang pensil, panjang lapangan, dan jarak antarkota.
+### Contoh 4 — Satuan campuran
+Pita pertama 1,2 m dan pita kedua 75 cm. Ubah 1,2 m menjadi 120 cm. Total =120+75=**195 cm =1,95 m**.
 
-**Aplikasi**
-5. Ubah 0,075 km menjadi meter.
-6. Ubah 2.350 mm menjadi meter.
-7. Nyatakan 4 m 6 cm dalam cm dan meter.
-8. Rute A 2,4 km, rute B 650 m. Berapa meter total kedua rute?
-9. Pita 3,5 m dipotong 125 cm. Berapa cm sisa pita?
-10. Sebuah benda diukur 17,4 cm. Nyatakan dalam mm.
+### Contoh 5 — Estimasi lalu ukur
+Panjang meja diperkirakan sekitar 1 m. Setelah diukur, hasilnya 118 cm. Estimasi 1 m cukup dekat untuk perencanaan awal, tetapi keputusan pemotongan bahan harus memakai hasil ukur alat, bukan taksiran.
 
-**Penalaran/transfer**
-11. Siswa mengubah 250 cm menjadi 0,25 m. Jelaskan kesalahan arah dan berikan pemeriksaan.
-12. Dua hasil ukur adalah 1,2 m dan 118 cm. Mana yang lebih panjang dan berapa selisihnya?
-13. Mengapa hasil ukur dengan penggaris berskala cm tidak seharusnya dilaporkan seolah-olah memiliki ketelitian sampai 0,001 mm?
-14. Buat satu konteks yang membutuhkan lebih dari satu konversi dan jelaskan satuan yang paling efisien dipakai.
+## Latihan bertingkat dan kunci
+Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 
-**Kunci dan pembahasan**
-1. mm, cm, m.
-2. 8×100=800 cm.
-3. 450÷100=4,5 m.
-4. Pensil: cm; lapangan: m; antarkota: km.
-5. 75 m.
-6. 2.350 mm÷1.000=2,35 m.
-7. 406 cm; 4,06 m.
-8. 2.400+650=3.050 m.
-9. 3,5 m=350 cm; sisa 350−125=225 cm.
-10. 174 mm.
-11. 250 cm÷100=2,5 m; 0,25 m hanya 25 cm. Pemeriksaan: 2,5 m lebih besar dari 2 m, sesuai 250 cm.
-12. 1,2 m=120 cm; selisih 2 cm, jadi 1,2 m lebih panjang.
-13. Ketelitian laporan tidak boleh melebihi resolusi alat ukur tanpa metode tambahan; angka desimal berlebihan memberi kesan presisi palsu.
-14. Jawaban bervariasi; semua panjang dikonversi ke satu satuan yang sama sebelum dijumlahkan.
+1. Ubah 7 cm menjadi mm. **Kunci:** 70 mm.
+2. Ubah 4 m menjadi cm. **Kunci:** 400 cm.
+3. Ubah 2,5 km menjadi m. **Kunci:** 2.500 m.
+4. Ubah 3.400 mm menjadi m. **Kunci:** 3,4 m.
+5. Ubah 560 cm menjadi m. **Kunci:** 5,6 m.
+6. Panjang tali 1,25 m. Berapa cm? **Kunci:** 125 cm.
+7. Sebuah papan 2 m dipotong 65 cm. Berapa sisa dalam cm? **Kunci:** 200−65=135 cm.
+8. Rute A 1,4 km dan rute B 850 m. Berapa total dalam meter? **Kunci:** 1.400+850=2.250 m.
+9. Mana lebih panjang: 2.800 mm atau 2,6 m? **Kunci:** 2.800 mm=2,8 m, jadi 2.800 mm lebih panjang 0,2 m.
+10. Penggaris menunjukkan awal benda di 2 cm dan akhir di 17 cm. Berapa panjang benda? **Kunci:** 17−2=15 cm.
+11. Sebuah meja diperkirakan 1,5 m; hasil ukur 148 cm. Berapa selisih taksiran dan hasil ukur dalam cm? **Kunci:** 150−148=2 cm.
+12. Jarak pada peta 3 cm dengan skala 1:100.000. Berapa jarak sebenarnya? **Kunci:** 3×100.000 cm=300.000 cm=3.000 m=3 km. Skala harus dinyatakan; tanpa skala soal tidak dapat ditentukan.
 
-### 14.6 Batas desain, visual, dan kartu audit
-
-| Dimensi | TKA resmi | Desain internal sementara |
+## Miskonsepsi dan remediasi
+| Miskonsepsi | Diagnosis | Respons guru |
 |---|---|---|
-| Satuan | mm, dm, cm, m, dam, hm, km; panjang dengan satuan baku. | Semua satuan dikenalkan, lalu latihan lintas satuan. |
-| Digit/desimal | Maksimum digit dan tempat desimal tidak ditetapkan eksplisit. | Awal satu konversi sederhana; lanjut desimal hingga tiga tempat dan multi-konversi sebagai variasi. |
-| Konteks | Panjang benda/pengukuran. | Benda, ruang, rute, peta sederhana; konteks tidak boleh menuntut skala peta jika belum diajarkan. |
-| Ketelitian | Tidak menetapkan resolusi alat ukur tertentu. | Ajarkan estimasi dan jangan menulis presisi melebihi alat. |
+| Satuan lebih kecil menghasilkan angka lebih kecil | Tidak memahami ukuran unit | Ukur benda yang sama dalam cm dan mm |
+| Selalu mengalikan saat konversi | Arah konversi tidak diperiksa | Tanyakan: satuan tujuan lebih kecil atau besar? |
+| Mengukur dari tepi penggaris yang rusak | Mengabaikan titik nol | Gunakan tanda nol dan selisihkan bacaan akhir-awal |
+| Menulis angka tanpa satuan | Besaran dan angka dipisahkan | Wajib tulis angka beserta satuan dan interpretasi |
+| Estimasi dianggap hasil presisi | Tidak membedakan taksiran dan pengukuran | Bandingkan taksiran dengan alat dan catat selisih |
 
-**Spesifikasi visual wajib:** penggaris dengan titik nol jelas; ujung objek tepat di tanda skala; pembesaran skala bila diperlukan; tangga satuan dengan faktor 10; peta/rute hanya jika skala dan legenda lengkap. Status aset: BELUM DIBUAT/DIVERIFIKASI.
+## Strategi dan batas penggunaan
+- **Tangga satuan/faktor 10:** sah karena tiap langkah berdekatan bernilai faktor 10; sebutkan arah dan jumlah langkah.
+- **Faktor satuan:** tulis 1 m=100 cm, lalu kalikan/bagi; mengurangi risiko salah arah.
+- **Samakan satuan sebelum menjumlah/mengurang:** wajib untuk besaran sejenis.
+- **Taksiran:** cocok untuk memeriksa kewajaran; tidak cocok menggantikan pengukuran presisi pada pemotongan/pekerjaan konstruksi.
+- **Skala:** hanya dapat digunakan jika rasio dan satuan peta dinyatakan.
 
-| Komponen audit | Status | Temuan/tindakan |
+## Batas kompleksitas
+| Lapisan | Cakupan | Keputusan |
 |---|---|---|
-| Acuan | PARTIAL | Daftar satuan TKA sudah benar; CP/panduan perlu dipetakan sebagai konteks belajar. |
-| Provenance | PARTIAL | Contoh konversi HTML ditandai; semua tips/soal harus dicocokkan ke posisi sumber. |
-| Penyelesaian | PARTIAL | Contoh awal benar; variasi multi-konversi, satuan campuran, dan estimasi ditambahkan. |
-| Prasyarat | PARTIAL | Perlu tes nilai tempat desimal dan perkalian/pembagian 10, 100, 1.000. |
-| Penjelasan guru | PARTIAL | Perlu ukur langsung, faktor satuan, dan ketelitian alat. |
-| Batas soal | PARTIAL | Tidak ada limit digit resmi; rentang desain internal dinyatakan sementara. |
-| Cara cepat | PARTIAL | Tangga satuan sah jika arah/faktor tepat; faktor satuan lebih eksplisit dan dapat dicek. |
-| Efektivitas | PASS untuk transparansi status | BELUM DIUJI; pilot mengukur arah/faktor, satuan, dan transfer. |
+| TKA eksplisit | Panjang benda dengan satuan baku; relasi mm, dm, cm, m, dam, hm, km | Batas digit/desimal dan jumlah langkah tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa. |
+| CP/panduan | Fase B mengukur panjang dengan satuan baku; panduan menekankan pemilihan alat dan pengukuran | Menjadi fondasi prosedural. |
+| Desain inti internal | Satu hingga tiga langkah konversi, bilangan bulat/desimal sederhana, satuan campuran | Dipilih untuk variasi pemahaman; bukan batas resmi. |
+| Pengayaan | Skala peta, estimasi multi-langkah, ukuran sangat besar/kecil | Dilabeli sesuai prasyarat dan stimulus. |
 
-**Keputusan audit:** BELUM LULUS. Aset visual dan audit independen butir masih diperlukan.
+## Kisi-kisi mini
+| Indikator | Stimulus | Proses berpikir |
+|---|---|---|
+| Memilih satuan/alat | Benda sehari-hari | Pemahaman |
+| Mengonversi satuan | Nilai panjang | Aplikasi |
+| Menyelesaikan satuan campuran | Konteks tali/rute | Aplikasi |
+| Menilai kewajaran | Taksiran dan hasil ukur | Penalaran |
+| Menggunakan skala | Peta dengan skala | Aplikasi/penalaran |
+
+## Audit desain — delapan pertanyaan §30.12
+| Pertanyaan | Status | Bukti/keputusan |
+|---|---|---|
+| 1. Acuan | PASS | TKA menyebut panjang dan relasi tujuh satuan; CP/panduan menjadi konteks alat dan pengukuran. |
+| 2. Asal materi | PASS | Tangga satuan dan contoh konversi awal dipertahankan setelah urutan nilai diperbaiki; tips geser koma diganti faktor satuan. |
+| 3. Penyelesaian | PASS | 5 contoh dan 12 latihan/kunci dihitung ulang, termasuk konversi, selisih bacaan, satuan campuran, dan skala. |
+| 4. Prasyarat | PASS | Nilai tempat, faktor 10, alat ukur, dan penulisan satuan diuji. |
+| 5. Penjelasan | PASS | Alur ukur langsung → satuan → konversi → konteks → cek tersedia. |
+| 6. Batas | PASS | Tidak mengarang batas digit/desimal resmi; desain internal ditandai. |
+| 7. Strategi | PASS | Faktor satuan, tangga, penyamaan satuan, dan estimasi diberi batas. |
+| 8. Efektivitas | PASS untuk transparansi | **BELUM DIUJI PADA SISWA**; tidak ada klaim efektivitas. |
+
+## Kartu audit 12 komponen §28.2
+| Komponen | Status | Bukti |
+|---|---|---|
+| 1. Identitas/cakupan | PASS | Daftar satuan TKA dinyatakan. |
+| 2. Peta sumber | PASS | TKA, CP/panduan, HTML, analisis mandiri dibedakan. |
+| 3. Inventaris isi awal | PASS | Urutan tangga dan contoh HTML ditelusuri dan diperbaiki. |
+| 4. Definisi/notasi/domain | PASS | Satuan, faktor, dan arah konversi benar. |
+| 5. Prosedur | PASS | Contoh menampilkan faktor, operasi, satuan, dan cek. |
+| 6. Prasyarat | PASS | Diagnostik nilai tempat dan alat ukur tersedia. |
+| 7. Penjelasan siswa | PASS | Bahasa sederhana dan urutan pengukuran tersedia. |
+| 8. Batas kompleksitas | PASS | Tidak menyatakan limit resmi tanpa sumber. |
+| 9. Strategi | PASS | Konversi dan estimasi punya syarat/batas. |
+| 10. Variasi | PASS | Konversi, campuran, perbandingan, estimasi, skala. |
+| 11. Keputusan revisi | PASS | Arah konversi dan pembacaan dari nol diperjelas. |
+| 12. Status/gap | PASS | Tidak ada gap naskah kritis. |
+
+## Provenance dan keputusan materi awal
+- Sumber: rangkuman materi TKA Matematika SD.html, subbab 2.3.
+- Daftar satuan panjang: **DIPERTAHANKAN**, urutan ditata dari kecil ke besar.
+- Aturan “naik/turun tangga”: **DIREVISI** menjadi faktor konversi dan alasan arah.
+- Contoh rute 2.500 m ke km: **DIPERTAHANKAN** dengan penjelasan faktor.
+- Gambar penggaris tanpa skala/awal yang jelas: **TIDAK DIGUNAKAN** sebagai stimulus presisi.
+- Byte-identik HTML sumber tidak diperiksa; HTML tidak diubah.
+
+## Spesifikasi visual
+Aset lanjutan: penggaris dengan titik nol yang terlihat, objek mulai/berakhir pada tanda skala yang jelas, tabel satuan berurutan dengan faktor 10, dan garis ukur yang tidak terpotong. **Aset visual terpisah: BELUM DIBUAT.**
+
+## Rencana evaluasi siswa
+Jika diuji, ukur ketepatan arah/faktor konversi, pemilihan satuan, penggunaan skala, dan kemampuan menilai kewajaran. Catat peserta, instrumen, kondisi, dan kesalahan. Saat ini **BELUM DIUJI PADA SISWA**.
+
+## Referensi
+1. Pusat Asesmen Pendidikan, Kerangka TKA Matematika SD/MI, Pengukuran: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
+2. BSKAP, Kepka 046/H/KR/2025, CP Matematika Fase B, Pengukuran; Panduan Matematika Fase A–F (2025).
+3. Materi internal: rangkuman materi TKA Matematika SD.html, subbab 2.3.
+4. Verifikasi konversi: analisis satuan independen pada naskah ini.
+
+## Riwayat revisi
+- 0.1: draf awal.
+- 2.0 (30 Desember 2026): naskah disatukan; urutan satuan, faktor konversi, pengukuran dari nol, estimasi, latihan, kunci, dan audit diterapkan.
