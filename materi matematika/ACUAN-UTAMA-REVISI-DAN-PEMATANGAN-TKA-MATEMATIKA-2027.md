@@ -2883,3 +2883,132 @@ Prompt audit 14–15 diperbarui agar memuat hierarki sumber, standar editorial, 
 ### 30.31.7 Verifikasi dan batas klaim
 
 Keempat file materi/prompt diperbarui di branch `main` dan di-fetch ulang setelah commit. Dokumen acuan ini menjadi indeks aktif terbaru setelah pembaruan. Kelulusan berarti audit desain dokumen dan pemeriksaan matematika internal, bukan klaim hasil uji siswa atau efektivitas empiris. Tidak ada perubahan HTML sumber, branch lain, H5P, deployment, atau cloud provisioning.
+
+---
+
+## 30.32 Standar adaptif prasyarat SMP, diagnostik masuk, dan rencana Bab 2 — 30 Desember 2026
+
+**Status:** Standar desain wajib untuk seluruh materi SMP berikutnya dan dasar revisi materi SMP 1.1–1.3. Bagian ini memperjelas penerapan §30.21.D–E. Tidak mengubah status audit materi yang sudah ada.
+
+### 30.32.1 Prinsip utama: prasyarat tersedia, bukan beban wajib bagi semua siswa
+
+Prinsip pembelajaran yang disetujui:
+
+**Pahami → Matangkan Prasyarat → Lulus Gerbang PASS → Terapkan Tiga Langkah Dasar → Kuasai Strategi Cepat → Transfer ke Soal Baru.**
+
+Penerapannya harus adaptif. Siswa tidak diwajibkan menuntaskan seluruh paket prasyarat sebelum boleh belajar materi inti. Materi harus memetakan dan menyediakan pembelajaran prasyarat secara lengkap, tetapi keputusan apakah siswa perlu menempuhnya ditentukan melalui diagnostik singkat sebelum topik/unit yang relevan.
+
+**Aturan inti: yang wajib adalah kesiapan kompetensi, bukan kewajiban mengulang semua materi prasyarat.**
+
+Tujuan mekanisme ini adalah menghindari pengulangan yang tidak perlu, mencegah siswa melompati fondasi kritis, memberi remediasi tepat sasaran, dan membantu guru/aplikasi menentukan jalur belajar. Diagnostik adalah alat menentukan bantuan, bukan ujian untuk memberi label pintar/lemah.
+
+### 30.32.2 Model diagnostik adaptif sebelum topik baru
+
+Sebelum siswa memasuki setiap topik atau unit baru yang memiliki prasyarat, aplikasi/guru menjalankan **diagnostik masuk topik**. Diagnostik tidak harus menguji semua prasyarat yang tercantum di dokumen; hanya prasyarat yang benar-benar diperlukan untuk topik itu.
+
+1. Petakan prasyarat kritis, alasan dibutuhkan, dan topik yang bergantung padanya.
+2. Gunakan bukti penguasaan terbaru bila keterampilan dan tingkat kesulitannya sepadan; jangan mengulang tes tanpa tujuan.
+3. Berikan pretest singkat. Rekomendasi desain awal: sekitar 5–10 butir atau 5–12 menit, disesuaikan dengan jumlah prasyarat dan usia siswa. Angka ini keputusan desain internal, bukan standar resmi atau klaim durasi empiris.
+4. Kelompokkan hasil per keterampilan; jangan hanya memakai satu skor total yang dapat menyembunyikan prasyarat kritis yang belum dikuasai.
+5. Siswa yang siap langsung masuk materi inti; siswa dengan celah kecil menerima micro-lesson/remediasi singkat; siswa yang belum menguasai prasyarat kritis diarahkan ke unit pematangan yang sesuai.
+6. Setelah remediasi, berikan soal paralel. Jika lulus, siswa kembali ke materi inti tanpa harus mengulang prasyarat lain yang sudah dikuasai.
+
+Diagnostik dilakukan di pintu masuk topik/unit baru, bukan otomatis setiap pertemuan atau setiap halaman. Pretest tidak boleh menjadi penghalang administratif tanpa penjelasan atau jalur bantuan.
+
+### 30.32.3 Tiga jalur keputusan aplikasi/guru
+
+| Hasil diagnostik | Keputusan | Pengalaman siswa |
+|---|---|---|
+| **SIAP** — seluruh prasyarat kritis terkonfirmasi | Lewati modul prasyarat yang sudah dikuasai; masuk materi inti | Tidak perlu mengulang materi yang sudah dikuasai |
+| **HAMPIR SIAP** — konsep inti ada, tetapi ada celah lokal/nonkritis atau kelancaran belum cukup | Beri micro-lesson, satu contoh terbimbing, dan latihan singkat pada celah itu | Belajar bagian kecil yang dibutuhkan, lalu cek ulang |
+| **PERLU PEMATANGAN** — satu atau lebih prasyarat kritis belum dikuasai | Arahkan ke unit prasyarat yang relevan; ajarkan dari konsep/representasi dasar hingga latihan | Mendapat jalur bantuan yang jelas, bukan sekadar pesan gagal |
+
+Jangan memakai satu nilai agregat sebagai satu-satunya keputusan. Kesalahan pada prasyarat kritis harus ditindaklanjuti meskipun skor total tinggi. Kesalahan pada item pengayaan tidak boleh menghalangi akses ke materi inti.
+
+### 30.32.4 Standar desain diagnostik dan PASS
+
+Setiap materi SMP wajib menyediakan tabel diagnostik dengan kolom: prasyarat/kompetensi; alasan menjadi prasyarat; butir diagnostik atau bentuk tugas; bukti jawaban yang menunjukkan penguasaan; miskonsepsi yang dideteksi; jalur remediasi/unit rujukan; dan butir paralel untuk pemeriksaan ulang.
+
+Kriteria PASS harus spesifik terhadap kompetensi, bukan sekadar nilai 80%. Untuk keterampilan kritis, siswa menunjukkan prosedur dan alasan yang benar pada tugas representatif; kesalahan konsep kritis tidak tertutup oleh skor total. Untuk kelancaran, gunakan beberapa butir singkat dengan variasi angka/konteks dan periksa konsistensi, bukan kecepatan semata. Untuk materi inti, periksa konsep, representasi, akurasi, penjelasan, dan transfer. Jika ambang angka dipakai, tandai sebagai ambang desain internal per kompetensi, bukan standar resmi TKA.
+
+PASS pada satu unit hanya membuka topik yang bergantung pada unit tersebut. PASS bukan label permanen untuk semua kompetensi matematika. Bukti penguasaan dapat dipakai kembali lintas bab jika keterampilan dan tingkat kesulitannya sepadan; periksa ulang bila ada indikasi lupa atau tuntutan baru lebih tinggi.
+
+### 30.32.5 Standar pengalaman siswa dan beban belajar
+
+1. Tampilkan tujuan kecil dan manfaat prasyarat dengan bahasa sederhana.
+2. Jangan tampilkan daftar panjang semua kekurangan siswa sekaligus.
+3. Tunjukkan hanya satu jalur bantuan yang paling relevan pada satu waktu.
+4. Hindari label gagal/lemah atau peringkat; gunakan bahasa seperti siap lanjut, perlu pemanasan, atau latihan singkat dulu.
+5. Berikan contoh singkat, latihan dengan umpan balik, dan kesempatan mencoba kembali.
+6. Jangan mengulang materi yang sudah dikuasai.
+7. Setelah PASS, arahkan siswa kembali ke topik utama.
+8. Sediakan guru untuk meninjau hasil pretest yang tidak konsisten dengan bukti belajar lain.
+
+Sistem tidak boleh mengubah remediasi menjadi jalur panjang yang wajib ditempuh semua siswa. Materi prasyarat adalah sumber daya yang dipanggil sesuai kebutuhan.
+
+### 30.32.6 Arsitektur dokumen SMP
+
+Setiap materi inti SMP harus memuat: peta kompetensi TKA dan CP Fase D; peta dependensi prasyarat; diagnostik masuk topik dan aturan SIAP/HAMPIR SIAP/PERLU PEMATANGAN; rujukan unit prasyarat; konsep dari konkret/representasi ke simbolik; contoh kerja dengan alasan; DITANYAKAN dan DIKETAHUI; TIGA LANGKAH DASAR (Siapkan → Kerjakan → Selesaikan); latihan fondasi/aplikasi/penalaran/transfer; GERBANG PASS materi inti; TIGA LANGKAH CEPAT setelah PASS dengan syarat/domain/batas/kontra-contoh/cek; kunci, miskonsepsi, remediasi, naskah guru, kisi-kisi, dan audit delapan pertanyaan plus 12 komponen.
+
+Jika prasyarat memerlukan penjelasan konseptual, representasi, contoh, latihan, dan PASS tersendiri, pecah menjadi unit mandiri. Jika cukup dengan pengantar atau micro-lesson, jangan menambah file/subbab hanya demi memperbanyak struktur.
+
+### 30.32.7 Unit prasyarat bersama SMP
+
+Daftar berikut adalah kandidat pustaka yang dapat digunakan ulang, bukan kewajiban agar semua siswa menuntaskan seluruh unit.
+
+| ID | Unit prasyarat | Kemampuan utama | Digunakan oleh |
+|---|---|---|---|
+| P0 | Operasi bilangan bulat | Makna positif/negatif; tambah, kurang, kali, bagi; garis bilangan | Sifat bilangan, aljabar, persamaan, pertidaksamaan |
+| P1 | Pecahan dan desimal | Pecahan senilai; operasi; konversi; makna bagian dan nilai | Sifat bilangan, estimasi, rasio, persamaan, SPLDV |
+| P2 | Urutan operasi dan tanda kurung | Prioritas operasi, operasi campuran, tanda negatif | Sifat bilangan, bentuk aljabar, persamaan |
+| P3 | Makna variabel dan substitusi | Variabel sebagai bilangan/kuantitas, substitusi, ekspresi sederhana | Bentuk aljabar, persamaan, fungsi, pola |
+| P4 | Kesetaraan dan operasi invers | Makna sama dengan, menjaga kesetaraan, operasi invers | Persamaan linear, SPLDV |
+| P5 | Koordinat dan pasangan berurutan | Sumbu, titik, pasangan nilai, pembacaan koordinat | Fungsi, grafik, SPLDV |
+| P6 | Pola dan generalisasi | Aturan perubahan, beda, faktor pengali, aturan umum | Barisan/deret, fungsi, penalaran aljabar |
+
+P0 dan P1 berpotensi menjadi unit mandiri karena cakupan dan ketergantungannya luas. P2–P6 dapat menjadi unit mandiri atau micro-lesson yang ditanam pada materi inti. Keputusan akhir diambil setelah audit dependensi dan beban belajar.
+
+### 30.32.8 Rencana Bab 2 SMP — Aljabar
+
+Rencana awal enam materi inti. Urutan pengajaran pedagogis dapat berbeda dari nomor dokumen agar dependensi dipenuhi. Sebelum generasi, auditor wajib mencocokkan nama, sub-elemen, dan batas tiap subbab dengan matriks resmi TKA SMP serta CP Fase D.
+
+| Nomor TKA/dokumen | Materi | Prasyarat kritis utama | Keputusan urutan |
+|---|---|---|---|
+| 2.4 | Bentuk Aljabar | P0, P2, P3; P1 sesuai tipe pecahan | Diajarkan lebih awal sebagai fondasi simbolik |
+| 2.1 | Persamaan Linear Satu Variabel | 2.4 dasar, P0, P3, P4; P1/P2 sesuai soal | Setelah makna variabel dan kesetaraan |
+| 2.2 | Pertidaksamaan Linear Satu Variabel | 2.1, P0, P4, urutan bilangan | Setelah persamaan dan garis bilangan |
+| 2.3 | Sistem Persamaan Linear Dua Variabel | 2.1, 2.4, P0, P3, P4, P5 | Setelah persamaan linear dan koordinat |
+| 2.5 | Fungsi | P3, P5, operasi/substitusi aljabar | Dapat diriset/draf paralel; final setelah fondasi |
+| 2.6 | Barisan dan Deret | P0, P2, P3, P6; rasio bila barisan geometri masuk cakupan | Bangun pola konkret sebelum rumus umum |
+
+Peta ini merupakan rancangan dependensi internal, bukan pernyataan bahwa seluruh pengayaan adalah kompetensi eksplisit TKA.
+
+### 30.32.9 Rencana generasi dan audit Bab 2
+
+**Paket 0 — fondasi dan rekonsiliasi:** baca ulang acuan, SMP 1.1–1.3 dan prompt pasangannya; petakan prasyarat tersembunyi; rancang diagnostik adaptif; putuskan unit P0–P6 yang perlu dibuat mandiri; revisi materi/prompt lama setelah dependensi jelas. Status draf lama tidak berubah menjadi lulus otomatis.
+
+**Paket 1 — fondasi aljabar dan 2.4:** riset dan buat unit prasyarat yang diperlukan; generate 2.4 Bentuk Aljabar beserta prompt audit; audit diagnostik, PASS, contoh, latihan, dan remediasi.
+
+**Paket 2 — 2.1 dan 2.2:** generate persamaan dan pertidaksamaan linear; pastikan kesetaraan, operasi invers, dan pembalikan tanda akibat perkalian/pembagian bilangan negatif dipahami; audit dependensi ke unit prasyarat dan 2.4.
+
+**Paket 3 — 2.3 SPLDV:** generate setelah spesifikasi prasyarat persamaan dan koordinat tersedia; audit grafik, substitusi, eliminasi, domain solusi, dan interpretasi konteks sesuai cakupan resmi.
+
+**Paket 4 — 2.5 dan 2.6:** riset/draf fungsi serta barisan/deret dapat berjalan paralel; finalisasi setelah unit variabel, koordinat, pola, dan generalisasi siap; audit tabel, pasangan berurutan/grafik, pola, rumus, dan domain sesuai TKA/CP.
+
+**Paket 5 — audit silang:** periksa istilah, simbol, operasi, contoh, prasyarat, diagnostik, PASS, dan remediasi lintas bab; pastikan siswa tidak dipaksa mengulang unit yang sudah lulus dan setiap jalur remediasi kembali ke topik utama.
+
+**Paket 6 — pembaruan acuan:** catat file, sumber, status audit, commit, gap, dan keputusan urutan. Gunakan branch main saja. Tidak ada deployment, H5P, atau provisioning cloud tanpa otorisasi.
+
+### 30.32.10 Standar prompt audit SMP yang diperbarui
+
+Setiap prompt audit SMP wajib memerintahkan auditor untuk: (1) membaca ulang acuan, materi target, materi prasyarat terkait, dan prompt sebelumnya; (2) mencocokkan cakupan TKA dan CP secara terpisah; (3) memetakan prasyarat langsung/tersembunyi dan dependensi; (4) menentukan unit mandiri atau micro-lesson; (5) membuat diagnostik masuk topik yang singkat dan fokus pada kompetensi kritis; (6) menetapkan SIAP/HAMPIR SIAP/PERLU PEMATANGAN per kompetensi; (7) memastikan PASS tidak hanya bergantung pada skor total dan ambang internal tidak diklaim resmi; (8) menyediakan remediasi dan soal paralel untuk retest; (9) memeriksa pengalaman siswa agar tidak overload; (10) memverifikasi semua contoh, jawaban antara, latihan, kunci, rumus, domain, satuan, dan interpretasi; (11) melakukan riset strategi/head-to-head; (12) memastikan Three-Step diterapkan setelah prasyarat dan konsep dipahami; (13) merevisi langsung materi target dan prompt yang perlu; (14) melaporkan status yang benar tanpa mengklaim siswa nyata telah PASS.
+
+### 30.32.11 Keputusan dan batas klaim
+
+- Pretest adaptif adalah rekomendasi desain internal Les Cadas, bukan ketentuan TKA atau standar nasional.
+- Durasi/jumlah butir pretest adalah titik awal desain; sesuaikan menurut kompetensi, kualitas item, dan pengalaman belajar.
+- Tidak ada bukti empiris siswa Les Cadas yang diklaim pada tahap ini.
+- Keberhasilan diagnostik dilihat per kompetensi kritis, bukan semata skor agregat.
+- Pemetaan prasyarat tidak berarti semua unit harus dipelajari setiap siswa.
+- Status materi SMP 1.1–1.3 tetap **DRAF GENERASI 1.0 — BELUM DIAUDIT** sampai audit langsung dan revisi selesai.
+- Bab 2 belum digenerate dalam pembaruan ini; §30.32 menetapkan standar dan rencana, bukan laporan implementasi materi.
