@@ -787,3 +787,111 @@ Untuk TKA, satu subbab tidak cukup berisi tiga soal prosedural yang serupa. Sete
 | Revisi dua HTML | BLOCKED / menunggu izin | Sumber tidak diubah |
 | Validasi efektivitas strategi | NOT TESTED | Perlu uji diagnostik/pilot dan analisis hasil siswa |
 | Integritas raw HTML GitHub | BLOCKED | Tetap mengikuti erratum §19; jangan menganggap blob repo saat ini sebagai sumber raw asli |
+
+
+## 24. Phase 4 — Target kecepatan penyelesaian soal dan kalibrasi tingkat kesulitan subjektif (30 Desember 2026)
+
+### 24.1 Prinsip baru: cara cepat harus sahih sekaligus memenuhi target waktu
+
+Audit cara cepat tidak boleh berhenti pada pertanyaan “apakah prosedurnya benar?”. Untuk simulasi TKA, strategi juga harus dinilai dari apakah siswa yang telah menguasai prasyarat dapat menyelesaikan soal secara akurat dalam target waktu. Metode yang benar tetapi secara konsisten terlalu lambat bukan strategi ujian yang optimal.
+
+Gunakan angka operasional awal yang diajukan dalam rancangan simulasi:
+- anggaran rata-rata: **2,5 menit per soal**;
+- target soal yang dirasakan mudah: sekitar **1 menit**;
+- target soal yang dirasakan sedang: sekitar **1,5 menit**;
+- target soal yang dirasakan sulit: sekitar **2 menit**;
+- sisa anggaran dipertahankan sebagai cadangan untuk soal yang ternyata memerlukan waktu lebih panjang, perpindahan strategi, dan pemeriksaan ulang.
+
+Angka tersebut adalah **target latihan/simulasi yang diusulkan**, bukan klaim bahwa semua soal TKA resmi mempunyai batas waktu individual yang sama. Anggaran aktual harus dihitung dari durasi dan jumlah soal pada paket/sesi TKA resmi yang sedang digunakan. Jika anggaran 2,5 menit merupakan rata-rata sesi, jangan mengartikannya sebagai batas keras setiap butir. Target 1/1,5/2 menit menyediakan ruang cadangan terhadap rata-rata 2,5 menit.
+
+### 24.2 Kesulitan bersifat subjektif bagi siswa, tetapi perlu dikalibrasi dengan data
+
+Label mudah/sedang/sulit dalam strategi pengerjaan pertama-tama ditentukan oleh **persepsi siswa terhadap soal**, bukan hanya label guru atau pembuat soal. Persepsi ini penting untuk keputusan alokasi waktu saat ujian. Akan tetapi, persepsi saja tidak cukup untuk menilai penguasaan; siswa dapat salah menilai soal yang sebenarnya dikuasai atau merasa soal mudah tetapi berulang kali keliru.
+
+Karena itu, setiap butir simulasi perlu mencatat dua jenis data:
+1. **Penilaian subjektif siswa:** mudah, sedang, atau sulit, ditentukan sebelum atau segera setelah pengerjaan sesuai desain simulasi.
+2. **Kinerja aktual:** waktu penyelesaian, benar/salah, jenis kesalahan, tingkat keyakinan, dan apakah siswa menggunakan bantuan/catatan.
+
+Interpretasi:
+- merasa mudah + cepat + benar: keterampilan relatif otomatis/siap ujian;
+- merasa mudah + cepat + salah: kemungkinan terlalu percaya diri, miskonsepsi, atau kurang pemeriksaan;
+- merasa sulit + lambat + benar: konsep mungkin dipahami tetapi belum lancar; perlu latihan variasi dan pengurangan langkah;
+- merasa sulit + lambat + salah: perlu kembali ke konsep/prasyarat, bukan menambah trik;
+- merasa sulit + cepat + benar: bisa jadi strategi efektif yang belum dikenali siswa sebagai kekuatan; perlu umpan balik dan pengulangan untuk menguji konsistensi.
+
+Dengan demikian, klasifikasi subjektif digunakan untuk keputusan waktu, sedangkan data kinerja digunakan untuk diagnosis dan desain pembelajaran.
+
+### 24.3 Jika hampir semua soal dirasakan sulit
+
+Jika seorang siswa menggolongkan hampir semua soal sebagai sulit, skema 1/1,5/2 menit tidak otomatis menyelesaikan masalah. Ini merupakan indikator bahwa siswa belum memiliki cukup banyak prosedur yang lancar, belum mengenali pola soal, atau prasyarat konsepnya belum kokoh.
+
+Tindak lanjut bukan memaksa siswa mempercepat semua jawaban. Lakukan diagnosis berdasarkan pola kesalahan:
+- belum memahami konsep/representasi → kembali ke konkret, visual, dan makna;
+- paham konsep tetapi banyak langkah → gunakan worked examples, contoh rumpang, dan strategi yang lebih ringkas;
+- sering salah fakta dasar/operasi → latihan kelancaran singkat dan bersela dengan umpan balik;
+- tidak mengenali struktur soal → latihan klasifikasi dan soal bervariasi;
+- benar tetapi lambat karena memeriksa berulang → ajarkan pemeriksaan yang efisien dan terarah;
+- salah karena terburu-buru → latih penandaan informasi, satuan, tanda operasi, dan pemeriksaan titik rawan.
+
+Tujuannya adalah mengubah sebagian soal yang awalnya dirasakan sulit menjadi sedang atau mudah melalui peningkatan penguasaan, bukan sekadar menurunkan target waktu.
+
+### 24.4 Protokol audit kecepatan untuk setiap metode
+
+Setiap metode cepat yang direkomendasikan harus diuji melalui protokol berikut:
+1. Pilih soal representatif yang sesuai cakupan TKA dan prasyarat jenjang.
+2. Catat penyelesaian dengan metode standar dan metode cepat secara terpisah.
+3. Uji pada beberapa siswa yang telah menerima pembelajaran prasyarat; jangan hanya memakai waktu demonstrasi guru atau pembuat materi.
+4. Minta siswa menilai tingkat kesulitan secara subjektif dan catat keyakinannya.
+5. Catat waktu dari mulai membaca soal hingga jawaban final, serta waktu pemeriksaan jika dilakukan terpisah.
+6. Catat ketepatan, langkah yang dilewati, kesalahan, dan apakah metode dapat dijelaskan kembali.
+7. Ulangi dengan variasi angka, redaksi, dan konteks agar tidak sekadar mengukur hafalan satu contoh.
+8. Bandingkan median waktu dan tingkat ketepatan metode standar vs metode cepat; laporkan juga variasi antar siswa, bukan hanya rata-rata kelompok.
+9. Nyatakan metode unggul hanya jika penghematan waktunya nyata dan ketepatan tidak turun secara berarti.
+10. Jika metode lebih cepat hanya pada satu bentuk soal, beri label “khusus untuk pola ini”, bukan strategi umum.
+
+**Kriteria lulus metode:** benar secara matematis, dapat dipahami siswa sasaran, bisa dipilih secara tepat, meningkatkan kecepatan atau mengurangi beban langkah pada pola soal yang relevan, serta tidak menurunkan ketepatan secara berarti. Kecepatan tanpa akurasi tidak lulus; akurasi yang terlalu lambat perlu strategi/latihan lanjutan.
+
+### 24.5 Rubrik awal untuk target waktu
+
+| Persepsi siswa | Target waktu awal | Makna operasional |
+|---|---:|---|
+| Mudah | ±1 menit | Kenali pola, pilih strategi langsung, hitung, cek titik rawan. |
+| Sedang | ±1,5 menit | Perlu satu atau beberapa langkah penalaran; hindari mengulang proses yang tidak perlu. |
+| Sulit | ±2 menit | Perlu strategi lebih panjang; tetap jaga batas dan putuskan apakah perlu ditandai untuk kembali. |
+| Cadangan | Hingga anggaran rata-rata sesi 2,5 menit dan sisa waktu paket | Untuk butir yang melampaui perkiraan, pemeriksaan, dan peninjauan ulang. |
+
+Rubrik ini merupakan baseline eksperimen, bukan standar universal. Jangan memaksa siswa berhenti mengerjakan tepat pada detik ke-60/90/120 saat pembelajaran. Target waktu digunakan untuk simulasi dan evaluasi setelah siswa memahami materi; selama pembelajaran konsep, berikan waktu yang cukup untuk menjelaskan alasan.
+
+### 24.6 Rancangan simulasi yang mengukur manfaat cara cepat
+
+Untuk setiap topik, siapkan pasangan soal setara (bukan soal identik yang diulang):
+- putaran A: siswa memakai strategi yang biasa digunakan;
+- putaran B: siswa mempelajari/diingatkan strategi alternatif lalu mengerjakan soal setara;
+- urutan A/B dapat diseimbangkan antarsiswa agar efek latihan tidak selalu menguntungkan putaran kedua;
+- bandingkan median waktu, persentase benar, kesalahan konsep, dan keyakinan siswa;
+- lakukan tes tunda/variasi konteks untuk memeriksa apakah kecepatan bertahan dan tidak hanya muncul karena ingatan jangka pendek.
+
+Jangan menyimpulkan metode lebih baik hanya karena satu siswa atau satu soal lebih cepat. Hasil harus ditinjau per topik dan per tingkat penguasaan.
+
+### 24.7 Dampak terhadap rancangan materi
+
+Materi final perlu menampilkan cara cepat sebagai strategi yang memiliki **profil waktu dan akurasi**, bukan hanya tips:
+- “metode dasar” dan “metode cepat” ditampilkan berdampingan;
+- beri keterangan pola soal yang cocok;
+- tampilkan waktu sasaran sebagai hasil uji pada siswa, bukan klaim tanpa pengukuran;
+- cantumkan tingkat keberhasilan/akurasi bila data pilot memadai;
+- siapkan pilihan strategi alternatif jika siswa tidak nyaman dengan satu metode;
+- latihan bertahap diarahkan agar siswa menguasai strategi dan menggeser soal dari kategori sulit ke sedang/mudah;
+- sediakan latihan simulasi dengan keputusan lanjut, tandai, dan kembali, tanpa mendorong siswa meninggalkan soal secara prematur.
+
+### 24.8 Status Phase 4
+
+| Area | Status | Catatan |
+|---|---|---|
+| Model waktu 2,5 menit rata-rata | PROPOSED BASELINE | Angka operasional dari rancangan simulasi; perlu dicocokkan dengan durasi dan jumlah soal paket aktual |
+| Target mudah/sedang/sulit 1/1,5/2 menit | PROPOSED BASELINE | Kategori subjektif siswa; perlu validasi pilot |
+| Pembedaan persepsi dan kinerja aktual | DEFINED | Wajib catat persepsi, waktu, ketepatan, kesalahan, keyakinan |
+| Rubrik kelulusan metode cepat | DEFINED | Akurasi, pemahaman, kecocokan, penghematan waktu |
+| Pengukuran empiris metode SD/SMP | NOT TESTED | Belum ada sampel waktu/akurasi siswa sasaran |
+| Klaim keunggulan metode tertentu | NOT APPROVED | Tidak boleh menyebut metode tercepat/terbaik sebelum uji yang adil |
+
