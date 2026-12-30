@@ -81,3 +81,14 @@ Di dokumen materi yang sama, buat matriks PASS/PARTIAL/FAIL/BLOCKED dengan bukti
 - **Seberapa jauh batas soalnya?** Pisahkan batas resmi TKA, CP, dan rentang desain internal; jika tidak disebut resmi, tulis tidak ditetapkan eksplisit.
 - **Apakah cara cepatnya sahih?** Buktikan faktorisasi prima dan strategi kelipatan; uji syarat, kasus batas, alternatif, dan pemeriksaan.
 - **Apakah efektif?** Tanpa pilot, tulis BELUM DIUJI PADA SISWA; siapkan metrik waktu, akurasi, pola kesalahan, pemahaman, retensi, dan transfer.
+
+
+### Rumusan delapan pertanyaan persis sesuai acuan induk
+1. **Acuannya dari mana?** — sumber resmi TKA, CP/kurikulum, konsep matematika, dan pedagogi.
+2. **Materi awal berasal dari mana?** — HTML asli, nomor soal, contoh, tips, rumus, dan visual.
+3. **Bagaimana menyelesaikannya?** — langkah lengkap, alasan matematis, interpretasi, dan pemeriksaan.
+4. **Apa prasyaratnya?** — keterampilan yang harus dikuasai sebelumnya dan diagnostiknya.
+5. **Bagaimana menjelaskannya?** — penjelasan sederhana siap disampaikan guru kepada siswa.
+6. **Seberapa jauh batas soalnya?** — digit, nilai, operand, operasi, dan kompleksitas konteks dengan label resmi/CP/desain.
+7. **Apakah cara cepatnya sahih?** — bukti, syarat, batas, alternatif, kontra-contoh, dan cek jawaban.
+8. **Apakah efektif?** — waktu, akurasi, kesalahan, pemahaman, retensi/transfer; status NOT TESTED jika belum ada pilot.
