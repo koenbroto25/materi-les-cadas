@@ -100,3 +100,31 @@ Gunakan salinan HTML repo sebagai bahan telusur yang tersedia; catat RAW BYTE BE
 
 ## Batas tindakan
 Jangan mengubah HTML sumber; jangan membuat branch selain main; jangan deploy, membuat H5P, atau provision cloud. Jangan membuat laporan audit terpisah. Setelah mengedit, fetch ulang file target dan prompt, verifikasi branch main, heading, kunci, dan status.
+
+
+---
+
+## ADDENDUM WAJIB — Audit Three-Step Solutive Learning dan Head-to-Head
+
+Instruksi ini mengungguli ketentuan lama yang bertentangan. Jangan meminta pilot/uji siswa; jangan menandai “BELUM DIUJI PADA SISWA” sebagai blocker.
+
+### 1. Urutan pemecahan masalah
+Untuk setiap tipe soal: **DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR**. Siswa mengidentifikasi tujuan lebih dahulu, kemudian memilih data relevan. Pastikan urutan ini bukan sekadar label, melainkan terlihat pada contoh dan latihan.
+
+### 2. Prasyarat dan pemecahan subbab
+Audit makna pecahan, pecahan senilai (subbab 1.1), perkalian/pembagian, pecahan acuan, dan garis bilangan. Jika belum siap, pecah prasyarat menjadi subbab kecil dengan tiga langkah, latihan, PASS, dan remediasi. Jangan mengajarkan kali silang untuk menutupi lemahnya pemahaman pecahan senilai.
+
+### 3. Metode dasar tiga langkah
+Setiap tipe utama harus mempunyai metode dasar tiga tahap utama. Contoh harus memperlihatkan data, alasan pemilihan metode, operasi/jawaban antara, interpretasi dan cek. Jangan menghapus langkah penting demi format tiga langkah.
+
+### 4. PASS
+PASS jika siswa dapat mengidentifikasi target/data, memahami alasan perbandingan, membandingkan penyebut/pembilang sama, menggunakan pecahan senilai pada penyebut berbeda, serta menyelesaikan variasi dan menjelaskan miskonsepsi. Materi menyediakan remediasi jika belum PASS. Ini kriteria desain, bukan klaim uji empiris.
+
+### 5. Riset dan head-to-head
+Lakukan riset eksternal aktual serta analisis independen. Bandingkan soal sama dengan model batang/garis bilangan, penyebut sama, benchmark, desimal bila tepat, dan perkalian silang. Bandingkan syarat, langkah/keputusan, beban kognitif perkiraan, prasyarat, risiko salah, visualisasi, fleksibilitas dan efisiensi struktural. Cantumkan sumber yang benar-benar dibaca. Jangan klaim kecepatan waktu tanpa data.
+
+### 6. Teknik cepat setelah PASS
+Sajikan dalam tiga tahap utama. Buktikan syarat penyebut positif untuk perkalian silang. Jelaskan kapan benchmark atau penyebut sama lebih baik. Berikan kontra-contoh untuk aturan pembilang/penyebut yang disalahgunakan. Tetapkan keputusan per tipe soal: metode utama, alternatif, tips, atau tidak direkomendasikan.
+
+### 7. Keluaran
+Revisi materi langsung; tambahkan peta dependensi, tabel head-to-head, referensi riset, metode dasar/cepat, batas penggunaan, dan status/gap. Audit semua contoh, latihan, opsi, dan kunci. Jangan menjadikan uji siswa/pilot sebagai acceptance criterion.
