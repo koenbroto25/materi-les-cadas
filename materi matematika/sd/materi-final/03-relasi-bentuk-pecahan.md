@@ -160,3 +160,67 @@ Jadi 125% = 1,25 = 5/4 = 1 1/4.
 1. Portal resmi TKA Matematika SD/MI: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
 2. Peraturan Kepala BSKAP Nomor 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
 3. Dokumen acuan utama Les Cadas, §4, §28, §30.
+
+
+---
+
+## 14. Addendum standar terbaru §30.12 — revisi 0.2
+
+> Status: **DRAF REVISI TERSTRUKTUR — belum lulus audit desain dan belum diuji pada siswa.**
+
+### 1. Acuan dan fungsi sumber
+- Normatif TKA: Perka BSKAP 047/H/AN/2025 (https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf) dan portal resmi SD (https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/); dipakai untuk kompetensi eksplisit, bukan menebak batas digit.
+- Kurikulum: CP Matematika Fase C, Kepka BSKAP 046/H/KR/2025 (https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf); konteks CP, bukan batas maksimum TKA.
+- Pedagogi: Panduan Mata Pelajaran Matematika 2025 (https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf); IES/WWC https://ies.ed.gov/ncee/WWC/PracticeGuide/15/Published; EEF https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3. Referensi pendukung, bukan aturan TKA Indonesia.
+
+### 2. Provenance materi awal HTML
+Sumber: materi matematika/rangkuman materi tka matematika SD.html, subbab 0.3. Peta berikut ditelusuri dari teks hasil ekstraksi/salinan repo. Kesamaan dengan HTML mentah/orisinal **belum diverifikasi**; status raw provenance **BLOCKED/UNVERIFIED** sampai file asli dibandingkan. HTML tidak diubah.
+
+| Bagian | Identitas butir | Isi awal yang ditelusuri | Keputusan |
+|---|---|---|---|
+| Ringkasan materi | Ringkasan | Pecahan biasa/campuran/desimal/persen; 3/4=0,75=75%; klaim pecahan campuran dipakai jika pembilang lebih besar | DIREVISI: inti TKA pecahan sederhana, desimal, persen; campuran/tak wajar pendukung. |
+| Soal 1 | Soal 1 | 2/5 ke desimal; 4/10=0,4 | DIPERTAHANKAN. |
+| Soal 2 | Soal 2 | 125% ke pecahan campuran: 125/100=5/4=1 1/4 | DIPINDAHKAN ke pendukung/pengayaan; >100% bukan batas inti yang dinyatakan. |
+| Soal 3 | Soal 3 | 3/8 ke persen: 375/1000=0,375=37,5% | DIPERTAHANKAN; 37,5% eksak. |
+
+### 3. Penyelesaian lengkap dan alasan matematis untuk butir HTML
+1. HTML Soal 1: 2/5=(2×2)/(5×2)=4/10=0,4. Cek: 0,4×5=2.
+2. HTML Soal 2: 125%=125/100=5/4=1+1/4=1 1/4. Benar matematis, tetapi pendukung/pengayaan, bukan klaim inti TKA.
+3. HTML Soal 3: 3/8=(3×125)/(8×125)=375/1000=0,375. Kalikan nilai desimal dengan 100: 37,5%. Cek balik 37,5/100=0,375=3/8.
+
+### 4. Prasyarat
+Pecahan senilai, pembagian bilangan asli, nilai tempat desimal, persen sebagai per seratus, dan operasi kali/bagi 10 atau 100.
+
+### 5. Penjelasan guru siap disampaikan
+“Pecahan, desimal, dan persen adalah tiga cara menulis nilai yang sama. Persen berarti per seratus. Jadi 0,5 sama dengan 50%, sedangkan 0,5% berarti 0,005. Nilai harus tetap ketika berpindah bentuk.” Gunakan petak 10×10, garis bilangan, dan tabel representasi.
+
+### 6. Matriks batas resmi, CP, dan desain latihan
+| Dimensi | Batas resmi TKA | CP/kurikulum | Batas desain latihan Les Cadas (usulan, belum diuji) | Pengayaan |
+|---|---|---|---|---|
+| Bentuk | Relasi pecahan sederhana, desimal, persen dinyatakan eksplisit. | CP Fase C mendukung bilangan rasional; bukan batas numerik TKA. | Inti awal: pecahan positif sederhana dengan desimal berhingga; rentang persen 0–100% untuk progresi awal. | Persen >100%, pecahan campuran/tak wajar, desimal berulang. |
+| Digit desimal | Jumlah digit tidak ditetapkan eksplisit. | — | Sampai 2 angka desimal sebagai awal; sampai 3 bila diperlukan untuk contoh 3/8. | Digit lebih banyak atau pembulatan. |
+| Penyebut | Maksimum tidak dinyatakan. | — | Utamakan penyebut dengan faktor prima 2/5 untuk konversi eksak. | Desimal berulang dengan tanda ≈ bila dibulatkan. |
+Usulan desain bukan ketentuan resmi.
+
+### 7. Validitas strategi/cara cepat
+- Pecahan ke desimal: bagi pembilang dengan penyebut; jika dibulatkan, gunakan tanda ≈ dan nyatakan jumlah tempat desimal.
+- Membuat penyebut 10/100/1000 hanya bisa dengan faktor bulat bila penyebut asal hanya memiliki faktor prima 2 dan/atau 5.
+- Desimal ke persen: kalikan 100 karena 1=100%; cek dengan membagi persen dengan 100.
+- p%=p/100 lalu sederhanakan; jangan samakan 0,5 dengan 0,5%.
+
+### 8. Efektivitas
+Status: **BELUM DIUJI PADA SISWA**. Tidak ada klaim waktu tercepat, efektivitas, peningkatan akurasi, atau peningkatan pemahaman. Pilot kelak wajib mengukur: (a) waktu mulai–selesai per butir dengan aturan seragam; (b) akurasi/skor per jenis; (c) jenis dan frekuensi kesalahan; (d) pemahaman melalui alasan lisan/tertulis dan representasi; (e) retensi bila ada tes tunda; (f) transfer ke konteks baru dengan struktur matematika sama. Catat jumlah/karakteristik peserta, instrumen, kondisi, pembanding bila ada, hasil agregat, variasi, dan keterbatasan.
+
+### 9. Matriks status sementara delapan dimensi
+| Dimensi | Status | Bukti/catatan |
+|---|---|---|
+| Acuan resmi/kurikulum/pedagogi | PARTIAL | Sumber terdaftar; pemetaan klaim per bagian masih perlu audit rinci. |
+| Provenance HTML asli | BLOCKED | Teks ekstraksi repo tersedia; raw HTML asli belum diverifikasi. |
+| Penyelesaian dan alasan | PARTIAL | Butir HTML utama dihitung ulang; semua butir lain wajib dihitung ulang. |
+| Prasyarat | PARTIAL | Prasyarat dicatat; diagnostik dan progresi perlu diuji. |
+| Penjelasan guru | PARTIAL | Naskah ditambahkan; perlu review guru/visual. |
+| Batas kompleksitas | PARTIAL | Batas resmi dipisahkan dari CP dan usulan desain; usulan belum disahkan/uji. |
+| Cara cepat | PARTIAL | Syarat dan cek dicatat; seluruh kasus batas perlu audit. |
+| Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
+
+**Status bab tetap: DRAF REVISI — BELUM LULUS AUDIT DESAIN.**
