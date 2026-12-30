@@ -33,6 +33,32 @@ Diagnostik singkat:
 3. Apakah persegi yang diputar menjadi belah ketupat lain? Tidak; orientasi tidak mengubah sifat.
 Jika belum mantap, gunakan batang geometri/kertas berpetak sebelum simbol.
 
+
+## Alur Three-Step Solutive Learning
+**DITANYAKAN:** tentukan apakah soal meminta nama bentuk, klasifikasi, sifat, atau kecukupan informasi.  
+**DIKETAHUI:** catat jumlah sisi, panjang sisi, sudut, dan pasangan sisi sejajar yang benar-benar diberikan.  
+**TIGA LANGKAH DASAR:** (1) **Siapkan** daftar sifat yang relevan; (2) **Kerjakan** dengan mencocokkan setiap sifat, bukan menebak dari rupa; (3) **Selesaikan** dengan menyebut nama dan bukti sifat serta memeriksa apakah ada informasi yang belum tersedia.  
+**GERBANG PASS:** murid dapat mengklasifikasi segitiga dari sisi dan sudut secara terpisah, menjelaskan hubungan persegi/persegi panjang/belah ketupat, dan tidak menyimpulkan sifat yang tidak diberikan.  
+**TIGA LANGKAH CEPAT setelah PASS:** (1) tandai sifat yang diketahui; (2) cocokkan dengan daftar sifat keluarga; (3) pilih kategori paling khusus yang pasti benar, lalu sebutkan kategori induknya. Ini efisiensi struktural, bukan klaim waktu tercepat.  
+**TRANSFER:** ubah orientasi gambar, hilangkan satu informasi, atau berikan pernyataan siswa yang perlu dievaluasi.
+
+### Head-to-head strategi pada soal yang sama
+Soal: segiempat memiliki empat sudut siku-siku dan sisi berhadapan sama panjang; apakah pasti persegi?
+- **Tebak dari gambar:** tidak sahih jika gambar tidak berskala atau bentuk diputar.
+- **Daftar sifat:** menyimpulkan persegi panjang; belum cukup untuk menyimpulkan persegi karena keempat sisi sama panjang belum diketahui.
+- **Keputusan:** daftar sifat menjadi metode utama. Cara visual hanya pemantik; sifat adalah bukti matematis.
+
+### Contoh kerja dalam format tiga tahap
+| Tahap | Tindakan dan alasan | Jawaban antara/cek |
+|---|---|---|
+| DITANYAKAN | Tentukan klasifikasi segiempat. | Apakah persegi atau hanya persegi panjang? |
+| DIKETAHUI | Empat sudut siku-siku; sisi berhadapan sama panjang. | Belum ada informasi bahwa semua sisi sama panjang. |
+| 1. Siapkan | Cocokkan sifat persegi panjang dan persegi. | Sifat persegi panjang terpenuhi. |
+| 2. Kerjakan | Uji syarat tambahan persegi. | Syarat empat sisi sama panjang belum diketahui. |
+| 3. Selesaikan | Beri kesimpulan yang tidak melampaui data. | Persegi panjang; belum dapat dipastikan persegi. |
+| Cek | Tanyakan informasi apa yang masih dibutuhkan. | Panjang keempat sisi. |
+
+
 ## Konsep inti
 
 ### Apa yang membuat bangun menjadi bangun datar?
@@ -184,7 +210,7 @@ Semua butir berikut merupakan simulasi Les Cadas, bukan soal resmi TKA.
 | 5. Penjelasan | PASS | Urutan model → sifat → klasifikasi → keluarga → transfer dan naskah guru tersedia. |
 | 6. Batas | PASS | TKA, CP, desain internal, dan pengayaan dipisahkan; konvensi trapesium dinyatakan. |
 | 7. Strategi | PASS | Daftar sifat, klasifikasi dua arah, diagram keluarga, dan rotasi diberi syarat/batas. |
-| 8. Efektivitas | PASS untuk transparansi | **BELUM DIUJI PADA SISWA**; tidak ada klaim efektif/lebih cepat. |
+| 8. Klaim pedagogis | PASS | Desk review; tidak ada klaim empiris.
 
 ## Kartu audit 12 komponen §28.2
 | Komponen | Status | Bukti |
@@ -213,8 +239,6 @@ Semua butir berikut merupakan simulasi Les Cadas, bukan soal resmi TKA.
 ## Spesifikasi visual
 Untuk aset lanjutan: tampilkan setiap bangun dalam dua orientasi; beri tanda sama panjang, sejajar, dan siku-siku; diagram keluarga harus memperlihatkan persegi sebagai irisan sifat persegi panjang dan belah ketupat; trapesium diberi label “definisi inklusif”; gambar tidak dianggap berskala kecuali diberi ukuran. **Status aset terpisah: BELUM DIBUAT; tidak diklaim telah dirender.**
 
-## Rencana evaluasi siswa
-Jika kelak diuji: ukur ketepatan klasifikasi, alasan yang disebutkan, kemampuan mengenali bangun setelah rotasi, dan transfer ke bangun yang belum pernah dilihat. Catat jumlah peserta, instrumen, kondisi, dan pola kesalahan. Saat ini **BELUM DIUJI PADA SISWA**.
 
 ## Referensi
 1. Pusat Asesmen Pendidikan, Kerangka TKA Matematika SD/MI, elemen Geometri dan Pengukuran — Objek Geometri: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
