@@ -22,6 +22,37 @@ PASS adalah gerbang penguasaan yang dirancang dalam materi, bukan klaim bahwa mu
 
 **Tidak boleh:** meminta pilot/uji siswa; menjadikan ketiadaan uji siswa sebagai blocker; memakai status “BELUM DIUJI PADA SISWA” sebagai status audit; mengklaim teknik paling cepat/efektif tanpa studi yang sahih; mengubah HTML sumber; membuat branch selain main; deploy, membuat H5P, atau provision cloud; membuat laporan audit terpisah. Jangan menjadikan provenance byte/HTML mentah sebagai blocker audit desain.
 
+## Kendali mutu bahasa dan pengalaman belajar — wajib
+
+Acuan utama §30.21 mengendalikan bukan hanya urutan, tetapi juga nada, kedalaman, dan pengalaman belajar. Jangan mengubah materi menjadi laporan audit yang diberi label untuk siswa.
+
+**Bahasa untuk siswa SD**
+- Gunakan kalimat pendek, konkret, hangat, dan langsung. Sapa siswa secara wajar; hindari gaya regulasi, laporan, atau instruksi kepada auditor.
+- Mulai dari situasi/pertanyaan yang dapat dibayangkan siswa. Jelaskan makna sebelum memberi aturan atau rumus.
+- Setiap simbol, istilah, dan langkah baru harus diterangkan saat pertama kali digunakan dengan contoh yang sesuai usia.
+- Gunakan satu ide baru dalam satu bagian kecil. Jangan menumpuk istilah seperti invariansi, domain, efisiensi struktural, algoritma, atau generalisasi dalam penjelasan siswa jika ada ungkapan sederhana yang akurat.
+- Jangan menyebut label “DITANYAKAN” dan “DIKETAHUI” sebagai tujuan belajar tersendiri. Keduanya alat bantu membaca soal: siswa harus memahami apa yang dicari dan memilih informasi yang benar-benar berguna.
+- Tiga langkah harus terasa sebagai alur berpikir yang alami. Jangan memaksa kalimat menjadi tiga poin bila penjelasan konsep perlu didahulukan; jangan menghilangkan alasan atau sub-langkah penting.
+- Hindari pengulangan definisi, contoh, dan instruksi di beberapa bagian. Satu penjelasan utama yang utuh lebih baik daripada beberapa versi yang saling mengulang.
+- Bedakan isi yang benar-benar dibaca siswa dari catatan guru/audit. Istilah teknis, sumber, klasifikasi metode, keterbatasan, dan hasil pemeriksaan ditempatkan dalam catatan guru/audit yang ringkas, bukan disisipkan ke narasi siswa.
+- Jangan mengklaim materi “mudah”, “paling cepat”, atau “efektif” tanpa dasar. Tunjukkan alasan matematis; biarkan siswa menilai strategi melalui contoh.
+
+**Uji editorial wajib**
+Sebelum menyatakan materi lulus, baca bagian siswa dari awal sampai akhir seolah-olah sedang mengajar anak SD. Tanyakan:
+1. Apakah siswa tahu mengapa topik ini dipelajari dan apa yang sedang dicari?
+2. Apakah contoh dibangun dari makna/representasi menuju simbol, bukan langsung memberi trik?
+3. Apakah setiap kalimat diperlukan, dapat dipahami, dan tidak mengulang bagian lain?
+4. Apakah bahasa siswa bebas dari istilah audit/riset yang tidak perlu?
+5. Apakah setelah penjelasan siswa dapat mencoba sendiri, mengetahui cara memeriksa, dan memahami apa yang perlu diperbaiki jika salah?
+
+Jika tidak, tulis ulang bagian utama. Jangan menyelesaikannya dengan menambah heading, checklist, atau lampiran baru.
+
+**Kendali struktur dokumen**
+- Pertahankan satu alur materi ajar yang koheren. Hapus/serap bagian revisi lama yang sudah digantikan; jangan membiarkan beberapa versi instruksi aktif berdampingan.
+- Audit desain boleh tetap tertanam dalam file sesuai aturan acuan, tetapi ringkas dan ditempatkan setelah materi siswa sebagai catatan guru/audit.
+- Jangan menggandakan contoh/latihan hanya untuk menunjukkan kepatuhan format. Gunakan rujukan silang yang jelas bila pembahasan lengkap sudah tersedia.
+- Prioritaskan revisi substantif: ketepatan konsep, penjelasan sebab, urutan prasyarat, mutu contoh, kualitas latihan, dan remediasi. Kelengkapan tabel audit bukan pengganti kualitas mengajar.
+
 ## Riset dan perbandingan strategi wajib
 
 Lakukan riset eksternal aktual yang benar-benar dibaca dan analisis matematis mandiri. Pisahkan sumber normatif TKA, CP/kurikulum, pedagogi, dan analisis matematis. Sumber pedagogi mendukung desain pembelajaran, bukan menetapkan cakupan TKA. Catat judul, penerbit/tahun, tautan, bagian yang dibaca, temuan yang relevan, dan batas penggunaannya. Jangan mengarang kutipan atau temuan.
