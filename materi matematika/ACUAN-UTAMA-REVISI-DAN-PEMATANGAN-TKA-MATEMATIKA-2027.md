@@ -3792,3 +3792,19 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 - Materi versi 2.1 berhasil ditulis ke branch `main` dan di-fetch ulang; pemeriksaan isi mengonfirmasi lima contoh, 12 latihan, gerbang PASS, cara cepat, tantangan transfer, delapan pertanyaan audit, dan kartu 12 komponen.
 - HTML sumber tidak diubah. Tidak ada branch tambahan, prompt audit terpisah, H5P, deployment, atau provisioning cloud yang dilakukan.
 - Pertahankan status **LULUS AUDIT DESAIN** untuk SD 2.3 versi 2.1. Aset visual terpisah dapat dipertimbangkan pada tahap produksi, bukan sebagai prasyarat kelulusan desain.
+
+
+## 30.43 Audit SD 2.4 — Satuan Volume dan Berat (31 Desember 2026)
+
+### 30.43.1 Hasil audit dan keputusan
+- Materi final: `materi matematika/sd/materi-final/10-satuan-volume-dan-berat.md`, versi 3.0.
+- Status: **LULUS AUDIT DESAIN** setelah penyesuaian konsistensi pada naskah. Materi memisahkan kapasitas/volume dari massa, mempertahankan cakupan 14 satuan pada matriks TKA, membatasi klaim 1 L ≈ 1 kg pada air, dan menghubungkan cm³/dm³/m³ dengan mL/L secara tepat.
+- Naskah memuat sembilan contoh kerja, termasuk contoh portal No. 5 (berlabel contoh resmi) dan No. 13 (berlabel adaptasi karena satu pernyataan tidak ter-render), serta 23 latihan dengan kunci dan pembahasan.
+- Koreksi konsistensi sebelum finalisasi: (1) semua sembilan contoh sekarang benar-benar menampilkan struktur DITANYAKAN–DIKETAHUI–Siapkan–Kerjakan–Selesaikan; (2) jumlah latihan diselaraskan menjadi 23 di bagian audit dan riwayat revisi, sesuai nomor 1–23; (3) matriks kompleksitas menyebut konversi berjenjang sebagai kL→L→mL dan m³→L→mL agar jumlah tahap tidak ambigu.
+- Naskah mencatat 61 pemeriksaan matematis terprogram tanpa ketidakcocokan. Klaim angka pemeriksaan tersebut berasal dari catatan audit yang disertakan dalam materi; pembaruan repositori ini memverifikasi konsistensi isi dan bukan mengulang seluruh 61 pengujian secara independen.
+- Pengecualian nonkritis tetap terbuka: pernyataan C pada contoh portal No. 13 tidak ter-render, sehingga tidak digunakan dalam adaptasi; unduhan langsung PDF CP/Perka/Panduan mengalami timeout dan dicatat secara transparan. Tidak ada gap desain kritis yang teridentifikasi dalam naskah.
+
+### 30.43.2 Verifikasi repositori dan batas pekerjaan
+- Materi versi 3.0 ditulis ke branch `main` dan di-fetch ulang. Verifikasi memastikan versi, sembilan contoh, 23 latihan, format tiga tahap pada Contoh 2–6, koreksi matriks kompleksitas, dan konsistensi hitungan audit.
+- HTML sumber tidak diubah. Tidak ada branch tambahan, H5P, deployment, atau provisioning cloud.
+- Pertahankan status **LULUS AUDIT DESAIN** untuk SD 2.4 versi 3.0.
