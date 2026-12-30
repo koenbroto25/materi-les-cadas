@@ -1790,14 +1790,19 @@ Tidak boleh ada dua dokumen yang mengklaim sebagai acuan final untuk bab yang sa
 materi matematika/
 ├── ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md
 └── sd/
-    └── materi-final/
-        ├── 01-<nama-materi-singkat>.md
-        ├── 02-<nama-materi-singkat>.md
-        ├── 03-<nama-materi-singkat>.md
+    ├── materi-final/
+    │   ├── 01-<nama-materi-singkat>.md
+    │   ├── 02-<nama-materi-singkat>.md
+    │   ├── 03-<nama-materi-singkat>.md
+    │   └── ...
+    └── prompt-audit/
+        ├── 01-prompt-audit-<nama-materi>.md
+        ├── 02-prompt-audit-<nama-materi>.md
+        ├── 03-prompt-audit-<nama-materi>.md
         └── ...
 ```
 
-Nama file wajib mencantumkan nomor urut dan nama materi yang mudah dikenali. Jangan membuat file laporan audit terpisah per bab atau laporan batch terpisah. Catatan audit, keputusan, dan materi hasil perbaikan dimasukkan ke dokumen final bab; ringkasan batch masuk ke dokumen induk. Struktur SMP kelak menggunakan pola serupa di `materi matematika/smp/materi-final/`.
+Nama file wajib mencantumkan nomor urut dan nama materi yang mudah dikenali. Dokumen di `prompt-audit/` adalah instruksi audit yang diminta untuk menjaga konsistensi kerja lintas sesi/LLM; dokumen tersebut bukan laporan hasil audit. Jangan membuat file laporan audit terpisah per bab atau laporan batch terpisah. Catatan audit, keputusan, dan materi hasil perbaikan dimasukkan ke dokumen bab; ringkasan batch masuk ke dokumen induk. Struktur SMP kelak menggunakan pola serupa di `materi matematika/smp/`.
 
 ### 30.6 Standar isi wajib untuk setiap dokumen materi final
 
@@ -1851,7 +1856,7 @@ Tabel tersebut adalah format penjelasan, bukan kewajiban bahwa setiap soal memil
 | Area | Status saat ini | Batas klaim |
 |---|---|---|
 | Identitas dan struktur dokumen induk | VERIFIED setelah koreksi §30 | Menjadi acuan standar global dan indeks, bukan pengganti materi final per bab. |
-| Kerangka/peraturan TKA SD dan SMP | VERIFIED sebagai acuan yang diperiksa | Berlaku berdasarkan Perkaban 047/H/AN/2025 dan portal resmi yang diperiksa 30 Desember 2026; wajib cek pembaruan pada setiap batch. |
+| Kerangka/peraturan TKA SD dan SMP | VERIFIED sebagai acuan yang diperiksa | Perka 047/H/AN/2025 dan portal resmi SD diperiksa kembali 30 Desember 2026; wajib cek pembaruan pada setiap batch. |
 | Matriks cakupan SD §18.1 | VERIFIED sebagai baseline | Tidak berarti 15 subbab materi sumber sudah lulus audit. |
 | Matriks cakupan SMP §18.2 | VERIFIED sebagai baseline | Tidak berarti 17 subbab materi sumber sudah lulus audit. |
 | CP 046/H/KR/2025 | DITETAPKAN SEBAGAI SUMBER PENDUKUNG | Perlu pemetaan fase/elemen/rumusan per bab; bukan pengganti matriks TKA. |
@@ -1860,11 +1865,24 @@ Tabel tersebut adalah format penjelasan, bukan kewajiban bahwa setiap soal memil
 | Audit matematis seluruh butir | NOT COMPLETE | Sampel dan temuan tersedia; belum seluruh contoh/opsi/jawaban diverifikasi satu per satu. |
 | Audit pedagogi semua subbab | NOT COMPLETE | Kerangka dan matriks strategi tersedia; implementasi per bab belum dilakukan. |
 | Uji efektivitas/waktu pada siswa | NOT TESTED | Tidak ada klaim metode tercepat atau paling efektif. |
-| Materi final SD per bab | NOT STARTED | Akan dibuat bertahap, tiga bab per batch, setelah standar induk ini disetujui/ditetapkan. |
+| Materi bab SD 1.1–1.3 | DRAF DIBUAT — BELUM FINAL | Tiga dokumen awal sudah dibuat di `sd/materi-final/`; belum lulus audit prompt per bab, provenance HTML mentah masih blocker, dan visual belum final. Lihat indeks batch awal di bawah. |
+| Prompt audit SD 1.1–1.3 | DIBUAT | Tiga prompt khusus tersedia di `sd/prompt-audit/`; prompt bukan bukti bahwa audit sudah dilaksanakan. |
 | Materi final SMP per bab | NOT STARTED | Dikerjakan setelah alur SD atau sesuai keputusan pengguna. |
 | Bank soal final terintegrasi | NOT STARTED | Harus diturunkan dari dokumen final bab dan diverifikasi. |
 | H5P/LMS | NOT STARTED | Tetap menunggu persetujuan terpisah. |
 | Integritas raw HTML di GitHub | BLOCKED | Tetap mengikuti §19; jangan mengklaim file sumber repo identik dengan unggahan. |
+
+### 30.9.1 Indeks batch awal SD — 1.1 sampai 1.3
+
+| Subbab | Dokumen materi | Prompt audit | Status kerja |
+|---|---|---|---|
+| 1.1 Pecahan Senilai | [01-pecahan-senilai.md](sd/materi-final/01-pecahan-senilai.md) | [01-prompt-audit-pecahan-senilai.md](sd/prompt-audit/01-prompt-audit-pecahan-senilai.md) | DRAF DIBUAT; audit per bab belum dijalankan |
+| 1.2 Perbandingan dan Pengurutan Pecahan | [02-perbandingan-dan-pengurutan-pecahan.md](sd/materi-final/02-perbandingan-dan-pengurutan-pecahan.md) | [02-prompt-audit-perbandingan-pengurutan-pecahan.md](sd/prompt-audit/02-prompt-audit-perbandingan-pengurutan-pecahan.md) | DRAF DIBUAT; audit per bab belum dijalankan |
+| 1.3 Relasi Bentuk Pecahan | [03-relasi-bentuk-pecahan.md](sd/materi-final/03-relasi-bentuk-pecahan.md) | [03-prompt-audit-relasi-bentuk-pecahan.md](sd/prompt-audit/03-prompt-audit-relasi-bentuk-pecahan.md) | DRAF DIBUAT; audit per bab belum dijalankan |
+
+**Ringkasan batch:** enam file dibuat pada branch main pada 30 Desember 2026. Ketiga dokumen materi berstatus draf, bukan materi final. Tiga prompt audit sudah disediakan untuk audit berikutnya. Portal resmi TKA SD diperiksa kembali pada tanggal tersebut dan masih menyebut pecahan senilai menggunakan gambar/simbol, perbandingan/pengurutan pecahan, serta relasi pecahan sederhana–desimal–persen. Contoh baru di dokumen bab merupakan materi/simulasi Les Cadas, bukan soal resmi.
+
+**Blocker batch:** (1) file HTML mentah/orisinal belum tersedia untuk verifikasi provenance sesuai §19; (2) aset visual final belum dibuat/diverifikasi; (3) audit per bab dengan prompt khusus belum dilaksanakan; (4) uji pada siswa belum dilakukan. Tidak ada HTML yang diubah, branch lain yang dibuat, atau deployment/H5P yang dilakukan.
 
 ### 30.10 Gerbang penerimaan dokumen induk dan dokumen final bab
 
@@ -1897,7 +1915,7 @@ Satu dokumen bab yang gagal pada satu gerbang kritis tidak boleh diberi label fi
 
 1. Bagian §30 ini menjadi ketentuan terbaru dan **menggantikan aturan lama yang bertentangan** pada §1, §9–§10, §12, §27, dan §28.
 2. Dokumen induk ini menjadi **LAYAK BERSYARAT sebagai standar global** setelah pembaruan ini; tidak boleh disebut bahwa semua materi SD/SMP telah final.
-3. Pekerjaan berikutnya dimulai pada SD, tiga bab/subbab per batch, dengan nama file bernomor dan nama materi singkat.
+3. Batch awal SD 1.1–1.3 telah dibuat sebagai draf beserta tiga prompt audit khusus; pekerjaan berikutnya adalah menjalankan audit per bab dan menutup blocker sebelum memberi status materi final.
 4. Setiap file bab harus berupa materi final mandiri dengan audit terintegrasi, bukan hanya laporan temuan.
 5. Tidak dibuat laporan batch terpisah; ringkasan batch, tautan, dan status ditambahkan ke dokumen induk.
 6. HTML sumber tidak diubah. Karena §19, raw HTML asli harus diperiksa dari unggahan asli yang valid, bukan file hasil ekstraksi GitHub.
