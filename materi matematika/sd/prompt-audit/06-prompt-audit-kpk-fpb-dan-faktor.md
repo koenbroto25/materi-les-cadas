@@ -3,7 +3,7 @@
 ## Mandat dan standar yang mengikat
 Audit matematis, kurikuler, pedagogis, editorial, dan kelengkapan secara independen. Jangan memberi PASS hanya karena file memiliki heading atau checklist. Materi yang dangkal harus diperdalam menjadi naskah yang dapat dipakai guru dan siswa. Edit dokumen materi target secara langsung; jangan membuat laporan audit terpisah.
 
-**Target:** `materi matematika/sd/materi-final/06-kpk-fpb-dan-faktor.md.md`  
+**Target:** `materi matematika/sd/materi-final/06-kpk-fpb-dan-faktor.md`  
 **Acuan global:** `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`  
 **Branch:** `main` saja.  
 **Sumber internal:** `materi matematika/rangkuman materi tka matematika SD.html`, subbab 1.6.  
