@@ -3739,3 +3739,20 @@ Semua file dibuat pada branch main.
 - **Belum dilakukan:** pilot siswa, pengukuran empiris waktu/akurasi/retensi, pengumpulan data kelas, visualisasi interaktif, integrasi LMS/H5P, deployment, dan provisioning cloud.
 - HTML sumber tidak diubah. Tidak ada branch tambahan.
 - Dengan selesainya 4.1 dan 4.2, seluruh subbab SMP pada urutan materi 1.1–4.2 telah memiliki unit materi dan prompt audit pada tingkat desain. Langkah selanjutnya yang tepat adalah audit silang seluruh SMP dan inventarisasi gap, bukan klaim bahwa materi telah tervalidasi melalui pilot.
+
+- HTML sumber tidak diubah. Tidak ada branch tambahan.
+- Dengan selesainya 4.1 dan 4.2, seluruh subbab SMP pada urutan materi 1.1–4.2 telah memiliki unit materi dan prompt audit pada tingkat desain. Langkah selanjutnya yang tepat adalah audit silang seluruh SMP dan inventarisasi gap, bukan klaim bahwa materi telah tervalidasi melalui pilot.
+
+## 30.40 Audit substantif ulang SD 1.6 KPK, FPB, dan Faktor (31 Desember 2026)
+
+Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah versi 1.0. Dua ketentuan lama yang masih tercantum pada prompt 1.6 — peta provenance per unsur HTML dan rancangan uji/pilot siswa — diperlakukan sebagai **SUPERSEDED oleh §30.12.4 dan §30.16–§30.17**: audit menilai langsung mutu naskah; catatan materi awal ringkas dicatat pada bagian Provenance dokumen bab mengikuti pola batch 2.1–2.7; tidak ada gate uji siswa.
+
+### 30.40.1 Hasil
+- `sd/materi-final/06-kpk-fpb-dan-faktor.md` diperdalam dari versi 1.0 (101 baris) menjadi **versi 2.0**: struktur Three-Step Solutive Learning §30.21, naskah guru dengan respons siswa yang diharapkan, prasyarat/diagnostik/remediasi empat tingkat, 7 contoh kerja (termasuk dua subtipe baru: fase awal jadwal berbeda dan identitas FPB×KPK dengan kontra-contoh tiga bilangan), 20 latihan bertingkat fondasi–aplikasi–penalaran–transfer dengan kunci dan pembahasan penuh, miskonsepsi dengan diagnosis dan latihan pemulihan, head-to-head strategi pada dua masalah, batas kompleksitas per dimensi, kisi-kisi per butir dengan bentuk respons resmi (PGK Kategori dan PGK MCMA), spesifikasi visual dengan cek anti-ambigu, matriks delapan pertanyaan, dan kartu audit 12 komponen.
+- Verifikasi sumber: baris matriks “Kelipatan, faktor, KPK, dan FPB bilangan asli” beserta contoh resmi No Soal 17 (tiga sekolah berlatih setiap 2/3/4 minggu, PG, kunci C = 12 minggu) diperiksa langsung pada portal Pusmendik 31 Desember 2026; contoh tersebut kini dilabeli **adaptasi contoh resmi** pada dokumen bab, lengkap dengan analisis pengecoh. Unduhan ulang PDF Kepka 046/H/KR/2025 dan Perka 047 gagal karena waktu tunggu server pada sesi ini; CP tetap dipakai hanya sebagai pendukung melalui bacaan terdokumentasi §30.9.2 dan tidak menjadi dasar klaim cakupan apa pun.
+- Verifikasi matematika: seluruh 7 contoh dan 20 latihan/opsi/kunci dihitung ulang independen; **tidak ditemukan kesalahan hitung/kunci pada versi 1.0**; jawaban fase awal (pertemuan pertama hari ke-18; jarak antar-pertemuan berikutnya 24 hari) diverifikasi dua cara (garis waktu dan uji habis dibagi).
+- Status: **LULUS AUDIT DESAIN** (versi 2.0). Gap nonkritis yang tersisa: (1) aset visual terpisah belum dibuat — spesifikasi lengkap tersedia di dokumen bab; (2) verifikasi ulang PDF CP/Perka ditunda sampai server dapat diakses. Keduanya bukan blocker naskah.
+
+### 30.40.2 Catatan tindak lanjut
+- Prompt `sd/prompt-audit/06-prompt-audit-kpk-fpb-dan-faktor.md` masih memuat ketentuan lama yang bertentangan dengan §30.12.4 dan §30.16–§30.17 (peta provenance per unsur, catatan RAW BYTE sebagai kewajiban, rancangan pilot). Sesuai pola §30.30.4, prompt tersebut perlu diselaraskan saat disentuh berikutnya; tidak diubah pada batch ini.
+- HTML sumber tidak diubah; tidak ada branch selain `main`; tidak ada H5P/deployment/cloud; tidak ada uji siswa sebagai gerbang audit.
