@@ -255,3 +255,124 @@ Status: **BELUM DIUJI PADA SISWA**. Tidak ada klaim waktu tercepat, efektivitas,
 | Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
 
 **Status bab tetap: DRAF REVISI — BELUM LULUS AUDIT DESAIN.**
+
+---
+
+
+## 15. Pendalaman hasil audit ulang — revisi substantif 1.0
+
+### 15.1 Makna operasi dan model sebelum algoritma
+
+| Operasi | Makna yang perlu dibangun | Model/representasi | Pemeriksaan |
+|---|---|---|---|
+| Penjumlahan | Menggabungkan atau menambah | Garis bilangan, kelompok, nilai tempat | Pengurangan balik |
+| Pengurangan | Mengambil, membandingkan, atau mencari selisih | Garis bilangan, tabel nilai tempat | Penjumlahan balik |
+| Perkalian | Kelompok sama banyak, susunan baris-kolom, skala | Array, luas persegi panjang, distributif | Pembagian balik |
+| Pembagian | Membagi rata (partitif) atau menentukan banyak kelompok (kuotitif) | Benda, array, pengurangan berulang, hubungan perkalian | Perkalian + sisa |
+
+Kata pada cerita tidak boleh dipakai sebagai tombol otomatis memilih operasi. Contoh “masing-masing” dapat berarti perkalian jika diketahui jumlah kelompok dan isi per kelompok, tetapi dapat berarti pembagian jika diketahui total dan jumlah kelompok.
+
+### 15.2 Urutan pengajaran dan algoritma
+
+1. Bangun makna operasi dengan benda/gambar.
+2. Hubungkan ke kalimat matematika.
+3. Tunjukkan strategi nilai tempat/dekomposisi.
+4. Perkenalkan algoritma bersusun bila diperlukan; setiap angka yang ditulis harus dikaitkan dengan nilai tempatnya.
+5. Ajarkan estimasi dan operasi balik.
+6. Baru padatkan notasi setelah murid dapat menjelaskan.
+
+**Nilai tempat:** 3.485 berarti 3 ribuan + 4 ratusan + 8 puluhan + 5 satuan. Pada penjumlahan/pengurangan bersusun, digit harus sejajar menurut nilai tempat. “Menyimpan” berarti menukar 10 satuan menjadi 1 puluhan (atau 10 puluhan menjadi 1 ratusan); “meminjam” adalah pertukaran nilai tempat, bukan mengambil angka secara misterius.
+
+**Perkalian distributif:** 36×24 = 36×(20+4) = 720+144 = 864. Hubungkan setiap hasil parsial dengan 20 kelompok 36 dan 4 kelompok 36.
+
+**Pembagian:** 936÷18 dapat dihitung dengan dekomposisi 18×50=900, sisa 36=18×2, jadi 52. Tunjukkan bahwa 50+2 adalah jumlah kelompok, bukan hasil dari tebakan.
+
+### 15.3 Contoh kerja tambahan
+
+**Contoh A — penjumlahan dengan pengelompokan nilai tempat.** Hitung 2.758+1.486.
+- Model: ribuan/ratusan/puluhan/satuan.
+- Satuan: 8+6=14 = 1 puluhan + 4 satuan.
+- Puluhan: 5+8+1 simpanan =14 puluhan =1 ratusan +4 puluhan.
+- Ratusan: 7+4+1=12 ratusan =1 ribuan +2 ratusan.
+- Ribuan: 2+1+1=4 ribuan.
+- Hasil 4.244; cek 4.244−1.486=2.758.
+
+**Contoh B — pengurangan dengan pertukaran.** Hitung 5.002−2.768.
+- Satuan 2 tidak cukup untuk dikurangi 8. Tukar 1 ribuan menjadi 10 ratusan; karena puluhan/ratusan nol, jelaskan pertukaran berantai: 5 ribuan menjadi 4 ribuan dan 10 ratusan; tukar 1 ratusan menjadi 10 puluhan; tukar 1 puluhan menjadi 10 satuan.
+- Hitung satuan 12−8=4; puluhan 9−6=3; ratusan 9−7=2; ribuan 4−2=2.
+- Hasil 2.234; cek 2.234+2.768=5.002.
+
+**Contoh C — pembagian kuotitif.** Ada 156 buku; satu paket berisi 12 buku. Berapa paket penuh?
+- Ditanya banyak kelompok berukuran 12.
+- 12×10=120, sisa 36; 12×3=36.
+- Banyak paket 10+3=13.
+- Cek 13×12=156.
+- Jawaban 13 paket.
+
+**Contoh D — hasil bagi dan sisa dalam konteks.** 125 botol dimasukkan ke kotak yang masing-masing memuat 8 botol.
+- 8×15=120; sisa 5.
+- 125=8×15+5 dan 0≤5<8.
+- Jadi 15 kotak penuh dan 5 botol belum masuk. Jika pertanyaannya jumlah kotak minimum untuk membawa semua botol, diperlukan 16 kotak; kotak terakhir tidak penuh. Dua pertanyaan menghasilkan jawaban berbeda.
+
+**Contoh E — urutan operasi dan tanda kurung.**
+- 72−8×6+45÷5 =72−48+9=33.
+- (72−8)×(6+45)÷5 =64×51÷5=652,8.
+- Tanda kurung mengubah struktur operasi; jangan menganggap ekspresi kedua hanya variasi penulisan pertama.
+
+### 15.4 Latihan bertingkat dengan pembahasan
+
+**Fondasi**
+1. 4.675+2.389.
+2. 9.000−4.756.
+3. 28×16.
+4. 864÷12.
+
+**Aplikasi**
+5. 245 siswa masing-masing mendapat 3 lembar. Kertas dijual dalam pak berisi 25 lembar. Berapa pak minimum?
+6. Hitung 150−(24+36)×2.
+7. 187 kelereng dibagi ke 9 anak sama banyak. Berapa tiap anak dan sisanya?
+8. Sebuah toko menerima 18 dus, tiap dus 24 gelas. Sebanyak 275 gelas terjual. Berapa gelas tersisa?
+
+**Penalaran/transfer**
+9. Dua siswa menghitung 48×25. Siswa A menghitung 48×(100÷4); siswa B menghitung 50×25−2×25. Jelaskan mengapa keduanya sah.
+10. Untuk 250÷12, apakah jawaban 20, sisa 10 dapat ditafsirkan sebagai 21 wadah? Bedakan “wadah penuh” dan “wadah minimum”.
+11. Buat dua cerita berbeda yang sama-sama dimodelkan oleh 72÷8, satu partitif dan satu kuotitif.
+12. Temukan kesalahan pada 90−6×8= (90−6)×8.
+
+**Kunci dan pembahasan**
+1. 7.064.
+2. 4.244.
+3. 28×(10+6)=280+168=448.
+4. 72.
+5. 245×3=735 lembar; 735÷25=29 sisa 10; perlu 30 pak minimum.
+6. 150−60×2=150−120=30.
+7. 187=9×20+7; tiap anak 20, sisa 7.
+8. 18×24=432; 432−275=157 gelas.
+9. A: 48×100÷4=4.800÷4=1.200; B: 1.250−50=1.200. Keduanya memakai sifat distributif/asosiatif.
+10. 20 kotak penuh dan 10 botol sisa; 21 kotak diperlukan untuk membawa semuanya.
+11. Contoh: 72 benda dibagi rata kepada 8 orang; atau 72 benda dibuat kelompok berisi 8.
+12. Salah karena tanda kurung tidak boleh ditambahkan; perkalian dikerjakan sebelum pengurangan. Hasil benar 90−48=42.
+
+### 15.5 Batas kompleksitas dan keputusan desain
+
+| Dimensi | TKA resmi | CP/kurikulum | Desain internal sementara |
+|---|---|---|---|
+| Operasi | Tambah, kurang, kali, bagi bilangan cacah. | Fase C: operasi bilangan cacah sampai 100.000. | Variasi nilai tempat dan algoritma sesuai penguasaan; tidak mengunci digit maksimum sebagai TKA. |
+| Operasi berurutan | Tidak ada maksimum tahap eksplisit. | — | Satu operasi, dua operasi, lalu konteks multi-tahap; kurangi beban bahasa yang tidak relevan. |
+| Pembagian | Pembagian termasuk eksplisit; maksimum pembagi tidak dinyatakan. | Latihan bilangan cacah sesuai CP. | Pembagi 1–2 digit sebagai tahap awal; variasi hasil eksak/sisa. |
+| Sisa | Interpretasi harus mengikuti pertanyaan. | — | Latih sisa barang, kelompok penuh, dan kapasitas minimum secara terpisah. |
+
+### 15.6 Kartu audit hasil pemeriksaan ulang
+
+| Komponen | Status | Temuan/tindakan |
+|---|---|---|
+| Acuan | PARTIAL | Matriks resmi dan CP sudah ada; tambahkan pemetaan panduan 2025 dan sumber pedagogi pada fungsi yang tepat. |
+| Provenance | PARTIAL | Contoh HTML telah disebut, tetapi inventaris per butir perlu rekonsiliasi langsung. |
+| Penyelesaian | PARTIAL | Contoh awal benar; latihan 7 butir terlalu sedikit untuk menguji algoritma, dua makna pembagian, sisa, dan multioperasi. Tambahan §15.3–15.4. |
+| Prasyarat | PARTIAL | Perlu tes nilai tempat dan fakta operasi dengan kriteria penguasaan yang terukur. |
+| Penjelasan guru | PARTIAL | Perlu mengajarkan pertukaran nilai tempat dan dua model pembagian secara eksplisit. |
+| Batas soal | PARTIAL | CP sampai 100.000 tidak boleh menjadi limit TKA; sudah dipisahkan dalam matriks. |
+| Cara cepat | PARTIAL | Distributif/dekomposisi sah; efisiensi belum diuji. |
+| Efektivitas | PASS untuk transparansi status | Belum ada pilot; tidak ada klaim waktu/efektivitas. |
+
+**Keputusan audit:** BELUM LULUS. Perlu audit independen seluruh jawaban dan penelusuran provenance per butir.
