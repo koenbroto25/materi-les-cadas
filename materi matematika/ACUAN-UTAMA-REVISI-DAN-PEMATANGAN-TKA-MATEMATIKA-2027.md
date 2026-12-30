@@ -580,3 +580,76 @@ Tindakan wajib:
 
 - **30 Desember 2026 — Phase 1 framework reconciliation:** matriks SD dan SMP dirinci ulang dari halaman resmi Pusmendik dan Buletin Asesmen Vol. 27. Dikoreksi status transformasi SMP menjadi cakupan inti; volume SMP dibatasi ke prisma, limas, bola; data SD dipertegas tanpa mean/median/modus sebagai sub-elemen eksplisit.
 - **30 Desember 2026 — Integrity erratum:** ditemukan file HTML GitHub sebelumnya merupakan hasil ekstraksi teks, bukan raw HTML unggahan. Status integritas diturunkan menjadi BLOCKED; ukuran dan SHA-256 asli dicatat. Tidak ada perubahan pada HTML atau produksi H5P yang dilakukan.
+
+
+## 22. Phase 2 — Audit matematika dan isi materi: temuan tambahan dari raw HTML (30 Desember 2026)
+
+Audit ini dilakukan pada unggahan raw HTML lokal yang tersedia, bukan pada salinan ekstraksi teks di GitHub. Temuan di bawah adalah koreksi tambahan yang dapat ditunjuk pada subbab sumber. Bagian ini melengkapi dan, jika ada perbedaan, memperjelas bagian 6–7.
+
+### 22.1 Temuan matematika/konsep SD
+
+| Lokasi | Temuan | Tingkat | Arahan koreksi |
+|---|---|---|---|
+| 1.4 Operasi Bilangan Cacah — definisi | Tertulis “semua bilangan bulat positif dimulai dari 0”. Ini kontradiktif karena bilangan positif tidak mencakup nol. | P1 konsep | Tulis: bilangan cacah adalah bilangan bulat tidak negatif, yaitu 0, 1, 2, 3, … |
+| 1.3 Relasi Bentuk Pecahan | Pecahan campuran disebut dipakai ketika pembilang lebih besar dari penyebut. Ini tidak menjelaskan bahwa pecahan tak wajar dapat ditulis sebagai pecahan campuran, tetapi tidak wajib; keduanya representasi nilai yang sama. | P1 konsep | Definisikan pecahan tak wajar dan tunjukkan konversi dua arah; jangan menyatakan pecahan campuran sebagai satu-satunya bentuk saat pembilang lebih besar. |
+| 2.1 Bangun Datar | Trapesium didefinisikan mempunyai tepat satu pasang sisi sejajar. Definisi ini bergantung pada konvensi eksklusif/inklusif yang dipakai buku/kurikulum. | P2 terminologi | Nyatakan konvensi dan konsisten dengan referensi sekolah yang digunakan. |
+| 2.1 Bangun Datar | Tips “Ingingat” adalah salah ketik; beberapa jenis segiempat seperti layang-layang belum tampak dalam ringkasan. | P2 editorial/cakupan | Koreksi ejaan dan pastikan bentuk bangun datar yang diperlukan tercakup. |
+| 2.2 Bangun Ruang dan Visualisasi | Kubus, balok, tabung, kerucut, bola dijelaskan, tetapi kompetensi TKA SD membatasi bangun ruang pada kubus, balok, dan gabungannya; visualisasi depan/atas/samping belum diajarkan lewat soal yang memadai. | P0 cakupan | Fokuskan latihan inti pada kubus, balok, gabungan, konstruksi dan tampak depan/atas/samping. Tabung/kerucut/bola dapat diberi label pengayaan bila tetap dipakai. |
+| 2.4 Satuan Volume dan Berat | Ringkasan hanya memuat L/ml dan g/kg/ton, padahal matriks resmi memuat tangga satuan lengkap volume (ml, dl, cl, l, dal, hl, kl) dan berat (mg, dg, cg, g, dag, hg, kg). | P0 cakupan | Lengkapi seluruh relasi satuan; jelaskan konversi antar-langkah dan konteks. |
+| 2.4 Satuan Volume dan Berat | “1 ml = 1 gram” ditulis sebagai hubungan untuk air murni tanpa menyebut bahwa ini pendekatan densitas pada kondisi tertentu. | P1 konsep | Tulis “sekitar 1 g” untuk 1 ml air pada kondisi biasa/pendekatan sekolah; jangan generalisasi ke zat lain. Bedakan massa dan berat. |
+| 2.5 Waktu dan Kecepatan | Daftar waktu tidak memuat hubungan satuan secara lengkap; bulan tidak memiliki jumlah hari tetap. | P1 cakupan/ketelitian | Tambahkan detik-menit-jam-hari-pekan-bulan-tahun; untuk konversi bulan ke hari nyatakan asumsi kalender/konteks, jangan menetapkan satu nilai universal. |
+| 2.6 Keliling, Luas, dan Volume | Penjelasan hanya memberi luas persegi panjang, keliling persegi, volume balok; contoh belum meliputi keliling/luas segitiga, segiempat, segi banyak dan volume kubus/balok/gabungan. | P0 cakupan | Buat peta rumus sesuai matriks SD dan latihan gabungan; jangan hanya satu contoh per jenis. |
+| 2.7 Sudut dan Penaksiran — Soal 3 | Soal “huruf L terbalik sedikit melebar” tidak menyertakan diagram atau ukuran yang memungkinkan estimasi terverifikasi. | P1 stimulus | Sertakan ilustrasi yang jelas atau ubah soal menjadi pertanyaan konseptual dengan informasi cukup. |
+| 3.1 Penyajian Data | Materi menyebut berbagai bentuk penyajian; matriks SD secara spesifik menyebut gambar, piktogram, diagram batang, tabel frekuensi. | P0 alignment | Pastikan keempat bentuk itu menjadi inti; diagram garis/lingkaran jangan dinyatakan sebagai target eksplisit SD tanpa dasar tambahan. |
+| 3.2 Interpretasi Data | Materi memasukkan mean, median, modus. Ketiganya bukan sub-elemen eksplisit pada matriks SD yang diperiksa; target SD adalah mengambil informasi dan menggunakan data. | P0 alignment | Prioritaskan pertanyaan, pembacaan, interpretasi, perbandingan dan penggunaan data. Tempatkan statistik sebagai pengayaan jika tetap dipertahankan. |
+
+### 22.2 Temuan matematika/konsep SMP
+
+| Lokasi | Temuan | Tingkat | Arahan koreksi |
+|---|---|---|---|
+| 1.1 Sifat Bilangan | Isi saat ini terutama sifat komutatif, asosiatif, distributif. Cakupan resmi Bilangan Real lebih luas: jenis/perbandingan/sifat bilangan, operasi, estimasi, faktorisasi prima, rasio, senilai/berbalik nilai, bilangan bulat/rasional/irasional, pangkat bulat, akar, notasi ilmiah. | P0 cakupan | Tambah submateri yang hilang dan contoh berjenjang; jangan menyebut satu subbab ini sudah mewakili Bilangan Real. |
+| 1.2 Estimasi — Soal 2 | 23 kg dibulatkan ke 20 kg dan Rp12.500 ke Rp10.000 menghasilkan Rp200.000, jauh di bawah nilai tepat Rp287.500. Strategi tidak menjelaskan bahwa estimasi sengaja sangat kasar atau batas bawah. | P1 strategi | Pilih pembulatan lebih representatif (mis. 23≈20 dan Rp12.500≈Rp13.000 menghasilkan sekitar Rp260.000) atau jelaskan tingkat kekasaran dan arah bias. |
+| 1.3 Rasio | “Senilai = satu naik, yang lain naik” dan “berbalik nilai = satu naik, yang lain turun” belum cukup sebagai definisi; hubungan arah naik/turun saja tidak membuktikan proporsionalitas. | P1 konsep | Senilai: rasio dua besaran tetap (dengan konteks proporsional); berbalik nilai: hasil kali dua besaran tetap, dengan asumsi kondisi/produktivitas tetap. Sertakan tabel dan grafik bila sesuai. |
+| 1.3 Rasio | Contoh pekerja dan waktu memerlukan asumsi kerja tetap, produktivitas sama, dan tidak ada faktor lain yang memengaruhi. | P1 syarat | Cantumkan asumsi sebelum memakai hasil kali pekerja×hari konstan. |
+| 2.1 Persamaan Linear | Bentuk umum (ax+b=c) tidak menyebut (a\ne0). | P2 ketelitian | Nyatakan koefisien variabel tidak nol untuk persamaan linear satu variabel bentuk tersebut. |
+| 2.2 Pertidaksamaan — tips | Penjelasan utama sudah benar bahwa tanda berbalik saat kedua ruas dikali/dibagi bilangan negatif, tetapi tips “Kalau ketemu negatif, tanda pertidaksamaan harus dibalik” bertentangan/terlalu umum. | P1 miskonsepsi | Ubah: tanda hanya dibalik ketika kedua ruas dikali atau dibagi bilangan negatif; tidak dibalik ketika sekadar menjumpai atau memindahkan suku negatif. |
+| 2.2 Pertidaksamaan — Soal 3 | Diperoleh (x<4), tetapi (x) adalah lebar persegi panjang dan panjang (2x+3); dimensi harus positif. | P1 domain | Solusi kontekstual lengkap: (0<x<4). |
+| 2.5 Fungsi | Definisi menyebut domain dan range, tetapi kodomain dan penyajian fungsi belum dibahas. | P0 cakupan | Tambahkan domain, kodomain, range; diagram panah, tabel, pasangan berurutan, dan representasi lain yang sesuai. |
+| 2.6 Barisan Bilangan | Barisan aritmetika/geometri dan suku ke-n ada; deret berhingga belum dijelaskan atau dicontohkan. Istilah rasio disebut “rasio pembagi”, yang dapat menyesatkan. | P0 cakupan/P1 istilah | Tambahkan jumlah deret berhingga; gunakan “rasio” atau “pengali tetap” untuk barisan geometri, bukan “rasio pembagi”. |
+| 3.1 Sudut | Istilah “bersebrangan dalam” salah eja; istilah baku yang digunakan adalah “berseberangan dalam”. | P2 editorial | Koreksi ejaan dan pertahankan diagram posisi sudut yang jelas. |
+| 3.3 Kesebangunan | Kriteria “sisi-sisi bersesuaian sebanding” tidak menyebut bahwa ketiga pasang sisi harus sebanding (SSS); kriteria SAS perlu menyebut sudut apit. Materi kongruensi belum ada. | P0 cakupan/P1 konsep | Ajarkan AA, SAS (sudut apit), SSS (ketiga pasang sisi), dan kekongruenan sebagai bentuk khusus dengan ukuran sama. |
+| 3.4 Bangun Ruang | Jaring-jaring kerucut disebut selalu setengah lingkaran. Secara umum selimut kerucut jika dibuka adalah juring lingkaran; sudut pusatnya bergantung pada jari-jari alas dan garis pelukis. | P1 kesalahan konsep | Koreksi definisi dan berikan ilustrasi juring; setengah lingkaran hanya kasus khusus. |
+| 3.4 Bangun Ruang | Materi utama banyak membahas unsur sisi/rusuk/titik sudut, tetapi belum cukup menguji jaring-jaring prisma, tabung, limas, kerucut seperti yang tercantum dalam matriks. | P0 cakupan | Tambahkan latihan memilih, mengidentifikasi dan menghubungkan jaring-jaring dengan bangun ruang. |
+| 3.5 Transformasi Geometri | Ringkasan menyebut translasi/refleksi/rotasi/dilatasi, tetapi contoh hanya translasi, refleksi sumbu Y, dan dilatasi; rotasi tidak mempunyai aturan/contoh. Cakupan resmi juga menyebut transformasi terhadap titik, garis, dan bangun datar. | P0 cakupan | Lengkapi rotasi dan transformasi tunggal pada titik, garis, bangun datar. Nyatakan pusat, arah dan besar sudut rotasi; pusat/faktor dilatasi; garis cermin. |
+| 3.6 Luas dan Volume Bangun Ruang | Materi dan contoh berfokus volume tabung/kerucut serta luas permukaan tabung/kerucut/bola. Matriks TKA SMP yang diperiksa menyebut keliling/luas bangun datar (poligon, lingkaran, gabungan) serta **volume prisma, limas, bola**. | P0 mismatch | Susun ulang agar mencakup volume prisma, limas, bola; keliling/luas bangun datar dipetakan ke subbab pengukuran. Volume tabung/kerucut dan luas permukaan bangun ruang jangan diberi label inti TKA SMP tanpa acuan resmi tambahan. |
+| 3.6 Perbandingan volume | “Volume bola sekitar dua pertiga tabung yang sama jari-jari dan tingginya” kurang jelas. Hubungan (V_{bola}=2/3 V_{tabung}) berlaku jika tabung memiliki jari-jari (r) dan tinggi (2r) (diameter bola). | P1 ketelitian | Nyatakan tinggi tabung sama dengan diameter bola; jangan menyebut “tinggi sama” tanpa menjelaskan objek pembanding. |
+| 4.1 Statistika | Contoh hanya menghitung ukuran satu dataset. | P0 cakupan | Tambahkan perbandingan ukuran pemusatan dan penyebaran dari beberapa kelompok data. |
+| 4.2 Peluang | Soal terakhir menghitung frekuensi harapan, tetapi belum melatih frekuensi relatif dari hasil percobaan nyata. | P0 cakupan | Tambahkan tabel hasil percobaan, frekuensi relatif, dan interpretasinya; bedakan dari peluang teoretis/frekuensi harapan. |
+
+### 22.3 Hitungan sampel tambahan dan catatan keabsahan
+
+- (25\times17\times4=1.700), (99\times15=1.485), (48\times53=2.544) benar; estimasi 2.500 pada pembulatan puluhan wajar.
+- Harga tepat 23×Rp12.500 = Rp287.500; estimasi Rp200.000 pada contoh terlalu rendah tanpa label “estimasi kasar/batas bawah”.
+- Skala 1:500.000 dan jarak peta 4 cm menghasilkan 20 km, benar.
+- Pertidaksamaan soal persegi panjang: (2((2x+3)+x)<30\Rightarrow x<4) secara aljabar; setelah domain dimensi positif, (0<x<4).
+- Kesebangunan soal luas: rasio sisi 2:3 memberi rasio luas 4:9; luas 20 cm² menjadi 45 cm², benar.
+- Kesebangunan tiang/bayangan: (6/4=h/10\Rightarrow h=15) m, benar dengan asumsi sudut elevasi matahari sama pada waktu yang sama dan permukaan datar.
+- Segitiga Pythagoras 6-8-10, 5-12-13, dan 3-4-5 benar.
+- Volume tabung (r=7,t=10): 1.540 cm³ benar.
+- Volume kerucut (r=6,t=8): 301,44 cm³ benar.
+- Luas permukaan bola (r=14): 2.464 cm² benar.
+- Namun kebenaran aritmetika contoh tidak otomatis berarti contoh tersebut berada dalam cakupan inti TKA SMP; cakupan harus dinilai terpisah.
+
+### 22.4 Status Phase 2
+
+| Jalur audit | Status | Sisa pekerjaan |
+|---|---|---|
+| Definisi dan teori SD | IN_REVIEW | Verifikasi seluruh subbab dan istilah |
+| Perhitungan/soal SD | IN_REVIEW | Periksa seluruh butir satu per satu; belum dinyatakan lulus menyeluruh |
+| Definisi dan teori SMP | IN_REVIEW | Verifikasi seluruh subbab dan syarat penggunaan |
+| Perhitungan/soal SMP | IN_REVIEW | Periksa seluruh butir satu per satu; belum dinyatakan lulus menyeluruh |
+| Alignment kurikulum | REVISION_REQUIRED | Materi yang berlebih/kurang perlu ditandai dan diputuskan |
+| Pedagogi | REVISION_REQUIRED | Tambah visual, contoh terbimbing, variasi representasi, dan analisis kesalahan |
+| Revisi HTML | BLOCKED | Belum ada izin mengubah sumber |
+| Pemulihan raw HTML GitHub | BLOCKED | Konektor yang tersedia tidak menyediakan transfer file lokal raw; perlu jalur unggah raw yang mempertahankan byte |
+
