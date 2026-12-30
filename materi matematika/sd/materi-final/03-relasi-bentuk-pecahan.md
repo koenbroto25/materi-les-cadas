@@ -614,6 +614,9 @@ Gunakan tanda = hanya untuk kesetaraan eksak dan ≈ untuk pendekatan.
 | Menyamakan 0,33 dengan 1/3 | Tampilkan 1÷3=0,333… dan batas pembulatan | Memilih = atau ≈ secara tepat |
 | Konversi persen salah skala | Gunakan contoh 0,35×100=35 lalu beri satuan % | Tidak lagi menulis perkalian dengan 100% untuk konversi |
 
+### 17.6 Aset visual yang sudah dibuat
+File SVG: `materi matematika/sd/aset-visual/03-relasi-bentuk-pecahan.svg`. Aset memuat kisi 10×10 dengan tepat 25 dari 100 kotak diarsir dan ringkasan nilai tempat. File sudah dibuat di main; pemeriksaan sumber SVG dilakukan, tetapi pemeriksaan rendering lintas perangkat belum dilakukan.
+
 ### 17.6 Spesifikasi aset visual
 1. **Petak 10×10:** 100 sel identik; versi 25/100, 40/100, dan 75/100; jumlah sel harus tepat.
 2. **Tabel nilai tempat:** kolom satuan, persepuluhan, perseratusan, perseribuan; contoh 0,4; 0,04; 0,375.
