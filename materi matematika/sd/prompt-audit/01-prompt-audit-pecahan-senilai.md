@@ -3,6 +3,7 @@
 **Target:** `materi matematika/sd/materi-final/01-pecahan-senilai.md`  
 **Acuan global:** `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`  
 **Branch:** `main` saja.  
+**Status prompt:** FINAL — telah diterapkan pada materi target dan diselaraskan dengan acuan global §30.21/§30.26.  
 **Sumber HTML:** `materi matematika/rangkuman materi tka matematika SD.html` hanya sebagai sumber internal; jangan mengubahnya. Kesetaraan byte/provenance mentah bukan gerbang audit.
 
 ## Standar audit yang mengikat
@@ -108,4 +109,4 @@ Gunakan soal sama: “Buat pecahan senilai dengan 1/3 yang penyebutnya 6” atau
 7. Jangan mengubah file HTML sumber, membuat branch, deploy, membuat H5P, atau cloud provisioning.
 8. Fetch ulang materi dan prompt setelah perubahan. Laporkan bukti verifikasi, status tiap komponen, gap yang tersisa, dan alasan jika belum LULUS.
 
-**Keluaran:** revisi substantif langsung pada materi target, dengan audit desain tertanam di dalam dokumen. Tidak ada laporan audit terpisah.
+**Keluaran:** revisi substantif langsung pada materi target, dengan audit desain tertanam di dalam dokumen. Tidak ada laporan audit terpisah. Setelah seluruh butir dan kunci diverifikasi serta tidak ada gap desain kritis, tetapkan status `LULUS AUDIT DESAIN`; jangan mempertahankan `ON PROGRESS` hanya karena belum ada uji siswa atau produksi visual yang memang ditunda. Prompt ini telah diterapkan pada target dan tidak memerlukan pengulangan audit yang sama.
