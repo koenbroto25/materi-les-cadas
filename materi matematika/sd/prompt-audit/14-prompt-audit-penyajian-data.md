@@ -1,66 +1,85 @@
-# PROMPT AUDIT SUBSTANTIF BAB 3.1 — Penyajian Data
+# PROMPT AUDIT SUBSTANTIF — SD 3.1 Penyajian Data
 
 ## Mandat
-Audit independen dan revisi langsung materi target dari sisi cakupan TKA, definisi data/frekuensi, konstruksi tabel/piktogram/diagram batang, seluruh hitungan, stimulus, kunci, dan desain pengajaran. Jangan memberi PASS berdasarkan kelengkapan heading saja.
+Baca ulang dokumen acuan utama, materi target aktual, dan prompt audit sebelumnya sebagai konteks. Lakukan riset sumber resmi dan pendukung yang relevan, audit isi aktual, perbaiki langsung dokumen materi, lalu verifikasi ulang materi dan prompt dari branch `main`. Prompt ini adalah spesifikasi kerja untuk audit, bukan laporan audit terpisah.
 
-**Target:** `materi matematika/sd/materi-final/14-penyajian-data.md`  
-**Acuan utama:** `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`  
-**Branch:** `main` saja.  
-**Status awal:** DRAF GENERASI 1.0 — BELUM DIAUDIT.
+**Target materi:** `materi matematika/sd/materi-final/14-penyajian-data.md`  
+**Prompt audit:** `materi matematika/sd/prompt-audit/14-prompt-audit-penyajian-data.md`  
+**Acuan global:** `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`  
+**Branch:** `main` saja.
 
-## Sumber wajib
-1. Portal TKA SD, elemen Data—Penyajian dan Penggunaan Data: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
-2. Kepka BSKAP 046/H/KR/2025: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
-3. Panduan Mata Pelajaran Matematika Fase A–F (2025): https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
-4. IES/WWC (2021), bahasa matematis dan representasi: https://ies.ed.gov/ncee/wwc/PracticeGuide/26
+## Hierarki sumber
+1. Portal resmi Pusmendik dan Perka BSKAP 047/H/AN/2025: norma cakupan/kompetensi TKA.
+2. Kepka BSKAP 046/H/KR/2025: CP dan fase sebagai urutan/prasyarat, bukan batas maksimum TKA.
+3. Panduan Mata Pelajaran Matematika Fase A–F (2025): implementasi dan konteks pembelajaran.
+4. IES/WWC dan sumber pedagogi relevan: dukungan desain, bukan norma TKA Indonesia.
+5. Analisis matematika independen: definisi, domain, stimulus, prosedur, contoh, latihan, opsi, kunci, satuan, dan interpretasi.
+Jangan menyatakan sumber sudah dibaca jika bagian relevannya belum diperiksa. Pisahkan fakta normatif, CP, dukungan pedagogi, dan keputusan desain internal.
 
-TKA adalah acuan kompetensi dan bentuk sajian eksplisit; CP/panduan memberi konteks kurikulum; IES/WWC adalah pendukung pedagogi, bukan batas TKA.
+## Standar editorial dan pedagogis wajib
+- Janji editorial: **Pahami dahulu. Selesaikan dengan sederhana.**
+- Bahasa siswa konkret, hangat, singkat, sesuai usia; jangan menulis materi siswa dengan jargon audit.
+- Konsep dan makna mendahului aturan/prosedur.
+- Label DITANYAKAN dan DIKETAHUI adalah alat bantu membaca soal, bukan tujuan belajar.
+- Naskah guru, catatan audit, dan batas klaim dipisahkan dari alur penjelasan siswa.
+- Hindari pengulangan; satu alur ajar terpadu lebih baik daripada addendum yang saling bertentangan.
+- Jangan memaksakan “tiga langkah” dengan menghapus alasan atau jawaban antara yang diperlukan.
 
-## Delapan pertanyaan wajib §30.12
-1. Acuannya dari mana? Verifikasi empat bentuk sajian eksplisit: gambar, piktogram, diagram batang, tabel frekuensi.
-2. Apa yang perlu dikembangkan/diperbaiki? Audit kelengkapan definisi, konstruksi, pemilihan representasi, dan variasi.
-3. Bagaimana menyelesaikannya? Hitung ulang setiap contoh, 18 latihan, legenda, frekuensi, total, dan kunci.
-4. Apa prasyaratnya? Uji penghitungan satu per satu, kategori, turus, penjumlahan, urutan, dan baca skala.
-5. Bagaimana menjelaskannya? Periksa naskah guru dan hubungan data mentah → kategori → frekuensi → sajian.
-6. Seberapa jauh batas soalnya? Pisahkan TKA, CP/kurikulum, dan rentang desain internal; jangan mengarang maksimum kategori/nilai.
-7. Apakah cara cepatnya sahih? Uji turus, cek total, legenda, interval skala, dan alternatif bentuk sajian.
-8. Apakah klaim pedagogis dapat dipertanggungjawabkan? Desk review urutan representasi dan instruksi sistematis; tidak perlu pilot atau klaim empiris.
+## Three-Step Solutive Learning — §30.21
+Urutan wajib:
+1. **DITANYAKAN** — target matematis.
+2. **DIKETAHUI** — data relevan, kategori, satuan, periode, skala/legenda.
+3. **TIGA LANGKAH DASAR** — (1) Siapkan model/representasi; (2) Kerjakan dengan jawaban antara; (3) Selesaikan dengan jawaban dan cek.
+4. **GERBANG PASS** — kriteria desain penguasaan, bukan klaim bahwa siswa nyata telah diuji.
+5. **TIGA LANGKAH CEPAT** — hanya setelah PASS; alasan, prasyarat, kondisi, batas, kontra-contoh, alternatif, dan pemeriksaan.
+6. **TRANSFER** — konteks/representasi baru agar siswa memilih strategi.
+
+Lakukan head-to-head pada soal yang sama. Bandingkan kebenaran, jumlah keputusan/langkah, prasyarat, keterbacaan, fleksibilitas, risiko salah, dan efisiensi struktural. Jangan mengklaim paling cepat/efektif secara empiris.
+
+## Delapan pertanyaan audit wajib
+1. Acuannya dari mana? Petakan klaim → sumber → bagian → fungsi.
+2. Apa yang perlu dikembangkan/diperbaiki? Temukan gap nyata pada naskah target.
+3. Bagaimana menyelesaikannya? Verifikasi setiap contoh, latihan, opsi, kunci, jawaban antara, total, skala, satuan, dan interpretasi secara independen.
+4. Apa prasyaratnya? Klasifikasikan wajib, perlu lancar, penguat, pengayaan; sediakan diagnostik/remediasi.
+5. Bagaimana menjelaskannya? Alur representasi, naskah guru, pertanyaan pemandu, respons salah.
+6. Seberapa jauh batas soalnya? Pisahkan inti TKA, CP/kurikulum, desain internal, dan pengayaan. Jika batas tidak disebut sumber, tulis “Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa.”
+7. Apakah cara cepat sahih? Beri dasar, syarat, batas, kontra-contoh, alternatif, dan cek.
+8. Apakah klaim pedagogis dapat dipertanggungjawabkan? Desk review saja; jangan membuat klaim empiris.
 
 ## Kartu audit 12 komponen §28.2
-Isi PASS/PARTIAL/FAIL/BLOCKED dengan bukti:
+Beri status PASS/PARTIAL/FAIL/BLOCKED dan bukti untuk:
 1. Identitas/cakupan.
 2. Peta sumber.
-3. Kelengkapan isi.
-4. Kebenaran definisi, turus, legenda, skala, dan visual.
-5. Prosedur.
+3. Kelengkapan konsep, contoh, latihan, strategi, kunci.
+4. Definisi/notasi/domain dan kelengkapan stimulus.
+5. Prosedur dan jawaban antara.
 6. Prasyarat/diagnostik.
-7. Penjelasan siswa/guru.
+7. Penjelasan siswa dan naskah guru.
 8. Batas kompleksitas.
-9. Strategi/alternatif.
-10. Variasi rutin, aplikasi, batas, transfer.
+9. Strategi dan alternatif.
+10. Variasi rutin/aplikasi/batas/transfer.
 11. Keputusan revisi.
-12. Status/gap.
+12. Status dan gap kritis.
 
-## Fokus audit khusus
-- Pastikan total frekuensi sama dengan jumlah data mentah.
-- Setiap data masuk tepat satu kategori kecuali aturan multi-label dinyatakan.
-- Legenda piktogram harus eksplisit; simbol setengah harus dihitung proporsional.
-- Diagram batang harus memiliki judul, kategori, sumbu, satuan bila relevan, dan interval skala konsisten.
-- Periksa skala yang tidak dimulai dari nol dan potensi visual menyesatkan; jika digunakan, harus ditandai dan dijelaskan.
-- Bedakan diagram batang kategori dari histogram; jangan mengharuskan batang kategori menempel.
-- Periksa setiap contoh dan latihan, termasuk nilai simbol, jumlah kategori, total, dan kunci.
-- Jika soal merujuk gambar/diagram, pastikan aset nyata ada; deskripsi bukan pengganti stimulus.
-- Jangan memperluas inti ke statistik formal yang tidak dinyatakan sebagai kompetensi inti TKA SD.
+## Fokus khusus bab
+- TKA eksplisit: penyajian data dalam bentuk gambar, piktogram, diagram batang, dan tabel frekuensi.
+- Bedakan data mentah, kategori, frekuensi, turus, tabel, legenda, sumbu, dan skala.
+- Audit bahwa setiap data dihitung tepat satu kali dan total frekuensi cocok dengan jumlah data.
+- Piktogram wajib mempunyai legenda; nilai simbol pecahan harus digambarkan jelas.
+- Diagram batang kategori memakai batang terpisah, sumbu nilai dengan interval konsisten, label/satuan/judul, dan skala nol pada contoh inti.
+- Jangan menjadikan diagram garis, diagram lingkaran, histogram, mean, median, atau modus sebagai kompetensi inti eksplisit bab.
+- Bandingkan tabel frekuensi dan diagram batang pada dataset yang sama; jelaskan tujuan masing-masing.
+- CP Fase B/C menjadi konteks perkembangan, bukan limit maksimum TKA.
 
-## Tindakan dan keluaran wajib
-1. Revisi langsung materi target.
-2. Hitung ulang semua contoh, 18 latihan, dan kunci secara independen.
-3. Periksa total data, frekuensi, simbol, legenda, dan skala.
-4. Perbaiki diagram atau stimulus yang tidak lengkap/ambigu.
-5. Periksa alasan pemilihan representasi dan validitas strategi.
-6. Isi matriks TKA/CP/desain internal.
-7. Isi delapan pertanyaan dan kartu audit 12 komponen dengan bukti.
-8. Catat revisi pada dokumen materi, bukan laporan terpisah.
+## Aturan tindakan dan status
+- Revisi langsung materi target menjadi satu naskah final mandiri; jangan membuat laporan audit terpisah.
+- Seluruh tabel, gambar, dan soal simulasi harus diberi label sebagai simulasi Les Cadas, bukan soal resmi TKA.
+- Jika soal merujuk “gambar/diagram berikut”, stimulus harus benar-benar tersedia, terbaca, dan tidak ambigu di naskah.
+- Aset visual terpisah bukan blocker jika stimulus tekstual/tabel yang dipakai sudah lengkap; jangan mengklaim aset SVG/render telah dibuat bila belum.
+- Uji siswa/pilot bukan syarat audit desain; jangan membuat klaim efektivitas empiris.
+- Jangan membuat branch lain, mengubah HTML sumber, membuat H5P, melakukan deployment, atau provisioning cloud.
+- Setelah revisi, fetch ulang materi dan prompt dari `main`; cocokkan isi, status, seluruh hitungan/kunci, dan commit.
+- Status **LULUS AUDIT DESAIN** hanya jika 8 pertanyaan dan 12 komponen PASS atau pengecualian nonkritis dijelaskan, tanpa kesalahan matematika/cakupan kritis. Jika belum, nyatakan BELUM LULUS.
 
-## Status
-**LULUS AUDIT DESAIN** hanya jika seluruh hitungan dan representasi benar, stimulus memadai, serta gap kritis tertutup. Selain itu **BELUM LULUS**. Uji siswa/pilot bukan bagian audit dan bukan syarat penerimaan.
+## Riwayat prompt
+Diselaraskan dengan §30.12, §30.21, dan §30.30 pada 30 Desember 2026.
