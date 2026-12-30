@@ -3,7 +3,7 @@
 ## Identitas dan status
 - Jenjang: SD/MI, persiapan TKA Matematika.
 - Elemen: Bilangan — bilangan rasional.
-- Status: **DRAF REVISI AUDIT 1.0 — BELUM DIAUDIT**.
+- Status: **ON PROGRESS — AUDIT DESAIN 1.0**.
 - Versi: 0.1 | Tanggal: 30 Desember 2026.
 - Acuan internal: dokumen utama `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`, terutama §4, §28, §30.
 - Sumber awal: `materi matematika/rangkuman materi tka matematika SD.html`, bagian 1.2. Judul di isi HTML adalah “Perbandingan dan Pengurutan Pecahan”, sedangkan daftar navigasi menyingkatnya menjadi “Perbandingan Pecahan”. Judul bab ini mengikuti daftar audit §4.
@@ -137,8 +137,8 @@ Jangan menyebut perkalian silang sebagai aturan ajaib; hubungkan dengan penyebut
 - Arahan §4 agar alasan perbandingan diajarkan, bukan hanya kali silang: **diterapkan**.
 - Contoh 3/5 vs 2/3 pada HTML awal: dihitung ulang dan benar; penjelasan diperbaiki agar tidak membingungkan asal hasil kali.
 - Visual: belum disertakan sebagai aset final; harus dibuat dan diperiksa sebelum soal visual dipakai.
-- Uji siswa: **belum dilakukan**.
-- Gerbang QA: **BELUM LULUS — menunggu audit prompt bab 1.2, verifikasi sumber HTML mentah, dan pemeriksaan visual**.
+- Uji siswa/pilot bukan bagian dari ruang lingkup atau gerbang audit desain; tidak ada klaim efektivitas empiris.
+- Gerbang QA: **BELUM LULUS — menunggu audit prompt bab 1.2, pemeriksaan visual**.
 
 ## 11. Referensi
 1. Portal resmi TKA Matematika SD/MI: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
@@ -150,7 +150,7 @@ Jangan menyebut perkalian silang sebagai aturan ajaib; hubungkan dengan penyebut
 
 ## 14. Addendum standar terbaru §30.12 — revisi 0.2
 
-> Status: **DRAF REVISI TERSTRUKTUR — belum lulus audit desain dan belum diuji pada siswa.**
+> Status: **DRAF REVISI TERSTRUKTUR — belum lulus audit desain.**
 
 ### 1. Acuan dan fungsi sumber
 - Normatif TKA: Perka BSKAP 047/H/AN/2025 (https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf) dan portal resmi SD (https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/); dipakai untuk kompetensi eksplisit, bukan menebak batas digit.
@@ -158,7 +158,7 @@ Jangan menyebut perkalian silang sebagai aturan ajaib; hubungkan dengan penyebut
 - Pedagogi: Panduan Mata Pelajaran Matematika 2025 (https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf); IES/WWC https://ies.ed.gov/ncee/WWC/PracticeGuide/15/Published; EEF https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3. Referensi pendukung, bukan aturan TKA Indonesia.
 
 ### 2. Provenance materi awal HTML
-Sumber: materi matematika/rangkuman materi tka matematika SD.html, subbab 0.2. Peta berikut ditelusuri dari teks hasil ekstraksi/salinan repo. Kesamaan dengan HTML mentah/orisinal **belum diverifikasi**; status raw provenance **BLOCKED/UNVERIFIED** sampai file asli dibandingkan. HTML tidak diubah.
+Sumber: materi matematika/rangkuman materi tka matematika SD.html, subbab 0.2. Peta berikut ditelusuri dari teks hasil ekstraksi/salinan repo. Kesamaan dengan HTML mentah/orisinal **belum diverifikasi**; status provenance mentah tidak menjadi gerbang audit desain. HTML tidak diubah.
 
 | Bagian | Identitas butir | Isi awal yang ditelusuri | Keputusan |
 |---|---|---|---|
@@ -179,7 +179,7 @@ Makna pecahan, pembilang/penyebut, pecahan senilai, perkalian bilangan asli, pec
 “Pastikan keseluruhannya sama. Jika penyebut sama, ukuran bagian sama sehingga pembilang menentukan banyak bagian. Jika pembilang sama dan positif, semakin banyak bagian sama besar yang membagi satu utuh, semakin kecil setiap bagian. Jika keduanya berbeda, samakan penyebut atau gunakan kali silang dengan penyebut positif.”
 
 ### 6. Matriks batas resmi, CP, dan desain latihan
-| Dimensi | Batas resmi TKA | CP/kurikulum | Batas desain latihan Les Cadas (usulan, belum diuji) | Pengayaan |
+| Dimensi | Batas resmi TKA | CP/kurikulum | Batas desain latihan Les Cadas (usulan desain internal) | Pengayaan |
 |---|---|---|---|---|
 | Jumlah pecahan | Perbandingan/pengurutan; jumlah operand maksimum tidak dinyatakan. | CP sebagai konteks prasyarat, bukan batas TKA. | Inti: 2–3 pecahan per butir. | 4–5 pecahan atau beberapa kelompok. |
 | Pembilang/penyebut | Maksimum digit tidak dinyatakan eksplisit. | Tidak menetapkan batas TKA. | Inti awal: penyebut 2–12 dan pembilang sampai 2 digit; KPK tetap mudah dikelola. | KPK lebih besar, pembilang/penyebut 2 digit. |
@@ -191,8 +191,8 @@ Semua batas desain merupakan usulan internal, bukan batas resmi.
 - KPK memberi penyebut bersama terkecil positif; penyebut bersama lain juga sah.
 - Desimal tepat untuk desimal berhingga; desimal berulang harus ditandai berulang atau dibulatkan dengan ketelitian eksplisit. Alternatif: garis bilangan/model area.
 
-### 8. Efektivitas
-Status: **(bukan kriteria audit desain)**. Tidak ada klaim waktu tercepat, efektivitas, peningkatan akurasi, atau peningkatan pemahaman. Pilot kelak wajib mengukur: (a) waktu mulai–selesai per butir dengan aturan seragam; (b) akurasi/skor per jenis; (c) jenis dan frekuensi kesalahan; (d) pemahaman melalui alasan lisan/tertulis dan representasi; (e) retensi bila ada tes tunda; (f) transfer ke konteks baru dengan struktur matematika sama. Catat jumlah/karakteristik peserta, instrumen, kondisi, pembanding bila ada, hasil agregat, variasi, dan keterbatasan.
+### 8. Klaim efektivitas dan uji empiris
+Uji siswa/pilot bukan bagian dari ruang lingkup atau gerbang audit desain. Tidak ada klaim efektivitas empiris, waktu tercepat, atau peningkatan hasil belajar.
 
 ### 9. Matriks status sementara delapan dimensi
 | Dimensi | Status | Bukti/catatan |
@@ -206,7 +206,7 @@ Status: **(bukan kriteria audit desain)**. Tidak ada klaim waktu tercepat, efekt
 | Cara cepat | PARTIAL | Syarat dan cek dicatat; seluruh kasus batas perlu audit. |
 | Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
 
-**Status bab tetap: DRAF REVISI — BELUM LULUS AUDIT DESAIN.**
+**Status bab pada saat catatan lama ditulis: BELUM LULUS AUDIT DESAIN; status terkini ditetapkan pada §16.**
 
 ---
 
@@ -316,7 +316,7 @@ Maka 3/8 < 5/9.
 | Cara cepat | PARTIAL | Kali silang sah dengan penyebut positif; butuh kontra-contoh pembulatan dan syarat tanda. |
 | Efektivitas | PASS untuk status transparan | BELUM DIUJI; belum ada klaim kecepatan. |
 
-**Keputusan audit:** BELUM LULUS. Perlu pencocokan provenance, diagram final, dan audit independen semua butir setelah penambahan. Status siswa BELUM DIUJI.
+**Keputusan audit:** BELUM LULUS. Perlu pencocokan provenance, diagram final, dan audit independen semua butir setelah penambahan. Uji siswa bukan kriteria audit desain.
 
 
 ---
@@ -382,3 +382,92 @@ Bandingkan jumlah keputusan, prasyarat, beban kognitif perkiraan, risiko salah, 
 
 ### H. Pola penyajian
 **DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR → CEK → PASS → TIGA LANGKAH CEPAT → BATAS TEKNIK.**
+
+
+## 16. AUDIT DESAIN FINAL 1.0 — Three-Step Solutive Learning
+
+**Status:** ON PROGRESS — audit desain substantif telah dilakukan; belum LULUS AUDIT DESAIN karena konsistensi urutan pada seluruh naskah dan kesiapan aset visual masih perlu dituntaskan. Uji siswa bukan syarat.
+
+### 16.1 Keputusan audit dan cakupan
+Portal resmi TKA SD menyatakan “perbandingan dan pengurutan bilangan pecahan” sebagai submateri Bilangan Rasional. Kompetensi dapat dinilai pada pengetahuan/pemahaman, aplikasi, dan penalaran; satu submateri tidak harus dikunci pada satu level. Tidak ada batas digit atau jumlah pecahan maksimum yang dinyatakan eksplisit pada submateri. CP/panduan digunakan untuk urutan dan prasyarat, bukan sebagai batas TKA.
+
+### 16.2 Urutan dan peta prasyarat
+**DITANYAKAN:** “Pecahan mana lebih besar/kecil?” atau “Bagaimana urutan dari terkecil/terbesar?”
+
+**DIKETAHUI:** pembilang, penyebut, tanda/nilai pecahan, kesamaan penyebut/pembilang, acuan yang berguna, serta jumlah pecahan yang harus diurutkan.
+
+- **Wajib:** makna pembilang/penyebut; pecahan positif; keseluruhan sama; membandingkan bilangan asli.
+- **Perlu lancar:** pecahan senilai sederhana dan perkalian dasar.
+- **Penguat:** pecahan acuan 0, 1/2, 1; batang pecahan dan garis bilangan.
+- **Pengayaan:** KPK lebih besar, desimal berulang, dan pembuktian perkalian silang.
+
+Jika pecahan senilai belum dikuasai, kembali ke bab 1.1. Jika siswa belum paham bagian lebih besar/kecil, gunakan batang dengan keseluruhan sama sebelum simbol.
+
+### 16.3 Metode dasar tiga tahap
+**Contoh: bandingkan 3/5 dan 2/3.**
+- **Ditanyakan:** mana yang lebih besar?
+- **Diketahui:** 3/5 dan 2/3, keduanya pecahan positif.
+1. **Siapkan:** samakan penyebut. KPK 5 dan 3 adalah 15.
+2. **Kerjakan:** 3/5=9/15 dan 2/3=10/15; bandingkan 9 dan 10.
+3. **Selesaikan:** 9/15<10/15, jadi 3/5<2/3. Cek: 0,6<0,666…; desimal kedua berulang, sehingga pendekatan hanya cek kewajaran, bukan bukti eksak.
+
+**Contoh pembilang sama:** bandingkan 2/5 dan 2/7. Ditanyakan mana lebih besar; diketahui pembilang sama dan pecahan positif. (1) Siapkan: bandingkan ukuran bagian. (2) Kerjakan: seperlima lebih besar dari sepertujuh; dua bagian seperlima lebih besar dari dua bagian sepertujuh. (3) Selesaikan: 2/5>2/7; cek dengan penyebut 35: 14/35>10/35.
+
+### 16.4 Gerbang PASS dan remediasi
+PASS bila siswa dapat membandingkan kasus penyebut sama, pembilang sama (pecahan positif), memakai pecahan acuan, menyamakan penyebut, mengurutkan minimal tiga pecahan, serta menjelaskan mengapa strategi cocok. Jika gagal pada penyebut/pembilang sama, kembali ke ukuran satu bagian. Jika gagal pada penyebut berbeda, remediasi pecahan senilai bab 1.1. Jika gagal mengurutkan, gunakan garis bilangan dengan skala seragam dan tandai titik sebelum menuliskan simbol.
+
+### 16.5 Riset dan head-to-head
+**Sumber yang dibaca:**
+- Pusat Asesmen Pendidikan, *Kerangka TKA Matematika SD/MI*, https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/ — cakupan perbandingan/pengurutan pecahan dan kompetensi matematis.
+- Perka BSKAP 047/H/AN/2025, https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf — kerangka dan level kognitif.
+- IES/WWC (2021), *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades*, Recommendation 3–4, https://ies.ed.gov/ncee/wwc/PracticeGuide/26 — mendukung representasi konkret/semi-konkret dan garis bilangan; bukan norma TKA.
+
+| Soal sama: 3/5 vs 2/3 | Prosedur | Evaluasi | Keputusan |
+|---|---|---|---|
+| Model batang/garis | Tempatkan 3/5 dan 2/3 pada keseluruhan/interval 0–1 yang sama | Sangat membantu makna dan pemeriksaan; menggambar akurat perlu skala | METODE UTAMA untuk membangun konsep |
+| Penyebut sama | 9/15 vs 10/15 | Eksak dan menunjukkan relasi pecahan senilai; perlu prasyarat 1.1 | METODE UTAMA untuk penyelesaian simbolik |
+| Perkalian silang | 3×3=9 dan 2×5=10 | Ringkas secara struktural; benar karena penyebut positif | METODE ALTERNATIF setelah PASS |
+| Desimal | 0,6 vs 0,666… | Intuitif bagi siswa yang lancar desimal; pembulatan dapat menyesatkan | TIPS TAMBAHAN, bukan bukti utama jika berulang |
+
+| Soal pengurutan: 2/5, 1/2, 3/4 | Prosedur | Evaluasi | Keputusan |
+|---|---|---|---|
+| Benchmark | 2/5<1/2 karena 0,4<0,5; 3/4>1/2 | Ringkas karena semua dekat/terbandingkan dengan 1/2; perlu pemahaman acuan | METODE UTAMA bila posisi terhadap acuan jelas |
+| Penyebut sama 20 | 8/20, 10/20, 15/20 | Eksak, sistematis, mudah diskalakan ke beberapa pecahan | METODE UTAMA untuk kasus umum |
+
+Jumlah langkah dibandingkan secara struktural; tidak ada klaim waktu nyata lebih cepat.
+
+### 16.6 Teknik cepat setelah PASS
+**Perkalian silang untuk pecahan positif:** karena b,d>0, mengalikan kedua sisi pertidaksamaan dengan bd yang positif tidak membalik arah pertidaksamaan. Maka a/b<c/d iff ad<bc. Tiga tahap: (1) siapkan dua hasil kali silang; (2) hitung ad dan bc; (3) bandingkan dan tulis relasi pecahan. Kontra-contoh batas: jangan terapkan aturan verbal “penyebut lebih besar maka pecahan lebih kecil” pada pecahan bertanda tanpa analisis tanda. Jika penyebut negatif, normalkan tanda dahulu.
+
+### 16.7 Audit contoh dan latihan
+- 5/9<7/9 benar.
+- 2/5>2/7 benar untuk pembilang sama dan pecahan positif.
+- 3/8<5/9 benar; 3/8<1/2 dan 5/9>1/2.
+- Urutan 2/5<1/2<3/4 benar.
+- Perkalian silang 3/5 vs 2/3: 9<10, sehingga 3/5<2/3.
+- Latihan 1–5 dan kunci benar: 4/7<6/7; 3/4>3/5; 1/3<3/6<2/3; 7/8 lebih dekat ke 1 daripada 5/6 (jarak 1/8<1/6); dan 2/5>2/9.
+- Koreksi pedagogis: contoh 3/8 vs 5/9 perlu menyatakan secara eksplisit 5/9>1/2 karena 5/9+5/9=10/9>1; jangan memakai “4,5/9” tanpa menjelaskan bahwa 1/2 dari 9 bagian adalah 4,5 bagian sebagai perbandingan numerik, bukan model bagian diskret.
+
+### 16.8 Keputusan strategi dan gap
+- Penyebut sama: METODE UTAMA bila penyebut sudah sama.
+- Pembilang sama: METODE UTAMA untuk pecahan positif.
+- Benchmark: METODE UTAMA bila relasi terhadap acuan jelas.
+- Batang/garis bilangan: METODE UTAMA untuk konsep dan pemeriksaan.
+- Penyebut sama melalui KPK/kelipatan bersama: METODE UTAMA untuk kasus umum dan pengurutan.
+- Kali silang: METODE ALTERNATIF setelah PASS.
+- Desimal berulang: TIPS TAMBAHAN; jangan membulatkan diam-diam.
+- Visual batang/garis bilangan belum tersedia sebagai aset final; catat sebagai gap aset, bukan klaim aset jadi.
+
+### 16.9 Status audit desain
+| Komponen | Status | Bukti/keputusan |
+|---|---|---|
+| Cakupan TKA | PASS | Tepat pada perbandingan/pengurutan pecahan. |
+| Akurasi contoh/latihan | PASS | Semua item yang tercantum dihitung ulang. |
+| Domain strategi | PASS | Aturan pembilang sama dibatasi pecahan positif; kali silang mensyaratkan penyebut positif. |
+| Urutan Ditanyakan–Diketahui | PARTIAL | Contoh baru sudah memakai urutan; seluruh contoh lama perlu diseragamkan. |
+| Prasyarat/PASS/remediasi | PARTIAL | Peta dan kriteria ada; perlu konsistensi diagnostik dan remediasi tiap tipe. |
+| Riset/head-to-head | PASS untuk kasus yang ditabelkan | Sumber dan perbandingan strategi dicatat tanpa klaim empiris. |
+| Visual | PARTIAL | Spesifikasi perlu diwujudkan menjadi aset. |
+| Status keseluruhan | BELUM LULUS | Penyelarasan naskah dan aset visual masih terbuka. |
+
+---
