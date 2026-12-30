@@ -144,3 +144,66 @@ Jangan menyebut perkalian silang sebagai aturan ajaib; hubungkan dengan penyebut
 1. Portal resmi TKA Matematika SD/MI: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
 2. Peraturan Kepala BSKAP Nomor 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
 3. Dokumen acuan utama Les Cadas, §4, §28, §30.
+
+
+---
+
+## 14. Addendum standar terbaru §30.12 — revisi 0.2
+
+> Status: **DRAF REVISI TERSTRUKTUR — belum lulus audit desain dan belum diuji pada siswa.**
+
+### 1. Acuan dan fungsi sumber
+- Normatif TKA: Perka BSKAP 047/H/AN/2025 (https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf) dan portal resmi SD (https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/); dipakai untuk kompetensi eksplisit, bukan menebak batas digit.
+- Kurikulum: CP Matematika Fase C, Kepka BSKAP 046/H/KR/2025 (https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf); konteks CP, bukan batas maksimum TKA.
+- Pedagogi: Panduan Mata Pelajaran Matematika 2025 (https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf); IES/WWC https://ies.ed.gov/ncee/WWC/PracticeGuide/15/Published; EEF https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3. Referensi pendukung, bukan aturan TKA Indonesia.
+
+### 2. Provenance materi awal HTML
+Sumber: materi matematika/rangkuman materi tka matematika SD.html, subbab 0.2. Peta berikut ditelusuri dari teks hasil ekstraksi/salinan repo. Kesamaan dengan HTML mentah/orisinal **belum diverifikasi**; status raw provenance **BLOCKED/UNVERIFIED** sampai file asli dibandingkan. HTML tidak diubah.
+
+| Bagian | Identitas butir | Isi awal yang ditelusuri | Keputusan |
+|---|---|---|---|
+| Ringkasan materi | Ringkasan | Kali silang dan menyamakan penyebut; analogi 1/4 dan 1/8 | DIREVISI: analogi harus menyebut keseluruhan sama; untuk pecahan satuan penyebut lebih besar berarti bagian lebih kecil. |
+| Soal 1 | Soal 1 | Bandingkan 3/5 dan 2/3; hasil silang 9 dan 10 | DIPERTAHANKAN; 2/3 > 3/5 karena 10>9 dan penyebut positif. |
+| Soal 2 | Soal 2 | Urutkan 1/2, 3/4, 2/5; KPK 20; tips ubah ke desimal | DIPERTAHANKAN; 2/5 < 1/2 < 3/4. |
+| Soal 3 | Soal 3 | Bandingkan 5/6, 7/8, 4/5; desimal 0,833..., 0,875, 0,8 | DIPERTAHANKAN; 4/5 terkecil; nyatakan 5/6 desimal berulang. |
+
+### 3. Penyelesaian lengkap dan alasan matematis untuk butir HTML
+1. HTML Soal 1: bandingkan 3×3=9 dan 2×5=10. Karena 9<10, maka 3/5<2/3. Alternatif: 9/15<10/15.
+2. HTML Soal 2: KPK(2,4,5)=20. Ubah 1/2=10/20, 3/4=15/20, 2/5=8/20. Maka 2/5<1/2<3/4. Cek perkiraan: 0,4<0,5<0,75.
+3. HTML Soal 3: 5/6≈0,8333…, 7/8=0,875, 4/5=0,8. Maka 4/5 terkecil. Tanpa desimal: 4×6=24<25=5×5 dan 4×8=32<35=7×5.
+
+### 4. Prasyarat
+Makna pecahan, pembilang/penyebut, pecahan senilai, perkalian bilangan asli, pecahan acuan 0, 1/2, 1, dan KPK untuk menyamakan penyebut.
+
+### 5. Penjelasan guru siap disampaikan
+“Pastikan keseluruhannya sama. Jika penyebut sama, ukuran bagian sama sehingga pembilang menentukan banyak bagian. Jika pembilang sama dan positif, semakin banyak bagian sama besar yang membagi satu utuh, semakin kecil setiap bagian. Jika keduanya berbeda, samakan penyebut atau gunakan kali silang dengan penyebut positif.”
+
+### 6. Matriks batas resmi, CP, dan desain latihan
+| Dimensi | Batas resmi TKA | CP/kurikulum | Batas desain latihan Les Cadas (usulan, belum diuji) | Pengayaan |
+|---|---|---|---|---|
+| Jumlah pecahan | Perbandingan/pengurutan; jumlah operand maksimum tidak dinyatakan. | CP sebagai konteks prasyarat, bukan batas TKA. | Inti: 2–3 pecahan per butir. | 4–5 pecahan atau beberapa kelompok. |
+| Pembilang/penyebut | Maksimum digit tidak dinyatakan eksplisit. | Tidak menetapkan batas TKA. | Inti awal: penyebut 2–12 dan pembilang sampai 2 digit; KPK tetap mudah dikelola. | KPK lebih besar, pembilang/penyebut 2 digit. |
+| Metode | Tidak mewajibkan satu algoritma. | — | Visual/pecahan acuan dan penyebut sama sebagai strategi utama; kali silang alternatif. | Desimal berulang dengan ketelitian terjaga. |
+Semua batas desain merupakan usulan internal, bukan batas resmi.
+
+### 7. Validitas strategi/cara cepat
+- Kali silang: untuk a/b dan c/d dengan b,d>0, a/b<c/d tepat jika ad<bc; kalikan pertidaksamaan dengan bd yang positif. Jika penyebut negatif, normalkan tanda dahulu.
+- KPK memberi penyebut bersama terkecil positif; penyebut bersama lain juga sah.
+- Desimal tepat untuk desimal berhingga; desimal berulang harus ditandai berulang atau dibulatkan dengan ketelitian eksplisit. Alternatif: garis bilangan/model area.
+
+### 8. Efektivitas
+Status: **BELUM DIUJI PADA SISWA**. Tidak ada klaim waktu tercepat, efektivitas, peningkatan akurasi, atau peningkatan pemahaman. Pilot kelak wajib mengukur: (a) waktu mulai–selesai per butir dengan aturan seragam; (b) akurasi/skor per jenis; (c) jenis dan frekuensi kesalahan; (d) pemahaman melalui alasan lisan/tertulis dan representasi; (e) retensi bila ada tes tunda; (f) transfer ke konteks baru dengan struktur matematika sama. Catat jumlah/karakteristik peserta, instrumen, kondisi, pembanding bila ada, hasil agregat, variasi, dan keterbatasan.
+
+### 9. Matriks status sementara delapan dimensi
+| Dimensi | Status | Bukti/catatan |
+|---|---|---|
+| Acuan resmi/kurikulum/pedagogi | PARTIAL | Sumber terdaftar; pemetaan klaim per bagian masih perlu audit rinci. |
+| Provenance HTML asli | BLOCKED | Teks ekstraksi repo tersedia; raw HTML asli belum diverifikasi. |
+| Penyelesaian dan alasan | PARTIAL | Butir HTML utama dihitung ulang; semua butir lain wajib dihitung ulang. |
+| Prasyarat | PARTIAL | Prasyarat dicatat; diagnostik dan progresi perlu diuji. |
+| Penjelasan guru | PARTIAL | Naskah ditambahkan; perlu review guru/visual. |
+| Batas kompleksitas | PARTIAL | Batas resmi dipisahkan dari CP dan usulan desain; usulan belum disahkan/uji. |
+| Cara cepat | PARTIAL | Syarat dan cek dicatat; seluruh kasus batas perlu audit. |
+| Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
+
+**Status bab tetap: DRAF REVISI — BELUM LULUS AUDIT DESAIN.**
