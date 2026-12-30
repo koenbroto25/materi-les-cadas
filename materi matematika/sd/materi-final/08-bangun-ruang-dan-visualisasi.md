@@ -1,7 +1,7 @@
 # 2.2 Bangun Ruang dan Visualisasi
 
-**Jenjang:** SD/MI — Fase C  
-**Status:** DRAF BATCH 3 — belum lulus audit desain; belum diuji pada siswa  
+**Jenjang:** SD/MI — materi TKA SD; konsep sifat bangun datar beririsan dengan CP Fase B menurut Panduan Matematika 2025  
+**Status:** DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN; BELUM DIUJI PADA SISWA  
 **Versi:** 0.1  
 **Cakupan TKA:** konstruksi bangun ruang dan visualisasi spasial tampak depan, atas, samping; bentuk inti kubus, balok, dan gabungannya.
 
@@ -94,3 +94,137 @@ Menjumlahkan kode tinggi sah jika setiap angka menyatakan tinggi tumpukan dan se
 
 ## Catatan status
 DRAF — BELUM LULUS AUDIT DESAIN. Audit independen perlu memeriksa diagram, orientasi, legenda, dan ambiguitas. Keterbatasan kesetaraan byte HTML tidak menghambat drafting atau audit desain.
+
+---
+
+
+## 14. Pendalaman hasil audit ulang — revisi substantif 1.0
+
+### 14.1 Bahasa koordinat dan konvensi tampak
+
+Sebelum membaca tampak, tetapkan orientasi. Pada materi ini:
+- baris 1 adalah baris **depan**;
+- baris 2 berada **di belakang** baris 1;
+- kolom dihitung dari kiri ke kanan ketika pengamat menghadap susunan dari depan;
+- angka pada denah tinggi menyatakan banyak kubus satuan yang ditumpuk pada petak itu;
+- petak bernilai 0 berarti kosong.
+
+Tanpa orientasi dan legenda, susunan angka tidak memiliki makna spasial yang tunggal.
+
+### 14.2 Model denah tinggi dan tiga tampak
+
+Misalkan denah tinggi dua baris dan tiga kolom berikut.
+
+| Posisi | Kolom 1 | Kolom 2 | Kolom 3 |
+|---|---:|---:|---:|
+| Depan (baris 1) | 1 | 2 | 1 |
+| Belakang (baris 2) | 2 | 2 | 1 |
+
+Interpretasi:
+- Tampak atas menunjukkan keenam petak terisi; angka pada tiap petak menyatakan tinggi tumpukan.
+- Tampak depan (kiri ke kanan) mengambil tinggi maksimum pada tiap kolom: 2, 2, 1.
+- Tampak belakang dapat memperlihatkan urutan kiri-kanan terbalik jika pengamat berpindah ke sisi seberang; jangan menyalin tanpa membalik orientasi.
+- Tampak samping dari kanan/kiri mengambil tinggi maksimum pada setiap baris kedalaman: baris depan maksimum 2 dan belakang maksimum 2. Urutan yang terlihat bergantung sisi pengamat.
+
+Jumlah kubus = 1+2+1+2+2+1=9. Cek alternatif per lapisan: lapisan bawah memuat 6 kubus; lapisan kedua memuat 4 kubus (semua petak dengan tinggi 2); total 10? Periksa: tinggi 1,2,1,2,2,1 memuat tiga petak tinggi 1 dan tiga petak tinggi 2, jadi total 3+6=9. Dengan cara lapisan: lapisan bawah 6, lapisan kedua 3, total 9. Angka 3 petak tinggi 2, bukan 4.
+
+### 14.3 Konstruksi dan dekomposisi
+
+Untuk menyusun bangun dari kubus satuan:
+1. Tentukan alas/kisi dan orientasi depan.
+2. Baca tinggi setiap petak.
+3. Letakkan satu kubus pada tiap petak terisi.
+4. Tambahkan kubus di atasnya sampai mencapai tinggi yang dinyatakan.
+5. Periksa tidak ada celah/overhang jika soal mensyaratkan susunan rapat.
+
+Untuk mengurai bangun:
+1. Pisahkan berdasarkan lapisan horizontal atau balok penyusunnya.
+2. Hitung tiap lapisan/bagian tanpa menghitung kubus yang sama dua kali.
+3. Jumlahkan hasil bagian.
+4. Bandingkan dengan total dari denah tinggi jika tersedia.
+
+### 14.4 Contoh kerja tambahan
+
+**Contoh A — jumlah kubus dari denah tinggi.** Gunakan matriks pada §14.2.
+- Ada enam petak terisi.
+- Tinggi petak: 1,2,1,2,2,1.
+- Total = 1+2+1+2+2+1=9 kubus.
+- Pemeriksaan lapisan: lapisan bawah 6 kubus; lapisan kedua 3 kubus; total 9.
+
+**Contoh B — tampak depan dari tinggi petak.** Denah tinggi:
+depan: 1,3,2; belakang: 2,1,2.
+- Kolom 1 maksimum max(1,2)=2.
+- Kolom 2 maksimum max(3,1)=3.
+- Kolom 3 maksimum max(2,2)=2.
+- Tampak depan dari kiri ke kanan: 2,3,2.
+- Cek: tampak depan tidak menjumlahkan tinggi depan dan belakang; ia memperlihatkan profil terluar dari arah depan.
+
+**Contoh C — membuktikan satu tampak tidak cukup.** Tampak depan terdiri dari dua kolom setinggi 2 dan 1.
+- Susunan pertama dapat memiliki kedalaman satu petak.
+- Susunan kedua dapat memiliki kedalaman tiga petak dengan tinggi yang sama pada tiap posisi kolom.
+- Keduanya dapat menghasilkan tampak depan sama tetapi jumlah kubus berbeda.
+- Kesimpulan: tampak depan saja tidak menentukan kedalaman/jumlah kubus total.
+
+**Contoh D — volume balok dari kubus satuan.** Balok berukuran 4 kubus panjang, 3 kubus lebar, dan 2 kubus tinggi.
+- Satu lapis berisi 4×3=12 kubus.
+- Ada 2 lapis, sehingga total 12×2=24 kubus satuan.
+- Cek: 4×3×2=24.
+- Hubungkan dengan volume hanya jika satu kubus satuan mewakili satu satuan volume; jangan campur jumlah kubus dengan panjang rusuk.
+
+### 14.5 Latihan bertingkat
+
+**Fondasi**
+1. Berapa sisi, rusuk, dan titik sudut kubus?
+2. Balok tersusun 3×2×1 kubus satuan. Berapa kubus?
+3. Apa informasi yang ditunjukkan tampak atas?
+4. Apa arti angka 3 pada denah tinggi jika legenda menyatakan tinggi tumpukan?
+
+**Aplikasi**
+5. Denah tinggi: depan 1,2,1; belakang 2,2,1. Hitung jumlah kubus.
+6. Denah tinggi: depan 1,3,2; belakang 2,1,2. Tentukan tampak depan dari kiri ke kanan.
+7. Balok 5×2×3 kubus satuan diurai per lapisan. Berapa kubus per lapisan dan total?
+8. Jelaskan cara memperoleh tampak samping dari denah tinggi dengan orientasi yang sudah dinyatakan.
+
+**Penalaran/transfer**
+9. Dua susunan memiliki tampak depan sama. Mengapa jumlah kubusnya masih dapat berbeda?
+10. Apakah jumlah kubus dapat diketahui dari tampak atas tanpa kode tinggi? Kapan bisa?
+11. Seseorang menjumlahkan tinggi tampak depan dan tampak samping untuk memperoleh total kubus. Mengapa prosedur itu salah?
+12. Buat denah tinggi 2×2 dengan total 7 kubus dan tentukan tampak depan serta sampingnya.
+
+**Kunci**
+1. 6 sisi, 12 rusuk, 8 titik sudut.
+2. 3×2×1=6.
+3. Posisi petak yang terisi; tidak otomatis tinggi jika tidak ada kode.
+4. Ada tiga kubus ditumpuk pada petak tersebut.
+5. Total 9.
+6. 2,3,2.
+7. 5×2=10 per lapisan; 3 lapisan, total 30.
+8. Ambil maksimum tinggi sepanjang arah yang tegak lurus pandangan samping; nyatakan urutan depan-belakang sesuai sisi pengamat.
+9. Kedalaman dan tinggi susunan yang tersembunyi dapat berbeda.
+10. Hanya jika tiap petak memiliki tinggi satu kubus atau informasi tinggi diketahui dengan cara lain.
+11. Tampak depan/samping adalah proyeksi profil; keduanya dapat mewakili kubus yang sama sehingga menjumlahkannya menyebabkan hitung ganda dan kehilangan informasi.
+12. Banyak jawaban; contoh [[1,2],[2,2]] total 7; tampak depan [2,2], tampak samping [2,2].
+
+### 14.6 Batas desain, visual, dan kartu audit
+
+| Dimensi | TKA resmi | Desain internal sementara |
+|---|---|---|
+| Bentuk | Kubus, balok, dan gabungannya; konstruksi serta tampak depan/atas/samping. | Kubus satuan dan balok tersusun rapat; bentuk gabungan bertahap. |
+| Banyak kubus | Maksimum tidak ditetapkan eksplisit. | Mulai 1–12; tambah kompleksitas setelah siswa dapat membaca denah; angka bukan limit resmi. |
+| Representasi | Tiga arah pandang disebut eksplisit. | Minimal satu denah tinggi + dua tampak pada soal rekonstruksi; legenda wajib. |
+| Informasi tersembunyi | Batas jumlah tersembunyi tidak ditetapkan. | Jangan minta jumlah tunggal jika informasi tidak cukup; terima jawaban “tidak dapat ditentukan” bila tepat. |
+
+**Spesifikasi visual wajib:** diagram isometrik dengan garis rusuk konsisten; kisi tampak atas; panah arah depan; legenda tinggi; tampak depan/samping dengan sumbu yang jelas; kubus tersembunyi tidak digambar seolah terlihat; tidak ada bayangan yang disalahartikan sebagai kubus. Status aset: BELUM DIBUAT/DIVERIFIKASI.
+
+| Komponen audit | Status | Temuan/tindakan |
+|---|---|---|
+| Acuan | PARTIAL | Cakupan TKA benar; pemetaan CP fase/elemen harus dirinci dari panduan/CP. |
+| Provenance | PARTIAL | Unsur HTML telah dikelompokkan; posisi soal/visual perlu dicocokkan. |
+| Penyelesaian | PARTIAL | Contoh awal benar; konvensi tampak belum cukup eksplisit; diperjelas dan ditambah. |
+| Prasyarat | PARTIAL | Arah pandang/kisi perlu diagnostik terukur. |
+| Penjelasan guru | PARTIAL | Naskah awal terlalu ringkas; definisi denah dan proyeksi ditambah. |
+| Batas soal | PARTIAL | Jumlah kubus bukan batas resmi; desain bertahap diberi label sementara. |
+| Cara cepat | PARTIAL | Menjumlah tinggi valid untuk denah lengkap; proyeksi memakai maksimum, bukan penjumlahan. |
+| Efektivitas | PASS untuk transparansi status | BELUM DIUJI; pilot perlu mengukur kesalahan orientasi dan rekonstruksi. |
+
+**Keputusan audit:** BELUM LULUS. Visual final merupakan gap kritis untuk latihan berbasis tampak; perlu audit gambar dan pencocokan sumber.
