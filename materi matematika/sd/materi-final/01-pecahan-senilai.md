@@ -479,3 +479,86 @@ Untuk menguji kesetaraan setelah PASS, hasil kali silang boleh dipakai sebagai c
 | Status keseluruhan | BELUM LULUS | Ada pekerjaan editorial dan aset visual yang perlu ditutup sebelum LULUS AUDIT DESAIN. |
 
 ---
+
+
+---
+
+## 17. Rekonsiliasi audit lanjutan — penyelarasan contoh, latihan, dan remediasi
+
+**Status:** ON PROGRESS — penyelesaian matematis seluruh contoh dan lima latihan pada badan utama telah ditelaah; format DITANYAKAN–DIKETAHUI dan tiga tahap dasar di bawah menjadi naskah acuan untuk mengganti format ringkas lama. Aset gambar belum dibuat.
+
+### 17.1 Pola wajib setiap soal
+- **DITANYAKAN:** nyatakan target secara eksplisit.
+- **DIKETAHUI:** tulis pecahan/model dan informasi yang relevan.
+- **Tiga langkah dasar:** (1) Siapkan relasi/model; (2) Kerjakan operasi; (3) Selesaikan dengan jawaban dan cek.
+- **CEK:** verifikasi nilai atau kesesuaian model.
+Contoh dan pembahasan latihan di bawah memakai pola yang sama. Untuk soal langsung, “Diketahui” adalah ekspresi/relasi yang tersedia, bukan data cerita.
+
+### 17.2 Penyelarasan empat contoh utama
+
+**Contoh 1 — membaca model**
+- Ditanyakan: apakah bagian yang diarsir pada dua pita sama nilainya?
+- Diketahui: pita pertama 3/4; pita kedua 6/8; panjang keseluruhan pita harus sama.
+1. Siapkan: sejajarkan kedua pita dengan titik awal dan panjang total yang sama.
+2. Kerjakan: setiap 1/4 setara dengan 2/8; tiga kelompok 1/4 setara dengan enam kelompok 1/8.
+3. Selesaikan: 3/4 = 6/8.
+- Cek: 3/4 dan 6/8 berada pada titik yang sama pada garis bilangan.
+
+**Contoh 2 — membentuk pecahan senilai**
+- Ditanyakan: pecahan senilai 2/5 dengan penyebut 20.
+- Diketahui: 2/5; penyebut sasaran 20.
+1. Siapkan: 5 menjadi 20 dengan faktor 4.
+2. Kerjakan: kalikan pembilang dengan faktor yang sama, 2×4=8.
+3. Selesaikan: 2/5=8/20.
+- Cek: 8/20 disederhanakan dengan membagi 4 menjadi 2/5.
+
+**Contoh 3 — menyederhanakan**
+- Ditanyakan: bentuk paling sederhana dari 12/18.
+- Diketahui: pembilang 12 dan penyebut 18.
+1. Siapkan: FPB(12,18)=6.
+2. Kerjakan: 12÷6=2 dan 18÷6=3.
+3. Selesaikan: 12/18=2/3.
+- Cek: FPB(2,3)=1.
+
+**Contoh 4 — memeriksa kesetaraan**
+- Ditanyakan: apakah 3/4 senilai dengan 9/12?
+- Diketahui: 3/4 dan 9/12.
+1. Siapkan: sederhanakan 9/12 dengan faktor bersama 3.
+2. Kerjakan: 9÷3=3 dan 12÷3=4.
+3. Selesaikan: 9/12=3/4, jadi keduanya senilai.
+- Cek: kedua pecahan mewakili titik yang sama pada garis bilangan.
+
+### 17.3 Pembahasan latihan dengan Ditanyakan–Diketahui
+
+| No. | Ditanyakan | Diketahui dan penyelesaian ringkas | Jawaban/cek |
+|---|---|---|---|
+| 1 | Pembilang yang hilang | 1/3 = x/9; 3 menjadi 9 dikali 3, maka x=1×3 | 3; 1/3=3/9 |
+| 2 | Apakah 4/6 senilai 2/3? | Sederhanakan 4/6 dengan membagi atas dan bawah oleh 2 | Ya, 4/6=2/3 |
+| 3 | Bentuk paling sederhana 15/25 | FPB(15,25)=5; 15÷5 dan 25÷5 | 3/5; FPB(3,5)=1 |
+| 4 | Pecahan senilai dengan penyebut 2 | 5 dari 10 bagian diarsir; 5/10 disederhanakan dengan 5 | 1/2 |
+| 5 | Perbaiki klaim Rani | 2/7 tidak sama dengan 2/14; hanya penyebut yang digandakan | 2/7=4/14; cek dengan membagi 4/14 oleh 2/2 |
+
+### 17.4 Remediasi operasional dan PASS
+| Indikator belum tercapai | Remediasi mini sebelum mengulang soal inti | Bukti PASS |
+|---|---|---|
+| Belum memahami satu keseluruhan/partisi sama besar | Lipat satu pita menjadi 2, 4, lalu 8 bagian; tandai bagian yang sama panjang | Dapat menunjukkan 1/2 dan 2/4 pada panjang utuh yang sama |
+| Tertukar pembilang dan penyebut | Beri label “bagian diambil” dan “jumlah bagian sama besar” pada gambar | Dapat membaca 3/5 dengan benar |
+| Mengubah hanya satu komponen | Pasangkan kartu operasi ×2 pada pembilang dan penyebut; bandingkan dengan perubahan satu komponen saja | Dapat menjelaskan mengapa 2/7 bukan 2/14 |
+| Belum lancar faktor/FPB | Latih pasangan faktor 12 dan 18 sebelum penyederhanaan | Dapat menemukan FPB dan memeriksa FPB hasil = 1 |
+| Hanya menghafal kali silang | Kembali ke batang/garis bilangan dan penyederhanaan; kali silang hanya cek lanjutan | Dapat menjelaskan kesetaraan tanpa bergantung pada kali silang |
+
+### 17.5 Spesifikasi aset visual yang masih harus dibuat
+1. **Batang pecahan senilai:** dua batang dengan panjang total identik; baris pertama 4 bagian sama besar dengan 3 diarsir; baris kedua 8 bagian sama besar dengan 6 diarsir. Label 3/4=6/8.
+2. **Garis bilangan:** interval 0–1; pembagian perempat di atas dan perdelapan di bawah; titik 3/4 dan 6/8 tepat segaris.
+3. **Penyederhanaan:** diagram 12 dari 18 kotak yang dikelompokkan menjadi enam kelompok berisi 2/3? Jangan gunakan model ini tanpa desain kisi yang konsisten; alternatif aman adalah pasangan pecahan simbolik 12/18→2/3 dengan faktor 6. Aset ini opsional.
+4. Setiap aset wajib mencantumkan keseluruhan/interval, partisi sama besar, label, dan kontras yang cukup. Belum ada aset yang boleh dinyatakan tersedia sebelum file gambar benar-benar dibuat dan diperiksa.
+
+### 17.6 Keputusan strategi final sementara
+- Model batang/garis bilangan: **METODE UTAMA** untuk makna.
+- Mengalikan/membagi pembilang dan penyebut dengan faktor sama bukan nol: **METODE UTAMA** untuk prosedur.
+- FPB sekali jalan: **METODE UTAMA** setelah faktor dipahami.
+- Pembagian bertahap: **METODE ALTERNATIF**.
+- Kali silang: **TIPS TAMBAHAN** untuk pemeriksaan setelah konsep dipahami.
+- Tidak ada klaim bahwa salah satu strategi terbukti lebih cepat secara empiris.
+
+**Gap yang masih mencegah LULUS AUDIT DESAIN:** aset visual belum dibuat; konsistensi tipografi/urutan pada badan utama belum sepenuhnya diterapkan sebagai edit menyeluruh; seluruh klaim kesiapan soal bergambar tetap ditahan sampai aset tersedia.
