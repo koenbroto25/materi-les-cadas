@@ -3,7 +3,7 @@
 ## Identitas dan status
 - Jenjang: SD/MI, persiapan TKA Matematika.
 - Elemen: Bilangan — bilangan rasional.
-- Status: **DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN; BELUM DIUJI PADA SISWA**.
+- Status: **DRAF REVISI AUDIT 1.0 — BELUM DIAUDIT**.
 - Versi: 0.1 | Tanggal: 30 Desember 2026.
 - Acuan internal: dokumen utama `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`, terutama §4, §28, §30.
 - Sumber awal: `materi matematika/rangkuman materi tka matematika SD.html`, bagian 1.2. Judul di isi HTML adalah “Perbandingan dan Pengurutan Pecahan”, sedangkan daftar navigasi menyingkatnya menjadi “Perbandingan Pecahan”. Judul bab ini mengikuti daftar audit §4.
@@ -192,7 +192,7 @@ Semua batas desain merupakan usulan internal, bukan batas resmi.
 - Desimal tepat untuk desimal berhingga; desimal berulang harus ditandai berulang atau dibulatkan dengan ketelitian eksplisit. Alternatif: garis bilangan/model area.
 
 ### 8. Efektivitas
-Status: **BELUM DIUJI PADA SISWA**. Tidak ada klaim waktu tercepat, efektivitas, peningkatan akurasi, atau peningkatan pemahaman. Pilot kelak wajib mengukur: (a) waktu mulai–selesai per butir dengan aturan seragam; (b) akurasi/skor per jenis; (c) jenis dan frekuensi kesalahan; (d) pemahaman melalui alasan lisan/tertulis dan representasi; (e) retensi bila ada tes tunda; (f) transfer ke konteks baru dengan struktur matematika sama. Catat jumlah/karakteristik peserta, instrumen, kondisi, pembanding bila ada, hasil agregat, variasi, dan keterbatasan.
+Status: **(bukan kriteria audit desain)**. Tidak ada klaim waktu tercepat, efektivitas, peningkatan akurasi, atau peningkatan pemahaman. Pilot kelak wajib mengukur: (a) waktu mulai–selesai per butir dengan aturan seragam; (b) akurasi/skor per jenis; (c) jenis dan frekuensi kesalahan; (d) pemahaman melalui alasan lisan/tertulis dan representasi; (e) retensi bila ada tes tunda; (f) transfer ke konteks baru dengan struktur matematika sama. Catat jumlah/karakteristik peserta, instrumen, kondisi, pembanding bila ada, hasil agregat, variasi, dan keterbatasan.
 
 ### 9. Matriks status sementara delapan dimensi
 | Dimensi | Status | Bukti/catatan |
@@ -317,3 +317,68 @@ Maka 3/8 < 5/9.
 | Efektivitas | PASS untuk status transparan | BELUM DIUJI; belum ada klaim kecepatan. |
 
 **Keputusan audit:** BELUM LULUS. Perlu pencocokan provenance, diagram final, dan audit independen semua butir setelah penambahan. Status siswa BELUM DIUJI.
+
+
+---
+
+## 12. Revisi desain pedagogis 2.0 — Tiga Langkah Solutif
+
+**Status:** REVISI DESAIN 2.0 — BELUM DIAUDIT. Alur di bawah diprioritaskan untuk penyajian siswa; bagian lama menjadi bahan isi yang harus direkonsiliasi.
+
+### A. Mulai dari pertanyaan
+**Ditanyakan:** Pecahan mana lebih besar/kecil? Bagaimana urutannya? Pecahan mana paling dekat ke 1?
+
+**Diketahui:** pembilang dan penyebut tiap pecahan, tanda/arah urutan, representasi gambar/garis bilangan, dan apakah pecahan positif berada pada rentang 0–1 atau dapat lebih dari 1.
+
+### B. Peta prasyarat
+1. Wajib: makna pembilang/penyebut, keseluruhan sama, membandingkan bilangan asli.
+2. Wajib untuk strategi penyebut sama: pecahan senilai (subbab 1.1).
+3. Perlu lancar: perkalian/pembagian sederhana.
+4. Penguat: pecahan acuan 0, 1/2, 1 dan garis bilangan.
+5. Pengayaan: desimal berulang dan perkalian silang.
+
+Jika pecahan senilai belum dikuasai, siswa kembali ke subbab 1.1. Jika makna penyebut belum dikuasai, gunakan batang pecahan sebelum prosedur simbolik.
+
+### C. Metode dasar tiga langkah — penyebut sama
+**Contoh:** Bandingkan 2/3 dan 3/4.
+
+1. **Siapkan:** yang ditanyakan adalah pecahan lebih besar; samakan penyebut menjadi 12.
+2. **Kerjakan:** 2/3 = 8/12 dan 3/4 = 9/12.
+3. **Selesaikan:** 9/12 > 8/12, jadi 3/4 > 2/3. Cek pada garis bilangan: 3/4 terletak lebih kanan.
+
+### D. Metode dasar tiga langkah — pembilang sama
+**Contoh:** Bandingkan 2/5 dan 2/7.
+
+1. **Siapkan:** pembilang sama-sama 2; keseluruhan dianggap sama.
+2. **Kerjakan:** jika keseluruhan dibagi 5, setiap bagian lebih besar daripada jika dibagi 7.
+3. **Selesaikan:** dua bagian per lima lebih besar daripada dua bagian per tujuh; 2/5 > 2/7.
+
+### E. Gerbang PASS
+PASS jika siswa dapat membandingkan:
+- pecahan dengan penyebut sama;
+- pecahan positif dengan pembilang sama;
+- satu pasangan pecahan dengan penyebut berbeda melalui pecahan senilai/representasi;
+- menjelaskan kesalahan “penyebut lebih besar berarti pecahan lebih besar”.
+
+Jika belum PASS, remediasi ke pecahan senilai atau makna bagian dari keseluruhan. Jangan memperkenalkan kali silang sebagai jalan pintas untuk menutup kekurangan konsep.
+
+### F. Setelah PASS — cara cepat tiga langkah
+**Contoh:** Bandingkan 3/5 dan 2/3.
+
+1. **Siapkan:** dua penyebut positif; targetnya menentukan mana yang lebih besar.
+2. **Kerjakan:** hitung silang 3 × 3 = 9 dan 2 × 5 = 10.
+3. **Selesaikan:** 9 < 10, sehingga 3/5 < 2/3. Cek: 9/15 < 10/15.
+
+**Batas:** metode ini membandingkan dua pecahan dengan penyebut positif; untuk urutan banyak pecahan, benchmark, penyebut sama, atau garis bilangan mungkin lebih mudah dijelaskan.
+
+### G. Head-to-head wajib saat audit
+Bandingkan soal 3/5 vs 2/3 dengan:
+- penyebut sama (9/15 vs 10/15);
+- perkalian silang;
+- benchmark 1/2 jika relevan;
+- model batang/garis bilangan.
+
+Bandingkan jumlah keputusan, prasyarat, beban kognitif perkiraan, risiko salah, dan kemudahan penjelasan. Untuk mengurutkan tiga pecahan 1/2, 3/4, 2/5, bandingkan penyebut sama dengan desimal eksak/representasi hanya jika sesuai; jangan menganggap desimal berulang selalu praktis. Metode utama dipilih per tipe soal, bukan satu metode untuk semua.
+
+### H. Pola penyajian
+**DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR → CEK → PASS → TIGA LANGKAH CEPAT → BATAS TEKNIK.**
