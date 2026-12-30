@@ -3012,3 +3012,87 @@ Setiap prompt audit SMP wajib memerintahkan auditor untuk: (1) membaca ulang acu
 - Pemetaan prasyarat tidak berarti semua unit harus dipelajari setiap siswa.
 - Status materi SMP 1.1–1.3 tetap **DRAF GENERASI 1.0 — BELUM DIAUDIT** sampai audit langsung dan revisi selesai.
 - Bab 2 belum digenerate dalam pembaruan ini; §30.32 menetapkan standar dan rencana, bukan laporan implementasi materi.
+
+## 30.33 Generasi dan audit desain SMP 1.1–1.3 — 30 Desember 2026
+
+**Status batch: SELESAI — 3/3 materi dan 3/3 prompt audit diperbarui pada `main`; ketiganya berstatus LULUS AUDIT DESAIN.** Status ini merupakan desk audit desain, bukan klaim telah diuji pada siswa.
+
+### 30.33.1 Acuan yang dibaca dan keputusan cakupan
+
+Sebelum generasi, dokumen induk ini dibaca kembali, terutama §3, §5, §6.2, §7, §30.12, §30.21, dan §30.32. Materi/prompt SD 3.1 Penyajian Data dan SD 3.2 Interpretasi Data juga dibaca untuk meniru pola naskah mandiri yang telah matang: tujuan, diagnostik, konsep, naskah guru, contoh tiga tahap, strategi setelah PASS, latihan bertingkat, kunci, miskonsepsi, batas kompleksitas, kisi-kisi, PASS, transfer, riset, audit, dan referensi.
+
+Matriks resmi Pusmendik TKA Matematika SMP yang diperiksa pada 30 Desember 2026 menyebut sub-elemen Bilangan Real dengan cakupan:
+- perbandingan dan sifat-sifat bilangan;
+- operasi aritmetika;
+- estimasi/perkiraan hasil perhitungan;
+- faktorisasi prima bilangan asli;
+- rasio (skala, proporsi, laju perubahan);
+- perbandingan senilai dan berbalik nilai;
+- cakupan bilangan: bulat, rasional, irasional, berpangkat bulat, bentuk akar, dan notasi ilmiah.
+
+Sumber primer: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/ dan Perka BSKAP 047/H/AN/2025. CP Fase D dan Panduan Mata Pelajaran Matematika 2025 dipakai sebagai konteks kurikulum, bukan sebagai batas maksimum TKA. Pedagogi strategi cepat diperiksa melalui IES/WWC *Teaching Strategies for Improving Algebra Knowledge* (2015, revisi 2019), IES/WWC *Improving Mathematical Problem Solving Grades 4–8* (2012, revisi 2018), dan IES/REL Appalachia (2025) tentang alat representasi pemecahan masalah rasio.
+
+### 30.33.2 Urutan tindakan
+
+1. Membaca ulang acuan utama dan standar §30.21/§30.32.
+2. Membaca materi final SD 3.1–3.2 dan prompt audit pasangannya untuk memahami pattern.
+3. Membaca ketiga draf SMP 1.1–1.3 dan ketiga prompt audit lama.
+4. Memperbarui tiga prompt audit terlebih dahulu agar sesuai §30.12, §30.21, dan §30.32.
+5. Menulis ulang tiga materi SMP sebagai revisi 2.0.
+6. Memeriksa contoh, latihan, opsi, kunci, syarat/domain, unit, dan klaim strategi.
+7. Fetch ulang seluruh enam file dari branch `main` dan memeriksa keberadaan status, diagnostik, dan pola tiga langkah.
+
+### 30.33.3 Hasil batch
+
+| Subbab | Materi final | Prompt audit | Contoh | Latihan + kunci | Status |
+|---|---|---|---:|---:|---|
+| SMP 1.1 Sifat Bilangan | `smp/materi-final/01-sifat-bilangan.md` | `smp/prompt-audit/01-prompt-audit-sifat-bilangan.md` | 5 | 18 | **LULUS AUDIT DESAIN** |
+| SMP 1.2 Estimasi | `smp/materi-final/02-estimasi.md` | `smp/prompt-audit/02-prompt-audit-estimasi.md` | 5 | 18 | **LULUS AUDIT DESAIN** |
+| SMP 1.3 Rasio | `smp/materi-final/03-rasio.md` | `smp/prompt-audit/03-prompt-audit-rasio.md` | 6 | 18 | **LULUS AUDIT DESAIN** |
+
+Setiap materi memuat diagnostik adaptif SIAP/HAMPIR SIAP/PERLU PEMATANGAN, remediasi spesifik dan retest paralel, DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR, GERBANG PASS, strategi cepat setelah PASS, latihan fondasi/aplikasi/penalaran, transfer, kunci, miskonsepsi, batas TKA/CP/desain internal, riset, delapan pertanyaan audit, dan kartu 12 komponen.
+
+### 30.33.4 Keputusan cara cepat dan hasil riset
+
+| Materi | Strategi utama/alternatif | Batas penting |
+|---|---|---|
+| Sifat Bilangan | Distributif/kompensasi untuk angka dekat basis 10; pengelompokan faktor; faktorisasi prima; pengeluaran faktor kuadrat dari akar | Komutatif/asosiatif tidak berlaku umum untuk pengurangan/pembagian; akar tidak distributif atas penjumlahan; pangkat negatif mensyaratkan basis bukan nol |
+| Estimasi | Angka kompatibel untuk perkiraan dekat; pembulatan terarah untuk keputusan; interval untuk batas | Arah batas harus dibuktikan dari domain/tanda dan monotonisitas; pembulatan kasar tidak otomatis memadai |
+| Rasio | Diagram pita/tabel/garis bilangan ganda untuk pemahaman; unit rate sebagai metode utama pada konteks tarif; perkalian silang sebagai alternatif setelah proporsionalitas diketahui | Perkalian silang bukan bukti proporsionalitas; model senilai/invers perlu rasio/produk konstan dan asumsi konteks |
+
+Perbandingan strategi dilakukan pada soal yang sama dan dilaporkan sebagai efisiensi struktural, bukan klaim bahwa suatu teknik paling cepat/efektif secara empiris.
+
+### 30.33.5 Pemeriksaan matematika independen
+
+Pemeriksaan sampel kunci yang mewakili seluruh kelompok:
+- Sifat Bilangan: 84=2²×3×7; 540=2²×3³×5; 125×8=1.000; 99×27=2.673; √98=7√2; 2⁻³=1/8; 0,000072=7,2×10⁻⁵.
+- Estimasi: 19,6×12.750=249.900; 23×12.500=287.500; 7×56.800=397.600; 10≤a≤12 dan 4≤b≤5 memberi 40≤ab≤60; 398×51=20.298.
+- Rasio: 8:12=2:3; 5/12 untuk bagian-ke-keseluruhan pada kelompok 5 dan 7; 90 km/6 L=15 km/L; skala 6 cm pada 1:25.000=1,5 km; 8×15=12×10=120 pekerja-hari; pasangan (2,24),(3,16),(4,12) memiliki hasil kali 48.
+
+Seluruh butir dalam ketiga materi juga diperiksa pada level perhitungan dan kesesuaian pembahasan. Tidak ada stimulus gambar eksternal yang dirujuk tetapi tidak tersedia; tabel/representasi dijelaskan langsung dalam teks. Semua latihan berlabel simulasi Les Cadas.
+
+### 30.33.6 Audit prompt dan materi
+
+- Ketiga prompt audit ditulis ulang menjadi versi 2.0 sebelum materi direvisi.
+- Setiap prompt memuat hierarki sumber, standar adaptif, delapan pertanyaan, kartu 12 komponen, fokus matematika khusus, tindakan revisi langsung, dan larangan klaim empiris/pilot sebagai syarat penerimaan.
+- Setiap materi mengisi delapan pertanyaan dengan PASS dan kartu 12 komponen dengan PASS berdasarkan desk review.
+- Tidak ada klaim bahwa siswa nyata telah melewati gerbang PASS atau bahwa metode telah diuji lapangan.
+- Tidak ada klaim batas maksimum digit/kompleksitas resmi yang tidak tertulis pada sumber.
+
+### 30.33.7 Verifikasi repositori
+
+Enam file materi/prompt di-fetch ulang dari branch `main`. Semua berisi struktur diagnostik dan standar tiga langkah yang diharapkan; ketiga materi menampilkan status LULUS AUDIT DESAIN.
+
+**Commit batch (urutan perubahan):**
+- Prompt SMP 1.1: `c221b538c2ce00463a0e5fa1ec5b5c609ade661a`
+- Prompt SMP 1.2: `5299bbc2a4baa2e326a20041635f3a9dd165333e`
+- Prompt SMP 1.3: `b96335b6e4e3c9c5c143dc5d729016076f53c0fa`
+- Materi SMP 1.1: `d99403b59710fa3de28a9a91ba470519612b2523`
+- Materi SMP 1.2: `8b1433633379840c9a040f1d0651274543826096`
+- Materi SMP 1.3: `f781fa46c84c48b81393aa2bb2869c0f7bfe9c0d`
+
+### 30.33.8 Batas dan tindak lanjut
+
+- **Selesai:** generasi dan audit desain SMP 1.1–1.3 serta prompt audit masing-masing.
+- **Belum dilakukan:** penyusunan aset SVG/ilustrasi terpisah, integrasi LMS/H5P, deployment, dan pengujian operasional. Semua itu berada di luar batch dan tidak dilakukan.
+- **Berikutnya:** audit dan pematangan dependensi prasyarat lintas 1.1–1.3 sebelum melanjutkan ke materi berikutnya, atau lanjut sesuai urutan roadmap SMP yang telah disepakati. Materi 1.1–1.3 menjadi dasar prasyarat, bukan alasan untuk mewajibkan semua siswa mengulang semua modul.
