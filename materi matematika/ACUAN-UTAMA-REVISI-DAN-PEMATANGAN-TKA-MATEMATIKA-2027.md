@@ -2235,4 +2235,4 @@ Setiap bab berisi tujuan, prasyarat dan diagnostik, konsep, naskah guru, contoh 
 1. Audit substantif 2.4–2.6 menggunakan tiga prompt yang baru dibuat; periksa setiap hitungan dan perbaiki kelemahan materi.
 2. Lakukan kontrol mutu lintas bab untuk konsistensi istilah volume/kapasitas/berat, waktu/durasi/kecepatan, keliling/luas/volume, notasi, dan satuan.
 3. Setelah batch 2.4–2.6 dituntaskan, lanjutkan 2.7 Sudut dan Penaksiran sesuai urutan indeks SD.
-4. Status akhir tiap bab ditentukan oleh audit desain, bukan oleh uji siswa atau provenance HTML.
+4. Status akhir tiap bab ditentukan oleh hasil audit desain substantif.
