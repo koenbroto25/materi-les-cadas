@@ -3775,3 +3775,20 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 - Produksi aset visual SVG/H5P dapat dilakukan pada tahap produksi sesuai spesifikasi §18 materi; bukan prasyarat untuk kelulusan desain.
 - Jika akses PDF resmi kembali tersedia, lakukan verifikasi ulang sebagai penguatan provenance, bukan mengubah status saat ini tanpa temuan substantif.
 
+
+
+## 30.42 Audit SD 2.3 — Satuan Panjang (31 Desember 2026)
+
+### 30.42.1 Hasil audit dan keputusan
+- Materi final: `materi matematika/sd/materi-final/09-satuan-panjang.md`, versi 2.1; diperbarui pada branch `main` dan diverifikasi ulang setelah commit.
+- Status: **LULUS AUDIT DESAIN** berdasarkan laporan audit eksternal yang diserahkan pemilik materi dan pemeriksaan konsistensi naskah. Laporan eksternal mencatat 23/23 pemeriksaan matematis dan 8/8 pertanyaan audit/kartu desain berstatus PASS.
+- Perbaikan substantif: lima contoh kerja diberi struktur DITANYAKAN–DIKETAHUI–tiga langkah–Cek; gerbang PASS siswa diperjelas; ditambahkan cara cepat pasca-PASS beserta batas dan kontra-contoh; tiga tugas transfer beserta kunci ditambahkan; bagian provenance per unsur dihapus; batas cakupan TKA/CP dipertajam.
+- Cakupan satuan panjang tetap memuat mm, cm, dm, m, dam, hm, km dan disusun menurut nilai dari kecil ke besar. Naskah menjelaskan bahwa urutan tersebut berbeda dari urutan penulisan daftar pada sumber resmi; kesetaraan dan faktor konversi dipertahankan.
+- Pemeriksaan matematis yang dicatat dalam laporan mencakup tabel kesetaraan, lima contoh, 12 latihan, tiga tantangan transfer, dan kontra-contoh cara cepat. Kegagalan awal pada pemeriksaan desimal 2,8−2,6 diidentifikasi sebagai artefak floating-point dan dihitung ulang secara eksak menjadi 0,2.
+- Gap nonkritis: aset visual terpisah belum dibuat. Naskah menyatakan stimulus penggaris dan skala secara lengkap dalam teks sehingga aset tersebut bukan blocker desain.
+- Verifikasi sumber resmi, CP/panduan, serta riset pedagogi sebagaimana dilaporkan dalam audit eksternal dicatat pada materi final. Catatan ini tidak menyatakan bahwa sumber-sumber tersebut diunduh ulang secara independen dalam sesi pembaruan repositori ini.
+
+### 30.42.2 Verifikasi repositori dan batas pekerjaan
+- Materi versi 2.1 berhasil ditulis ke branch `main` dan di-fetch ulang; pemeriksaan isi mengonfirmasi lima contoh, 12 latihan, gerbang PASS, cara cepat, tantangan transfer, delapan pertanyaan audit, dan kartu 12 komponen.
+- HTML sumber tidak diubah. Tidak ada branch tambahan, prompt audit terpisah, H5P, deployment, atau provisioning cloud yang dilakukan.
+- Pertahankan status **LULUS AUDIT DESAIN** untuk SD 2.3 versi 2.1. Aset visual terpisah dapat dipertimbangkan pada tahap produksi, bukan sebagai prasyarat kelulusan desain.
