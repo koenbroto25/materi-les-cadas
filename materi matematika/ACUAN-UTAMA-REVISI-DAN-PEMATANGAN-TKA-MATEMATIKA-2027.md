@@ -2528,3 +2528,47 @@ Ketiga file dibuat pada branch main dan ditautkan dari materi masing-masing. Sum
 4. Fetch ulang seluruh tujuh dokumen dan tiga aset dari main sebelum memberi keputusan akhir.
 
 Tidak ada uji siswa/pilot sebagai gerbang. Tidak ada perubahan HTML sumber, H5P, deployment, cloud provisioning, atau branch tambahan.
+
+
+---
+
+## 30.25 — Revisi substansi dan pengembalian nada pedagogis SD 1.1–1.3 (30 Desember 2026)
+
+### 30.25.1 Arah koreksi
+Pengguna mengarahkan agar pekerjaan tidak mengutamakan visual, melainkan kualitas materi dan prompt. Fokus audit dikembalikan ke acuan utama §30.21 dan janji editorial: **Pahami dahulu. Selesaikan dengan sederhana.** Label DITANYAKAN, DIKETAHUI, dan TIGA LANGKAH DASAR tidak boleh menjadi pengganti pemahaman, alasan, dan penjelasan konsep.
+
+### 30.25.2 Prompt audit
+Ketiga prompt audit SD 1.1–1.3 diperbarui dengan kendali mutu bahasa dan pengalaman belajar:
+- bahasa siswa harus konkret, pendek, hangat, dan sesuai usia;
+- konsep dan makna harus mendahului aturan/rumus;
+- label membaca soal menjadi alat bantu, bukan tujuan belajar;
+- bahasa audit/riset dipisahkan dari narasi siswa;
+- pengulangan antarbagian harus dihapus/diintegrasikan;
+- auditor wajib membaca alur siswa sebagai bahan ajar utuh, bukan hanya memeriksa heading dan checklist.
+
+### 30.25.3 Revisi badan utama materi
+Ketiga materi ditulis ulang menjadi satu alur ajar yang lebih utuh. Lapisan addendum dan versi revisi lama yang saling mengulang tidak lagi berada di badan file aktif.
+- **SD 1.1 Pecahan Senilai:** makna pecahan → kesetaraan melalui pita → pembentukan pecahan senilai → penyederhanaan → contoh → latihan → remediasi → PASS → strategi lanjutan → transfer.
+- **SD 1.2 Perbandingan dan Pengurutan Pecahan:** makna ukuran bagian → penyebut/pembilang sama → pecahan acuan → penyebut sama → contoh → latihan → remediasi → PASS → perkalian silang sebagai alternatif lanjutan → transfer.
+- **SD 1.3 Relasi Bentuk Pecahan:** hubungan pecahan/desimal/persen → nilai tempat dan per seratus → konversi dua arah → eksak vs pendekatan → contoh → latihan → remediasi → PASS → pilihan cara → transfer.
+
+### 30.25.4 Koreksi mutu dan batas klaim
+- Contoh dan kunci pada ketiga materi diperiksa ulang secara aritmetis pada versi revisi.
+- Perkalian silang tetap bukan fondasi konsep pecahan.
+- Pembilang sama hanya digunakan sebagai aturan perbandingan untuk pecahan positif.
+- Konversi desimal ke persen menggunakan nilai ×100, kemudian menulis simbol persen.
+- Desimal berulang dibedakan dari pembulatan dengan tanda = dan ≈.
+- Head-to-head disajikan sebagai perbandingan matematis/struktural, bukan klaim kecepatan atau efektivitas empiris.
+- Catatan guru/audit dipisahkan dari bahasa utama untuk siswa.
+
+### 30.25.5 Status dan batas pekerjaan
+| Komponen | Status | Catatan |
+|---|---|---|
+| Prompt audit SD 1.1–1.3 | DIREVISI | Kendali editorial ditambahkan; perlu ditinjau manual pengguna. |
+| Materi SD 1.1 | ON PROGRESS | Badan utama ditulis ulang; menunggu audit manual dan pemeriksaan akhir sumber. |
+| Materi SD 1.2 | ON PROGRESS | Badan utama ditulis ulang; menunggu audit manual dan pemeriksaan akhir sumber. |
+| Materi SD 1.3 | ON PROGRESS | Badan utama ditulis ulang; menunggu audit manual dan pemeriksaan akhir sumber. |
+| Audit visual/SVG | DITUNDA | Bukan fokus sesi ini; aset yang sudah ada tidak menjadi dasar keputusan kualitas materi. |
+| HTML sumber, H5P, deployment, cloud, branch tambahan | TIDAK DIUBAH | Tidak dilakukan pada sesi ini. |
+
+**Catatan penerimaan:** pengguna akan melakukan audit manual pada satu bab dan satu prompt yang dipilih secara acak. Karena itu, ketiga pasangan tetap ON PROGRESS dan tidak boleh diberi status LULUS AUDIT DESAIN sebelum review manual serta penutupan gap substantif.
