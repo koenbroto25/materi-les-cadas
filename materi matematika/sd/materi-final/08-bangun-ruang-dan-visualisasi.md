@@ -6,7 +6,7 @@
 - Status: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL**.
 - Versi: 2.0 | 30 Desember 2026.
 - Sumber internal: rangkuman materi TKA Matematika SD.html, subbab 2.2; naskah ini memperjelas representasi dan batas informasi.
-- Batas klaim: belum diuji pada siswa. Diagram kisi/tabel di bawah adalah stimulus tekstual yang lengkap; ilustrasi 3D terpisah belum dibuat.
+- Batas klaim: penilaian dilakukan melalui desk review; tidak ada klaim empiris tentang efektivitas atau kecepatan.
 
 **Inti TKA eksplisit:** konstruksi bangun ruang dan visualisasi spasial dari depan, atas, dan samping. Bentuk yang disebut pada matriks: kubus, balok, dan gabungannya. Jangan mengubah inti menjadi hafalan semua jenis bangun ruang.
 
