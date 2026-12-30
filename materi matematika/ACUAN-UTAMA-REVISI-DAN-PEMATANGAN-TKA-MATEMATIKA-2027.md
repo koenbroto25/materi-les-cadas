@@ -3046,7 +3046,7 @@ Sumber primer: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/ dan Perk
 
 | Subbab | Materi final | Prompt audit | Contoh | Latihan + kunci | Status |
 |---|---|---|---:|---:|---|
-| SMP 1.1 Sifat Bilangan | `smp/materi-final/01-sifat-bilangan.md` | `smp/prompt-audit/01-prompt-audit-sifat-bilangan.md` | 5 | 18 | **LULUS AUDIT DESAIN** |
+| SMP 1.1 Sifat Bilangan | `smp/materi-final/01-sifat-bilangan.md` | `smp/prompt-audit/01-prompt-audit-sifat-bilangan.md` | 6 | 18 | **LULUS AUDIT DESAIN** |
 | SMP 1.2 Estimasi | `smp/materi-final/02-estimasi.md` | `smp/prompt-audit/02-prompt-audit-estimasi.md` | 5 | 18 | **LULUS AUDIT DESAIN** |
 | SMP 1.3 Rasio | `smp/materi-final/03-rasio.md` | `smp/prompt-audit/03-prompt-audit-rasio.md` | 6 | 18 | **LULUS AUDIT DESAIN** |
 
@@ -3087,7 +3087,7 @@ Enam file materi/prompt di-fetch ulang dari branch `main`. Semua berisi struktur
 - Prompt SMP 1.1: `c221b538c2ce00463a0e5fa1ec5b5c609ade661a`
 - Prompt SMP 1.2: `5299bbc2a4baa2e326a20041635f3a9dd165333e`
 - Prompt SMP 1.3: `b96335b6e4e3c9c5c143dc5d729016076f53c0fa`
-- Materi SMP 1.1: `d99403b59710fa3de28a9a91ba470519612b2523`
+- Materi SMP 1.1: `d99403b59710fa3de28a9a91ba470519612b2523` (dilengkapi cakupan operasi aritmetika pada commit `76592a974c3b376763a6a2445bf2e5c06d6c43de`)
 - Materi SMP 1.2: `8b1433633379840c9a040f1d0651274543826096`
 - Materi SMP 1.3: `f781fa46c84c48b81393aa2bb2869c0f7bfe9c0d`
 
