@@ -301,7 +301,20 @@ Rubrik:
 - **Dengan bantuan:** konsep benar tetapi perlu pengingat faktor atau arah konversi.
 - **Perlu penguatan:** masih mencampur besaran atau memakai faktor salah.
 
-## 15. Kartu audit desain awal
+## 15. Matriks delapan pertanyaan audit awal
+
+| Pertanyaan audit §30.12 | Status generasi | Fokus verifikasi |
+|---|---|---|
+| 1. Acuannya dari mana? | PARTIAL | Cocokkan daftar satuan TKA, CP Fase B, dan panduan pengukuran. |
+| 2. Apa yang perlu dikembangkan atau diperbaiki? | PARTIAL | Periksa kelengkapan konsep volume, kapasitas, berat/massa, dan hubungan satuan. |
+| 3. Bagaimana menyelesaikannya? | PARTIAL | Hitung ulang seluruh contoh, 18 latihan, konversi, dan kunci. |
+| 4. Apa prasyaratnya? | PARTIAL | Periksa operasi 10/100/1.000, desimal, dan satuan. |
+| 5. Bagaimana menjelaskannya? | PARTIAL | Periksa urutan objek konkret, alat ukur, satuan, kesetaraan, dan aplikasi. |
+| 6. Seberapa jauh batas soalnya? | PARTIAL | Periksa pemisahan TKA, CP, dan desain internal. |
+| 7. Apakah strategi dan cara cepatnya sahih? | PARTIAL | Buktikan faktor konversi, estimasi, dan kontra-contoh. |
+| 8. Apakah klaim pedagogis dapat dipertanggungjawabkan? | PARTIAL | Periksa koherensi urutan, representasi, latihan, dan remediasi. |
+
+## 16. Kartu audit desain awal
 
 | Komponen §28.2 | Status awal | Fokus pemeriksaan |
 |---|---|---|
