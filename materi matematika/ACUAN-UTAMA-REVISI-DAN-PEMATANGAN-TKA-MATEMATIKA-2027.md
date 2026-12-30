@@ -3808,3 +3808,20 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 - Materi versi 3.0 ditulis ke branch `main` dan di-fetch ulang. Verifikasi memastikan versi, sembilan contoh, 23 latihan, format tiga tahap pada Contoh 2–6, koreksi matriks kompleksitas, dan konsistensi hitungan audit.
 - HTML sumber tidak diubah. Tidak ada branch tambahan, H5P, deployment, atau provisioning cloud.
 - Pertahankan status **LULUS AUDIT DESAIN** untuk SD 2.4 versi 3.0.
+
+
+## 30.44 Audit SD 2.5 — Waktu dan Kecepatan (31 Desember 2026)
+
+### 30.44.1 Hasil audit dan keputusan
+- Materi final: `materi matematika/sd/materi-final/11-waktu-dan-kecepatan.md`, versi 2.1; diterapkan pada branch `main` dari revisi yang diserahkan pemilik materi.
+- Status: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL** berdasarkan naskah revisi dan laporan audit substantif yang disertakan. Laporan tersebut mencatat 27 pemeriksaan aritmetika independen atas contoh, kunci, diagnostik, dan head-to-head tanpa kegagalan. Angka 27 dicatat sebagai hasil audit yang dilaporkan, bukan sebagai pengujian ulang terprogram oleh sesi pembaruan repositori ini.
+- Perbaikan substantif versi 2.1: ditambahkan contoh kerja terstruktur DITANYAKAN–DIKETAHUI–Siapkan–Kerjakan–Selesaikan–Cek untuk durasi lintas tengah malam; Contoh 5 menjelaskan mengapa rata-rata aritmetika 60 dan 40 km/jam kebetulan sama dengan kecepatan rata-rata karena durasi kedua tahap sama; latihan 12 dan 14 diberi label transfer, latihan 13 diberi label penalaran; tabel audit diperbaiki.
+- Pemeriksaan konsistensi isi: durasi 22.40–01.15 hari berikutnya = 2 jam 35 menit; jarak 12 km/jam selama 2,5 jam = 30 km; 150 km pada 50 km/jam = 3 jam; rata-rata perjalanan 60 km/1 jam dan 40 km/1 jam = 50 km/jam; bus 140 km selama 3,5 jam termasuk berhenti = 40 km/jam; 2,4 km dalam 0,5 jam = 4,8 km/jam. Tidak ditemukan ketidakcocokan pada pemeriksaan contoh dan kunci yang ditampilkan.
+- Batas kalender dipertahankan: bulan memiliki 28/29/30/31 hari; 30 hari bukan kesetaraan kalender universal. Rumus jarak–kecepatan–waktu dibatasi pada laju tetap untuk tahap terkait; kecepatan rata-rata memakai total jarak dibagi total waktu yang didefinisikan, dengan perlakuan waktu berhenti dinyatakan.
+- Kerangka TKA Pengukuran (waktu, hubungan satuan, laju perubahan/kecepatan) dilaporkan diverifikasi ulang langsung dalam audit eksternal. Klaim rinci Panduan Matematika Fase A–F tidak diverifikasi ulang langsung pada sesi audit tersebut karena dokumen penuh tidak terjangkau; keterbatasan dicatat pada materi.
+- Status: **LULUS AUDIT DESAIN**. Tidak ada gap naskah kritis yang dilaporkan. Aset visual terpisah belum dibuat dan bukan gerbang kelulusan desain.
+
+### 30.44.2 Verifikasi repositori dan batas pekerjaan
+- Materi versi 2.1 berhasil ditulis ke branch `main` dan di-fetch ulang setelah commit; blob final `60a6c10217df9944ee3a9236b455fa2c8648d6c6`.
+- HTML sumber tidak diubah. Tidak ada branch tambahan, H5P, deployment, provisioning cloud, atau uji siswa yang dilakukan.
+- Pertahankan status **LULUS AUDIT DESAIN** untuk SD 2.5 versi 2.1. Jangan menyatakan verifikasi ulang langsung Panduan Fase A–F; keterbatasan sumber tetap dicatat terbuka.
