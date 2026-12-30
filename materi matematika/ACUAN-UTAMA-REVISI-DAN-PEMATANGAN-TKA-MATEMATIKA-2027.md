@@ -3163,9 +3163,9 @@ Butir rutin, variasi, kontra/batas, dan transfer dipetakan di setiap bab. Pemeri
 ### 30.34.7 Pemeriksaan matematika kunci
 
 Pemeriksaan independen yang mewakili dan memeriksa kunci:
-- Bentuk Aljabar: (7x+4-3x+6=4x+10); (5(2x-3)+x=11x-15); (2(-2)^2-3(3)=-1); (6x+18=6(x+3)); keliling (2((3x-1)+(x+2))=8x+2).
-- Persamaan: (5x-12=3x+4Rightarrow x=8); (3(x+2)=2x+11Rightarrow x=5); (2(x+3)=2x+6) identitas; (4x+5=4x+9) tidak memiliki solusi; model umur (d+(d+5)=25Rightarrow d=10).
-- Pertidaksamaan: (-3x<12Rightarrow x>-4); (4-2xle10Rightarrow xge-3); (3le2x+1<9Rightarrow1le x<4); batas lift (180+35nle600Rightarrow nle12); konteks lebar/panjang (0<xle6).
+- Bentuk Aljabar: 7x+4−3x+6 = 4x+10; 5(2x−3)+x = 11x−15; 2(−2)²−3(3) = −1; 6x+18 = 6(x+3); keliling 2((3x−1)+(x+2)) = 8x+2.
+- Persamaan: 5x−12=3x+4 menghasilkan x=8; 3(x+2)=2x+11 menghasilkan x=5; 2(x+3)=2x+6 adalah identitas; 4x+5=4x+9 tidak memiliki solusi; model umur d+(d+5)=25 menghasilkan d=10.
+- Pertidaksamaan: −3x<12 menghasilkan x>−4; 4−2x≤10 menghasilkan x≥−3; 3≤2x+1<9 menghasilkan 1≤x<4; batas lift 180+35n≤600 menghasilkan n≤12; konteks lebar/panjang menghasilkan 0<x≤6.
 
 Koreksi editorial yang dilakukan setelah audit: membetulkan teks uji x=5 pada contoh pertidaksamaan, memperjelas jawaban endpoint ≤, memperbaiki notasi simbol ≥/≤ yang sempat terkonversi, menambahkan kunci transfer, dan memperjelas data yang diketahui pada salah satu transfer bentuk aljabar.
 
