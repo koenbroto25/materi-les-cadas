@@ -48,24 +48,23 @@ Contoh retest: −8+13; 0,6 dibandingkan 5/8; 20−3×4; faktor prima 30. Hasil 
 
 ### 4.1 Peta himpunan bilangan
 
-- **Bilangan asli** (mathbb N): pada materi ini gunakan konvensi 1,2,3,…; nol tidak termasuk.
+- **Bilangan asli** \\(\\mathbb N\\): pada materi ini gunakan konvensi 1,2,3,…; nol tidak termasuk.
 - **Bilangan cacah:** 0,1,2,3,…
-- **Bilangan bulat** (mathbb Z): …,−3,−2,−1,0,1,2,3,…
-- **Bilangan rasional** (mathbb Q): dapat ditulis (a/b), dengan (a,b) bilangan bulat dan (b
-e0). Desimal berakhir atau berulang termasuk rasional.
-- **Bilangan irasional:** bilangan real yang tidak dapat ditulis sebagai (a/b); desimalnya tidak berakhir dan tidak berulang.
-- **Bilangan real** (mathbb R): gabungan bilangan rasional dan irasional.
+- **Bilangan bulat** \\(\\mathbb Z\\): …,−3,−2,−1,0,1,2,3,…
+- **Bilangan rasional** \\(\\mathbb Q\\): dapat ditulis \\(a/b\\), dengan (a,b) bilangan bulat dan \\(b\\ne0\\). Desimal berakhir atau berulang termasuk rasional.
+- **Bilangan irasional:** bilangan real yang tidak dapat ditulis sebagai \\(a/b\\); desimalnya tidak berakhir dan tidak berulang.
+- **Bilangan real** \\(\\mathbb R\\): gabungan bilangan rasional dan irasional.
 
-Hubungan inklusi: (mathbb Nsubset) bilangan cacah (subsetmathbb Zsubsetmathbb Qsubsetmathbb R). Bilangan irasional juga bagian dari (mathbb R), tetapi bukan bagian dari (mathbb Q).
+Hubungan inklusi: \\(\\mathbb N\\subset\\) bilangan cacah \\(\\subset\\mathbb Z\\subset\\mathbb Q\\subset\\mathbb R\\). Bilangan irasional juga bagian dari \\(\\mathbb R\\), tetapi bukan bagian dari \\(\\mathbb Q\\).
 
-Contoh: −4 adalah bulat, rasional, dan real; 0,125 adalah rasional; (sqrt2) irasional; (sqrt{49}=7) rasional. Klasifikasi dapat bertumpuk: bilangan 5 sekaligus asli, cacah, bulat, rasional, dan real.
+Contoh: −4 adalah bulat, rasional, dan real; 0,125 adalah rasional; \\(\\sqrt2\\) irasional; \\(\\sqrt{49}=7\\) rasional. Klasifikasi dapat bertumpuk: bilangan 5 sekaligus asli, cacah, bulat, rasional, dan real.
 
 ### 4.2 Membandingkan bilangan
 
 - Garis bilangan: bilangan yang lebih ke kanan lebih besar.
 - Bilangan negatif: yang nilai mutlaknya lebih kecil justru lebih besar, misalnya −2>−5.
-- Pecahan dan desimal: ubah ke representasi sebanding, misalnya (3/8=0,375).
-- Bentuk akar: bandingkan kuadratnya hanya jika kedua bilangan nonnegatif; misalnya (sqrt{10}<sqrt{12}) karena 10<12.
+- Pecahan dan desimal: ubah ke representasi sebanding, misalnya \\(3/8=0,375\\).
+- Bentuk akar: bandingkan kuadratnya hanya jika kedua bilangan nonnegatif; misalnya \\(\\sqrt{10}<\\sqrt{12}\\) karena 10<12.
 - Notasi ilmiah: samakan pangkat 10 atau bandingkan koefisien setelah eksponen disetarakan.
 
 ### 4.3 Operasi aritmetika dan sifat operasi
@@ -85,21 +84,20 @@ Sifat operasi adalah alasan sah untuk mengubah susunan. Jangan mengubah urutan a
 
 ### 4.4 Faktor prima dan pangkat
 
-Bilangan prima memiliki tepat dua faktor positif: 1 dan dirinya sendiri. Faktorisasi prima menulis bilangan sebagai hasil kali bilangan-bilangan prima. Contoh (60=2^2	imes3	imes5).
+Bilangan prima memiliki tepat dua faktor positif: 1 dan dirinya sendiri. Faktorisasi prima menulis bilangan sebagai hasil kali bilangan-bilangan prima. Contoh (60=2^2\\timesimes3\\timesimes5).
 
-Untuk (a
-e0): (a^0=1), dan (a^{-n}=1/a^n). Pangkat negatif bukan berarti hasilnya negatif. Misalnya (2^{-3}=1/8). Basis nol tidak boleh diberi pangkat negatif.
+Untuk \\(a\\ne0\\): \\(a^0=1\\), dan \\(a^{-n}=1/a^n\\). Pangkat negatif bukan berarti hasilnya negatif. Misalnya \\(2^{-3}=1/8\\). Basis nol tidak boleh diberi pangkat negatif.
 
 ### 4.5 Bentuk akar
 
-(sqrt a) adalah akar kuadrat utama dan bernilai nonnegatif untuk (age0). Jika (a) mengandung faktor kuadrat sempurna, keluarkan faktor tersebut: (sqrt{72}=sqrt{36	imes2}=6sqrt2).
+\\(\\sqrt a\\) adalah akar kuadrat utama dan bernilai nonnegatif untuk \\(a\\ge0\\). Jika (a) mengandung faktor kuadrat sempurna, keluarkan faktor tersebut: (sqrt{72}=sqrt{36\\timesimes2}=6sqrt2).
 
 Akar tidak dapat didistribusikan terhadap penjumlahan: (sqrt{a+b}
-esqrt a+sqrt b) secara umum. Contoh (sqrt{9+16}=5), sedangkan (sqrt9+sqrt{16}=7).
+esqrt a+sqrt b) secara umum. Contoh \\(\\sqrt{9+16}=5\\), sedangkan \\(\\sqrt9+\\sqrt{16}=7\\).
 
 ### 4.6 Notasi ilmiah
 
-Bentuk baku (a	imes10^n), dengan (1le |a|<10) dan (n) bilangan bulat. Contoh 4.500.000 = (4,5	imes10^6); 0,00032 = (3,2	imes10^{-4}). Banyaknya perpindahan koma menentukan pangkat, bukan perkiraan bebas.
+Bentuk baku (a\\timesimes10^n), dengan \\(1\\le |a|<10\\) dan \\(n\\) bilangan bulat. Contoh 4.500.000 = (4,5\\timesimes10^6); 0,00032 = (3,2\\timesimes10^{-4}). Banyaknya perpindahan koma menentukan pangkat, bukan perkiraan bebas.
 
 ## 5. Naskah penjelasan guru
 
@@ -116,21 +114,21 @@ Pertanyaan pemandu:
 
 ### Contoh 1 — Mengklasifikasikan bilangan
 
-**Ditanyakan:** klasifikasi 0, −7, 5/8, (sqrt{36}), dan (sqrt5).  
+**Ditanyakan:** klasifikasi 0, −7, 5/8, \\(\\sqrt{36}\\), dan \\(\\sqrt5\\).  
 **Diketahui:** bentuk bilangan yang diberikan.
 
 1. **Siapkan:** tentukan apakah bilangan dapat ditulis sebagai rasio dua bilangan bulat; periksa akar kuadrat sempurna.
-2. **Kerjakan:** 0 cacah/bulat/rasional/real; −7 bulat/rasional/real; 5/8 rasional/real; (sqrt{36}=6) asli/cacah/bulat/rasional/real; (sqrt5) irasional/real.
+2. **Kerjakan:** 0 cacah/bulat/rasional/real; −7 bulat/rasional/real; 5/8 rasional/real; \\(\\sqrt{36}=6\\) asli/cacah/bulat/rasional/real; \\(\\sqrt5\\) irasional/real.
 3. **Selesaikan:** kelompokkan sesuai himpunan. Cek: setiap bilangan rasional adalah real, tetapi tidak semua real rasional.
 
 ### Contoh 2 — Memilih sifat operasi
 
-**Ditanyakan:** hitung (25	imes16	imes4) secara efisien.  
+**Ditanyakan:** hitung (25\\timesimes16\\timesimes4) secara efisien.  
 **Diketahui:** tiga faktor positif.
 
 1. **Siapkan:** kelompokkan 25 dan 4 karena hasilnya 100.
-2. **Kerjakan:** ((25	imes4)	imes16=100	imes16=1.600).
-3. **Selesaikan:** hasil 1.600. Cek alternatif (25	imes(16	imes4)=25	imes64=1.600).
+2. **Kerjakan:** ((25\\timesimes4)\\timesimes16=100\\timesimes16=1.600).
+3. **Selesaikan:** hasil 1.600. Cek alternatif (25\\timesimes(16\\timesimes4)=25\\timesimes64=1.600).
 
 ### Contoh 3 — Faktorisasi prima
 
@@ -139,16 +137,16 @@ Pertanyaan pemandu:
 
 1. **Siapkan:** bagi berulang dengan prima terkecil.
 2. **Kerjakan:** 360=2×180=2×2×90=2×2×2×45=2³×3²×5.
-3. **Selesaikan:** (360=2^3	imes3^2	imes5). Cek hasil kali: 8×9×5=360.
+3. **Selesaikan:** (360=2^3\\timesimes3^2\\timesimes5). Cek hasil kali: 8×9×5=360.
 
 ### Contoh 4 — Pangkat dan akar
 
-**Ditanyakan:** sederhanakan (2^{-2}+sqrt{50}).  
+**Ditanyakan:** sederhanakan \\(2^{-2}+\\sqrt{50}\\).  
 **Diketahui:** basis pangkat bukan nol; 50=25×2.
 
 1. **Siapkan:** ubah pangkat negatif menjadi kebalikan dan keluarkan faktor kuadrat.
-2. **Kerjakan:** (2^{-2}=1/4); (sqrt{50}=5sqrt2).
-3. **Selesaikan:** (1/4+5sqrt2). Tidak dapat dijumlahkan menjadi satu suku sejenis. Cek pendekatan: sekitar 7,321.
+2. **Kerjakan:** \\(2^{-2}=1/4\\); \\(\\sqrt{50}=5\\sqrt2\\).
+3. **Selesaikan:** \\(1/4+5\\sqrt2\\). Tidak dapat dijumlahkan menjadi satu suku sejenis. Cek pendekatan: sekitar 7,321.
 
 ### Contoh 5 — Operasi bilangan bertanda dan urutan operasi
 
@@ -166,19 +164,19 @@ Pertanyaan pemandu:
 
 1. **Siapkan:** geser koma ke kanan sampai angka 7,2.
 2. **Kerjakan:** koma bergeser 5 tempat ke kanan, sehingga pangkatnya −5.
-3. **Selesaikan:** (7,2	imes10^{-5}). Cek: geser koma lima tempat ke kiri menghasilkan 0,000072.
+3. **Selesaikan:** (7,2\\timesimes10^{-5}). Cek: geser koma lima tempat ke kiri menghasilkan 0,000072.
 
 ## 7. Strategi cepat setelah PASS
 
 | Tipe | Metode utama | Dasar dan syarat | Batas/kontra-contoh | Cek |
 |---|---|---|---|---|
-| Perkalian dekat 100 | (99n=(100-1)n) | Distributif; n bilangan apa pun | Tidak selalu lebih ringkas untuk semua n | Hitung balik/estimasi |
+| Perkalian dekat 100 | \\(99n=(100-1)n\\) | Distributif; n bilangan apa pun | Tidak selalu lebih ringkas untuk semua n | Hitung balik/estimasi |
 | Faktor mudah | Kelompokkan faktor | Komutatif dan asosiatif pada perkalian | Tidak boleh mengelompokkan pembagian sesuka hati | Bandingkan hasil eksak |
-| Akar | Ambil faktor kuadrat sempurna | (sqrt{ab}=sqrt asqrt b) untuk a,b≥0 | Tidak berlaku untuk penjumlahan akar | Kuadratkan hasil |
+| Akar | Ambil faktor kuadrat sempurna | \\(\\sqrt{ab}=\\sqrt a\\sqrt b\\) untuk a,b≥0 | Tidak berlaku untuk penjumlahan akar | Kuadratkan hasil |
 | Faktorisasi | Bagi dengan prima terkecil | Teorema faktorisasi prima | Jangan berhenti pada faktor komposit | Kalikan faktor |
-| Pangkat negatif | Balik menjadi kebalikan | Basis bukan nol | (0^{-n}) tidak terdefinisi | Ubah ke pecahan |
+| Pangkat negatif | Balik menjadi kebalikan | Basis bukan nol | \\(0^{-n}\\) tidak terdefinisi | Ubah ke pecahan |
 
-**Head-to-head:** (99	imes15)  
+**Head-to-head:** (99\\timesimes15)  
 - Cara langsung: 99×15 = 99×(10+5) = 990+495 = 1.485.  
 - Kompensasi: (100−1)×15 = 1.500−15 = 1.485.  
 Kedua cara benar. Kompensasi menggunakan satu pengurangan setelah perkalian sederhana; efisiensinya struktural pada angka dekat 100, bukan klaim waktu tercepat untuk semua siswa.
@@ -190,7 +188,7 @@ Kedua cara benar. Kompensasi menggunakan satu pengurangan setelah perkalian sede
 2. Tentukan apakah 0,3333… (angka 3 berulang) rasional atau irasional.
 3. Bandingkan −4 dan −9.
 4. Bandingkan 5/8 dan 0,6.
-5. Sebutkan sifat pada (8(10+2)=80+16).
+5. Sebutkan sifat pada \\(8(10+2)=80+16\\).
 6. Faktorkan 84 menjadi faktor prima.
 
 ### B. Aplikasi
@@ -199,7 +197,7 @@ Kedua cara benar. Kompensasi menggunakan satu pengurangan setelah perkalian sede
 9. Sederhanakan (sqrt{98}).
 10. Hitung (3^{-2}).
 11. Ubah 6.250.000 ke notasi ilmiah.
-12. Ubah (4,08	imes10^{-3}) ke desimal.
+12. Ubah (4,08\\timesimes10^{-3}) ke desimal.
 13. Urutkan (sqrt{16}, 4,1, 4,05) dari terkecil.
 14. Faktorkan 540 menjadi faktor prima.
 
