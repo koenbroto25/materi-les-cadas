@@ -11,7 +11,6 @@ Audit secara independen kebenaran matematika, cakupan TKA/CP, kedalaman penjelas
 
 ## Batas tindakan dan ruang lingkup
 
-- Audit langsung dokumen hasil revisi. Tidak perlu provenance tracking atau rekonsiliasi HTML.
 - Tidak boleh membuat klaim empiris tanpa bukti.
 - Jangan membuat branch lain, deploy, membuat H5P, atau provision cloud.
 - Jangan membuat laporan audit terpisah; catatan dan revisi berada di dokumen materi.
@@ -38,7 +37,7 @@ Beri status dan bukti pada masing-masing:
 5. **Bagaimana menjelaskannya?** Pastikan penggunaan jam analog/digital, garis waktu, tabel jarak-waktu, dan penjelasan laju dapat langsung dipakai guru.
 6. **Seberapa jauh batas soalnya?** Pisahkan cakupan resmi, CP, dan desain internal. Jangan mengada-adakan batas waktu atau angka.
 7. **Apakah strategi dan cara cepatnya sahih?** Periksa garis waktu, hitung maju, hubungan v=s/t, s=v×t, t=s/v, dan kecepatan rata-rata.
-8. **Apakah klaim pedagogis dapat dipertanggungjawabkan?** Nilai urutan dan representasi melalui desk review; tidak memerlukan pilot.
+8. **Apakah klaim pedagogis dapat dipertanggungjawabkan?** Nilai urutan dan representasi melalui desk review.
 
 ## Kartu audit 12 komponen §28.2
 
