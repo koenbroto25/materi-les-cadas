@@ -141,7 +141,7 @@ Level kognitif adalah kemungkinan pemetaan, bukan klaim bahwa setiap indikator s
 - Audit matematika internal atas contoh baru: hasil dihitung ulang; audit independen penuh oleh prompt khusus masih diperlukan.
 - Visual final: belum dibuat; contoh gambar dijelaskan secara tekstual. Stimulus visual harus dibuat dan diperiksa sebelum dipakai sebagai soal bergambar.
 - Uji siswa/pilot bukan bagian dari ruang lingkup atau gerbang audit desain; tidak ada klaim efektivitas empiris.
-- Gerbang QA: **BELUM LULUS — menunggu audit prompt bab 1.1, pemeriksaan visual**.
+- Gerbang QA: **ON PROGRESS — prompt audit telah direvisi; pemeriksaan visual dan penyelarasan urutan masih terbuka**.
 
 ## 11. Referensi
 1. Kerangka TKA Matematika SD/MI, portal resmi Pusat Asesmen Pendidikan: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
@@ -201,7 +201,7 @@ Uji siswa/pilot bukan bagian dari ruang lingkup atau gerbang audit desain. Tidak
 | Dimensi | Status | Bukti/catatan |
 |---|---|---|
 | Acuan resmi/kurikulum/pedagogi | PARTIAL | Sumber terdaftar; pemetaan klaim per bagian masih perlu audit rinci. |
-| Provenance HTML asli | BLOCKED | Teks ekstraksi repo tersedia; raw HTML asli belum diverifikasi. |
+| Provenance HTML mentah | N/A | Tidak termasuk gerbang audit desain; HTML sumber tidak diubah. |
 | Penyelesaian dan alasan | PARTIAL | Butir HTML utama dihitung ulang; semua butir lain wajib dihitung ulang. |
 | Prasyarat | PARTIAL | Prasyarat dicatat; diagnostik dan progresi perlu diuji. |
 | Penjelasan guru | PARTIAL | Naskah ditambahkan; perlu review guru/visual. |
@@ -320,13 +320,13 @@ Pertanyaan guru: “Apa yang tetap?” (nilai/ukuran bagian yang diambil); “Ap
 | Komponen | Status | Temuan/tindakan |
 |---|---|---|
 | Acuan | PARTIAL | TKA sudah dirujuk; tambahkan CP Fase C, Panduan Matematika 2025, dan IES pecahan sebagai fungsi terpisah. |
-| Provenance | PARTIAL | Jejak subbab dan contoh HTML ada, tetapi nomor/posisi butir harus dicocokkan satu per satu pada salinan repo; raw byte tidak diverifikasi. |
+| Sumber internal | PARTIAL | Materi awal menjadi rujukan; audit desain tidak mensyaratkan pemeriksaan raw byte. |
 | Penyelesaian | PARTIAL | Empat contoh awal benar; latihan awal terlalu sedikit untuk variasi representasi dan transfer. Tambahan contoh/latihan di §15.3–15.4. |
 | Prasyarat | PARTIAL | Perlu indikator mastery yang dapat diamati untuk partisi sama besar, pembilang/penyebut, dan fakta perkalian. |
 | Penjelasan guru | PARTIAL | Naskah awal terlalu singkat; urutan konkret–representasi–simbol dan pertanyaan pemandu ditambahkan. |
 | Batas soal | PARTIAL | Batas digit resmi tidak ada; desain latihan dipisahkan dan diberi label sementara. |
 | Cara cepat | PARTIAL | Faktor pengali/pembagi sah; perlu uji kasus penyebut target yang tidak dapat dicapai dengan pengali bulat dan strategi pemeriksaan. |
-| Efektivitas | PASS untuk transparansi status | Belum ada pilot; protokol ukur waktu, akurasi, alasan, kesalahan, dan transfer wajib disiapkan sebelum klaim. |
+| Klaim empiris | N/A | Tidak ada klaim efektivitas atau waktu; uji siswa bukan gerbang audit desain. |
 
 **Keputusan audit:** BELUM LULUS. Materi diperdalam, tetapi visual final dan verifikasi independen seluruh soal masih perlu diselesaikan. Uji siswa bukan kriteria atau blocker audit desain.
 
