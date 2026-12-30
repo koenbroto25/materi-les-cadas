@@ -234,7 +234,7 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 ### C. Penalaran dan transfer
 15. Domain={−2,−1,0,1,2}, aturan f(x)=2x. Tentukan range.
 16. Domain={0,1,2}, aturan g(x)=x²+3. Tentukan pasangan berurutan dan range.
-17. Seorang siswa menyatakan {(1,2),(1,2),(2,3)} bukan fungsi karena input 1 ditulis dua kali. Apakah alasannya benar? Jelaskan.
+17. Sebuah grafik memuat titik (1,2), (1,4), dan (2,3). Apakah grafik itu fungsi y terhadap x? Gunakan uji garis vertikal.
 18. Buat contoh relasi yang bukan fungsi dan contoh fungsi yang memiliki dua input dengan output sama. Jelaskan perbedaannya.
 
 ## 9. Kunci dan pembahasan
@@ -255,7 +255,7 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 14. Ya; setiap x berbeda dan garis vertikal tidak memotong lebih dari satu titik.
 15. {−4,−2,0,2,4}.
 16. {(0,3),(1,4),(2,7)}; range={3,4,7}.
-17. Tidak benar. Pasangan identik yang berulang tidak memberi dua output berbeda; relasi setara dengan {(1,2),(2,3)} dan merupakan fungsi.
+17. Bukan fungsi. Garis vertikal x=1 memotong grafik di dua titik, sehingga input 1 mempunyai dua output, 2 dan 4.
 18. Contoh bukan fungsi {(1,2),(1,3)}; contoh fungsi {(1,2),(2,2)}. Pada contoh pertama input 1 punya dua output; contoh kedua tiap input hanya satu output.
 
 ## 10. Miskonsepsi dan remediasi
@@ -346,7 +346,7 @@ Skor desk-review desain 0–2 per dimensi, maksimum 16; bukan hasil uji siswa.
 | Tabel/pasangan berurutan | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
 | Uji garis vertikal | 2 | 2 | 1 | 2 | 2 | 2 | 2 | 2 | 15/16 | Layak dengan batas |
 
-Pemetaan butir: cek input (contoh 2–3, latihan 3–5, 10–11, 17; kontra #4); tabel/pasangan (contoh 4–5, latihan 6–9, 12, 15–16; transfer #1 dan #4); grafik (contoh 6, latihan 14; kontra pada contoh 6; transfer #3). Head-to-head pada relasi yang sama ada di §7. Skor menilai desain; waktu, akurasi, retensi, dan transfer empiris **BELUM DIUJI**.
+Pemetaan butir: cek input (contoh 2–3, latihan 3–5, 10–11; kontra #4; transfer #2); tabel/pasangan (contoh 4–5, latihan 6–9, 12, 15–16; kontra #17; transfer #1 dan #4); grafik/uji garis vertikal (contoh 6, latihan 14 dan 17; kontra pada contoh 6; transfer #3). Head-to-head pada relasi yang sama ada di §7. Skor menilai desain; waktu, akurasi, retensi, dan transfer empiris **BELUM DIUJI**.
 
 ### 16.2 Delapan pertanyaan audit §30.12
 
