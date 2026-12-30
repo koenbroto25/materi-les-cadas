@@ -53,7 +53,7 @@ Retest: 13−5; 4+3×2; jika n=4 hitung n+2; tentukan beda 5,8,11; identifikasi 
 
 Barisan adalah daftar bilangan yang ditulis berurutan menurut posisi. Contoh: 3, 6, 9, 12, 15. Setiap bilangan disebut **suku**. Suku pertama ditulis a₁, suku kedua a₂, dan seterusnya.
 
-Nomor posisi disebut n. Jadi a₅ berarti suku pada posisi kelima, bukan lima dikali a.
+Nomor posisi disebut n dan untuk barisan biasa dimulai dari bilangan bulat positif 1, 2, 3, …. Jadi a₅ berarti suku pada posisi kelima, bukan lima dikali a.
 
 ### 4.2 Aturan pola
 
@@ -73,6 +73,7 @@ Untuk barisan aritmetika, suku pada posisi n dapat dihitung dengan:
 aₙ = a₁ + (n−1)d
 
 Makna:
+- n adalah bilangan bulat positif yang menunjukkan posisi suku;
 - a₁ adalah suku pertama;
 - n adalah nomor posisi yang dicari;
 - d adalah beda tetap.
