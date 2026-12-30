@@ -669,3 +669,121 @@ Pemeriksaan struktur HTML menunjukkan 15 kartu subbab SD dan 17 kartu subbab SMP
 | SD 3.2 Interpretasi Data — contoh mean/median/modus | Operasi hitung mean/median/modus yang ditampilkan benar, tetapi topik tersebut bukan sub-elemen eksplisit matriks TKA SD yang diperiksa. | Statuskan sebagai pengayaan, bukan inti, kecuali ada kerangka resmi yang diperbarui. |
 
 Catatan cakupan soal: kesesuaian aritmetika tidak otomatis membuktikan kesesuaian asesmen. Contoh yang benar secara hitungan tetapi di luar daftar materi eksplisit perlu ditandai pengayaan/prasyarat dan tidak boleh menggeser latihan inti. Pemeriksaan seluruh butir secara independen tetap belum selesai dan statusnya IN_REVIEW.
+
+
+## 23. Phase 3 — Full audit cara cepat, kelayakan usia, dan perbandingan pendekatan GASING (30 Desember 2026)
+
+### 23.1 Prinsip penilaian
+
+Cara cepat dinilai bukan hanya dari kecepatan atau hasil akhir. Setiap strategi harus:
+1. benar secara matematis dan mempunyai alasan yang dapat dijelaskan;
+2. sesuai prasyarat pengetahuan siswa SD kelas atas atau SMP;
+3. menyatakan syarat/batas pemakaian dan kasus ketika strategi tidak efisien;
+4. menghubungkan representasi konkret/visual ke simbol;
+5. memberi kesempatan siswa memilih strategi, bukan memaksakan satu trik;
+6. diikuti pemeriksaan kewajaran, penjelasan, dan soal transfer/nonrutin.
+
+**Kesimpulan pedagogis:** mayoritas strategi yang ada di HTML dapat dipertahankan sebagai strategi alternatif, tetapi belum layak disajikan sebagai kumpulan “trik hafalan” tanpa syarat. Format yang direkomendasikan ialah: *pahami konsep → lihat metode standar → bandingkan cara cepat → tentukan kapan cocok → cek hasil → latihan variasi*. Kecepatan bukan tujuan tunggal; keluwesan, ketepatan, dan alasan pemilihan strategi lebih penting.
+
+### 23.2 Audit cara cepat SD
+
+| Subbab | Strategi cepat dalam HTML | Penilaian usia/konsep | Keputusan |
+|---|---|---|---|
+| 1.1 Pecahan senilai | Kali silang untuk memeriksa kesetaraan | Sahih untuk penyebut positif, tetapi terlalu simbolik bila menjadi pengenalan pertama pecahan. Anak perlu memahami bahwa dua pecahan menunjukkan nilai yang sama. | **Pertahankan sebagai cara cek lanjutan.** Dahului strip pecahan/diagram luas dan penyederhanaan faktor bersama. |
+| 1.2 Perbandingan pecahan | Kali silang; samakan penyebut; ubah ke desimal | Ketiganya benar dengan syarat yang tepat. Mengubah semua pecahan ke desimal tidak selalu efisien dan dapat menghasilkan desimal berulang/pembulatan. | **Pertahankan dengan pemilihan strategi.** Gunakan benchmark (0, 1/2, 1) dan penyebut sama untuk kasus mudah; kali silang untuk dua pecahan berpenyebut positif; desimal hanya bila konversi mudah/eksak atau ketelitian dijelaskan. |
+| 1.3 Pecahan, desimal, persen | Ubah penyebut ke 10/100; kalikan 100% | Cocok untuk kelas atas SD setelah nilai tempat desimal dan makna persen dikuasai. Daftar khusus penyebut 5, 4, 25 bukan aturan universal. | **Pertahankan sebagai pola khusus, bukan hafalan umum.** Tambahkan contoh penyebut lain dan jelaskan mengapa mengalikan pembilang/penyebut dengan bilangan sama tidak mengubah nilai. |
+| 1.4 Bilangan cacah | Pecah 15 menjadi 10+5; pasangan 25×4; bagi bertahap; sisa < pembagi | Strategi distributif dan pembagian bertahap sesuai usia serta membangun number sense. | **Pertahankan.** Tampilkan model luas/array untuk distributif, lalu contoh mental. Perbaiki istilah bilangan cacah pada temuan §22.1. |
+| 1.5 Pecahan | Kali silang untuk penjumlahan pecahan; balik pembagi untuk pembagian pecahan | Rumus penjumlahan silang sah untuk dua pecahan, tetapi menyamarkan ide satuan bagian yang sama. Pembagian pecahan dengan pecahan bukan keterampilan inti yang tertulis eksplisit pada matriks TKA SD yang diperiksa. Kalimat “dibagi pecahan malah jadi lebih besar” tidak selalu benar (mis. membagi dengan 2 justru mengecilkan). | **Revisi wajib.** Utamakan model/penyebut sama untuk tambah-kurang; kali silang sebagai opsi ringkas setelah paham. Pindahkan pecahan ÷ pecahan ke pengayaan bila diinginkan. Ganti penjelasan pembagian dengan prinsip “membagi bilangan positif dengan bilangan antara 0 dan 1 menghasilkan hasil lebih besar”; sebutkan syaratnya, jangan generalisasi. |
+| 1.6 KPK/FPB | Mulai dari kelipatan terbesar; daftar faktor; petunjuk kata “bersama lagi”/“paling banyak” | Dapat bekerja untuk bilangan kecil, tetapi pencarian kelipatan berulang kurang efisien untuk bilangan besar. Kata kunci saja bisa menyesatkan karena konteks harus dimodelkan. | **Pertahankan sebagai strategi awal sederhana.** Tambahkan faktorisasi prima/irisan faktor untuk bilangan lebih besar serta langkah menguji apakah jawaban memenuhi konteks. |
+| 2.1 Bangun datar | Identifikasi berdasarkan sisi/sudut; bedakan persegi dan belah ketupat | Sesuai usia jika disertai gambar dan sifat, bukan hanya ciri visual. | **Pertahankan.** Tambahkan diagram klasifikasi dan contoh/noncontoh; rapikan definisi trapesium sesuai konvensi. |
+| 2.2 Bangun ruang | Rumus cepat jumlah sisi/rusuk/titik sudut; jumlah rusuk balok = 4(p+l+t) | Rumus balok benar, tetapi fokus hafalan tidak memenuhi kebutuhan visualisasi tampak depan/atas/samping dan susunan kubus satuan. | **Jangan jadikan hafalan sebagai fokus utama.** Pertahankan rumus sebagai ringkasan setelah siswa membangun/menggambar bangun; tambahkan latihan tampak 2D dan gabungan kubus/balok sesuai matriks. |
+| 2.3 Panjang | Tangga satuan, geser koma | Efektif untuk satuan metrik dengan faktor 10 per langkah; mudah salah arah jika siswa hanya menghafal “geser koma”. | **Pertahankan dengan model nilai tempat.** Wajib tulis satuan awal/akhir dan faktor konversi; ajarkan pembagian saat ke satuan lebih besar, perkalian saat ke satuan lebih kecil. |
+| 2.4 Volume/berat | L↔ml, kg↔ton, pasangan 750+250 ml | Benar untuk konversi yang dicontohkan, tetapi tangga volume dan massa belum lengkap. Liter adalah satuan kapasitas/volume; kg adalah massa. | **Pertahankan contoh pasangan angka.** Lengkapi tangga satuan sesuai matriks; jangan samakan ml dan gram tanpa konteks densitas air. |
+| 2.5 Waktu/kecepatan | Durasi dengan “meminjam”; rumus jarak=kecepatan×waktu | Cocok untuk SD atas. Strategi garis waktu sering lebih intuitif daripada meminjam menit secara mekanis. | **Pertahankan dan tambah garis waktu.** Tegaskan konsistensi satuan kecepatan dan waktu. |
+| 2.6 Keliling/luas/volume | Keliling sebagai pagar, luas sebagai keramik, volume akuarium; faktorisasi 50×30×40 | Analogi dekat dengan kehidupan dan strategi pengelompokan hitung baik. Tetapi rumus balok tidak boleh dianggap rumus semua bangun ruang. | **Pertahankan.** Tambahkan gambar petak/luas, penjumlahan sisi, kubus, balok dan gabungan; beri label setiap rumus sesuai bentuknya. |
+| 2.7 Sudut | Patokan 90°, kategori lancip/siku-siku/tumpul; sudut jam 03.00 | Sesuai usia dan sederhana. Estimasi sudut tanpa gambar tidak dapat dinilai. | **Pertahankan.** Tambahkan sudut acuan/pojok kertas dan diagram yang terukur; jangan menebak rentang angka dari stimulus yang tidak tersedia. |
+| 3.1 Penyajian data | 25%=1/4; perbandingan tinggi batang | Strategi 25%=1/4 sangat efektif dan sesuai usia. | **Pertahankan.** Pastikan piktogram, gambar, diagram batang, tabel frekuensi menjadi latihan inti; diagram lingkaran sebagai pengayaan bila matriks tetap demikian. |
+| 3.2 Interpretasi data | Mean dengan selisih terhadap angka acuan; median urut; modus frekuensi | Selisih dari angka acuan adalah strategi mental yang baik, tetapi mean/median/modus bukan sub-elemen eksplisit SD pada matriks yang diperiksa. | **Label pengayaan.** Untuk inti SD prioritaskan membaca, membandingkan, menyimpulkan, dan menggunakan informasi data. |
+
+### 23.3 Audit cara cepat SMP
+
+| Subbab | Strategi cepat dalam HTML | Penilaian usia/konsep | Keputusan |
+|---|---|---|---|
+| 1.1 Sifat bilangan | Pengelompokan 25×4; 99=100−1; distributif | Sesuai SMP dan matematis kuat; membangun sifat operasi. | **Pertahankan dan perluas.** Beri alasan sifat komutatif/asosiatif/distributif dan latihan memilih pengelompokan paling efisien. |
+| 1.2 Estimasi | Pembulatan puluhan/ratusan | Sesuai usia. Contoh harga 23×Rp12.500 dibulatkan menjadi 20×Rp10.000 terlalu kasar dan condong ke bawah tanpa penjelasan. | **Revisi contoh.** Bandingkan estimasi kasar dan representatif; gunakan angka kompatibel, lalu bandingkan hasil estimasi dengan nilai eksak. |
+| 1.3 Rasio | Cara silang; total pekerja×hari; konversi skala | Cara silang benar untuk proporsi yang sah. Perkalian pekerja×hari tetap hanya jika total pekerjaan, produktivitas, dan kondisi kerja konstan. | **Pertahankan dengan syarat eksplisit.** Ajarkan tabel rasio/unit rate sebelum rumus silang; siswa harus mengenali apakah hubungan benar-benar senilai/berbalik nilai. |
+| 2.1 Persamaan | Pindah ruas/ubah tanda; substitusi untuk cek | Prosedur ringkas, tetapi frasa “pindahkan angka dengan mengubah tanda” berisiko menjadi aturan mekanis tanpa prinsip operasi setara. | **Revisi redaksi.** Ajarkan operasi yang sama pada kedua ruas terlebih dahulu; setelah paham, boleh gunakan notasi pindah ruas sebagai singkatan. Pertahankan substitusi sebagai verifikasi. |
+| 2.2 Pertidaksamaan | Kerjakan seperti persamaan; balik tanda untuk negatif | Aturan pokok benar; tips “kalau ketemu negatif” salah generalisasi. | **Koreksi wajib.** Tanda hanya dibalik saat kedua ruas dikali/dibagi bilangan negatif. Tambahkan garis bilangan dan uji satu nilai. |
+| 2.3 SPLDV | Eliminasi cepat untuk x+y dan x−y; selisih harga | Sangat cocok SMP dan efisien pada koefisien yang cocok, tetapi tidak berlaku sebagai trik universal untuk semua SPLDV. | **Pertahankan sebagai kasus khusus.** Tunjukkan kapan eliminasi langsung berlaku; ajarkan penyamaan koefisien/substitusi dan cek solusi ke kedua persamaan. |
+| 2.4 Aljabar | Kelompokkan suku sejenis; distributif | Sesuai jenjang. Analogi apel/jeruk membantu awal, tetapi perlu beralih ke makna variabel dan pangkat. | **Pertahankan.** Tambahkan contoh suku dengan pangkat berbeda dan kesalahan umum seperti 3x+2y=5xy. |
+| 2.5 Fungsi | Substitusi input; kuadrat bilangan negatif | Cocok SMP. Kalimat “negatif berpangkat genap positif” perlu membatasi tanda kurung dan eksponen bulat genap. | **Pertahankan dengan notasi presisi.** Bandingkan (−3)²=9 dengan −3²=−9 sesuai konvensi operasi. |
+| 2.6 Barisan | Aritmetika tambah beda (n−1) kali; geometri kali rasio | Strategi langsung sesuai SMP. “Rasio pembagi” salah istilah; soal jumlah deret belum ada. | **Pertahankan dan lengkapi.** Tambahkan deret berhingga dan latihan menemukan pola yang tidak sekadar menebak. |
+| 3.1 Sudut | Huruf X/Z/U/F | Mnemonik mudah diingat tetapi rawan salah posisi jika diagram tidak jelas atau garis tidak sejajar. | **Pertahankan sebagai pengingat, bukan bukti.** Sertakan diagram dengan posisi transversal dan label sudut yang tepat; siswa harus menyebut alasan kesetaraan/suplemen. |
+| 3.2 Pythagoras | Hafal tripel 3-4-5, 5-12-13, 8-15-17, 7-24-25 | Sesuai SMP sebagai pengenalan pola, tetapi hafalan tidak menggantikan syarat segitiga siku-siku dan pemahaman kuadrat. | **Pertahankan sebagai shortcut pengenalan.** Tambahkan verifikasi a²+b²=c² dan contoh non-triplet yang perlu akar. |
+| 3.3 Kesebangunan | Rasio luas = kuadrat rasio sisi; bayangan | Efektif dan sesuai SMP jika korespondensi sisi benar dan kondisi sudut sama. | **Pertahankan dengan diagram korespondensi.** Tambahkan alasan kuadrat berasal dari dua dimensi; lengkapi AA/SAS/SSS dan kongruensi. |
+| 3.4 Bangun ruang | Hitung sisi/rusuk/titik; analogi jaring-jaring | Rumus Euler/struktur dapat menjadi strategi, tetapi penyamaan prisma segiempat dengan balok salah dan jaring kerucut bukan selalu setengah lingkaran. | **Koreksi wajib.** Utamakan jaring-jaring sesuai matriks; prisma segiempat bukan selalu balok. |
+| 3.5 Transformasi | Aturan tanda koordinat translasi/refleksi/dilatasi | Rumus berguna setelah siswa memahami gerak geometris; rotasi belum diberi cara cepat. | **Pertahankan dan lengkapi.** Mulai dari grid/gerak titik, kemudian aturan koordinat; untuk rotasi nyatakan pusat, arah, dan sudut. |
+| 3.6 Luas/volume | Pilihan π=22/7 atau 3,14; perbandingan volume bola-tabung | Pemilihan π berdasarkan kelipatan 7 terlalu sederhana; 22/7 adalah pendekatan, bukan nilai tepat π. Perbandingan bola-tabung hanya benar dengan tinggi tabung 2r. Materi contoh saat ini juga tidak selaras dengan volume inti prisma/limas/bola. | **Jangan jadikan inti sebelum alignment.** Ajarkan pemilihan pendekatan π sesuai instruksi soal; perbaiki syarat perbandingan volume dan prioritaskan cakupan resmi. |
+| 4.1 Statistika | Mean lewat deviasi dari angka acuan; median urut; modus frekuensi | Cara deviasi efektif untuk data yang dekat dengan nilai acuan dan cocok SMP. | **Pertahankan sebagai alternatif.** Tambahkan perbandingan dua kelompok dan ukuran penyebaran sesuai matriks. |
+| 4.2 Peluang | P(A)=n(A)/n(S); frekuensi harapan n/2 untuk koin | Benar untuk model peluang teoretis dengan koin adil; “selalu 1/2” hanya berlaku pada koin seimbang dan sisi yang setara. Frekuensi harapan bukan hasil yang pasti terjadi. | **Revisi redaksi.** Nyatakan asumsi koin adil dan bedakan peluang teoretis, frekuensi relatif hasil eksperimen, dan frekuensi harapan. |
+
+### 23.4 Prof. Yohanes Surya dan metode GASING
+
+“Cara cepat Prof. Surya” yang paling dikenal adalah pendekatan **GASING (Gampang, Asyik, dan Menyenangkan)**. GASING tidak tepat diperlakukan hanya sebagai daftar trik mental. Deskripsi yang ditemukan menekankan urutan belajar dari konkret, menuju abstrak, lalu kemampuan menghitung/mencongak dengan lancar. Karena itu, nilai yang dapat diadopsi untuk materi ini adalah:
+- mulai dari benda/aksi konkret atau model yang dapat disentuh/dilihat;
+- lanjutkan ke gambar, pola, pengelompokan, garis bilangan, atau model area;
+- baru tuliskan simbol dan prosedur ringkas;
+- latih kelancaran secara bertahap dan menyenangkan, tanpa menghilangkan penjelasan alasan.
+
+**Batas bukti:** ada laporan dan studi yang menunjukkan potensi GASING untuk operasi dasar dan keterlibatan siswa. Namun, tinjauan sistematis yang terbit pada 2026 menilai banyak studi GASING masih memiliki kelemahan metodologis; hanya sedikit yang berkualitas tinggi/moderat, dan keunggulan terhadap metode konkret-ke-abstrak aktif tidak terbukti konsisten. Karena itu, dokumen ini tidak menyimpulkan GASING lebih unggul secara umum daripada strategi lain. Adopsi yang disarankan adalah mengambil prinsip konkret→representasi→abstrak dan latihan kelancaran, lalu menguji hasilnya pada siswa sasaran.
+
+### 23.5 Perbandingan pendekatan yang direkomendasikan
+
+| Pendekatan | Kekuatan | Risiko jika digunakan sendiri | Peran yang disarankan |
+|---|---|---|---|
+| GASING / konkret→abstrak→lancar | Mengurangi abstraksi awal; mendukung intuisi bilangan dan kelancaran hitung | Bukti superioritas umum terbatas; tidak otomatis mengembangkan seluruh penalaran TKA | Inspirasi utama untuk konsep bilangan dan operasi dasar, bukan satu-satunya metode semua topik |
+| CRA (Concrete–Representational–Abstract) | Menjembatani benda, gambar, dan simbol secara eksplisit | Bisa memakan waktu jika representasi tidak relevan/terlalu dekoratif | Kerangka default untuk konsep baru dan miskonsepsi |
+| Worked examples → contoh rumpang → latihan mandiri | Mengurangi beban kognitif awal dan menunjukkan proses | Siswa bisa meniru tanpa memahami bila tidak diminta menjelaskan | Struktur setiap penjelasan soal |
+| Number sense / strategi fleksibel | Membantu memilih pengelompokan, angka acuan, estimasi, dan pemeriksaan | Perlu banyak variasi soal; tidak cukup dengan satu contoh | Bank cara cepat SD dan SMP |
+| Error analysis | Mengungkap miskonsepsi dan memperkuat alasan | Harus memakai kesalahan yang realistis dan umpan balik tepat | Sisipkan minimal satu contoh salah-perbaiki pada topik rawan |
+| Retrieval practice + latihan bersela/bervariasi | Membantu retensi jangka panjang dan pemanggilan strategi | Tes berulang tanpa umpan balik/variasi dapat menjadi hafalan dangkal | Kuis kumulatif singkat dan latihan campuran |
+
+### 23.6 Pola penyajian yang disarankan untuk setiap “cara cepat”
+
+Setiap kartu strategi dalam materi final sebaiknya menggunakan susunan:
+1. **Konsep inti:** apa yang sedang dihitung dan mengapa.
+2. **Cara dasar/visual:** satu model, diagram, atau penalaran singkat.
+3. **Cara cepat:** prosedur ringkas yang sahih.
+4. **Kapan digunakan:** ciri struktur soal, bukan hanya kata kunci.
+5. **Kapan jangan digunakan:** contoh kontra atau syarat yang tidak terpenuhi.
+6. **Cek cepat:** substitusi, estimasi, satuan, atau uji kewajaran.
+7. **Latihan transfer:** soal dengan angka/konteks berbeda dan satu soal penalaran.
+
+Untuk TKA, satu subbab tidak cukup berisi tiga soal prosedural yang serupa. Setelah contoh dasar, perlu soal representasi, aplikasi konteks, dan penalaran/analisis kesalahan sesuai level.
+
+### 23.7 Prioritas tindak lanjut Phase 3
+
+- **P0:** koreksi aturan pertidaksamaan; perbaiki pembagian pecahan yang terlalu digeneralisasi; hilangkan “prisma segiempat = balok”; koreksi jaring kerucut; selaraskan topik cepat dengan cakupan inti TKA.
+- **P1:** ubah kali silang pecahan menjadi strategi alternatif setelah representasi; perbaiki estimasi harga; tambahkan syarat perbandingan berbalik nilai; jelaskan kapan metode desimal efisien; tambahkan rotasi dan cara cek.
+- **P2:** rapikan analogi/istilah, variasi soal, dan visual pendukung; tambahkan latihan strategi pilihan siswa.
+
+### 23.8 Referensi pedagogi yang diperiksa
+
+- NCTM, *Procedural Fluency*: https://www.nctm.org/uploadedFiles/Standards_and_Positions/Position_Statements/PROCEDURAL_FLUENCY.pdf — pemahaman konsep perlu mendahului dan berjalan bersama prosedur; siswa memerlukan beberapa strategi untuk memilih secara fleksibel.
+- UK Department for Education, *Research Review Series: Mathematics*: https://www.gov.uk/government/publications/research-review-series-mathematics/research-review-series-mathematics — worked examples, representasi visual, latihan yang bersela dan keseimbangan latihan fakta/prosedur/strategi.
+- Victorian Department of Education, *Teach explicitly to build maths knowledge and skills*: https://arc.educationapps.vic.gov.au/learning/sites/primary-maths-guidance/10674/Teach-explicitly-to-build-maths-knowledge-and-skills — pemodelan eksplisit, contoh kerja, latihan bervariasi, dan kelancaran bermakna.
+- Studi GASING tentang tahapan konkret–abstrak–mencocok: https://files.eric.ed.gov/fulltext/EJ1079625.pdf — konteks studi yang ditemukan adalah pembelajaran perkalian 1–10 pada mahasiswa matrikulasi, sehingga generalisasi ke seluruh siswa SD/SMP perlu hati-hati.
+- Tinjauan sistematis kualitas bukti GASING (2026): https://jes.ejournal.unri.ac.id/index.php/JES/article/view/3055 — kualitas metodologis mayoritas studi yang ditinjau rendah; bukti belum cukup untuk menyatakan GASING unggul secara umum.
+- Studi campuran GASING siswa kelas V (2026): https://journal.foundae.com/index.php/jasme/article/view/1678 — relevan sebagai indikasi potensi, bukan bukti tunggal keunggulan universal.
+
+### 23.9 Status Phase 3
+
+| Area | Status | Catatan |
+|---|---|---|
+| Inventaris strategi cepat SD | REVIEWED (content-level) | Seluruh 15 subbab dipetakan; revisi belum diterapkan ke HTML |
+| Inventaris strategi cepat SMP | REVIEWED (content-level) | Seluruh 17 subbab dipetakan; revisi belum diterapkan ke HTML |
+| Kelayakan usia SD/SMP | REVIEWED (pedagogical criteria) | Penilaian berbasis level kelas atas SD dan SMP; uji lapangan siswa belum dilakukan |
+| Perbandingan GASING | RESEARCHED (desk review) | Prinsip yang dapat diadopsi teridentifikasi; superioritas tidak diklaim |
+| Revisi dua HTML | BLOCKED / menunggu izin | Sumber tidak diubah |
+| Validasi efektivitas strategi | NOT TESTED | Perlu uji diagnostik/pilot dan analisis hasil siswa |
+| Integritas raw HTML GitHub | BLOCKED | Tetap mengikuti erratum §19; jangan menganggap blob repo saat ini sebagai sumber raw asli |
