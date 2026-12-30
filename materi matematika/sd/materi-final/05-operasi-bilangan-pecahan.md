@@ -253,3 +253,119 @@ Status: **BELUM DIUJI PADA SISWA**. Tidak ada klaim waktu tercepat, efektivitas,
 | Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
 
 **Status bab tetap: DRAF REVISI — BELUM LULUS AUDIT DESAIN.**
+
+---
+
+
+## 15. Pendalaman hasil audit ulang — revisi substantif 1.0
+
+### 15.1 Makna satuan pecahan dan operasi
+
+Pada penjumlahan/pengurangan, penyebut menunjukkan ukuran unit pecahan. Unit harus sama sebelum banyaknya unit digabung atau dikurangi. Pada perkalian pecahan dengan bilangan asli, bilangan asli menyatakan banyak kelompok pecahan. Pada pembagian pecahan dengan bilangan asli positif, nilai pecahan dibagi menjadi sejumlah bagian sama besar.
+
+Batas inti yang wajib dijaga:
+- termasuk: tambah pecahan, kurang pecahan, pecahan × bilangan asli, pecahan ÷ bilangan asli;
+- bukan contoh inti eksplisit: pecahan × pecahan dan pecahan ÷ pecahan.
+Operasi di luar batas ini tidak boleh disisipkan ke latihan inti atau kunci utama.
+
+### 15.2 Model dan prosedur tiap operasi
+
+**Penjumlahan penyebut berbeda:** gunakan batang/luas atau unit pecahan yang sama. Misalnya 1/2 + 1/3: satu setengah tidak dapat langsung digabung dengan satu pertiga. Bentuk unit keenam: 1/2=3/6 dan 1/3=2/6, jadi 5/6.
+
+**Pengurangan:** samakan unit, lalu kurangi banyak unit. Untuk hasil negatif, jangan mengasumsikan konteks bagian yang diambil dari satu benda; bila domain latihan hanya pecahan positif dengan minuend lebih besar, nyatakan desain itu.
+
+**Perkalian pecahan dengan bilangan asli:** n×a/b berarti n kelompok masing-masing a/b; dapat menghasilkan lebih dari satu keseluruhan. Contoh 5×3/4=15/4=3 3/4. Jangan menyimpulkan perkalian selalu membuat nilai lebih besar tanpa memperhatikan nilai faktor pecahan jika posisi operasi ditafsirkan sebagai penskalaan.
+
+**Pembagian pecahan dengan bilangan asli positif:** (a/b)÷n = a/(bn). Model: pecahan yang ada dibagi menjadi n bagian sama. Pembagi harus bukan nol.
+
+### 15.3 Contoh kerja tambahan
+
+**Contoh A — pengurangan dengan penyebut berbeda.** Hitung 7/8−1/4.
+- Unit awal: perdelapan dan perempat berbeda.
+- Ubah 1/4 menjadi 2/8.
+- Kurangkan: 7/8−2/8=5/8.
+- Cek: 5/8+1/4=5/8+2/8=7/8.
+
+**Contoh B — penjumlahan melewati satu.** Hitung 5/6+2/3.
+- Ubah 2/3 menjadi 4/6.
+- 5/6+4/6=9/6.
+- Sederhanakan 9/6=3/2=1 1/2.
+- Cek estimasi: 5/6 mendekati 1 dan 2/3 mendekati 1, jadi hasil sekitar 1,5 masuk akal.
+
+**Contoh C — pecahan dikali bilangan asli dan kelompok.** Hitung 6×2/5.
+- Makna: enam kelompok, tiap kelompok 2/5.
+- Jumlah unit: 6×2=12, sehingga 12/5.
+- Ubah menjadi campuran: 12/5=2 2/5.
+- Cek: lima kelompok 2/5 membentuk 2 keseluruhan, satu kelompok tersisa 2/5.
+
+**Contoh D — pecahan dibagi bilangan asli.** Hitung 5/6÷5.
+- Bagi 5/6 menjadi lima bagian sama.
+- Setiap bagian bernilai (5/6)÷5=5/(6×5)=5/30=1/6.
+- Cek: 5 bagian masing-masing 1/6 berjumlah 5/6.
+
+**Contoh E — membandingkan dua cara penyelesaian.** Hitung 3/4+1/8.
+- Cara representasi: 3/4=6/8, lalu 6/8+1/8=7/8.
+- Cara estimasi: 3/4+1/8 harus sedikit lebih besar dari 3/4 tetapi kurang dari 1; 7/8 memenuhi.
+- Estimasi memeriksa kewajaran, bukan menggantikan hitungan eksak.
+
+### 15.4 Latihan penguatan bertingkat
+
+**Fondasi**
+1. 4/9+2/9.
+2. 7/10−3/10.
+3. 1/2+1/5.
+4. 5/6−1/3.
+
+**Aplikasi**
+5. 2/3+3/4.
+6. 9/10−2/5.
+7. 7×2/9.
+8. 5/8÷2.
+9. Sebuah pita 7/8 meter dipotong 2 bagian sama panjang. Berapa panjang tiap bagian?
+10. Ibu memiliki 3/4 kg tepung, lalu menggunakan 1/8 kg. Berapa sisa tepung?
+
+**Penalaran/transfer**
+11. Seorang siswa mengatakan 2/5+1/3=3/8. Jelaskan kesalahan dengan model unit pecahan.
+12. Buat contoh pembagian pecahan dengan bilangan asli yang hasilnya sama dengan 1/4; jelaskan cara memilih angkanya.
+13. Apakah 4×3/5 selalu lebih kecil dari 3/5? Uji dengan hitungan dan jelaskan.
+14. Tentukan kesalahan pada langkah 2/3÷2=2/3×2.
+
+**Kunci dan pembahasan**
+1. 6/9=2/3.
+2. 4/10=2/5.
+3. 1/2=5/10; 1/5=2/10; hasil 7/10.
+4. 1/3=2/6; 5/6−2/6=3/6=1/2.
+5. 2/3=8/12; 3/4=9/12; hasil 17/12=1 5/12.
+6. 2/5=4/10; hasil 5/10=1/2.
+7. 14/9=1 5/9.
+8. 5/16.
+9. (7/8)÷2=7/16 meter.
+10. 3/4=6/8; sisa 5/8 kg.
+11. Penyebut menunjukkan ukuran unit; samakan: 2/5=6/15 dan 1/3=5/15; hasil 11/15.
+12. Contoh 1/2÷2=1/4 atau 3/4÷3=1/4.
+13. Tidak; 4×3/5=12/5=2 2/5, lebih besar karena empat kelompok positif 3/5.
+14. Membagi dua berarti membagi nilai menjadi dua bagian sama, bukan mengalikan dua; 2/3÷2=1/3.
+
+### 15.5 Matriks batas dan keputusan
+
+| Dimensi | TKA resmi | CP/kurikulum | Desain internal |
+|---|---|---|---|
+| Jenis operasi | Tambah/kurang pecahan; kali/bagi pecahan dengan bilangan asli. | CP Fase C memuat operasi yang sama. | Semua empat jenis operasi inti diajarkan terpisah dan digabung setelah dikuasai. |
+| Tanda | Matriks tidak memberi limit tanda/negatif secara eksplisit. | — | Inti pecahan positif; pecahan negatif tidak dimasukkan tanpa dasar/keputusan tambahan. |
+| Penyebut | Maksimum digit/penyebut tidak ditetapkan eksplisit. | — | Penyebut sama, berbeda dengan KPK sederhana, lalu variasi yang lebih kompleks sebagai pengayaan. |
+| Bilangan asli pengali/pembagi | Maksimum besar bilangan tidak ditetapkan eksplisit. | — | Mulai 1 digit; variasi 2 digit hanya bila model dan beban langkah tetap sesuai. |
+
+### 15.6 Kartu audit hasil pemeriksaan ulang
+
+| Komponen | Status | Temuan/tindakan |
+|---|---|---|
+| Acuan | PARTIAL | Batas inti TKA sudah benar; tambahkan pemetaan CP/panduan dan IES secara terpisah. |
+| Provenance | PARTIAL | Dua contoh HTML di luar batas inti dipindahkan; inventaris semua soal/tips HTML belum dipetakan satu per satu. |
+| Penyelesaian | PARTIAL | Contoh awal benar; variasi penjumlahan melewati satu, pembagian, dan miskonsepsi perlu lebih banyak. |
+| Prasyarat | PARTIAL | Perlu mastery pecahan senilai, KPK sederhana, dan model bagian sama besar. |
+| Penjelasan guru | PARTIAL | Perlu membedakan unit pecahan dan makna setiap operasi secara eksplisit. |
+| Batas soal | PARTIAL | Batas TKA dan CP sudah dibedakan; angka latihan masih desain internal. |
+| Cara cepat | PARTIAL | KPK/penyederhanaan sah; harus diuji kontra-kasus dan alasan operasi. |
+| Efektivitas | PASS untuk transparansi | BELUM DIUJI; tidak ada klaim cepat/efektif. |
+
+**Keputusan audit:** BELUM LULUS. Pertahankan larangan operasi pecahan×pecahan dan pecahan÷pecahan di inti; verifikasi semua soal dan provenance masih terbuka.
