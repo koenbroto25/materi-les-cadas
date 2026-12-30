@@ -1,65 +1,78 @@
-# PROMPT AUDIT SUBSTANTIF BAB 2.7 — Sudut dan Penaksiran
+# PROMPT AUDIT SUBSTANTIF — SD Sudut dan Penaksiran
 
 ## Mandat
-Lakukan audit independen dan revisi langsung pada dokumen materi target. Audit harus membuktikan kebenaran konsep, cakupan TKA/CP, kualitas pengajaran, seluruh contoh/latihan/kunci, dan kelengkapan visual. Jangan memberi PASS hanya karena heading tersedia.
+Baca ulang dokumen acuan utama, materi target, dan prompt audit terdahulu sebagai konteks. Lakukan audit independen atas naskah aktual, riset sumber resmi/pendukung, revisi langsung file materi target, dan verifikasi ulang hasil dari branch main. Jangan membuat laporan audit terpisah.
 
-**Target:** `materi matematika/sd/materi-final/13-sudut-dan-penaksiran.md`  
-**Acuan utama:** `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`  
-**Branch:** `main` saja.  
-**Status awal:** DRAF GENERASI 1.0 — BELUM DIAUDIT.
+**Target:** materi matematika/sd/materi-final/13-sudut-dan-penaksiran.md  
+**Prompt ini:** materi matematika/sd/prompt-audit/13-prompt-audit-sudut-dan-penaksiran.md  
+**Acuan global:** materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md  
+**Branch:** main saja.
 
-## Sumber wajib
-1. Portal TKA SD, bagian Geometri dan Pengukuran—Pengukuran: besar sudut dan penaksiran ukuran: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
-2. Kepka BSKAP 046/H/KR/2025: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
-3. Panduan Mata Pelajaran Matematika Fase A–F (2025): https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
-4. IES/WWC (2021), instruksi sistematis, bahasa matematis, representasi: https://ies.ed.gov/ncee/wwc/PracticeGuide/26
+## Sumber dan hierarki
+1. Portal resmi TKA SD dan Perka BSKAP 047/H/AN/2025: norma cakupan dan kompetensi.
+2. Kepka BSKAP 046/H/KR/2025: CP dan fase sebagai urutan/prasyarat, bukan batas maksimum TKA.
+3. Panduan Mata Pelajaran Matematika Fase A–F (2025): implementasi dan pedagogi kurikulum.
+4. IES/WWC dan EEF yang relevan: dukungan pedagogi, bukan norma TKA.
+5. Analisis matematika independen: definisi, rumus, domain, langkah, strategi, contoh, latihan, dan kunci.
+Jangan mengklaim sumber telah dibaca jika belum memeriksa bagian yang relevan. Pisahkan fakta normatif, CP, rekomendasi pedagogi, dan keputusan desain internal.
 
-Pisahkan fungsi sumber: TKA menetapkan cakupan; CP/panduan memberi konteks fase/prasyarat; IES/WWC mendukung keputusan pedagogis, bukan norma TKA.
+## Standar pedagogis wajib §30.21
+Urutan setiap tipe soal:
+1. **DITANYAKAN** — apa target matematisnya?
+2. **DIKETAHUI** — data relevan, satuan, relasi, dan informasi yang belum tersedia.
+3. **TIGA LANGKAH DASAR** — (1) Siapkan model/strategi; (2) Kerjakan dengan semua jawaban antara yang diperlukan; (3) Selesaikan dengan jawaban, satuan/interpretasi, dan cek.
+4. **GERBANG PASS** — kriteria desain penguasaan yang dapat diperiksa dari contoh/variasi.
+5. **TIGA LANGKAH CEPAT** — hanya setelah PASS; alasan matematis, prasyarat, kondisi, batas, kontra-contoh, alternatif, dan cek.
+6. **TRANSFER** — variasi konteks/representasi agar murid memilih strategi, bukan menghafal pola.
 
-## Delapan pertanyaan wajib §30.12
-1. Acuannya dari mana? Verifikasi klaim sudut dan penaksiran terhadap matriks TKA serta sumber kurikulum/konsep.
-2. Apa yang perlu dikembangkan/diperbaiki? Periksa definisi sudut, klasifikasi, pengukuran, penaksiran, dan variasi konteks.
-3. Bagaimana menyelesaikannya? Hitung ulang seluruh contoh, 18 latihan, operasi konversi, dan kunci. Periksa setiap opsi dan alasan.
-4. Apa prasyaratnya? Audit sinar, titik pangkal, bukaan, pembanding sudut, skala, dan satuan.
-5. Bagaimana menjelaskannya? Uji naskah guru, orientasi gambar, titik sudut, kaki, skala nol, dan bahasa estimasi.
-6. Seberapa jauh batas soalnya? Buat matriks batas resmi TKA vs CP/kurikulum vs keputusan desain internal; jangan mengarang maksimum sudut/ketelitian.
-7. Apakah cara cepatnya sahih? Uji penggunaan sudut acuan, pembacaan busur, pembanding panjang/kapasitas, kontra-contoh, alternatif, dan cek.
-8. Apakah klaim pedagogis dapat dipertanggungjawabkan? Nilai koherensi representasi konkret–gambar–simbol dan remediasi melalui desk review; jangan membuat klaim efektivitas tanpa bukti.
+Lakukan head-to-head strategi pada soal yang sama. Bandingkan validitas, jumlah keputusan/langkah, prasyarat, risiko salah, fleksibilitas, dan keterbacaan. Boleh menyebut efisiensi struktural; dilarang mengklaim “paling cepat/efektif” secara empiris tanpa bukti.
+
+## Delapan pertanyaan wajib
+1. Acuannya dari mana? Peta klaim → sumber → bagian → fungsi.
+2. Apa yang perlu dikembangkan/diperbaiki? Identifikasi gap substantif pada materi aktual.
+3. Bagaimana menyelesaikannya? Hitung ulang setiap contoh, latihan, opsi, kunci, satuan, dan jawaban antara secara independen.
+4. Apa prasyaratnya? Wajib, perlu lancar, penguat, pengayaan; diagnostik dan remediasi.
+5. Bagaimana menjelaskannya? Naskah guru, urutan representasi, pertanyaan pemandu, respons salah, dan koreksi.
+6. Seberapa jauh batas soalnya? Pisahkan inti TKA, CP/kurikulum, desain internal, dan pengayaan. Jika sumber resmi tidak memberi limit, tulis: “Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa.”
+7. Apakah cara cepatnya sahih? Bukti, syarat, kontra-contoh, batas, alternatif, dan cek.
+8. Apakah klaim pedagogis dapat dipertanggungjawabkan? Desk review atas koherensi representasi, contoh kerja, latihan, remediasi, dan jenjang. Jangan membuat klaim empiris.
 
 ## Kartu audit 12 komponen §28.2
-Isi dengan PASS/PARTIAL/FAIL/BLOCKED, bukti spesifik, dan tindakan:
+Nilai PASS/PARTIAL/FAIL/BLOCKED dengan bukti dan tindakan:
 1. Identitas/cakupan.
 2. Peta sumber.
-3. Kelengkapan isi.
-4. Definisi, notasi, rumus, alat, dan stimulus.
-5. Prosedur penyelesaian.
+3. Kelengkapan konsep, contoh, latihan, strategi, kunci.
+4. Definisi/notasi/rumus/domain/stimulus.
+5. Prosedur dan jawaban antara.
 6. Prasyarat/diagnostik.
-7. Penjelasan siswa/naskah guru.
+7. Penjelasan siswa dan naskah guru.
 8. Batas kompleksitas.
 9. Strategi dan alternatif.
-10. Variasi rutin, aplikasi, batas, transfer.
-11. Keputusan revisi per temuan.
-12. Status/gap.
+10. Variasi rutin/aplikasi/batas/transfer.
+11. Keputusan revisi.
+12. Status dan gap kritis.
 
-## Fokus audit khusus
-- Sudut ditentukan oleh bukaan, bukan panjang kaki atau orientasi gambar.
-- Periksa definisi sinar, titik sudut, kaki, notasi, derajat, dan klasifikasi rentang.
-- Pastikan pembacaan busur dimulai dari skala nol yang berimpit dengan kaki awal; dua skala berlawanan harus dijelaskan.
-- Periksa contoh 65°, 125°, 155°, selisih terhadap 90°, seperempat/setengah putaran.
-- Bedakan estimasi dan pengukuran presisi; ilustrasi tak berskala tidak boleh dipakai untuk menuntut nilai eksak.
-- Periksa semua konversi panjang/kapasitas dan alasan pembanding.
-- Jangan mengklaim jenis sudut, rentang angka, atau ketelitian tertentu sebagai limit resmi bila sumber tidak menetapkannya.
-- Visual yang disebut dalam soal harus benar-benar tersedia dan tidak ambigu.
+## Aturan audit dan tindakan
+- Revisi langsung dokumen materi; satu dokumen final mandiri per subbab.
+- Simulasi Les Cadas harus diberi label; jangan mengklaim sebagai soal resmi.
+- Jangan membuat peta provenance HTML, checksum, raw-byte audit, atau rekonsiliasi perubahan; materi hasil revisi dinilai berdasarkan mutu aktual.
+- Jangan menjadikan visual/aset terpisah sebagai blocker jika stimulus yang dipakai dalam materi sudah lengkap, terbaca, dan tidak ambigu. Jika soal membutuhkan visual, stimulus harus benar-benar tersedia pada naskah.
+- Uji siswa/pilot dan rencana pengukuran lapangan bukan ruang lingkup atau syarat audit desain. Hapus label “BELUM DIUJI PADA SISWA” dan rencana pilot dari materi/prompt. Jangan membuat klaim efektivitas empiris.
+- Jangan membuat branch selain main, mengubah HTML sumber, membuat H5P, deploy, atau provision cloud.
+- Setelah revisi, fetch ulang materi dan prompt dari main; periksa isi, hitungan, kunci, status, dan commit.
 
-## Tindakan dan keluaran wajib
-1. Revisi langsung file target, bukan membuat laporan audit terpisah.
-2. Hitung ulang seluruh contoh, 18 latihan, dan kunci.
-3. Verifikasi definisi, notasi, skala busur, sudut acuan, satuan, dan kewajaran taksiran.
-4. Lengkapi stimulus visual atau ubah soal yang tidak dapat dijawab tanpa visual.
-5. Pastikan setiap strategi memiliki alasan, syarat, batas, alternatif, kontra-contoh, dan cara cek.
-6. Lengkapi matriks TKA/CP/desain internal.
-7. Isi delapan pertanyaan dan kartu 12 komponen dengan bukti nyata.
-8. Catat keputusan revisi dan riwayat perubahan pada dokumen materi yang sama.
+## Status akhir
+**LULUS AUDIT DESAIN** hanya jika delapan pertanyaan dan 12 komponen PASS atau memiliki pengecualian nonkritis yang dijelaskan, tidak ada kesalahan matematika/cakupan kritis, dan urutan Three-Step Solutive Learning diterapkan. Jika ada gap kritis, nyatakan BELUM LULUS dan jangan menutupi statusnya.
 
-## Status
-**LULUS AUDIT DESAIN** hanya jika seluruh gap kritis tertutup dan semua contoh, latihan, kunci, notasi, serta stimulus benar. Jika masih ada kesalahan hitung, skala ambigu, atau visual yang diperlukan tidak tersedia, status **BELUM LULUS**. Uji siswa/pilot bukan bagian audit dan bukan syarat penerimaan.
+## Fokus khusus bab
+Fokus khusus:
+- TKA: besar sudut dan penaksiran ukuran; CP Fase C memberi konteks mengukur sudut pada bangun datar/garis berpotongan.
+- Sudut adalah bukaan; bukan panjang kaki atau orientasi.
+- Periksa definisi titik sudut/kaki, derajat, kategori lancip/siku-siku/tumpul/lurus.
+- Busur: pusat di titik sudut, garis dasar pada kaki awal, baca skala yang dimulai dari nol pada kaki tersebut.
+- Jangan menuntut nilai eksak dari gambar tidak berskala.
+- Estimasi wajib menyebut pembanding dan menggunakan kata “sekitar”.
+- Head-to-head: tebakan visual tanpa acuan vs sudut acuan 90°/180°; pembacaan skala yang benar vs skala terbalik.
+
+## Riwayat prompt
+Prompt ini diselaraskan dengan §30.12 dan §30.21 pada 30 Desember 2026.
