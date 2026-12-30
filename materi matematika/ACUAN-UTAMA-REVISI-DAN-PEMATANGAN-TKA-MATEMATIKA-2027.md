@@ -2465,3 +2465,32 @@ Audit dilakukan dengan urutan yang ditetapkan pengguna: **audit prompt terlebih 
 IES/WWC, *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades* (2021), Recommendation 1–4, mendukung instruksi sistematis, bahasa matematis yang jelas, representasi konkret/semi-konkret yang dipilih dengan sengaja, dan garis bilangan. Rekomendasi ini menjadi dukungan desain pedagogi, bukan standar cakupan TKA Indonesia: https://ies.ed.gov/ncee/wwc/PracticeGuide/26.
 
 **Kesimpulan:** batch SD 1.1–1.3 telah menghasilkan tiga prompt audit final dan tiga materi audit desain versi 1.0 sebagai rujukan regenerasi. Statusnya adalah benchmark proses/desain yang masih memiliki gap terbuka, bukan materi final yang sudah lulus.
+
+
+---
+
+## 30.23 Audit lanjutan dan rekonsiliasi SD 1.1–1.3 (30 Desember 2026)
+
+### 30.23.1 Pekerjaan yang diterapkan
+Tiga dokumen materi diperbarui pada `main` dengan bagian §17 yang menyelaraskan contoh, pembahasan latihan, remediasi, dan spesifikasi aset visual:
+- SD 1.1 Pecahan Senilai: penyelesaian 4 contoh dan 5 latihan dirumuskan ulang dengan Ditanyakan–Diketahui, tiga tahap utama, dan cek.
+- SD 1.2 Perbandingan/Pengurutan: penyelesaian 5 contoh dan 5 latihan ditata dengan syarat domain yang relevan, benchmark, penyebut sama, serta pembatasan kali silang.
+- SD 1.3 Relasi Bentuk Pecahan: penyelesaian 5 contoh dan 6 latihan ditata dengan Ditanyakan–Diketahui, ketepatan ×100, tanda =/≈, dan batas desimal berulang.
+- Ketiga materi kini mempunyai remediasi operasional per indikator dan spesifikasi aset visual yang harus dibuat. Spesifikasi bukan bukti bahwa aset telah tersedia.
+
+### 30.23.2 Riset pedagogi tambahan
+IES/WWC (2021), *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades*, Recommendation 4, dibaca kembali. Panduan menyarankan penggunaan garis bilangan dan benchmark 0, 1/2, 1 untuk membangun pemahaman magnitude pecahan. Panel juga memperingatkan bahwa kali silang tidak membantu pemahaman pecahan yang bermakna dan tidak seharusnya menjadi strategi selama intervensi. Ini panduan pedagogi intervensi, bukan larangan normatif TKA. Sumber: https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/WWC2021006-Math-PG.pdf.
+
+### 30.23.3 Status dan batas klaim
+| Subbab | Status | Yang sudah diterapkan | Gap aktif |
+|---|---|---|---|
+| SD 1.1 | BELUM LULUS | Audit matematika contoh/latihan, pembahasan Ditanyakan–Diketahui, remediasi, spesifikasi visual | Belum menyunting seluruh badan utama agar setiap butir menampilkan label urutan secara langsung; aset visual belum dibuat |
+| SD 1.2 | BELUM LULUS | Audit matematika contoh/latihan, batas domain, benchmark, remediasi, spesifikasi visual | Penyelarasan langsung badan utama dan aset visual belum selesai |
+| SD 1.3 | BELUM LULUS | Audit nilai, koreksi notasi konversi, eksak vs pendekatan, remediasi, spesifikasi visual | Penyelarasan langsung badan utama dan aset visual belum selesai |
+| Tiga prompt audit | SUDAH DIREVISI | Urutan pedagogis, riset, head-to-head, no pilot, revisi langsung | Fetch ulang final tetap dilakukan sebagai verifikasi berpasangan |
+
+### 30.23.4 Catatan rekonsiliasi status historis
+Status pada bagian lama seperti §10, §14, §15, atau tabel audit terdahulu merupakan rekaman versi sebelumnya. Status aktif ditentukan oleh bagian audit terbaru dalam tiap materi dan tabel §30.23.3. Label provenance mentah atau uji siswa tidak boleh dihidupkan kembali sebagai blocker. Sebaliknya, jangan menganggap penambahan §17 otomatis menutup kebutuhan penyuntingan langsung badan utama atau pembuatan aset visual.
+
+### 30.23.5 Batas pekerjaan yang belum dilakukan
+Belum ada aset gambar final, H5P, perubahan HTML sumber, deployment, cloud provisioning, atau branch baru. Ketiga materi tetap **BELUM LULUS** sampai urutan benar-benar konsisten di badan utama dan seluruh stimulus yang diperlukan tersedia serta diperiksa.
