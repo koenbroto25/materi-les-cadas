@@ -3,7 +3,7 @@
 ## Identitas dan status
 - Jenjang: SD/MI, persiapan TKA Matematika.
 - Elemen: Bilangan — bilangan rasional.
-- Status: **DRAF MATERI — belum lulus audit final dan belum diuji pada siswa**.
+- Status: **DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN; BELUM DIUJI PADA SISWA**.
 - Versi: 0.1 | Tanggal: 30 Desember 2026.
 - Acuan internal: dokumen utama `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`, terutama §4, §28, §30.
 - Sumber awal: `materi matematika/rangkuman materi tka matematika SD.html`, bagian 1.2. Judul di isi HTML adalah “Perbandingan dan Pengurutan Pecahan”, sedangkan daftar navigasi menyingkatnya menjadi “Perbandingan Pecahan”. Judul bab ini mengikuti daftar audit §4.
@@ -207,3 +207,113 @@ Status: **BELUM DIUJI PADA SISWA**. Tidak ada klaim waktu tercepat, efektivitas,
 | Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
 
 **Status bab tetap: DRAF REVISI — BELUM LULUS AUDIT DESAIN.**
+
+---
+
+
+## 15. Pendalaman hasil audit ulang — revisi substantif 1.0
+
+### 15.1 Dasar perbandingan dan pemilihan strategi
+
+Membandingkan pecahan berarti membandingkan nilai, bukan membandingkan dua angka secara terpisah. Model batang harus memakai keseluruhan yang sama; garis bilangan harus memakai skala yang sama. Sebelum menghitung, tentukan apakah pecahan positif, apakah penyebut tidak nol, dan apakah soal meminta nilai terbesar, urutan, atau jarak ke suatu acuan.
+
+**Strategi menurut struktur:**
+- Penyebut sama: bandingkan pembilang karena ukuran satuannya sama.
+- Pembilang sama dan pembilang positif: penyebut lebih kecil memberi bagian lebih besar; untuk pembilang negatif atau pecahan bertanda, aturan verbal ini tidak boleh diterapkan tanpa analisis tanda. Inti bab menggunakan pecahan positif.
+- Pecahan acuan 0, 1/2, dan 1: efektif jika letak relatif mudah dikenali.
+- Penyebut sama: gunakan KPK atau kelipatan bersama yang lebih sederhana; KPK tidak selalu perlu jika ada penyebut bersama lain yang lebih mudah.
+- Desimal: gunakan hanya jika konversi eksak atau ketelitian cukup dan tidak mengubah urutan.
+- Perkalian silang: untuk b,d positif, a/b dibandingkan c/d melalui ad dan cb; ini berasal dari mengalikan kedua pecahan dengan bd yang positif, sehingga arah ketaksamaan tidak berubah. Jika penyebut negatif, normalkan tanda lebih dahulu.
+
+### 15.2 Koreksi penjelasan contoh lama
+
+Pada contoh 3/8 dan 5/9, pernyataan 5/9 > 1/2 tidak perlu memakai “4,5/9” yang dapat mengganggu pemahaman siswa. Gunakan:
+- 3/8 < 1/2 karena 3/8 < 4/8.
+- 5/9 > 1/2 karena 5/9 + 5/9 = 10/9 > 1; jika 5/9 tidak lebih dari setengah, dua bagian 5/9 tidak akan melampaui satu keseluruhan.
+Maka 3/8 < 5/9.
+
+### 15.3 Contoh kerja tambahan
+
+**Contoh A — penyebut berbeda, tetapi penyebut bersama kecil.** Bandingkan 5/12 dan 3/8.
+- KPK(12,8)=24.
+- 5/12=10/24 dan 3/8=9/24.
+- Karena 10/24 > 9/24, maka 5/12 > 3/8.
+- Cek: 5/12≈0,4167 dan 3/8=0,375; pendekatan hanya pemeriksaan, bukan bukti utama.
+
+**Contoh B — membandingkan pecahan lebih dari satu.** Bandingkan 7/4 dan 9/5.
+- 7/4 = 1 + 3/4; 9/5 = 1 + 4/5.
+- Bandingkan sisa setelah satu: 3/4=15/20 dan 4/5=16/20.
+- Jadi 9/5 > 7/4. Model garis bilangan harus memuat interval 1 sampai 2, bukan hanya 0 sampai 1.
+
+**Contoh C — tiga pecahan dengan benchmark.** Urutkan 2/5, 5/8, 3/4.
+- 2/5 < 1/2 karena 4/10 < 5/10.
+- 5/8 > 1/2 karena 5/8 > 4/8.
+- 3/4 > 5/8 karena 3/4=6/8.
+- Urutan: 2/5 < 5/8 < 3/4.
+
+**Contoh D — perkalian silang dan alasan.** Bandingkan 4/7 dan 5/9.
+- Penyebut positif. Bandingkan 4×9=36 dengan 5×7=35.
+- Karena 36>35, 4/7>5/9.
+- Dasar: keduanya dapat dibandingkan setelah dikalikan faktor positif 63, menghasilkan 36/63 dan 35/63.
+- Cek dengan selisih: 4/7−5/9=(36−35)/63=1/63>0.
+
+**Contoh E — jarak ke 1.** Manakah lebih dekat ke 1: 11/12 atau 8/9?
+- Jarak 11/12 ke 1 adalah 1/12.
+- Jarak 8/9 ke 1 adalah 1/9.
+- Karena 1/12 < 1/9, 11/12 lebih dekat ke 1.
+
+### 15.4 Latihan penguatan bertingkat
+
+**Fondasi**
+1. Bandingkan 4/11 dan 9/11.
+2. Bandingkan 3/7 dan 3/10.
+3. Bandingkan 5/6 dan 1/2.
+4. Urutkan 1/4, 3/4, 2/4.
+
+**Aplikasi**
+5. Bandingkan 7/10 dan 2/3 dengan penyebut bersama.
+6. Urutkan 5/6, 7/9, 3/4.
+7. Bandingkan 9/4 dan 11/5.
+8. Tentukan pecahan yang lebih dekat ke 1: 13/15 atau 7/8.
+
+**Penalaran/transfer**
+9. Temukan dua pecahan berbeda yang berada di antara 1/2 dan 3/4; jelaskan.
+10. Seorang siswa menyatakan 5/12 > 4/9 karena 5>4. Uji klaim dengan model atau penyebut sama.
+11. Apakah mengubah kedua pecahan menjadi desimal yang dibulatkan sampai satu angka di belakang koma selalu aman? Berikan contoh dua pecahan yang nilainya dekat.
+12. Buat satu contoh ketika menyamakan penyebut lebih efisien daripada perkalian silang dan satu contoh sebaliknya; jelaskan bahwa efisiensi belum diuji pada siswa.
+
+**Kunci dan pembahasan**
+1. 4/11<9/11.
+2. 3/7>3/10 karena pembilang sama dan pecahan positif.
+3. 5/6>1/2 karena 5/6>3/6.
+4. 1/4<2/4<3/4.
+5. KPK 30; 7/10=21/30 dan 2/3=20/30, jadi 7/10>2/3.
+6. KPK 90: 5/6=75/90; 7/9=70/90; 3/4=67,5/90 tidak cocok sebagai bilangan bulat; lebih baik bandingkan 3/4=27/36, 5/6=30/36, 7/9=28/36, jadi urutan 3/4<7/9<5/6.
+7. 9/4=45/20; 11/5=44/20; jadi 9/4>11/5.
+8. Jarak 13/15 ke 1 adalah 2/15; jarak 7/8 ke 1 adalah 1/8. Karena 1/8 < 2/15 (15<16 setelah penyebut sama 120), 7/8 lebih dekat.
+9. Contoh 5/8 dan 2/3; 1/2<5/8<2/3<3/4.
+10. KPK 36: 5/12=15/36 dan 4/9=16/36; klaim salah, 4/9 lebih besar.
+11. Tidak. Contoh 0,44 dan 0,45 sama-sama dapat membulat ke 0,4/0,5 dengan aturan pembulatan satu desimal? 0,44→0,4 dan 0,45→0,5; untuk dua nilai lebih dekat seperti 0,441 dan 0,444 keduanya menjadi 0,4. Pilih pecahan eksak jika pembulatan berisiko menyamarkan perbedaan.
+12. Jawaban bervariasi; bandingkan jumlah transformasi dan kebutuhan penyederhanaan.
+
+### 15.5 Batas desain dan kartu audit
+
+| Dimensi | TKA resmi | Desain internal sementara |
+|---|---|---|
+| Domain | Perbandingan/pengurutan pecahan; batas tanda/ukuran angka tidak dirinci dalam matriks. | Inti pecahan positif; nilai di bawah dan di atas 1; pecahan negatif tidak dimasukkan tanpa keputusan cakupan. |
+| Banyak pecahan | Maksimum jumlah pecahan tidak ditetapkan eksplisit. | Mulai dua, lalu tiga hingga empat untuk latihan pengurutan. |
+| Strategi | Tidak mewajibkan satu algoritma tertentu. | Wajib siswa menjelaskan alasan pemilihan strategi; kali silang bukan default. |
+| Desimal | Tidak menetapkan jumlah digit pembulatan. | Desimal hanya untuk kasus eksak/mudah; nilai dekat dibandingkan secara eksak. |
+
+| Komponen audit | Status | Temuan/tindakan |
+|---|---|---|
+| Acuan | PARTIAL | Tambahkan CP dan IES pecahan/panduan pedagogi dengan fungsi yang dibedakan. |
+| Provenance | PARTIAL | Peta subbab ada; identitas setiap contoh/tips HTML perlu pencocokan langsung. |
+| Penyelesaian | PARTIAL | Contoh awal benar; contoh benchmark 5/9 perlu perbaikan redaksi; variasi lebih luas ditambahkan. |
+| Prasyarat | PARTIAL | Tambahkan tes penguasaan pecahan senilai, tanda, dan nilai keseluruhan. |
+| Penjelasan guru | PARTIAL | Naskah awal terlalu singkat; tambahkan model garis bilangan sampai di atas 1 dan diskusi strategi. |
+| Batas soal | PARTIAL | Jumlah pecahan, tanda, dan desimal dipisahkan dari batas resmi. |
+| Cara cepat | PARTIAL | Kali silang sah dengan penyebut positif; butuh kontra-contoh pembulatan dan syarat tanda. |
+| Efektivitas | PASS untuk status transparan | BELUM DIUJI; belum ada klaim kecepatan. |
+
+**Keputusan audit:** BELUM LULUS. Perlu pencocokan provenance, diagram final, dan audit independen semua butir setelah penambahan. Status siswa BELUM DIUJI.
