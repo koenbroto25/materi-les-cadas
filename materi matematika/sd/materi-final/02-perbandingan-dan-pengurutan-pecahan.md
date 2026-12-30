@@ -109,7 +109,7 @@ Bandingkan \(3/5\) dan \(2/3\). Cara ini dipelajari setelah kamu memahami penyeb
 2. **Kerjakan:** \(3/5=9/15\) dan \(2/3=10/15\). Cara ringkasnya membandingkan \(3\times3=9\) dengan \(2\times5=10\).
 3. **Selesaikan:** karena 9 lebih kecil daripada 10, \(3/5<2/3\).
 
-Perkalian silang bukan aturan ajaib. Hasilnya berasal dari membandingkan pecahan setelah penyebut disamakan.
+Perkalian silang bukan aturan ajaib. Hasilnya berasal dari membandingkan pecahan setelah penyebut disamakan. Jika kamu masih belajar memahami besar-kecil pecahan, jangan mulai dari cara ini. Gunakan gambar, pecahan acuan, atau garis bilangan sampai maknanya jelas.
 
 ## 4. Coba sendiri
 1. Bandingkan \(4/7\) dan \(6/7\).
