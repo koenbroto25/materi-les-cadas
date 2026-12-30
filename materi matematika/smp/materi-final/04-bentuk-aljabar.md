@@ -261,7 +261,7 @@ Siswa siap jika dapat membedakan ekspresi/persamaan, mengenali bagian bentuk, me
 ## 14. TRANSFER
 
 1. Tarif parkir terdiri dari Rp3.000 biaya awal dan Rp2.000 per jam. Tulis ekspresi biaya untuk h jam, lalu hitung untuk 4 jam.
-2. Sebuah persegi panjang memiliki panjang (3x-1) dan lebar (x+2). Tulis ekspresi keliling dan sederhanakan.
+2. Sebuah persegi panjang memiliki panjang (3x−1) cm dan lebar (x+2) cm. Tulis ekspresi keliling dan sederhanakan. Jika kelilingnya 30 cm, tentukan x, panjang, dan lebarnya.
 3. Dua siswa menulis (4(a+3)-a) dan (3a+12). Apakah setara? Jelaskan.
 4. Rancang ekspresi yang memiliki tiga suku, dua variabel, dan tepat satu pasangan suku sejenis. Sederhanakan.
 
