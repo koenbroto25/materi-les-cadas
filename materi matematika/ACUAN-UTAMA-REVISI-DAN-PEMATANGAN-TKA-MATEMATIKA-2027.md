@@ -3756,3 +3756,22 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 ### 30.40.2 Catatan tindak lanjut
 - Prompt `sd/prompt-audit/06-prompt-audit-kpk-fpb-dan-faktor.md` masih memuat ketentuan lama yang bertentangan dengan §30.12.4 dan §30.16–§30.17 (peta provenance per unsur, catatan RAW BYTE sebagai kewajiban, rancangan pilot). Sesuai pola §30.30.4, prompt tersebut perlu diselaraskan saat disentuh berikutnya; tidak diubah pada batch ini.
 - HTML sumber tidak diubah; tidak ada branch selain `main`; tidak ada H5P/deployment/cloud; tidak ada uji siswa sebagai gerbang audit.
+
+## 30.41 Audit batch SD 2.2 — Bangun Ruang dan Visualisasi (31 Desember 2026)
+
+### 30.41.1 Hasil audit dan keputusan
+- Materi final: `materi matematika/sd/materi-final/08-bangun-ruang-dan-visualisasi.md`, versi 3.0.
+- Status: **LULUS AUDIT DESAIN** berdasarkan desk review dan hitung ulang independen. Seluruh contoh, latihan, dan tugas transfer diperiksa melalui model denah–proyeksi–visibilitas; materi mencatat 57 pemeriksaan dan hasil lulus.
+- Cakupan inti TKA dikunci pada konstruksi bangun ruang dan visualisasi spasial (tampak depan, atas, samping) untuk kubus, balok, dan gabungannya. Batas ukuran/tinggi internal dipisahkan dengan jelas dari batas resmi yang tidak dinyatakan eksplisit.
+- Perbaikan substantif: soal tampak atas yang sebelumnya ambigu ditulis ulang menjadi dua bagian (jumlah minimum dan kecukupan informasi); denah lengkap, proyeksi maksimum, kubus terlihat/tersembunyi, serta syarat penjumlahan bagian gabungan diperjelas.
+- Materi diperluas dengan diagnostik adaptif, naskah guru, enam contoh kerja, 18 latihan bertingkat beserta pembahasan, empat tugas transfer, head-to-head strategi, remediasi, delapan pertanyaan audit, dan kartu audit 12 komponen.
+- Empat kekeliruan hitung pada draf revisi ditemukan dan dikoreksi sebelum finalisasi. Catatan proses audit sempat menyebut “57/56”; angka yang dipakai dalam materi final dan tabel audit adalah 57 pemeriksaan. Jangan menafsirkan notasi yang tidak konsisten itu sebagai hasil pemeriksaan tambahan.
+- Verifikasi sumber: matriks TKA SD pada portal Pusmendik diperiksa langsung; IES/WWC diperiksa langsung; CP Fase C dikonfirmasi melalui salinan publik dokumen resmi. PDF Perka 047, Kepka 046, dan Panduan 2025 tidak dapat diambil ulang dari lingkungan audit karena timeout; pengecualian ini dicatat terbuka dan tidak digunakan untuk mengklaim pembacaan langsung.
+- Aset ilustrasi terpisah belum dibuat; seluruh stimulus yang diperlukan untuk menjawab soal tersedia dalam tabel denah dan kisi pada naskah. Aset terpisah bukan blocker desain.
+- Tidak ada HTML sumber, H5P, deployment, cloud provisioning, atau branch selain `main` yang diubah/dibuat pada batch ini.
+
+### 30.41.2 Tindak lanjut
+- Pertahankan status PASS desain untuk naskah 2.2 versi 3.0.
+- Produksi aset visual SVG/H5P dapat dilakukan pada tahap produksi sesuai spesifikasi §18 materi; bukan prasyarat untuk kelulusan desain.
+- Jika akses PDF resmi kembali tersedia, lakukan verifikasi ulang sebagai penguatan provenance, bukan mengubah status saat ini tanpa temuan substantif.
+
