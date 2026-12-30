@@ -3096,3 +3096,89 @@ Enam file materi/prompt di-fetch ulang dari branch `main`. Semua berisi struktur
 - **Selesai:** generasi dan audit desain SMP 1.1–1.3 serta prompt audit masing-masing.
 - **Belum dilakukan:** penyusunan aset SVG/ilustrasi terpisah, integrasi LMS/H5P, deployment, dan pengujian operasional. Semua itu berada di luar batch dan tidak dilakukan.
 - **Berikutnya:** audit dan pematangan dependensi prasyarat lintas 1.1–1.3 sebelum melanjutkan ke materi berikutnya, atau lanjut sesuai urutan roadmap SMP yang telah disepakati. Materi 1.1–1.3 menjadi dasar prasyarat, bukan alasan untuk mewajibkan semua siswa mengulang semua modul.
+
+
+## 30.34 Generasi dan audit desain SMP batch kedua — 2.4, 2.1, 2.2 (30 Desember 2026)
+
+**Status batch: SELESAI — 3/3 materi dan 3/3 prompt audit dibuat, direvisi, dan diverifikasi pada branch `main`; ketiga materi berstatus LULUS AUDIT DESAIN.** Urutan pedagogis sengaja mengikuti §30.32.8: **2.4 Bentuk Aljabar → 2.1 Persamaan Linear Satu Variabel → 2.2 Pertidaksamaan Linear Satu Variabel**. Ini bukan perubahan nomor resmi subbab, melainkan urutan pembelajaran untuk memenuhi dependensi.
+
+### 30.34.1 Acuan yang dibaca sebelum generasi
+
+1. Dokumen acuan utama dibaca kembali, terutama §5–§9, §18.2, §26.4, §27.1–§27.10, §28, §30.21, dan §30.32.8–§30.32.11.
+2. Materi final SD 3.1 Penyajian Data dan SD 3.2 Interpretasi Data beserta prompt audit terakhir dibaca sebagai pattern editorial: peta sumber, tujuan, diagnostik, penjelasan konsep, naskah guru, contoh tiga tahap, strategi setelah PASS, latihan berjenjang, kunci, miskonsepsi, batas, kisi-kisi, PASS, transfer, riset, audit 8 pertanyaan dan 12 komponen.
+3. Materi SMP 1.1–1.3 beserta prompt auditnya dibaca sebagai konteks prasyarat dan kesinambungan alur adaptif.
+4. HTML asli `rangkuman materi tka matematika SMP.html` dibaca pada bagian 2.1 Persamaan Linear, 2.2 Pertidaksamaan Linear, 2.3 SPLDV, dan 2.4 Operasi Aljabar. HTML dipakai sebagai bahan referensi awal; tidak diubah dan tidak dilakukan provenance/raw-byte audit sesuai §19.
+5. Tiga prompt audit baru dibuat sebelum naskah materi final, lalu diperkuat dengan rubrik strategi §27.3 dan protokol variasi/kontra/transfer §27.6.
+
+### 30.34.2 Rekonsiliasi TKA dan CP
+
+Matriks resmi Pusmendik TKA Matematika SMP memuat empat elemen: Bilangan, Aljabar, Geometri dan Pengukuran, serta Data dan Peluang. Untuk batch ini, cakupan eksplisit yang relevan adalah:
+- **Bentuk Aljabar:** bentuk aljabar dan sifat komutatif, asosiatif, distributif.
+- **Persamaan dan Pertidaksamaan Linear:** persamaan linear satu variabel dan pertidaksamaan linear satu variabel.
+
+Level kognitif meliputi Pengetahuan dan Pemahaman, Aplikasi, dan Penalaran. CP Fase D dipakai sebagai konteks perkembangan kompetensi dan pemodelan, bukan sebagai batas maksimum TKA. Sumber primer: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/ ; Perka BSKAP 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf ; CP Fase D: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf .
+
+### 30.34.3 Hasil batch
+
+| Urutan ajar | Nomor TKA | Materi final | Prompt audit | Contoh | Latihan + kunci | Status |
+|---|---|---|---|---:|---:|---|
+| 1 | 2.4 | `smp/materi-final/04-bentuk-aljabar.md` | `smp/prompt-audit/04-prompt-audit-bentuk-aljabar.md` | 6 | 18 | **LULUS AUDIT DESAIN** |
+| 2 | 2.1 | `smp/materi-final/05-persamaan-linear-satu-variabel.md` | `smp/prompt-audit/05-prompt-audit-persamaan-linear-satu-variabel.md` | 6 | 18 | **LULUS AUDIT DESAIN** |
+| 3 | 2.2 | `smp/materi-final/06-pertidaksamaan-linear-satu-variabel.md` | `smp/prompt-audit/06-prompt-audit-pertidaksamaan-linear-satu-variabel.md` | 6 | 18 | **LULUS AUDIT DESAIN** |
+
+Total batch: **18 contoh kerja, 54 latihan dengan 54 kunci, 12 soal transfer dengan panduan jawaban, 3 diagnostik adaptif, dan 3 kartu audit materi.**
+
+Semua bab memiliki diagnostik SIAP/HAMPIR SIAP/PERLU PEMATANGAN, remediasi spesifik, retest paralel, naskah guru, contoh DITANYAKAN/DIKETAHUI/Tiga Langkah Dasar, strategi cepat setelah PASS, latihan fondasi/aplikasi/penalaran, miskonsepsi, batas TKA/CP/desain internal, kisi-kisi, transfer, riset, delapan pertanyaan audit, dan kartu 12 komponen.
+
+### 30.34.4 Keputusan prasyarat dan beban belajar
+
+- **2.4 Bentuk Aljabar:** memakai P0 operasi bilangan bulat, P2 urutan operasi, P3 variabel/substitusi, serta distributif aritmetika. P0 sudah diperkuat dalam SMP 1.1; P2/P3 dipasang sebagai micro-lesson dan diagnostik pada bab ini.
+- **2.1 Persamaan Linear Satu Variabel:** memakai 2.4 dasar, P0, P2, P3, P4 kesetaraan/operasi invers, serta pecahan sederhana sesuai tipe soal. P4 diperkenalkan melalui model timbangan dan operasi dua ruas; belum dibuat file mandiri terpisah.
+- **2.2 Pertidaksamaan Linear Satu Variabel:** memakai 2.1, 2.4, P0, P4, urutan bilangan, dan interpretasi garis bilangan. Jalur remediasi dipanggil hanya untuk prasyarat yang gagal; siswa yang sudah siap tidak perlu mengulang semua materi.
+
+P0/P1 tetap dapat dikembangkan menjadi pustaka prasyarat tersendiri bila audit dependensi batch selanjutnya menunjukkan kebutuhan pembelajaran mandiri. Tidak ada kewajiban seluruh siswa menyelesaikan P0–P6.
+
+### 30.34.5 Riset cara cepat dan implementasi
+
+Riset primer/pedagogi:
+- Pusmendik TKA SMP dan Perka BSKAP 047/H/AN/2025 untuk cakupan/level asesmen.
+- IES/WWC (2015, revisi 2019), *Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students*: https://ies.ed.gov/ncee/wwc/practiceguide/20 . Rekomendasi: gunakan soal terselesaikan untuk menganalisis penalaran; ajarkan struktur representasi aljabar; ajarkan pemilihan strategi alternatif. Panduan memberi rating bukti berbeda: minimal untuk dua rekomendasi pertama dan moderat untuk pemilihan strategi alternatif.
+- IES/REL, *Toolkit to Support Evidence-Based Algebra Instruction*: https://ies.ed.gov/ncee/rel/algebra-middle-and-high-school/ . Dipakai untuk contoh benar/salah, pertanyaan reflektif, dan bahasa operasi yang presisi.
+
+| Bab | Cara cepat yang dipertahankan | Syarat dan risiko utama |
+|---|---|---|
+| 2.4 Bentuk Aljabar | Gabung suku sejenis; distributif; keluarkan faktor persekutuan; substitusi bertanda | Variabel/pangkat harus sejenis; semua suku menerima faktor; tanda negatif tidak boleh hilang |
+| 2.1 Persamaan | Operasi invers pada kedua ruas; sederhanakan struktur lebih dulu; inspeksi kandidat terbatas | Kesetaraan harus terjaga; jangan membagi nol; inspeksi bukan metode umum bila kandidat tidak terbatas |
+| 2.2 Pertidaksamaan | Operasi invers; cek tanda koefisien sebelum membagi; garis bilangan/titik uji; irisan domain konteks | Tanda dibalik hanya saat kedua ruas dikali/dibagi bilangan negatif; titik uji adalah pemeriksaan, bukan bukti seluruh interval |
+
+### 30.34.6 Audit strategi menurut §27.3 dan §27.6
+
+Skor 0–2 per dimensi (ketepatan, langkah, efisiensi struktural, jenjang, prasyarat, batas, cek, cakupan) merupakan **desk-review desain**, bukan data hasil siswa:
+- 2.4: gabung suku sejenis 16/16; distributif 16/16; faktor persekutuan 16/16; substitusi bertanda 16/16.
+- 2.1: operasi invers dua ruas 16/16; penyederhanaan struktur 16/16; inspeksi/penalaran balik 15/16 karena hanya cocok untuk kandidat terbatas.
+- 2.2: operasi invers/pembalikan tanda 16/16; garis bilangan/titik uji 16/16; irisan domain konteks 16/16.
+
+Butir rutin, variasi, kontra/batas, dan transfer dipetakan di setiap bab. Pemeriksaan hitung dan solusi dilakukan pada seluruh 54 latihan/kunci serta 18 contoh kerja. **Uji waktu, akurasi siswa, beban kognitif, transfer empiris, dan retensi belum dilakukan.** Karena itu status strategi adalah valid/layak secara desain berdasarkan desk review, bukan terbukti paling cepat atau efektif pada siswa.
+
+### 30.34.7 Pemeriksaan matematika kunci
+
+Pemeriksaan independen yang mewakili dan memeriksa kunci:
+- Bentuk Aljabar: (7x+4-3x+6=4x+10); (5(2x-3)+x=11x-15); (2(-2)^2-3(3)=-1); (6x+18=6(x+3)); keliling (2((3x-1)+(x+2))=8x+2).
+- Persamaan: (5x-12=3x+4Rightarrow x=8); (3(x+2)=2x+11Rightarrow x=5); (2(x+3)=2x+6) identitas; (4x+5=4x+9) tidak memiliki solusi; model umur (d+(d+5)=25Rightarrow d=10).
+- Pertidaksamaan: (-3x<12Rightarrow x>-4); (4-2xle10Rightarrow xge-3); (3le2x+1<9Rightarrow1le x<4); batas lift (180+35nle600Rightarrow nle12); konteks lebar/panjang (0<xle6).
+
+Koreksi editorial yang dilakukan setelah audit: membetulkan teks uji x=5 pada contoh pertidaksamaan, memperjelas jawaban endpoint ≤, memperbaiki notasi simbol ≥/≤ yang sempat terkonversi, menambahkan kunci transfer, dan memperjelas data yang diketahui pada salah satu transfer bentuk aljabar.
+
+### 30.34.8 Verifikasi repositori dan commit
+
+Enam file materi/prompt di-fetch ulang dari branch `main`. Setiap materi memuat 6 contoh, 18 latihan, 18 kunci, panduan jawaban transfer, diagnostik adaptif, PASS, skor strategi, dan audit 8 pertanyaan/12 komponen. Tidak ditemukan token notasi `xge`, `xle`, `nle`, `nge` yang rusak pada verifikasi akhir.
+
+Commit penting:
+- Prompt 2.4: `da283f0b738636525caf9252093f6502f667b54f`
+- Prompt 2.1: `5b7fdd781e33b54debc62e7b8a5f8d5a878d5514`
+- Prompt 2.2: `3319507ab3f2e8b9d9a71d46d7bc763652ba2db8`
+- Materi 2.4: `cb988a417a713ea3196e0b3337cc504e39225260`
+- Materi 2.1: `eda4dcae0cff6f42ea01f94a8ab0704781d8de92`
+- Materi 2.2: `375f14d4dfbbbbf16fa7eb24d88ddd4c4a70a852`
+
+**Batas:** aset SVG terpisah, LMS/H5P, deployment, cloud provisioning, dan pilot siswa tidak dikerjakan. HTML sumber tidak diubah. Branch tambahan tidak dibuat.
