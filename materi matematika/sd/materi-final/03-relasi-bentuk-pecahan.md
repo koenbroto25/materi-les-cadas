@@ -221,9 +221,9 @@ Uji siswa/pilot bukan bagian dari ruang lingkup atau gerbang audit desain. Tidak
 | Penjelasan guru | PARTIAL | Naskah ditambahkan; perlu review guru/visual. |
 | Batas kompleksitas | PARTIAL | Batas resmi dipisahkan dari CP dan usulan desain; usulan belum disahkan/uji. |
 | Cara cepat | PARTIAL | Syarat dan cek dicatat; seluruh kasus batas perlu audit. |
-| Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
+| Klaim empiris | N/A | Uji siswa bukan gerbang audit desain; tidak ada klaim efektivitas empiris. |
 
-**Status bab pada saat catatan lama ditulis: BELUM LULUS AUDIT DESAIN; status terkini ditetapkan pada §16.**
+**Catatan historis:** status lama digantikan oleh status audit pada §16.
 
 ---
 
@@ -252,7 +252,7 @@ Tegaskan perbedaan 0,5 dan 0,5%: yang pertama bernilai setengah; yang kedua bera
 
 **Desimal berhingga ke pecahan:** tulis angka desimal sebagai bilangan bulat per 10, 100, 1.000, dan seterusnya sesuai jumlah angka di belakang koma; lalu sederhanakan. Contoh 0,125 = 125/1.000 = 1/8.
 
-**Desimal ke persen:** kalikan nilai dengan 100 dan tulis simbol %. Contoh 0,075 × 100% = 7,5%.
+**Desimal ke persen:** kalikan nilai dengan 100 dan tulis simbol %. Contoh 0,075 × 100 = 7,5, sehingga 0,075 = 7,5%.
 
 **Persen ke pecahan:** p% = p/100, lalu sederhanakan. Untuk persen desimal, misalnya 7,5% = 7,5/100 = 75/1.000 = 3/40.
 
@@ -263,7 +263,7 @@ Tegaskan perbedaan 0,5 dan 0,5%: yang pertama bernilai setengah; yang kedua bera
 **Contoh A — desimal tiga tempat.** Ubah 0,125 menjadi pecahan paling sederhana dan persen.
 - 0,125 = 125/1.000.
 - Bagi pembilang dan penyebut dengan 125: 1/8.
-- 0,125 × 100% = 12,5%.
+- 0,125 × 100 = 12,5, sehingga 0,125 = 12,5%.
 - Cek: 12,5% = 12,5/100 = 0,125.
 - Jawaban: 1/8 = 0,125 = 12,5%.
 
@@ -345,14 +345,14 @@ Tegaskan perbedaan 0,5 dan 0,5%: yang pertama bernilai setengah; yang kedua bera
 | Cara cepat | PARTIAL | Konversi basis 10 sah; perlu cegah salah skala dan pembulatan dini. |
 | Klaim empiris | N/A | Tidak ada klaim efektivitas atau waktu; uji siswa bukan gerbang audit desain. |
 
-**Keputusan audit:** BELUM LULUS. Revisi substansi ditambahkan; perlu konsistensi urutan pedagogis dan kesiapan visual.
+**Catatan keputusan audit versi sebelumnya (digantikan §16):** BELUM LULUS. Alasan aktif dan status terkini hanya mengikuti §16.
 
 
 ---
 
 ## 12. Revisi desain pedagogis 2.0 — Tiga Langkah Solutif
 
-**Status:** REVISI DESAIN 2.0 — BELUM DIAUDIT. Alur ini diprioritaskan untuk pembelajaran; konten lama harus direkonsiliasi pada audit.
+**Status historis:** REVISI DESAIN 2.0; bagian ini telah ditinjau dalam audit §16 dan bukan status aktif. Alur ini diprioritaskan untuk pembelajaran; konten lama harus direkonsiliasi pada audit.
 
 ### A. Mulai dari pertanyaan
 **Ditanyakan:** Ubah pecahan ke bentuk desimal/persen/campuran, atau ubah bentuk lain kembali menjadi pecahan?
@@ -395,16 +395,16 @@ Jika nilai tempat atau pembagian belum dikuasai, kembali ke subbab prasyarat. Ja
 **Contoh:** Ubah 3/8 menjadi persen.
 
 1. **Siapkan:** target persen berarti mencari nilai per 100; 3/8.
-2. **Kerjakan:** 3/8 × 100% = 300/8% = 37,5%.
+2. **Kerjakan:** (3/8) × 100 = 37,5, sehingga 3/8 = 37,5%.
 3. **Selesaikan:** hasilnya 37,5%. Cek: 37,5% = 0,375 dan 0,375 × 8 = 3.
 
-Alternatif cepat: 3/8 = 375/1000 = 0,375 lalu ×100%. Bandingkan mana yang paling mudah untuk bilangan yang diberikan.
+Alternatif cepat: 3/8 = 375/1000 = 0,375 lalu ×100. Bandingkan mana yang paling mudah untuk bilangan yang diberikan.
 
 ### G. Head-to-head wajib saat audit
 Untuk soal yang sama, bandingkan:
 - membuat penyebut 10/100;
 - pembagian pembilang oleh penyebut;
-- mengalikan pecahan dengan 100%;
+- mengalikan nilai pecahan dengan 100 lalu menambahkan simbol %;
 - mengubah melalui desimal sebagai tahap perantara.
 
 Uji pada 2/5, 3/8, 1/4, dan satu desimal berulang. Bandingkan kejelasan, ketepatan eksak, jumlah keputusan, prasyarat, dan risiko salah. Jangan menyebut desimal berulang sebagai nilai eksak yang berhenti.
@@ -443,7 +443,7 @@ Jika pembagian belum siap, pecah menjadi subbab “pecahan sebagai pembagian”.
 **Contoh persen ke pecahan:** ubah 35% ke pecahan sederhana. Ditanyakan bentuk pecahan; diketahui 35 persen berarti 35 per seratus. (1) Siapkan 35/100. (2) Bagi pembilang dan penyebut dengan 5 menjadi 7/20. (3) Selesaikan 35%=7/20; cek 7/20=0,35=35%.
 
 ### 16.4 Koreksi notasi matematika wajib
-Ekspresi “0,35 × 100% = 35%” dan “0,4 × 100% = 40%” tidak tepat secara notasi: 100% bernilai 1, sehingga perkalian dengan 100% tidak mengubah nilai. Bentuk yang benar adalah **0,35 × 100 = 35, lalu tulis 35%**, atau jelaskan langsung 0,35=35/100=35%. Semua kemunculan notasi ×100% yang dimaksudkan untuk konversi harus diperbaiki menjadi ×100 lalu menambahkan simbol % pada hasil.
+Ekspresi “0,35 × 100% = 35%” dan “0,4 × 100% = 40%” tidak tepat secara notasi: 100% bernilai 1, sehingga perkalian dengan 100% tidak mengubah nilai. Bentuk yang benar adalah **0,35 × 100 = 35, lalu tulis 35%**, atau jelaskan langsung 0,35=35/100=35%. Semua kemunculan notasi ×100 yang dimaksudkan untuk konversi harus diperbaiki menjadi ×100 lalu menambahkan simbol % pada hasil.
 
 ### 16.5 Gerbang PASS dan remediasi
 PASS bila siswa dapat menjelaskan persen sebagai per seratus; mengubah pecahan sederhana ↔ desimal ↔ persen; membaca nilai tempat; membedakan desimal berhingga dan berulang; dan menyatakan apakah hasil eksak atau pendekatan. Jika gagal nilai tempat, gunakan tabel desimal/petak 100. Jika gagal pembagian, remediasi pembagian. Jika gagal persen, kembali ke makna per seratus dan pecahan penyebut 100. Jika pembulatan, latih notasi = versus ≈.
@@ -476,7 +476,7 @@ PASS bila siswa dapat menjelaskan persen sebagai per seratus; mengubah pecahan s
 ### 16.8 Audit contoh dan latihan
 - 3/4=0,75=75%; 0,4=2/5=40%; 35%=7/20; 3/8=0,375=37,5%; 125%=1,25=5/4=1 1/4 — semua nilai benar.
 - Latihan 1–6 dan kunci benar: 7/10=0,7=70%; 0,25=1/4=25%; 60%=3/5=0,6; 3/5=0,6=60%; 0,08=8%; 9/4=2 1/4.
-- Koreksi notasi kritis: semua rumus konversi desimal ke persen harus menggunakan ×100 (bukan ×100%) dan menambahkan simbol persen pada hasil. Persen ke pecahan tetap p%=p/100.
+- Koreksi notasi kritis: semua rumus konversi desimal ke persen harus menggunakan ×100 (bukan ×100) dan menambahkan simbol persen pada hasil. Persen ke pecahan tetap p%=p/100.
 - 3/8 menghasilkan desimal berhingga karena 3/8=0,375; 1/3 menghasilkan desimal berulang. Jangan menyebut desimal berulang yang dibulatkan sebagai nilai eksak.
 
 ### 16.9 Keputusan strategi dan gap
@@ -492,7 +492,7 @@ PASS bila siswa dapat menjelaskan persen sebagai per seratus; mengubah pecahan s
 |---|---|---|
 | Cakupan TKA | PASS | Relasi pecahan sederhana, desimal, persen tepat. |
 | Akurasi nilai | PASS | Semua contoh dan latihan dihitung ulang. |
-| Notasi konversi persen | FAIL sebelum koreksi; wajib diperbaiki | ×100% adalah notasi keliru untuk menghasilkan angka persen; gunakan ×100 lalu beri simbol %. |
+| Notasi konversi persen | FAIL sebelum koreksi; wajib diperbaiki | ×100 adalah notasi keliru untuk menghasilkan angka persen; gunakan ×100 lalu beri simbol %. |
 | Eksak vs pendekatan | PASS dengan koreksi | 1/3 berulang; 0,33 hanya pendekatan. |
 | Urutan Ditanyakan–Diketahui | PARTIAL | Struktur baru disediakan; seluruh contoh lama perlu seragam. |
 | Prasyarat/PASS/remediasi | PARTIAL | Peta tersedia; subbab pembagian dan nilai tempat perlu materi remediasi lebih operasional. |
