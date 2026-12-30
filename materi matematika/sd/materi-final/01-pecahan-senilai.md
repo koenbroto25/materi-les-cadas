@@ -242,6 +242,9 @@ Alasannya, pembilang dan penyebut dikalikan bilangan yang sama sehingga nilai pe
 
 Pertanyaan guru: “Apa yang tetap?” (nilai/ukuran bagian yang diambil); “Apa yang berubah?” (banyak potongan dan ukuran setiap potongan); “Mengapa kedua bilangan harus dikenai operasi yang sama?”; “Bagaimana membuktikan bentuk paling sederhana?”
 
+
+**Pemeriksaan kesetaraan dengan perkalian silang.** Untuk penyebut b dan d yang tidak nol, a/b = c/d jika dan hanya jika a×d = c×b. Untuk pecahan positif, cara ini dapat dipakai sebagai pemeriksaan cepat terhadap klaim senilai. Alasannya: kedua pecahan dikalikan dengan bd yang sama dan tidak nol sehingga diperoleh pembilang silang yang harus sama. Namun, pemeriksaan silang tidak menggantikan model batang/garis bilangan saat siswa pertama kali membangun makna pecahan. Contoh: 3/4 dan 9/12 senilai karena 3×12 = 4×9 = 36. Kontra-contoh: 3/4 dan 8/12 tidak senilai karena 3×12=36 sedangkan 4×8=32.
+
 ### 15.3 Contoh kerja tambahan
 
 **Contoh A — penyebut target.** Bentuk pecahan senilai dengan 5/6 yang penyebutnya 30.
