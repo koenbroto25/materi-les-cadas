@@ -1865,8 +1865,8 @@ Tabel tersebut adalah format penjelasan, bukan kewajiban bahwa setiap soal memil
 | Audit matematis seluruh butir | NOT COMPLETE | Sampel dan temuan tersedia; belum seluruh contoh/opsi/jawaban diverifikasi satu per satu. |
 | Audit pedagogi semua subbab | NOT COMPLETE | Kerangka dan matriks strategi tersedia; implementasi per bab belum dilakukan. |
 | Uji efektivitas/waktu pada siswa | NOT TESTED | Tidak ada klaim metode tercepat atau paling efektif. |
-| Materi bab SD 1.1–1.3 | DRAF DIBUAT — BELUM FINAL | Tiga dokumen awal sudah dibuat di `sd/materi-final/`; belum lulus audit prompt per bab, provenance HTML mentah masih blocker, dan visual belum final. Lihat indeks batch awal di bawah. |
-| Prompt audit SD 1.1–1.3 | DIBUAT | Tiga prompt khusus tersedia di `sd/prompt-audit/`; prompt bukan bukti bahwa audit sudah dilaksanakan. |
+| Materi bab SD 1.1–1.6 | DRAF DIBUAT — BELUM FINAL | Enam dokumen awal telah dibuat dalam dua batch; belum lulus audit rinci per bab, provenance HTML mentah masih blocker, dan visual belum final. Lihat indeks batch 1 dan 2 di bawah. |
+| Prompt audit SD 1.1–1.6 | DIBUAT | Enam prompt khusus tersedia di `sd/prompt-audit/`; prompt bukan bukti bahwa audit sudah dilaksanakan. |
 | Materi final SMP per bab | NOT STARTED | Dikerjakan setelah alur SD atau sesuai keputusan pengguna. |
 | Bank soal final terintegrasi | NOT STARTED | Harus diturunkan dari dokumen final bab dan diverifikasi. |
 | H5P/LMS | NOT STARTED | Tetap menunggu persetujuan terpisah. |
@@ -1883,6 +1883,22 @@ Tabel tersebut adalah format penjelasan, bukan kewajiban bahwa setiap soal memil
 **Ringkasan batch:** enam file dibuat pada branch main pada 30 Desember 2026. Ketiga dokumen materi berstatus draf, bukan materi final. Tiga prompt audit sudah disediakan untuk audit berikutnya. Portal resmi TKA SD diperiksa kembali pada tanggal tersebut dan masih menyebut pecahan senilai menggunakan gambar/simbol, perbandingan/pengurutan pecahan, serta relasi pecahan sederhana–desimal–persen. Contoh baru di dokumen bab merupakan materi/simulasi Les Cadas, bukan soal resmi.
 
 **Blocker batch:** (1) file HTML mentah/orisinal belum tersedia untuk verifikasi provenance sesuai §19; (2) aset visual final belum dibuat/diverifikasi; (3) audit per bab dengan prompt khusus belum dilaksanakan; (4) uji pada siswa belum dilakukan. Tidak ada HTML yang diubah, branch lain yang dibuat, atau deployment/H5P yang dilakukan.
+
+### 30.9.2 Indeks batch kedua SD — 1.4 sampai 1.6
+
+| Subbab | Dokumen materi | Prompt audit | Status kerja |
+|---|---|---|---|
+| 1.4 Operasi Bilangan Cacah | [04-operasi-bilangan-cacah.md](sd/materi-final/04-operasi-bilangan-cacah.md) | [04-prompt-audit-operasi-bilangan-cacah.md](sd/prompt-audit/04-prompt-audit-operasi-bilangan-cacah.md) | DRAF DIBUAT; audit per bab ditunda sesuai ritme batch |
+| 1.5 Operasi Bilangan Pecahan | [05-operasi-bilangan-pecahan.md](sd/materi-final/05-operasi-bilangan-pecahan.md) | [05-prompt-audit-operasi-bilangan-pecahan.md](sd/prompt-audit/05-prompt-audit-operasi-bilangan-pecahan.md) | DRAF DIBUAT; audit per bab ditunda sesuai ritme batch |
+| 1.6 KPK, FPB, dan Faktor | [06-kpk-fpb-dan-faktor.md](sd/materi-final/06-kpk-fpb-dan-faktor.md) | [06-prompt-audit-kpk-fpb-dan-faktor.md](sd/prompt-audit/06-prompt-audit-kpk-fpb-dan-faktor.md) | DRAF DIBUAT; audit per bab ditunda sesuai ritme batch |
+
+**Riset dan keputusan batch:** Perka BSKAP 047/H/AN/2025 dan portal resmi TKA SD diperiksa kembali. Operasi empat hitung bilangan cacah serta kelipatan/faktor/KPK/FPB termasuk cakupan eksplisit. Operasi pecahan dibatasi pada tambah/kurang pecahan dan kali/bagi pecahan dengan bilangan asli; perkalian pecahan dengan pecahan dan pembagian pecahan dengan pecahan tidak dimasukkan ke materi inti. Contoh resmi portal yang relevan ditinjau: konteks kebutuhan dus buku untuk beberapa kelas (operasi gabungan), pembagian batang 320 cm menjadi potongan 15 cm (interpretasi sisa), dan jadwal tiga sekolah dengan interval 2, 3, 4 minggu (KPK 12 minggu). Contoh resmi diberi label sumber dan tidak diklaim sebagai soal buatan Les Cadas.
+
+CP Matematika Fase C dari Kepka BSKAP 046/H/KR/2025 digunakan hanya sebagai pendukung kedalaman/prasyarat: number sense bilangan cacah sampai 1.000.000, operasi bilangan cacah sampai 100.000, KPK/FPB, penjumlahan/pengurangan pecahan, dan perkalian/pembagian pecahan dengan bilangan asli. Angka CP tidak dinyatakan sebagai batas maksimum soal TKA.
+
+**Pedagogi yang dipakai:** representasi konkret/semi-konkret, bahasa matematika eksplisit, pemodelan masalah, contoh kerja dan analisis kesalahan. Rujukan IES/WWC 2021 mendukung instruksi sistematis, bahasa matematika, representasi, garis bilangan, dan pengajaran soal cerita. Rujukan ini mendukung cara mengajar, bukan menetapkan cakupan TKA.
+
+**Blocker batch:** (1) HTML mentah/orisinal belum tersedia untuk verifikasi provenance penuh; (2) visual final belum dibuat/diverifikasi; (3) audit per bab sengaja ditunda sampai semua materi awal SD selesai dibuat; (4) uji siswa belum dilakukan. Tidak ada HTML yang diubah, branch selain main yang dibuat, atau deployment/H5P dilakukan.
 
 ### 30.10 Gerbang penerimaan dokumen induk dan dokumen final bab
 
@@ -1915,7 +1931,7 @@ Satu dokumen bab yang gagal pada satu gerbang kritis tidak boleh diberi label fi
 
 1. Bagian §30 ini menjadi ketentuan terbaru dan **menggantikan aturan lama yang bertentangan** pada §1, §9–§10, §12, §27, dan §28.
 2. Dokumen induk ini menjadi **LAYAK BERSYARAT sebagai standar global** setelah pembaruan ini; tidak boleh disebut bahwa semua materi SD/SMP telah final.
-3. Batch awal SD 1.1–1.3 telah dibuat sebagai draf beserta tiga prompt audit khusus; pekerjaan berikutnya adalah menjalankan audit per bab dan menutup blocker sebelum memberi status materi final.
+3. Dua batch awal SD 1.1–1.6 telah dibuat sebagai draf beserta enam prompt audit khusus. Sesuai ritme kerja yang dipilih pemilik materi, lanjutkan penyusunan batch materi berikutnya sebelum memulai audit rinci per bab.
 4. Setiap file bab harus berupa materi final mandiri dengan audit terintegrasi, bukan hanya laporan temuan.
 5. Tidak dibuat laporan batch terpisah; ringkasan batch, tautan, dan status ditambahkan ke dokumen induk.
 6. HTML sumber tidak diubah. Karena §19, raw HTML asli harus diperiksa dari unggahan asli yang valid, bukan file hasil ekstraksi GitHub.
