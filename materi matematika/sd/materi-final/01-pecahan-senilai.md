@@ -147,3 +147,66 @@ Level kognitif adalah kemungkinan pemetaan, bukan klaim bahwa setiap indikator s
 1. Kerangka TKA Matematika SD/MI, portal resmi Pusat Asesmen Pendidikan: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
 2. Peraturan Kepala BSKAP Nomor 047/H/AN/2025, Kerangka Asesmen TKA SD/MI dan SMP/MTs: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
 3. Dokumen acuan utama Les Cadas: `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`, §4, §28, §30.
+
+
+---
+
+## 14. Addendum standar terbaru §30.12 — revisi 0.2
+
+> Status: **DRAF REVISI TERSTRUKTUR — belum lulus audit desain dan belum diuji pada siswa.**
+
+### 1. Acuan dan fungsi sumber
+- Normatif TKA: Perka BSKAP 047/H/AN/2025 (https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf) dan portal resmi SD (https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/); dipakai untuk kompetensi eksplisit, bukan menebak batas digit.
+- Kurikulum: CP Matematika Fase C, Kepka BSKAP 046/H/KR/2025 (https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf); konteks CP, bukan batas maksimum TKA.
+- Pedagogi: Panduan Mata Pelajaran Matematika 2025 (https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf); IES/WWC https://ies.ed.gov/ncee/WWC/PracticeGuide/15/Published; EEF https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3. Referensi pendukung, bukan aturan TKA Indonesia.
+
+### 2. Provenance materi awal HTML
+Sumber: materi matematika/rangkuman materi tka matematika SD.html, subbab 0.1. Peta berikut ditelusuri dari teks hasil ekstraksi/salinan repo. Kesamaan dengan HTML mentah/orisinal **belum diverifikasi**; status raw provenance **BLOCKED/UNVERIFIED** sampai file asli dibandingkan. HTML tidak diubah.
+
+| Bagian | Identitas butir | Isi awal yang ditelusuri | Keputusan |
+|---|---|---|---|
+| Ringkasan materi | Ringkasan | Analogi pizza 1/2 = 2/4; aturan mengalikan/membagi pembilang dan penyebut dengan bilangan sama | DIPERTAHANKAN lalu diperjelas: bagian harus sama besar; faktor pengali/pembagi harus sama dan bukan nol. |
+| Soal 1 | Soal 1 | Pecahan senilai 1/3; opsi 2/5, 2/6, 3/8, 2/7; langkah ×2; tips kali silang | DIPERTAHANKAN; jawaban 2/6. Tips kali silang diberi syarat penyebut positif dan bukti. |
+| Soal 2 | Soal 2 | Sederhanakan 6/8; langkah bagi 2; tips gunakan FPB | DIPERTAHANKAN; 6/8 = 3/4; jelaskan FPB. |
+| Soal 3 | Soal 3 | Pecahan senilai 3/4; opsi 6/10, 9/12, 5/8, 12/15; tips kali silang | DIPERTAHANKAN; jawaban 9/12, diverifikasi dengan pembagian oleh 3. |
+
+### 3. Penyelesaian lengkap dan alasan matematis untuk butir HTML
+1. HTML Soal 1: (1×2)/(3×2)=2/6. Nilai tetap karena pembilang dan penyebut dikalikan faktor sama bukan nol. Cek: 1×6=3×2=6; opsi 2/6.
+2. HTML Soal 2: FPB(6,8)=2. (6÷2)/(8÷2)=3/4. Cek balik 3×2=6 dan 4×2=8; FPB(3,4)=1.
+3. HTML Soal 3: 9/12 disederhanakan dengan membagi keduanya oleh 3 menjadi 3/4. Alternatif cek: 3×12=4×9=36. Kali silang adalah uji kesetaraan, bukan pengganti model visual.
+
+### 4. Prasyarat
+Memaknai pecahan sebagai bagian dari keseluruhan yang dibagi sama besar; membaca pembilang/penyebut; perkalian dan pembagian bilangan asli; faktor dan FPB sederhana.
+
+### 5. Penjelasan guru siap disampaikan
+“Kita membandingkan nilai, bukan tampilan angkanya. Satu utuh yang dibagi 2 lalu diambil 1 bagian sama nilainya dengan satu utuh yang dibagi 4 lalu diambil 2 bagian. Banyak bagian dan ukuran bagian berubah bersama, tetapi nilai bagian dari keseluruhan tetap sama.” Gunakan pita pecahan sejajar lalu simbol 1/2=2/4.
+
+### 6. Matriks batas resmi, CP, dan desain latihan
+| Dimensi | Batas resmi TKA | CP/kurikulum | Batas desain latihan Les Cadas (usulan, belum diuji) | Pengayaan |
+|---|---|---|---|---|
+| Penyebut/pembilang | Pecahan senilai dengan gambar dan simbol; maksimum digit tidak dinyatakan eksplisit. | CP Fase C mendukung kompetensi bilangan; bukan batas maksimum TKA. | Inti awal: pembilang/penyebut 1–2 digit, penyebut 2–12, faktor pengali/pembagi 2–5; dipilih agar fokus pada invariansi nilai. | Penyebut lebih besar atau transformasi berurutan. |
+| Representasi | Gambar dan simbol disebut eksplisit. | Panduan Matematika 2025 sebagai konteks pedagogi. | Pita/area dan simbol dipasangkan; garis bilangan sebagai penguatan. | Pembuktian umum dengan variabel. |
+| Banyak langkah | Tidak ditetapkan eksplisit. | Bukan batas TKA. | 1–2 transformasi per butir inti. | Rantai transformasi lebih panjang. |
+Semua rentang desain adalah usulan internal untuk ditinjau, bukan standar resmi atau hasil uji.
+
+### 7. Validitas strategi/cara cepat
+- Mengalikan/membagi pembilang dan penyebut dengan faktor sama: (a×k)/(b×k)=a/b untuk b≠0 dan k≠0; untuk bentuk pecahan standar gunakan penyebut positif.
+- Kali silang untuk a/b=c/d sah bila b,d positif: kesetaraan setara dengan ad=bc. Ajarkan setelah makna visual.
+- Membagi dengan FPB memperkecil angka dalam satu langkah; cek hasil tidak dapat disederhanakan lagi.
+
+### 8. Efektivitas
+Status: **BELUM DIUJI PADA SISWA**. Tidak ada klaim waktu tercepat, efektivitas, peningkatan akurasi, atau peningkatan pemahaman. Pilot kelak wajib mengukur: (a) waktu mulai–selesai per butir dengan aturan seragam; (b) akurasi/skor per jenis; (c) jenis dan frekuensi kesalahan; (d) pemahaman melalui alasan lisan/tertulis dan representasi; (e) retensi bila ada tes tunda; (f) transfer ke konteks baru dengan struktur matematika sama. Catat jumlah/karakteristik peserta, instrumen, kondisi, pembanding bila ada, hasil agregat, variasi, dan keterbatasan.
+
+### 9. Matriks status sementara delapan dimensi
+| Dimensi | Status | Bukti/catatan |
+|---|---|---|
+| Acuan resmi/kurikulum/pedagogi | PARTIAL | Sumber terdaftar; pemetaan klaim per bagian masih perlu audit rinci. |
+| Provenance HTML asli | BLOCKED | Teks ekstraksi repo tersedia; raw HTML asli belum diverifikasi. |
+| Penyelesaian dan alasan | PARTIAL | Butir HTML utama dihitung ulang; semua butir lain wajib dihitung ulang. |
+| Prasyarat | PARTIAL | Prasyarat dicatat; diagnostik dan progresi perlu diuji. |
+| Penjelasan guru | PARTIAL | Naskah ditambahkan; perlu review guru/visual. |
+| Batas kompleksitas | PARTIAL | Batas resmi dipisahkan dari CP dan usulan desain; usulan belum disahkan/uji. |
+| Cara cepat | PARTIAL | Syarat dan cek dicatat; seluruh kasus batas perlu audit. |
+| Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
+
+**Status bab tetap: DRAF REVISI — BELUM LULUS AUDIT DESAIN.**
