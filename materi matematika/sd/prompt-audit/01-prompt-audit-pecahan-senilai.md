@@ -1,94 +1,102 @@
-# PROMPT AUDIT BAB 1.1 — PECAHAN SENILAI
+# PROMPT AUDIT SUBSTANTIF BAB 1.1 — Pecahan Senilai
 
-> Gunakan dokumen ini sebagai instruksi kerja audit. Jangan mengubah standar global atau memperluas cakupan TKA berdasarkan asumsi.
+## Mandat dan standar yang mengikat
+Lakukan audit matematis, kurikuler, pedagogis, editorial, dan kelengkapan secara independen. Jangan memberi PASS hanya karena file memiliki heading atau checklist. Materi yang dangkal harus diperdalam menjadi naskah yang dapat dipakai guru dan siswa. Edit dokumen materi target secara langsung; jangan membuat laporan audit terpisah.
 
-## Konteks dan sumber wajib
-Anda bertugas mengaudit dokumen:
-`materi matematika/sd/materi-final/01-pecahan-senilai.md`
+**Target:** `materi matematika/sd/materi-final/01-pecahan-senilai.md.md`  
+**Acuan global:** `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`  
+**Branch:** `main` saja.  
+**Sumber internal:** `materi matematika/rangkuman materi tka matematika SD.html`, subbab 1.1.  
+**Status awal:** draf; jangan menganggap hasil kerja sebelumnya sudah lulus.
 
-Sebelum mengaudit, baca utuh dokumen acuan utama:
-`materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`
-Utamakan §4 (Audit cakupan materi SD), §6.1 (temuan konkret SD), §18 (matriks cakupan), §28 (protokol audit), dan §30 (standar kelayakan dokumen bab). Jika isi acuan utama berubah, ikuti versi branch `main) yang paling baru.
+Baca utuh §4, §6.1, §7–§10, §13, §18.1, §22–§25, §28, §30.5–§30.12, dan catatan batch yang relevan. Baca seluruh target, seluruh prompt lama, serta bagian HTML subbab yang tersedia. Periksa sumber resmi aktual sebelum membuat klaim cakupan.
 
-Sumber pembanding:
-- Portal resmi TKA SD: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
-- Perka BSKAP 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
-- Materi awal repo: `materi matematika/rangkuman materi tka matematika SD.html`, bagian 1.1. Jangan menganggap blob repo pasti identik dengan file HTML mentah/orisinal; jika file mentah tidak tersedia, catat keterbatasan provenance.
+## Hierarki sumber wajib
+1. Perka BSKAP 047/H/AN/2025 dan portal resmi TKA SD: norma cakupan/kompetensi/level/bentuk soal.
+2. Kepka BSKAP 046/H/KR/2025 dan CP Matematika: urutan, kedalaman, prasyarat; bukan otomatis batas maksimum TKA.
+3. Panduan Mata Pelajaran Matematika 2025: implementasi dan pedagogi kurikulum.
+4. IES/WWC dan EEF yang relevan: dukungan pedagogi, bukan norma TKA.
+5. HTML sumber: provenance materi internal, bukan otoritas kebenaran matematika.
+6. Analisis matematis independen: verifikasi definisi, langkah, strategi, soal, opsi, dan kunci.
 
-## Mandat audit
-Audit bab 1.1 secara matematis, pedagogis, cakupan, dan kelengkapan dokumen. Pertahankan topik inti: **pecahan senilai menggunakan gambar dan simbol matematika**. Jangan menggeser bab ini menjadi operasi pecahan umum atau topik SMP.
+Pisahkan sumber normatif, kurikulum, pedagogi, materi internal, dan analisis mandiri. Catat judul/nomor/tahun/penerbit/tautan/bagian/fungsi sumber. Jangan mengutip sumber yang tidak dibaca.
 
-## Langkah audit wajib
-1. **Baca acuan utama terlebih dahulu.** Jangan meminta pengguna mengulang standar yang sudah tercantum di sana.
-2. **Audit cakupan.** Klasifikasikan setiap subtopik sebagai inti TKA eksplisit, prasyarat/pendukung, pengayaan, atau di luar cakupan. Jangan mengarang batas angka resmi yang tidak ditetapkan sumber.
-3. **Audit provenance.** Bedakan isi sumber HTML yang dapat diverifikasi, materi baru, adaptasi, dan contoh simulasi Les Cadas. Jangan mengklaim audit HTML mentah jika yang tersedia hanya blob repo.
-4. **Audit matematika.** Periksa setiap definisi, notasi, persamaan, langkah, contoh, latihan, kunci, dan pembahasan. Hitung ulang secara independen. Periksa syarat penyebut tidak nol dan faktor pengali/pembagi tidak nol. Pastikan pembilang dan penyebut dikenai operasi yang sama.
-5. **Audit representasi.** Pastikan model gambar/batang menggunakan keseluruhan yang sama ukuran, bagian sama besar, dan jumlah bagian yang diarsir tepat. Garis bilangan harus menempatkan pecahan senilai pada titik yang sama. Tandai gambar yang belum tersedia atau ambigu.
-6. **Audit pedagogi.** Periksa tujuan terukur, prasyarat, diagnostik, urutan konkret–visual–simbolik, naskah guru, contoh terbimbing, miskonsepsi, remediasi, latihan, dan mastery check.
-7. **Audit solusi.** Setiap contoh harus memuat pemahaman masalah, strategi dan alasan, langkah tanpa lompatan, hasil antara, jawaban akhir, dan pemeriksaan independen.
-8. **Audit efisiensi.** Jangan menyebut metode “lebih cepat” tanpa pembandingan yang sah. Bedakan langkah inti dan langkah yang mungkin dipersingkat setelah murid lancar.
-9. **Audit asesmen.** Cocokkan indikator dengan kompetensi TKA dan level kognitif resmi (Pengetahuan dan Pemahaman, Aplikasi, Penalaran). Bentuk soal dan stimulus harus sesuai. Jangan menyatakan contoh buatan sebagai soal resmi.
-10. **Audit kualitas bahasa dan aksesibilitas.** Gunakan bahasa Indonesia SD yang jelas, konsisten, tidak menyesatkan, dan tidak mengandalkan analogi yang merusak konsep.
-11. **Audit gerbang.** Bedakan LULUS AUDIT DESAIN dari TERUJI PADA SISWA. Jangan menyatakan efektivitas atau target waktu sebagai terbukti tanpa uji.
+## Delapan pertanyaan wajib §30.12 — masing-masing diberi status dan bukti
+1. **Acuannya dari mana?** Verifikasi kerangka TKA, CP, panduan 2025, konsep matematika dan pedagogi. Buat peta klaim → sumber → bagian → fungsi.
+2. **Materi awal berasal dari mana?** Petakan setiap definisi, contoh, soal, tips, rumus, dan visual HTML ke dokumen revisi. Beri status DIPERTAHANKAN, DIREVISI, DIKEMBANGKAN, DIPINDAHKAN, TIDAK DIGUNAKAN, atau BELUM DAPAT DIVERIFIKASI. Jangan mengarang nomor/identitas.
+3. **Bagaimana menyelesaikannya?** Hitung ulang setiap contoh, latihan, opsi, dan kunci. Untuk tiap butir tulis diketahui/ditanya → model → strategi dan alasan → semua langkah/jawaban antara → satuan/interpretasi → pemeriksaan.
+4. **Apa prasyaratnya?** Kelompokkan wajib master, perlu lancar, penguat, pengayaan; beri alasan, indikator penguasaan, diagnostik, dan remediasi.
+5. **Bagaimana menjelaskannya?** Susun naskah guru yang dapat langsung dipakai; hubungan konkret–representasi–simbol, pertanyaan pemandu, respons yang diharapkan, contoh kerja, miskonsepsi, dan respons guru.
+6. **Seberapa jauh batas soalnya?** Buat matriks terpisah: batas resmi TKA, CP/kurikulum, dan desain latihan internal. Jika sumber resmi tidak menyebut limit, tulis persis: “Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa.” Semua rentang internal diberi alasan dan status sementara.
+7. **Apakah cara cepatnya sahih?** Untuk tiap strategi: dasar/bukti, syarat/domain, contoh valid, contoh gagal/kontra-contoh, batas, alternatif umum, cek jawaban, dan jumlah keputusan matematis. Klaim efisiensi hanya kandidat sampai diuji.
+8. **Apakah efektif?** Tanpa pilot: BELUM DIUJI PADA SISWA. Rancang metrik waktu (definisi mulai/selesai), akurasi, pola kesalahan, penjelasan/representasi, retensi bila diukur, dan transfer; catat peserta, instrumen, kondisi, pembanding, keterbatasan.
 
-## Fokus khusus bab 1.1
-- Pastikan konsep “nilai yang sama” dijelaskan, bukan hanya prosedur kali/bagi.
-- Bandingkan representasi 1/2 = 2/4 = 4/8 dengan keseluruhan sama.
-- Periksa bahwa perkalian/pembagian pembilang dan penyebut menggunakan bilangan yang sama dan bukan nol.
-- Pastikan penyederhanaan menghasilkan bentuk paling sederhana bila itu diminta.
-- Periksa bahwa cara kali silang (jika ada) hanya alat verifikasi/alternatif yang dijelaskan, bukan pengganti model konseptual.
-- Hindari klaim bahwa pecahan senilai ditentukan oleh tampilan angka semata.
+## Kartu audit 12 komponen §28.2
+Beri PASS / PARTIAL / FAIL / BLOCKED dengan bukti dan tindakan pada:
+1. Identitas dan cakupan.
+2. Peta sumber.
+3. Inventaris isi awal.
+4. Audit kebenaran definisi/notasi/rumus/domain/satuan/stimulus.
+5. Prosedur penyelesaian.
+6. Prasyarat wajib master.
+7. Penjelasan untuk siswa.
+8. Batas kompleksitas/angka.
+9. Strategi dan alternatif.
+10. Uji variasi: rutin, variasi, batas, transfer/penalaran.
+11. Keputusan revisi per unsur.
+12. Status dan gap.
 
-## Keluaran yang harus diterapkan
-Edit langsung dokumen bab yang sama dengan mempertahankan riwayat singkat revisi. Tambahkan/benahi:
-- status dan ringkasan temuan,
-- peta cakupan,
-- hasil verifikasi matematika,
-- koreksi pedagogis,
-- daftar visual yang wajib dibuat/diverifikasi,
-- kisi-kisi dan kunci yang telah dicek,
-- daftar blocker yang belum dapat diselesaikan.
+## Standar kedalaman materi §30.6–§30.7
+Materi tidak boleh berhenti pada definisi singkat + beberapa contoh + 5 soal. Pastikan ada:
+- konsep dan alasan matematis, bukan mantra prosedural;
+- urutan pengajaran yang jelas dan sesuai prasyarat;
+- naskah guru dengan pertanyaan pemandu dan kemungkinan respons siswa;
+- sekurang-kurangnya beberapa contoh kerja yang mewakili semua subtipe utama (jumlah ditentukan cakupan, bukan angka kosmetik);
+- langkah 0 memahami, langkah memilih model, setiap operasi dan jawaban antara, cek, jawaban dengan interpretasi;
+- latihan bertingkat fondasi–aplikasi–penalaran/transfer dengan kunci dan pembahasan penuh;
+- variasi representasi dan konteks yang relevan;
+- miskonsepsi: sumber kesalahan, diagnosis, respons guru, latihan pemulihan;
+- rubrik mastery dan remediasi/pengayaan;
+- spesifikasi visual/diagram yang harus dibuat, dengan legenda dan pemeriksaan anti-ambigu;
+- batas kompleksitas per dimensi, bukan angka universal;
+- kisi-kisi dengan kompetensi, indikator, stimulus, bentuk respons, level kognitif dan alasan;
+- status audit dan riwayat revisi.
 
-Gunakan status:
-- **LULUS AUDIT DESAIN** hanya jika semua pemeriksaan desain wajib lolos.
-- **LULUS BERSYARAT** jika ada blocker non-kritis yang dinyatakan jelas.
-- **BELUM LULUS** jika ada kesalahan matematika, cakupan, atau pedagogi kritis.
-- **TERUJI PADA SISWA** hanya setelah ada bukti uji nyata; jangan menyamakan dengan lulus audit desain.
+Jangan menambah soal hanya demi jumlah. Tiap soal harus menguji indikator yang berbeda atau variasi penting. Semua kunci diverifikasi independen.
+
+## Fokus audit khusus bab
+Periksa kesamaan nilai, representasi batang/luas/garis bilangan, keseluruhan yang sama, partisi sama besar, faktor pengali/pembagi, pecahan paling sederhana, missing numerator/denominator, dan klaim senilai yang salah.
+
+## Pemeriksaan TKA dan bentuk soal
+- Pastikan label soal resmi hanya untuk butir yang benar-benar ada pada sumber pemerintah dan seluruh stimulus visualnya dapat dibaca.
+- Bedakan contoh resmi, adaptasi dari contoh resmi, dan simulasi Les Cadas.
+- Jangan memaksakan bentuk PG/PGK jika tidak cocok; jelaskan bentuk respons yang relevan.
+- Petakan Knowing & Understanding, Applying, Reasoning dengan alasan proses berpikir; satu indikator dapat muncul pada beberapa level.
+- Jangan mengklaim prediksi frekuensi soal.
+
+## Gerbang batas kompleksitas
+Untuk setiap dimensi relevan, tabelkan: pernyataan resmi, bukti, batas CP, desain inti internal, variasi/pengayaan, alasan dan status validasi. Jangan mengubah rentang CP menjadi limit TKA. Jangan mengklaim target waktu 1/1,5/2/2,5 menit sebagai standar.
+
+## Provenance dan visual
+Gunakan salinan HTML repo sebagai bahan telusur yang tersedia; catat RAW BYTE BELUM DIVERIFIKASI. Ini catatan provenance, bukan alasan menghentikan audit desain. Setiap gambar yang tidak tersedia harus diberi spesifikasi visual lengkap dan status BELUM ADA ASET; jangan mengarang seolah gambar telah dibuat atau diverifikasi.
+
+## Keluaran wajib di dokumen materi
+1. Revisi substansial materi di tempat yang relevan; jangan hanya menambah checklist.
+2. Matriks 8 pertanyaan dengan PASS/PARTIAL/FAIL/BLOCKED dan bukti.
+3. Kartu audit 12 komponen.
+4. Inventaris provenance dan keputusan per unsur HTML.
+5. Daftar hitung ulang seluruh contoh/latihan/opsi/kunci.
+6. Matriks batas TKA vs CP vs desain internal.
+7. Daftar strategi, syarat, kontra-contoh, alternatif dan cek.
+8. Rencana uji siswa tanpa klaim efektivitas.
+9. Gap tersisa, pemilik tindakan (jika diketahui), dan status.
+10. Riwayat revisi singkat.
+
+## Status akhir yang diizinkan
+- LULUS AUDIT DESAIN hanya jika semua gap kritis tertutup dan delapan pertanyaan PASS atau pengecualian diterima secara eksplisit.
+- LULUS BERSYARAT hanya jika tidak ada kesalahan matematika/ruang lingkup kritis, tetapi gap nonkritis/visual masih terbuka dan dinyatakan jelas.
+- BELUM LULUS jika materi masih dangkal, perhitungan belum lengkap, atau gap kritis tersisa.
+- Efektivitas tetap BELUM DIUJI PADA SISWA sampai ada pilot nyata.
 
 ## Batas tindakan
-- Jangan mengubah dokumen acuan utama kecuali memperbarui indeks/status bab sesuai hasil nyata.
-- Jangan membuat laporan audit bab terpisah; hasil audit harus menyatu ke dokumen bab.
-- Jangan mengubah file HTML sumber.
-- Jangan membuat branch baru; gunakan `main` saja.
-- Jangan melakukan deployment, provisioning cloud, atau membuat H5P.
-- Jangan mengklaim perubahan berhasil sebelum memverifikasi file hasil fetch kembali dari GitHub.
-
-## Checklist akhir
-- [ ] Acuan utama dibaca dan standar §28/§30 diterapkan.
-- [ ] Cakupan eksplisit TKA tidak melebar.
-- [ ] Semua operasi dan jawaban dihitung ulang.
-- [ ] Representasi visual benar dan tidak ambigu.
-- [ ] Tujuan, prasyarat, penjelasan, contoh, latihan, dan remediasi lengkap.
-- [ ] Sumber resmi, sumber awal, dan materi baru dibedakan.
-- [ ] Status audit dan status uji siswa dipisahkan.
-- [ ] Dokumen bab diverifikasi kembali di branch `main`.
-
-
-## Addendum wajib — standar acuan terbaru §30.12
-Audit wajib menjawab delapan pertanyaan secara eksplisit:
-1. **Acuan:** verifikasi Kerangka TKA (Perka BSKAP 047/H/AN/2025 dan portal SD), CP Matematika Fase C (Kepka BSKAP 046/H/KR/2025), Panduan Mata Pelajaran Matematika 2025, serta referensi konsep/pedagogi yang relevan. Catat bagian, fungsi sumber, URL, tanggal pemeriksaan; pisahkan normatif dan pedagogi.
-2. **Provenance HTML:** cocokkan file sumber SD, subbab ini, nomor soal, contoh, tips, rumus, visual. Gunakan status DIPERTAHANKAN/DIREVISI/DIKEMBANGKAN/DIPINDAHKAN/TIDAK DIGUNAKAN/BLOCKED. Jangan mengarang nomor atau menganggap hasil ekstraksi repo identik dengan raw HTML asli.
-3. **Penyelesaian:** hitung ulang setiap contoh, latihan, opsi, dan kunci; tulis informasi → model → strategi/operasi → setiap langkah dan alasan → satuan/interpretasi → pemeriksaan.
-4. **Prasyarat:** validasi keterampilan prasyarat, urutan antar bab, dan diagnostik.
-5. **Penjelasan guru:** pastikan dapat langsung diucapkan; cek representasi konkret/visual/simbolik, pertanyaan pemandu, contoh kerja, miskonsepsi dan respons guru.
-6. **Batas soal:** matriks terpisah untuk batas resmi TKA, CP/kurikulum, dan batas desain internal. Jika batas digit/penyebut/jumlah operasi tidak dinyatakan resmi, tulis “tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa”. Usulan internal wajib beralasan dan berlabel.
-7. **Cara cepat:** bukti/dasar, syarat, contoh valid, kondisi gagal/kurang efisien, alternatif konseptual, dan cek jawaban; cari kontra-contoh.
-8. **Efektivitas:** tanpa pilot tulis BELUM DIUJI PADA SISWA. Rencanakan pengukuran waktu, akurasi, pola kesalahan, pemahaman (alasan/representasi), retensi bila diukur, transfer ke konteks baru; catat peserta, instrumen, kondisi, dan keterbatasan.
-
-### Sumber tambahan untuk dinilai
-- Panduan Mata Pelajaran Matematika 2025: https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf (panduan implementasi/pedagogi, bukan pengganti kerangka TKA).
-- IES/WWC, Developing Effective Fractions Instruction K–8 (2010): https://ies.ed.gov/ncee/WWC/PracticeGuide/15/Published (khusus pecahan, garis bilangan, alasan prosedur).
-- EEF, Improving Mathematics in Key Stages 2 and 3: https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3 (asesmen, representasi, worked examples, problem solving).
-
-### Keluaran dan batas tindakan
-Edit dokumen materi target yang sama; buat matriks PASS/PARTIAL/FAIL/BLOCKED dengan bukti dan tindakan. Jangan buat laporan audit terpisah. Jangan naikkan status ke LULUS AUDIT DESAIN sebelum gap kritis selesai. Efektivitas boleh NOT TESTED dengan protokol tersedia. HTML tidak diubah; hanya branch main; tidak membuat H5P, cloud provisioning, atau deployment. Fetch ulang setelah edit.
+Jangan mengubah HTML sumber; jangan membuat branch selain main; jangan deploy, membuat H5P, atau provision cloud. Jangan membuat laporan audit terpisah. Setelah mengedit, fetch ulang file target dan prompt, verifikasi branch main, heading, kunci, dan status.
