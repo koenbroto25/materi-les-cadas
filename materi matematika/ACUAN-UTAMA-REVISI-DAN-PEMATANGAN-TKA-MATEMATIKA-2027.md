@@ -2281,3 +2281,61 @@ Setiap materi memiliki 18 latihan berjenjang (fondasi, aplikasi, penalaran/trans
 - Langkah berikutnya: audit substantif tiga bab menggunakan prompt masing-masing; periksa setiap contoh, 18 latihan, jawaban, skala, satuan, dan visual; revisi langsung pada dokumen materi; lalu perbarui status di dokumen induk.
 - Setelah batch ini, seluruh 15 subbab SD telah memiliki dokumen materi dan prompt audit generasi awal. Tahap berikutnya adalah audit desain, bukan menyatakan semua materi SD telah final.
 - Tidak ada H5P, deployment, cloud provisioning, atau perubahan HTML sumber.
+
+
+## 30.20 Riset dan generasi batch awal SMP 1.1–1.3 (30 Desember 2026)
+
+### 30.20.1 Standar acuan yang dibaca ulang
+
+Sebelum generasi, dokumen acuan utama dibaca ulang pada bagian:
+- §9 dan §10: struktur unit materi dan standar bank soal;
+- §26.4: matriks teknik tambahan 17 subbab SMP, khususnya SMP 1.1 Sifat Bilangan, SMP 1.2 Estimasi, dan SMP 1.3 Rasio;
+- §28.1–§28.2: hierarki sumber dan kartu audit 12 komponen;
+- §29.4: cakupan materi dan konteks SMP;
+- §30.6–§30.7: standar isi materi final dan format penyelesaian;
+- §30.12: delapan pertanyaan audit wajib.
+
+Dokumen bab SD terakhir 3.2 Interpretasi Data dan prompt audit terakhir 3.2 dibaca ulang sebagai pola generasi terakhir. Struktur yang dipertahankan: dokumen mandiri; identitas dan status; cakupan TKA/CP/desain internal; sumber; tujuan terukur; prasyarat/diagnostik; konsep; naskah guru; contoh kerja dengan alasan; latihan fondasi/aplikasi/penalaran; kunci; miskonsepsi/remediasi; strategi dan batas; kisi-kisi; matriks delapan pertanyaan; kartu 12 komponen; dan prompt audit khusus.
+
+### 30.20.2 Riset sumber dan keputusan cakupan
+
+1. **Kerangka resmi TKA Matematika SMP — Pusat Asesmen Pendidikan.** https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+   - Elemen Bilangan, sub-elemen Bilangan Real, mencakup perbandingan dan sifat bilangan; operasi aritmetika; estimasi hasil perhitungan; faktorisasi prima; rasio (skala, proporsi, laju perubahan); serta perbandingan senilai dan berbalik nilai.
+   - Catatan cakupan bilangan meliputi bilangan bulat, rasional, irasional, berpangkat bulat, bentuk akar, dan notasi ilmiah.
+   - Tiga level kognitif adalah pengetahuan/pemahaman, aplikasi, dan penalaran. Halaman resmi juga memuat contoh soal untuk operasi, estimasi, faktorisasi, dan rasio.
+2. **Perka BSKAP No. 047/H/AN/2025**, Kerangka Asesmen TKA SD/MI dan SMP/MTs, bagian Matematika SMP. https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
+   - Acuan regulatif primer untuk muatan, kemampuan matematis, dan level kognitif.
+3. **Kepka BSKAP No. 046/H/KR/2025**, CP Matematika Fase D, elemen Bilangan. https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
+   - Fase D mencakup membaca/menulis/membandingkan bilangan bulat, rasional, irasional, desimal, pangkat bulat dan akar, notasi ilmiah; operasi aritmetika bilangan real; estimasi; dan rasio (skala, proporsi, laju perubahan).
+   - CP memberi konteks pembelajaran Fase D, bukan angka maksimum universal TKA.
+4. **Panduan Mata Pelajaran Matematika Fase A–F (2025)**, bagian Fase D/Bilangan. https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
+   - Digunakan sebagai pendukung urutan konsep, representasi, dan pembelajaran bilangan.
+5. **IES/WWC, Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students** (2015; revisi 2019). https://ies.ed.gov/ncee/wwc/practiceguide/20
+   - Mendukung analisis contoh terselesaikan, perhatian pada struktur representasi aljabar, dan pemilihan strategi alternatif. Ini sumber pedagogi, bukan norma TKA.
+6. **IES/REL Appalachia, Tools and Resources to Support Mathematics Learning — Solving Ratio Problems.** https://ies.ed.gov/rel-appalachia/2025/01/station-3-problem-solving-tools-and-resources
+   - Memberi contoh representasi double number line untuk penalaran rasio. Ini dukungan pedagogi, bukan sumber cakupan TKA.
+
+### 30.20.3 Keputusan desain per subbab
+
+- **SMP 1.1 Sifat Bilangan:** mengembangkan perbandingan/jenis bilangan dan sifat komutatif, asosiatif, distributif, identitas/invers, kompensasi, pengelompokan faktor, dan faktorisasi sederhana. Sifat pengurangan/pembagian yang tidak komutatif/asosiatif diberi kontra-contoh. Semua jenis bilangan dalam batasan TKA harus tetap diperhatikan; contoh latihan disusun bertahap.
+- **SMP 1.2 Estimasi:** membedakan hasil eksak, pembulatan, angka kompatibel, estimasi kasar/representatif, batas bawah/atas, dan tujuan estimasi termasuk anggaran. Tidak mengarang maksimum digit, toleransi galat, atau metode pembulatan resmi.
+- **SMP 1.3 Rasio:** mengembangkan rasio bagian-ke-bagian/seluruh, rasio senilai, unit rate, tabel rasio, diagram pita, double number line, skala, laju perubahan, serta senilai/berbalik nilai. Perkalian silang ditempatkan sebagai algoritma lanjutan setelah siswa menguji apakah hubungan benar-benar proporsional. Model pekerja-waktu harus menyatakan asumsi produktivitas dan pekerjaan tetap.
+
+### 30.20.4 File yang dibuat pada main
+
+| Subbab | Dokumen materi | Prompt audit | Status |
+|---|---|---|---|
+| SMP 1.1 Sifat Bilangan | `smp/materi-final/01-sifat-bilangan.md` | `smp/prompt-audit/01-prompt-audit-sifat-bilangan.md` | DRAF GENERASI 1.0 |
+| SMP 1.2 Estimasi | `smp/materi-final/02-estimasi.md` | `smp/prompt-audit/02-prompt-audit-estimasi.md` | DRAF GENERASI 1.0 |
+| SMP 1.3 Rasio | `smp/materi-final/03-rasio.md` | `smp/prompt-audit/03-prompt-audit-rasio.md` | DRAF GENERASI 1.0 |
+
+Setiap dokumen materi memuat 18 latihan berjenjang, contoh kerja, kunci pembahasan, prasyarat/diagnostik, strategi dan batas penggunaan, matriks batas TKA/CP/desain internal, kisi-kisi, matriks delapan pertanyaan, serta kartu audit 12 komponen. Setiap prompt khusus memerintahkan audit independen dan revisi langsung pada target yang sesuai.
+
+### 30.20.5 Pemeriksaan awal dan status
+
+- Enam file dibuat pada branch `main`; tidak dibuat branch lain.
+- Ketiga materi dan prompt audit masih berstatus **DRAF GENERASI 1.0 / BELUM DIAUDIT**. Generasi tidak disamakan dengan kelulusan audit.
+- Perlu audit item-level untuk seluruh contoh, 18 latihan per bab, kunci, sifat/domain, arah estimasi, asumsi rasio, konversi satuan, dan konsistensi editorial.
+- Semua latihan merupakan soal buatan Les Cadas, bukan soal resmi TKA. Contoh resmi yang ditampilkan pada portal hanya menjadi referensi kompetensi dan karakteristik, bukan disalin sebagai bank soal.
+- Langkah berikutnya mengikuti keputusan pengguna untuk menyelesaikan generasi seluruh bab TKA terlebih dahulu; audit tidak boleh dijadikan alasan menghentikan generasi bab berikutnya.
+- Tidak ada H5P, deployment, cloud provisioning, atau perubahan HTML sumber.
