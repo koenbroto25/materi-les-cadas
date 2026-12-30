@@ -152,6 +152,8 @@ Pertanyaan:
 | Garis bilangan dan titik uji | Definisi himpunan solusi | Memeriksa arah dan endpoint | Satu titik tidak membuktikan seluruh solusi, tetapi dapat menemukan kesalahan | Uji satu titik dalam dan satu di luar |
 | Gabungkan batas konteks | Irisan dua syarat | Panjang, kapasitas, anggaran, jumlah | Hasil aljabar bisa lebih luas dari domain | Periksa endpoint |
 
+**Kontra-contoh penting:** pada (2x-5>1), konstanta −5 tidak membuat tanda berbalik. Tambah 5 pada kedua ruas → 2x>6 → x>3. Tanda hanya berbalik jika kedua ruas dikali/dibagi bilangan negatif.
+
 **Head-to-head:** (-2x+6>10)
 
 - **Metode langsung:** kurangi 6 → −2x>4; bagi −2 dan balik tanda → x<−2.
