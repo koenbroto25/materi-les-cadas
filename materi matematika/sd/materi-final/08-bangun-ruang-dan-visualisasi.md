@@ -1,6 +1,6 @@
 # 2.2 Bangun Ruang dan Visualisasi
 
-**Jenjang:** SD/MI — materi TKA SD; konsep sifat bangun datar beririsan dengan CP Fase B menurut Panduan Matematika 2025  
+**Jenjang:** SD/MI — Fase C (konstruksi, dekomposisi, dan visualisasi bangun ruang)  
 **Status:** DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN; BELUM DIUJI PADA SISWA  
 **Versi:** 0.1  
 **Cakupan TKA:** konstruksi bangun ruang dan visualisasi spasial tampak depan, atas, samping; bentuk inti kubus, balok, dan gabungannya.
