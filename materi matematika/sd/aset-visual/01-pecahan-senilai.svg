@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520">
+<rect width="960" height="520" fill="#ffffff"/>
+<style>text{font-family:Arial,sans-serif;fill:#172033}.h{font-size:28px;font-weight:700}.t{font-size:20px}.s{font-size:16px}.bar{stroke:#172033;stroke-width:2;fill:none}.shade{fill:#8bb8e8}.line{stroke:#172033;stroke-width:3}</style>
+<text x="48" y="54" class="h">Pecahan senilai: 3/4 = 6/8</text>
+<text x="48" y="112" class="t">Tiga dari empat bagian</text>
+<g transform="translate(48 132)"><rect x="0" y="0" width="560" height="64" class="bar"/><rect x="0" y="0" width="420" height="64" class="shade"/><path d="M140 0V64 M280 0V64 M420 0V64" class="bar"/></g>
+<text x="48" y="250" class="t">Enam dari delapan bagian</text>
+<g transform="translate(48 270)"><rect x="0" y="0" width="560" height="64" class="bar"/><rect x="0" y="0" width="420" height="64" class="shade"/><path d="M70 0V64 M140 0V64 M210 0V64 M280 0V64 M350 0V64 M420 0V64 M490 0V64" class="bar"/></g>
+<text x="48" y="390" class="t">Kedua batang memiliki panjang keseluruhan yang sama.</text>
+<text x="48" y="432" class="s">Garis bilangan: kedua pecahan berada pada titik yang sama.</text>
+<line x1="80" y1="474" x2="840" y2="474" class="line"/><path d="M80 464V484 M270 464V484 M460 458V490 M650 464V484 M840 464V484" class="line"/>
+<circle cx="650" cy="474" r="8" fill="#2463a6"/><text x="68" y="506" class="s">0</text><text x="442" y="506" class="s">1/2</text><text x="632" y="506" class="s">3/4 = 6/8</text><text x="824" y="506" class="s">1</text>
+</svg>
