@@ -2684,3 +2684,53 @@ Mulai bagian ini, jangan gabungkan semua pekerjaan ke satu status “final/belum
 5. **Produksi H5P/LMS:** belum dimulai atau menunggu otorisasi.
 
 Penerimaan pedagogi oleh pengguna bukan pengganti pemeriksaan matematika. Sebaliknya, visual/H5P yang belum diproduksi bukan alasan menahan status final pedagogi dan desain naskah yang sudah diterima. Untuk batch SD 1.1–1.3, status desain tetap LULUS AUDIT DESAIN; jangan membuka ulang status tersebut kecuali ditemukan kesalahan substantif baru.
+
+---
+
+## 30.29 Finalisasi batch SD 1.4–1.6 dan pembaruan indeks aktif — 30 Desember 2026
+
+### 30.29.1 Keputusan status
+Dokumen materi SD 1.4, 1.5, dan 1.6 telah dirapikan menjadi satu naskah aktif per bab. Addendum revisi lama yang berulang dan saling membawa status DRAF/PARTIAL tidak lagi berada di badan dokumen materi aktif. Riwayat keputusan tetap tercatat dalam dokumen induk ini.
+
+| Materi | File final mandiri | Status desain | Audit matematika internal |
+|---|---|---|---|
+| SD 1.4 Operasi Bilangan Cacah | `sd/materi-final/04-operasi-bilangan-cacah.md` | **LULUS AUDIT DESAIN** | 5 contoh + 7 latihan/kunci diperiksa |
+| SD 1.5 Operasi Bilangan Pecahan | `sd/materi-final/05-operasi-bilangan-pecahan.md` | **LULUS AUDIT DESAIN** | 5 contoh + 20 latihan/kunci diperiksa |
+| SD 1.6 KPK, FPB, dan Faktor | `sd/materi-final/06-kpk-fpb-dan-faktor.md` | **LULUS AUDIT DESAIN** | 5 contoh + 12 latihan/kunci diperiksa |
+
+Tidak ditemukan kesalahan hitung/kunci pada butir yang tercantum dalam versi final yang diperiksa. Status ini adalah kelulusan desain naskah dan verifikasi matematika internal, bukan bukti efektivitas empiris atau hasil uji siswa.
+
+### 30.29.2 Batas khusus SD 1.5
+Batas §4.1 tetap mengikat dan tidak berubah:
+- inti: penjumlahan pecahan;
+- inti: pengurangan pecahan;
+- inti: pecahan dikali bilangan asli;
+- inti: pecahan dibagi bilangan asli positif.
+- pecahan × pecahan dan pecahan ÷ pecahan bukan contoh inti eksplisit; bila kelak digunakan, harus ditempatkan sebagai pengayaan terpisah.
+
+### 30.29.3 Rekonsiliasi status historis
+- Status DRAF/PARTIAL/ON PROGRESS dalam badan lama ketiga file merupakan snapshot revisi terdahulu dan telah digantikan oleh naskah aktif versi 1.0.
+- §4 tetap merupakan tabel audit baseline; bukan indeks status aktif.
+- §30.28.2 merupakan indeks aktif sebelum penutupan batch ini. Untuk SD 1.4–1.6, pembaruan pada §30.29 ini yang berlaku.
+- Status SD 1.1–1.3 tetap **LULUS AUDIT DESAIN** sesuai §30.27; tidak dibuka ulang.
+- Jangan mencampur kelulusan desain naskah dengan status visual, H5P, atau produksi LMS.
+
+### 30.29.4 Indeks status SD terkini
+| Materi | Status desain aktif | Catatan |
+|---|---|---|
+| SD 1.1 Pecahan Senilai | **LULUS AUDIT DESAIN** | §30.27; tidak dibuka ulang tanpa kesalahan substantif baru |
+| SD 1.2 Perbandingan dan Pengurutan Pecahan | **LULUS AUDIT DESAIN** | §30.27; tidak dibuka ulang tanpa kesalahan substantif baru |
+| SD 1.3 Relasi Bentuk Pecahan | **LULUS AUDIT DESAIN** | §30.27; tidak dibuka ulang tanpa kesalahan substantif baru |
+| SD 1.4 Operasi Bilangan Cacah | **LULUS AUDIT DESAIN** | §30.29 |
+| SD 1.5 Operasi Bilangan Pecahan | **LULUS AUDIT DESAIN** | §30.29; batas kompetensi §4.1 dipertahankan |
+| SD 1.6 KPK, FPB, dan Faktor | **LULUS AUDIT DESAIN** | §30.29 |
+| SD 2.1–2.7 dan SD 3.1–3.2 | **BELUM DIFINALKAN** | Menunggu batch audit masing-masing |
+| Materi SMP | **BELUM DIFINALKAN** | Menunggu audit cakupan dan naskah per subbab |
+| Visual/aset SD 1.1–1.3 | **DITUNDA / BELUM VERIFIKASI RENDER** | Tidak menjadi blocker desain naskah |
+| H5P dan produksi LMS | **BELUM DIMULAI / MENUNGGU OTORISASI** | Tidak dilakukan pada batch ini |
+
+### 30.29.5 Batas dan provenance
+- Ketiga file aktif telah disunting dan diverifikasi ulang pada branch `main`.
+- HTML sumber tidak diubah. Kesamaan salinan teks internal dengan HTML mentah/orisinal belum disertifikasi; klaim provenance mentah tidak dibuat.
+- Tidak ada uji siswa/pilot; karena itu tidak ada klaim peningkatan hasil belajar, waktu tercepat, atau efektivitas.
+- Tidak ada H5P, deployment, cloud provisioning, atau branch tambahan.
