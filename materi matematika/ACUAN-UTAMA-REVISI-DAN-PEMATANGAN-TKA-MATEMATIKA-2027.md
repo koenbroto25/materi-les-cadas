@@ -1429,7 +1429,7 @@ Gunakan format seragam berikut di dalam pembaruan dokumen acuan:
 
 **Keputusan pemilik materi (30 Desember 2026):** audit tidak harus menyelesaikan banyak bab sekaligus. Pekerjaan dapat dimulai dari **1 bab, 2 bab, atau maksimal 3 bab per batch**, lalu hasilnya diperiksa dan dicatat sebelum melanjutkan batch berikutnya. Kualitas dan ketertelusuran lebih penting daripada jumlah bab yang dinyatakan selesai.
 
-Setiap bab/subbab harus memiliki acuan yang jelas: sumber kompetensi, sumber konsep, asal contoh/soal, status penggunaan HTML asli, prosedur penyelesaian, prasyarat yang wajib dikuasai, penjelasan yang akan disampaikan kepada siswa, dan batas kompleksitas soal yang sesuai jenjang.
+Setiap bab/subbab harus memiliki acuan kompetensi dan konsep yang jelas, prosedur penyelesaian, prasyarat yang wajib dikuasai, penjelasan yang akan disampaikan kepada siswa, serta batas kompleksitas soal yang sesuai jenjang.
 
 ### 28.1 Hierarki acuan dan sumber
 
@@ -1723,7 +1723,7 @@ Alasannya bukan karena seluruh isi salah. Dokumen sudah mempunyai fondasi kuat: 
 | Batas angka/kompleksitas | MEMADAI SEBAGAI PRINSIP | §28.6 melarang mengarang limit resmi; rentang desain harus diberi label sementara sampai tervalidasi. |
 | Audit strategi cepat | MEMADAI SEBAGAI KERANGKA | §7, §23–§27 mensyaratkan validitas, prasyarat, syarat penggunaan, kontra-contoh, pemeriksaan, dan pemisahan klaim desk review dari uji siswa. |
 | Prasyarat dan penjelasan | MEMADAI SEBAGAI KERANGKA | §28.3–§28.5 sudah menetapkan alasan langkah, prasyarat, representasi, miskonsepsi, dan penjelasan siswa. |
-| Sumber integritas HTML | MEMADAI SEBAGAI PERINGATAN | §19 secara jujur menyatakan blob HTML GitHub bukan salinan raw asli; sumber tersebut tidak boleh dianggap master HTML. |
+| Penggunaan materi awal | DI LUAR GERBANG AUDIT | HTML hanya bahan pemahaman; mutu dinilai langsung pada dokumen hasil revisi. |
 
 ### 30.3 Temuan wajib koreksi sebelum dokumen menjadi standar operasional
 
@@ -1867,7 +1867,7 @@ Tabel tersebut adalah format penjelasan, bukan kewajiban bahwa setiap soal memil
 
 **Ringkasan batch:** enam file dibuat pada branch main pada 30 Desember 2026. Ketiga dokumen materi berstatus draf, bukan materi final. Tiga prompt audit sudah disediakan untuk audit berikutnya. Portal resmi TKA SD diperiksa kembali pada tanggal tersebut dan masih menyebut pecahan senilai menggunakan gambar/simbol, perbandingan/pengurutan pecahan, serta relasi pecahan sederhana–desimal–persen. Contoh baru di dokumen bab merupakan materi/simulasi Les Cadas, bukan soal resmi.
 
-**Blocker batch:** (1) file HTML mentah/orisinal belum tersedia untuk verifikasi provenance sesuai §19; (2) aset visual final belum dibuat/diverifikasi; (3) audit per bab dengan prompt khusus belum dilaksanakan; (4) uji pada siswa belum dilakukan. Tidak ada HTML yang diubah, branch lain yang dibuat, atau deployment/H5P yang dilakukan.
+**Gap batch:** (1) aset visual final belum dibuat/diverifikasi bila memang diperlukan; (2) audit isi per bab dengan prompt khusus belum dilaksanakan. Tidak ada blocker provenance HTML atau uji siswa. Tidak ada HTML yang diubah, branch lain yang dibuat, atau deployment/H5P yang dilakukan.
 
 ### 30.9.2 Indeks batch kedua SD — 1.4 sampai 1.6
 
@@ -1883,7 +1883,7 @@ CP Matematika Fase C dari Kepka BSKAP 046/H/KR/2025 digunakan hanya sebagai pend
 
 **Pedagogi yang dipakai:** representasi konkret/semi-konkret, bahasa matematika eksplisit, pemodelan masalah, contoh kerja dan analisis kesalahan. Rujukan IES/WWC 2021 mendukung instruksi sistematis, bahasa matematika, representasi, garis bilangan, dan pengajaran soal cerita. Rujukan ini mendukung cara mengajar, bukan menetapkan cakupan TKA.
 
-**Blocker batch:** (1) HTML mentah/orisinal belum tersedia untuk verifikasi provenance penuh; (2) visual final belum dibuat/diverifikasi; (3) audit per bab sengaja ditunda sampai semua materi awal SD selesai dibuat; (4) uji siswa belum dilakukan. Tidak ada HTML yang diubah, branch selain main yang dibuat, atau deployment/H5P dilakukan.
+**Gap batch:** (1) visual final belum dibuat/diverifikasi bila diperlukan; (2) audit isi per bab sengaja ditunda sampai drafting materi awal SD selesai. Tidak ada blocker provenance HTML atau uji siswa. Tidak ada HTML yang diubah, branch selain main yang dibuat, atau deployment/H5P dilakukan.
 
 ### 30.10 Gerbang penerimaan dokumen induk dan dokumen final bab
 
@@ -1897,7 +1897,7 @@ CP Matematika Fase C dari Kepka BSKAP 046/H/KR/2025 digunakan hanya sebagai pend
 - indeks dan status terbaru tersedia.
 
 **Satu dokumen bab dapat dinyatakan MATERI FINAL** hanya jika seluruh hal berikut lulus:
-1. provenance dan cakupan;
+1. cakupan dan kesesuaian acuan resmi;
 2. konsep/definisi/rumus;
 3. jawaban dan perhitungan;
 4. prasyarat;
@@ -1919,7 +1919,7 @@ Satu dokumen bab yang gagal pada satu gerbang kritis tidak boleh diberi label fi
 3. Dua batch awal SD 1.1–1.6 telah dibuat sebagai draf beserta enam prompt audit khusus. Sesuai ritme kerja yang dipilih pemilik materi, lanjutkan penyusunan batch materi berikutnya sebelum memulai audit rinci per bab.
 4. Setiap file bab harus berupa materi final mandiri dengan audit terintegrasi, bukan hanya laporan temuan.
 5. Tidak dibuat laporan batch terpisah; ringkasan batch, tautan, dan status ditambahkan ke dokumen induk.
-6. HTML sumber tidak diubah. Karena §19, raw HTML asli harus diperiksa dari unggahan asli yang valid, bukan file hasil ekstraksi GitHub.
+6. HTML sumber tidak diubah; audit dan revisi dilakukan pada dokumen materi baru.
 7. Setelah setiap batch, verifikasi dokumen final bab, perbarui indeks/status induk, dan pastikan seluruh pekerjaan tetap di branch `main`.
 
 
@@ -1933,7 +1933,7 @@ Ketentuan ini berlaku untuk **seluruh bab SD dan SMP**, baik dokumen materi maup
 | Pertanyaan | Isi minimum yang wajib tercatat dalam dokumen materi | Instruksi wajib dalam prompt audit |
 |---|---|---|
 | 1. Acuannya dari mana? | Kerangka resmi TKA dan subkompetensi; CP/kurikulum yang relevan; referensi konsep matematika; sumber pedagogi atau sumber lain. Cantumkan judul/nomor/tahun, penerbit, URL atau identitas sumber, bagian yang digunakan, tanggal pemeriksaan bila dinamis, serta fungsi sumber. | Verifikasi sumber satu per satu; pastikan sumber resmi tidak dicampur dengan referensi pendukung; tandai klaim yang tidak memiliki dukungan. |
-| 2. Materi awal berasal dari mana? | Jejak ke HTML asli: nama file, bagian/subjudul, nomor soal atau identitas butir, contoh, tips, rumus, gambar/diagram yang digunakan. Nyatakan apakah unsur dipertahankan, diperbaiki, dipindahkan, diperluas, atau tidak dipakai, beserta alasan. | Cocokkan dengan HTML asli yang benar-benar dapat diakses. Jangan mengarang nomor soal atau menganggap hasil ekstraksi GitHub sebagai raw HTML. Jika sumber asli tidak tersedia, tandai provenance sebagai BLOCKED/UNVERIFIED dan daftar bukti yang masih diperlukan. |
+| 2. Apa yang perlu dikembangkan atau diperbaiki? | Identifikasi konsep, penjelasan, contoh, strategi, latihan, visual, atau pembahasan yang perlu ditambahkan, diperjelas, diperbaiki, atau disusun ulang agar dokumen hasil revisi lengkap dan tepat. | Nilai kebutuhan berdasarkan tujuan bab, acuan resmi/konsep, prasyarat, dan kualitas pedagogis. Tidak perlu mencocokkan unsur dengan HTML awal atau melacak perubahan dari sumber tersebut. |
 | 3. Bagaimana menyelesaikannya? | Penyelesaian lengkap untuk setiap contoh utama: identifikasi informasi, model/representasi, pemilihan operasi/rumus, setiap langkah dan jawaban antara, alasan matematis, satuan, interpretasi, serta pemeriksaan hasil. | Hitung ulang secara independen; periksa semua langkah, alasan, satuan, pembulatan, opsi dan kunci. Jangan hanya memeriksa jawaban akhir. |
 | 4. Apa prasyaratnya? | Pengetahuan dan keterampilan yang harus dikuasai sebelumnya; hubungan dengan bab sebelumnya; diagnostik singkat untuk mendeteksi prasyarat yang belum dikuasai. | Pastikan prasyarat benar-benar diperlukan, urutannya logis, dan materi tidak mengandaikan keterampilan yang belum diajarkan. |
 | 5. Bagaimana menjelaskannya? | Penjelasan sederhana yang dapat langsung diucapkan guru kepada siswa; urutan konkret → gambar/model → simbol bila sesuai; pertanyaan pemandu; contoh kerja; miskonsepsi dan respons guru. | Uji keterbacaan, ketepatan bahasa, konsistensi istilah, kualitas representasi, dan apakah guru dapat menggunakannya tanpa harus menebak langkah yang hilang. |
@@ -1973,7 +1973,7 @@ Setiap prompt audit harus memerintahkan auditor untuk:
 1. membaca dokumen induk dan sumber bab yang relevan;
 2. memetakan semua delapan pertanyaan di atas terhadap isi bab;
 3. membuat matriks batas resmi TKA vs CP/kurikulum vs desain latihan internal;
-4. menelusuri provenance HTML per soal/contoh/tips tanpa mengarang identitas;
+4. memeriksa kualitas contoh, latihan, tips, dan visual yang ada pada dokumen hasil revisi;
 5. menghitung ulang contoh, latihan, opsi, dan kunci secara independen;
 6. menguji validitas trik/cara cepat, syarat, batas, kontra-contoh, alternatif, dan pemeriksaan jawaban;
 7. menilai kesiapan penjelasan guru dan prasyarat siswa;
@@ -1983,7 +1983,7 @@ Setiap prompt audit harus memerintahkan auditor untuk:
 
 #### 30.12.6 Gerbang penerimaan tambahan
 
-Sebelum bab berstatus MATERI FINAL, seluruh delapan pertanyaan harus dijawab dan diverifikasi. Untuk setiap pertanyaan, statusnya harus PASS atau memiliki pengecualian yang secara eksplisit diterima pemilik materi; provenance yang terhalang tidak boleh disamarkan sebagai PASS. Penerimaan didasarkan pada mutu desain dan isi yang dapat diperiksa melalui desk review. Uji siswa/pilot dan rencana pengukuran lapangan bukan syarat penerimaan. Prompt audit harus memuat delapan dimensi tersebut secara eksplisit.
+Sebelum bab berstatus MATERI FINAL, seluruh delapan pertanyaan harus dijawab dan diverifikasi. Untuk setiap pertanyaan, statusnya harus PASS atau memiliki pengecualian yang secara eksplisit diterima pemilik materi. Penerimaan didasarkan pada mutu desain dan isi yang dapat diperiksa melalui desk review. Uji siswa/pilot dan rencana pengukuran lapangan bukan syarat penerimaan. Prompt audit harus memuat delapan dimensi tersebut secara eksplisit.
 
 
 ### 30.13 Acuan tambahan untuk pematangan materi SD/SMP
@@ -2003,16 +2003,15 @@ Acuan berikut ditambahkan setelah pemeriksaan sumber pada 30 Desember 2026. Fung
 2. CP/kurikulum resmi untuk capaian pembelajaran, prasyarat, dan konteks jenjang; tidak otomatis menjadi batas TKA.
 3. Panduan mata pelajaran resmi untuk implementasi dan pedagogi.
 4. Referensi penelitian/pedagogi internasional untuk mendukung pilihan mengajar; bukan untuk mengubah cakupan resmi.
-5. HTML materi awal sebagai sumber provenance internal; bukan otoritas untuk menetapkan cakupan resmi atau kebenaran matematis.
-6. Materi dan simulasi Les Cadas sebagai desain internal yang harus ditandai dan diverifikasi.
+5. Materi dan simulasi Les Cadas sebagai desain internal yang harus ditandai dan diverifikasi.
 
 #### 30.13.2 Penerapan pada batch SD 1.1–1.6
 - Enam dokumen materi dan enam prompt audit sudah menerima addendum revisi §30.12 pada branch main.
 - Addendum memuat peta materi awal HTML dari teks repo, penyelesaian ulang contoh HTML yang teridentifikasi, prasyarat, naskah guru, matriks batas resmi/CP/desain, validitas strategi cepat, dan protokol efektivitas.
-- Status semua bab tetap **DRAF REVISI — BELUM LULUS AUDIT DESAIN**. Status raw HTML tetap **BLOCKED/UNVERIFIED** sampai file HTML asli dibandingkan.
+- Status semua bab tetap **DRAF REVISI — BELUM LULUS AUDIT DESAIN** sampai audit isi selesai.
 - Penambahan rentang latihan dalam addendum merupakan **usulan desain internal awal**, belum disahkan sebagai standar final dan belum diuji pada siswa. Audit rinci harus menguji kesesuaian rentang dengan progresi pembelajaran dan beban kognitif.
 - Efektivitas seluruh materi berstatus **BELUM DIUJI PADA SISWA**. Tidak boleh ada klaim efektivitas atau kecepatan.
-- Ritme kerja tetap: selesaikan drafting seluruh bab SD terlebih dahulu, kemudian jalankan audit rinci menggunakan prompt khusus. Provenance dicatat sebagai catatan keterlacakan, bukan blocker.
+- Ritme kerja: selesaikan drafting bab SD sesuai urutan, kemudian jalankan audit isi rinci menggunakan prompt khusus.
 
 
 
@@ -2028,9 +2027,9 @@ Acuan berikut ditambahkan setelah pemeriksaan sumber pada 30 Desember 2026. Fung
 
 **Keputusan isi:** (1) bab bangun datar menekankan klasifikasi berbasis sifat dan mencatat ambiguitas definisi trapesium; (2) bab bangun ruang menggeser fokus dari hafalan unsur kubus/balok dan bentuk lengkung ke konstruksi, kubus satuan, serta tiga tampak; (3) bab satuan panjang mengajarkan faktor konversi per langkah dan pemeriksaan kewajaran, bukan sekadar geser koma. Contoh dan latihan yang ditambahkan berlabel simulasi Les Cadas, bukan soal resmi.
 
-**Status provenance dan kebijakan blocker:** salinan materi sumber pada repo tersedia untuk penelusuran isi subbab 2.1–2.3. Kesetaraan byte dengan file HTML mentah tidak diverifikasi dan tidak dijadikan blocker untuk drafting, audit desain, atau revisi. Catat keterbatasan bila relevan; jangan mengklaim verifikasi raw byte. HTML sumber tetap tidak diubah.
+**Status sumber:** HTML awal digunakan sebagai bahan pemahaman materi terdahulu. Tidak diperlukan pencatatan provenance, perbandingan byte, atau rekonsiliasi dengan dokumen hasil revisi.
 
-**Blocker aktual batch:** visual final untuk tampak bangun ruang belum dibuat sebagai aset terpisah; audit desain rinci belum dijalankan sesuai ritme drafting batch; uji siswa belum dilakukan. Provenance bukan blocker. Tidak ada branch selain main, deployment, cloud provisioning, atau H5P.
+**Blocker aktual batch:** visual final untuk tampak bangun ruang belum dibuat sebagai aset terpisah; audit desain rinci belum dijalankan sesuai ritme drafting batch; uji siswa belum dilakukan. Tidak ada pekerjaan provenance HTML yang diperlukan. Tidak ada branch selain main, deployment, cloud provisioning, atau H5P.
 
 
 ### 30.14 Keputusan operasional penggunaan HTML awal dan status batch SD
@@ -2160,6 +2159,17 @@ Materi dapat berstatus **LULUS AUDIT DESAIN / MATERI FINAL** apabila seluruh ger
 ### 30.16.4 Status dan urutan prioritas
 
 - Prioritas audit: kebenaran matematika → kesesuaian TKA/CP → kelengkapan konsep dan prosedur → penjelasan guru/siswa → latihan dan kunci → strategi dan batas → visual/stimulus → konsistensi editorial.
-- HTML awal hanya bahan pemahaman terdahulu; tidak ada tracking atau rekonsiliasi yang diwajibkan.
 - Audit desain yang belum lengkap, kesalahan hitung, materi dangkal, cakupan keliru, visual yang diperlukan tetapi tidak tersedia/ambigu, atau prompt yang tidak memeriksa standar tetap merupakan gap nyata.
-- Semua rujukan lama tentang uji siswa/pilot yang bertentangan dengan keputusan ini dianggap **SUPERSEDED BY §30.16**.
+- Semua rujukan lama tentang uji siswa/pilot dan provenance HTML yang bertentangan dengan keputusan ini dianggap **SUPERSEDED BY §30.16–§30.17**.
+
+
+## 30.17 Keputusan pemilik materi: provenance HTML dihapus dari pekerjaan (30 Desember 2026)
+
+Keputusan ini melengkapi §19 dan menggantikan seluruh ketentuan terdahulu yang masih meminta atau menyebut provenance HTML sebagai pekerjaan audit.
+
+1. Pengguna memahami isi HTML awal dan telah meminta revisi/pengembangan sejak awal. Perbedaan antara HTML dan materi hasil revisi merupakan hasil yang memang diharapkan dari instruksi tersebut.
+2. Tidak ada provenance tracking, peta asal materi, pencocokan nomor soal, status dipertahankan/direvisi, pemeriksaan raw byte, checksum, rekonsiliasi, atau laporan selisih HTML.
+3. HTML awal hanya boleh dipakai sebagai bahan pemahaman bila relevan. Tidak perlu menyebut atau memetakan asal isi di dokumen hasil revisi maupun prompt audit.
+4. Tidak boleh menjadikan provenance, format/struktur HTML, kesamaan byte, atau ketersediaan file HTML sebagai status, gap, blocker, atau gerbang penerimaan.
+5. Audit menilai langsung materi hasil revisi berdasarkan matematika, kesesuaian TKA/CP, kedalaman, urutan pengajaran, prasyarat, latihan dan kunci, strategi, visual, serta kualitas editorial.
+6. Seluruh ketentuan lama yang meminta provenance HTML dianggap **SUPERSEDED BY §30.17**.
