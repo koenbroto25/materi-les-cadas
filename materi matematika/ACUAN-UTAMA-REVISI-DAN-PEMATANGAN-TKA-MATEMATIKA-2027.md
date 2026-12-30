@@ -3623,3 +3623,119 @@ Seluruh enam file dibuat pada branch main. Branch search setelah pembuatan hanya
 - **Belum dilakukan:** pilot siswa, pengukuran empiris waktu/akurasi/retensi/transfer, validasi visual fisik oleh siswa/guru, aset SVG terpisah, integrasi LMS/H5P, deployment, dan provisioning cloud.
 - HTML sumber tidak diubah. Tidak ada branch tambahan.
 - Batch geometri 3.4–3.6 telah selesai pada tingkat desain. Sebelum aktivitas visual diproduksi untuk LMS, uji lipatan jaring-jaring dengan model fisik dan uji diagram koordinat/transformasi agar representasi tidak ambigu.
+
+
+## 30.39 Generasi dan auto-audit desain SMP batch ketujuh — 4.1 Statistika dan 4.2 Peluang (31 Desember 2026)
+
+**Status batch: SELESAI — 2/2 materi dan 2/2 prompt audit dibuat, di-fetch ulang dari main, dan lolos auto-audit struktur serta desk audit matematis.** Status ini bukan validasi empiris siswa.
+
+### 30.39.1 Acuan dan pemeriksaan sebelum generasi
+
+1. Dokumen acuan utama dibaca terlebih dahulu, khususnya §5–§10, §27 (standar validasi cara cepat), §28 (hierarki sumber dan audit), §30.12 (delapan pertanyaan), §30.21 (Three-Step Solutive Learning), §30.32 (diagnostik adaptif), dan §30.36–§30.38.
+2. Materi dan prompt terakhir SMP 3.6 Luas dan Volume Bangun Ruang dibaca ulang sebagai pola generasi terbaru. Pola yang diterapkan: batas cakupan TKA/CP, tujuan terukur, diagnostik SIAP/HAMPIR SIAP/PERLU PEMATANGAN, remediasi selektif, naskah guru, Three-Step, gerbang PASS, strategi cepat hanya setelah PASS, contoh, latihan bertingkat, kunci, miskonsepsi, batas kompleksitas, kisi-kisi, transfer, riset, delapan pertanyaan audit, dan kartu 12 komponen.
+3. HTML asli bagian 4.1 dan 4.2 diperiksa:
+   - 4.1 sudah mengenalkan mean, median, modus, range, tetapi hanya contoh satu kelompok. Unit diperluas ke pembacaan tabel/diagram, frekuensi, perbandingan kelompok, pengaruh pencilan, dan interpretasi.
+   - 4.2 sudah memuat ruang sampel, peluang teoretis, dan frekuensi harapan; frekuensi relatif/empiris belum dijelaskan. Unit memperluasnya dan membedakan model teoretis, hasil eksperimen, serta frekuensi harapan.
+   - HTML asli tidak diubah.
+4. Matriks resmi Pusmendik TKA Matematika SMP yang diperiksa memuat:
+   - **Data:** perumusan pertanyaan untuk mendapatkan data; penyajian dan interpretasi; penentuan/penaksiran mean, median, modus, range; perbandingan ukuran pemusatan dan penyebaran beberapa kelompok. Penyajian meliputi tabel, diagram batang, diagram garis, dan diagram lingkaran.
+   - **Peluang:** peluang dan frekuensi relatif dari kejadian tunggal.
+   Kompetensi diukur pada level pengetahuan/pemahaman, aplikasi, dan penalaran.
+5. Frekuensi harapan dipertahankan sebagai pendukung desain karena muncul pada HTML awal, tetapi tidak diklaim sebagai butir eksplisit terpisah dalam matriks TKA yang diperiksa. Peluang gabungan, permutasi/kombinasi, kuartil/IQR, simpangan baku, dan inferensi formal tidak dijadikan inti.
+
+Sumber:
+- Pusmendik, Kerangka TKA Matematika SMP (elemen Data dan Peluang): https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+- Perka BSKAP Nomor 047/H/AN/2025, Kerangka Asesmen TKA SD/MI dan SMP/MTs: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
+- Pennsylvania Department of Education, Measures of Center and Spread: https://www.pdesas.org/ContentWeb/Content/Content/6142/Lesson
+- Minnesota STEM Teacher Center, Probability Experiments: https://stemtc.scimathmn.org/frameworks/641b-probability-experiments
+- New Brunswick Grade 7 Mathematics Curriculum Guide, theoretical and experimental probability: https://www2.gnb.ca/content/dam/gnb/Departments/ed/pdf/K12/curric/Math/Math-Grade7.pdf
+
+### 30.39.2 Hasil generasi
+
+| Subbab | Materi final | Prompt audit | Contoh | Latihan + kunci | Transfer | Status |
+|---|---|---|---:|---:|---:|---|
+| 4.1 Statistika | smp/materi-final/16-statistika-pengolahan-data.md | smp/prompt-audit/16-prompt-audit-statistika-pengolahan-data.md | 6 | 18 | 4 | LULUS AUDIT DESAIN |
+| 4.2 Peluang | smp/materi-final/17-peluang.md | smp/prompt-audit/17-prompt-audit-peluang.md | 6 | 18 | 4 | LULUS AUDIT DESAIN |
+
+Total batch: **12 contoh kerja, 36 latihan dengan 36 kunci, dan 8 tugas transfer dengan panduan jawaban.** Kedua materi memiliki diagnostik adaptif, Three-Step, gerbang PASS, strategi cepat bersyarat, miskonsepsi/remediasi, batas kompleksitas, kisi-kisi, riset, audit delapan pertanyaan, dan kartu 12 komponen.
+
+### 30.39.3 Keputusan cakupan dan strategi
+
+**4.1 Statistika**
+- Memperluas ukuran satu dataset menjadi pembacaan/interpretasi tabel dan diagram serta perbandingan dua kelompok.
+- Menggunakan mean = total/n dan Σfx/Σf untuk tabel frekuensi diskret.
+- Median selalu memerlukan pengurutan; pada tabel frekuensi, gunakan frekuensi kumulatif untuk menemukan posisi tengah.
+- Modus adalah nilai/kategori dengan frekuensi tertinggi; dapat lebih dari satu atau tidak ada modus tunggal.
+- Range = maksimum−minimum, tetapi tidak menggambarkan seluruh distribusi.
+- Mean acuan sahih karena jika x_i=a+d_i, maka mean=a+(Σd_i)/n; penyimpangan harus bertanda.
+- Nilai ekstrem dapat memengaruhi mean/range lebih kuat daripada median. Interpretasi harus dibatasi oleh data.
+
+**4.2 Peluang**
+- Rumus peluang teoretis n(A)/n(S) digunakan hanya bila hasil dasar sama mungkin.
+- Peluang berada pada interval 0–1; komplemen memenuhi P(Aᶜ)=1−P(A).
+- Frekuensi relatif empiris=f/n dengan penyebut total percobaan.
+- Peluang teoretis, frekuensi relatif, dan frekuensi harapan dibedakan secara eksplisit.
+- Frekuensi harapan n×p adalah perkiraan/rata-rata, bukan jaminan hasil aktual.
+- Klaim kestabilan frekuensi relatif pada jumlah percobaan besar dijelaskan sebagai kecenderungan, bukan kepastian pada setiap rangkaian.
+
+### 30.39.4 Pemeriksaan matematis dan auto-audit
+
+**Statistika — hitung ulang representatif**
+- Data 6,7,7,8,10: jumlah 38, mean 7,6, median 7, modus 7, range 4.
+- Data 12,14,15,15,18,22: jumlah 96, mean 16, median 15, modus 15, range 10.
+- Tabel nilai 60(f=2),70(f=3),80(f=4),90(f=1): n=10, Σfx=740, mean 74, median 75, modus 80.
+- Kelompok A 6,7,7,8,9 dan B 6,7,7,8,20: mean 7,4 vs 9,6; median sama 7; range 3 vs 14.
+- Mean lima nilai 80 berarti total 400; jika empat nilai berjumlah 320, nilai kelima 80.
+- Latihan perbandingan: kelompok A mean/median 7 dan range 4; kelompok B mean/median 7 dan range 6.
+- Data latihan 4,5,5,6,30 memiliki mean 10 dan median 5; pencilan menaikkan mean.
+- Perbandingan latihan 17: A mean 8,8, median 9, modus 8 dan 9, range 2; B mean 8,8, median 9, tidak ada modus tunggal, range 13.
+- Seluruh 18 kunci dan empat transfer diperiksa ulang. Diagram sumbu terpotong harus dibaca melalui label/skala, bukan tinggi visual semata.
+
+**Peluang — hitung ulang representatif**
+- Dadu genap: 3/6=1/2; bola biru dari 4 merah,3 biru,1 hijau: 3/8.
+- Komplemen bukan kelipatan 5 pada kartu 1–10: 1−2/10=4/5.
+- 18 rusak dari 200: frekuensi relatif 0,09 atau 9%.
+- 48 angka dari 100 lemparan: frekuensi relatif 0,48, dibandingkan peluang teoretis koin 0,5 tanpa klaim harus sama.
+- Peluang 1/6 dalam 120 percobaan: frekuensi harapan 20, bukan jumlah pasti.
+- Latihan 24/80=0,3; 7/140=0,05; 36/240=0,15; p=0,2 pada 150 percobaan memberi frekuensi harapan 30.
+- Peluang 2/5 dibanding frekuensi empiris 45/100=0,45 memiliki selisih 0,05.
+- Peluang 3/10 pada 200 percobaan memberi harapan 60; aktual tidak harus tepat 60.
+- Seluruh 18 kunci dan empat transfer diperiksa ulang; asumsi hasil sama mungkin, pembilang/penyebut, dan batas inferensi sampel ditandai.
+
+**Auto-audit repositori:** keempat file di-fetch ulang dari main. Masing-masing materi terdeteksi memiliki tepat 6 contoh, 18 latihan, 18 kunci, dan 4 transfer. Kedua materi memuat diagnostik adaptif, Three-Step, strategi cepat, PASS, riset, delapan pertanyaan audit, dan kartu 12 komponen. Kedua prompt audit memuat hierarki sumber, cakupan, fokus matematis, delapan pertanyaan, rubrik §27, kartu §28, dan gerbang larangan branch/HTML/H5P/deploy/cloud. Branch search mengembalikan hanya main.
+
+### 30.39.5 Skor strategi desk review
+
+Skor 0–2 per dimensi (ketepatan, langkah, efisiensi, jenjang, prasyarat, batas, cek, cakupan; maksimum 16). Ini desk review desain, bukan data siswa.
+
+| Materi | Strategi | Skor | Status |
+|---|---|---:|---|
+| Statistika | Mean total/frekuensi | 16/16 | Layak desain |
+| Statistika | Mean nilai acuan | 16/16 | Layak dengan penyimpangan bertanda |
+| Statistika | Median posisi/frekuensi kumulatif | 16/16 | Layak desain |
+| Statistika | Modus frekuensi | 16/16 | Layak desain |
+| Statistika | Banding pusat dan range | 15/16 | Layak dengan batas range |
+| Peluang | Rasio hasil sama mungkin | 16/16 | Layak dengan syarat |
+| Peluang | Komplemen | 16/16 | Layak desain |
+| Peluang | Frekuensi relatif | 16/16 | Layak desain |
+| Peluang | Frekuensi harapan | 15/16 | Layak sebagai perkiraan |
+| Peluang | Perbandingan teori–empiris | 16/16 | Layak desain |
+
+### 30.39.6 Verifikasi repositori dan commit
+
+Semua file dibuat pada branch main.
+
+**Materi**
+- 4.1 Statistika: commit 401348f4ba2d66be419a85f3baf1c3d3982ace3e; blob final 376dcc225591eaba73f35cb66a82fe39a739166f.
+- 4.2 Peluang: commit 2c8da0b26640637649fd4e4c4e5c459a6fa37427; blob final 7b618af67a7d1e12a676b2fe74d39ea9e03d7ca4.
+
+**Prompt audit**
+- 4.1 Statistika: commit 3f613e25868af8f9c704b7fda8194d6c1fff5436; blob final e41d900154195f933d64642f46c05b7e4974362f.
+- 4.2 Peluang: commit 31214cc26f44c7e99b1d329607d66c1a400500a7; blob final dbc977b8773874a765f61e6130b634a3cf5697af.
+
+### 30.39.7 Batas dan tindak lanjut
+
+- **Selesai:** 2 materi, 2 prompt audit, pemeriksaan matematis, auto-audit struktur, riset cara cepat, rekonsiliasi TKA/CP, dan pembaruan acuan utama.
+- **Belum dilakukan:** pilot siswa, pengukuran empiris waktu/akurasi/retensi, pengumpulan data kelas, visualisasi interaktif, integrasi LMS/H5P, deployment, dan provisioning cloud.
+- HTML sumber tidak diubah. Tidak ada branch tambahan.
+- Dengan selesainya 4.1 dan 4.2, seluruh subbab SMP pada urutan materi 1.1–4.2 telah memiliki unit materi dan prompt audit pada tingkat desain. Langkah selanjutnya yang tepat adalah audit silang seluruh SMP dan inventarisasi gap, bukan klaim bahwa materi telah tervalidasi melalui pilot.
