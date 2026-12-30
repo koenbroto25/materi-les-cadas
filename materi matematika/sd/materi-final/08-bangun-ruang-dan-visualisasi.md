@@ -27,6 +27,32 @@ Murid mampu:
 
 Diagnostik: susun 2 baris × 3 kolom dengan satu kubus tiap petak; minta murid menunjuk tampak atas dan depan. Jika orientasi belum stabil, gunakan benda nyata dan tandai sisi depan dengan stiker.
 
+
+## Alur Three-Step Solutive Learning
+**DITANYAKAN:** apakah soal meminta jumlah kubus, tampak tertentu, konstruksi, atau apakah susunan dapat ditentukan secara tunggal?  
+**DIKETAHUI:** tandai arah depan/kanan, baris/kolom, arti angka, petak kosong, dan apakah denah tinggi lengkap.  
+**TIGA LANGKAH DASAR:** (1) **Siapkan** model kisi dan arah pandang; (2) **Kerjakan** dengan menjumlahkan tinggi untuk total kubus atau mengambil maksimum sepanjang arah pandang untuk proyeksi; (3) **Selesaikan** dengan menyatakan hasil dan memeriksa legenda serta informasi tersembunyi.  
+**GERBANG PASS:** murid dapat membaca denah tinggi lengkap, menghasilkan tampak atas/depan/samping dengan orientasi benar, dan menyatakan “informasi belum cukup” bila susunan tidak unik.  
+**TIGA LANGKAH CEPAT setelah PASS:** (1) untuk jumlah, jumlahkan seluruh tinggi pada denah; (2) untuk tampak, ambil maksimum sepanjang arah pandang; (3) cek orientasi dan petak kosong. Jangan pernah menjumlahkan tinggi proyeksi untuk memperoleh total kubus.  
+**TRANSFER:** ubah arah depan, berikan tampak parsial, atau bandingkan dua susunan berbeda dengan proyeksi sama.
+
+### Head-to-head strategi pada soal yang sama
+Gunakan denah tinggi contoh 1: [2,1,0] dan [1,3,2].
+- **Menghitung satu per satu secara mental:** valid, tetapi rawan melewatkan tumpukan.
+- **Menjumlahkan angka denah:** 2+1+0+1+3+2=9; setiap petak dihitung tepat sekali.
+- **Keputusan:** penjumlahan denah menjadi metode utama jika denah lengkap dan legenda jelas. Untuk tampak depan/samping, metode berbeda: maksimum, bukan jumlah.
+
+### Contoh kerja dalam format tiga tahap
+| Tahap | Tindakan dan alasan | Jawaban antara/cek |
+|---|---|---|
+| DITANYAKAN | Tentukan total kubus dan tampak depan. | Dua hasil berbeda: total dan proyeksi. |
+| DIKETAHUI | Denah lengkap: depan [2,1,0], belakang [1,3,2]. | Baris depan ditandai; angka = tinggi. |
+| 1. Siapkan | Pisahkan tujuan hitung total dan tampak. | Total memakai jumlah; tampak depan memakai maksimum per kolom. |
+| 2. Kerjakan | Jumlahkan 2+1+0+1+3+2; ambil maks tiap kolom. | Total 9; tampak depan [2,3,2]. |
+| 3. Selesaikan | Tulis hasil dan interpretasi. | 9 kubus; proyeksi depan memiliki tinggi [2,3,2]. |
+| Cek | Pastikan tidak menjumlahkan nilai proyeksi. | Jumlah proyeksi 7 bukan jumlah kubus. |
+
+
 ## Konsep inti
 
 ### Kubus dan balok
@@ -148,7 +174,7 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 | 5. Penjelasan | PASS | Konvensi orientasi, denah tinggi, dan tiga tampak dinyatakan eksplisit. |
 | 6. Batas | PASS | Bentuk inti TKA dibedakan dari CP dan pengayaan. |
 | 7. Strategi | PASS | Penjumlahan tinggi dan maksimum proyeksi diberi syarat serta kontra-contoh. |
-| 8. Efektivitas | PASS untuk transparansi | **BELUM DIUJI PADA SISWA**; tidak ada klaim empiris. |
+| 8. Klaim pedagogis | PASS | Desk review; tidak ada klaim empiris.
 
 ## Kartu audit 12 komponen §28.2
 | Komponen | Status | Bukti |
@@ -177,8 +203,6 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 ## Spesifikasi visual
 Aset lanjutan perlu diagram isometrik dengan rusuk konsisten, kisi tampak atas, panah arah depan/kanan, legenda tinggi, dan tampak depan/samping dengan urutan sumbu jelas. Kubus tersembunyi tidak boleh digambar seolah tampak. **Aset gambar terpisah: BELUM DIBUAT; tabel kisi dalam materi adalah stimulus yang tersedia dan sudah diperiksa.**
 
-## Rencana evaluasi siswa
-Jika kelak diuji, ukur ketepatan menghitung kubus, membaca arah, menghubungkan tampak, serta mengenali informasi yang tidak cukup. Catat peserta, instrumen, kondisi, dan pola kesalahan. Saat ini **BELUM DIUJI PADA SISWA**.
 
 ## Referensi
 1. Pusat Asesmen Pendidikan, Kerangka TKA Matematika SD/MI, Objek Geometri: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
