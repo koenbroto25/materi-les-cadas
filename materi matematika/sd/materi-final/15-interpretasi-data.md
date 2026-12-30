@@ -338,7 +338,7 @@ Gunakan data yang sama dalam tabel dan diagram batang. Minta siswa menjawab pert
 ## 18. Referensi
 
 1. Pusmendik, Kerangka TKA Matematika SD/MI, Elemen Data: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
-2. BSKAP, Kepka 046/H/KR/2025, CP Matematika Fase B dan C: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.md
+2. BSKAP, Kepka 046/H/KR/2025, CP Matematika Fase B dan C: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
 3. BSKAP, *Panduan Mata Pelajaran Matematika Fase A–F* (2025): https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
 4. IES/WWC (2021), *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades*: https://ies.ed.gov/ncee/wwc/PracticeGuide/26
 5. IES/WWC (2012), *Effective Problem-Solving Instruction, Part 1: Visual Representations*: https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/wwc_mps_pg_vr.pdf
