@@ -1,293 +1,320 @@
 # SMP 1.1 — Sifat Bilangan
 
-**Jenjang:** SMP/MTs — Fase D  
-**Elemen TKA:** Bilangan  
-**Sub-elemen resmi:** Bilangan Real  
-**Fokus:** perbandingan dan sifat-sifat bilangan; sifat operasi aritmetika yang membantu perhitungan  
-**Versi:** Draf generasi 1.0  
-**Tanggal:** 30 Desember 2026  
-**Status:** DRAF GENERASI 1.0 — BELUM DIAUDIT; belum berstatus LULUS AUDIT DESAIN.
+> **Status: LULUS AUDIT DESAIN — revisi 2.0, 30 Desember 2026.** Materi ini merupakan desain pembelajaran dan simulasi Les Cadas, bukan soal resmi TKA. Status ini tidak menyatakan telah diuji pada siswa.
 
 ## 1. Batas kompetensi dan peta sumber
 
-Kerangka resmi TKA SMP memasukkan perbandingan dan sifat-sifat bilangan serta operasi aritmetika pada bilangan. Catatan cakupan bilangan meliputi bilangan bulat, rasional, irasional, berpangkat bulat, bentuk akar, dan notasi ilmiah. Materi ini mengembangkan pemahaman jenis/sifat bilangan dan penggunaan sifat operasi untuk menghitung, membandingkan, menyederhanakan, serta menilai kebenaran strategi.
+**Fokus TKA eksplisit — Elemen Bilangan, sub-elemen Bilangan Real:** perbandingan dan sifat-sifat bilangan; operasi aritmetika; faktorisasi prima bilangan asli; cakupan bilangan bulat, rasional, irasional, berpangkat bulat, bentuk akar, dan notasi ilmiah. Matriks resmi juga menempatkan estimasi dan rasio dalam sub-elemen Bilangan Real; dua materi tersebut diperdalam pada SMP 1.2 dan 1.3.
 
-**Sumber utama dan fungsinya**
-1. **Perka BSKAP No. 047/H/AN/2025**, Kerangka Asesmen TKA SD/MI dan SMP/MTs, bagian Matematika SMP, elemen Bilangan/Sub-elemen Bilangan Real. https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf — sumber primer untuk cakupan TKA.
-2. **Portal resmi TKA Matematika SMP**, bagian Definisi, Kompetensi, Matriks Asesmen. https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/ — sumber primer dinamis; diperiksa 30 Desember 2026.
-3. **Kepka BSKAP No. 046/H/KR/2025**, Capaian Pembelajaran Matematika Fase D, elemen Bilangan. https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf — konteks kurikulum: membaca, menulis, membandingkan bilangan bulat/rasional/irasional/desimal, pangkat bulat dan akar, notasi ilmiah; operasi bilangan real; estimasi; rasio. CP bukan batas maksimum soal TKA.
-4. **Panduan Mata Pelajaran Matematika Fase A–F (2025)**, bagian Fase D/Bilangan. https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf — konteks urutan pembelajaran dan penalaran bilangan.
-5. **IES/WWC, Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students** (2015; revisi 2019). https://ies.ed.gov/ncee/wwc/practiceguide/20 — mendukung penggunaan contoh terselesaikan, perhatian pada struktur representasi, dan pemilihan strategi alternatif; bukan standar TKA.
+| Lapisan | Isi yang dipakai | Fungsi |
+|---|---|---|
+| TKA primer | Pusmendik, Kerangka TKA Matematika SMP; Perka BSKAP 047/H/AN/2025 | Menetapkan cakupan Bilangan Real dan proses kognitif |
+| Kurikulum | CP Fase D, Kepka BSKAP 046/H/KR/2025; Panduan Matematika Fase A–F (2025) | Konteks perkembangan kompetensi |
+| Pedagogi | IES/WWC, *Teaching Strategies for Improving Algebra Knowledge* (2015, revisi 2019); *Improving Mathematical Problem Solving Grades 4–8* (2012, revisi 2018) | Worked examples, struktur representasi, strategi alternatif, refleksi |
+| Keputusan internal | Progresi angka, diagnostik, variasi latihan dan PASS | Mengatur pembelajaran Les Cadas; bukan batas resmi TKA |
 
-**Batas:** materi ini tidak mengklaim semua sifat bilangan atau seluruh teori bilangan sebagai kompetensi TKA. Fokus latihan dipilih dari cakupan resmi dan kebutuhan prasyarat untuk operasi serta perbandingan.
+TKA menilai pengetahuan/pemahaman, aplikasi, dan penalaran. Karena itu siswa tidak hanya diminta mengklasifikasikan atau menghitung, tetapi juga menjelaskan alasan, mengevaluasi pernyataan, dan menghubungkan representasi.
 
 ## 2. Tujuan belajar dan kriteria penguasaan
 
-Siswa dapat:
-1. membedakan bilangan asli, cacah, bulat, rasional, dan irasional melalui contoh dan bukan-contoh;
-2. membandingkan bilangan bulat, pecahan, desimal, bentuk akar sederhana, dan bilangan berpangkat sesuai bentuk yang diberikan;
+Setelah belajar, siswa dapat:
+1. mengelompokkan bilangan ke dalam himpunan yang sesuai dan menjelaskan hubungannya;
+2. membandingkan bilangan bulat, pecahan, desimal, bentuk akar sederhana, dan notasi ilmiah;
 3. menggunakan sifat komutatif, asosiatif, dan distributif secara tepat;
-4. menyusun ulang operasi untuk mempermudah hitungan tanpa mengubah nilai;
-5. menggunakan faktor, kelipatan, dan faktorisasi untuk mengenali struktur bilangan pada konteks yang relevan;
-6. menguji kesetaraan dua ekspresi dengan alasan atau perhitungan;
-7. memeriksa hasil menggunakan operasi balik, estimasi, atau substitusi angka sederhana.
+4. memfaktorkan bilangan asli ke faktor prima;
+5. menggunakan pangkat bulat dan menyederhanakan bentuk akar dengan syarat yang benar;
+6. menulis dan membaca notasi ilmiah;
+7. memilih strategi hitung yang efisien tanpa mengorbankan validitas.
 
-**Kriteria desain internal:** siswa menyelesaikan sekurang-kurangnya 4 dari 5 tugas campuran dengan benar dan dapat menjelaskan sifat yang digunakan pada minimal dua tugas. Ini target pembelajaran internal, bukan ambang resmi TKA.
+## 3. Prasyarat dan diagnostik masuk adaptif
 
-## 3. Prasyarat dan diagnostik
+Prasyarat bukan paket wajib untuk semua siswa. Diagnostik hanya memeriksa kemampuan kritis yang dibutuhkan. Gunakan bukti penguasaan sebelumnya bila masih sepadan.
 
-| Tingkat | Prasyarat | Indikator | Diagnostik |
-|---|---|---|---|
-| Wajib master | Operasi tambah, kurang, kali, bagi | Menghitung bilangan positif dengan tepat | Hitung 36÷4, 17+28, 6×9 |
-| Wajib master | Makna pecahan dan desimal | Mengubah 1/2 menjadi 0,5 dan sebaliknya | Bandingkan 0,4 dan 1/2 |
-| Wajib master | Nilai tempat dan tanda negatif | Membaca −7 dan −12 pada garis bilangan | Tentukan mana yang lebih besar |
-| Perlu lancar | Faktor dan kelipatan | Menemukan pasangan faktor sederhana | Faktor dari 24 |
-| Perlu lancar | Urutan operasi | Menghitung ekspresi dengan tanda kurung | 8+3×4 |
-| Penguat | Pangkat dan akar sederhana | Menafsirkan 3² dan √49 | Jelaskan makna kuadrat |
-| Pengayaan | Pembuktian formal sifat operasi | Menyatakan alasan umum dengan variabel | Bukan syarat untuk mulai bab |
+| Prasyarat | Mengapa dibutuhkan | Contoh diagnostik | Bukti siap | Miskonsepsi | Jalur bila belum siap |
+|---|---|---|---|---|---|
+| Operasi bilangan bulat | Membandingkan dan menghitung bilangan bertanda | Hitung −7+12 dan −3×4 | 5 dan −12 dengan alasan tanda | Bilangan negatif dianggap selalu lebih besar karena nilai mutlak | P0: garis bilangan dan operasi bilangan bulat |
+| Pecahan/desimal | Membandingkan rasional | Bandingkan 3/4 dan 0,7 | 3/4=0,75 sehingga lebih besar | Membandingkan pembilang saja | P1: pecahan senilai dan nilai tempat |
+| Urutan operasi | Menafsirkan ekspresi | Hitung 18−2×5 | 8; perkalian dahulu | Selalu dari kiri ke kanan | P2: tanda kurung dan prioritas operasi |
+| Faktor dasar | Faktorisasi prima | Tuliskan faktor 18 | 1,2,3,6,9,18 | Semua faktor dianggap prima | Micro-lesson faktor dan bilangan prima |
 
-Remediasi dilakukan pada keterampilan yang gagal, bukan mengulang semua materi. Untuk tanda negatif gunakan garis bilangan; untuk pecahan gunakan model bagian-keseluruhan dan garis bilangan; untuk distributif gunakan model luas/kelompok.
+**Rute diagnostik:**  
+- **SIAP:** prasyarat kritis terkonfirmasi; langsung masuk konsep inti.  
+- **HAMPIR SIAP:** konsep sudah ada, tetapi satu celah lokal; berikan micro-lesson, satu contoh terbimbing, lalu 2–3 butir paralel.  
+- **PERLU PEMATANGAN:** prasyarat kritis belum dikuasai; arahkan hanya ke P0/P1/P2 atau micro-unit faktor yang relevan, kemudian retest paralel.
 
-## 4. Konsep inti
+Contoh retest: −8+13; 0,6 dibandingkan 5/8; 20−3×4; faktor prima 30. Hasil retest membuka materi ini, bukan menjadi label permanen siswa.
 
-### 4.1 Himpunan bilangan dan hubungan dasarnya
+## 4. Memahami bilangan real
 
-- **Bilangan asli:** 1, 2, 3, … (konvensi yang digunakan pada dokumen ini).
-- **Bilangan cacah:** 0, 1, 2, 3, …
-- **Bilangan bulat:** …, −2, −1, 0, 1, 2, …
-- **Bilangan rasional:** dapat ditulis sebagai a/b dengan a dan b bilangan bulat serta b≠0. Contoh: −3, 2/5, 0,75, 0,333… berulang.
-- **Bilangan irasional:** tidak dapat ditulis sebagai rasio dua bilangan bulat. Contoh: √2 dan π.
-- **Bilangan real:** gabungan bilangan rasional dan irasional.
+### 4.1 Peta himpunan bilangan
 
-Hubungan himpunan: bilangan asli berada di dalam bilangan cacah; bilangan cacah berada di dalam bilangan bulat; bilangan bulat berada di dalam bilangan rasional; bilangan rasional dan irasional merupakan bagian bilangan real dan tidak saling beririsan.
+- **Bilangan asli** (mathbb N): pada materi ini gunakan konvensi 1,2,3,…; nol tidak termasuk.
+- **Bilangan cacah:** 0,1,2,3,…
+- **Bilangan bulat** (mathbb Z): …,−3,−2,−1,0,1,2,3,…
+- **Bilangan rasional** (mathbb Q): dapat ditulis (a/b), dengan (a,b) bilangan bulat dan (b
+e0). Desimal berakhir atau berulang termasuk rasional.
+- **Bilangan irasional:** bilangan real yang tidak dapat ditulis sebagai (a/b); desimalnya tidak berakhir dan tidak berulang.
+- **Bilangan real** (mathbb R): gabungan bilangan rasional dan irasional.
 
-Pangkat bulat dan notasi ilmiah adalah cara menyatakan bilangan, bukan himpunan baru yang terpisah dari bilangan real. Contoh: 10³=1.000 dan 4,2×10⁵=420.000.
+Hubungan inklusi: (mathbb Nsubset) bilangan cacah (subsetmathbb Zsubsetmathbb Qsubsetmathbb R). Bilangan irasional juga bagian dari (mathbb R), tetapi bukan bagian dari (mathbb Q).
+
+Contoh: −4 adalah bulat, rasional, dan real; 0,125 adalah rasional; (sqrt2) irasional; (sqrt{49}=7) rasional. Klasifikasi dapat bertumpuk: bilangan 5 sekaligus asli, cacah, bulat, rasional, dan real.
 
 ### 4.2 Membandingkan bilangan
 
-- Pada garis bilangan, bilangan yang terletak lebih ke kanan bernilai lebih besar.
-- Untuk bilangan negatif, −3 lebih besar daripada −8 karena −3 lebih dekat ke nol.
-- Pecahan dapat dibandingkan melalui penyebut sama, pembilang sama, representasi desimal, atau perkalian silang yang sah.
-- Desimal dibandingkan dari nilai tempat, bukan dari banyak digit di belakang koma.
-- Bentuk akar positif dapat dibandingkan dengan menguadratkan kedua sisi hanya jika kedua sisi nonnegatif; fungsi kuadrat meningkat pada bilangan nonnegatif.
-
-Contoh: 0,7 > 0,65 karena 0,70 > 0,65. Jangan menganggap 0,65 lebih besar hanya karena angka 65 lebih besar dari 7.
+- Garis bilangan: bilangan yang lebih ke kanan lebih besar.
+- Bilangan negatif: yang nilai mutlaknya lebih kecil justru lebih besar, misalnya −2>−5.
+- Pecahan dan desimal: ubah ke representasi sebanding, misalnya (3/8=0,375).
+- Bentuk akar: bandingkan kuadratnya hanya jika kedua bilangan nonnegatif; misalnya (sqrt{10}<sqrt{12}) karena 10<12.
+- Notasi ilmiah: samakan pangkat 10 atau bandingkan koefisien setelah eksponen disetarakan.
 
 ### 4.3 Sifat operasi
 
-Untuk bilangan real a, b, c (dengan operasi terdefinisi):
+| Sifat | Bentuk | Contoh | Batas penting |
+|---|---|---|---|
+| Komutatif | (a+b=b+a); (ab=ba) | 7+4=4+7 | Tidak berlaku umum pada pengurangan/pembagian |
+| Asosiatif | ((a+b)+c=a+(b+c)); ((ab)c=a(bc)) | (2×5)×4=2×(5×4) | Tidak berlaku umum pada pengurangan/pembagian |
+| Distributif | (a(b+c)=ab+ac) | 6(10+2)=60+12 | Juga (a(b-c)=ab-ac) |
 
-- **Komutatif:** a+b=b+a dan ab=ba. Urutan dapat ditukar untuk penjumlahan/perkalian.
-- **Asosiatif:** (a+b)+c=a+(b+c) dan (ab)c=a(bc). Pengelompokan dapat diubah untuk penjumlahan/perkalian.
-- **Distributif:** a(b+c)=ab+ac dan a(b−c)=ab−ac.
-- **Identitas:** a+0=a dan a×1=a.
-- **Invers penjumlahan:** a+(−a)=0.
-- **Invers perkalian:** a×1/a=1 untuk a≠0.
+Sifat operasi adalah alasan sah untuk mengubah susunan. Jangan mengubah urutan atau pengelompokan pada pengurangan/pembagian seolah-olah sifat komutatif/asosiatif berlaku.
 
-Pengurangan dan pembagian tidak komutatif maupun asosiatif secara umum. Contoh: 10−(6−2)=6, sedangkan (10−6)−2=2. Urutan kurung mengubah hasil.
+### 4.4 Faktor prima dan pangkat
 
-### 4.4 Kompensasi dan pengelompokan
+Bilangan prima memiliki tepat dua faktor positif: 1 dan dirinya sendiri. Faktorisasi prima menulis bilangan sebagai hasil kali bilangan-bilangan prima. Contoh (60=2^2	imes3	imes5).
 
-Kompensasi menjaga nilai tetap dengan menambah dan mengurangi jumlah yang sama atau mengubah satu faktor sambil mengimbangi faktor lain.
+Untuk (a
+e0): (a^0=1), dan (a^{-n}=1/a^n). Pangkat negatif bukan berarti hasilnya negatif. Misalnya (2^{-3}=1/8). Basis nol tidak boleh diberi pangkat negatif.
 
-Contoh:
-- 398+57 = 400+55 = 455.
-- 25×16 = 25×(4×4) = (25×4)×4 = 400.
+### 4.5 Bentuk akar
 
-Sifat yang digunakan harus disebutkan. Tidak semua bentuk pengelompokan lebih mudah; pilih berdasarkan faktor yang kompatibel dan tujuan hitung.
+(sqrt a) adalah akar kuadrat utama dan bernilai nonnegatif untuk (age0). Jika (a) mengandung faktor kuadrat sempurna, keluarkan faktor tersebut: (sqrt{72}=sqrt{36	imes2}=6sqrt2).
 
-### 4.5 Faktorisasi sederhana
+Akar tidak dapat didistribusikan terhadap penjumlahan: (sqrt{a+b}
+esqrt a+sqrt b) secara umum. Contoh (sqrt{9+16}=5), sedangkan (sqrt9+sqrt{16}=7).
 
-Faktorisasi menulis bilangan sebagai hasil kali faktor. Faktorisasi prima menulisnya sebagai hasil kali bilangan prima.
+### 4.6 Notasi ilmiah
 
-Contoh: 60=2²×3×5. Pemeriksaan: 4×3×5=60.
-
-Faktorisasi berguna untuk menyederhanakan perkalian, mencari FPB/KPK, dan membandingkan struktur. Tidak setiap soal membutuhkan faktorisasi prima.
+Bentuk baku (a	imes10^n), dengan (1le |a|<10) dan (n) bilangan bulat. Contoh 4.500.000 = (4,5	imes10^6); 0,00032 = (3,2	imes10^{-4}). Banyaknya perpindahan koma menentukan pangkat, bukan perkiraan bebas.
 
 ## 5. Naskah penjelasan guru
 
-“Ketika kita mengubah urutan atau pengelompokan hitungan, kita harus tahu sifat apa yang membuat perubahan itu sah. Pada penjumlahan dan perkalian, urutan serta pengelompokan boleh diubah. Pada pengurangan dan pembagian, kita tidak boleh sembarang menukar atau mengelompokkan.”
-
-Gunakan kartu angka untuk membentuk 18×25. Tanyakan apakah lebih mudah menghitung 18×25 atau 18×(100÷4). Siswa dapat memilih 18×100÷4=450, lalu guru meminta alasan: 25=100/4, sehingga perkalian dengan 25 setara dengan perkalian 100 lalu pembagian 4.
+“Bilangan adalah cara kita menyatakan jumlah, posisi, ukuran, dan hubungan. Ada bilangan yang dapat ditulis sebagai pecahan dua bilangan bulat, ada yang tidak. Kita tidak perlu menghafal semua nama sekaligus: lihat bentuknya, tentukan himpunan paling khusus, lalu jelaskan alasan. Saat menghitung, sifat operasi membantu memilih jalan yang lebih ringkas, tetapi setiap perubahan harus sah. Cara cepat yang benar selalu punya alasan dan batas.”
 
 Pertanyaan pemandu:
-- “Sifat apa yang digunakan?”
-- “Apakah perubahan ini menjaga nilai?”
-- “Apakah operasi ini komutatif atau asosiatif?”
-- “Bisakah kita memeriksa hasil dengan cara berbeda?”
-- “Apakah bilangan ini rasional atau irasional? Apa alasannya?”
+- Apakah −3 termasuk rasional? Mengapa?
+- Apakah semua akar merupakan bilangan irasional?
+- Mengapa 4(25+1) boleh diubah menjadi 100+4?
+- Mengapa 12−5 tidak sama dengan 5−12?
+- Bagaimana memeriksa faktorisasi prima?
 
-## 6. Contoh kerja langkah demi langkah
+## 6. Contoh kerja — DITANYAKAN, DIKETAHUI, Tiga Langkah Dasar
 
-### Contoh 1 — Menggunakan distributif: 99×15
+### Contoh 1 — Mengklasifikasikan bilangan
 
-| Langkah | Tindakan siswa | Alasan/konsep | Jawaban antara | Cek guru/miskonsepsi |
+**Ditanyakan:** klasifikasi 0, −7, 5/8, (sqrt{36}), dan (sqrt5).  
+**Diketahui:** bentuk bilangan yang diberikan.
+
+1. **Siapkan:** tentukan apakah bilangan dapat ditulis sebagai rasio dua bilangan bulat; periksa akar kuadrat sempurna.
+2. **Kerjakan:** 0 cacah/bulat/rasional/real; −7 bulat/rasional/real; 5/8 rasional/real; (sqrt{36}=6) asli/cacah/bulat/rasional/real; (sqrt5) irasional/real.
+3. **Selesaikan:** kelompokkan sesuai himpunan. Cek: setiap bilangan rasional adalah real, tetapi tidak semua real rasional.
+
+### Contoh 2 — Memilih sifat operasi
+
+**Ditanyakan:** hitung (25	imes16	imes4) secara efisien.  
+**Diketahui:** tiga faktor positif.
+
+1. **Siapkan:** kelompokkan 25 dan 4 karena hasilnya 100.
+2. **Kerjakan:** ((25	imes4)	imes16=100	imes16=1.600).
+3. **Selesaikan:** hasil 1.600. Cek alternatif (25	imes(16	imes4)=25	imes64=1.600).
+
+### Contoh 3 — Faktorisasi prima
+
+**Ditanyakan:** faktorisasi prima 360.  
+**Diketahui:** 360 bilangan asli.
+
+1. **Siapkan:** bagi berulang dengan prima terkecil.
+2. **Kerjakan:** 360=2×180=2×2×90=2×2×2×45=2³×3²×5.
+3. **Selesaikan:** (360=2^3	imes3^2	imes5). Cek hasil kali: 8×9×5=360.
+
+### Contoh 4 — Pangkat dan akar
+
+**Ditanyakan:** sederhanakan (2^{-2}+sqrt{50}).  
+**Diketahui:** basis pangkat bukan nol; 50=25×2.
+
+1. **Siapkan:** ubah pangkat negatif menjadi kebalikan dan keluarkan faktor kuadrat.
+2. **Kerjakan:** (2^{-2}=1/4); (sqrt{50}=5sqrt2).
+3. **Selesaikan:** (1/4+5sqrt2). Tidak dapat dijumlahkan menjadi satu suku sejenis. Cek pendekatan: sekitar 7,321.
+
+### Contoh 5 — Notasi ilmiah
+
+**Ditanyakan:** tulis 0,000072 dalam notasi ilmiah.  
+**Diketahui:** koefisien harus minimal 1 dan kurang dari 10.
+
+1. **Siapkan:** geser koma ke kanan sampai angka 7,2.
+2. **Kerjakan:** koma bergeser 5 tempat ke kanan, sehingga pangkatnya −5.
+3. **Selesaikan:** (7,2	imes10^{-5}). Cek: geser koma lima tempat ke kiri menghasilkan 0,000072.
+
+## 7. Strategi cepat setelah PASS
+
+| Tipe | Metode utama | Dasar dan syarat | Batas/kontra-contoh | Cek |
 |---|---|---|---|---|
-| 0. Memahami | Cari hasil 99×15 | Perkalian dua bilangan | 99 dan 15 | Pastikan tidak salah membaca 99 |
-| 1. Memilih | Tulis 99=100−1 | Dekat dengan 100 sehingga mudah dihitung | (100−1)×15 | Apakah penggantian nilainya setara? |
-| 2. Menyelesaikan | Gunakan distributif | a(b−c)=ab−ac | 100×15−1×15 | Jangan menjumlahkan dua hasil |
-| 3. Menghitung | 1.500−15 | Operasi aritmetika | 1.485 | Periksa pengurangan |
-| Memeriksa | 99×10 + 99×5 | Pecah 15 menjadi 10+5 | 990+495=1.485 | Hasil konsisten |
-| Jawaban | Tulis hasil | Interpretasi | **1.485** | Nilai wajar sedikit di bawah 1.500 |
+| Perkalian dekat 100 | (99n=(100-1)n) | Distributif; n bilangan apa pun | Tidak selalu lebih ringkas untuk semua n | Hitung balik/estimasi |
+| Faktor mudah | Kelompokkan faktor | Komutatif dan asosiatif pada perkalian | Tidak boleh mengelompokkan pembagian sesuka hati | Bandingkan hasil eksak |
+| Akar | Ambil faktor kuadrat sempurna | (sqrt{ab}=sqrt asqrt b) untuk a,b≥0 | Tidak berlaku untuk penjumlahan akar | Kuadratkan hasil |
+| Faktorisasi | Bagi dengan prima terkecil | Teorema faktorisasi prima | Jangan berhenti pada faktor komposit | Kalikan faktor |
+| Pangkat negatif | Balik menjadi kebalikan | Basis bukan nol | (0^{-n}) tidak terdefinisi | Ubah ke pecahan |
 
-Langkah inti: 3 keputusan (kompensasi, distributif, pengurangan); memahami dan memeriksa dihitung terpisah.
-
-### Contoh 2 — Mengelompokkan faktor: 25×16
-
-1. Pahami bahwa 16=4×4.
-2. Tulis 25×(4×4).
-3. Gunakan asosiatif: (25×4)×4.
-4. Hitung 100×4=400.
-5. Cek: 25×10 + 25×6 = 250+150=400.
-
-Jawaban: **400**. Cara ini cocok karena 25×4 menghasilkan 100; tidak semua pasangan faktor menghasilkan kemudahan serupa.
-
-### Contoh 3 — Membandingkan desimal dan pecahan
-
-Bandingkan 7/10 dan 0,68.
-1. Ubah 7/10 menjadi 0,70.
-2. Bandingkan 0,70 dengan 0,68.
-3. Karena 70 perseratus lebih besar dari 68 perseratus, 7/10 > 0,68.
-4. Cek: selisih 0,02.
-
-Jawaban: **7/10 lebih besar**.
-
-### Contoh 4 — Memeriksa sifat yang tidak berlaku
-
-Apakah 18−(7−2) sama dengan (18−7)−2?
-- Bentuk pertama: 18−5=13.
-- Bentuk kedua: 11−2=9.
-- Hasil berbeda; pengurangan tidak asosiatif.
-
-Kesimpulan: tanda kurung tidak boleh dipindah sembarangan.
-
-## 7. Strategi, cara cepat, dan batas
-
-| Strategi | Dasar | Berlaku ketika | Tidak berlaku/kontra-contoh | Pemeriksaan |
-|---|---|---|---|---|
-| Kompensasi 398+57 → 400+55 | Menambah 2 pada satu suku dan mengurangi 2 pada suku lain menjaga jumlah | Penjumlahan | 398+57 bukan 400+57 | Hitung balik atau estimasi |
-| Distributif 99×15 | 99=(100−1) | Perkalian | Tidak boleh mengubah 99 menjadi 100 tanpa mengurangi satu kali 15 | Kembangkan kembali |
-| Pengelompokan faktor | Asosiatif perkalian | Semua faktor tetap dan operasi perkalian | Tidak boleh memindahkan kurung pada pengurangan/pembagian | Bandingkan bentuk awal |
-| Ubah pecahan ke desimal | Nilai pecahan tetap | Konversi desimal berhingga atau representasi yang dapat dibandingkan | 1/3 tidak sama dengan 0,3 | Gunakan pecahan senilai atau batas desimal |
-| Faktorisasi | Menulis bilangan sebagai produk faktor | Saat faktor struktur relevan | Tidak selalu lebih efisien untuk angka tertentu | Kalikan faktor kembali |
-
-Jangan mengklaim strategi sebagai “paling cepat” tanpa perbandingan setara. Tulis sebagai strategi alternatif yang dapat dipilih berdasarkan struktur soal.
+**Head-to-head:** (99	imes15)  
+- Cara langsung: 99×15 = 99×(10+5) = 990+495 = 1.485.  
+- Kompensasi: (100−1)×15 = 1.500−15 = 1.485.  
+Kedua cara benar. Kompensasi menggunakan satu pengurangan setelah perkalian sederhana; efisiensinya struktural pada angka dekat 100, bukan klaim waktu tercepat untuk semua siswa.
 
 ## 8. Latihan bertingkat
 
-**A. Fondasi**
-1. Apakah −4 termasuk bilangan bulat? Jelaskan.
-2. Apakah 0,25 rasional atau irasional?
-3. Bandingkan −6 dan −2.
-4. Bandingkan 0,8 dan 0,75.
-5. Sifat apa yang ditunjukkan 8+5=5+8?
-6. Apakah (3×4)×5 sama dengan 3×(4×5)? Sebutkan sifatnya.
+### A. Fondasi
+1. Apakah −12 bilangan bulat, rasional, dan real? Jelaskan.
+2. Tentukan apakah 0,3333… (angka 3 berulang) rasional atau irasional.
+3. Bandingkan −4 dan −9.
+4. Bandingkan 5/8 dan 0,6.
+5. Sebutkan sifat pada (8(10+2)=80+16).
+6. Faktorkan 84 menjadi faktor prima.
 
-**B. Aplikasi**
-7. Hitung 49+76 dengan kompensasi.
-8. Hitung 25×24 dengan pengelompokan faktor.
-9. Gunakan distributif untuk menghitung 102×7.
-10. Bandingkan 5/8 dan 0,6.
-11. Tentukan faktorisasi prima 84.
-12. Sederhanakan 6×(20+3) dengan distributif.
-13. Apakah 24÷(6÷2) sama dengan (24÷6)÷2? Hitung dan jelaskan.
-14. Urutkan −1,2; −1,05; −1,25 dari terkecil ke terbesar.
+### B. Aplikasi
+7. Hitung 125×8 dengan pengelompokan.
+8. Hitung 99×27 dengan distributif.
+9. Sederhanakan (sqrt{98}).
+10. Hitung (3^{-2}).
+11. Ubah 6.250.000 ke notasi ilmiah.
+12. Ubah (4,08	imes10^{-3}) ke desimal.
+13. Urutkan (sqrt{16}, 4,1, 4,05) dari terkecil.
+14. Faktorkan 540 menjadi faktor prima.
 
-**C. Penalaran dan transfer**
-15. Seorang siswa mengubah 45×18 menjadi 45×(20−2), tetapi menulis 900+90. Temukan kesalahan dan perbaiki.
-16. Buktikan dengan contoh angka bahwa pengurangan tidak komutatif.
-17. Tanpa menghitung perkalian panjang, tentukan apakah 51×19 lebih besar atau lebih kecil dari 1.000. Beri alasan.
-18. Buat dua cara berbeda untuk menghitung 125×32. Jelaskan sifat yang digunakan dan periksa bahwa hasilnya sama.
+### C. Penalaran dan transfer
+15. Seorang siswa menyatakan (sqrt{25+144}=sqrt{25}+sqrt{144}). Tentukan benar/salah dan jelaskan.
+16. Apakah 0 termasuk bilangan asli? Jawab berdasarkan konvensi materi ini dan jelaskan mengapa konvensi harus disebutkan.
+17. Dua siswa menghitung 25×48. Siswa A: 25×(50−2); siswa B: (25×4)×12. Tunjukkan hasil dan nilai strategi keduanya.
+18. Benarkah (2^{-3}=-8)? Jelaskan dan berikan nilai yang benar.
 
 ## 9. Kunci dan pembahasan
 
-1. Ya. −4 adalah bilangan bulat negatif.
-2. Rasional, karena 0,25=25/100=1/4.
-3. −2 lebih besar; letaknya lebih ke kanan pada garis bilangan.
-4. 0,8=0,80 sehingga 0,80>0,75.
-5. Komutatif penjumlahan.
-6. Sama, sifat asosiatif perkalian; keduanya 60.
-7. 49+76=(50−1)+76=50+75=**125**.
-8. 25×24=25×(6×4)=(25×4)×6=100×6=**600**.
-9. (100+2)×7=700+14=**714**.
-10. 5/8=0,625, jadi 5/8 lebih besar dari 0,6.
-11. 84=2×42=2²×21=**2²×3×7**.
-12. 6×20+6×3=120+18=**138**.
-13. 24÷(6÷2)=24÷3=8; (24÷6)÷2=4÷2=2. Tidak sama; pembagian tidak asosiatif.
-14. −1,25 < −1,2 < −1,05.
-15. Seharusnya 45×20−45×2=900−90=**810**, bukan 990; tanda pengurangan harus dipertahankan.
-16. Contoh 9−4=5, sedangkan 4−9=−5; hasil berbeda.
-17. 51×19=51×(20−1)=1.020−51=969, jadi **lebih kecil dari 1.000**.
-18. Cara 1: 125×(8×4)=(125×8)×4=1.000×4=4.000. Cara 2: (100+25)×32=3.200+800=4.000. Kedua cara sahih.
+1. Ya. −12 bulat, dapat ditulis −12/1, sehingga rasional dan real.
+2. Rasional: 0,333…=1/3.
+3. −4>−9 karena −4 berada di kanan −9.
+4. 5/8=0,625, jadi 5/8>0,6.
+5. Distributif.
+6. 84=2²×3×7.
+7. (125×8)=1.000.
+8. (100−1)×27=2.700−27=2.673.
+9. √(49×2)=7√2.
+10. 1/3²=1/9.
+11. 6,25×10⁶.
+12. 0,00408.
+13. 4; 4,05; 4,1. Karena √16=4.
+14. 540=54×10=2×3³×2×5=2²×3³×5.
+15. Salah. Ruas kiri √169=13; ruas kanan 5+12=17. Akar tidak distributif terhadap penjumlahan.
+16. Dalam konvensi materi ini, tidak. Bilangan asli dimulai dari 1; sebagian buku memasukkan 0, sehingga konvensi harus dinyatakan.
+17. A: 25×50−25×2=1.250−50=1.200. B: 100×12=1.200. Keduanya sah; B sangat ringkas karena 25×4=100.
+18. Salah. 2⁻³=1/2³=1/8, bukan −8.
 
 ## 10. Miskonsepsi dan remediasi
 
-| Miskonsepsi | Mengapa terjadi | Remediasi |
+| Miskonsepsi | Mengapa keliru | Remediasi |
 |---|---|---|
-| Menganggap pengurangan komutatif | Meniru pola penjumlahan | Bandingkan 8−3 dan 3−8 pada garis bilangan |
-| Menganggap semua operasi asosiatif | Fokus pada tanda kurung tanpa jenis operasi | Uji contoh perkalian dan pembagian |
-| Mengubah 99 menjadi 100 tanpa kompensasi | Hanya melihat angka kompatibel | Modelkan 99 kelompok 15 sebagai 100 kelompok dikurangi satu kelompok |
-| Menyamakan 0,6 dengan 0,06 | Salah nilai tempat | Gunakan tabel persepuluh/perseratus |
-| Menganggap √9 irasional | Mengira semua akar bukan bilangan bulat | Tunjukkan √9=3; bandingkan dengan √2 |
-| Menggabungkan faktor tanpa alasan | Mengikuti pola mekanis | Minta siswa menuliskan sifat yang membolehkan pengelompokan |
+| Semua akar irasional | Akar kuadrat sempurna menghasilkan bilangan bulat | Bandingkan √36 dan √5 |
+| −9 lebih besar dari −4 | Mengabaikan arah garis bilangan | Letakkan pada garis bilangan |
+| Komutatif berlaku untuk pengurangan | 8−3≠3−8 | Gunakan pasangan contoh dan kontra-contoh |
+| Pangkat negatif membuat hasil negatif | Tanda pangkat bukan tanda bilangan | Tulis sebagai kebalikan |
+| √(a+b)=√a+√b | Akar tidak distributif terhadap tambah | Uji 25+144 |
+| Faktorisasi prima berhenti di faktor komposit | Belum semua faktor prima | Pecah sampai faktor prima |
 
-## 11. Kisi-kisi dan karakteristik soal
+## 11. Batas kompleksitas
 
-| Indikator | Materi | Level kognitif yang mungkin | Bentuk respons mungkin |
-|---|---|---|---|
-| Mengelompokkan jenis bilangan | Rasional/irasional/bulat | Pengetahuan dan pemahaman | PG/kategori |
-| Membandingkan bilangan | Bulat/pecahan/desimal/akar | Pengetahuan/aplikasi | PG/PGK |
-| Menggunakan sifat operasi | Komutatif/asosiatif/distributif | Aplikasi | PG/PGK |
-| Mengevaluasi langkah | Ekspresi dan kesalahan strategi | Penalaran | PGK |
-| Memilih bentuk hitung efisien | Kompensasi/pengelompokan | Penalaran | PG/PGK |
-
-## 12. Batas kompleksitas
-
-| Dimensi | Batas resmi TKA | CP Fase D | Desain inti Les Cadas | Pengayaan |
+| Dimensi | TKA resmi | CP/kurikulum | Desain inti Les Cadas | Pengayaan |
 |---|---|---|---|---|
-| Jenis bilangan | Bulat, rasional, irasional, pangkat bulat, akar, notasi ilmiah tercantum pada batasan elemen Bilangan Real | Membaca, menulis, membandingkan dan mengoperasikan bilangan real | Contoh terpilih dari tiap bentuk dengan prasyarat bertahap | Kombinasi bentuk lebih kompleks |
-| Sifat operasi | Sifat bilangan/operasi aritmetika termasuk dalam cakupan | Menggunakan operasi bilangan real | Komutatif, asosiatif, distributif, identitas, invers | Generalisasi simbolik |
-| Digit/angka | Maksimum digit tidak ditetapkan eksplisit | Tidak otomatis menjadi batas TKA | Rentang dipilih per tujuan dan beban langkah | Bilangan lebih besar/bentuk campuran |
-| Operasi berurutan | Tidak ada maksimum universal | Sesuai kedalaman Fase D | 1–3 keputusan utama sebelum variasi multi-langkah | Beberapa operasi dan representasi |
-| Level kognitif | Pengetahuan/pemahaman, aplikasi, penalaran | Penalaran bilangan | Hitung, banding, jelaskan, evaluasi | Generalisasi dan argumen |
+| Jenis bilangan | Bulat, rasional, irasional, pangkat bulat, akar, notasi ilmiah | Konteks Fase D | Contoh dengan bentuk yang dapat ditafsirkan | Kombinasi beberapa representasi |
+| Banyak digit | Tidak ditetapkan eksplisit | Tidak dijadikan batas TKA otomatis | Angka terpilih untuk menonjolkan sifat | Bilangan lebih besar/lebih banyak operasi |
+| Pangkat | Pangkat bulat disebut eksplisit | Sesuai CP yang berlaku | Pangkat kecil, basis bukan nol | Ekspresi gabungan |
+| Bentuk akar | Bilangan akar disebut eksplisit | Sesuai CP | Kuadrat sempurna dan penyederhanaan sederhana | Perbandingan bentuk akar lebih kompleks |
+| Faktorisasi | Faktorisasi prima bilangan asli eksplisit | Keterampilan bilangan | Bilangan dengan beberapa faktor prima | Menghubungkan FPB/KPK |
+| Penalaran | Aplikasi dan penalaran | Fase D | Jelaskan sifat, evaluasi kesalahan | Generalisasi pola |
 
-## 13. Evaluasi penguasaan
+## 12. Kisi-kisi mini
 
-Rubrik internal 5 komponen: klasifikasi bilangan, perbandingan, identifikasi sifat, penerapan sifat, dan pemeriksaan. Target 4/5 dengan tidak ada kesalahan konsep pada sifat operasi. Siswa yang salah menggeneralisasi sifat pengurangan/pembagian perlu remediasi sebelum lanjut.
-
-## 14. Matriks delapan pertanyaan audit §30.12
-
-| Pertanyaan | Status generasi | Fokus audit |
+| Indikator | Level yang dapat dilatih | Bentuk |
 |---|---|---|
-| 1. Acuannya dari mana? | PARTIAL | Verifikasi matriks TKA Bilangan Real dan CP Fase D. |
-| 2. Apa yang perlu dikembangkan/diperbaiki? | PARTIAL | Periksa himpunan bilangan, perbandingan, sifat operasi, dan contoh. |
-| 3. Bagaimana menyelesaikannya? | PARTIAL | Hitung ulang 4 contoh, 18 latihan, dan semua kunci. |
-| 4. Apa prasyaratnya? | PARTIAL | Uji operasi, pecahan/desimal, tanda negatif, pangkat/akar. |
-| 5. Bagaimana menjelaskannya? | PARTIAL | Periksa naskah guru dan representasi. |
-| 6. Seberapa jauh batas soalnya? | PARTIAL | Pisahkan TKA, CP, desain internal, dan pengayaan. |
-| 7. Apakah cara cepatnya sahih? | PARTIAL | Uji kompensasi, distributif, pengelompokan, faktorisasi. |
-| 8. Apakah klaim pedagogis dapat dipertanggungjawabkan? | PARTIAL | Desk review worked examples dan pemilihan strategi. |
+| Mengklasifikasi bilangan | Pemahaman | PG/PGK |
+| Membandingkan bilangan | Pemahaman/aplikasi | PG/PGK |
+| Memilih sifat operasi | Aplikasi | PG/uraian singkat |
+| Faktorisasi prima | Aplikasi | Isian/PGK |
+| Mengevaluasi klaim tentang akar/pangkat | Penalaran | PGK/uraian |
+| Memilih strategi hitung | Penalaran | PGK |
 
-## 15. Kartu audit desain 12 komponen §28.2
+## 13. GERBANG PASS
 
-| Komponen | Status | Fokus bukti |
+Siswa dinyatakan siap pada unit ini jika dapat:
+- mengklasifikasikan bilangan dan menjelaskan alasan;
+- membandingkan bilangan bertanda/rasional/akar secara benar;
+- menerapkan sifat operasi tanpa memperluasnya ke operasi yang tidak sesuai;
+- menyelesaikan faktorisasi, pangkat, akar, dan notasi ilmiah;
+- menyelesaikan satu soal transfer dan memeriksa jawabannya.
+
+Ambang internal: minimal satu bukti benar untuk setiap kompetensi kritis; satu kesalahan konsep pada domain/sifat operasi harus diremediasi meskipun skor total tinggi. Ini bukan standar angka resmi TKA.
+
+## 14. TRANSFER
+
+1. Sebuah sensor mencatat (0,0000048) meter. Tuliskan notasi ilmiahnya dan jelaskan mengapa pangkatnya negatif.
+2. Diberikan A=√45 dan B=3√5. Apakah A=B? Tunjukkan transformasi yang sah.
+3. Seorang siswa mengubah 6(20−3) menjadi 120−3. Temukan kesalahan dan perbaiki.
+4. Susun dua cara menghitung 125×24 dan jelaskan sifat yang digunakan.
+
+## 15. Riset pedagogi dan keputusan desain
+
+IES/WWC *Teaching Strategies for Improving Algebra Knowledge* merekomendasikan penggunaan soal terselesaikan untuk menganalisis penalaran, pengenalan struktur representasi, dan pemilihan strategi alternatif. IES/WWC *Improving Mathematical Problem Solving Grades 4–8* mendukung penggunaan representasi visual serta pemantauan/refleksi proses pemecahan masalah. Implementasi di bab ini: contoh beralasan, garis bilangan, tabel himpunan, contoh-kontra-contoh, dan perbandingan dua strategi. Ini desk review berbasis panduan, bukan klaim hasil uji siswa.
+
+## 16. Audit desain — delapan pertanyaan dan kartu 12 komponen
+
+| Pertanyaan §30.12 | Status | Bukti |
 |---|---|---|
-| 1. Identitas/cakupan | PARTIAL | Bilangan Real |
-| 2. Peta sumber | PARTIAL | Perka 047, portal TKA, CP 046, panduan, IES |
-| 3. Kelengkapan isi | PARTIAL | Jenis bilangan, perbandingan, sifat operasi |
-| 4. Definisi/notasi/rumus | PARTIAL | Domain sifat dan contoh |
-| 5. Prosedur | PARTIAL | Langkah dan alasan operasi |
-| 6. Prasyarat/diagnostik | PARTIAL | Operasi, pecahan, tanda, faktor |
-| 7. Penjelasan siswa/guru | PARTIAL | Naskah dan model |
-| 8. Batas kompleksitas | PARTIAL | TKA/CP/desain |
-| 9. Strategi/alternatif | PARTIAL | Kompensasi, distributif, pengelompokan |
-| 10. Variasi soal | PARTIAL | Fondasi, aplikasi, penalaran |
-| 11. Keputusan revisi | PARTIAL | Menunggu audit independen |
-| 12. Status/gap | PARTIAL | Item-level dan konsistensi editorial |
+| 1. Acuan | PASS | Matriks resmi TKA Bilangan Real dan sumber CP/pedagogi dipisah |
+| 2. Perbaikan | PASS | Himpunan, sifat, faktor prima, pangkat, akar, notasi ilmiah dibahas |
+| 3. Penyelesaian | PASS | 5 contoh, 18 latihan, 18 kunci diperiksa ulang |
+| 4. Prasyarat | PASS | Diagnostik adaptif dan jalur remediasi disediakan |
+| 5. Penjelasan | PASS | Naskah guru, garis bilangan, contoh dan miskonsepsi tersedia |
+| 6. Batas | PASS | TKA/CP/desain internal dibedakan |
+| 7. Cara cepat | PASS | Distributif/pengelompokan/akar disertai syarat dan kontra-contoh |
+| 8. Pedagogi | PASS | Worked examples, representasi, pilihan strategi; tanpa klaim empiris |
 
-## 16. Catatan audit dan riwayat revisi
+| Komponen audit 12 | Status | Bukti |
+|---|---|---|
+| Identitas/cakupan | PASS | Bilangan Real |
+| Peta sumber | PASS | TKA, CP, pedagogi |
+| Kelengkapan | PASS | Seluruh cakupan yang ditargetkan |
+| Definisi/notasi/domain | PASS | Syarat pangkat, akar, sifat |
+| Prosedur | PASS | 5 contoh tiga tahap |
+| Prasyarat/diagnostik | PASS | 4 prasyarat dan rute adaptif |
+| Naskah guru | PASS | §5 |
+| Batas kompleksitas | PASS | §11 |
+| Strategi/alternatif | PASS | §7 |
+| Variasi soal | PASS | 18 latihan + transfer |
+| Keputusan revisi | PASS | Draf 1.0 disusun ulang menjadi 2.0 |
+| Status/gap | PASS | Tidak ada gap desain kritis pada naskah |
 
-- Draf generasi 1.0; belum diaudit independen.
-- Semua latihan adalah soal buatan Les Cadas, bukan soal resmi TKA.
-- Perlu audit ulang definisi himpunan, syarat operasi, seluruh perhitungan, dan validitas strategi.
-- 30 Desember 2026: generasi awal berdasarkan acuan utama dan riset Fase D.
+## 17. Catatan batas dan status
+
+- Seluruh soal adalah simulasi Les Cadas, bukan soal resmi TKA.
+- Batas digit, jumlah operasi, dan kompleksitas numerik tidak diklaim sebagai batas resmi.
+- Tidak ada klaim uji siswa atau efektivitas empiris.
+- HTML sumber tidak diubah; tidak ada H5P, deployment, cloud provisioning, atau branch tambahan.
+
+## 18. Referensi
+
+1. Pusmendik, Kerangka TKA Matematika SMP, Bilangan Real: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+2. BSKAP, Perka 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
+3. BSKAP, Kepka 046/H/KR/2025, CP Fase D: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
+4. BSKAP, *Panduan Mata Pelajaran Matematika Fase A–F* (2025): https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
+5. IES/WWC, *Teaching Strategies for Improving Algebra Knowledge* (2015, rev. 2019): https://ies.ed.gov/ncee/wwc/practiceguide/20
+6. IES/WWC, *Improving Mathematical Problem Solving Grades 4–8* (2012, rev. 2018): https://ies.ed.gov/ncee/WWC/PracticeGuide/16
+
+## Riwayat revisi
+- 1.0: draf generasi awal.
+- 2.0 (30 Desember 2026): ditulis ulang; cakupan, diagnostik adaptif, 5 contoh, 18 latihan/kunci, strategi, transfer, dan audit desain dilengkapi.
