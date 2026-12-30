@@ -1557,3 +1557,156 @@ Status **TERUJI PADA SISWA** tetap terpisah dan baru diberikan setelah pilot yan
 ### 28.9 Aturan pembaruan dokumen
 
 Semua kartu audit, daftar sumber, hasil batch, keputusan batas angka, koreksi, dan status harus dimasukkan ke dokumen acuan tunggal ini. Jangan membuat dokumen audit terpisah. HTML asli tetap tidak diubah sampai ada izin. Upgrade Markdown hanya direvisi setelah temuan audit yang relevan tersedia; jangan menganggapnya final sebelum seluruh subbab yang terkait selesai diperiksa.
+
+## 29. PETA JENIS SOAL TKA DAN TINGKAT KOMPLEKSITAS
+
+**Tujuan bagian ini:** menetapkan dasar resmi dan aturan analisis untuk menjawab dua pertanyaan: (a) jenis soal seperti apa yang digunakan/dicontohkan dalam TKA Matematika SD dan SMP; dan (b) bagaimana tingkat tuntutan berpikir serta kompleksitas soal perlu dibaca. Bagian ini tidak boleh mengubah dugaan menjadi klaim statistik tentang frekuensi kemunculan.
+
+### 29.1 Temuan resmi: struktur dan bentuk soal
+
+Berdasarkan Peraturan Kepala BSKAP Nomor 047/H/AN/2025 tentang Kerangka Asesmen TKA Jenjang SD/MI/Sederajat dan SMP/MTs/Sederajat, bagian II “Mata Uji dan Jenis Soal” (khususnya uraian soal tunggal/grup dan tiga bentuk respons):
+
+1. **Soal tunggal:** satu soal berdiri sendiri dan tidak terkait dengan soal lain.
+2. **Soal grup:** beberapa soal mengacu pada satu stimulus yang sama.
+3. **Pilihan ganda sederhana (PG):** satu pilihan jawaban benar.
+4. **Pilihan ganda kompleks MCMA:** lebih dari satu pilihan dapat benar; peserta memilih semua pilihan yang dianggap benar.
+5. **Pilihan ganda kompleks kategori:** setiap pernyataan perlu diberi respons, misalnya Benar/Salah atau Sesuai/Tidak Sesuai.
+
+Ketiga bentuk respons tersebut adalah bentuk resmi yang disebut dalam kerangka 047/H/AN/2025. Soal tunggal dan soal grup adalah cara pengorganisasian soal/stimulus, bukan bentuk respons tambahan. Tim materi tidak boleh menyamakan “soal cerita”, “soal HOTS”, “soal grup”, dan “MCMA”; istilah tersebut menunjuk aspek yang berbeda.
+
+**Implikasi pembelajaran:** siswa perlu berlatih memahami perintah, membaca stimulus, mengerjakan satu pertanyaan, memilih lebih dari satu jawaban jika diminta, serta mengevaluasi setiap pernyataan secara terpisah. Latihan PG saja tidak cukup untuk merepresentasikan seluruh bentuk respons resmi.
+
+### 29.2 Temuan resmi: level kognitif Matematika
+
+Kerangka asesmen TKA Matematika SD dan SMP menggunakan tiga level kognitif. Level ini menggambarkan proses berpikir, bukan label persentase atau frekuensi soal mudah/sedang/sulit.
+
+| Level resmi | Nama | Proses berpikir yang perlu diwakili dalam latihan |
+|---|---|---|
+| 1 | Pengetahuan dan Pemahaman (*Knowing and Understanding*) | Menghitung dengan prosedur; memahami informasi dari grafik/tabel/diagram/visual; mengelompokkan; mengidentifikasi objek atau konsep. |
+| 2 | Aplikasi (*Applying*) | Memodelkan masalah kontekstual ke kalimat matematika; menerapkan strategi/operasi yang familiar dan rutin; menginterpretasikan situasi atau representasi matematika. |
+| 3 | Penalaran (*Reasoning*) | Menganalisis hubungan beberapa konsep; memecahkan masalah dalam situasi baru/tidak rutin; mengevaluasi strategi/solusi; menyimpulkan secara valid; melakukan generalisasi. |
+
+Satu sub-elemen materi dapat diukur pada satu atau beberapa level kognitif. Karena itu:
+- Jangan memberi label bahwa suatu topik hanya “Level 1” atau hanya “HOTS” tanpa menilai tuntutan itemnya.
+- Jangan menganggap soal menjadi Level 3 hanya karena angka besar, kalimat panjang, atau konteks cerita.
+- Soal dengan angka sederhana dapat menuntut penalaran jika siswa harus menghubungkan konsep, mengevaluasi klaim, atau menyimpulkan dari bukti.
+- Soal hitung dengan angka besar dapat tetap Level 1 jika hanya menuntut prosedur langsung yang telah dikenal.
+- Penetapan level dilakukan per butir soal berdasarkan proses berpikir yang benar-benar diperlukan, bukan berdasarkan topik atau bentuk pilihan jawabannya.
+
+### 29.3 Cakupan materi dan konteks: SD
+
+Kerangka resmi Matematika SD membagi muatan ke dalam elemen:
+- **Bilangan**, termasuk bilangan rasional (pecahan senilai; perbandingan/pengurutan pecahan; relasi pecahan, desimal, persen; operasi bilangan cacah; operasi pecahan sesuai batasan; kelipatan, faktor, KPK, dan FPB).
+- **Geometri dan Pengukuran**, termasuk objek geometri, visualisasi spasial, pengukuran, hubungan satuan, waktu, kecepatan, keliling/luas/volume, sudut, dan penaksiran ukuran sesuai matriks.
+- **Data**, termasuk penyajian data melalui gambar, piktogram, diagram batang, tabel frekuensi, serta pengambilan dan penggunaan informasi.
+
+Kompetensi matematis yang diukur mencakup pengetahuan matematika, representasi matematis, penalaran, pemecahan masalah matematis, dan koneksi matematis. Konteks dapat berupa konteks matematika maupun keseharian, termasuk lingkup personal, keluarga, dan lingkungan sekitar.
+
+**Pola latihan yang relevan (contoh desain, bukan klaim frekuensi):**
+- mengenali/merepresentasikan pecahan melalui gambar dan simbol;
+- membandingkan atau mengurutkan pecahan;
+- menghubungkan pecahan, desimal, dan persen;
+- memilih operasi dan menyelesaikan masalah bilangan cacah/pecahan sesuai ruang lingkup;
+- menggunakan faktor, kelipatan, KPK, atau FPB untuk memecahkan situasi;
+- membaca tampak bangun, mengukur, menaksir, atau menghitung ukuran sesuai batasan geometri/pengukuran;
+- membaca tabel/diagram, membandingkan data, dan menarik kesimpulan.
+
+Daftar tersebut adalah peta bentuk latihan yang diturunkan dari cakupan kompetensi. Daftar itu bukan urutan topik paling sering muncul.
+
+### 29.4 Cakupan materi dan konteks: SMP
+
+Kerangka resmi Matematika SMP memuat elemen Bilangan, Aljabar, Geometri dan Pengukuran, serta Data dan Peluang. Pemetaan latihan harus merujuk pada sub-elemen dan batasan yang tercantum dalam matriks asesmen resmi SMP yang berlaku; jangan mengimpor materi SMA atau pengayaan di luar batasan tersebut.
+
+**Pola latihan yang relevan (contoh desain, bukan klaim frekuensi):**
+- melakukan perhitungan dan estimasi bilangan dalam cakupan resmi;
+- memodelkan rasio/perbandingan atau masalah kontekstual;
+- menyusun dan menyelesaikan model aljabar sesuai sub-elemen;
+- membaca relasi/fungsi atau pola dari representasi yang diberikan;
+- menggunakan hubungan geometri/pengukuran untuk menentukan ukuran atau menilai pernyataan;
+- membaca, membandingkan, dan menginterpretasi data;
+- menentukan atau menafsirkan peluang sesuai cakupan resmi.
+
+Setiap contoh konkret wajib diperiksa kembali terhadap matriks resmi SMP sebelum masuk ke bahan ajar. Bagian ini tidak memberi izin memperluas ruang lingkup.
+
+### 29.5 Apa yang dapat dan tidak dapat dikatakan tentang “sering muncul”
+
+**Dapat dinyatakan berdasarkan dokumen resmi:**
+- bentuk respons yang ditetapkan;
+- elemen, sub-elemen, kompetensi, dan level kognitif yang tercantum;
+- karakteristik contoh publik yang benar-benar diperiksa dan dapat dirujuk ke sumbernya.
+
+**Belum dapat dinyatakan tanpa data empiris representatif:**
+- topik tertentu “paling sering keluar” atau mempunyai peluang kemunculan paling tinggi;
+- persentase soal untuk setiap topik atau level kognitif;
+- proporsi soal mudah, sedang, dan sulit;
+- pola pasti yang akan berulang pada pelaksanaan berikutnya;
+- prediksi nomor, bentuk, atau kombinasi materi yang akan keluar.
+
+Kerangka asesmen menetapkan apa yang dapat diukur, bukan tabel frekuensi kemunculan setiap submateri. Contoh soal publik menunjukkan contoh operasionalisasi kompetensi, tetapi tidak otomatis menjadi sampel acak atau representatif dari seluruh paket tes. Karena itu, jangan menghitung proporsi contoh publik sebagai prediksi proporsi soal ujian.
+
+Gunakan istilah yang presisi:
+- **“Ditentukan dalam kerangka resmi”** untuk ketentuan eksplisit.
+- **“Terlihat pada contoh publik yang diperiksa”** untuk observasi atas contoh tertentu.
+- **“Pola latihan yang disarankan”** untuk keputusan desain pengajaran.
+- **“Sering muncul”** hanya jika tersedia kumpulan soal resmi yang sah, cukup besar, relevan dengan jenjang/tahun, metode penghitungan transparan, serta keterbatasan sampelnya dijelaskan.
+
+### 29.6 Rubrik kompleksitas butir: jangan menyamakan level kognitif dengan tingkat kesulitan empiris
+
+Untuk keperluan desain dan audit, nilai setiap butir pada dimensi berikut secara terpisah:
+
+| Dimensi | Pertanyaan audit |
+|---|---|
+| Tuntutan kognitif | Apakah item meminta mengingat/menghitung, menerapkan prosedur, atau menganalisis/mengevaluasi/menyimpulkan? |
+| Jumlah konsep | Berapa konsep/prinsip yang benar-benar harus dihubungkan? |
+| Langkah keputusan | Berapa keputusan matematis yang harus dibuat siswa, bukan sekadar banyak baris hitungan? |
+| Keterusterangan informasi | Apakah informasi dan operasi disebut langsung atau siswa harus memilih/menurunkan informasi yang diperlukan? |
+| Representasi | Apakah siswa bekerja dengan simbol, gambar, garis bilangan, tabel, grafik, diagram, atau berpindah antarrepresentasi? |
+| Beban numerik | Banyak digit, jenis bilangan, operasi, hasil antara, kebutuhan penyederhanaan/estimasi, serta risiko kesalahan hitung. |
+| Konteks dan bahasa | Seberapa banyak informasi relevan/tidak relevan, kosakata, dan hubungan antar-informasi yang harus dipahami? |
+| Bentuk respons | PG, MCMA, atau kategori; apakah siswa perlu mengevaluasi beberapa opsi/pernyataan? |
+| Kebaruan/transfer | Apakah situasi rutin atau menuntut penerapan konsep pada situasi baru/tidak rutin? |
+
+Jangan menjumlahkan dimensi tersebut menjadi skor “kesulitan TKA resmi”. Jika tim membuat indeks internal, namai **indeks kompleksitas latihan internal**, jelaskan rubrik dan bobotnya, serta jangan menyebutnya skala resmi atau prediksi kesulitan ujian.
+
+### 29.7 Klasifikasi latihan internal untuk pembelajaran
+
+Untuk mengurutkan latihan, tim boleh menggunakan empat label pedagogis berikut. Label ini adalah kategori desain Les Cadas, **bukan level resmi TKA**:
+
+| Label internal | Karakteristik desain | Fungsi |
+|---|---|---|
+| A — Fondasi | Satu konsep dominan, informasi langsung, prosedur dasar | Memastikan konsep dan prasyarat dipahami. |
+| B — Aplikasi | Konteks familiar, pemilihan operasi/representasi, satu atau beberapa langkah | Memastikan siswa mampu menggunakan konsep. |
+| C — Penalaran | Menghubungkan konsep, mengevaluasi pernyataan/strategi, atau menyimpulkan | Melatih proses Level 3 jika tuntutan item memang sesuai. |
+| D — Transfer | Situasi baru/tidak rutin atau representasi yang tidak biasa, tetap dalam cakupan | Melatih transfer tanpa keluar dari batas kompetensi. |
+
+Pemetaan A–D ke Level 1–3 tidak otomatis satu banding satu. Sebuah latihan A atau B dapat memuat penalaran sederhana, dan latihan C/D hanya boleh disebut Level 3 apabila proses berpikir yang diperlukan memenuhi deskripsi resmi Level 3.
+
+### 29.8 Protokol untuk mengetahui distribusi dan pola aktual
+
+Jika kelak ingin menjawab “apa yang sering muncul” secara empiris:
+1. Tetapkan populasi data: jenjang, tahun, jenis dokumen/paket, dan status publik/resmi.
+2. Kumpulkan hanya soal yang boleh digunakan dan dapat diverifikasi asalnya.
+3. Catat setiap butir berdasarkan elemen, sub-elemen, kompetensi, bentuk respons, level kognitif, konteks, dan karakteristik stimulus.
+4. Tetapkan aturan untuk soal grup: catat stimulus dan setiap butir terkait agar tidak terjadi penghitungan ganda atau salah unit analisis.
+5. Lakukan pengodean independen pada sebagian butir; selesaikan perbedaan klasifikasi dengan alasan tertulis.
+6. Hitung jumlah dan proporsi per kategori dengan denominator yang jelas.
+7. Laporkan keterbatasan: sampel tidak lengkap, contoh publik bukan paket operasional, tahun berbeda, atau perubahan kerangka.
+8. Jangan menggeneralisasi hasil satu paket/contoh ke semua pelaksanaan TKA.
+
+### 29.9 Sumber primer yang harus dipakai
+
+1. **Peraturan Kepala BSKAP Nomor 047/H/AN/2025**, *Kerangka Asesmen Tes Kemampuan Akademik Jenjang SD/MI/Sederajat dan SMP/MTs/Sederajat*. Bagian II “Mata Uji dan Jenis Soal” untuk soal tunggal/grup dan bentuk respons; bagian III untuk muatan, kompetensi, level kognitif, serta matriks SD dan SMP. Salinan resmi: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
+2. **Portal resmi Pusmendik — TKA Matematika SD**, untuk definisi, muatan, kompetensi, matriks asesmen, dan contoh soal publik: https://pusmendik.kemdikbud.go.id/tka/tka/view/mata-pelajaran-wajib/sd/matematika
+3. **Portal resmi Pusmendik — TKA Matematika SMP**, untuk kompetensi dan deskripsi proses berpikir tiap level: https://pusmendik.kemdikbud.go.id/tka/tka/view/mata-pelajaran-wajib/smp/
+
+**Catatan validitas sumber:** sebelum setiap batch audit, periksa kembali apakah ada kerangka/peraturan resmi yang lebih baru atau perubahan portal. Jika ada pembaruan, catat tanggal, nomor dokumen, bagian yang berubah, dan dampaknya terhadap audit. Jangan menganggap halaman contoh soal publik sebagai statistik distribusi soal.
+
+### 29.10 Keputusan desain yang berlaku untuk seluruh audit
+
+- Setiap subbab SD/SMP harus dipetakan ke elemen/sub-elemen resmi, kompetensi, dan level kognitif yang mungkin diukur.
+- Setiap subbab perlu mempunyai contoh latihan yang mencakup bentuk respons resmi yang relevan; jangan memaksakan semua bentuk pada setiap konsep jika tidak wajar.
+- Setiap butir latihan harus diberi label bentuk respons, level kognitif dengan alasan, serta kompleksitas internal.
+- Kesulitan harus dinaikkan melalui tuntutan konsep, keputusan, representasi, dan penalaran yang sesuai cakupan; bukan dengan memperbesar angka secara sembarang.
+- Pemetaan “sering muncul” tetap **BELUM DAPAT DISIMPULKAN** sampai analisis kumpulan soal representatif dilakukan.
+- Klaim “paling sering”, “pasti keluar”, “dominan”, dan persentase distribusi tidak boleh ditulis sebagai fakta tanpa data dan metode yang dapat diaudit.
+
