@@ -66,7 +66,7 @@ Tanggal ini menggantikan tanggal yang sempat disebut di analisis percakapan sebe
 
 ## 4. Audit cakupan materi SD
 
-| Subbab sumber SD | Status awal | Temuan dan arahan |
+| Subbab sumber SD | Status baseline (audit awal) | Temuan dan arahan baseline |
 |---|---|---|
 | 1.1 Pecahan Senilai | Sesuai | Perkuat gambar, batang pecahan, garis bilangan, dan simbol. |
 | 1.2 Perbandingan dan Pengurutan Pecahan | Sesuai | Ajarkan alasan perbandingan, bukan hanya kali silang. |
@@ -85,6 +85,8 @@ Tanggal ini menggantikan tanggal yang sempat disebut di analisis percakapan sebe
 | 3.2 Interpretasi Data | Perlu pendalaman | Lebihkan membaca, membandingkan, menyimpulkan, dan menggunakan data; jangan otomatis memasukkan seluruh statistik SMP ke inti SD. |
 
 ### 4.1 Batasan khusus operasi pecahan SD
+
+**Status tindak lanjut:** bagian ini adalah temuan baseline, bukan status terkini seluruh materi. Subbab 1.1–1.3 telah direvisi dan lulus audit desain menurut §30.27. Baris 1.5 tetap merupakan arahan yang belum ditutup oleh batch 1.1–1.3; audit dan revisi operasi pecahan 1.5 harus dilakukan sebagai batch tersendiri. Baris 1.4, 1.6, dan subbab 2.x–3.x juga tidak otomatis dianggap final hanya karena tercantum dalam tabel baseline.
 
 Kerangka resmi mencantumkan:
 - pecahan senilai menggunakan gambar dan simbol;
@@ -2642,3 +2644,43 @@ Semua butir merupakan respons terbuka; tidak ada opsi pilihan ganda. Kunci dan a
 | Prompt audit 1.1, 1.2, 1.3 | FINAL — diterapkan dan diselaraskan |
 
 Visual/SVG, H5P, dan produksi LMS tetap di luar cakupan finalisasi naskah dan ditunda sesuai keputusan pengguna. Tidak ada HTML sumber yang diubah, branch baru dibuat, deployment, atau cloud provisioning. Tidak ada gap desain kritis tersisa pada tiga naskah pecahan. Batch ditutup pada level audit desain dokumen.
+
+
+---
+
+## 30.28 Rekonsiliasi status historis dan indeks status aktif SD — 30 Desember 2026
+
+### 30.28.1 Mengapa dokumen sebelumnya masih menampilkan status belum final
+Dokumen acuan ini berkembang melalui beberapa batch. §30.9 dan §30.22–§30.26 memuat snapshot status pada tanggal/keadaan pekerjaan sebelumnya. Snapshot tersebut benar sebagai catatan sejarah pada saat ditulis, tetapi tidak otomatis berubah ketika file materi kemudian diperbarui. §30.27 merupakan keputusan finalisasi terbaru untuk SD 1.1–1.3. Karena itu, status lama pada tabel historis tidak boleh dibaca sebagai status aktif hari ini.
+
+### 30.28.2 Indeks status aktif yang berlaku
+| Area | Status aktif per 30 Desember 2026 | Catatan |
+|---|---|---|
+| SD 1.1 Pecahan Senilai | **LULUS AUDIT DESAIN** | Pedagogi dan struktur diterima; verifikasi presisi matematika tetap menjadi tanggung jawab audit internal, bukan beban pengguna. |
+| SD 1.2 Perbandingan dan Pengurutan Pecahan | **LULUS AUDIT DESAIN** | Penjenjangan Fase B/C dan pembatasan strategi kali silang dicatat pada materi. |
+| SD 1.3 Relasi Bentuk Pecahan | **LULUS AUDIT DESAIN** | Konversi, nilai tempat, desimal berulang, dan pembulatan tercakup. |
+| Prompt audit SD 1.1–1.3 | **FINAL** | Prompt sudah diterapkan pada materi pasangannya; tidak perlu mengulang batch yang sama. |
+| SD 1.4 Operasi Bilangan Cacah | **BELUM DIFINALKAN** | Di luar batch ini. |
+| SD 1.5 Operasi Bilangan Pecahan | **BELUM DIFINALKAN** | Perlu audit cakupan inti: tambah/kurang pecahan; kali/bagi pecahan dengan bilangan asli. Operasi pecahan × pecahan dan pecahan ÷ pecahan harus dipisahkan sebagai pengayaan jika dipertahankan, bukan contoh inti eksplisit tanpa dasar tambahan. |
+| SD 1.6 KPK, FPB, dan Faktor | **BELUM DIFINALKAN** | Di luar batch ini. |
+| SD 2.1–2.7 dan SD 3.1–3.2 | **BELUM DIFINALKAN** | Temuan baseline §4 masih menjadi daftar audit; belum ada keputusan final per subbab. |
+| Materi SMP | **BELUM DIFINALKAN** | Status global IN_REVIEW/NOT STARTED berlaku untuk cakupan SMP yang belum ditangani. |
+| H5P, integrasi LMS, produksi | **BELUM DIMULAI / MENUNGGU OTORISASI** | Bukan blocker untuk finalisasi naskah SD 1.1–1.3. |
+
+### 30.28.3 Rekonsiliasi tabel dan status serupa
+- **§4 tabel cakupan SD:** kolom “status” adalah status baseline saat audit awal. Baris 1.1–1.3 telah ditindaklanjuti dan lulus audit desain menurut §30.27. Baris 1.5 dan subbab lainnya belum otomatis selesai.
+- **§30.9 tabel status otoritatif:** pernyataan “materi hasil revisi SD IN_REVIEW” berlaku untuk keseluruhan kumpulan materi SD, bukan pembatalan status final tiga subbab yang sudah selesai. Entri “materi bab SD 1.1–1.6 belum lulus” adalah snapshot lama dan untuk 1.1–1.3 telah digantikan oleh §30.27.
+- **§30.22.2–§30.22.4:** tabel BELUM LULUS dan kesimpulan benchmark proses merupakan snapshot sebelum revisi badan utama, penjenjangan fase, dan penutupan batch. Untuk status 1.1–1.3, gunakan §30.27.
+- **§30.23.3–§30.23.5:** status BELUM LULUS dan gap penyuntingan badan utama adalah snapshot sebelum penulisan ulang. Untuk status 1.1–1.3, gunakan §30.27.
+- **§30.24.3–§30.24.4:** kebutuhan render SVG dan pemeriksaan akhir visual tetap merupakan status visual yang ditunda, bukan status pedagogi/naskah. Visual tidak boleh dicampur dengan kelulusan desain materi.
+- **§30.25.5 dan §30.26.4–§30.26.5:** status ON PROGRESS adalah snapshot sebelum finalisasi. Pernyataan bahwa pengguna harus memeriksa satu bab/prompt sebelum status lulus tidak lagi berlaku sebagai syarat status dokumen; pengguna telah menyampaikan penerimaan pedagogis untuk materi dan prompt. Presisi hitungan tetap tanggung jawab pemeriksaan internal.
+
+### 30.28.4 Pemisahan dimensi penerimaan
+Mulai bagian ini, jangan gabungkan semua pekerjaan ke satu status “final/belum final”. Laporkan secara terpisah:
+1. **Pedagogi dan editorial:** diterima pengguna atau perlu revisi.
+2. **Matematika dan kunci:** hasil verifikasi internal; jangan menganggap pengguna telah memeriksa presisi hitungan.
+3. **Cakupan kurikulum:** selaras, parsial, atau belum diaudit terhadap kerangka aktif.
+4. **Visual/aset:** dibuat, dirender, diverifikasi, atau ditunda.
+5. **Produksi H5P/LMS:** belum dimulai atau menunggu otorisasi.
+
+Penerimaan pedagogi oleh pengguna bukan pengganti pemeriksaan matematika. Sebaliknya, visual/H5P yang belum diproduksi bukan alasan menahan status final pedagogi dan desain naskah yang sudah diterima. Untuk batch SD 1.1–1.3, status desain tetap LULUS AUDIT DESAIN; jangan membuka ulang status tersebut kecuali ditemukan kesalahan substantif baru.
