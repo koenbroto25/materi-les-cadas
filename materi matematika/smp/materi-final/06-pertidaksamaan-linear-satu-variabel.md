@@ -272,7 +272,7 @@ Skor desk-review desain (0–2 per dimensi; maksimum 16), bukan hasil uji siswa:
 | Garis bilangan dan titik uji | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
 | Irisan dengan domain konteks | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
 
-Pemetaan butir: operasi invers positif/negatif (contoh 1–3; latihan 3–11 dan 15); variasi/kontra (latihan 6, 8, 15; contoh 3 menunjukkan negatif pada koefisien, bukan alasan untuk membalik sebelum pembagian); garis bilangan (contoh 5–6, latihan 12 dan 17); domain konteks (contoh 4, latihan 13–14, transfer 1–2). Uji rutin, variasi, kontra dan transfer tersedia sebagai rancangan butir; uji waktu, akurasi siswa, retensi **BELUM DILAKSANAKAN**.
+Pemetaan butir: operasi invers positif/negatif (contoh 1–3; latihan 3–11 dan 15); variasi/kontra (latihan 6, 8, 15; contoh kontra 2x−5>1 pada §7 menunjukkan konstanta negatif tidak membalik tanda) ; garis bilangan (contoh 5–6, latihan 12 dan 17); domain konteks (contoh 4, latihan 13–14, transfer 1–2). Uji rutin, variasi, kontra dan transfer tersedia sebagai rancangan butir; uji waktu, akurasi siswa, retensi **BELUM DILAKSANAKAN**.
 
 ## 16. Audit desain — delapan pertanyaan dan kartu 12 komponen
 
