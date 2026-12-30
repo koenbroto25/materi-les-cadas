@@ -3,7 +3,7 @@
 ## Identitas dan status
 - Jenjang: SD/MI, persiapan TKA Matematika.
 - Elemen: Bilangan — bilangan rasional.
-- Status: **DRAF MATERI — belum lulus audit final dan belum diuji pada siswa**.
+- Status: **DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN; BELUM DIUJI PADA SISWA**.
 - Versi: 0.1 | Tanggal: 30 Desember 2026.
 - Acuan internal: dokumen utama `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`, terutama §4, §28, §30.
 - Sumber awal: `materi matematika/rangkuman materi tka matematika SD.html`, bagian 1.3.
@@ -224,3 +224,125 @@ Status: **BELUM DIUJI PADA SISWA**. Tidak ada klaim waktu tercepat, efektivitas,
 | Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
 
 **Status bab tetap: DRAF REVISI — BELUM LULUS AUDIT DESAIN.**
+
+---
+
+
+## 15. Pendalaman hasil audit ulang — revisi substantif 1.0
+
+### 15.1 Peta nilai tempat dan hubungan tiga representasi
+
+Pecahan, desimal, dan persen adalah tiga cara menuliskan nilai yang sama:
+- pecahan menjelaskan perbandingan bagian terhadap keseluruhan;
+- desimal menuliskan nilai dengan basis persepuluhan;
+- persen menuliskan banyak bagian per seratus.
+
+| Pecahan | Desimal | Persen | Penjelasan |
+|---|---:|---:|---|
+| 1/2 | 0,5 | 50% | 5 persepuluh = 50 perseratus |
+| 1/4 | 0,25 | 25% | 25 perseratus |
+| 3/5 | 0,6 | 60% | 6/10 = 60/100 |
+| 3/8 | 0,375 | 37,5% | pembagian menghasilkan desimal berhingga |
+
+Tegaskan perbedaan 0,5 dan 0,5%: yang pertama bernilai setengah; yang kedua berarti 0,5 per seratus = 0,005. Jangan menjelaskan konversi persen sebagai “geser koma” tanpa menyebut nilai per seratus dan satuan representasinya.
+
+### 15.2 Algoritma konversi dengan alasan
+
+**Pecahan ke desimal:** lakukan pembagian pembilang oleh penyebut. Hasil desimal dapat berhenti atau berulang. Pecahan dalam bentuk paling sederhana memiliki desimal berhingga jika faktor prima penyebutnya hanya 2 dan/atau 5. Pernyataan ini digunakan sebagai pengayaan konsep, bukan syarat hafalan TKA.
+
+**Desimal berhingga ke pecahan:** tulis angka desimal sebagai bilangan bulat per 10, 100, 1.000, dan seterusnya sesuai jumlah angka di belakang koma; lalu sederhanakan. Contoh 0,125 = 125/1.000 = 1/8.
+
+**Desimal ke persen:** kalikan nilai dengan 100 dan tulis simbol %. Contoh 0,075 × 100% = 7,5%.
+
+**Persen ke pecahan:** p% = p/100, lalu sederhanakan. Untuk persen desimal, misalnya 7,5% = 7,5/100 = 75/1.000 = 3/40.
+
+**Persen ke desimal:** bagi nilai persentase dengan 100; 125% = 1,25. Nilai persen dapat lebih dari 100% jika bagian melebihi satu keseluruhan; labeli sebagai pengayaan/transfer bila tidak diperlukan pada materi inti.
+
+### 15.3 Contoh kerja tambahan
+
+**Contoh A — desimal tiga tempat.** Ubah 0,125 menjadi pecahan paling sederhana dan persen.
+- 0,125 = 125/1.000.
+- Bagi pembilang dan penyebut dengan 125: 1/8.
+- 0,125 × 100% = 12,5%.
+- Cek: 12,5% = 12,5/100 = 0,125.
+- Jawaban: 1/8 = 0,125 = 12,5%.
+
+**Contoh B — persen desimal.** Ubah 7,5% menjadi pecahan dan desimal.
+- 7,5% = 7,5/100 = 75/1.000.
+- Sederhanakan dengan 25: 3/40.
+- Desimal: 7,5 ÷ 100 = 0,075.
+- Jawaban: 3/40 = 0,075 = 7,5%.
+
+**Contoh C — membedakan nilai yang tampak mirip.** Bandingkan 0,08; 8%; dan 0,8%.
+- 0,08 = 8/100 = 8%.
+- 8% = 0,08.
+- 0,8% = 0,8/100 = 0,008.
+- Jadi 0,08 = 8% dan keduanya sepuluh kali 0,8%.
+
+**Contoh D — desimal berulang.** Ubah 1/3 ke desimal.
+- 1 ÷ 3 = 0,333… berulang.
+- Tidak boleh menyatakan 1/3 = 0,33 secara eksak; 0,33 adalah pendekatan dua angka desimal.
+- Persen eksaknya adalah 33 1/3% jika notasi itu telah dipelajari; untuk inti, cukup jelaskan 33,333…%.
+- Cek: 0,333… × 3 = 1.
+
+**Contoh E — persen dari konteks.** Sebuah kelas memiliki 40 murid; 25% mengikuti klub sains. Berapa murid?
+- 25% = 25/100 = 1/4.
+- 1/4 × 40 = 10.
+- Cek: 10/40 = 1/4 = 25%.
+- Jawaban: 10 murid.
+
+### 15.4 Latihan penguatan bertingkat
+
+**Fondasi**
+1. Ubah 9/10 menjadi desimal dan persen.
+2. Ubah 0,36 menjadi pecahan sederhana dan persen.
+3. Ubah 45% menjadi pecahan sederhana dan desimal.
+4. Apakah 0,7 sama dengan 7%? Jelaskan.
+
+**Aplikasi**
+5. Ubah 7/8 menjadi desimal dan persen.
+6. Ubah 0,125 menjadi pecahan sederhana dan persen.
+7. Ubah 12,5% menjadi pecahan sederhana dan desimal.
+8. Dari 80 buku, 15% adalah buku cerita. Berapa buku cerita?
+
+**Penalaran/transfer**
+9. Dua toko memberi diskon 0,2 dan 18%. Mana yang lebih besar? Nyatakan dalam bentuk yang sama.
+10. Seorang siswa menyatakan 0,04 = 0,4%. Periksa dan koreksi.
+11. Apakah 1/3 sama dengan 0,33? Jelaskan perbedaan nilai eksak dan pembulatan.
+12. Berikan contoh nilai lebih dari 100% dan jelaskan maknanya sebagai pengayaan.
+
+**Kunci dan pembahasan**
+1. 0,9 dan 90%.
+2. 36/100 = 9/25; 36%.
+3. 45/100 = 9/20; 0,45.
+4. Tidak; 0,7 = 70%, sedangkan 7% = 0,07.
+5. 0,875 dan 87,5%.
+6. 1/8 dan 12,5%.
+7. 12,5/100 = 125/1.000 = 1/8; desimal 0,125.
+8. 0,15 × 80 = 12 buku.
+9. 0,2 = 20%, jadi 0,2 lebih besar dari 18%.
+10. 0,04 = 4%; 0,4% = 0,004.
+11. Tidak; 0,33 adalah pendekatan, sedangkan 1/3 = 0,333… berulang.
+12. Contoh 125% berarti 1,25 keseluruhan; konteks harus menjelaskan acuan pembanding.
+
+### 15.5 Batas desain dan kartu audit
+
+| Dimensi | TKA resmi | Desain internal sementara |
+|---|---|---|
+| Representasi | Pecahan sederhana, desimal, persen disebut eksplisit. | Hubungkan ketiganya pada setiap subtopik. |
+| Ketelitian desimal | Jumlah tempat desimal tidak ditetapkan eksplisit. | Mulai satu-dua tempat, lalu tiga tempat; desimal berulang sebagai pemahaman/transfer. |
+| Persen di atas 100 | Tidak dirinci pada matriks. | Pengayaan, bukan latihan inti wajib. |
+| Konteks | Konteks matematika dan keseharian. | Bagian keseluruhan, diskon, data sederhana; hindari konteks yang memerlukan konsep lain yang belum diajarkan. |
+
+| Komponen audit | Status | Temuan/tindakan |
+|---|---|---|
+| Acuan | PARTIAL | Tambahkan CP dan IES pecahan sebagai sumber pedagogi; jangan mengklaim semua konversi lanjutan sebagai inti. |
+| Provenance | PARTIAL | Contoh HTML perlu ditautkan ke identitas subbagian/posisi yang dapat diperiksa. |
+| Penyelesaian | PARTIAL | Contoh awal benar; latihan awal tidak cukup menguji desimal tiga tempat, persen desimal, dan nilai dekat. |
+| Prasyarat | PARTIAL | Perlu cek nilai tempat, pembagian, pecahan senilai, dan perkalian/pembagian 100. |
+| Penjelasan guru | PARTIAL | Tambahkan alasan nilai tempat dan perbedaan eksak/pembulatan. |
+| Batas soal | PARTIAL | Tempat desimal dan persen di atas 100 diberi label keputusan desain/pengayaan. |
+| Cara cepat | PARTIAL | Konversi basis 10 sah; perlu cegah salah skala dan pembulatan dini. |
+| Efektivitas | PASS untuk status transparan | BELUM DIUJI; rencana pilot wajib, tanpa klaim kecepatan. |
+
+**Keputusan audit:** BELUM LULUS. Revisi substansi ditambahkan; perlu pencocokan provenance, visual, dan verifikasi independen seluruh butir.
