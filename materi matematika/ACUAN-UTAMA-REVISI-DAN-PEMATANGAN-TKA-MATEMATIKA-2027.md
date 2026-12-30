@@ -3255,3 +3255,140 @@ Semua file ditulis pada branch \`main\`; tidak ada branch tambahan.
 - **Belum dilakukan:** pilot siswa, pengukuran waktu/akurasi/retensi/transfer empiris, aset SVG, integrasi LMS/H5P, deployment, dan provisioning cloud.
 - HTML asli tidak diubah. Tidak ada branch tambahan.
 - Berikutnya pada roadmap Bab 2 adalah 2.5 Fungsi; 2.6 Barisan dan Deret menyusul sesuai dependensi P3/P5/P6.
+
+
+## 30.36 Generasi dan audit desain SMP batch keempat — 2.5 Fungsi dan 2.6 Barisan dan Deret (30 Desember 2026)
+
+**Status batch: SELESAI — 2/2 materi dan 2/2 prompt audit dibuat, diperiksa, direvisi, dan diverifikasi dari branch \`main\`; kedua materi berstatus LULUS AUDIT DESAIN.** Ini adalah desk audit desain dan verifikasi matematis, bukan pilot atau validasi empiris pada siswa.
+
+### 30.36.1 Acuan dan pattern yang dibaca sebelum generasi
+
+1. Dokumen acuan utama dibaca kembali, termasuk §5–§9, §27.3, §27.6–§27.10, §28.2–§28.6, §30.12, §30.21, §30.32.8–§30.32.11, dan hasil batch §30.35.
+2. Materi SMP 2.3 SPLDV dan prompt audit terakhir dibaca sebagai pattern SMP terbaru: peta sumber, tujuan, diagnostik adaptif, konsep/representasi, DITANYAKAN/DIKETAHUI/Tiga Langkah Dasar, PASS, strategi cepat setelah PASS, latihan/kunci, miskonsepsi, batas, kisi-kisi, transfer, riset, audit delapan pertanyaan dan kartu 12 komponen.
+3. Materi SD 3.2 Interpretasi Data dan prompt audit terakhir dibaca untuk pola bahasa siswa, batas klaim, audit isi aktual, dan urutan Three-Step Solutive Learning.
+4. Materi SMP 2.4 Bentuk Aljabar dan 2.1 Persamaan Linear Satu Variabel dibaca untuk kesinambungan P3 variabel/substitusi, P5 koordinat, dan operasi aljabar.
+5. HTML asli \`rangkuman materi tka matematika SMP.html\` diperiksa pada bagian 2.5 dan 2.6. Kedua topik hanya muncul sebagai judul dalam daftar subbab; tidak ditemukan uraian materi, contoh, atau latihan. HTML sumber tidak diubah.
+6. Prompt audit khusus fungsi dan barisan/deret dibuat sebelum materi, berisi batas cakupan, fokus matematis, delapan pertanyaan audit, rubrik strategi, kartu 12 komponen, dan gerbang tindakan.
+
+### 30.36.2 Rekonsiliasi TKA dan CP
+
+Matriks resmi Pusmendik TKA Matematika SMP diperiksa pada 30 Desember 2026:
+- **Fungsi:** relasi dan fungsi (domain, kodomain, range), serta penyajiannya.
+- **Barisan dan Deret:** barisan berhingga bilangan dan deret berhingga bilangan.
+
+Level kognitif pada matriks mencakup pengetahuan/pemahaman, aplikasi, dan penalaran. CP Fase D (Kepka BSKAP 046/H/KR/2025) dipakai terpisah sebagai konteks pembelajaran:
+- relasi/fungsi dapat disajikan melalui diagram panah, tabel, himpunan pasangan berurutan, dan grafik; CP juga menyebut pengenalan fungsi non-linear dan linear secara grafik;
+- pola susunan benda dan bilangan dapat dikenali, diprediksi, dan digeneralisasi.
+
+Batas desain:
+- Bab fungsi memusatkan domain/kodomain/range, ketunggalan output, dan konversi representasi. Fungsi kuadrat, invers, komposisi, dan fungsi rasional tidak menjadi materi inti.
+- Bab barisan/deret memusatkan pola berhingga, posisi suku, beda tetap sederhana, serta jumlah berhingga. Barisan/deret geometri formal, tak hingga, limit, dan sigma formal tidak menjadi materi inti.
+- Batas angka/jumlah suku pada latihan adalah keputusan desain internal; matriks resmi yang diperiksa tidak menetapkan maksimum digit atau jumlah suku.
+
+Sumber:
+- Pusmendik, Kerangka TKA Matematika SMP: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+- Perka BSKAP 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
+- Kepka BSKAP 046/H/KR/2025 dan Panduan Matematika Fase A–F (2025): https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
+- IES/REL Algebra Toolkit: https://ies.ed.gov/ncee/rel/algebra-middle-and-high-school/intro
+- Minnesota STEM Teacher Center, Patterns: https://stemtc.scimathmn.org/frameworks/221-patterns
+- Carnegie Learning, Sequences Topic Overview: https://www.carnegielearning.com/shared/TX-SC/A1/A1_M01_T02_Topic_Overview_Final.pdf
+
+### 30.36.3 Hasil generasi
+
+| Subbab | Materi final | Prompt audit | Contoh | Latihan + kunci | Transfer | Status |
+|---|---|---|---:|---:|---:|---|
+| 2.5 Fungsi | \`smp/materi-final/08-fungsi.md\` | \`smp/prompt-audit/08-prompt-audit-fungsi.md\` | 6 | 18 | 4 | **LULUS AUDIT DESAIN** |
+| 2.6 Barisan dan Deret | \`smp/materi-final/09-barisan-dan-deret.md\` | \`smp/prompt-audit/09-prompt-audit-barisan-dan-deret.md\` | 6 | 18 | 4 | **LULUS AUDIT DESAIN** |
+
+Total batch: **12 contoh kerja, 36 latihan dengan 36 kunci, dan 8 tugas transfer dengan panduan jawaban.** Kedua materi memiliki diagnostik adaptif, naskah guru, pertanyaan pemandu, Three-Step, strategi cepat setelah PASS, miskonsepsi/remediasi, batas kompleksitas, kisi-kisi, riset, delapan pertanyaan audit, dan kartu 12 komponen.
+
+### 30.36.4 Keputusan pedagogis dan strategi
+
+**2.5 Fungsi**
+- Mulai dari mesin input-output dan diagram panah; baru kemudian definisi relasi/fungsi dan notasi f(x).
+- Domain adalah himpunan input, kodomain himpunan tujuan output, dan range output yang benar-benar muncul.
+- Cek fungsi dilakukan per input: satu input tidak boleh memiliki dua output berbeda; output yang sama dari input berbeda tetap diperbolehkan.
+- Diagram panah, tabel, pasangan berurutan, aturan, dan grafik harus saling konsisten.
+- Uji garis vertikal dipakai sebagai pemeriksaan grafik, bukan sebagai pengganti definisi fungsi.
+- Strategi cepat dibandingkan pada relasi yang sama: diagram panah, tabel/pasangan, dan grafik.
+
+**2.6 Barisan dan Deret**
+- Mulai dari pola konkret/visual dan selisih antar suku, lanjut ke tabel posisi-suku dan aturan simbolik.
+- Bedakan nilai suku ke-n (\`aₙ\`) dari jumlah n suku pertama (\`Sₙ\`).
+- Rumus \`aₙ=a₁+(n−1)d\` hanya dipakai setelah beda tetap terbukti.
+- Rumus jumlah \`Sₙ=n(a₁+aₙ)/2\` hanya digunakan untuk deret aritmetika berhingga; penjumlahan langsung dan pengelompokan tetap menjadi alternatif.
+- Jika pola tidak cukup menentukan satu kelanjutan, asumsi aturan harus dinyatakan.
+- Head-to-head dilakukan pada deret yang sama: penjumlahan langsung, pengelompokan pasangan ujung, dan rumus.
+
+Riset representasi:
+- IES/REL menekankan perbandingan representasi dan pertanyaan yang membantu siswa menjelaskan struktur.
+- Minnesota STEM Teacher Center menyarankan garis bilangan/tabel untuk menandai urutan, menemukan perubahan berulang, dan menuliskan aturan.
+- Carnegie Learning menghubungkan pola visual, daftar suku, tabel, persamaan, dan grafik.
+Riset tersebut mendukung pilihan desain/urutan, bukan bukti efektivitas materi Les Cadas.
+
+### 30.36.5 Pemeriksaan matematis dan revisi
+
+**Fungsi — pemeriksaan representatif**
+- A={1,2,3}, B={2,4,6,8}, pemetaan 1→2, 2→4, 3→6 menghasilkan domain {1,2,3}, kodomain {2,4,6,8}, range {2,4,6}.
+- \`{(1,3),(2,4),(3,5)}\` adalah fungsi; \`{(1,2),(1,3),(2,4)}\` bukan fungsi.
+- \`{(1,5),(2,5),(3,7)}\` tetap fungsi walau output 5 berulang.
+- \`f(x)=3x−2\` pada domain {0,1,2,3} menghasilkan −2,1,4,7.
+- Biaya \`C(n)=2.000+4.000n\` untuk n={0,1,2,3} menghasilkan 2.000,6.000,10.000,14.000.
+- Grafik dengan titik (1,2),(2,3),(3,3),(2,5) bukan fungsi y terhadap x karena garis x=2 memotong dua titik.
+- Audit memperjelas kodomain pada contoh biaya dan menambahkan variasi grafik pada latihan analisis fungsi agar strategi uji garis vertikal memiliki variasi yang cukup.
+
+**Barisan dan Deret — pemeriksaan representatif**
+- 3,5,7,9 memiliki beda 2; dua suku berikutnya 11,13.
+- 5,9,13,17 memiliki a₈=33.
+- 30,25,20,15 memiliki a₇=0.
+- 2+4+6+8+10=30.
+- 3+7+11+15+19+23=78; pasangan ujung memberi 26+26+26.
+- 1,3,7,13,21 memiliki beda 2,4,6,8; prediksi berikutnya 31 hanya di bawah asumsi beda berikutnya 10.
+- Transfer kursi: a₈=33 dan S₈=180; transfer setoran: a₆=35.000 dan S₆=135.000.
+- Audit memperjelas indeks n sebagai bilangan bulat positif dan menambahkan penjelasan bahwa pola terbatas dapat memiliki lebih dari satu aturan kelanjutan.
+
+Semua 18 latihan/kunci pada setiap bab serta empat transfer diperiksa ulang secara aljabar/aritmetis. Tidak ditemukan kesalahan kritis yang tersisa pada pemeriksaan final.
+
+### 30.36.6 Audit strategi
+
+Skor 0–2 per dimensi (ketepatan, langkah, efisiensi struktural, jenjang, prasyarat, batas, cek, cakupan) adalah desk review, bukan hasil uji siswa.
+
+| Materi | Strategi | Skor | Status |
+|---|---|---:|---|
+| Fungsi | Cek satu input satu output | 16/16 | Layak desain |
+| Fungsi | Tabel/pasangan berurutan | 16/16 | Layak desain |
+| Fungsi | Uji garis vertikal | 15/16 | Layak dengan batas |
+| Barisan/Deret | Selisih berurutan | 16/16 | Layak desain |
+| Barisan/Deret | Tabel posisi-suku | 16/16 | Layak desain |
+| Barisan/Deret | Rumus suku ke-n | 16/16 | Layak desain |
+| Barisan/Deret | Pasangan suku ujung | 16/16 | Layak desain |
+
+Kedelapan pertanyaan audit dan kartu 12 komponen pada kedua materi berstatus PASS berdasarkan desk review. Waktu, akurasi siswa, retensi, dan transfer empiris **BELUM DIUJI**.
+
+### 30.36.7 Verifikasi repositori dan commit
+
+Semua file dibuat dan direvisi pada branch \`main\`; tidak ada branch tambahan.
+
+**Prompt audit**
+- Prompt 2.5 Fungsi: \`ee1bbe74cc6ca2293b364a04219312fc7bbf3ff2\`
+- Prompt 2.6 Barisan dan Deret: \`2aba04a2fcddb4624e5012e698dd22ee194a463f\`
+
+**Materi**
+- Materi 2.5 awal: \`245647d45650232854cd30f4abe8e81d136753f5\`
+- Revisi 2.5 akhir: \`dc13d4f2cc4a6493006fd69c6b24869aa3c2c2af\`
+- Blob materi 2.5 final: \`7a76403cfb989594e31c56b2d0d75dfde379378d\`
+- Materi 2.6 awal: \`165824aa2e046a7f7aa74e62dcf9cbfadb7c1a60\`
+- Revisi 2.6 pola: \`9f62c86072ac1d2107dc1e30ad30c59bed41cda2\`
+- Revisi 2.6 indeks: \`3af058fd8c4fd0d8b3168a6dae7d065b9a464cb7\`
+- Blob materi 2.6 final: \`0d1c333fee23a71d7ac39def3a54c29eb91eee08\`
+
+Blob prompt final:
+- 2.5: \`57938c927202e9dd2a48970283361620ea3b3691\`
+- 2.6: \`96aabadea60f11b30876d129f2110dfd9d683f19\`
+
+### 30.36.8 Batas dan tindak lanjut
+
+- **Selesai:** materi 2.5 dan 2.6, dua prompt audit, desk audit matematika, dan pembaruan acuan.
+- **Belum dilakukan:** pilot siswa, pengukuran waktu/akurasi/retensi/transfer empiris, aset SVG terpisah, integrasi LMS/H5P, deployment, dan provisioning cloud.
+- HTML sumber tidak diubah. Tidak ada branch tambahan.
+- Bab 2.4, 2.1, 2.2, 2.3, 2.5, dan 2.6 kini sudah memiliki materi final dan prompt audit. Tindak lanjut yang masuk akal adalah audit silang seluruh Bab 2 untuk konsistensi istilah, dependensi, dan jalur diagnostik, bukan langsung mengklaim seluruh materi telah diuji di kelas.
