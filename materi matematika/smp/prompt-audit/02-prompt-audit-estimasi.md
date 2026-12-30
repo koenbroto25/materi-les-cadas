@@ -1,63 +1,55 @@
-# PROMPT AUDIT SUBSTANTIF SMP 1.2 — Estimasi
+# PROMPT AUDIT FINAL — SMP 1.2 Estimasi
 
 ## Mandat
-Audit independen dan revisi langsung dokumen materi target. Fokus pada tujuan estimasi, pemilihan ketelitian, pembulatan terarah, angka kompatibel, batas bawah/atas, literasi finansial, contoh, latihan, kunci, dan kewajaran hasil.
+Audit dan revisi langsung materi estimasi agar siswa memahami tujuan perkiraan, memilih ketelitian, menggunakan pembulatan/angka kompatibel/batas secara sahih, dan mampu mengevaluasi kewajaran. Jangan menyamakan estimasi dengan jawaban eksak.
 
 **Target:** `materi matematika/smp/materi-final/02-estimasi.md`  
 **Acuan utama:** `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`  
-**Branch:** `main` saja.  
-**Status awal:** DRAF GENERASI 1.0 — BELUM DIAUDIT.
+**Branch:** `main` saja.
 
-## Sumber wajib
-1. Perka BSKAP No. 047/H/AN/2025, kerangka TKA SMP: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
-2. Portal resmi TKA Matematika SMP: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
-3. Kepka BSKAP No. 046/H/KR/2025, CP Fase D: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
+## Hierarki sumber wajib
+1. Pusmendik, Kerangka TKA Matematika SMP, Bilangan Real: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+2. Perka BSKAP No. 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
+3. CP Fase D, Kepka BSKAP No. 046/H/KR/2025: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
 4. Panduan Mata Pelajaran Matematika Fase A–F (2025): https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
-5. IES/WWC Algebra Practice Guide: https://ies.ed.gov/ncee/wwc/practiceguide/20
+5. IES/WWC, Improving Mathematical Problem Solving Grades 4–8 (2012, revised 2018): https://ies.ed.gov/ncee/WWC/PracticeGuide/16
 
-TKA/CP menetapkan kompetensi estimasi; tidak ada sumber yang diperiksa yang menetapkan satu maksimum digit, toleransi, atau metode pembulatan universal.
+## Standar pedagogis wajib
+Ikuti §30.21 dan §30.32: diagnostik adaptif hanya pada prasyarat kritis; jalur SIAP/HAMPIR SIAP/PERLU PEMATANGAN; DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR (Siapkan/Kerjakan/Selesaikan) → cek → PASS → TIGA LANGKAH CEPAT → TRANSFER. Prasyarat bukan kewajiban mengulang bagi semua siswa.
 
-## Delapan pertanyaan wajib §30.12
-1. Acuannya dari mana? Verifikasi kompetensi estimasi/perkiraan hasil perhitungan pada TKA dan CP Fase D.
-2. Apa yang perlu dikembangkan/diperbaiki? Audit tujuan estimasi, tingkat ketelitian, angka kompatibel, pembulatan, dan rentang.
-3. Bagaimana menyelesaikannya? Hitung ulang semua contoh, 18 latihan, dan kunci; bandingkan dengan nilai eksak.
-4. Apa prasyaratnya? Nilai tempat, operasi bilangan, desimal, satuan, dan konteks uang.
-5. Bagaimana menjelaskannya? Periksa naskah guru, alasan memilih ketelitian, dan interpretasi hasil.
-6. Seberapa jauh batas soalnya? Matriks TKA vs CP vs desain internal; jangan membuat batas digit/toleransi resmi.
-7. Apakah cara cepatnya sahih? Uji arah pembulatan untuk operasi berbeda, angka kompatibel, batas bawah/atas, kontra-contoh, dan cek.
-8. Apakah klaim pedagogis dapat dipertanggungjawabkan? Desk review contoh kerja dan pilihan strategi; hindari klaim paling cepat/efektif tanpa bukti.
-
-## Kartu audit 12 komponen §28.2
-Isi PASS/PARTIAL/FAIL/BLOCKED dengan bukti:
-1. Identitas/cakupan.
-2. Peta sumber.
-3. Kelengkapan isi.
-4. Definisi, notasi, operasi, domain, dan stimulus.
-5. Prosedur.
-6. Prasyarat/diagnostik.
-7. Penjelasan siswa/guru.
-8. Batas kompleksitas.
-9. Strategi/alternatif.
-10. Variasi rutin, aplikasi, batas, transfer.
-11. Keputusan revisi.
-12. Status/gap.
+## Delapan pertanyaan audit §30.12
+1. Acuan: verifikasi estimasi/perkiraan hasil perhitungan dalam TKA dan CP.
+2. Perbaikan: tujuan estimasi, ketelitian, angka kompatibel, pembulatan terarah, rentang, konteks.
+3. Penyelesaian: hitung ulang seluruh contoh, latihan, opsi dan kunci; bandingkan dengan nilai eksak.
+4. Prasyarat: nilai tempat, operasi, desimal/pecahan, satuan, uang.
+5. Penjelasan: guru dapat menjelaskan mengapa ketelitian dipilih.
+6. Batas: TKA vs CP vs desain internal; jangan mengarang maksimum digit atau toleransi resmi.
+7. Cara cepat: pembulatan, angka kompatibel, kompensasi, batas bawah/atas; domain dan arah bias.
+8. Pedagogi: worked examples, perbandingan beberapa strategi, evaluasi kewajaran; desk review, bukan uji siswa.
 
 ## Fokus audit khusus
-- Bedakan estimasi dari hasil eksak dan dari pembulatan yang diminta sebagai jawaban akhir.
-- Pastikan metode dipilih sesuai tujuan: cek kewajaran, perkiraan dekat, atau anggaran konservatif.
-- Uji apakah estimasi lebih besar/kecil dari hasil eksak.
-- Jangan menggeneralisasi bahwa pembulatan ke atas selalu memberi batas atas untuk semua operasi.
-- Periksa batas interval dengan sifat monotonisitas dan tanda bilangan.
-- Periksa contoh 48×53, biaya empat barang, 19,6×12.750, 23×12.500, 98×51, dan semua kunci.
-- Audit aritmetika nilai eksak pada contoh dan latihan.
-- Pastikan satuan uang dan pembulatan konsisten.
+- Awali dengan pertanyaan: untuk apa estimasi digunakan—cek kewajaran, perkiraan dekat, keputusan cukup/tidak, atau batas aman?
+- Bedakan pembulatan setiap faktor sebelum operasi dan pembulatan hasil akhir.
+- Untuk bilangan positif, pembulatan faktor ke atas tidak otomatis menghasilkan batas atas perkalian jika faktor lain diperlakukan berbeda; buktikan arah dengan monotonisitas dan tanda.
+- Untuk penjumlahan, jumlah batas bawah/atas dapat dibuat dengan membatasi setiap suku. Untuk perkalian positif, gunakan batas faktor yang konsisten.
+- Angka kompatibel adalah pendekatan yang memudahkan hitung; bandingkan jaraknya dengan nilai eksak.
+- Estimasi anggaran konservatif harus memastikan pembulatan tidak meremehkan biaya bila tujuan “uang cukup”.
+- Periksa 19,6×12.750: nilai eksak 249.900; 20×12.500=250.000 adalah pendekatan dekat, bukan jawaban eksak.
+- Periksa 23×12.500: nilai eksak 287.500; 20×10.000=200.000 terlalu kasar untuk perkiraan dekat dan hanya bisa dipakai jika tujuan eksplisit batas kasar bawah.
+- Bedakan “kurang dari”, “lebih dari”, “sekitar”, dan rentang; opsi harus konsisten dengan nilai eksak dan tujuan.
+- Jangan klaim estimasi harus selalu mendekati dengan satu aturan pembulatan; ketelitian tergantung konteks.
 
-## Tindakan dan keluaran
-1. Revisi langsung dokumen target.
-2. Hitung ulang semua contoh, latihan, dan kunci secara independen.
-3. Tambahkan atau perbaiki rentang estimasi dan arah bias jika perlu.
-4. Lengkapi matriks TKA/CP/desain internal.
-5. Isi delapan pertanyaan dan kartu 12 komponen dengan bukti.
-6. Catat revisi pada materi yang sama.
+## Tindakan dan gerbang
+1. Revisi materi target menjadi naskah mandiri lengkap.
+2. Sertakan diagnostik adaptif, minimal 4 contoh, 18 latihan bertingkat, kunci rinci, remediasi, PASS, transfer.
+3. Lakukan head-to-head strategi pada soal yang sama; bandingkan efisiensi struktural tanpa klaim empiris.
+4. Isi matriks batas TKA/CP/desain internal dan delapan pertanyaan + kartu 12 komponen.
+5. Verifikasi semua nilai eksak, pendekatan, arah batas, satuan, opsi, dan kunci.
+6. LULUS AUDIT DESAIN hanya jika tidak ada kesalahan kritis; pilot bukan syarat.
+7. Fetch ulang file dari main. Jangan membuat branch, mengubah HTML, H5P, deployment, atau cloud.
 
-**LULUS AUDIT DESAIN** hanya jika seluruh estimasi, arah bias, rentang, hitungan, satuan, kunci, dan sumber lulus pemeriksaan. Jika tidak **BELUM LULUS**. Uji siswa/pilot bukan bagian audit dan bukan syarat penerimaan.
+## Kartu audit 12 komponen
+Identitas/cakupan; sumber; kelengkapan; definisi/notasi; prosedur; prasyarat/diagnostik; naskah guru; batas kompleksitas; strategi/alternatif; variasi; keputusan revisi; status/gap. Cantumkan bukti PASS/PARTIAL/FAIL/BLOCKED.
+
+## Riwayat prompt
+- 2.0 (30 Desember 2026): prompt ditulis ulang sesuai §30.21, §30.32, §30.12; memperketat audit tujuan estimasi, batas, dan nilai eksak.
