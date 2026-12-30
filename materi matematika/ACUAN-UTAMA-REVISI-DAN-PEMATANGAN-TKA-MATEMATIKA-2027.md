@@ -443,3 +443,140 @@ SMP:
 ---
 
 **Instruksi operasional:** Sebelum melanjutkan pekerjaan, baca dokumen ini. Semua pembaruan dicatat di sini. Jangan menambah dokumen/file lain, mengedit HTML sumber, membuat H5P, membuat branch, atau deploy tanpa persetujuan eksplisit pengguna.
+
+
+## 18. Phase 1 — Rekonsiliasi ulang dengan matriks resmi terkini (30 Desember 2026)
+
+Bagian ini adalah koreksi dan penajaman atas audit awal di atas. Jika ada perbedaan dengan bagian 4–5 atau bagian lain sebelumnya, **bagian 18 ini yang berlaku** karena didasarkan pada penelusuran ulang halaman kerangka Pusmendik dan Buletin Asesmen Vol. 27.
+
+### 18.1 Matriks resmi TKA SD — cakupan yang harus dipetakan
+
+**A. Bilangan — Bilangan Rasional**
+- Pecahan senilai menggunakan gambar dan simbol matematika.
+- Perbandingan dan pengurutan bilangan pecahan.
+- Relasi berbagai bentuk pecahan: pecahan sederhana, desimal, persen.
+- Operasi tambah, kurang, kali, bagi bilangan cacah.
+- Operasi tambah dan kurang bilangan pecahan; operasi kali dan bagi bilangan pecahan dengan bilangan asli.
+- Kelipatan, faktor, KPK, FPB bilangan asli.
+
+**B. Geometri dan Pengukuran — Objek Geometri**
+- Bentuk bangun datar.
+- Konstruksi bangun ruang dan visualisasi spasial: bagian depan, atas, samping.
+- Batasan bentuk: bangun datar meliputi segitiga, segiempat, segi banyak; bangun ruang meliputi kubus, balok, dan gabungannya.
+
+**C. Geometri dan Pengukuran — Pengukuran**
+- Panjang benda dan hubungan satuan baku: mm, dm, cm, m, dam, hm, km.
+- Volume benda dan hubungan satuan baku: ml, dl, cl, l, dal, hl, kl.
+- Berat benda dan hubungan satuan baku: mg, dg, cg, g, dag, hg, kg.
+- Waktu dan hubungan satuan: detik, menit, jam, hari, pekan, bulan, tahun.
+- Laju perubahan/kecepatan.
+- Keliling dan luas bangun datar: segitiga, segiempat, segi banyak.
+- Volume bangun ruang: kubus, balok, dan gabungannya.
+- Besar sudut dan penaksiran ukuran.
+
+**D. Data — Penyajian dan Penggunaan Data**
+- Penyajian data: gambar, piktogram, diagram batang, tabel frekuensi.
+- Pengambilan informasi dan penggunaan data.
+
+**Koreksi atas audit awal SD:**
+1. Jangan mengajarkan mean, median, modus sebagai sub-elemen inti TKA SD hanya karena ada di materi SMP. Matriks SD yang diperiksa menyebut pengambilan informasi dan penggunaan data, bukan ukuran pemusatan data.
+2. Diagram garis bukan salah satu bentuk yang disebut dalam daftar batasan penyajian data SD pada matriks resmi yang diperiksa; jangan masukkan sebagai target inti tanpa alasan kurikuler tambahan.
+3. Tangga satuan SD harus lengkap seperti daftar di atas; jangan hanya mencontohkan satuan yang paling sering dipakai.
+4. Batasan bentuk ruang kubus, balok, dan gabungannya harus tampak pada materi dan soal.
+5. Pengukuran berat menggunakan tangga satuan massa yang dicantumkan matriks; jelaskan istilah “berat” yang dipakai di soal sekolah dan bedakan secara ilmiah dari massa.
+
+### 18.2 Matriks resmi TKA SMP — cakupan yang harus dipetakan
+
+**A. Bilangan — Bilangan Real**
+- Perbandingan dan sifat-sifat bilangan.
+- Operasi aritmetika pada bilangan.
+- Estimasi/perkiraan hasil perhitungan.
+- Faktorisasi prima bilangan asli.
+- Rasio: skala, proporsi, laju perubahan.
+- Perbandingan senilai dan berbalik nilai.
+- Batasan jenis bilangan: bilangan bulat, rasional, irasional, berpangkat bulat, bilangan akar, notasi ilmiah.
+
+**B. Aljabar**
+- Persamaan dan pertidaksamaan linear satu variabel.
+- Sistem persamaan linear dua variabel.
+- Bentuk aljabar dan sifat komutatif, asosiatif, distributif.
+- Relasi dan fungsi: domain, kodomain, range, serta penyajiannya.
+- Barisan berhingga bilangan dan deret berhingga bilangan.
+
+**C. Geometri dan Pengukuran — Objek Geometri**
+- Hubungan antar-sudut oleh dua garis berpotongan dan dua garis sejajar yang dipotong garis transversal, termasuk besar sudut dalam segitiga.
+- Teorema Pythagoras.
+- Kekongruenan dan kesebangunan bangun datar.
+- Jaring-jaring bangun ruang: prisma, tabung, limas, kerucut.
+
+**D. Geometri dan Pengukuran — Transformasi Geometri**
+- Transformasi tunggal: refleksi, translasi, rotasi, dilatasi terhadap titik, garis, dan bangun datar pada bidang.
+
+**E. Geometri dan Pengukuran — Pengukuran**
+- Keliling dan luas bangun datar: daerah segi banyak, lingkaran, dan daerah gabungannya.
+- Volume bangun ruang: prisma, limas, dan bola.
+
+**F. Data dan Peluang**
+- Perumusan pertanyaan untuk mendapatkan data, penyajian, dan interpretasi data.
+- Penentuan dan penaksiran mean, median, modus, dan range.
+- Perbandingan ukuran pemusatan dan ukuran penyebaran beberapa kelompok data.
+- Penyajian data meliputi diagram batang, diagram garis, diagram lingkaran, dan tabel.
+- Peluang dan frekuensi relatif dari kejadian tunggal.
+
+**Koreksi atas audit awal SMP:**
+1. Transformasi geometri adalah cakupan eksplisit TKA SMP, bukan topik yang status intinya perlu diragukan. Lengkapi transformasi tunggal refleksi, translasi, rotasi, dilatasi terhadap titik, garis, dan bangun datar.
+2. Volume bangun ruang yang disebut eksplisit untuk pengukuran SMP adalah **prisma, limas, dan bola**. Volume tabung dan kerucut tidak tercantum pada daftar volume tersebut. Namun jaring-jaring tabung dan kerucut tetap tercantum sebagai objek geometri. Jangan menyamakan kompetensi jaring-jaring dengan kompetensi menghitung volume.
+3. Keliling/luas bangun datar mencakup segi banyak, lingkaran, dan daerah gabungan. Jangan membatasi latihan hanya pada rumus bangun datar dasar.
+4. Data SMP wajib memuat perbandingan ukuran pemusatan dan penyebaran beberapa kelompok data, bukan hanya menghitung mean/median/modus satu kumpulan.
+5. Peluang mencakup peluang dan frekuensi relatif kejadian tunggal; frekuensi harapan bukan pengganti latihan frekuensi relatif.
+6. Level kognitif harus terlihat dalam soal: pengetahuan/pemahaman (menghitung, memahami informasi, mengelompokkan, mengidentifikasi), aplikasi (memodelkan, menerapkan, menginterpretasikan), penalaran (menganalisis, masalah nonrutin, mengevaluasi, menyimpulkan, generalisasi, justifikasi).
+
+### 18.3 Sumber primer untuk rekonsiliasi
+
+- Pusmendik TKA SD: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
+- Pusmendik TKA SMP: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+- Buletin Asesmen Pusmendik Vol. 27, halaman 20–21 (SD) dan 25–26 (SMP): https://pusmendik.kemendikdasmen.go.id/uploads/buletin/2025_12_Buletin_Asesmen_Vol_27_2025.pdf
+- Peraturan Kepala BSKAP Nomor 47 Tahun 2025, kerangka asesmen TKA SD/MI dan SMP/MTs: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
+
+Halaman kerangka Pusmendik yang ditelusuri kembali pada 30 Desember 2026 menampilkan matriks di atas. Matriks resmi menjadi acuan; ringkasan sekunder tidak boleh menggeser batasan aslinya.
+
+## 19. Erratum integritas berkas HTML di GitHub — wajib ditangani sebelum revisi konten
+
+Pemeriksaan ulang terhadap berkas unggahan asli dan berkas di GitHub menemukan bahwa berkas yang saat ini bernama `.html` di repository **bukan salinan byte-for-byte HTML asli**. Pada proses commit awal, isi yang masuk berasal dari teks hasil ekstraksi Files, bukan raw bytes HTML. Akibatnya, markup, CSS, dan struktur dokumen asli tidak terpelihara sebagai salinan asli.
+
+| File | Ukuran unggahan asli | SHA-256 unggahan asli | Ukuran blob GitHub saat diperiksa | Status |
+|---|---:|---|---:|---|
+| SD HTML | 68.191 byte | `9f6846181d053097e1daec736a8753407f51fa4085c83f2fa561288d0a6a697d` | 29.815 byte | **BLOCKED — bukan salinan asli** |
+| SMP HTML | 71.015 byte | `5ff7368a364c47667604f38d2a1a811163ef9c1294e503dafab96f9e5cbea3aa` | 31.568 byte | **BLOCKED — bukan salinan asli** |
+
+Bukti pemeriksaan:
+- File asli tersedia sebagai raw upload dan sudah diperiksa secara lokal.
+- Repo HTML saat ini diawali teks hasil ekstraksi, bukan struktur dokumen HTML (misalnya `<!DOCTYPE html>`, elemen `html/head/body`).
+- Ukuran GitHub yang tercatat pada tree tidak sama dengan ukuran unggahan asli.
+- Karena itu, pernyataan sebelumnya bahwa HTML sudah tersimpan identik harus dianggap **dikoreksi dan dicabut**.
+
+Tindakan wajib:
+1. Jangan gunakan HTML GitHub yang sekarang sebagai master sumber untuk produksi atau edit.
+2. Jangan menghapus atau menimpa sumber asli yang tersedia di percakapan/arsip kerja.
+3. Ganti kedua file di GitHub dengan raw HTML asli hanya melalui mekanisme transfer file mentah yang mempertahankan byte asli; setelah penggantian, verifikasi ukuran dan SHA-256 sama dengan tabel di atas.
+4. Jika konektor GitHub tidak mendukung transfer raw file dari attachment, tandai sebagai blocker dan minta pengguna melakukan satu kali upload melalui GitHub UI atau push dari komputer lokal. Jangan mengklaim sudah diperbaiki.
+5. Jangan membuat file perantara/backup tambahan di repo karena aturan satu dokumen acuan dan dua HTML sumber tetap berlaku.
+6. Dokumen acuan ini harus menjadi tempat pencatatan status pemulihan integritas sumber.
+
+## 20. Status setelah rekonsiliasi ulang
+
+| Area | Status | Catatan |
+|---|---|---|
+| Matriks resmi TKA SD | VERIFIED (framework) | Cakupan dirinci ulang di §18.1 |
+| Matriks resmi TKA SMP | VERIFIED (framework) | Cakupan dirinci ulang di §18.2 |
+| Audit isi HTML SD | IN_REVIEW | Materi dibaca dari raw unggahan; belum seluruh butir QA |
+| Audit isi HTML SMP | IN_REVIEW | Materi dibaca dari raw unggahan; belum seluruh butir QA |
+| Integritas HTML di GitHub | BLOCKED | File repo saat ini hasil ekstraksi teks, bukan raw HTML |
+| Koreksi materi SD | REVISION_REQUIRED | Jangan ubah HTML sebelum izin |
+| Koreksi materi SMP | REVISION_REQUIRED | Jangan ubah HTML sebelum izin |
+| Produksi H5P/LMS | NOT_STARTED | Menunggu materi induk dan persetujuan |
+
+## 21. Catatan perubahan dokumen
+
+- **30 Desember 2026 — Phase 1 framework reconciliation:** matriks SD dan SMP dirinci ulang dari halaman resmi Pusmendik dan Buletin Asesmen Vol. 27. Dikoreksi status transformasi SMP menjadi cakupan inti; volume SMP dibatasi ke prisma, limas, bola; data SD dipertegas tanpa mean/median/modus sebagai sub-elemen eksplisit.
+- **30 Desember 2026 — Integrity erratum:** ditemukan file HTML GitHub sebelumnya merupakan hasil ekstraksi teks, bukan raw HTML unggahan. Status integritas diturunkan menjadi BLOCKED; ukuran dan SHA-256 asli dicatat. Tidak ada perubahan pada HTML atau produksi H5P yang dilakukan.
