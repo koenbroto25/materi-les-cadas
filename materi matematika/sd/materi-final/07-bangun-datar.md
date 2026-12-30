@@ -76,7 +76,7 @@ Pertanyaan pemandu: “Sifat apa yang menjadi bukti?”; “Bisakah satu bangun 
 ## Pemetaan TKA dan batas kompleksitas
 | Dimensi | Batas resmi TKA | CP/kurikulum | Desain latihan internal (usulan) |
 |---|---|---|---|
-| Cakupan | Bentuk bangun datar; catatan: segitiga, segiempat, segi banyak. | Fase C mendeskripsikan ciri segitiga, segiempat, segi banyak dan komposisi/dekomposisi. | Inti: identifikasi/klasifikasi berdasar sifat; variasikan orientasi dan bentuk nonprototipe. |
+| Cakupan | Bentuk bangun datar; catatan: segitiga, segiempat, segi banyak. | Panduan CP 2025 menempatkan pendeskripsian ciri segitiga, segiempat, segi banyak serta komposisi/dekomposisi bangun datar pada Fase B; pada Fase C, penguatan geometri beralih ke konstruksi/dekomposisi bangun ruang, visualisasi spasial, dan perbandingan karakteristik bangun datar/ruang. | Inti: identifikasi/klasifikasi berdasar sifat; variasikan orientasi dan bentuk nonprototipe. |
 | Jumlah sisi | Maksimum sisi tidak ditetapkan eksplisit. | Tidak menetapkan batas soal TKA. | Awal 3–8 sisi; angka ini usulan internal. |
 | Kompleksitas | Memahami, aplikasi, penalaran; jumlah langkah maksimum tidak ditetapkan eksplisit. | Penjelasan sifat dan komposisi/dekomposisi. | Inti satu-dua sifat; lanjut beberapa sifat dan justifikasi. |
 | Konvensi trapesium | Tidak dijabarkan pada matriks TKA. | Ikuti buku/kurikulum sekolah. | Nyatakan definisi eksklusif/inklusif pada stimulus yang berpotensi ambigu. |
