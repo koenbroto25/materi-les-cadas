@@ -177,3 +177,67 @@ Portal resmi TKA SD menampilkan contoh soal tiga sekolah yang berolahraga setiap
 **QA awal:** faktor 18; KPK(6,8)=24; FPB(24,36)=12; KPK(4,6,8)=24; KPK(2,3,4)=12; KPK(8,12)=24; FPB(30,42)=6; KPK(12,18)=36 dihitung ulang saat penyusunan. Belum merupakan audit formal independen seluruh butir.
 
 **Status gerbang:** DRAF DIBUAT; belum lulus audit rinci per bab, belum verifikasi HTML mentah/orisinal, belum uji siswa.
+
+
+---
+
+## 14. Addendum standar terbaru §30.12 — revisi 0.2
+
+> Status: **DRAF REVISI TERSTRUKTUR — belum lulus audit desain dan belum diuji pada siswa.**
+
+### 1. Acuan dan fungsi sumber
+- Normatif TKA: Perka BSKAP 047/H/AN/2025 (https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf) dan portal TKA SD (https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/); menetapkan faktor, kelipatan, KPK, FPB bilangan asli, bukan batas digit.
+- Kurikulum: CP Matematika Fase C, Kepka BSKAP 046/H/KR/2025 (https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf); konteks CP, bukan batas maksimum soal TKA.
+- Pedagogi: Panduan Mata Pelajaran Matematika 2025 (https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf), IES/WWC elementary mathematics guide (https://ies.ed.gov/ncee/wwc/PracticeGuide/26), dan EEF KS2/KS3 (https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3). Ini referensi pedagogi, bukan aturan TKA.
+
+### 2. Provenance materi awal HTML
+Sumber: materi matematika/rangkuman materi tka matematika SD.html, subbab 1.6. Peta ditelusuri dari teks hasil ekstraksi/salinan repo. Kesamaan dengan HTML mentah/orisinal belum diverifikasi; raw provenance **BLOCKED/UNVERIFIED** sampai file asli dibandingkan. HTML tidak diubah.
+
+| Bagian | Identitas butir | Isi awal yang ditelusuri | Keputusan |
+|---|---|---|---|
+| Ringkasan materi | Ringkasan | Definisi faktor, KPK untuk jadwal, FPB untuk pembagian; heuristik kata kunci | DIREVISI: kata kunci hanya petunjuk; pilih berdasarkan model/syarat. |
+| Soal 1 | Soal 1 | Jadwal Ani 6 hari dan Budi 8 hari; mulai bersama; KPK 24; tips mulai kelipatan terbesar | DIPERTAHANKAN; asumsi interval tetap dan waktu awal sama dinyatakan. |
+| Soal 2 | Soal 2 | 24 apel dan 36 jeruk ke keranjang; FPB 12; isi 2 apel dan 3 jeruk | DIPERTAHANKAN; bukti jumlah keranjang maksimum. |
+| Soal 3 | Soal 3 | KPK 4, 6, 8 = 24; metode bertahap | DIPERTAHANKAN; verifikasi habis dibagi dan minimal. |
+
+### 3. Penyelesaian lengkap dan alasan matematis
+1. Soal 1: kelipatan 6: 6,12,18,24; kelipatan 8: 8,16,24. Kelipatan persekutuan positif pertama 24; jadi mereka les bersama lagi setelah 24 hari. Cek 24÷6=4 dan 24÷8=3. Asumsi: interval tetap dan waktu awal sama.
+2. Soal 2: FPB(24,36)=12. 12 keranjang memberi 2 apel dan 3 jeruk per keranjang. FPB membagi kedua jumlah dan merupakan faktor persekutuan terbesar, sehingga jumlah keranjang maksimum.
+3. Soal 3: KPK(4,6)=12; KPK(12,8)=24. Cek 24÷4=6, 24÷6=4, 24÷8=3; daftar/faktorisasi memastikan tidak ada kelipatan persekutuan positif lebih kecil.
+
+### 4. Prasyarat
+Perkalian/pembagian bilangan asli; faktor dan kelipatan; bilangan prima sederhana; pembagian habis; membaca jadwal/interval; dan memahami kelompok identik.
+
+### 5. Penjelasan guru siap disampaikan
+“Jangan memilih KPK atau FPB hanya dari satu kata. Gambarkan syaratnya. Jika mencari bilangan positif terkecil yang merupakan kelipatan semua interval, gunakan KPK. Jika membagi beberapa jumlah menjadi kelompok identik sebanyak mungkin tanpa sisa, jumlah kelompok harus faktor persekutuan; pilih FPB.”
+
+### 6. Matriks batas resmi, CP, dan desain
+| Dimensi | Batas resmi TKA | CP/kurikulum | Batas desain latihan Les Cadas (usulan, belum diuji) | Pengayaan |
+|---|---|---|---|---|
+| Bilangan | Faktor, kelipatan, KPK, FPB bilangan asli; maksimum digit/operand tidak dinyatakan. | CP Fase C mendukung KPK/FPB; bukan batas numerik TKA. | Inti awal: 2 bilangan sampai 2 digit; konteks 2 interval/kuantitas. | Bilangan 3 digit atau lebih; konteks kompleks. |
+| Operand | Tidak ditetapkan eksplisit. | — | KPK 2–3 bilangan; FPB 2 bilangan untuk tahap awal. | FPB 3 bilangan dan multi-kendala. |
+| Metode | Tidak mewajibkan satu metode tunggal. | — | Daftar faktor/kelipatan lalu faktorisasi prima; siswa memilih metode. | Faktor prima berpangkat. |
+Semua rentang adalah usulan internal, bukan batas resmi.
+
+### 7. Validitas strategi cepat
+- Mulai dari kelipatan bilangan terbesar hanyalah strategi pencarian; KPK terbukti jika kandidat habis dibagi semua bilangan dan semua kandidat positif sebelumnya telah dilewati.
+- Faktorisasi prima: KPK mengambil pangkat terbesar tiap faktor prima; FPB mengambil faktor bersama berpangkat terkecil. Periksa dengan pembagian habis.
+- KPK untuk jadwal memerlukan interval tetap dan waktu awal sama/ditentukan; bila waktu awal berbeda, modelkan waktu absolut.
+- FPB untuk keranjang berlaku bila tiap keranjang identik dan tidak ada sisa.
+
+### 8. Efektivitas
+Status **BELUM DIUJI PADA SISWA**. Pilot kelak mengukur waktu, akurasi, pola kesalahan, pemahaman melalui alasan/representasi, retensi bila ada tes tunda, dan transfer ke konteks baru. Catat peserta, instrumen, kondisi, pembanding, hasil agregat, variasi, dan keterbatasan. Belum ada klaim efektivitas atau kecepatan.
+
+### 9. Matriks status sementara
+| Dimensi | Status | Bukti/catatan |
+|---|---|---|
+| Acuan | PARTIAL | Sumber terdaftar; pemetaan klaim masih perlu audit rinci. |
+| Provenance HTML asli | BLOCKED | Teks ekstraksi repo tersedia; raw HTML belum diverifikasi. |
+| Penyelesaian | PARTIAL | Tiga butir HTML dihitung ulang; semua butir lain wajib diaudit. |
+| Prasyarat | PARTIAL | Dicatat; diagnostik perlu diuji. |
+| Penjelasan guru | PARTIAL | Naskah ditambahkan; review guru/visual belum dilakukan. |
+| Batas kompleksitas | PARTIAL | Resmi/CP/usulan dipisahkan; usulan belum diuji. |
+| Cara cepat | PARTIAL | Syarat dan pemeriksaan dicatat; kasus batas perlu audit. |
+| Efektivitas | NOT TESTED | Belum ada data siswa. |
+
+**Status bab tetap: DRAF REVISI — BELUM LULUS AUDIT DESAIN.**
