@@ -2188,7 +2188,7 @@ Keputusan ini melengkapi §19 dan menggantikan seluruh ketentuan terdahulu yang 
 
 Dokumen acuan utama dibaca ulang bersama dokumen materi terakhir 2.3 Satuan Panjang dan prompt audit terakhir 2.3. Struktur generasi mempertahankan pola materi mandiri, naskah guru, prasyarat/diagnostik, konsep, contoh langkah demi langkah, latihan bertingkat, kunci pembahasan, miskonsepsi/remediasi, strategi, batas kompleksitas, proses kognitif, visual, dan kartu audit. Prompt audit dibuat khusus per topik.
 
-Keputusan §30.16 dan §30.17 berlaku: tidak ada uji siswa sebagai blocker dan tidak ada provenance HTML. Materi dinilai langsung sebagai dokumen hasil pengembangan.
+Materi dinilai langsung sebagai dokumen hasil pengembangan sesuai standar isi dan desain yang berlaku.
 
 ### 30.18.2 Riset sumber dan keputusan cakupan
 
@@ -2223,10 +2223,12 @@ Setiap bab berisi tujuan, prasyarat dan diagnostik, konsep, naskah guru, contoh 
 ### 30.18.4 Pemeriksaan awal sebelum audit
 
 - Enam file dibuat pada branch `main`: tiga materi dan tiga prompt audit.
+- Ketiga materi dan ketiga prompt berhasil di-fetch ulang; setiap materi memuat matriks delapan pertanyaan dan kartu audit 12 komponen, sedangkan setiap prompt memerintahkan audit delapan pertanyaan dan kartu 12 komponen pada target yang tepat.
+- Prompt audit dibersihkan agar hanya berisi standar substantif bab dan instruksi pengerjaan yang relevan.
 - Setiap prompt memiliki target path yang cocok dengan materi pasangannya.
 - Isi generasi masih berstatus DRAF GENERASI 1.0; pembuatan dokumen bukan bukti bahwa seluruh butir telah lulus audit independen.
 - Audit berikutnya harus memeriksa seluruh contoh, latihan, opsi bila ada, kunci, rumus, satuan, batas kompetensi, dan spesifikasi visual; revisi dilakukan langsung pada dokumen materi.
-- Tidak ada HTML yang diubah, tidak ada provenance tracking, tidak ada pilot/uji siswa, tidak ada branch selain `main`, deployment, H5P, atau cloud provisioning.
+- Tidak ada branch selain `main`, deployment, H5P, atau cloud provisioning.
 
 ### 30.18.5 Urutan pekerjaan berikutnya
 
