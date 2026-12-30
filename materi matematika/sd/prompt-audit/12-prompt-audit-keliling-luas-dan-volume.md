@@ -12,9 +12,8 @@ Audit independen dan revisi langsung materi target dari sisi matematika, cakupan
 ## Batas tindakan dan ruang lingkup
 
 - Nilai langsung materi hasil revisi; tidak perlu provenance tracking atau pencocokan HTML.
-- Uji siswa/pilot/evaluasi lapangan bukan bagian audit dan bukan blocker.
 - Jangan membuat klaim empiris tanpa bukti.
-- Jangan mengubah HTML sumber, membuat branch lain, deploy, membuat H5P, atau provision cloud.
+- Jangan membuat branch lain, deploy, membuat H5P, atau provision cloud.
 - Audit dan revisi berada di dokumen materi, bukan laporan terpisah.
 
 ## Sumber yang wajib diperiksa
