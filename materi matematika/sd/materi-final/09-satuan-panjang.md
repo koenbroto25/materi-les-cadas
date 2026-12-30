@@ -6,7 +6,7 @@
 - Status: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL**.
 - Versi: 2.0 | 30 Desember 2026.
 - Sumber internal: rangkuman materi TKA Matematika SD.html, subbab 2.3; urutan satuan dan faktor konversi diperiksa ulang.
-- Batas klaim: belum diuji pada siswa; tidak ada klaim kecepatan/efektivitas empiris.
+- Batas klaim: penilaian dilakukan melalui desk review; tidak ada klaim empiris tentang efektivitas atau kecepatan.
 
 **Inti TKA eksplisit:** panjang benda menggunakan satuan baku dan hubungan antarsatuan mm, dm, cm, m, dam, hm, km. Daftar ditampilkan pada urutan nilai dari kecil ke besar di materi ini: mm, cm, dm, m, dam, hm, km.
 
