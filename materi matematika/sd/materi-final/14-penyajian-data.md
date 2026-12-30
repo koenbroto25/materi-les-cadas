@@ -260,7 +260,7 @@ Semua butir berikut adalah **simulasi Les Cadas**, bukan soal resmi TKA.
 
 | Indikator | Stimulus | Proses berpikir |
 |---|---|---|
-| Menentukan frekuensi | Data mentah/tur us/tabel | Pengetahuan dan pemahaman |
+| Menentukan frekuensi | Data mentah/turus/tabel | Pengetahuan dan pemahaman |
 | Membaca legenda | Piktogram | Pengetahuan dan pemahaman |
 | Membuat diagram batang | Tabel frekuensi | Aplikasi |
 | Memilih representasi | Tujuan penyajian dan data | Aplikasi/penalaran |
