@@ -11,7 +11,6 @@ Lakukan audit desain matematis, kurikuler, pedagogis, visual, dan editorial seca
 
 ## Ruang lingkup dan keputusan yang wajib dipatuhi
 
-- Nilai langsung dokumen hasil revisi; tidak perlu melakukan provenance tracking, pencocokan dengan HTML, atau pelaporan selisih sumber.
 - Jangan membuat klaim empiris “terbukti efektif/lebih cepat” tanpa bukti.
 - Jangan membuat branch lain, deploy, membuat H5P, atau provision cloud.
 - Audit dan catatan keputusan ditempatkan di dokumen materi target; jangan membuat laporan audit terpisah.
@@ -40,7 +39,7 @@ Untuk setiap pertanyaan, berikan status PASS/PARTIAL/FAIL/BLOCKED dan bukti spes
 5. **Bagaimana menjelaskannya?** Pastikan naskah guru menghubungkan objek nyata → besaran → alat/satuan → kesetaraan → konversi → aplikasi.
 6. **Seberapa jauh batas soalnya?** Pisahkan daftar resmi TKA, rumusan CP, dan keputusan desain internal. Jangan membuat batas digit resmi.
 7. **Apakah strategi dan cara cepatnya sahih?** Buktikan faktor satuan/tangga, arah konversi, hubungan kubik-liter, serta kontra-contoh.
-8. **Apakah klaim pedagogis dapat dipertanggungjawabkan?** Nilai koherensi urutan, representasi, latihan, remediasi, dan kesesuaian jenjang melalui desk review; tidak memerlukan pilot.
+8. **Apakah klaim pedagogis dapat dipertanggungjawabkan?** Nilai koherensi urutan, representasi, latihan, remediasi, dan kesesuaian jenjang melalui desk review.
 
 ## Kartu audit 12 komponen §28.2
 
@@ -85,4 +84,4 @@ Isi dengan status dan bukti:
 - **LULUS AUDIT DESAIN:** seluruh gap kritis tertutup; matematika, cakupan, penjelasan, latihan, kunci, dan visual (bila diperlukan) telah diperiksa.
 - **BELUM LULUS:** masih ada kesalahan, bagian dangkal, kunci yang belum diverifikasi, cakupan keliru, atau visual penting ambigu.
 
-Setelah revisi, fetch ulang materi dan prompt dari `main`, pastikan target path benar dan tidak ada ketentuan provenance HTML atau uji siswa yang dijadikan blocker.
+Setelah revisi, fetch ulang materi dan prompt dari `main`, pastikan target path benar.
