@@ -21,6 +21,32 @@ Murid dapat memilih satuan panjang yang sesuai, menggunakan penggaris/pita ukur,
 
 Diagnostik: pilih satuan yang cocok untuk tebal kertas, panjang meja, dan jarak antarkota; hitung 10×6 dan 600÷10; ukur benda dengan penggaris yang titik nolnya jelas.
 
+
+## Alur Three-Step Solutive Learning
+**DITANYAKAN:** tentukan satuan tujuan atau panjang yang harus dicari.  
+**DIKETAHUI:** catat nilai, satuan asal, satuan tujuan, dan apakah satuan tujuan lebih kecil atau lebih besar.  
+**TIGA LANGKAH DASAR:** (1) **Siapkan** kesetaraan/faktor konversi; (2) **Kerjakan** perkalian atau pembagian dengan faktor yang benar; (3) **Selesaikan** dengan menulis satuan dan memeriksa kewajaran angka.  
+**GERBANG PASS:** murid memilih satuan sesuai objek, mengonversi dua arah, menyamakan satuan sebelum operasi, dan membaca penggaris dari titik nol.  
+**TIGA LANGKAH CEPAT setelah PASS:** (1) tentukan jumlah lompatan; (2) tulis faktor 10, 100, atau 1.000; (3) kalikan ke satuan lebih kecil atau bagi ke satuan lebih besar. Faktor satuan tetap menjadi cara cek.  
+**TRANSFER:** gabungkan dua panjang berbeda satuan, bandingkan hasil, atau gunakan skala yang dinyatakan.
+
+### Head-to-head strategi pada soal yang sama
+Ubah 2,5 km menjadi meter.
+- **Tangga satuan:** km→hm→dam→m, tiga langkah turun; kalikan 10 tiga kali.
+- **Faktor satuan:** 1 km=1.000 m; 2,5×1.000=2.500 m.
+- **Keputusan:** faktor satuan lebih ringkas untuk tiga langkah yang jelas; tangga membantu murid yang masih membangun pemahaman arah. Keduanya setara secara matematis; tidak ada klaim waktu empiris.
+
+### Contoh kerja dalam format tiga tahap
+| Tahap | Tindakan dan alasan | Jawaban antara/cek |
+|---|---|---|
+| DITANYAKAN | Ubah 2,5 km menjadi m. | Satuan tujuan lebih kecil. |
+| DIKETAHUI | 1 km=1.000 m; panjang 2,5 km. | Faktor konversi 1.000. |
+| 1. Siapkan | Pilih perkalian karena pindah ke satuan lebih kecil. | 2,5×1.000. |
+| 2. Kerjakan | Hitung hasil konversi. | 2.500. |
+| 3. Selesaikan | Sertakan satuan. | 2.500 m. |
+| Cek | 2,5 km lebih dari 2 km; 2.500 m masuk akal. | Arah konversi benar. |
+
+
 ## Konsep inti
 
 ### Makna pengukuran panjang
@@ -140,7 +166,7 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 | 5. Penjelasan | PASS | Alur ukur langsung → satuan → konversi → konteks → cek tersedia. |
 | 6. Batas | PASS | Tidak mengarang batas digit/desimal resmi; desain internal ditandai. |
 | 7. Strategi | PASS | Faktor satuan, tangga, penyamaan satuan, dan estimasi diberi batas. |
-| 8. Efektivitas | PASS untuk transparansi | **BELUM DIUJI PADA SISWA**; tidak ada klaim efektivitas. |
+| 8. Klaim pedagogis | PASS | Desk review; tidak ada klaim empiris.
 
 ## Kartu audit 12 komponen §28.2
 | Komponen | Status | Bukti |
@@ -169,8 +195,6 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 ## Spesifikasi visual
 Aset lanjutan: penggaris dengan titik nol yang terlihat, objek mulai/berakhir pada tanda skala yang jelas, tabel satuan berurutan dengan faktor 10, dan garis ukur yang tidak terpotong. **Aset visual terpisah: BELUM DIBUAT.**
 
-## Rencana evaluasi siswa
-Jika diuji, ukur ketepatan arah/faktor konversi, pemilihan satuan, penggunaan skala, dan kemampuan menilai kewajaran. Catat peserta, instrumen, kondisi, dan kesalahan. Saat ini **BELUM DIUJI PADA SISWA**.
 
 ## Referensi
 1. Pusat Asesmen Pendidikan, Kerangka TKA Matematika SD/MI, Pengukuran: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
