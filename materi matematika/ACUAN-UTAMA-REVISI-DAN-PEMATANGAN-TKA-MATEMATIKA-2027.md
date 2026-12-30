@@ -1,8 +1,8 @@
 # ACUAN UTAMA REVISI DAN PEMATANGAN MATERI TKA MATEMATIKA SD & SMP 2027
 
-> **ATURAN DOKUMEN — WAJIB DIPATUHI:** Untuk saat ini hanya boleh ada **SATU DOKUMEN ACUAN**, kecuali ada izin eksplisit dari pengguna. Dokumen ini adalah satu-satunya dokumen acuan. Semua analisis, temuan, gap, keputusan, roadmap, koreksi, status pekerjaan, dan hasil QA wajib dicatat dengan memperbarui dokumen ini. Jangan membuat README, roadmap terpisah, changelog terpisah, dokumen mapping, QA report, checklist, spesifikasi H5P, issue, maupun dokumen lain tanpa izin. Dua file HTML yang diunggah pengguna adalah **file sumber materi**, bukan dokumen acuan tambahan, dan harus tetap disimpan apa adanya. Jangan mengubah HTML, membuat H5P, menambah file lain, memecah materi, membuat branch lain, atau melakukan deployment tanpa izin pengguna.
->
-> **Kaidah repo:** gunakan satu branch `main`; folder semua materi ini adalah `materi matematika/`; jangan pisahkan SD dan SMP ke folder tingkat atas berbeda. Satu dokumen acuan ini adalah sumber status/keputusan untuk seluruh pekerjaan berikutnya.
+> **ATURAN DOKUMEN — BERLAKU SETELAH KEPUTUSAN PENGGUNA TERBARU:** Gunakan satu **dokumen induk/acuan global** ini untuk standar, hierarki sumber, ruang lingkup, aturan QA, indeks seluruh materi, roadmap, keputusan lintas bab, dan status keseluruhan. Selain itu, setiap bab/subbab yang diaudit wajib mempunyai **satu dokumen materi final mandiri** di folder jenjangnya. Dokumen per bab memuat audit dan hasil penyempurnaan sekaligus, lalu menjadi acuan tunggal untuk penjelasan guru, kisi-kisi, simulasi soal, pembahasan, dan kunci jawaban bab tersebut. Jangan membuat laporan audit bab terpisah atau dokumen tambahan lain yang tidak diminta. Dokumen batch cukup berupa ringkasan status di dokumen induk; jangan membuat file laporan batch terpisah kecuali diminta. Dua HTML sumber tetap tidak diubah tanpa izin.
+
+> **Kaidah repo:** gunakan satu branch `main`; semua pekerjaan tetap di bawah `materi matematika/`; susun dokumen final pada `materi matematika/sd/materi-final/` dan kelak `materi matematika/smp/materi-final/`. Nama file wajib memuat nomor urut dan nama materi singkat yang mudah dikenali, bukan nomor saja. Jangan membuat branch lain, mengubah HTML sumber, memproduksi H5P, atau melakukan deployment tanpa persetujuan pengguna.
 
 **Repository:** https://github.com/koenbroto25/materi-les-cadas  
 **Branch:** `main`  
@@ -1437,7 +1437,7 @@ Gunakan format seragam berikut di dalam pembaruan dokumen acuan:
 
 **Urutan prioritas audit:** mulai dari strategi yang berisiko salah konsep atau salah cakupan; lanjutkan ke strategi yang sering dipakai dan berpotensi menimbulkan miskonsepsi; kemudian strategi efisiensi/mental math; terakhir strategi pengayaan. Semua 32 subbab tetap harus tercakup.
 
-**Keputusan pemeliharaan dokumen:** seluruh hasil audit, koreksi, keputusan strategi, materi tambahan, dan status pengujian wajib ditulis di dokumen acuan tunggal ini. Jangan membuat dokumen audit terpisah, checklist terpisah, roadmap terpisah, atau file tambahan tanpa persetujuan eksplisit. Jangan mengubah dua HTML sumber, membuat branch baru, atau melakukan deployment tanpa izin.
+**Keputusan pemeliharaan (disesuaikan dengan keputusan pengguna terbaru):** standar dan indeks global tetap berada di dokumen induk. Hasil audit dan materi final per bab ditempatkan bersama dalam satu dokumen final bab yang sesuai. Jangan membuat dokumen audit bab atau laporan batch terpisah. Dua HTML sumber tetap tidak diubah tanpa izin.
 ## 28. Standar Acuan dan Audit Bertahap per Bab/Subbab
 
 **Keputusan pemilik materi (30 Desember 2026):** audit tidak harus menyelesaikan banyak bab sekaligus. Pekerjaan dapat dimulai dari **1 bab, 2 bab, atau maksimal 3 bab per batch**, lalu hasilnya diperiksa dan dicatat sebelum melanjutkan batch berikutnya. Kualitas dan ketertelusuran lebih penting daripada jumlah bab yang dinyatakan selesai.
@@ -1556,7 +1556,7 @@ Status **TERUJI PADA SISWA** tetap terpisah dan baru diberikan setelah pilot yan
 
 ### 28.9 Aturan pembaruan dokumen
 
-Semua kartu audit, daftar sumber, hasil batch, keputusan batas angka, koreksi, dan status harus dimasukkan ke dokumen acuan tunggal ini. Jangan membuat dokumen audit terpisah. HTML asli tetap tidak diubah sampai ada izin. Upgrade Markdown hanya direvisi setelah temuan audit yang relevan tersedia; jangan menganggapnya final sebelum seluruh subbab yang terkait selesai diperiksa.
+Standar, indeks, ringkasan hasil batch, keputusan lintas bab, dan status keseluruhan dicatat di dokumen induk. Kartu audit lengkap dan materi pembelajaran final per bab ditempatkan di satu dokumen final bab yang bersangkutan; jangan memisahkan laporan audit dari materi final. HTML asli tetap tidak diubah sampai ada izin. Upgrade Markdown lama bukan otomatis sumber final; gunakan hanya setelah rekonsiliasi dengan hasil audit bab.
 
 ## 29. PETA JENIS SOAL TKA DAN TINGKAT KOMPLEKSITAS
 
@@ -1696,8 +1696,8 @@ Jika kelak ingin menjawab “apa yang sering muncul” secara empiris:
 ### 29.9 Sumber primer yang harus dipakai
 
 1. **Peraturan Kepala BSKAP Nomor 047/H/AN/2025**, *Kerangka Asesmen Tes Kemampuan Akademik Jenjang SD/MI/Sederajat dan SMP/MTs/Sederajat*. Bagian II “Mata Uji dan Jenis Soal” untuk soal tunggal/grup dan bentuk respons; bagian III untuk muatan, kompetensi, level kognitif, serta matriks SD dan SMP. Salinan resmi: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
-2. **Portal resmi Pusmendik — TKA Matematika SD**, untuk definisi, muatan, kompetensi, matriks asesmen, dan contoh soal publik: https://pusmendik.kemdikbud.go.id/tka/tka/view/mata-pelajaran-wajib/sd/matematika
-3. **Portal resmi Pusmendik — TKA Matematika SMP**, untuk kompetensi dan deskripsi proses berpikir tiap level: https://pusmendik.kemdikbud.go.id/tka/tka/view/mata-pelajaran-wajib/smp/
+2. **Portal resmi Pusmendik — Kerangka TKA Matematika SD**, untuk definisi, muatan, kompetensi, matriks asesmen, dan contoh soal publik yang ditampilkan pada halaman: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
+3. **Portal resmi Pusmendik — Kerangka TKA Matematika SMP**, untuk definisi, muatan, kompetensi, matriks asesmen, dan contoh soal publik yang ditampilkan pada halaman: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
 
 **Catatan validitas sumber:** sebelum setiap batch audit, periksa kembali apakah ada kerangka/peraturan resmi yang lebih baru atau perubahan portal. Jika ada pembaruan, catat tanggal, nomor dokumen, bagian yang berubah, dan dampaknya terhadap audit. Jangan menganggap halaman contoh soal publik sebagai statistik distribusi soal.
 
@@ -1709,4 +1709,197 @@ Jika kelak ingin menjawab “apa yang sering muncul” secara empiris:
 - Kesulitan harus dinaikkan melalui tuntutan konsep, keputusan, representasi, dan penalaran yang sesuai cakupan; bukan dengan memperbesar angka secara sembarang.
 - Pemetaan “sering muncul” tetap **BELUM DAPAT DISIMPULKAN** sampai analisis kumpulan soal representatif dilakukan.
 - Klaim “paling sering”, “pasti keluar”, “dominan”, dan persentase distribusi tidak boleh ditulis sebagai fakta tanpa data dan metode yang dapat diaudit.
+
+## 30. AUDIT KELAYAKAN DOKUMEN ACUAN UTAMA SEBAGAI STANDAR SELURUH BAB
+
+**Tanggal audit:** 30 Desember 2026  
+**Objek:** dokumen induk ini, seluruh bagian §1–§29, struktur aturan, sumber, matriks TKA, standar audit, QA, dan kesiapan menjadi acuan dokumen final per bab.  
+**Branch:** `main`  
+**Metode:** pembacaan isi dokumen pada GitHub, pemeriksaan konsistensi internal lintas bagian, dan pencocokan ulang terhadap sumber resmi Pusmendik/BSKAP serta sumber CP resmi yang tersedia.
+
+### 30.1 Kesimpulan audit
+
+**Status dokumen sebelum koreksi §30: BELUM LAYAK menjadi acuan final semua bab tanpa pembenahan.**
+
+Alasannya bukan karena seluruh isi salah. Dokumen sudah mempunyai fondasi kuat: matriks TKA SD/SMP terurai, temuan materi sumber dicatat, strategi cepat diberi batas, prasyarat dan langkah penyelesaian dirumuskan, serta klaim frekuensi soal dibatasi. Namun, ditemukan konflik aturan, kekurangan standar keluaran materi final, rujukan portal yang sudah tidak sesuai, dan status/target yang berpotensi disalahartikan.
+
+**Status setelah koreksi tata kelola dan penambahan standar pada bagian ini: LAYAK BERSYARAT sebagai dokumen induk/standar global.** Dokumen ini belum membuat satu pun bab menjadi materi final. Kelayakan setiap bab baru dapat dipastikan setelah dokumen final bab dibuat, sumbernya diperiksa, dan seluruh gerbang QA lulus.
+
+### 30.2 Hasil audit: bagian yang sudah memadai dan dipertahankan
+
+| Area | Hasil | Dasar keputusan |
+|---|---|---|
+| Hierarki sumber TKA | MEMADAI | §28.1 menempatkan kerangka resmi TKA sebagai acuan utama untuk klaim cakupan dan kompetensi. |
+| Pemetaan cakupan SD | MEMADAI SEBAGAI BASELINE | §18.1 sejalan dengan matriks resmi SD yang diperiksa: Bilangan Rasional; Objek Geometri; Pengukuran; Data. |
+| Pemetaan cakupan SMP | MEMADAI SEBAGAI BASELINE | §18.2 sejalan dengan matriks resmi SMP yang diperiksa: Bilangan Real; Aljabar; Objek Geometri; Transformasi; Pengukuran; Data dan Peluang. |
+| Level kognitif | MEMADAI | Tiga level resmi Pengetahuan dan Pemahaman, Aplikasi, Penalaran dan deskripsi proses berpikir sudah dibedakan. |
+| Bentuk soal | MEMADAI | PG, PGK-MCMA, PGK kategori, soal tunggal dan soal grup sudah dibedakan. |
+| Batas klaim “sering muncul” | MEMADAI | §29 melarang prediksi frekuensi tanpa sampel representatif dan metode penghitungan yang transparan. |
+| Batas angka/kompleksitas | MEMADAI SEBAGAI PRINSIP | §28.6 melarang mengarang limit resmi; rentang desain harus diberi label sementara sampai tervalidasi. |
+| Audit strategi cepat | MEMADAI SEBAGAI KERANGKA | §7, §23–§27 mensyaratkan validitas, prasyarat, syarat penggunaan, kontra-contoh, pemeriksaan, dan pemisahan klaim desk review dari uji siswa. |
+| Prasyarat dan penjelasan | MEMADAI SEBAGAI KERANGKA | §28.3–§28.5 sudah menetapkan alasan langkah, prasyarat, representasi, miskonsepsi, dan penjelasan siswa. |
+| Sumber integritas HTML | MEMADAI SEBAGAI PERINGATAN | §19 secara jujur menyatakan blob HTML GitHub bukan salinan raw asli; sumber tersebut tidak boleh dianggap master HTML. |
+
+### 30.3 Temuan wajib koreksi sebelum dokumen menjadi standar operasional
+
+| ID | Temuan | Risiko | Koreksi/keputusan |
+|---|---|---|---|
+| M-01 | Aturan awal menyatakan hanya satu dokumen dan melarang file per bab; keputusan pengguna terbaru justru meminta satu materi final per bab. | Konflik instruksi dapat membuat pekerjaan salah struktur atau menolak keluaran yang diminta. | Blok aturan di awal dokumen telah diganti: satu dokumen induk global + satu dokumen materi final per bab. |
+| M-02 | §27.10 dan §28.9 masih melarang dokumen audit terpisah dan mengharuskan semua kartu audit berada di satu dokumen. | Bertentangan dengan model dokumen final per bab. | Aturan penutup §27 dan §28 telah diperbarui. Audit harus menjadi bagian dari dokumen final bab, bukan file audit terpisah. |
+| M-03 | Dokumen belum menetapkan secara lengkap bahwa setiap dokumen bab harus berupa materi final yang dapat langsung dipakai guru dan menjadi sumber tunggal untuk kisi-kisi, soal, pembahasan, dan kunci. | Dokumen bab berisiko hanya menjadi laporan audit atau ringkasan teori. | Standar wajib keluaran per bab ditetapkan pada §30.5–§30.7. |
+| M-04 | §29.9 memuat URL portal Pusmendik lama pada domain `kemdikbud.go.id`. | Tautan dapat salah/berubah dan menyulitkan verifikasi. | URL diganti ke halaman kerangka aktif pada domain `pusmendik.kemendikdasmen.go.id`. |
+| M-05 | Sumber CP resmi disebut secara umum pada §28.1 tetapi belum dicatat sebagai keputusan/sumber primer bernomor dan bertahun. | Urutan konsep, kelas/fase, serta prasyarat dapat diputuskan tanpa dasar CP yang dapat dilacak. | Tambahkan Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran; CP dipakai untuk kedalaman dan urutan belajar, bukan untuk memperluas cakupan TKA. |
+| M-06 | Target 1/1,5/2 menit dan rata-rata 2,5 menit di §24/§27 masih berupa rancangan, tetapi berpotensi terbaca sebagai standar penyelesaian atau syarat materi. | Guru dapat memaksa tempo yang belum tervalidasi dan menganggapnya sebagai standar resmi. | Target tersebut hanya hipotesis uji/simulasi internal; tidak boleh menjadi standar final bab, indikator penguasaan, atau batas waktu siswa sebelum ada bukti durasi resmi dan pilot yang sesuai. |
+| M-07 | Struktur materi §9 dan bank soal §10 masih berupa daftar komponen umum; belum mengatur keluaran langkah demi langkah dan jawaban antara. | Penjelasan guru berisiko melompati proses berpikir; kunci jawaban hanya memuat hasil akhir. | Spesifikasi rinci dan wajib ditambahkan pada §30.5–§30.7. |
+| M-08 | Status historis §15, §20, §22–§29 berada di beberapa tempat dan tidak ada satu tabel status terkini yang mengikat. | Pembaca dapat keliru menganggap status lama masih berlaku atau menganggap semua bab sudah diaudit. | Tabel status otoritatif saat ini ditetapkan pada §30.9; jika berbeda dengan tabel status historis sebelumnya, §30.9 yang berlaku sampai diperbarui. |
+| M-09 | Contoh resmi pada portal dapat memuat gambar/stimulus yang pada hasil ekstraksi teks tampil sebagai placeholder “Image”. | Soal bisa direproduksi tanpa stimulus penting atau ditafsirkan salah. | Setiap contoh resmi yang digunakan wajib diperiksa tampilan asli dan seluruh gambar/tabel/diagramnya; teks hasil ekstraksi saja tidak cukup. |
+| M-10 | Sumber pedagogi dan CP perlu dibedakan dari sumber batas TKA. | Materi yang ada di CP atau buku dapat salah diberi label inti TKA. | Kerangka TKA menetapkan target TKA; CP/buku mendukung urutan, kedalaman, prasyarat, dan pengayaan. Setiap isi diberi label eksplisit. |
+
+### 30.4 Sumber resmi yang dikunci untuk standar global
+
+1. **Kerangka TKA:** Peraturan Kepala BSKAP Nomor 047/H/AN/2025, *Kerangka Asesmen Tes Kemampuan Akademik Jenjang SD/MI/Sederajat dan SMP/MTs/Sederajat*. Bagian II untuk jenis soal; bagian Matematika SD dan SMP untuk muatan, kompetensi, level kognitif, dan matriks. URL resmi: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
+2. **Portal kerangka dan contoh resmi TKA Matematika SD:** https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
+3. **Portal kerangka dan contoh resmi TKA Matematika SMP:** https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+4. **Capaian Pembelajaran:** Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran pada PAUD, jenjang pendidikan dasar, dan pendidikan menengah. URL dokumen resmi: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
+5. **Pembagian fase CP:** Fase C umumnya kelas V–VI SD; Fase D umumnya kelas VII–IX SMP. Gunakan dokumen CP resmi untuk memeriksa urutan, kedalaman, dan prasyarat. Jangan menyamakan seluruh isi CP dengan materi yang diukur eksplisit dalam TKA.
+6. **Jadwal TKA 2027:** siaran pers Kemendikdasmen Nomor 1072/sipers/A6/XII/2026, 23 Desember 2026, menyebut TKA SMP/MTs 29 Maret–1 April 2027, SD/MI 5–8 April 2027, dan pengumuman hasil 10 Mei 2027. Ini adalah informasi jadwal yang dapat berubah, bukan bagian dari batas materi. URL: https://www.kemendikdasmen.go.id/download/file/2391
+
+**Aturan sumber:** periksa kembali versi dan tanggal akses pada awal setiap batch. Jika regulasi, portal, atau CP berubah, catat perbedaan dan dampaknya sebelum menggunakan versi baru. Sumber resmi harus dibedakan dari buku teks, sumber pedagogi, materi HTML internal, dan simulasi buatan.
+
+### 30.5 Arsitektur dokumen: satu induk global dan satu dokumen final per bab
+
+**Dokumen induk ini** adalah otoritas untuk:
+- standar dan hierarki sumber;
+- ruang lingkup TKA SD/SMP;
+- aturan kompleksitas, langkah, pedagogi, asesmen, dan QA;
+- indeks materi final per bab;
+- ringkasan hasil batch, blocker, keputusan lintas bab, dan status keseluruhan.
+
+**Setiap dokumen bab** adalah otoritas isi untuk bab itu sendiri:
+- materi final dan penjelasan guru;
+- langkah penyelesaian, metode standar dan strategi efisien;
+- contoh resmi yang telah diverifikasi, adaptasi, dan simulasi buatan;
+- kisi-kisi, indikator, level kognitif, bentuk respons;
+- soal, kunci, jawaban antara, pembahasan, dan remediasi.
+
+Tidak boleh ada dua dokumen yang mengklaim sebagai acuan final untuk bab yang sama. Jika dokumen bab direvisi, indeks di dokumen induk harus menunjuk versi/commit terbaru. Materi lain (slide, lembar kerja, H5P, bank soal turunan) harus dibuat dari dokumen final bab, bukan dari catatan mentah atau HTML yang belum diaudit.
+
+**Struktur folder SD yang disetujui untuk pelaksanaan audit:**
+
+```text
+materi matematika/
+├── ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md
+└── sd/
+    └── materi-final/
+        ├── 01-<nama-materi-singkat>.md
+        ├── 02-<nama-materi-singkat>.md
+        ├── 03-<nama-materi-singkat>.md
+        └── ...
+```
+
+Nama file wajib mencantumkan nomor urut dan nama materi yang mudah dikenali. Jangan membuat file laporan audit terpisah per bab atau laporan batch terpisah. Catatan audit, keputusan, dan materi hasil perbaikan dimasukkan ke dokumen final bab; ringkasan batch masuk ke dokumen induk. Struktur SMP kelak menggunakan pola serupa di `materi matematika/smp/materi-final/`.
+
+### 30.6 Standar isi wajib untuk setiap dokumen materi final
+
+Setiap dokumen bab wajib berdiri sendiri dan cukup lengkap untuk menjadi acuan utama guru serta dasar produksi materi turunan. Minimal memuat:
+
+1. **Identitas dan status:** nomor dan nama materi singkat, jenjang, subbab sumber, versi dokumen, tanggal audit, status tiap gerbang QA.
+2. **Batas kompetensi:** elemen/sub-elemen TKA, kompetensi, level kognitif yang mungkin, label inti TKA/prasyarat/pendukung/pengayaan, serta hal yang tidak termasuk.
+3. **Peta sumber/provenance:** sumber resmi TKA (nomor/tahun/bagian/tautan), CP (fase/elemen/rumusan terkait), buku/referensi konsep (judul/edisi/halaman bila tersedia), HTML asli (file/subbab/kartu/nomor soal), dan sumber pedagogi. Jangan mengarang asal teknik.
+4. **Tujuan dan parameter penguasaan:** perilaku yang dapat diamati, kondisi pengerjaan, kriteria jawaban, tingkat kemandirian, serta tes diagnostik/remediasi. Parameter harus terukur; hindari tujuan seperti “memahami pecahan” tanpa indikator.
+5. **Prasyarat:** wajib master, perlu lancar, penguat, pengayaan; alasan, indikator, diagnostik singkat, dan remediasi.
+6. **Konsep inti:** definisi, makna, notasi, sifat, rumus, syarat, contoh representasi konkret/visual/simbol, serta hubungan antarrepresentasi.
+7. **Naskah penjelasan guru:** urutan mengajar yang dapat dibacakan/didemonstrasikan; pertanyaan pemantik; respons siswa yang diharapkan; penjelasan korektif jika respons salah.
+8. **Metode penyelesaian:** metode dasar dan alternatif/efisien; kapan dipilih, alasan matematis, syarat, batas, kontra-contoh, dan cara memeriksa hasil.
+9. **Contoh kerja langkah demi langkah:** jumlah langkah ditetapkan sesuai jenis soal, bukan dipaksa sama untuk semua soal. Setiap langkah wajib memiliki kolom/unsur: tindakan siswa; alasan; operasi/representasi; jawaban antara yang diharapkan; kesalahan yang perlu diwaspadai; dan pertanyaan cek guru. Langkah akhir memuat jawaban lengkap dengan satuan dan interpretasi. Jangan melompati transformasi penting.
+10. **Target langkah dan efisiensi:** tuliskan jumlah langkah inti dan jumlah keputusan matematis untuk tiap tipe soal; bedakan langkah inti dari langkah memahami soal dan verifikasi. Klaim “lebih cepat” hanya boleh ditulis jika perbandingan setara telah diuji; jika belum, beri label kandidat strategi.
+11. **Batas kompleksitas:** angka/jenis bilangan, banyak digit operand dan hasil antara, pembilang/penyebut, operasi berurutan, jumlah konsep, representasi, konteks, dan syarat domain. Bedakan limit eksplisit resmi, rentang desain sementara, dan pengayaan.
+12. **Peta karakteristik soal TKA:** bentuk respons (PG/MCMA/kategori), soal tunggal/grup, stimulus, kompetensi, dan level kognitif dengan alasan per butir. Tidak semua bentuk harus dipaksakan pada setiap submateri.
+13. **Contoh soal resmi:** gunakan hanya contoh yang benar-benar tersedia dari portal/dokumen resmi dan dapat ditelusuri. Catat judul/nomor soal, URL, bentuk, kunci, kompetensi, serta tanggal pemeriksaan. Periksa gambar/tabel/diagram asli; jangan memakai ekstraksi teks saja jika stimulus visual penting.
+14. **Adaptasi dan simulasi Les Cadas:** beri label jelas sebagai adaptasi atau soal buatan. Simulasi harus mengikuti kompetensi, bentuk respons, level kognitif, dan batasan TKA yang relevan; tidak boleh diklaim sebagai soal yang pernah keluar.
+15. **Pembahasan/kunci:** jawaban benar, jawaban antara, alasan tiap langkah, pemeriksaan independen, satuan/pembulatan/domain, dan alasan opsi salah atau miskonsepsi yang diwakilinya.
+16. **Kisi-kisi:** elemen, sub-elemen, tujuan, indikator soal, materi, bentuk respons, level kognitif, stimulus, kompleksitas, dan nomor/ID soal.
+17. **Miskonsepsi dan remediasi:** kesalahan yang mungkin, mengapa terjadi, cara mendiagnosis, respons guru, dan latihan pemulihan.
+18. **Evaluasi penguasaan:** soal fondasi, aplikasi, penalaran/transfer sesuai cakupan; rubrik kriteria lulus; soal ulang atau pengayaan.
+19. **Catatan audit dan keputusan:** bagian HTML yang dipertahankan/dikoreksi/dipindahkan/dihapus, alasan, bukti, serta gap yang belum terselesaikan.
+20. **Riwayat revisi ringkas:** tanggal, perubahan substansial, dan commit. Riwayat ini berada di dalam dokumen bab, bukan changelog terpisah.
+
+### 30.7 Standar format wajib untuk setiap penyelesaian soal
+
+Gunakan tabel atau format konsisten berikut pada setiap contoh utama:
+
+| Langkah | Tindakan siswa | Alasan/konsep | Jawaban antara yang diharapkan | Cek guru/miskonsepsi |
+|---|---|---|---|---|
+| 0. Memahami | Menandai informasi, yang ditanya, satuan, dan batas | Memastikan model masalah tepat | Daftar diketahui dan ditanya | Apakah semua informasi relevan terbaca? |
+| 1. Memilih | Memilih gambar/tabel/operasi/rumus/strategi | Menjelaskan kecocokan strategi | Model atau rencana matematika | Mengapa bukan strategi lain? |
+| 2…n. Menyelesaikan | Menjalankan operasi satu per satu | Menjelaskan setiap transformasi penting | Nilai/representasi antara yang benar | Periksa tanda, satuan, penyebut, domain, dan seterusnya |
+| n+1. Memeriksa | Substitusi, operasi balik, estimasi, atau pemeriksaan visual | Menguji kewajaran dan kebenaran | Hasil konsisten | Apakah hasil memenuhi soal? |
+| Jawaban | Menulis hasil dan interpretasi | Menghubungkan hasil dengan konteks | Jawaban akhir lengkap | Satuan dan bentuk jawaban tepat |
+
+Tabel tersebut adalah format penjelasan, bukan kewajiban bahwa setiap soal memiliki jumlah langkah yang sama. Untuk tiap tipe soal, dokumen harus menyatakan **berapa langkah inti yang diperlukan pada contoh itu**, serta langkah mana yang dapat dipadatkan setelah siswa lancar. Jawaban antara tidak boleh dihilangkan dari penjelasan guru meskipun kelak ringkasan siswa lebih singkat.
+
+### 30.8 Penggunaan target waktu dan klaim efektivitas
+
+- Target 2,5 menit rata-rata serta 1/1,5/2 menit yang muncul pada §24 dan §27 adalah **hipotesis desain simulasi internal**, bukan waktu resmi per butir, bukan standar universal, dan bukan target wajib untuk semua siswa.
+- Jangan masukkan angka waktu itu sebagai instruksi baku pada dokumen final bab sebelum durasi resmi, jumlah butir, dan format pelaksanaan TKA yang berlaku sudah diperiksa.
+- Jangan menyebut suatu strategi paling cepat/terbaik/terbukti efektif berdasarkan analisis matematis atau demonstrasi pembuat materi saja.
+- Status klaim strategi harus dipisah: **valid matematis**, **layak sebagai desain pengajaran**, **kandidat efisiensi**, dan **teruji pada siswa**.
+- Uji siswa memerlukan soal setara, urutan latihan yang adil, catatan waktu dan akurasi, variasi, serta pengukuran transfer/retensi yang sesuai. Jangan mengubah target waktu menjadi tekanan sebelum penguasaan konsep.
+
+### 30.9 Status otoritatif dokumen induk pada tanggal audit
+
+| Area | Status saat ini | Batas klaim |
+|---|---|---|
+| Identitas dan struktur dokumen induk | VERIFIED setelah koreksi §30 | Menjadi acuan standar global dan indeks, bukan pengganti materi final per bab. |
+| Kerangka/peraturan TKA SD dan SMP | VERIFIED sebagai acuan yang diperiksa | Berlaku berdasarkan Perkaban 047/H/AN/2025 dan portal resmi yang diperiksa 30 Desember 2026; wajib cek pembaruan pada setiap batch. |
+| Matriks cakupan SD §18.1 | VERIFIED sebagai baseline | Tidak berarti 15 subbab materi sumber sudah lulus audit. |
+| Matriks cakupan SMP §18.2 | VERIFIED sebagai baseline | Tidak berarti 17 subbab materi sumber sudah lulus audit. |
+| CP 046/H/KR/2025 | DITETAPKAN SEBAGAI SUMBER PENDUKUNG | Perlu pemetaan fase/elemen/rumusan per bab; bukan pengganti matriks TKA. |
+| Inventaris dan temuan HTML SD | IN_REVIEW | Raw HTML GitHub tidak valid sebagai salinan asli menurut §19; provenance dan akses raw perlu dijaga. |
+| Inventaris dan temuan HTML SMP | IN_REVIEW | Sama; jangan mengandalkan blob ekstraksi GitHub sebagai raw HTML. |
+| Audit matematis seluruh butir | NOT COMPLETE | Sampel dan temuan tersedia; belum seluruh contoh/opsi/jawaban diverifikasi satu per satu. |
+| Audit pedagogi semua subbab | NOT COMPLETE | Kerangka dan matriks strategi tersedia; implementasi per bab belum dilakukan. |
+| Uji efektivitas/waktu pada siswa | NOT TESTED | Tidak ada klaim metode tercepat atau paling efektif. |
+| Materi final SD per bab | NOT STARTED | Akan dibuat bertahap, tiga bab per batch, setelah standar induk ini disetujui/ditetapkan. |
+| Materi final SMP per bab | NOT STARTED | Dikerjakan setelah alur SD atau sesuai keputusan pengguna. |
+| Bank soal final terintegrasi | NOT STARTED | Harus diturunkan dari dokumen final bab dan diverifikasi. |
+| H5P/LMS | NOT STARTED | Tetap menunggu persetujuan terpisah. |
+| Integritas raw HTML di GitHub | BLOCKED | Tetap mengikuti §19; jangan mengklaim file sumber repo identik dengan unggahan. |
+
+### 30.10 Gerbang penerimaan dokumen induk dan dokumen final bab
+
+**Dokumen induk dapat dinyatakan layak sebagai standar global** jika:
+- aturan dokumen dan folder tidak saling bertentangan;
+- hierarki TKA, CP, sumber konsep, materi asal, dan riset jelas;
+- matriks SD/SMP cocok dengan sumber resmi;
+- bentuk soal dan level kognitif dijelaskan dengan benar;
+- kompleksitas dan waktu tidak diklaim sebagai limit resmi tanpa bukti;
+- standar isi final bab, format langkah, kunci, kisi-kisi, dan QA telah ditetapkan;
+- indeks dan status terbaru tersedia.
+
+**Satu dokumen bab dapat dinyatakan MATERI FINAL** hanya jika seluruh hal berikut lulus:
+1. provenance dan cakupan;
+2. konsep/definisi/rumus;
+3. jawaban dan perhitungan;
+4. prasyarat;
+5. penjelasan guru dan langkah per langkah;
+6. jawaban antara dan target penguasaan;
+7. metode dasar/alternatif serta batas penggunaan;
+8. contoh resmi atau simulasi berlabel benar;
+9. kisi-kisi, bentuk soal, dan level kognitif;
+10. variasi, miskonsepsi, remediasi, dan evaluasi;
+11. editorial, notasi, visual, dan aksesibilitas;
+12. semua gap kritis ditutup atau secara eksplisit dinyatakan sebagai blocker.
+
+Satu dokumen bab yang gagal pada satu gerbang kritis tidak boleh diberi label final.
+
+### 30.11 Keputusan operasional setelah audit acuan utama
+
+1. Bagian §30 ini menjadi ketentuan terbaru dan **menggantikan aturan lama yang bertentangan** pada §1, §9–§10, §12, §27, dan §28.
+2. Dokumen induk ini menjadi **LAYAK BERSYARAT sebagai standar global** setelah pembaruan ini; tidak boleh disebut bahwa semua materi SD/SMP telah final.
+3. Pekerjaan berikutnya dimulai pada SD, tiga bab/subbab per batch, dengan nama file bernomor dan nama materi singkat.
+4. Setiap file bab harus berupa materi final mandiri dengan audit terintegrasi, bukan hanya laporan temuan.
+5. Tidak dibuat laporan batch terpisah; ringkasan batch, tautan, dan status ditambahkan ke dokumen induk.
+6. HTML sumber tidak diubah. Karena §19, raw HTML asli harus diperiksa dari unggahan asli yang valid, bukan file hasil ekstraksi GitHub.
+7. Setelah setiap batch, verifikasi dokumen final bab, perbarui indeks/status induk, dan pastikan seluruh pekerjaan tetap di branch `main`.
 
