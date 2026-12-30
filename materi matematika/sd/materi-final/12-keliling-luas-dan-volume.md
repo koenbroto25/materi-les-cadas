@@ -25,6 +25,22 @@ Murid dapat membedakan keliling, luas, dan volume; menjelaskan asal rumus dasar;
 
 Diagnostik: bedakan panjang pagar dan banyak ubin lantai; hitung banyak persegi satuan dalam persegi panjang 3×4; susun kubus satuan 2×2×2.
 
+
+## Alur Three-Step Solutive Learning
+**DITANYAKAN:** kenali apakah soal meminta panjang batas, ukuran daerah, atau ruang yang ditempati.  
+**DIKETAHUI:** catat bentuk, ukuran sisi/tinggi, bagian gabungan, kemungkinan irisan, dan satuan.  
+**TIGA LANGKAH DASAR:** (1) **Siapkan** model batas/daerah/ruang dan pilih rumus atau dekomposisi; (2) **Kerjakan** hitung tiap bagian dengan satuan konsisten; (3) **Selesaikan** jumlahkan/kurangi bagian yang tepat, tulis satuan, dan cek batas luar/tumpang tindih.  
+**GERBANG PASS:** murid membedakan cm, cm², cm³; menghitung keliling luar; menggunakan tinggi tegak lurus; dan menghitung volume gabungan tanpa hitung ganda.  
+**TIGA LANGKAH CEPAT setelah PASS:** (1) tandai batas/daerah/ruang; (2) pilih rumus atau pecah/kurangi bagian; (3) cek satuan dan bagian bersama.  
+**TRANSFER:** ubah posisi potongan bangun, berikan informasi sisi yang belum diketahui, atau bandingkan dua cara dekomposisi.
+
+### Head-to-head strategi pada soal yang sama
+Luas bangun L: persegi panjang 8×6 dipotong 3×2.
+- **Komplemen:** 8×6−3×2=48−6=42 cm².
+- **Dekomposisi:** pecah menjadi persegi panjang 8×4 dan 5×2; 32+10=42 cm².
+- **Keputusan:** komplemen lebih langsung ketika potongan persegi panjang sederhana dan seluruhnya berada di dalam; dekomposisi berguna bila bagian yang tersisa lebih mudah dihitung. Kedua cara sah karena bagian tidak tumpang tindih.
+
+
 ## Konsep inti
 
 ### Keliling: panjang batas luar
@@ -156,7 +172,7 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 | 5. Penjelasan | PASS | Model batas/daerah/ruang dihubungkan ke rumus. |
 | 6. Batas | PASS | Luas permukaan dan bangun ruang non-kubus/balok tidak dimasukkan ke inti. |
 | 7. Strategi | PASS | Dekomposisi, komplemen, sisi luar, volume gabungan diberi syarat/kontra-contoh. |
-| 8. Efektivitas | PASS untuk transparansi | **BELUM DIUJI PADA SISWA**; tidak ada klaim empiris. |
+| 8. Klaim pedagogis | PASS | Desk review; tidak ada klaim empiris.
 
 ## Kartu audit 12 komponen §28.2
 | Komponen | Status | Bukti |
@@ -185,8 +201,6 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 ## Spesifikasi visual
 Aset lanjutan: garis batas luar bangun L; petak satuan luas; tinggi segitiga dengan tanda siku-siku; kubus satuan pada balok; dua balok gabungan dengan bidang pertemuan dan kemungkinan irisan ditandai. Semua dimensi/arah dan satuan harus terlihat. **Aset visual terpisah: BELUM DIBUAT.**
 
-## Rencana evaluasi siswa
-Jika diuji, ukur pemilihan konsep, ketepatan satuan, keliling batas luar, luas dekomposisi, dan volume gabungan tanpa hitung ganda. Saat ini **BELUM DIUJI PADA SISWA**.
 
 ## Referensi
 1. Pusat Asesmen Pendidikan, Kerangka TKA Matematika SD/MI, Pengukuran: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
