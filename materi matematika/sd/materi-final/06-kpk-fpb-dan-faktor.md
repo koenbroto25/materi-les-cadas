@@ -241,3 +241,131 @@ Status **BELUM DIUJI PADA SISWA**. Pilot kelak mengukur waktu, akurasi, pola kes
 | Efektivitas | NOT TESTED | Belum ada data siswa. |
 
 **Status bab tetap: DRAF REVISI — BELUM LULUS AUDIT DESAIN.**
+
+---
+
+
+## 15. Pendalaman hasil audit ulang — revisi substantif 1.0
+
+### 15.1 Makna faktor, kelipatan, FPB, dan KPK
+
+- Faktor menjawab: “Bilangan mana yang dapat membagi habis n?” Faktor n tidak melebihi n untuk n positif.
+- Kelipatan menjawab: “Bilangan apa yang terbentuk dari n dikali bilangan asli positif?” Daftarnya tidak berakhir.
+- FPB adalah faktor persekutuan positif yang paling besar.
+- KPK adalah kelipatan persekutuan positif yang paling kecil.
+
+Gunakan dua model yang berbeda:
+- **Faktor/FPB:** susunan benda menjadi baris/kelompok sama banyak tanpa sisa.
+- **Kelipatan/KPK:** lompatan berulang atau garis waktu untuk mencari pertemuan periode.
+
+### 15.2 Memilih model masalah, bukan kata kunci
+
+Tanyakan:
+1. Apakah jumlah/ukuran kelompok sudah tetap dan kita mencari ukuran kelompok terbesar atau jumlah paket maksimum? Kandidat FPB.
+2. Apakah dua atau lebih kejadian berulang dan kita mencari waktu/posisi bertepatan berikutnya? Kandidat KPK.
+3. Apakah hasil harus membagi semua jumlah tanpa sisa? Uji FPB.
+4. Apakah hasil harus merupakan kelipatan dari semua periode dan yang terkecil? Uji KPK.
+
+Kasus pembeda: “Ada 24 apel dan 36 jeruk. Dibuat paket identik sebanyak mungkin.” FPB menentukan banyak paket; “setiap 6 hari dan 8 hari ada kegiatan, kapan bersamaan lagi?” KPK menentukan periode.
+
+### 15.3 Metode daftar dan faktorisasi prima
+
+**Daftar faktor/kelipatan:** mudah untuk bilangan kecil dan memperlihatkan makna. Risiko: daftar panjang dan faktor/kelipatan terlewat.
+
+**Faktorisasi prima:** cocok untuk bilangan lebih besar atau tiga bilangan.
+- FPB mengambil faktor prima yang sama dengan pangkat terkecil.
+- KPK mengambil seluruh faktor prima yang muncul dengan pangkat terbesar.
+Tampilkan pohon faktor atau pembagian bertahap; jangan mengajarkan “ambil pangkat kecil/besar” tanpa menjelaskan faktor yang sama dan yang tidak sama.
+
+Untuk dua bilangan asli positif a dan b:
+\[
+\operatorname{FPB}(a,b)\times\operatorname{KPK}(a,b)=a\times b.
+\]
+Hubungan ini dapat menjadi pemeriksaan tambahan, bukan metode tunggal yang harus dihafal. Tidak digunakan untuk lebih dari dua bilangan dengan cara yang sama tanpa penyesuaian.
+
+### 15.4 Contoh kerja tambahan
+
+**Contoh A — faktor dan pasangan faktor.** Tentukan faktor 30.
+- Pasangan perkalian: 1×30, 2×15, 3×10, 5×6.
+- Faktor: 1,2,3,5,6,10,15,30.
+- Cek: setiap faktor membagi 30 tanpa sisa; tidak ada pasangan baru setelah 5×6.
+
+**Contoh B — KPK dengan faktorisasi prima.** Tentukan KPK 18 dan 30.
+- 18=2×3²; 30=2×3×5.
+- Ambil faktor prima dengan pangkat terbesar: 2×3²×5=90.
+- Cek: 90÷18=5 dan 90÷30=3; tidak ada kelipatan persekutuan positif yang lebih kecil menurut faktorisasi minimum.
+- Jawaban 90.
+
+**Contoh C — FPB dengan faktorisasi prima.** Tentukan FPB 48 dan 60.
+- 48=2⁴×3; 60=2²×3×5.
+- Faktor prima yang sama dengan pangkat terkecil: 2²×3=12.
+- Cek: 48÷12=4; 60÷12=5; faktor persekutuan tidak dapat lebih besar karena pangkat bersama dibatasi oleh 2² dan 3¹.
+
+**Contoh D — membedakan konteks.** 36 roti dan 48 kotak susu akan dibagi ke paket identik sebanyak mungkin.
+- Banyak paket harus membagi 36 dan 48; cari FPB.
+- FPB(36,48)=12.
+- Isi tiap paket: 36÷12=3 roti dan 48÷12=4 kotak susu.
+- Cek total kembali: 12×3=36 dan 12×4=48.
+
+**Contoh E — KPK tiga periode.** Peristiwa A setiap 4 hari, B setiap 6 hari, C setiap 10 hari.
+- 4=2²; 6=2×3; 10=2×5.
+- KPK=2²×3×5=60 hari.
+- Cek 60 habis dibagi 4, 6, dan 10.
+- Jawaban: 60 hari, dengan asumsi periode tetap dan semuanya mulai bersamaan.
+
+### 15.5 Latihan penguatan bertingkat
+
+**Fondasi**
+1. Tuliskan faktor 28.
+2. Tuliskan enam kelipatan positif pertama dari 9.
+3. Tentukan FPB(16,24).
+4. Tentukan KPK(5,8).
+
+**Aplikasi**
+5. Tentukan FPB dan KPK dari 18 dan 30 dengan faktorisasi prima.
+6. Dua bel berbunyi setiap 9 dan 12 menit. Kapan bersamaan lagi?
+7. 48 pensil dan 60 penghapus dibagi menjadi paket identik sebanyak mungkin. Berapa paket dan isi tiap paket?
+8. Tentukan KPK dari 6, 8, dan 15.
+
+**Penalaran/transfer**
+9. Seorang siswa menyatakan KPK(4,6)=24 karena mengalikan 4×6. Tunjukkan mengapa jawaban itu bukan yang terkecil.
+10. Apakah FPB dua bilangan selalu salah satu bilangan itu? Berikan contoh.
+11. Jika dua bilangan relatif prima, apa FPB dan KPK-nya? Jelaskan dengan contoh.
+12. Sebuah jadwal A berulang tiap 6 hari dan B tiap 8 hari. Jika B mulai 2 hari setelah A, apakah KPK(6,8) langsung memberi jumlah hari sampai pertemuan? Jelaskan pentingnya waktu awal.
+
+**Kunci dan pembahasan**
+1. 1,2,4,7,14,28.
+2. 9,18,27,36,45,54.
+3. Faktor persekutuan 1,2,4,8; FPB=8.
+4. KPK=40.
+5. 18=2×3²; 30=2×3×5; FPB=6; KPK=90.
+6. KPK(9,12)=36 menit.
+7. FPB(48,60)=12 paket; tiap paket 4 pensil dan 5 penghapus.
+8. 6=2×3; 8=2³; 15=3×5; KPK=2³×3×5=120.
+9. 24 memang kelipatan keduanya, tetapi 12 juga kelipatan 4 dan 6; jadi KPK=12.
+10. Tidak; FPB(8,12)=4, bukan salah satu bilangan.
+11. FPB=1; KPK=hasil kali. Contoh 4 dan 9: FPB=1, KPK=36.
+12. Tidak otomatis. Jadwal yang bergeser perlu model waktu awal yang berbeda; KPK memberi interval perulangan bersama jika fase awal sama. Buat garis waktu dengan titik mulai berbeda.
+
+### 15.6 Batas desain dan kartu audit
+
+| Dimensi | TKA resmi | Desain internal sementara |
+|---|---|---|
+| Domain | Kelipatan, faktor, KPK, FPB bilangan asli. | Bilangan asli positif untuk latihan; nol tidak digunakan sebagai periode/faktor dalam contoh KPK. |
+| Jumlah bilangan | Maksimum jumlah bilangan tidak ditetapkan eksplisit. | Dua bilangan untuk fondasi; tiga bilangan untuk aplikasi/transfer. |
+| Metode | Tidak mewajibkan satu algoritma. | Daftar untuk bilangan kecil; faktorisasi prima untuk struktur lebih besar. |
+| Konteks periode | KPK untuk kejadian berulang dengan fase awal sama. | Nyatakan waktu mulai dan asumsi periode tetap. |
+| Konteks pembagian | FPB untuk pembagian maksimum identik tanpa sisa. | Nyatakan semua jenis benda mendapat jumlah sama pada setiap paket. |
+
+| Komponen audit | Status | Temuan/tindakan |
+|---|---|---|
+| Acuan | PARTIAL | TKA/CP sudah dirujuk; tambah panduan pedagogi dan sumber konsep faktor prima. |
+| Provenance | PARTIAL | Contoh resmi jadwal 2,3,4 minggu ditandai; inventaris lengkap HTML perlu dicocokkan. |
+| Penyelesaian | PARTIAL | Contoh awal benar; variasi konteks dengan fase waktu berbeda belum ada dan kini ditambahkan. |
+| Prasyarat | PARTIAL | Perlu mastery fakta perkalian/pembagian dan bilangan prima. |
+| Penjelasan guru | PARTIAL | Perlu memisahkan model faktor dari model kelipatan; sudah ditambah. |
+| Batas soal | PARTIAL | Maksimum angka/banyak bilangan tidak ditetapkan resmi; desain diberi label. |
+| Cara cepat | PARTIAL | Faktorisasi prima sah; identitas FPB×KPK hanya pemeriksaan untuk dua bilangan positif. |
+| Efektivitas | PASS untuk transparansi | BELUM DIUJI; tidak ada klaim strategi tercepat. |
+
+**Keputusan audit:** BELUM LULUS. Perlu audit independen semua soal, verifikasi contoh resmi beserta tampilan aslinya, dan peta provenance per unsur HTML.
