@@ -653,3 +653,19 @@ Audit ini dilakukan pada unggahan raw HTML lokal yang tersedia, bukan pada salin
 | Revisi HTML | BLOCKED | Belum ada izin mengubah sumber |
 | Pemulihan raw HTML GitHub | BLOCKED | Konektor yang tersedia tidak menyediakan transfer file lokal raw; perlu jalur unggah raw yang mempertahankan byte |
 
+
+
+### 22.5 Temuan tambahan dari pemeriksaan seluruh kartu soal
+
+Pemeriksaan struktur HTML menunjukkan 15 kartu subbab SD dan 17 kartu subbab SMP; sebagian besar subbab memuat tiga kartu soal, sedangkan subbab KPK/FPB SD memuat tiga kartu soal. Jawaban hitungan yang ditampilkan pada sampel yang diperiksa secara umum sesuai dengan operasi yang ditulis. Namun, berikut temuan tambahan yang perlu masuk daftar koreksi:
+
+| Lokasi | Temuan | Arahan |
+|---|---|---|
+| SMP 3.4 Bangun Ruang — Tips Soal 1 | Pernyataan “Prisma segiempat = balok” tidak selalu benar. Prisma segiempat dapat memiliki alas segiempat selain persegi panjang dan dapat berupa prisma miring; balok hanyalah kasus khusus prisma tegak beralas persegi panjang. | Hapus penyamaan tersebut. Nyatakan bahwa prisma segiempat memiliki 6 sisi, 12 rusuk, dan 8 titik sudut, sedangkan balok adalah salah satu bentuk khususnya. |
+| SMP 3.4 Bangun Ruang — definisi prisma | Alas dan tutup disebut “sebangun”. Untuk prisma, dua bidang alas harus sejajar dan kongruen (sama bentuk dan ukuran), bukan sekadar sebangun. | Ubah menjadi “dua bidang alas yang sejajar dan kongruen”; sisi tegaknya berbentuk jajargenjang (untuk prisma tegak berbentuk persegi panjang). |
+| SD 3.1 Penyajian Data — Soal 2 | Stimulus memakai diagram lingkaran, sedangkan bentuk penyajian yang disebut eksplisit dalam matriks TKA SD adalah gambar, piktogram, diagram batang, dan tabel frekuensi. | Diagram lingkaran dapat dipertahankan sebagai pengayaan/transfer, tetapi jangan menggantikan latihan inti pada bentuk yang disebut eksplisit. |
+| SD 2.6 Keliling, Luas, dan Volume — ringkasan | Rumus “volume = panjang × lebar × tinggi” ditulis sebagai rumus umum, padahal bentuk tersebut khusus untuk balok. | Beri label “volume balok”; volume kubus (s^3); volume gabungan dihitung dari bagian-bagian yang sesuai. |
+| SMP 3.6 Luas dan Volume Bangun Ruang — logika cepat | Perbandingan volume bola dengan tabung hanya benar bila tabung pembanding memiliki jari-jari sama dengan bola dan tinggi sama dengan diameter bola (2r). | Tambahkan syarat geometri secara eksplisit. |
+| SD 3.2 Interpretasi Data — contoh mean/median/modus | Operasi hitung mean/median/modus yang ditampilkan benar, tetapi topik tersebut bukan sub-elemen eksplisit matriks TKA SD yang diperiksa. | Statuskan sebagai pengayaan, bukan inti, kecuali ada kerangka resmi yang diperbarui. |
+
+Catatan cakupan soal: kesesuaian aritmetika tidak otomatis membuktikan kesesuaian asesmen. Contoh yang benar secara hitungan tetapi di luar daftar materi eksplisit perlu ditandai pengayaan/prasyarat dan tidak boleh menggeser latihan inti. Pemeriksaan seluruh butir secara independen tetap belum selesai dan statusnya IN_REVIEW.
