@@ -45,5 +45,13 @@ Buat minimal 5 contoh, 18 latihan berjenjang beserta kunci, remediasi, PASS, tra
 ## Kartu audit 12 komponen
 Identitas/cakupan; sumber; kelengkapan; definisi/notasi/domain; prosedur; prasyarat/diagnostik; naskah guru; batas kompleksitas; strategi/alternatif; variasi soal; keputusan revisi; status/gap. Beri PASS/PARTIAL/FAIL/BLOCKED dengan bukti.
 
+
+## Audit cara cepat — §27.3, §27.6, §27.7
+- Beri skor 0–2 untuk ketepatan, kelengkapan langkah, efisiensi struktural, kesesuaian jenjang, prasyarat, batas penggunaan, pemeriksaan, dan kesesuaian cakupan (maksimum 16).
+- Untuk setiap strategi, petakan minimal 2 butir rutin, 2 variasi, 1 kontra/batas, dan 1 transfer/penalaran; verifikasi hitungan dan solusi.
+- Head-to-head dengan prosedur standar pada soal yang setara; catat langkah inti, alasan, dan cek. Waktu/akurasi siswa hanya boleh dilaporkan jika benar-benar diukur.
+- Pisahkan status valid matematis, layak desain, dan terbukti efektif pada siswa. Tanpa pilot, tulis BELUM DIUJI; jangan mengklaim paling cepat/efektif.
+- Strategi yang memiliki kesalahan matematis kritis otomatis REVISI/DITOLAK, berapa pun skor total.
+
 ## Riwayat
 Versi 2.0 — 30 Desember 2026; diselaraskan dengan §30.12, §30.21, §30.32, dan riset WWC algebra.
