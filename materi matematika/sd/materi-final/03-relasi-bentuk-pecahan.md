@@ -3,7 +3,7 @@
 ## Identitas dan status
 - Jenjang: SD/MI, persiapan TKA Matematika.
 - Elemen: Bilangan — bilangan rasional.
-- Status: **DRAF REVISI AUDIT 1.0 — BELUM DIAUDIT**.
+- Status: **ON PROGRESS — AUDIT DESAIN 1.0**.
 - Versi: 0.1 | Tanggal: 30 Desember 2026.
 - Acuan internal: dokumen utama `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`, terutama §4, §28, §30.
 - Sumber awal: `materi matematika/rangkuman materi tka matematika SD.html`, bagian 1.3.
@@ -53,7 +53,7 @@ Jika penyebut tidak 10 atau 100, gunakan pecahan senilai atau pembagian yang tep
 
 ### B. Desimal ke persen
 Persen berarti per seratus. Untuk menyatakan desimal sebagai persen, kalikan nilainya dengan 100:
-- 0,35 × 100% = 35%.
+- 0,35 × 100 = 35, sehingga 0,35 = 35%.
 
 Jelaskan perpindahan nilai tempat: 0,35 berarti 35 perseratus, sehingga sama dengan 35%.
 
@@ -89,7 +89,7 @@ Jadi 3/4 = 0,75 = 75%.
 Ubah 0,4 menjadi pecahan paling sederhana dan persen.
 1. 0,4 berarti 4 persepuluh = 4/10.
 2. Sederhanakan 4/10 dengan membagi 2 menjadi 2/5.
-3. Ubah ke persen: 0,4 × 100% = 40%.
+3. Ubah ke persen: 0,4 × 100 = 40, sehingga 0,4 = 40%.
 Jadi 0,4 = 2/5 = 40%.
 
 ### Contoh 3 — persen ke pecahan
@@ -153,8 +153,8 @@ Jadi 125% = 1,25 = 5/4 = 1 1/4.
 - Koreksi §6.1 mengenai pecahan campuran: **diterapkan**; tidak mendefinisikannya secara keliru sebagai sekadar pecahan dengan pembilang lebih besar.
 - Contoh 2/5 = 0,4; 125% = 1 1/4; 3/8 = 37,5%: **dihitung ulang dan benar**.
 - Batas cakupan: pecahan campuran diberi label pendukung/lanjutan, bukan indikator inti eksplisit yang dinyatakan oleh kerangka TKA.
-- Visual final dan uji siswa: **belum dilakukan**.
-- Gerbang QA: **BELUM LULUS — menunggu audit prompt bab 1.3, verifikasi sumber HTML mentah, dan pemeriksaan visual**.
+- Visual final belum dibuat; uji siswa/pilot bukan bagian dari ruang lingkup audit desain.
+- Gerbang QA: **BELUM LULUS — menunggu audit prompt bab 1.3, pemeriksaan visual**.
 
 ## 11. Referensi
 1. Portal resmi TKA Matematika SD/MI: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
@@ -166,7 +166,7 @@ Jadi 125% = 1,25 = 5/4 = 1 1/4.
 
 ## 14. Addendum standar terbaru §30.12 — revisi 0.2
 
-> Status: **DRAF REVISI TERSTRUKTUR — belum lulus audit desain dan belum diuji pada siswa.**
+> Status: **DRAF REVISI TERSTRUKTUR — belum lulus audit desain.**
 
 ### 1. Acuan dan fungsi sumber
 - Normatif TKA: Perka BSKAP 047/H/AN/2025 (https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf) dan portal resmi SD (https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/); dipakai untuk kompetensi eksplisit, bukan menebak batas digit.
@@ -174,7 +174,7 @@ Jadi 125% = 1,25 = 5/4 = 1 1/4.
 - Pedagogi: Panduan Mata Pelajaran Matematika 2025 (https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf); IES/WWC https://ies.ed.gov/ncee/WWC/PracticeGuide/15/Published; EEF https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3. Referensi pendukung, bukan aturan TKA Indonesia.
 
 ### 2. Provenance materi awal HTML
-Sumber: materi matematika/rangkuman materi tka matematika SD.html, subbab 0.3. Peta berikut ditelusuri dari teks hasil ekstraksi/salinan repo. Kesamaan dengan HTML mentah/orisinal **belum diverifikasi**; status raw provenance **BLOCKED/UNVERIFIED** sampai file asli dibandingkan. HTML tidak diubah.
+Sumber: materi matematika/rangkuman materi tka matematika SD.html, subbab 0.3. Peta berikut ditelusuri dari teks hasil ekstraksi/salinan repo. Kesamaan dengan HTML mentah/orisinal **belum diverifikasi**; status provenance mentah tidak menjadi gerbang audit desain. HTML tidak diubah.
 
 | Bagian | Identitas butir | Isi awal yang ditelusuri | Keputusan |
 |---|---|---|---|
@@ -195,7 +195,7 @@ Pecahan senilai, pembagian bilangan asli, nilai tempat desimal, persen sebagai p
 “Pecahan, desimal, dan persen adalah tiga cara menulis nilai yang sama. Persen berarti per seratus. Jadi 0,5 sama dengan 50%, sedangkan 0,5% berarti 0,005. Nilai harus tetap ketika berpindah bentuk.” Gunakan petak 10×10, garis bilangan, dan tabel representasi.
 
 ### 6. Matriks batas resmi, CP, dan desain latihan
-| Dimensi | Batas resmi TKA | CP/kurikulum | Batas desain latihan Les Cadas (usulan, belum diuji) | Pengayaan |
+| Dimensi | Batas resmi TKA | CP/kurikulum | Batas desain latihan Les Cadas (usulan desain internal) | Pengayaan |
 |---|---|---|---|---|
 | Bentuk | Relasi pecahan sederhana, desimal, persen dinyatakan eksplisit. | CP Fase C mendukung bilangan rasional; bukan batas numerik TKA. | Inti awal: pecahan positif sederhana dengan desimal berhingga; rentang persen 0–100% untuk progresi awal. | Persen >100%, pecahan campuran/tak wajar, desimal berulang. |
 | Digit desimal | Jumlah digit tidak ditetapkan eksplisit. | — | Sampai 2 angka desimal sebagai awal; sampai 3 bila diperlukan untuk contoh 3/8. | Digit lebih banyak atau pembulatan. |
@@ -208,8 +208,8 @@ Usulan desain bukan ketentuan resmi.
 - Desimal ke persen: kalikan 100 karena 1=100%; cek dengan membagi persen dengan 100.
 - p%=p/100 lalu sederhanakan; jangan samakan 0,5 dengan 0,5%.
 
-### 8. Efektivitas
-Status: **(bukan kriteria audit desain)**. Tidak ada klaim waktu tercepat, efektivitas, peningkatan akurasi, atau peningkatan pemahaman. Pilot kelak wajib mengukur: (a) waktu mulai–selesai per butir dengan aturan seragam; (b) akurasi/skor per jenis; (c) jenis dan frekuensi kesalahan; (d) pemahaman melalui alasan lisan/tertulis dan representasi; (e) retensi bila ada tes tunda; (f) transfer ke konteks baru dengan struktur matematika sama. Catat jumlah/karakteristik peserta, instrumen, kondisi, pembanding bila ada, hasil agregat, variasi, dan keterbatasan.
+### 8. Klaim efektivitas dan uji empiris
+Uji siswa/pilot bukan bagian dari ruang lingkup atau gerbang audit desain. Tidak ada klaim efektivitas empiris, waktu tercepat, atau peningkatan hasil belajar.
 
 ### 9. Matriks status sementara delapan dimensi
 | Dimensi | Status | Bukti/catatan |
@@ -223,7 +223,7 @@ Status: **(bukan kriteria audit desain)**. Tidak ada klaim waktu tercepat, efekt
 | Cara cepat | PARTIAL | Syarat dan cek dicatat; seluruh kasus batas perlu audit. |
 | Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
 
-**Status bab tetap: DRAF REVISI — BELUM LULUS AUDIT DESAIN.**
+**Status bab pada saat catatan lama ditulis: BELUM LULUS AUDIT DESAIN; status terkini ditetapkan pada §16.**
 
 ---
 
@@ -411,3 +411,93 @@ Uji pada 2/5, 3/8, 1/4, dan satu desimal berulang. Bandingkan kejelasan, ketepat
 
 ### H. Pola penyajian
 **DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR → CEK → PASS → TIGA LANGKAH CEPAT → BATAS TEKNIK.**
+
+
+## 16. AUDIT DESAIN FINAL 1.0 — Three-Step Solutive Learning
+
+**Status:** ON PROGRESS — audit desain substantif dan koreksi matematis dilakukan; belum LULUS AUDIT DESAIN karena seluruh naskah konversi harus diseragamkan dan visual nilai tempat/petak 100 belum menjadi aset final. Uji siswa bukan syarat.
+
+### 16.1 Keputusan audit dan cakupan
+Portal resmi TKA SD menyebut relasi berbagai bentuk pecahan, yaitu pecahan sederhana, desimal, dan persen. Pecahan campuran/tak wajar dan persen di atas 100% tetap dapat menjadi pendukung/pengayaan, tetapi jangan dilabeli sebagai inti eksplisit tanpa dasar. TKA mencakup pengetahuan, representasi, penalaran, pemecahan masalah, dan koneksi; level kognitif dapat berupa Knowing and Understanding, Applying, dan Reasoning.
+
+### 16.2 Urutan dan prasyarat
+**DITANYAKAN:** bentuk apa yang diminta—pecahan, desimal, atau persen? Apakah diminta nilai eksak atau pembulatan?
+
+**DIKETAHUI:** bentuk awal, nilai tempat, penyebut, pembagian yang diperlukan, dan ketelitian yang diminta.
+
+- Wajib: makna pecahan; pembagian bilangan asli; membaca desimal; nilai tempat persepuluhan/perseratusan; persen sebagai per seratus.
+- Perlu lancar: pecahan senilai dan operasi ×/÷ 10, 100, 1.000.
+- Penguat: tabel nilai tempat, petak 10×10, garis bilangan.
+- Pengayaan: faktor prima penyebut untuk memprediksi desimal berhingga/berulang; persen di atas 100%; pecahan campuran.
+
+Jika pembagian belum siap, pecah menjadi subbab “pecahan sebagai pembagian”. Jika nilai tempat belum siap, ajarkan membaca 0,4 vs 0,04 dan 0,4 vs 0,4% sebelum konversi.
+
+### 16.3 Metode dasar tiga tahap
+**Contoh: ubah 3/8 menjadi desimal dan persen.**
+- Ditanyakan: desimal dan persen yang setara dengan 3/8; hasil eksak.
+- Diketahui: pecahan 3/8; pembagian 3÷8 dapat dilakukan.
+1. Siapkan: pilih pembagian pembilang oleh penyebut untuk mendapat desimal.
+2. Kerjakan: 3÷8=0,375. Lalu 0,375×100=37,5.
+3. Selesaikan: tulis 3/8=0,375=37,5%; cek 37,5%=37,5/100=0,375.
+
+**Contoh persen ke pecahan:** ubah 35% ke pecahan sederhana. Ditanyakan bentuk pecahan; diketahui 35 persen berarti 35 per seratus. (1) Siapkan 35/100. (2) Bagi pembilang dan penyebut dengan 5 menjadi 7/20. (3) Selesaikan 35%=7/20; cek 7/20=0,35=35%.
+
+### 16.4 Koreksi notasi matematika wajib
+Ekspresi “0,35 × 100% = 35%” dan “0,4 × 100% = 40%” tidak tepat secara notasi: 100% bernilai 1, sehingga perkalian dengan 100% tidak mengubah nilai. Bentuk yang benar adalah **0,35 × 100 = 35, lalu tulis 35%**, atau jelaskan langsung 0,35=35/100=35%. Semua kemunculan notasi ×100% yang dimaksudkan untuk konversi harus diperbaiki menjadi ×100 lalu menambahkan simbol % pada hasil.
+
+### 16.5 Gerbang PASS dan remediasi
+PASS bila siswa dapat menjelaskan persen sebagai per seratus; mengubah pecahan sederhana ↔ desimal ↔ persen; membaca nilai tempat; membedakan desimal berhingga dan berulang; dan menyatakan apakah hasil eksak atau pendekatan. Jika gagal nilai tempat, gunakan tabel desimal/petak 100. Jika gagal pembagian, remediasi pembagian. Jika gagal persen, kembali ke makna per seratus dan pecahan penyebut 100. Jika pembulatan, latih notasi = versus ≈.
+
+### 16.6 Riset dan head-to-head
+**Sumber yang dibaca:**
+- Pusat Asesmen Pendidikan, *Kerangka TKA Matematika SD/MI*, https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/ — menetapkan relasi pecahan sederhana, desimal, dan persen sebagai cakupan.
+- Perka BSKAP 047/H/AN/2025, https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf — kompetensi dan level kognitif.
+- IES/WWC (2021), *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades*, Recommendation 1–3, https://ies.ed.gov/ncee/wwc/PracticeGuide/26 — dukungan instruksi sistematis, bahasa matematis, dan representasi; bukan norma TKA.
+
+| Soal sama: 2/5 menjadi desimal dan persen | Cara | Evaluasi | Keputusan |
+|---|---|---|---|
+| Penyebut 10/100 | 2/5=4/10=40/100=0,4=40% | Eksak, memperlihatkan per seratus; cocok untuk penyebut faktor 2/5 | METODE UTAMA bila penyebut mudah diubah |
+| Pembagian | 2÷5=0,4; 0,4×100=40, lalu 40% | Umum dan langsung; butuh kelancaran pembagian dan nilai tempat | METODE UTAMA untuk bentuk umum |
+| Langsung persen | (2/5)×100=40, lalu 40% | Notasi rawan salah; harus dijelaskan sebagai banyak perseratus | TIPS TAMBAHAN setelah penjelasan nilai per seratus |
+
+| Soal sama: 3/8 menjadi desimal/persen | Cara | Evaluasi | Keputusan |
+|---|---|---|---|
+| Pembagian | 3÷8=0,375; ×100=37,5% | Eksak; memperlihatkan proses pembagian | METODE UTAMA |
+| Penyebut 1.000 | 3/8=375/1.000=0,375=37,5% | Eksak, cocok bila siswa memahami pecahan senilai; pengali 125 relatif besar | METODE ALTERNATIF |
+| Desimal pendekatan | Tidak diperlukan karena 0,375 eksak | Jangan membulatkan hasil yang sebenarnya berhingga | TIDAK DIREKOMENDASIKAN untuk kasus ini |
+
+**Batas berulang:** 1/3=0,333… secara eksak; 0,33 hanya pendekatan, sehingga 1/3≈0,33 dan bukan sama dengan 0,33. Dalam persen 1/3=33,333…%; 33,33% adalah pendekatan.
+
+### 16.7 Metode cepat setelah PASS
+1. Siapkan: kenali bentuk target dan apakah penyebut dapat diubah menjadi 10, 100, atau 1.000 dengan faktor bulat.
+2. Kerjakan: buat pecahan senilai; jika tidak praktis, bagi pembilang dengan penyebut lalu kalikan nilai desimal dengan 100 untuk mendapatkan angka persen.
+3. Selesaikan: tulis satuan bentuk akhir, gunakan = untuk hasil eksak dan ≈ untuk pembulatan, lalu cek balik.
+
+### 16.8 Audit contoh dan latihan
+- 3/4=0,75=75%; 0,4=2/5=40%; 35%=7/20; 3/8=0,375=37,5%; 125%=1,25=5/4=1 1/4 — semua nilai benar.
+- Latihan 1–6 dan kunci benar: 7/10=0,7=70%; 0,25=1/4=25%; 60%=3/5=0,6; 3/5=0,6=60%; 0,08=8%; 9/4=2 1/4.
+- Koreksi notasi kritis: semua rumus konversi desimal ke persen harus menggunakan ×100 (bukan ×100%) dan menambahkan simbol persen pada hasil. Persen ke pecahan tetap p%=p/100.
+- 3/8 menghasilkan desimal berhingga karena 3/8=0,375; 1/3 menghasilkan desimal berulang. Jangan menyebut desimal berulang yang dibulatkan sebagai nilai eksak.
+
+### 16.9 Keputusan strategi dan gap
+- Penyebut 10/100: METODE UTAMA pada penyebut yang mudah diubah.
+- Pembagian: METODE UTAMA untuk konversi pecahan ke desimal secara umum.
+- Persen sebagai per seratus: METODE UTAMA untuk persen ke pecahan.
+- “Geser koma”: TIDAK DIREKOMENDASIKAN sebagai mantra tanpa alasan nilai tempat; boleh sebagai ringkasan setelah hubungan ×100 dijelaskan.
+- Desimal pendekatan: hanya TIPS TAMBAHAN bila hasil berulang dan ketelitian dinyatakan.
+- Aset petak 100/tabel nilai tempat belum dibuat; spesifikasi harus disediakan dan jangan mengklaim visual final ada.
+
+### 16.10 Status audit desain
+| Komponen | Status | Bukti/keputusan |
+|---|---|---|
+| Cakupan TKA | PASS | Relasi pecahan sederhana, desimal, persen tepat. |
+| Akurasi nilai | PASS | Semua contoh dan latihan dihitung ulang. |
+| Notasi konversi persen | FAIL sebelum koreksi; wajib diperbaiki | ×100% adalah notasi keliru untuk menghasilkan angka persen; gunakan ×100 lalu beri simbol %. |
+| Eksak vs pendekatan | PASS dengan koreksi | 1/3 berulang; 0,33 hanya pendekatan. |
+| Urutan Ditanyakan–Diketahui | PARTIAL | Struktur baru disediakan; seluruh contoh lama perlu seragam. |
+| Prasyarat/PASS/remediasi | PARTIAL | Peta tersedia; subbab pembagian dan nilai tempat perlu materi remediasi lebih operasional. |
+| Riset/head-to-head | PASS untuk kasus yang ditabelkan | Bukti pedagogi dipisahkan dari pembuktian matematis. |
+| Visual | PARTIAL | Aset petak 100 dan nilai tempat belum tersedia. |
+| Status keseluruhan | BELUM LULUS | Koreksi notasi harus diterapkan ke seluruh isi dan urutan seluruh contoh harus diselaraskan. |
+
+---
