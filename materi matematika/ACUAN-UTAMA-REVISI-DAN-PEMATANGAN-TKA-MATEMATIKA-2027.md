@@ -895,3 +895,146 @@ Materi final perlu menampilkan cara cepat sebagai strategi yang memiliki **profi
 | Pengukuran empiris metode SD/SMP | NOT TESTED | Belum ada sampel waktu/akurasi siswa sasaran |
 | Klaim keunggulan metode tertentu | NOT APPROVED | Tidak boleh menyebut metode tercepat/terbaik sebelum uji yang adil |
 
+## 25. Phase 5 — Audit ulang dan riset teknik penyelesaian efisien (30 Desember 2026)
+
+### 25.1 Pertanyaan audit dan keputusan utama
+
+Pertanyaan audit: apakah cara cepat yang tercantum pada dua materi HTML sudah sesuai dengan kesepakatan Phase 4, atau ada strategi yang lebih tepat?
+
+**Keputusan:** inventaris cara cepat lama secara umum masih berguna sebagai kumpulan strategi alternatif, tetapi belum cukup untuk dijadikan sistem cara cepat final. Beberapa teknik perlu diganti urutan pengajarannya, beberapa perlu dilengkapi syarat, dan beberapa teknik yang lebih adaptif perlu ditambahkan. Tidak ada satu trik yang paling cepat untuk semua soal atau semua siswa.
+
+Standar final mengikuti empat lapis:
+1. **Validitas:** langkah benar secara matematis dan semua syarat dinyatakan.
+2. **Kecocokan pola:** strategi dipilih karena struktur angka/soal mendukungnya, bukan semata-mata karena kata kunci.
+3. **Efisiensi terukur:** pada soal setara, strategi mengurangi waktu atau langkah bagi siswa sasaran.
+4. **Ketepatan dan transfer:** akurasi tidak turun; siswa dapat menjelaskan alasan, memeriksa jawaban, dan memakai strategi pada variasi soal.
+
+Cara cepat yang belum diuji pada siswa diberi status **KANDIDAT STRATEGI**, bukan “terbukti tercepat”. Audit desk research tidak dapat membuktikan waktu penyelesaian aktual.
+
+### 25.2 Hasil audit terhadap cara cepat yang sudah ada
+
+| Kelompok strategi lama | Hasil audit | Keputusan |
+|---|---|---|
+| Kali silang pecahan | Sahih pada kondisi yang tepat, tetapi terlalu sering dijadikan jalan utama dan kurang menunjukkan makna pecahan. Tidak selalu paling cepat dibanding benchmark, penyebut sama, atau pecahan senilai sederhana. | Turunkan menjadi strategi pembanding/cek; jangan jadikan metode default. |
+| Menyamakan penyebut | Benar dan konseptual, tetapi memakai KPK bisa menambah langkah jika penyebut memiliki faktor yang sama atau soal mudah dikenali. | Pertahankan; tambahkan penyederhanaan faktor bersama dan benchmark. |
+| Mengubah pecahan ke desimal | Efisien bila desimalnya mudah/berhenti dan ketelitian sesuai. Tidak efisien untuk desimal berulang atau pembulatan yang berisiko mengubah urutan. | Strategi kondisional, bukan aturan umum. |
+| Distributif, pengelompokan, 99 = 100 − 1, pasangan 25 × 4 | Kuat secara matematis, sesuai SD atas/SMP, dan mendukung number sense. | Pertahankan; perluas ke kompensasi, bilangan kompatibel, dan pemilihan bentuk hitung. |
+| Petunjuk kata untuk KPK/FPB atau operasi soal cerita | Kata kunci saja dapat menyesatkan; hubungan matematika harus dimodelkan. | Ubah menjadi identifikasi struktur/kondisi; jangan mengajarkan “kata X pasti operasi Y”. |
+| Tangga satuan/geser koma | Benar untuk satuan metrik berbasis 10, tetapi prosedur geser koma tanpa faktor dan arah rawan salah. | Pertahankan dengan tabel faktor konversi dan analisis satuan. |
+| Rumus jarak = kecepatan × waktu | Benar jika satuan konsisten; garis waktu/tabel dapat lebih mudah untuk durasi dan perubahan waktu. | Pertahankan rumus setelah model garis waktu dan cek satuan. |
+| Pindah ruas/ubah tanda | Dapat menjadi singkatan setelah prinsip operasi setara dipahami, tetapi tidak boleh diajarkan sebagai aturan tanda tanpa alasan. | Prioritaskan model keseimbangan/operasi setara; pindah ruas sebagai notasi ringkas lanjutan. |
+| Eliminasi SPLDV langsung | Sangat cepat untuk koefisien yang cocok; tidak selalu langsung berlaku. | Pertahankan sebagai kasus khusus; tambah penyamaan koefisien dan substitusi. |
+| Mnemonik sudut X/Z/U/F | Dapat membantu mengingat pasangan sudut, tetapi bergantung pada posisi diagram dan syarat garis sejajar. | Hanya alat bantu ingatan; alasan geometri dan diagram tetap wajib. |
+| Hafalan tripel Pythagoras | Sangat efisien untuk tripel yang dikenal, tetapi tidak menggantikan syarat segitiga siku-siku atau teorema. | Pertahankan sebagai pengenalan pola; tambah estimasi/akar dan verifikasi. |
+| Rasio luas = kuadrat rasio sisi | Benar untuk bangun sebangun dan sisi yang bersesuaian; salah jika korespondensi tidak tepat. | Pertahankan; tampilkan pasangan sisi dan alasan dua dimensi. |
+| Aturan koordinat transformasi | Efisien setelah siswa memahami posisi/gerak pada grid; rotasi dan pusat transformasi harus dinyatakan. | Pertahankan; lengkapi rotasi serta pusat, arah, sudut, dan faktor. |
+| Pilih π dari kelipatan 7 | Heuristik terlalu sederhana; 22/7 adalah pendekatan, bukan nilai tepat π. | Ganti dengan membaca instruksi soal dan memilih pendekatan sesuai ketelitian. |
+| Mean dengan angka acuan/deviasi | Efisien bila data dekat angka acuan dan penyimpangan mudah dijumlahkan. | Pertahankan sebagai alternatif SMP, bukan satu-satunya metode. |
+| Peluang koin/dadu dan frekuensi harapan | Rumus dasar benar dengan ruang sampel/asumsi yang tepat; frekuensi harapan tidak menggantikan frekuensi relatif empiris. | Pertahankan dengan asumsi model dan data percobaan. |
+
+### 25.3 Strategi yang lebih sesuai untuk ditambahkan atau dinaikkan prioritasnya
+
+Strategi berikut dipilih karena dapat mengurangi langkah pada pola tertentu sekaligus memperkuat hubungan bilangan/representasi. Ini adalah rekomendasi berbasis riset dan analisis matematis, bukan klaim bahwa semuanya sudah terbukti paling cepat pada siswa pengguna.
+
+| Jenjang/topik | Strategi kandidat | Contoh struktur yang cocok | Batas penggunaan/cek |
+|---|---|---|---|
+| SD bilangan cacah | **Kompensasi (make a ten / make a hundred):** ubah ke bilangan bulat dekat lalu koreksi selisih. | 98 + 35 = 100 + 33; 199 + 67 = 200 + 66. | Jelaskan perubahan nilai yang dikompensasi; cek dengan operasi balik/estimasi. |
+| SD perkalian | **Distributif dan pengelompokan faktor:** pecah bilangan sesuai puluhan atau pasangan faktor yang mudah. | 18 × 5 = (20 × 5) − (2 × 5); 25 × 16 = 25 × 4 × 4 = 100 × 4. | Tidak semua pemecahan lebih singkat; pilih yang menghasilkan fakta hitung mudah. |
+| SD pembagian | **Pembagian berbasis kelipatan kompatibel dan dekomposisi:** uraikan bilangan menjadi kelipatan pembagi yang mudah. | 156 ÷ 12 = (120 + 36) ÷ 12 = 10 + 3. | Pembagian harus eksak atau sisa ditangani benar; periksa hasil kali balik. |
+| SD pecahan | **Benchmark 0, 1/2, 1; make-a-whole; penyederhanaan faktor bersama.** | Membandingkan 5/8 dan 3/4 lewat 1/2 dan 1; 3/8 + 5/8 = 1. | Benchmark tidak selalu memutuskan perbandingan; lanjutkan ke penyebut sama atau strategi lain jika perlu. |
+| SD pecahan operasi | **Model area/strip → satuan bagian sama → algoritma ringkas.** | 1/4 + 2/4; pecahan × bilangan asli dan pecahan ÷ bilangan asli sesuai batas inti SD. | Jangan mengajarkan aturan pembagian pecahan dengan pecahan sebagai kompetensi inti SD tanpa dasar kerangka. |
+| SD KPK/FPB | **Faktorisasi prima dengan pangkat tertinggi/terendah** untuk bilangan lebih besar; daftar kelipatan/faktor untuk bilangan kecil. | KPK dan FPB dari dua/tiga bilangan. | Siswa harus memodelkan apakah konteks meminta pertemuan berulang atau pembagian maksimum sama rata; kata kunci saja tidak cukup. |
+| SD pengukuran | **Faktor konversi dan analisis satuan** (unit-factor method) alih-alih hanya “geser koma”. | km → m; kl → l; kg → g. | Tuliskan satuan yang dicoret dan satuan hasil; jangan mencampur kapasitas/volume dengan massa. |
+| SD waktu | **Garis waktu dan lompatan terstruktur** untuk durasi melewati jam/hari. | 08.45 ke 11.20: ke 09.00, ke 11.00, ke 11.20. | Cocok untuk durasi; untuk kecepatan, samakan satuan sebelum memakai rumus. |
+| SD geometri/pengukuran | **Dekomposisi dan kompensasi luas** dengan petak/grid; hitung bangun gabungan sebagai bagian sederhana. | Bangun L dipecah menjadi dua persegi panjang atau dilengkapi menjadi persegi panjang lalu dikurangi. | Diagram dan ukuran harus lengkap; jangan gunakan rumus balok untuk semua bangun ruang. |
+| SD data | **Baca pertanyaan dahulu, identifikasi kategori/sumbu/skala, lalu bandingkan nilai.** | Tabel frekuensi, piktogram, diagram batang. | Perhatikan skala sumbu dan kunci piktogram; hindari membaca tinggi batang tanpa skala. |
+| SMP bilangan/estimasi | **Angka kompatibel, kompensasi, batas atas/bawah, dan estimasi dua arah.** | 48 × 53 ≈ 50 × 50; harga 23 × Rp12.500 diestimasi dengan pembulatan yang tidak terlalu kasar. | Tulis tujuan estimasi dan cek selisih terhadap hasil eksak jika tersedia; jangan menyamakan estimasi dengan jawaban pasti. |
+| SMP rasio | **Tabel rasio dan unit rate** sebelum aturan tiga/kali silang. | Harga per satuan, skala, kecepatan, resep; hubungan senilai/berbalik nilai. | Pastikan rasio konstan atau hasil kali konstan sesuai model; tidak semua hubungan naik-turun adalah proporsi. |
+| SMP persamaan | **Relational thinking / melihat struktur kedua ruas** dan operasi setara. | 4(x + 2) = 12 → x + 2 = 3 → x = 1. | Hanya bila struktur memungkinkan operasi sah yang sama pada kedua ruas; selain itu gunakan langkah aljabar umum. |
+| SMP pertidaksamaan | **Garis bilangan + uji nilai** untuk menentukan arah/daerah solusi. | Solusi x < 4 atau 0 < x < 4 pada konteks dimensi. | Tanda dibalik hanya saat mengalikan/membagi kedua ruas dengan bilangan negatif. |
+| SMP SPLDV | **Pilih eliminasi berdasarkan koefisien; substitusi bila satu variabel mudah diisolasi.** | x+y dan x−y langsung dieliminasi; koefisien lain disamakan lebih dahulu. | Periksa solusi pada kedua persamaan; tidak ada satu metode tercepat untuk semua sistem. |
+| SMP barisan/deret | **Tabel selisih/rasio dan struktur jumlah berhingga** sebelum menghafal rumus. | Barisan aritmetika/geometri, jumlah n suku. | Uji beberapa suku; pola awal tidak selalu menentukan satu aturan tunggal. |
+| SMP sudut/geometri | **Tandai garis sejajar, transversal, sudut acuan, dan pasangan bersesuaian pada diagram.** | Sudut sehadap/berseberangan/dalam sepihak dan jumlah sudut segitiga. | Mnemonik X/Z/F bukan bukti; pastikan syarat garis sejajar/posisi benar. |
+| SMP Pythagoras | **Cek tripel, estimasi panjang, baru hitung akar jika tidak cocok.** | Segitiga siku-siku dengan sisi integer atau non-integer. | Pastikan sudut siku-siku dan sisi miring diidentifikasi benar. |
+| SMP kesebangunan | **Rasio satu sisi bersesuaian sebagai faktor skala**, kemudian gunakan korespondensi untuk sisi/luas. | Soal bayangan, peta, model bangun. | AA/SAS/SSS harus terpenuhi; rasio luas kuadrat rasio sisi hanya untuk bangun sebangun. |
+| SMP transformasi | **Aturan koordinat per transformasi dengan titik uji**; rotasi dari pusat yang ditetapkan. | Refleksi, translasi, rotasi, dilatasi pada grid. | Uji satu titik dan periksa orientasi/jarak; pusat dan arah tidak boleh diasumsikan. |
+| SMP statistika | **Deviasi dari nilai acuan untuk mean**, lalu bandingkan median/range/ukuran penyebaran antarkelompok melalui plot/tabel. | Dua kelompok data dengan ukuran atau sebaran berbeda. | Strategi deviasi cocok jika angka acuan memudahkan; jangan menyimpulkan hanya dari mean. |
+| SMP peluang | **Frekuensi relatif dari tabel percobaan** dan perbandingan dengan peluang teoretis. | Kejadian tunggal pada percobaan berulang. | Ruang sampel teoretis harus jelas; hasil empiris dapat berfluktuasi dan bukan jaminan hasil berikutnya. |
+
+### 25.4 Arsitektur pengajaran strategi yang direkomendasikan
+
+Bukan satu urutan kaku untuk setiap soal, melainkan alur bertahap:
+1. **Makna dan representasi:** siswa memahami objek/relasi matematika.
+2. **Metode dasar yang dapat diandalkan:** satu penyelesaian yang jelas dan benar.
+3. **Dua strategi alternatif yang relevan:** bandingkan metode standar dengan strategi fleksibel yang cocok untuk pola tersebut.
+4. **Pemilihan strategi:** siswa mengenali ciri soal dan menjelaskan mengapa strategi dipilih.
+5. **Latihan transfer:** variasikan angka, redaksi, konteks, dan bentuk representasi.
+6. **Kelancaran setelah paham:** latihan singkat, teratur, dengan umpan balik dan kenaikan kesulitan bertahap.
+7. **Pemeriksaan efisien:** estimasi, operasi balik, substitusi, satuan, atau uji titik rawan.
+
+Setiap kartu “cara cepat” sebaiknya memuat:
+- nama strategi dan prinsip matematis;
+- pola soal yang cocok;
+- contoh langkah ringkas;
+- kondisi tidak cocok/kesalahan umum;
+- cara cek;
+- metode dasar pembanding;
+- status bukti: matematis tervalidasi, rekomendasi pedagogis, atau sudah diuji pada siswa.
+
+### 25.5 Riset eksternal dan batas interpretasi bukti
+
+**A. Procedural fluency — NCTM (2023).** NCTM mendefinisikan kelancaran prosedural sebagai kemampuan menggunakan prosedur secara efisien, fleksibel, akurat, mentransfernya ke konteks berbeda, dan mengenali kapan suatu strategi lebih tepat. Pernyataan posisi ini menegaskan bahwa pemahaman konsep harus mendahului dan berjalan bersama prosedur, siswa perlu memiliki repertoar beberapa strategi, dan strategi tidak boleh diajarkan sebagai urutan kaku. Contoh yang relevan termasuk kompensasi 98+35 menjadi 100+33 serta relational thinking pada persamaan. Ini mendukung penguatan kompensasi, strategi fleksibel, dan pemilihan metode; bukan dukungan bagi trik hafalan tunggal.
+Sumber: NCTM, *Procedural Fluency: Reasoning and Decision-Making, Not Rote Application of Procedures* (January 2023): https://www.nctm.org/uploadedFiles/Standards_and_Positions/Position_Statements/PROCEDURAL_FLUENCY.pdf
+
+**B. Problem solving kelas 4–8 — What Works Clearinghouse/IES.** Practice Guide *Improving Mathematical Problem Solving in Grades 4 Through 8* (2012, revisi 2018) memberi dukungan kuat pada pemantauan/refleksi proses dan penggunaan representasi visual, serta dukungan moderat pada paparan beberapa strategi pemecahan masalah. Ini relevan untuk siswa kelas atas SD dan SMP: strategi cepat harus diajarkan bersama representasi, refleksi, dan perbandingan metode, bukan sebagai daftar trik terpisah.
+Sumber: https://ies.ed.gov/ncee/wwc/PracticeGuide/16/Published
+
+**C. Intervensi matematika SD — What Works Clearinghouse/IES (2021).** Practice Guide *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades* merekomendasikan instruksi sistematis, bahasa matematika yang jelas, representasi konkret/semi-konkret, garis bilangan, instruksi soal cerita, dan aktivitas berwaktu sebagai salah satu komponen untuk membangun kelancaran. Aktivitas berwaktu yang dibahas berlangsung 1–5 menit, dilakukan setelah siswa mempelajari konsep selama beberapa pelajaran, bukan untuk memperkenalkan konsep. Panduan ini tidak mendukung sekadar lembar kerja berwaktu tanpa umpan balik; kegiatan perlu target peningkatan, umpan balik langsung, dan tingkat kesulitan bertahap. Rekomendasi aktivitas berwaktu didukung kuat dalam konteks intervensi siswa SD yang mengalami kesulitan matematika; jangan digeneralisasi sebagai bukti bahwa seluruh simulasi ujian harus dipaksa pada target detik yang sama.
+Sumber: https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/WWC2021006-Math-PG.pdf
+
+**D. Procedural fluency dan number sense — National Research Council/National Academies.** *Adding It Up: Helping Children Learn Mathematics* menjelaskan kelancaran prosedural sebagai pengetahuan prosedur, kapan dan bagaimana menggunakannya, serta kemampuan menjalankannya secara fleksibel, akurat, dan efisien. Uraian mental arithmetic mendukung penggunaan strategi kiri-ke-kanan, sifat distributif, pemfaktoran, dan pengelompokan untuk menyesuaikan hitungan dengan karakter angka. Ini menjadi dasar konseptual bagi kompensasi, angka kompatibel, dekomposisi, dan pengelompokan faktor.
+Sumber: https://www.nationalacademies.org/read/9822/chapter/6 dan https://www.nationalacademies.org/read/9822/chapter/8
+
+**E. Latihan pengambilan kembali dan jeda — meta-analisis 2025.** Murray, Horner, dan Göbel, *A Meta-Analytic Review of the Effectiveness of Spacing and Retrieval Practice for Mathematics Learning*, melaporkan efek kecil hingga sedang untuk latihan bersela dibanding latihan yang dipadatkan (g = 0,28; 27 studi; 53 effect sizes). Temuan ini mendukung latihan singkat yang diulang pada sesi berbeda dan kuis kumulatif, tetapi bukan bukti langsung bahwa satu trik tertentu mempercepat penyelesaian soal ujian.
+Sumber: https://eric.ed.gov/?id=EJ1478558
+
+**F. Worked examples dan penjelasan diri — eksperimen kelas 4–5, 2025.** Studi *Preparing 4th and 5th graders to learn algebra with worked examples and self-explanation prompts* melaporkan manfaat mempelajari serta menjelaskan contoh kerja untuk pengetahuan aljabar dasar dalam eksperimen kelas selama satu tahun di 58 kelas. Ini mendukung pola contoh terselesaikan → siswa menjelaskan alasan → contoh rumpang → latihan mandiri, bukan hanya menunjukkan jawaban cepat.
+Sumber: https://www.sciencedirect.com/science/article/pii/S0022096525001547
+
+**Catatan pertentangan dan batas bukti waktu:** NCTM memperingatkan bahwa tes berwaktu bukan ukuran lengkap kelancaran prosedural dan dapat berdampak negatif pada sebagian siswa. IES, dalam konteks intervensi SD, mendukung aktivitas berwaktu singkat sebagai satu komponen setelah konsep diajarkan, dengan umpan balik dan kemajuan bertahap. Kedua sumber dapat dipadukan: jangan menjadikan kecepatan sebagai definisi penguasaan atau alat memperkenalkan konsep; gunakan latihan waktu singkat secara terbatas setelah pemahaman terbentuk, dan ukur akurasi, fleksibilitas, serta pemahaman bersama waktu.
+
+### 25.6 Dampak terhadap target waktu Phase 4
+
+- Angka 2,5 menit rata-rata serta target subjektif 1/1,5/2 menit tetap berstatus **PROPOSED BASELINE**, bukan norma universal atau hasil riset yang menetapkan durasi ideal setiap soal.
+- Riset yang diperiksa mendukung pembentukan kelancaran melalui latihan singkat dan terarah, tetapi tidak menetapkan bahwa semua soal TKA SD/SMP harus selesai dalam 1, 1,5, atau 2 menit.
+- Label mudah/sedang/sulit tetap persepsi siswa untuk keputusan saat simulasi; diagnosis penguasaan harus memakai akurasi, waktu, jenis kesalahan, keyakinan, dan transfer.
+- Jangan menggunakan tekanan waktu untuk mengajarkan konsep baru. Gunakan waktu sebagai metrik latihan setelah konsep dan strategi dikuasai.
+- Sebelum menjadikan angka waktu sebagai target final, hitung ulang dari durasi dan jumlah soal sesi TKA yang benar-benar berlaku serta uji pada beberapa siswa dengan tingkat penguasaan berbeda.
+
+### 25.7 Protokol uji strategi yang diperbarui
+
+Untuk setiap strategi kandidat:
+1. Susun sedikitnya dua soal setara dengan struktur yang sama tetapi angka/redaksi berbeda.
+2. Pastikan siswa memahami konsep dan prasyarat sebelum uji waktu.
+3. Seimbangkan urutan metode standar dan metode alternatif antarsiswa agar efek latihan tidak bias.
+4. Rekam waktu baca/pemodelan, waktu hitung, dan waktu pemeriksaan secara terpisah bila memungkinkan.
+5. Catat persepsi kesulitan sebelum melihat hasil, akurasi, jenis kesalahan, keyakinan, dan kemampuan menjelaskan metode.
+6. Ulangi pada variasi soal dan lakukan tes tunda/transfer.
+7. Bandingkan median waktu dan akurasi per strategi, tingkat penguasaan, dan tipe soal; jangan hanya membandingkan rata-rata seluruh topik.
+8. Tetapkan ambang penurunan akurasi yang dapat diterima sebelum uji; bila waktu membaik tetapi akurasi turun secara berarti, strategi tidak lulus.
+9. Jika strategi hanya unggul pada struktur tertentu, labeli secara spesifik.
+10. Laporkan ukuran sampel dan keterbatasan; jangan menyebut hasil satu siswa sebagai bukti umum.
+
+### 25.8 Status Phase 5
+
+| Area | Status | Catatan |
+|---|---|---|
+| Baca ulang bagian cara cepat dalam master document | COMPLETED | §23 dan §24 dibaca ulang sebagai basis audit |
+| Audit kesesuaian strategi lama | COMPLETED (desk audit) | Strategi dipilah: pertahankan, kondisional, revisi, atau jangan jadikan default |
+| Riset strategi dan pedagogi | COMPLETED (desk research) | NCTM, IES/WWC, National Academies, meta-analisis retrieval/spacing, dan studi worked examples diperiksa |
+| Rekomendasi teknik tambahan | PROPOSED | Kompensasi, angka kompatibel, dekomposisi, benchmark pecahan, unit rate, relational thinking, dan strategi representasional |
+| Perbandingan waktu/akurasi pada siswa sasaran | NOT TESTED | Tidak ada data pilot siswa dalam audit ini |
+| Klaim teknik tercepat/terbaik | NOT APPROVED | Memerlukan uji setara dan transfer |
+| Revisi dua HTML | BLOCKED / menunggu izin | Tidak ada HTML yang diubah |
+| Perbaikan integritas raw HTML GitHub | BLOCKED | Erratum §19 tetap berlaku |
+
