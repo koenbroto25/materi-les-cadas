@@ -41,8 +41,8 @@ Siswa dapat:
 
 - (x>4): x lebih besar dari 4.
 - (x<4): x lebih kecil dari 4.
-- (xge4): x lebih besar atau sama dengan 4.
-- (xle4): x lebih kecil atau sama dengan 4.
+- x ≥ 4: x lebih besar atau sama dengan 4.
+- x ≤ 4: x lebih kecil atau sama dengan 4.
 
 Persamaan biasanya mencari nilai yang membuat dua ruas sama. Pertidaksamaan mencari semua nilai yang membuat perbandingan benar.
 
@@ -64,7 +64,7 @@ Mengapa berbalik? Karena mengalikan bilangan dengan negatif mencerminkan urutan 
 - Lingkaran penuh untuk ≤ atau ≥ karena batas ikut.
 - Arsiran ke kanan untuk nilai lebih besar; ke kiri untuk nilai lebih kecil.
 
-Contoh (xge2): titik penuh di 2 dan arsiran ke kanan. Uji titik seperti x=3 harus memenuhi; x=1 tidak.
+Contoh x ≥ 2: titik penuh di 2 dan arsiran ke kanan. Uji titik seperti x=3 harus memenuhi; x=1 tidak.
 
 ### 4.4 Domain konteks
 
@@ -96,7 +96,7 @@ Pertanyaan:
 
 1. **Siapkan:** kurangi 5 pada kedua ruas.
 2. **Kerjakan:** 2x>10; bagi kedua ruas dengan 2 (positif), x>5.
-3. **Selesaikan:** semua x lebih besar dari 5. Cek x=6 benar; x=5 tidak memenuhi karena menghasilkan 17>15? x=5 memberi 15>15 salah.
+3. **Selesaikan:** semua x lebih besar dari 5. Cek x=6 benar karena 17>15; x=5 tidak memenuhi karena menghasilkan 15>15, yang salah.
 
 ### Contoh 2 — Membagi dengan negatif
 
@@ -109,7 +109,7 @@ Pertanyaan:
 
 ### Contoh 3 — Negatif pada suku, bukan pembagi
 
-**DITANYAKAN:** selesaikan (4-2xle10).  
+**DITANYAKAN:** selesaikan 4−2x ≤ 10.  
 **DIKETAHUI:** koefisien x adalah −2.
 
 1. **Siapkan:** kurangi 4 pada kedua ruas.
@@ -127,16 +127,16 @@ Pertanyaan:
 
 ### Contoh 5 — Pertidaksamaan majemuk
 
-**DITANYAKAN:** selesaikan (3le2x+1<9).  
+**DITANYAKAN:** selesaikan 3 ≤ 2x+1 < 9.  
 **DIKETAHUI:** x berada di antara dua batas.
 
 1. **Siapkan:** kurangi 1 pada ketiga bagian, lalu bagi 2.
-2. **Kerjakan:** (2le2x<8); (1le x<4).
+2. **Kerjakan:** 2 ≤ 2x < 8; 1 ≤ x < 4.
 3. **Selesaikan:** (1le x<4). Cek x=1 memenuhi batas kiri; x=4 tidak memenuhi batas kanan.
 
 ### Contoh 6 — Uji titik dan representasi
 
-**DITANYAKAN:** tentukan apakah 2, 4, dan 6 memenuhi (xle4), lalu jelaskan garis bilangannya.  
+**DITANYAKAN:** tentukan apakah 2, 4, dan 6 memenuhi x ≤ 4, lalu jelaskan garis bilangannya.  
 **DIKETAHUI:** batas 4 ikut menjadi solusi.
 
 1. **Siapkan:** uji setiap nilai langsung pada tanda ≤.
@@ -187,7 +187,7 @@ Pertanyaan:
 ## 9. Kunci dan pembahasan
 
 1. x lebih besar dari 3.
-2. Tidak; ≤ berarti paling besar 5 dan batas ikut? Ya, 5 termasuk. Jadi jawab: termasuk.
+2. Ya. Tanda ≤ berarti nilai 5 termasuk dalam himpunan solusi.
 3. x>5.
 4. x≤10.
 5. x<6.
@@ -198,12 +198,12 @@ Pertanyaan:
 10. x+1>5, x>4.
 11. −1≤x<4.
 12. Lingkaran kosong di −2, arsiran ke kanan.
-13. (180+35nle600); 35n≤420; n≤12. Maksimum 12 kotak.
+13. 180+35n ≤ 600; 35n≤420; n≤12. Maksimum 12 kotak.
 14. x>0 dan x+4≤10, sehingga 0<x≤6.
 15. Membagi dengan −4 harus membalik tanda: x≥−3.
 16. Kurangi 3x: 6<2, salah; tidak ada solusi.
 17. Bilangan bulat 2,3,4,5,6; 2 ikut karena ≤, 7 tidak ikut karena <.
-18. (50.000-8.000nge10.000); (8.000nle40.000); n≤5. Maksimum 5 roti.
+18. 50.000−8.000n ≥ 10.000; 8.000n ≤ 40.000; n≤5. Maksimum 5 roti.
 
 ## 10. Miskonsepsi dan remediasi
 
@@ -247,9 +247,30 @@ Siswa siap jika dapat menjelaskan empat tanda, menyelesaikan bentuk dengan koefi
 3. Buat contoh pertidaksamaan yang solusinya x<−2 dan tunjukkan langkah penyelesaian.
 4. Jelaskan perbedaan himpunan solusi x>3 dan x≥3 pada garis bilangan.
 
+## 14.1 Panduan jawaban transfer
+
+1. (120.000-7.500n\ge30.000); (7.500n\le90.000); n≤12 perjalanan.
+2. (4x\ge40), sehingga x≥10 m.
+3. Contoh: −2x>4; bagi kedua ruas dengan −2 dan balik tanda, sehingga x<−2.
+4. x>3 memakai lingkaran kosong di 3 dan arsiran ke kanan; x≥3 memakai lingkaran penuh di 3 dan arsiran ke kanan.
+
 ## 15. Riset pedagogi dan keputusan desain
 
 IES/WWC *Teaching Strategies for Improving Algebra Knowledge* mendukung penggunaan contoh terselesaikan, perhatian pada struktur aljabar, serta pemilihan strategi alternatif. Ringkasan panduan memuat contoh pertidaksamaan dengan koefisien negatif dan latihan melengkapi langkah yang hilang. Bab ini menerapkan analisis contoh benar/salah, penjelasan tanda berdasarkan urutan bilangan, garis bilangan, dan titik uji. Panduan mendukung rancangan pengajaran; belum ada data uji siswa Les Cadas.
+
+## 16. Audit desain — delapan pertanyaan dan kartu 12 komponen
+
+### 16.1 Audit strategi menurut §27.3 dan §27.6
+
+Skor desk-review desain (0–2 per dimensi; maksimum 16), bukan hasil uji siswa:
+
+| Strategi | Benar | Langkah | Efisiensi struktural | Jenjang | Prasyarat | Batas | Cek | Cakupan | Total | Status |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Operasi invers dan pembalikan tanda | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
+| Garis bilangan dan titik uji | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
+| Irisan dengan domain konteks | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
+
+Pemetaan butir: operasi invers positif/negatif (contoh 1–3; latihan 3–11 dan 15); variasi/kontra (latihan 6, 8, 15; contoh 3 menunjukkan negatif pada koefisien, bukan alasan untuk membalik sebelum pembagian); garis bilangan (contoh 5–6, latihan 12 dan 17); domain konteks (contoh 4, latihan 13–14, transfer 1–2). Uji rutin, variasi, kontra dan transfer tersedia sebagai rancangan butir; uji waktu, akurasi siswa, retensi **BELUM DILAKSANAKAN**.
 
 ## 16. Audit desain — delapan pertanyaan dan kartu 12 komponen
 
