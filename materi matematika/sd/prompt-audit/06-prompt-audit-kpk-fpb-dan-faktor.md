@@ -61,3 +61,13 @@ Jangan mengubah HTML, membuat branch baru, membuat laporan audit terpisah, H5P, 
 - [ ] Visual dan penjelasan guru memadai.
 - [ ] Status audit terpisah dari uji siswa.
 - [ ] File diverifikasi di main.
+
+
+## Addendum wajib — standar acuan terbaru §30.12
+Audit wajib menjawab delapan pertanyaan: (1) acuan resmi TKA, CP, panduan matematika dan sumber pedagogi dengan bagian/URL/fungsi; (2) provenance HTML per nomor soal/contoh/tips/rumus/visual, tanpa mengarang nomor dan tanpa menganggap ekstraksi repo sebagai raw HTML; (3) hitung ulang semua contoh, latihan, opsi, kunci beserta model, setiap langkah, alasan, interpretasi, dan cek; (4) prasyarat dan diagnostik; (5) naskah guru, representasi, miskonsepsi dan respons; (6) batas resmi TKA vs CP vs desain latihan internal; (7) bukti/syarat/batas/kontra-contoh/alternatif/cek cara cepat; (8) efektivitas: BELUM DIUJI PADA SISWA tanpa pilot, rencanakan waktu, akurasi, pola kesalahan, pemahaman, retensi, dan transfer.
+
+Untuk bab KPK/FPB, audit khusus: bedakan model jadwal berulang dari pembagian kelompok identik; jangan memilih dari kata kunci saja; uji waktu awal yang sama/berbeda; buktikan minimal KPK dan maksimal FPB; verifikasi faktorisasi prima (pangkat terbesar untuk KPK, terkecil untuk FPB); uji strategi mulai dari kelipatan terbesar terhadap kasus yang tidak efisien; catat jumlah operand dan rentang angka sebagai usulan desain internal saja bila sumber resmi tidak menetapkannya.
+
+Sumber tambahan untuk dinilai: Panduan Mata Pelajaran Matematika 2025 https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf ; IES elementary mathematics guide https://ies.ed.gov/ncee/wwc/PracticeGuide/26 ; EEF KS2/KS3 https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3 . Pisahkan sumber normatif dan pedagogi.
+
+Di dokumen materi yang sama, buat matriks PASS/PARTIAL/FAIL/BLOCKED dengan bukti/tindakan. Jangan buat laporan audit terpisah; jangan naikkan status sebelum gap kritis selesai. HTML tidak diubah, branch main saja, tanpa H5P/cloud/deployment. Fetch ulang hasil edit.
