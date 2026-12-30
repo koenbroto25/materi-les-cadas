@@ -293,7 +293,7 @@ Skor desk-review desain (0–2 per dimensi; maksimum 16), bukan hasil uji siswa:
 | Faktor persekutuan | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
 | Substitusi bertanda | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
 
-Pemetaan butir: gabung suku sejenis (latihan 5–7, 10–11; kontra #15; transfer #4); distributif (contoh 3, latihan 8–10 dan 16–17; kontra pada miskonsepsi distribusi tidak lengkap); faktor persekutuan (latihan 13 dan bentuk transfer); substitusi (contoh 4, latihan 11–12). Protokol §27.6 belum menjadi pilot: uji rutin/variasi/kontra/transfer diwakili oleh butir desain dan pemeriksaan matematis; waktu, akurasi siswa, dan retensi **BELUM DIUJI**. Skor menilai kelayakan desain, bukan efektivitas.
+Pemetaan butir: gabung suku sejenis (latihan 5–7, 10–11; kontra #15; transfer #4); distributif (contoh 3, latihan 8–10 dan 16–17; kontra pada miskonsepsi distribusi tidak lengkap); faktor persekutuan (contoh cepat 8x+20 dan latihan 13: 6x+18); substitusi (contoh 4, latihan 11–12). Protokol §27.6 belum menjadi pilot: uji rutin/variasi/kontra/transfer diwakili oleh butir desain dan pemeriksaan matematis; waktu, akurasi siswa, dan retensi **BELUM DIUJI**. Skor menilai kelayakan desain, bukan efektivitas.
 
 ## 16. Audit desain — delapan pertanyaan dan kartu 12 komponen
 
