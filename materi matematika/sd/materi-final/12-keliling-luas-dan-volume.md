@@ -145,6 +145,13 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 - **Volume gabungan:** jumlahkan bagian tidak tumpang tindih; untuk rongga, kurangi volume rongga yang diketahui.
 - **Konversi dimensi:** 1 m=100 cm; untuk luas, faktor menjadi 100²=10.000; untuk volume, faktor menjadi 100³=1.000.000. Jangan memakai faktor panjang untuk luas/volume.
 
+
+## Riset pedagogi dan keputusan penerapan
+1. **IES/What Works Clearinghouse (2021), _Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades_**, Recommendation 1–3: instruksi sistematis, bahasa matematika yang jelas, dan representasi konkret/semi-konkret yang dipilih sesuai konsep. Sumber ini khususnya membahas intervensi K–6; digunakan sebagai dukungan pedagogi, bukan norma cakupan TKA. https://ies.ed.gov/ncee/wwc/PracticeGuide/26
+2. **Education Endowment Foundation (2022 update), _Improving Mathematics in Key Stages 2 and 3_**, Recommendation 2–4: penggunaan representasi/manipulatif dengan tujuan dan sebagai scaffold yang dapat dilepas; strategi pemecahan masalah dan worked examples; koneksi fakta, prosedur, dan konsep serta pemilihan strategi. Sumber ini berasal dari konteks Inggris KS2–KS3 dan diadaptasi secara kritis, bukan aturan TKA Indonesia. https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3
+3. **Penerapan pada bab ini:** Penerapan: gunakan benang untuk batas, petak persegi untuk luas, dan kubus satuan untuk volume; hubungkan model ke rumus. Worked example membandingkan dekomposisi dan komplemen pada bangun yang sama, lalu membahas sisi bersama dan satuan.
+
+
 ## Batas kompleksitas
 | Lapisan | Cakupan | Keputusan |
 |---|---|---|
