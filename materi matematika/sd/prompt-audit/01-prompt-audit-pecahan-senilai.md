@@ -100,3 +100,69 @@ Gunakan salinan HTML repo sebagai bahan telusur yang tersedia; catat RAW BYTE BE
 
 ## Batas tindakan
 Jangan mengubah HTML sumber; jangan membuat branch selain main; jangan deploy, membuat H5P, atau provision cloud. Jangan membuat laporan audit terpisah. Setelah mengedit, fetch ulang file target dan prompt, verifikasi branch main, heading, kunci, dan status.
+
+
+---
+
+## ADDENDUM WAJIB — Audit Three-Step Solutive Learning dan Head-to-Head
+
+Instruksi ini menambah dan mengungguli bagian prompt lama yang bertentangan. **Jangan meminta pilot/uji siswa dan jangan menggunakan “BELUM DIUJI PADA SISWA” sebagai blocker.** Jangan mengklaim hasil empiris penguasaan siswa. Status PASS di bawah adalah gerbang desain/penguasaan yang harus disediakan materi.
+
+### 1. Audit arsitektur awal
+Periksa apakah setiap tipe soal memulai urutan:
+**DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR.**
+Pastikan “Ditanyakan” ditentukan lebih dahulu. Setelah itu siswa memilih data relevan, bukan langsung menghitung semua angka. Untuk soal noncerita, identifikasi target matematis dan informasi/ekspresi yang tersedia.
+
+### 2. Audit prasyarat dan dekomposisi
+Petakan semua prasyarat wajib, perlu lancar, penguat, dan pengayaan. Jika penyelesaian tidak dapat dikemas dalam tiga tahap utama tanpa menyembunyikan operasi atau konsep penting:
+- pecah menjadi subbab prasyarat kecil;
+- berikan tujuan, penjelasan sederhana, contoh tiga langkah, latihan, kriteria PASS, dan remediasi;
+- tunjukkan dependensi antarsubbab;
+- jangan memaksa siswa melanjutkan sebelum prasyarat terkait siap.
+
+### 3. Audit metode dasar dan PASS
+Untuk setiap tipe soal utama, pastikan ada:
+- satu metode dasar konseptual yang dapat diselesaikan dalam tiga tahap utama;
+- contoh lengkap dengan jawaban antara yang diperlukan;
+- pemeriksaan hasil;
+- latihan fondasi dan variasi;
+- indikator PASS: memahami target, memilih data, memahami alasan, akurat, dan dapat mengerjakan variasi;
+- jalur remediasi jika indikator belum tercapai.
+
+### 4. Riset teknik cepat wajib
+Lakukan riset eksternal aktual dan analisis matematis mandiri. Jangan hanya mengulang metode dalam materi. Temukan alternatif relevan dari sumber tepercaya, catat sumber dan bagian yang benar-benar dibaca. Pisahkan bukti matematis, dukungan pedagogi, dan opini desain.
+
+### 5. Head-to-head pada soal yang sama
+Untuk setiap tipe soal utama, pilih butir representatif dan selesaikan dengan metode dasar serta sekurang-kurangnya dua kandidat alternatif bila tersedia. Bandingkan:
+- kebenaran dan syarat;
+- jumlah langkah/keputusan;
+- beban kognitif yang diperkirakan, dengan alasan;
+- kebutuhan prasyarat;
+- risiko kesalahan;
+- kemudahan divisualisasikan/dijelaskan;
+- fleksibilitas terhadap variasi;
+- efisiensi struktural.
+
+Jangan menyatakan “lebih cepat secara waktu” atau “lebih efektif” tanpa data eksperimen yang sahih. Nyatakan “lebih ringkas secara struktural” bila hanya jumlah langkah/operasi yang dibandingkan.
+
+### 6. Tiga langkah cepat setelah PASS
+Hanya setelah metode dasar dan prasyaratnya dikuasai dalam rancangan pembelajaran, tampilkan cara cepat dalam tiga tahap utama. Untuk tiap metode:
+- prinsip matematis dan pembuktian;
+- kondisi/domain;
+- contoh valid;
+- kontra-contoh atau kondisi tidak cocok;
+- cek hasil;
+- keputusan: METODE UTAMA / ALTERNATIF / TIPS TAMBAHAN / TIDAK DIREKOMENDASIKAN.
+
+### 7. Revisi langsung dan laporan
+Edit materi target secara langsung. Jangan hanya menambah checklist. Hasilkan:
+- peta prasyarat/dependensi;
+- tabel head-to-head;
+- sumber riset dan fungsi sumber;
+- keputusan strategi per tipe soal;
+- metode dasar dan cepat dalam tiga langkah;
+- contoh revisi naskah siswa;
+- status setiap komponen dan gap.
+
+### 8. Gerbang audit
+LULUS AUDIT DESAIN hanya jika akurasi matematika, cakupan, prasyarat, arsitektur tiga langkah, PASS/remediasi, riset pembanding, strategi cepat, latihan, dan kunci telah diperiksa. Ketiadaan uji siswa tidak mengurangi status audit desain dan tidak boleh menjadi blocker.
