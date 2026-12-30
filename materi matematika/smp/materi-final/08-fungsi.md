@@ -174,7 +174,7 @@ Biaya layanan tetap Rp2.000 dan biaya setiap barang Rp4.000. Banyak barang n dib
 
 1. **Siapkan:** total biaya = biaya tetap + biaya setiap barang dikali banyak barang.
 2. **Kerjakan:** C(n)=2.000+4.000n. Untuk n=0,1,2,3 diperoleh 2.000; 6.000; 10.000; 14.000.
-3. **Selesaikan:** domain={0,1,2,3}; kodomain dapat ditetapkan sebagai himpunan nilai rupiah yang mungkin pada konteks; range={Rp2.000,Rp6.000,Rp10.000,Rp14.000}.
+3. **Selesaikan:** domain={0,1,2,3}; untuk bab ini tetapkan kodomain K={Rp2.000,Rp6.000,Rp10.000,Rp14.000}; range={Rp2.000,Rp6.000,Rp10.000,Rp14.000}.
 
 **Cek:** n adalah jumlah barang, sehingga tidak boleh dipilih −1 atau 1,5 barang pada konteks ini.
 
@@ -225,7 +225,7 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 7. Diberikan A={1,2,3}, B={2,4,6,8}, aturan y=2x. Tentukan domain, kodomain, dan range.
 8. Diberikan pasangan {(−2,4),(−1,1),(0,0),(1,1)}. Tentukan range.
 9. Jika f(x)=2x+3, hitung f(−1), f(0), dan f(2).
-10. Apakah {(0,1),(1,1),(2,1)} fungsi? Apakah fungsi tersebut satu-satu? Jelaskan secara sederhana.
+10. Apakah {(0,1),(1,1),(2,1)} merupakan fungsi? Apakah setiap output hanya berasal dari satu input? Jelaskan.
 11. Apakah {(2,4),(2,6),(3,8)} fungsi dari x ke y? Mengapa?
 12. Biaya masuk Rp5.000 ditambah Rp3.000 per wahana. Tulis fungsi biaya untuk n wahana, dengan domain {0,1,2,3}.
 13. A={1,2,3}, B={a,b,c,d}, dengan 1→a, 2→a, 3→c. Apakah fungsi tersebut menggunakan seluruh kodomain? Tentukan range.
@@ -248,7 +248,7 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 7. Domain={1,2,3}; kodomain={2,4,6,8}; range={2,4,6}.
 8. {0,1,4}; output 1 hanya ditulis satu kali pada himpunan.
 9. f(−1)=1; f(0)=3; f(2)=7.
-10. Ya, fungsi. Tidak satu-satu karena beberapa input berbeda memiliki output 1.
+10. Ya, fungsi. Tidak setiap output berasal dari satu input: output 1 berasal dari tiga input berbeda. Hal ini tetap memenuhi definisi fungsi.
 11. Bukan fungsi; input 2 memiliki dua output berbeda, 4 dan 6.
 12. C(n)=5.000+3.000n; domain={0,1,2,3}; range={5.000,8.000,11.000,14.000} rupiah.
 13. Ya, fungsi; tidak menggunakan seluruh kodomain. Range={a,c}.
