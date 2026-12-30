@@ -1867,7 +1867,7 @@ Tabel tersebut adalah format penjelasan, bukan kewajiban bahwa setiap soal memil
 
 **Ringkasan batch:** enam file dibuat pada branch main pada 30 Desember 2026. Ketiga dokumen materi berstatus draf, bukan materi final. Tiga prompt audit sudah disediakan untuk audit berikutnya. Portal resmi TKA SD diperiksa kembali pada tanggal tersebut dan masih menyebut pecahan senilai menggunakan gambar/simbol, perbandingan/pengurutan pecahan, serta relasi pecahan sederhana–desimal–persen. Contoh baru di dokumen bab merupakan materi/simulasi Les Cadas, bukan soal resmi.
 
-**Gap batch:** (1) aset visual final belum dibuat/diverifikasi bila memang diperlukan; (2) audit isi per bab dengan prompt khusus belum dilaksanakan. Tidak ada blocker provenance HTML atau uji siswa. Tidak ada HTML yang diubah, branch lain yang dibuat, atau deployment/H5P yang dilakukan.
+**Gap batch:** (1) aset visual final belum dibuat/diverifikasi bila memang diperlukan; (2) audit isi per bab dengan prompt khusus belum dilaksanakan. Tidak ada HTML yang diubah, branch lain yang dibuat, atau deployment/H5P yang dilakukan.
 
 ### 30.9.2 Indeks batch kedua SD — 1.4 sampai 1.6
 
@@ -1883,13 +1883,13 @@ CP Matematika Fase C dari Kepka BSKAP 046/H/KR/2025 digunakan hanya sebagai pend
 
 **Pedagogi yang dipakai:** representasi konkret/semi-konkret, bahasa matematika eksplisit, pemodelan masalah, contoh kerja dan analisis kesalahan. Rujukan IES/WWC 2021 mendukung instruksi sistematis, bahasa matematika, representasi, garis bilangan, dan pengajaran soal cerita. Rujukan ini mendukung cara mengajar, bukan menetapkan cakupan TKA.
 
-**Gap batch:** (1) visual final belum dibuat/diverifikasi bila diperlukan; (2) audit isi per bab sengaja ditunda sampai drafting materi awal SD selesai. Tidak ada blocker provenance HTML atau uji siswa. Tidak ada HTML yang diubah, branch selain main yang dibuat, atau deployment/H5P dilakukan.
+**Gap batch:** (1) visual final belum dibuat/diverifikasi bila diperlukan; (2) audit isi per bab sengaja ditunda sampai drafting materi awal SD selesai. Tidak ada HTML yang diubah, branch selain main yang dibuat, atau deployment/H5P dilakukan.
 
 ### 30.10 Gerbang penerimaan dokumen induk dan dokumen final bab
 
 **Dokumen induk dapat dinyatakan layak sebagai standar global** jika:
 - aturan dokumen dan folder tidak saling bertentangan;
-- hierarki TKA, CP, sumber konsep, materi asal, dan riset jelas;
+- hierarki TKA, CP, sumber konsep, dan referensi pendukung jelas;
 - matriks SD/SMP cocok dengan sumber resmi;
 - bentuk soal dan level kognitif dijelaskan dengan benar;
 - kompleksitas dan waktu tidak diklaim sebagai limit resmi tanpa bukti;
@@ -2007,10 +2007,9 @@ Acuan berikut ditambahkan setelah pemeriksaan sumber pada 30 Desember 2026. Fung
 
 #### 30.13.2 Penerapan pada batch SD 1.1–1.6
 - Enam dokumen materi dan enam prompt audit sudah menerima addendum revisi §30.12 pada branch main.
-- Addendum memuat peta materi awal HTML dari teks repo, penyelesaian ulang contoh HTML yang teridentifikasi, prasyarat, naskah guru, matriks batas resmi/CP/desain, validitas strategi cepat, dan protokol efektivitas.
+- Addendum memuat pendalaman konsep dan penyelesaian, prasyarat, naskah guru, matriks batas resmi/CP/desain, serta validitas strategi cepat.
 - Status semua bab tetap **DRAF REVISI — BELUM LULUS AUDIT DESAIN** sampai audit isi selesai.
 - Penambahan rentang latihan dalam addendum merupakan **usulan desain internal awal**, belum disahkan sebagai standar final dan belum diuji pada siswa. Audit rinci harus menguji kesesuaian rentang dengan progresi pembelajaran dan beban kognitif.
-- Efektivitas seluruh materi berstatus **BELUM DIUJI PADA SISWA**. Tidak boleh ada klaim efektivitas atau kecepatan.
 - Ritme kerja: selesaikan drafting bab SD sesuai urutan, kemudian jalankan audit isi rinci menggunakan prompt khusus.
 
 
@@ -2120,7 +2119,7 @@ Seluruh sembilan prompt diperiksa ulang dan path target masing-masing telah diko
 1. Sembilan materi dan sembilan prompt telah direvisi pada branch `main`; HTML tidak diubah.
 2. Semua materi tetap **DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN** sampai kekurangan isi, matematika, cakupan, visual, dan editorial ditutup. Status uji siswa tidak dicantumkan karena berada di luar ruang lingkup.
 3. Lanjutkan audit rinci per batch maksimal tiga bab sesuai §28.7. Jalankan prompt 1.1–1.3 terlebih dahulu, kemudian 1.4–1.6, lalu 2.1–2.3; jangan menyatakan selesai hanya berdasarkan keberadaan prompt.
-4. Audit rinci wajib menginventarisasi semua soal/contoh/tips HTML yang benar-benar tersedia, memeriksa opsi dan kunci, dan memperbaiki naskah materi sampai seluruh gerbang kritis tertutup.
+4. Audit rinci wajib memeriksa contoh, latihan, opsi, kunci, penjelasan, strategi, dan visual pada dokumen hasil revisi, lalu memperbaiki naskah sampai seluruh gerbang kritis tertutup.
 5. Untuk bab geometri/pengukuran, buat dan periksa aset visual setelah spesifikasinya disetujui/tersedia; jangan mengklaim gambar telah diverifikasi sebelum ada aset.
 6. Tidak ada pekerjaan provenance HTML atau rekonsiliasi sumber yang diperlukan.
 7. Tidak ada branch lain, deployment, cloud provisioning, atau H5P yang dilakukan.
@@ -2132,7 +2131,7 @@ Seluruh sembilan prompt diperiksa ulang dan path target masing-masing telah diko
 - Seluruh prompt memiliki delapan pertanyaan §30.12 dan kartu audit 12 komponen §28.2 secara eksplisit.
 - Kesembilan path target prompt cocok persis dengan nama file materi pasangannya; tidak ada akhiran ganda `.md.md`.
 - Pencarian branch repo hanya mengembalikan `main`.
-- Dokumen induk terbaru telah di-fetch ulang setelah pembaruan; HTML sumber tetap tidak diubah.
+- Dokumen induk terbaru telah di-fetch ulang setelah pembaruan; dokumen materi hasil revisi tetap menjadi objek audit.
 - Verifikasi ini membuktikan keberadaan dan isi file pada `main`, bukan kelulusan audit matematis seluruh butir.
 
 
