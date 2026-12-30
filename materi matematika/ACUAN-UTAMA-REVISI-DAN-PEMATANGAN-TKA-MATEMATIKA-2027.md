@@ -1876,7 +1876,7 @@ Tabel tersebut adalah format penjelasan, bukan kewajiban bahwa setiap soal memil
 
 | Subbab | Dokumen materi | Prompt audit | Status kerja |
 |---|---|---|---|
-| 1.1 Pecahan Senilai | [01-pecahan-senilai.md](sd/materi-final/01-pecahan-senilai.md) | [01-prompt-audit-pecahan-senilai.md](sd/prompt-audit/01-prompt-audit-pecahan-senilai.md) | DRAF DIBUAT; audit per bab belum dijalankan |
+| 1.1 Pecahan Senilai | [01-pecahan-senilai.md](sd/materi-final/01-pecahan-senilai.md) | [01-prompt-audit-pecahan-senilai.md](sd/prompt-audit/01-prompt-audit-pecahan-senilai.md) | DRAF + ADDENDUM §30.12; audit rinci belum dijalankan |
 | 1.2 Perbandingan dan Pengurutan Pecahan | [02-perbandingan-dan-pengurutan-pecahan.md](sd/materi-final/02-perbandingan-dan-pengurutan-pecahan.md) | [02-prompt-audit-perbandingan-pengurutan-pecahan.md](sd/prompt-audit/02-prompt-audit-perbandingan-pengurutan-pecahan.md) | DRAF DIBUAT; audit per bab belum dijalankan |
 | 1.3 Relasi Bentuk Pecahan | [03-relasi-bentuk-pecahan.md](sd/materi-final/03-relasi-bentuk-pecahan.md) | [03-prompt-audit-relasi-bentuk-pecahan.md](sd/prompt-audit/03-prompt-audit-relasi-bentuk-pecahan.md) | DRAF DIBUAT; audit per bab belum dijalankan |
 
@@ -1888,7 +1888,7 @@ Tabel tersebut adalah format penjelasan, bukan kewajiban bahwa setiap soal memil
 
 | Subbab | Dokumen materi | Prompt audit | Status kerja |
 |---|---|---|---|
-| 1.4 Operasi Bilangan Cacah | [04-operasi-bilangan-cacah.md](sd/materi-final/04-operasi-bilangan-cacah.md) | [04-prompt-audit-operasi-bilangan-cacah.md](sd/prompt-audit/04-prompt-audit-operasi-bilangan-cacah.md) | DRAF DIBUAT; audit per bab ditunda sesuai ritme batch |
+| 1.4 Operasi Bilangan Cacah | [04-operasi-bilangan-cacah.md](sd/materi-final/04-operasi-bilangan-cacah.md) | [04-prompt-audit-operasi-bilangan-cacah.md](sd/prompt-audit/04-prompt-audit-operasi-bilangan-cacah.md) | DRAF + ADDENDUM §30.12; audit rinci ditunda sesuai ritme batch |
 | 1.5 Operasi Bilangan Pecahan | [05-operasi-bilangan-pecahan.md](sd/materi-final/05-operasi-bilangan-pecahan.md) | [05-prompt-audit-operasi-bilangan-pecahan.md](sd/prompt-audit/05-prompt-audit-operasi-bilangan-pecahan.md) | DRAF DIBUAT; audit per bab ditunda sesuai ritme batch |
 | 1.6 KPK, FPB, dan Faktor | [06-kpk-fpb-dan-faktor.md](sd/materi-final/06-kpk-fpb-dan-faktor.md) | [06-prompt-audit-kpk-fpb-dan-faktor.md](sd/prompt-audit/06-prompt-audit-kpk-fpb-dan-faktor.md) | DRAF DIBUAT; audit per bab ditunda sesuai ritme batch |
 
@@ -2003,3 +2003,33 @@ Setiap prompt audit harus memerintahkan auditor untuk:
 #### 30.12.6 Gerbang penerimaan tambahan
 
 Sebelum bab berstatus MATERI FINAL, seluruh delapan pertanyaan harus dijawab dan diverifikasi. Untuk setiap pertanyaan, statusnya harus PASS atau memiliki pengecualian yang secara eksplisit diterima pemilik materi; provenance yang terhalang tidak boleh disamarkan sebagai PASS. Efektivitas siswa dapat tetap berstatus NOT TESTED dan tidak boleh diklaim, tetapi rencana pengukuran wajib tersedia. Prompt audit juga harus memuat delapan dimensi tersebut secara eksplisit agar tidak ada standar yang hanya muncul di materi tetapi tidak diuji oleh prompt.
+
+
+### 30.13 Acuan tambahan untuk pematangan materi SD/SMP
+
+Acuan berikut ditambahkan setelah pemeriksaan sumber pada 30 Desember 2026. Fungsinya harus dipisahkan dari sumber normatif TKA.
+
+| Sumber | Fungsi | Batas penggunaan |
+|---|---|---|
+| **Panduan Mata Pelajaran Matematika Fase A–F dan Fase F Tingkat Lanjut (Pusat Kurikulum dan Pembelajaran, 2025)** — https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf | Penjelasan implementasi CP, urutan konsep, pendekatan pembelajaran, representasi, dan contoh pedagogis. | Panduan implementasi kurikulum; bukan pengganti Perka Kerangka TKA dan bukan sumber batas maksimum angka soal TKA. |
+| **IES/What Works Clearinghouse, Developing Effective Fractions Instruction for Kindergarten Through 8th Grade (2010)** — https://ies.ed.gov/ncee/WWC/PracticeGuide/15/Published | Referensi khusus pecahan: pecahan sebagai bilangan, garis bilangan, alasan prosedur operasi pecahan, dan perkembangan pemahaman. | Referensi pedagogi internasional; bukan standar kurikulum/TKA Indonesia. Gunakan terutama untuk bab 1.1–1.3 dan 1.5. |
+| **IES/What Works Clearinghouse, Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades (2021)** — https://ies.ed.gov/ncee/wwc/PracticeGuide/26 | Instruksi sistematis, bahasa matematika, representasi konkret/semi-konkret, garis bilangan, dan pengajaran pemecahan masalah. | Rekomendasi intervensi/pedagogi, bukan batas materi TKA. |
+| **Education Endowment Foundation, Improving Mathematics in Key Stages 2 and 3 (2022 update)** — https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3 | Asesmen untuk membangun pengetahuan awal, penggunaan manipulatif/representasi, strategi pemecahan masalah, worked examples, dan koneksi matematis. | Referensi pedagogi lintas jenjang; adaptasi harus mempertimbangkan konteks Indonesia dan kebutuhan murid. |
+| **Siaran Pers Kemendikdasmen No. 520/sipers/A6/VI/2026 (23 Juni 2026)** — https://www.kemendikdasmen.go.id/download/file/1933 | Konfirmasi bahwa perubahan CP melalui Kepka BKPDM 020/2026 terbatas pada Agama dan Budi Pekerti; CP mata pelajaran lain tetap mengacu pada Kepka BSKAP 046/H/KR/2025. | Gunakan sebagai konfirmasi status CP; tetap periksa dokumen CP resmi 046/H/KR/2025 untuk rumusan Matematika. |
+
+#### 30.13.1 Urutan otoritas sumber
+1. Peraturan/kerangka asesmen TKA yang berlaku dan matriks resmi portal TKA untuk cakupan asesmen.
+2. CP/kurikulum resmi untuk capaian pembelajaran, prasyarat, dan konteks jenjang; tidak otomatis menjadi batas TKA.
+3. Panduan mata pelajaran resmi untuk implementasi dan pedagogi.
+4. Referensi penelitian/pedagogi internasional untuk mendukung pilihan mengajar; bukan untuk mengubah cakupan resmi.
+5. HTML materi awal sebagai sumber provenance internal; bukan otoritas untuk menetapkan cakupan resmi atau kebenaran matematis.
+6. Materi dan simulasi Les Cadas sebagai desain internal yang harus ditandai dan diverifikasi.
+
+#### 30.13.2 Penerapan pada batch SD 1.1–1.6
+- Enam dokumen materi dan enam prompt audit sudah menerima addendum revisi §30.12 pada branch main.
+- Addendum memuat peta materi awal HTML dari teks repo, penyelesaian ulang contoh HTML yang teridentifikasi, prasyarat, naskah guru, matriks batas resmi/CP/desain, validitas strategi cepat, dan protokol efektivitas.
+- Status semua bab tetap **DRAF REVISI — BELUM LULUS AUDIT DESAIN**. Status raw HTML tetap **BLOCKED/UNVERIFIED** sampai file HTML asli dibandingkan.
+- Penambahan rentang latihan dalam addendum merupakan **usulan desain internal awal**, belum disahkan sebagai standar final dan belum diuji pada siswa. Audit rinci harus menguji kesesuaian rentang dengan progresi pembelajaran dan beban kognitif.
+- Efektivitas seluruh materi berstatus **BELUM DIUJI PADA SISWA**. Tidak boleh ada klaim efektivitas atau kecepatan.
+- Ritme kerja tetap: selesaikan drafting seluruh bab SD terlebih dahulu, kemudian jalankan audit rinci menggunakan prompt khusus.
+
