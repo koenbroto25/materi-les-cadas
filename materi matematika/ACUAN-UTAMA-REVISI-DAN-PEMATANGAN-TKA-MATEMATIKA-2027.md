@@ -2734,3 +2734,78 @@ Batas §4.1 tetap mengikat dan tidak berubah:
 - HTML sumber tidak diubah. Kesamaan salinan teks internal dengan HTML mentah/orisinal belum disertifikasi; klaim provenance mentah tidak dibuat.
 - Tidak ada uji siswa/pilot; karena itu tidak ada klaim peningkatan hasil belajar, waktu tercepat, atau efektivitas.
 - Tidak ada H5P, deployment, cloud provisioning, atau branch tambahan.
+
+
+---
+
+## 30.30 Finalisasi batch SD 2.1–2.7 dan penyelarasan prompt audit — 30 Desember 2026
+
+### 30.30.1 Keputusan dan status aktif
+Tujuh materi SD 2.1–2.7 telah dibaca ulang bersama acuan utama, naskah materi sebelumnya, dan prompt audit per bab. Materi ditulis ulang menjadi satu naskah aktif per subbab; prompt audit lama diperbarui agar selaras dengan §30.12 dan standar Three-Step Solutive Learning §30.21.
+
+| Subbab | Dokumen materi final | Prompt audit | Contoh kerja | Latihan + kunci | Status |
+|---|---|---|---:|---:|---|
+| 2.1 Bangun Datar | sd/materi-final/07-bangun-datar.md | sd/prompt-audit/07-prompt-audit-bangun-datar.md | 5 | 12 | **LULUS AUDIT DESAIN** |
+| 2.2 Bangun Ruang dan Visualisasi | sd/materi-final/08-bangun-ruang-dan-visualisasi.md | sd/prompt-audit/08-prompt-audit-bangun-ruang-dan-visualisasi.md | 4 | 12 | **LULUS AUDIT DESAIN** |
+| 2.3 Satuan Panjang | sd/materi-final/09-satuan-panjang.md | sd/prompt-audit/09-prompt-audit-satuan-panjang.md | 5 | 12 | **LULUS AUDIT DESAIN** |
+| 2.4 Satuan Volume dan Berat | sd/materi-final/10-satuan-volume-dan-berat.md | sd/prompt-audit/10-prompt-audit-satuan-volume-dan-berat.md | 6 | 14 | **LULUS AUDIT DESAIN** |
+| 2.5 Waktu dan Kecepatan | sd/materi-final/11-waktu-dan-kecepatan.md | sd/prompt-audit/11-prompt-audit-waktu-dan-kecepatan.md | 5 | 14 | **LULUS AUDIT DESAIN** |
+| 2.6 Keliling, Luas, dan Volume | sd/materi-final/12-keliling-luas-dan-volume.md | sd/prompt-audit/12-prompt-audit-keliling-luas-dan-volume.md | 6 | 14 | **LULUS AUDIT DESAIN** |
+| 2.7 Sudut dan Penaksiran | sd/materi-final/13-sudut-dan-penaksiran.md | sd/prompt-audit/13-prompt-audit-sudut-dan-penaksiran.md | 5 | 14 | **LULUS AUDIT DESAIN** |
+
+Total: **36 contoh kerja dan 92 latihan beserta kunci** diperiksa ulang secara matematis. Seluruh soal latihan adalah simulasi Les Cadas, bukan soal resmi TKA. Tidak ditemukan kesalahan hitung/kunci pada butir yang tercantum dalam versi final yang diverifikasi.
+
+### 30.30.2 Riset dan hierarki sumber
+Riset cakupan dilakukan dengan membedakan fungsi sumber:
+
+1. **Norma TKA:** portal resmi Pusmendik, Kerangka TKA Matematika SD/MI, elemen Geometri dan Pengukuran; serta Perka BSKAP 047/H/AN/2025. Matriks yang diperiksa memuat bentuk bangun datar; konstruksi/visualisasi kubus, balok, dan gabungannya dari depan, atas, samping; satuan panjang, volume, dan berat; waktu dan kecepatan; keliling/luas; volume kubus/balok/gabungan; besar sudut dan penaksiran ukuran.
+2. **CP/urutan fase:** Kepka BSKAP 046/H/KR/2025 dan Panduan Mata Pelajaran Matematika Fase A–F (2025). Fase B memberi konteks ciri dan komposisi/dekomposisi bangun serta fondasi pengukuran; Fase C memberi konteks konstruksi/visualisasi kubus-balok, keliling/luas, durasi, dan sudut. CP digunakan untuk urutan/prasyarat, bukan untuk membuat batas maksimum TKA.
+3. **Pedagogi:** IES/What Works Clearinghouse (2021), *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades*, Recommendation 1–3 (instruksi sistematis, bahasa matematika, representasi konkret/semi-konkret); dan Education Endowment Foundation (2022 update), *Improving Mathematics in Key Stages 2 and 3*, Recommendation 2–4 (representasi bertujuan, strategi pemecahan masalah/worked examples, koneksi konsep-prosedur). Kedua sumber merupakan dukungan desain pedagogi, bukan norma TKA Indonesia.
+
+Tautan sumber:
+- https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
+- https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
+- https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
+- https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
+- https://ies.ed.gov/ncee/wwc/PracticeGuide/26
+- https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3
+
+### 30.30.3 Keputusan substantif per subbab
+- **2.1:** klasifikasi segitiga menurut sisi dipisahkan dari klasifikasi menurut sudut; keluarga segiempat ditata secara inklusif; persegi diposisikan sebagai kasus khusus persegi panjang dan belah ketupat; konvensi trapesium dinyatakan agar soal tidak ambigu.
+- **2.2:** fokus dialihkan dari hafalan unsur bangun ruang ke konstruksi/dekomposisi dan tiga tampak. Denah tinggi lengkap dihitung dengan menjumlahkan semua tumpukan; tampak depan/samping dibentuk dengan mengambil tinggi maksimum sepanjang arah pandang. Informasi parsial tidak dipaksa menghasilkan satu susunan tunggal.
+- **2.3:** urutan satuan ditata berdasarkan nilai dari kecil ke besar: mm → cm → dm → m → dam → hm → km. Tangga satuan dijelaskan sebagai faktor konversi; arah dan kewajaran hasil diperiksa.
+- **2.4:** daftar satuan volume/kapasitas dan berat dilengkapi sesuai matriks TKA. Volume, kapasitas, dan massa dibedakan; 1 L tidak disamakan dengan 1 kg untuk semua zat. Hubungan 1 cm³=1 mL, 1 dm³=1 L, dan 1 m³=1.000 L dinyatakan secara tepat.
+- **2.5:** durasi dipisahkan dari waktu kejadian; kalender tidak disederhanakan menjadi 30 hari per bulan; waktu lintas tengah malam diberi tanggal; kecepatan rata-rata dihitung dari total jarak dibagi total waktu yang didefinisikan.
+- **2.6:** inti TKA dipertahankan pada keliling/luas segitiga, segiempat, segi banyak dan volume kubus, balok, gabungan. Luas permukaan serta bangun ruang lain tidak dijadikan kompetensi inti bab ini. Keliling luar, tinggi segitiga tegak lurus, dekomposisi/komplemen, satuan kuadrat/kubik, dan irisan volume diperjelas.
+- **2.7:** sudut didefinisikan sebagai bukaan; pembacaan busur harus dimulai dari skala nol yang berimpit dengan kaki awal; estimasi harus menyebut pembanding dan tidak menuntut presisi dari gambar tak berskala.
+
+### 30.30.4 Penerapan standar pedagogis §30.21
+Seluruh tujuh materi kini memuat:
+- urutan **DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR → GERBANG PASS → TIGA LANGKAH CEPAT → TRANSFER**;
+- kriteria PASS sebagai target penguasaan desain, bukan klaim hasil empiris;
+- head-to-head strategi pada soal yang sama, dengan keputusan metode utama/alternatif berdasarkan validitas dan efisiensi struktural, bukan klaim waktu tercepat;
+- contoh kerja dengan alasan, jawaban antara, satuan/interpretasi, dan pemeriksaan;
+- miskonsepsi, diagnostik, remediasi, batas kompleksitas, kisi-kisi, dan kartu audit 12 komponen.
+
+Prompt audit 2.1–2.7 diperbarui untuk meminta delapan pertanyaan audit, kartu 12 komponen, riset strategi, head-to-head, dan penerapan Three-Step. Ketentuan lama yang bertentangan dengan §30.12.4—seperti menjadikan uji siswa/pilot sebagai syarat atau meminta peta provenance HTML—dihapus dari prompt aktif. Tidak ada klaim empiris efektivitas atau kecepatan.
+
+### 30.30.5 Status aset dan produksi
+- Stimulus tabel/kisi/uraian yang dipakai oleh contoh dan latihan tersedia langsung di dokumen materi dan menjadi dasar jawaban yang diaudit.
+- Aset ilustrasi/SVG terpisah untuk produksi visual belum dibuat atau dirender. Status ini terpisah dari kelulusan desain naskah; sebelum produksi LMS/H5P, stimulus visual final tetap perlu dibuat dan diperiksa sesuai kebutuhan aktivitas.
+- HTML sumber tidak diubah.
+- Tidak ada H5P, integrasi LMS, deployment, cloud provisioning, atau branch tambahan.
+- Tidak ada uji siswa/pilot sebagai gerbang audit desain, sesuai §30.12.4.
+
+### 30.30.6 Indeks status SD aktif
+| Area | Status aktif per 30 Desember 2026 |
+|---|---|
+| SD 1.1–1.3 | **LULUS AUDIT DESAIN** — §30.27 |
+| SD 1.4–1.6 | **LULUS AUDIT DESAIN** — §30.29 |
+| SD 2.1–2.7 | **LULUS AUDIT DESAIN** — §30.30 |
+| SD 3.1–3.2 | **BELUM DIFINALKAN** |
+| Materi SMP | **BELUM DIFINALKAN** |
+| Aset visual terpisah SD 1.1–2.7 | **BELUM DIBUAT/RENDER FINAL**; bukan klaim telah tersedia |
+| H5P dan produksi LMS | **BELUM DIMULAI / MENUNGGU OTORISASI** |
+
+### 30.30.7 Verifikasi GitHub
+Semua tujuh materi dan tujuh prompt audit diperbarui pada branch main, kemudian di-fetch ulang. Branch main terverifikasi; HEAD sebelum pembaruan dokumen induk adalah 3226154f6f28e1bf31e9f1fa2c2f44e40ce54b15. Tidak ada branch lain dibuat. Commit final dokumen induk akan menjadi HEAD setelah bagian ini disimpan.
