@@ -3,7 +3,7 @@
 ## Identitas dan status
 - Jenjang: SD/MI, persiapan TKA Matematika.
 - Elemen: Bilangan — bilangan rasional.
-- Status dokumen: **DRAF MATERI — belum lulus audit final dan belum diuji pada siswa**.
+- Status dokumen: **DRAF REVISI AUDIT 1.0 — BELUM LULUS AUDIT DESAIN; BELUM DIUJI PADA SISWA**.
 - Versi: 0.1 | Tanggal: 30 Desember 2026.
 - Acuan internal: dokumen utama `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`, terutama §4, §28, dan §30.
 - Sumber materi awal: `materi matematika/rangkuman materi tka matematika SD.html`, bagian 1.1. Catatan: blob HTML di GitHub merupakan salinan yang tersedia di repo; kesetaraannya dengan file HTML mentah/orisinal belum terverifikasi. Tidak ada perubahan pada HTML.
@@ -210,3 +210,119 @@ Status: **BELUM DIUJI PADA SISWA**. Tidak ada klaim waktu tercepat, efektivitas,
 | Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
 
 **Status bab tetap: DRAF REVISI — BELUM LULUS AUDIT DESAIN.**
+
+---
+
+
+## 15. Pendalaman hasil audit ulang — revisi substantif 1.0
+
+### 15.1 Model makna dan prinsip kesetaraan
+
+Pecahan senilai bukan sekadar dua pecahan yang dapat diubah dengan “mengalikan atas dan bawah”. Keduanya menyatakan **bilangan yang sama**. Untuk keseluruhan yang tetap, membagi setiap satuan bagian menjadi k bagian yang sama membuat banyak bagian terpilih juga menjadi k kali lipat; ukuran total daerah terpilih tidak berubah.
+
+Contoh model yang harus disiapkan guru:
+- Satu batang dengan panjang tetap dibagi menjadi 2 bagian sama, 1 bagian diarsir.
+- Batang dengan panjang sama dibagi menjadi 4 bagian sama, 2 bagian diarsir.
+- Batang dengan panjang sama dibagi menjadi 8 bagian sama, 4 bagian diarsir.
+Ketiga arsiran harus berakhir pada posisi yang sama. Diagram yang hanya menampilkan jumlah kotak tanpa panjang keseluruhan yang sama tidak cukup membuktikan kesetaraan.
+
+Secara simbolik, untuk b ≠ 0 dan k bilangan asli positif:
+\[
+\frac{a}{b}=\frac{a\times k}{b\times k}.
+\]
+Alasannya, pembilang dan penyebut dikalikan bilangan yang sama sehingga nilai pecahan dikalikan k/k = 1. Untuk penyederhanaan, pembagian hanya boleh dilakukan oleh faktor positif yang membagi habis pembilang dan penyebut.
+
+### 15.2 Progresi pengajaran yang disarankan
+
+1. **Konkret:** lipat pita/kertas dengan panjang sama; tandai bagian yang sama luas/panjang.
+2. **Representasi:** pindahkan arsiran ke batang pecahan dan garis bilangan; pastikan posisi ujung arsiran sama.
+3. **Simbol:** tulis pasangan pecahan dan jelaskan faktor pengali/pembagi.
+4. **Generalisasi:** siswa menentukan faktor yang diperlukan untuk mencapai penyebut tertentu.
+5. **Pemeriksaan:** kalikan silang atau kembalikan ke pecahan awal sebagai pemeriksaan, bukan sebagai pengganti model makna.
+
+Pertanyaan guru: “Apa yang tetap?” (nilai/ukuran bagian yang diambil); “Apa yang berubah?” (banyak potongan dan ukuran setiap potongan); “Mengapa kedua bilangan harus dikenai operasi yang sama?”; “Bagaimana membuktikan bentuk paling sederhana?”
+
+### 15.3 Contoh kerja tambahan
+
+**Contoh A — penyebut target.** Bentuk pecahan senilai dengan 5/6 yang penyebutnya 30.
+- Diketahui: penyebut awal 6, target 30.
+- Model/strategi: cari faktor 6 × k = 30, jadi k = 5.
+- Kerjakan: pembilang juga dikalikan 5; 5 × 5 = 25.
+- Cek: 25/30 dibagi 5/5 kembali menjadi 5/6.
+- Jawaban: 5/6 = 25/30.
+
+**Contoh B — menyederhanakan bertahap.** Sederhanakan 24/36.
+- Faktor persekutuan 24 dan 36 antara lain 2, 3, 4, 6, 12.
+- Bagi keduanya dengan 2: 12/18; lalu bagi 6: 2/3.
+- Alternatif satu langkah: bagi 12 langsung menjadi 2/3.
+- Cek: 2 × 36 = 3 × 24 = 72, sehingga nilainya sama; pembilang dan penyebut 2/3 tidak memiliki faktor bersama selain 1.
+- Jawaban: 2/3. Dua jalur sama sah; satu langkah tidak selalu lebih mudah bagi semua murid.
+
+**Contoh C — mencari bilangan yang hilang.** Tentukan x sehingga 3/5 = x/35.
+- Penyebut 5 menjadi 35 dengan faktor 7.
+- Pembilang menjadi 3 × 7 = 21.
+- Cek: 21/35 disederhanakan dengan 7 menjadi 3/5.
+- Jawaban: x = 21.
+
+**Contoh D — mendeteksi kesalahan.** Seorang murid mengubah 4/9 menjadi 4/18.
+- Ia hanya mengubah penyebut, sehingga ukuran bagian menjadi setengah tetapi banyak bagian yang diambil tetap 4.
+- Nilai baru 4/18 = 2/9, bukan 4/9.
+- Perbaikan: jika penyebut dikalikan 2, pembilang juga dikalikan 2; 4/9 = 8/18.
+
+### 15.4 Latihan penguatan bertingkat
+
+**Fondasi**
+1. Lengkapi 2/3 = __/12.
+2. Lengkapi 3/8 = 12/__.
+3. Sederhanakan 10/15.
+4. Tentukan apakah 6/10 dan 9/15 senilai.
+
+**Aplikasi**
+5. Sebuah pita dibagi 12 bagian sama; 8 bagian diarsir. Tuliskan dua pecahan senilai dengan penyebut 3 dan 6.
+6. Tentukan x: 7/9 = 28/x.
+7. Sederhanakan 30/45 dengan dua langkah berbeda.
+8. Buat satu pecahan senilai dengan 5/7 yang pembilangnya 40.
+
+**Penalaran/transfer**
+9. Benarkah setiap pecahan dapat dibuat memiliki penyebut 100 dengan mengalikan pembilang dan penyebut oleh bilangan asli? Berikan contoh yang mendukung atau membantah.
+10. Dua gambar menunjukkan 2/3 dan 4/6, tetapi ukuran keseluruhan pada gambar kedua dua kali lebih panjang. Apakah gambar itu membuktikan nilai yang sama? Jelaskan apa yang harus diperbaiki.
+11. Seorang siswa menyederhanakan 18/24 menjadi 9/12 lalu berhenti. Apakah hasilnya salah? Bedakan “senilai” dan “paling sederhana”.
+12. Buat contoh kesalahan mengubah pecahan senilai dan jelaskan cara memeriksanya.
+
+**Kunci ringkas dan alasan**
+1. 8, faktor 4.
+2. 32, faktor 4.
+3. 2/3, bagi 5.
+4. Ya; keduanya 3/5.
+5. 8/12 = 2/3 dan 8/12 = 4/6.
+6. x = 36, karena pembilang 7 dikali 4.
+7. 30/45 → 2/3; misalnya bagi 3 menjadi 10/15 lalu bagi 5.
+8. 40/56.
+9. Tidak selalu dengan pengali bilangan asli bulat; misalnya 1/3 tidak dapat menjadi penyebut 100 melalui pengalian bilangan bulat, sebab 3 tidak membagi 100. Pecahan itu tetap dapat diwakili desimal berulang, tetapi bukan pecahan berpenyebut 100 yang eksak.
+10. Tidak; keseluruhan acuan harus sama atau model harus menunjukkan proporsi/ukuran yang dapat dibandingkan.
+11. Tidak salah karena 18/24 = 9/12, tetapi belum paling sederhana; bagi 3 lagi menjadi 3/4.
+12. Jawaban bervariasi; cek dengan penyederhanaan atau perkalian silang.
+
+### 15.5 Batas desain latihan yang perlu diputuskan
+
+| Dimensi | Batas resmi TKA | Desain internal yang disarankan | Catatan |
+|---|---|---|---|
+| Representasi | Gambar dan simbol disebut eksplisit. | Wajib ada pasangan model dan simbol pada fondasi; garis bilangan sebagai penguat. | Stimulus final perlu aset visual yang konsisten. |
+| Pembilang/penyebut | Maksimum digit tidak ditetapkan eksplisit. | Mulai satu digit; lanjut dua digit dengan faktor persekutuan jelas; variasikan angka yang tidak punya faktor besar bersama. | Rentang sementara, bukan limit TKA. |
+| Pecahan | Tidak dinyatakan seluruhnya harus pecahan wajar. | Mulai pecahan positif antara 0 dan 1; pecahan tak wajar sebagai transfer/pendukung jika tujuan jelas. | Jangan memperluas indikator resmi. |
+| Kompleksitas | Tidak ada jumlah langkah maksimum resmi. | Satu transformasi, lalu dua transformasi dan missing-number. | Nilai kesulitan dari struktur, bukan digit saja. |
+
+### 15.6 Kartu audit hasil pemeriksaan ulang
+
+| Komponen | Status | Temuan/tindakan |
+|---|---|---|
+| Acuan | PARTIAL | TKA sudah dirujuk; tambahkan CP Fase C, Panduan Matematika 2025, dan IES pecahan sebagai fungsi terpisah. |
+| Provenance | PARTIAL | Jejak subbab dan contoh HTML ada, tetapi nomor/posisi butir harus dicocokkan satu per satu pada salinan repo; raw byte tidak diverifikasi. |
+| Penyelesaian | PARTIAL | Empat contoh awal benar; latihan awal terlalu sedikit untuk variasi representasi dan transfer. Tambahan contoh/latihan di §15.3–15.4. |
+| Prasyarat | PARTIAL | Perlu indikator mastery yang dapat diamati untuk partisi sama besar, pembilang/penyebut, dan fakta perkalian. |
+| Penjelasan guru | PARTIAL | Naskah awal terlalu singkat; urutan konkret–representasi–simbol dan pertanyaan pemandu ditambahkan. |
+| Batas soal | PARTIAL | Batas digit resmi tidak ada; desain latihan dipisahkan dan diberi label sementara. |
+| Cara cepat | PARTIAL | Faktor pengali/pembagi sah; perlu uji kasus penyebut target yang tidak dapat dicapai dengan pengali bulat dan strategi pemeriksaan. |
+| Efektivitas | PASS untuk transparansi status | Belum ada pilot; protokol ukur waktu, akurasi, alasan, kesalahan, dan transfer wajib disiapkan sebelum klaim. |
+
+**Keputusan audit:** BELUM LULUS. Materi diperdalam, tetapi provenance per butir, visual final, dan verifikasi independen seluruh soal masih perlu diselesaikan. Status siswa tetap BELUM DIUJI.
