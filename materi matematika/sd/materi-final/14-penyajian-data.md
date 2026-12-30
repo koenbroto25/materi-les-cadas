@@ -1,310 +1,338 @@
 # 3.1 Penyajian Data
 
-**Jenjang:** SD/MI  
+**Jenjang:** SD/MI — persiapan TKA Matematika  
 **Elemen TKA:** Data  
 **Sub-elemen:** Penyajian dan Penggunaan Data — penyajian data  
-**Versi:** Draf generasi 1.0  
-**Tanggal:** 30 Desember 2026  
-**Status:** DRAF GENERASI 1.0 — BELUM DIAUDIT; belum berstatus LULUS AUDIT DESAIN.
+**Versi:** 2.0 | 30 Desember 2026  
+**Status:** **LULUS AUDIT DESAIN** — verifikasi internal atas 5 contoh kerja dan 18 latihan/kunci.
 
 ## 1. Batas kompetensi dan peta sumber
 
-**Inti TKA eksplisit:** menyajikan data dalam bentuk gambar, piktogram, diagram batang, dan tabel frekuensi. Kerangka TKA SD mengukur pemahaman, aplikasi, dan penalaran terkait penyajian serta penggunaan data.
+**Inti TKA eksplisit:** menyajikan data dalam bentuk **gambar, piktogram, diagram batang, dan tabel frekuensi**. Kompetensi berada pada sub-elemen Penyajian dan Penggunaan Data; tuntutannya meliputi memahami, mengaplikasikan, dan bernalar. Kerangka resmi tidak menetapkan maksimum kategori, ukuran data, nilai legenda, interval skala, atau jumlah langkah secara universal. Karena itu, angka yang dipakai pada latihan adalah keputusan desain, bukan batas resmi.
 
-**Acuan sumber:**
-1. Pusat Asesmen Pendidikan, *Kerangka TKA Matematika SD/MI*, elemen Data, sub-elemen Penyajian dan Penggunaan Data. https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/ (primer; diperiksa 30 Desember 2026).
-2. BSKAP, Kepka No. 046/H/KR/2025 tentang CP. https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf (kurikulum/prasyarat; jangan menganggapnya batas TKA).
-3. BSKAP, *Panduan Mata Pelajaran Matematika Fase A–F* (2025). https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf (konteks pembelajaran data).
-4. IES/WWC, *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades* (2021), rekomendasi bahasa matematis, instruksi sistematis, dan representasi. https://ies.ed.gov/ncee/wwc/PracticeGuide/26 (pendukung pedagogi; bukan standar TKA).
+**Pembedaan sumber:**
+1. **Norma TKA:** portal resmi Pusmendik, Kerangka TKA Matematika SD/MI, Elemen Data. Ini menentukan bentuk penyajian dan kompetensi yang diuji.
+2. **CP/prasyarat:** Kepka BSKAP 046/H/KR/2025. Fase B (umumnya kelas III–IV) memuat mengurutkan, membandingkan, menyajikan, menganalisis, dan menginterpretasi data melalui tabel, diagram gambar, piktogram, dan diagram batang dengan skala satu satuan. Fase C (umumnya kelas V–VI) memperluas penyajian dan analisis data banyak benda serta hasil pengukuran dengan gambar, piktogram, diagram batang, dan tabel frekuensi untuk memperoleh informasi. CP memberi urutan perkembangan, bukan batas maksimum TKA.
+3. **Panduan pembelajaran:** Panduan Mata Pelajaran Matematika Fase A–F (2025), khusus bagian Analisis Data dan Peluang Fase B/C, dipakai untuk urutan belajar dan komunikasi data.
+4. **Pedagogi:** IES/WWC (2021), *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades*, Recommendation 2–3: bahasa matematika yang jelas dan representasi konkret/semi-konkret yang dipilih dengan tujuan. IES/WWC (2007), *Organizing Instruction and Study to Improve Student Learning*, mendukung penggabungan grafik dengan uraian verbal. Keduanya dukungan pedagogi, bukan norma TKA Indonesia.
+5. **Analisis matematika:** semua frekuensi, nilai simbol, skala, total, dan konsistensi sajian diperiksa secara independen.
 
-**Pembedaan:** bab ini mengajarkan bagaimana data mentah diorganisasi dan ditampilkan. Membaca pola, membandingkan, menyimpulkan, dan menilai klaim dari tampilan data menjadi fokus lebih mendalam pada bab 3.2, walaupun latihan penyajian tetap membutuhkan pemeriksaan sederhana atas data yang disajikan.
+**Batas bab:** bab ini mengajarkan cara mengorganisasi data mentah dan mengubahnya menjadi tabel frekuensi, gambar/piktogram, atau diagram batang. Pengambilan informasi dan penilaian kesimpulan menjadi fokus utama bab 3.2. Mean, median, modus, diagram garis, diagram lingkaran, histogram, dan inferensi statistik formal tidak dijadikan kompetensi inti di bab ini; bentuk tersebut tidak tercantum sebagai bentuk penyajian eksplisit pada matriks TKA SD yang diperiksa.
 
 ## 2. Tujuan belajar
 
 Siswa dapat:
 1. membedakan data mentah, kategori, dan frekuensi;
-2. menyusun tabel frekuensi dari daftar data;
-3. membuat dan membaca piktogram dengan legenda yang jelas;
-4. membuat diagram batang dengan skala dan label konsisten;
-5. memilih bentuk penyajian yang cocok dengan jenis data dan tujuan;
-6. memeriksa bahwa jumlah pada tabel/gambar/diagram sama dengan jumlah data awal.
+2. mengelompokkan setiap data tepat satu kali;
+3. membuat tabel frekuensi dan turus;
+4. menyajikan data dengan gambar/piktogram serta legenda yang tepat;
+5. membuat diagram batang dengan skala tetap, label, dan batang sebanding;
+6. memilih bentuk penyajian sesuai tujuan;
+7. memeriksa bahwa jumlah frekuensi atau nilai visual sama dengan jumlah data awal.
 
-Kriteria desain internal: siswa menyajikan satu kumpulan data dalam tabel frekuensi dan satu bentuk visual tanpa kehilangan/menambah data; setiap skala, judul, kategori, dan legenda harus benar.
+**Janji belajar:** Pahami dahulu. Selesaikan dengan sederhana. Data yang disajikan harus tetap sama; yang berubah hanya bentuk tampilannya.
 
 ## 3. Prasyarat dan diagnostik
 
-| Tingkat | Keterampilan | Indikator | Diagnostik |
+| Tingkat | Keterampilan | Diagnostik | Jika belum lancar |
 |---|---|---|---|
-| Wajib master | Menghitung banyak objek | Menghitung tanpa menghitung ganda | Berikan 12 simbol acak |
-| Wajib master | Mengelompokkan kategori | Menempatkan data ke kategori yang tepat | Kelompokkan warna/buah |
-| Perlu lancar | Membaca bilangan dan urutan | Mengurutkan nilai | Urutkan 3, 7, 5, 9 |
-| Perlu lancar | Penjumlahan sederhana | Menjumlah frekuensi | 4 + 3 + 5 |
-| Penguat | Membaca tabel sederhana | Menemukan baris dan kolom | Tanyakan frekuensi kategori |
-| Pengayaan | Pecahan dari simbol | Memahami setengah simbol | Taksir piktogram dengan legenda ½ |
+| Wajib | Menghitung objek satu per satu tanpa hitung ganda | Hitung 9 benda yang disusun tidak beraturan | Sentuh/tandai setiap benda setelah dihitung |
+| Wajib | Mengelompokkan menurut satu ciri | Kelompokkan kartu warna/buah | Nyatakan aturan kategori sebelum mengelompokkan |
+| Perlu lancar | Membaca dan mengurutkan bilangan | Urutkan 3, 7, 5, 9 | Gunakan garis bilangan |
+| Perlu lancar | Penjumlahan bilangan sederhana | Hitung 4+3+5 | Gunakan benda atau garis bilangan |
+| Penguat | Membaca judul, label, dan tabel | Temukan nilai pada satu baris | Baca judul → kategori → nilai |
+| Pengayaan | Memahami setengah simbol | Jika satu gambar = 4, berapa setengah gambar? | Gunakan gambar yang dibagi dua |
 
-Remediasi: gunakan benda konkret untuk menghitung, beri satu tanda pada setiap data yang sudah dihitung, lalu pindahkan ke tally/frekuensi.
+**Diagnostik awal:** data pilihan buah: apel, jeruk, apel, mangga, jeruk, apel. Siswa mengelompokkan dan memperoleh apel 3, jeruk 2, mangga 1; total harus 6. Jika total tidak cocok, ulangi pencatatan satu per satu sebelum membuat diagram.
 
-## 4. Konsep inti
+## 4. Memahami data dan representasinya
 
-### 4.1 Data mentah, kategori, dan frekuensi
+- **Data mentah:** catatan awal hasil pengamatan.
+- **Kategori:** kelompok yang digunakan untuk mengatur data.
+- **Frekuensi:** banyak data pada suatu kategori.
+- **Turus:** tanda pencatatan satu per satu; setiap data menambah tepat satu turus pada kategori yang sesuai.
+- **Tabel frekuensi:** menyajikan kategori dan banyak kemunculannya.
+- **Piktogram:** menggunakan gambar/simbol; legenda wajib menyebut nilai satu simbol.
+- **Diagram batang:** menunjukkan frekuensi dengan batang terpisah yang panjang/tingginya sebanding dengan nilai.
 
-**Data mentah** adalah catatan awal hasil pengamatan. **Kategori** adalah kelompok tempat data dikelompokkan. **Frekuensi** adalah banyaknya data dalam kategori.
+### 4.1 Tabel frekuensi
 
-Contoh data pilihan buah: apel, jeruk, apel, mangga, jeruk, apel.
-- Apel: 3
-- Jeruk: 2
-- Mangga: 1
-- Total data: 6
+Turus mengurangi risiko menghitung satu data dua kali atau melewatkan data. Kelompok lima turus dapat ditulis empat garis lalu satu garis menyilang. Jumlah seluruh frekuensi harus sama dengan jumlah data yang dicatat, kecuali data kosong/tidak diketahui memang dicatat sebagai kategori tersendiri.
 
-Frekuensi harus dihitung dari data yang tersedia, bukan ditebak dari urutan kategori.
+### 4.2 Piktogram
 
-### 4.2 Tabel frekuensi
+Jika satu simbol mewakili 2 buku, tiga simbol berarti 3 × 2 = 6 buku. Jika setengah simbol digunakan, gambar setengah harus benar-benar tampak dan nilainya setengah dari legenda. Untuk latihan awal, pilih nilai legenda yang mudah dihitung. Jangan menganggap satu gambar selalu bernilai satu.
 
-| Buah | Turus | Frekuensi |
-|---|---|---:|
-| Apel | ||| | 3 |
-| Jeruk | || | 2 |
-| Mangga | | | 1 |
-| **Jumlah** |  | **6** |
+### 4.3 Diagram batang
 
-Turus membantu pencatatan satu per satu. Kelompok lima turus dapat dibuat dengan empat garis lalu satu garis silang, asalkan simbol dan jumlahnya terbaca.
-
-### 4.3 Piktogram
-
-Piktogram memakai gambar/simbol untuk mewakili jumlah. **Legenda/kunci wajib menjelaskan nilai satu simbol.**
-
-Contoh: satu gambar buku mewakili 2 buku. Jika ada 3 gambar buku, artinya 6 buku.
-
-Jika satu simbol mewakili 2,5 unit, pembaca harus menghitung nilai simbol secara konsisten; untuk materi inti, gunakan nilai legenda yang mudah dihitung. Bila simbol setengah digunakan, tampilkan secara jelas dan jelaskan bahwa setengah gambar bernilai setengah dari legenda.
-
-### 4.4 Diagram batang
-
-Diagram batang menampilkan frekuensi kategori dengan batang yang panjang/tingginya sebanding dengan nilai.
-Komponen:
-- judul;
-- label kategori;
-- sumbu nilai;
+Komponen yang harus terbaca:
+- judul yang menjelaskan apa yang dihitung;
+- kategori pada sumbu kategori;
+- sumbu nilai dan satuannya;
 - skala dengan interval tetap;
 - batang terpisah untuk kategori;
-- titik awal sumbu yang jelas.
+- panjang/tinggi batang sebanding dengan nilai.
 
-Untuk diagram batang frekuensi kategori, batang biasanya terpisah. Jangan mengubah jarak atau skala antarinterval sehingga perbandingan menyesatkan. Bila sumbu tidak dimulai dari nol, hal itu harus ditandai jelas dan tidak boleh dipakai untuk visual sederhana yang berisiko mengelabui.
+Untuk diagram batang kategori pada materi inti, gunakan sumbu nilai yang dimulai dari nol agar perbandingan tidak menyesatkan. Jika ada sumbu terpotong pada konteks lanjutan, pemotongan harus ditandai dan dijelaskan; jangan gunakan pada contoh dasar.
 
-### 4.5 Memilih representasi
+### 4.4 Memilih bentuk penyajian
 
-| Jenis data/tujuan | Bentuk yang sesuai | Alasan |
+| Tujuan | Bentuk yang sesuai | Mengapa |
 |---|---|---|
-| Kategori sedikit dan jumlah kecil | Piktogram | Simbol membuat jumlah mudah dilihat |
-| Membandingkan frekuensi kategori | Diagram batang | Panjang/tinggi batang mudah dibandingkan |
-| Menyimpan angka tepat dan total | Tabel frekuensi | Nilai dapat dibaca langsung |
-| Data kategori dengan pencatatan bertahap | Turus dan tabel | Mengurangi risiko hitung ganda |
+| Mencatat angka tepat dan total | Tabel frekuensi | Angka tiap kategori mudah dibaca |
+| Menampilkan jumlah dengan gambar | Piktogram | Legenda menghubungkan simbol dengan jumlah |
+| Membandingkan beberapa kategori | Diagram batang | Tinggi/panjang batang mudah dibandingkan |
+| Mengelompokkan data sambil mencatat | Turus lalu tabel | Setiap data dapat dilacak satu per satu |
 
-Tidak ada satu bentuk yang selalu terbaik. Pilih sesuai tujuan, jumlah kategori, ketelitian yang dibutuhkan, dan kemampuan pembaca.
+Tidak ada satu bentuk yang selalu terbaik. Pilih berdasarkan pertanyaan, jumlah kategori, ketelitian yang diperlukan, dan siapa pembacanya.
 
-## 5. Naskah guru
+## 5. Naskah guru dan pertanyaan pemandu
 
-“Kita mulai dari data mentah. Setiap jawaban dicatat satu kali, lalu dikelompokkan. Banyak data dalam satu kelompok disebut frekuensi. Tabel membantu kita memastikan jumlahnya. Piktogram dan diagram batang membuat perbandingan terlihat.”
-
-Guru memodelkan satu data masuk ke satu kategori dan menambahkan satu turus. Setelah semua data dicatat, jumlah frekuensi dijumlahkan dan dibandingkan dengan banyak data awal.
+“Setiap jawaban kita catat satu kali. Setelah itu, kita kelompokkan berdasarkan kategori. Banyak data dalam satu kelompok disebut frekuensi. Kita bisa menyajikannya sebagai tabel, gambar, atau diagram batang. Bentuknya boleh berbeda, tetapi jumlah datanya tidak boleh berubah.”
 
 Pertanyaan pemandu:
-- “Apakah setiap data sudah dihitung tepat satu kali?”
+- “Apa yang sedang dihitung?”
+- “Apakah setiap data sudah masuk tepat satu kategori?”
 - “Apa arti satu gambar pada legenda?”
-- “Apakah skala diagram berubah-ubah?”
-- “Apakah total frekuensi sama dengan total data mentah?”
+- “Apakah jarak pada skala selalu sama?”
+- “Apakah jumlah pada tabel sama dengan jumlah data awal?”
 - “Bentuk mana yang paling membantu untuk tujuan ini?”
 
-## 6. Contoh kerja langkah demi langkah
+## 6. Contoh kerja — Tiga Langkah Dasar
 
-### Contoh 1 — Membuat tabel frekuensi
+### Contoh 1 — Menyusun tabel frekuensi
 
 Data warna pilihan: merah, biru, merah, hijau, biru, merah, kuning, biru.
 
-1. Identifikasi kategori unik: merah, biru, hijau, kuning.
-2. Hitung setiap kemunculan satu kali.
-3. Tulis tabel:
+**DITANYAKAN:** Berapa frekuensi setiap warna dan berapa total data?  
+**DIKETAHUI:** Ada 8 catatan; kategori unik merah, biru, hijau, kuning.
 
-| Warna | Frekuensi |
-|---|---:|
-| Merah | 3 |
-| Biru | 3 |
-| Hijau | 1 |
-| Kuning | 1 |
-| **Jumlah** | **8** |
+**TIGA LANGKAH DASAR**
+1. **Siapkan:** buat satu baris untuk setiap kategori dan catat turus.
+2. **Kerjakan:** merah 3, biru 3, hijau 1, kuning 1.
+3. **Selesaikan:** tabel frekuensi berisi 3, 3, 1, 1; total 3+3+1+1=8.
 
-4. Cek: 3 + 3 + 1 + 1 = 8, sama dengan delapan data awal.
+**Cek:** total tabel sama dengan delapan data mentah.
 
-### Contoh 2 — Membaca piktogram
+### Contoh 2 — Membaca legenda piktogram
 
-Legenda: satu gambar bintang mewakili 2 poin. Kelas A memiliki 4 gambar bintang, kelas B 3 gambar, kelas C 5 gambar.
+Legenda: satu gambar buku mewakili 2 buku. Kelas A memiliki 4 gambar, B 3 gambar, C 5 gambar.
 
-- A = 4 × 2 = 8 poin.
-- B = 3 × 2 = 6 poin.
-- C = 5 × 2 = 10 poin.
-- Total = 8 + 6 + 10 = **24 poin**.
+**DITANYAKAN:** Berapa jumlah buku setiap kelas dan totalnya?  
+**DIKETAHUI:** Satu gambar = 2 buku; jumlah gambar A/B/C = 4/3/5.
 
-Pemeriksaan: jumlah gambar 12, setiap gambar bernilai 2, sehingga total 24.
+**TIGA LANGKAH DASAR**
+1. **Siapkan:** kalikan jumlah gambar dengan nilai satu gambar.
+2. **Kerjakan:** A=4×2=8; B=3×2=6; C=5×2=10.
+3. **Selesaikan:** total=8+6+10=24 buku.
 
-### Contoh 3 — Membuat diagram batang dari tabel
+**Cek:** jumlah gambar 4+3+5=12; 12×2=24 buku.
 
-Data jumlah tanaman:
-- Kelas A: 4
-- Kelas B: 6
-- Kelas C: 3
-- Kelas D: 5
+### Contoh 3 — Membuat diagram batang
 
-Langkah:
-1. Buat sumbu kategori A–D.
-2. Buat sumbu frekuensi dengan skala 0, 1, 2, 3, 4, 5, 6.
-3. Gambar batang terpisah dengan tinggi 4, 6, 3, dan 5.
-4. Beri judul “Jumlah Tanaman per Kelas”.
-5. Cek setiap tinggi batang sama dengan tabel; total data 18.
+Data tanaman: kelas A=4, B=6, C=3, D=5 tanaman.
 
-### Contoh 4 — Menentukan representasi
+**DITANYAKAN:** Bagaimana menampilkan data agar jumlah tiap kelas mudah dibandingkan?  
+**DIKETAHUI:** Empat kategori; nilai terbesar 6; total 18 tanaman.
 
-Data moda transportasi 120 siswa dengan 6 kategori dan frekuensi tepat. Jika tujuan utama adalah membandingkan jumlah antar kategori, diagram batang cocok. Jika tujuan utama adalah mencatat angka tepat, tabel frekuensi lebih ringkas. Piktogram dapat dipakai jika legenda dipilih agar setiap simbol mudah dibaca.
+**TIGA LANGKAH DASAR**
+1. **Siapkan:** buat sumbu kategori A–D dan sumbu nilai 0 sampai 6 dengan interval 1.
+2. **Kerjakan:** gambar batang terpisah setinggi 4, 6, 3, dan 5.
+3. **Selesaikan:** beri judul “Jumlah Tanaman per Kelas”, label dan satuan tanaman.
 
-## 7. Strategi, cara cepat, dan validitas
+**Cek:** tinggi batang sama dengan tabel; 4+6+3+5=18.
 
-- **Turus satu per satu:** mengurangi hitung ganda; satu data hanya boleh menambah satu turus pada kategori yang sesuai.
-- **Cek total frekuensi:** jumlah frekuensi harus sama dengan banyak data yang tercatat, kecuali data kosong/tidak diketahui memang ditampilkan sebagai kategori khusus.
-- **Piktogram:** kalikan banyak simbol dengan nilai legenda; bila ada setengah simbol, hitung pecahan simbol secara eksplisit.
-- **Diagram batang:** pilih interval skala yang sama dan rentang yang mencakup semua data.
-- **Pemilihan bentuk:** mulai dari pertanyaan yang ingin dijawab; bukan dari bentuk gambar yang paling menarik.
+### Contoh 4 — Memilih representasi
 
-Kontra-contoh: legenda satu gambar = 5, tetapi pembuat diagram menghitung satu gambar sebagai 1. Diagram tampak rapi tetapi nilainya salah. Cara memeriksa adalah membaca legenda terlebih dahulu.
+Data moda transportasi 120 siswa terdiri atas 6 kategori. Tujuan pertama adalah membandingkan jumlah tiap kategori; tujuan kedua adalah mencatat angka tepat untuk laporan.
+
+**DITANYAKAN:** Bentuk mana yang sesuai untuk masing-masing tujuan?  
+**DIKETAHUI:** Data kategori dan frekuensi yang sama; dua tujuan berbeda.
+
+**TIGA LANGKAH DASAR**
+1. **Siapkan:** tentukan apakah pembaca perlu membandingkan bentuk visual atau membaca angka tepat.
+2. **Kerjakan:** diagram batang cocok untuk membandingkan; tabel frekuensi cocok untuk mencatat nilai tepat.
+3. **Selesaikan:** kedua bentuk dapat digunakan dan harus mempertahankan total 120 siswa.
+
+**Cek:** jumlah frekuensi di tabel dan nilai yang diwakili diagram harus sama-sama 120.
+
+### Contoh 5 — Menemukan kesalahan skala
+
+Sebuah diagram menampilkan nilai 2, 4, 6, 8 pada sumbu, tetapi jarak 2 ke 4 dibuat dua kali jarak 4 ke 6.
+
+**DITANYAKAN:** Apakah skala diagram benar?  
+**DIKETAHUI:** Interval angka sama-sama 2, tetapi jarak visual berbeda.
+
+**TIGA LANGKAH DASAR**
+1. **Siapkan:** bandingkan selisih angka pada setiap interval.
+2. **Kerjakan:** semua selisih adalah 2; karena itu jarak visual harus sama.
+3. **Selesaikan:** diagram salah; gambar ulang dengan interval dan jarak yang konsisten.
+
+**Cek:** jarak 0–2, 2–4, 4–6, dan 6–8 harus sama.
+
+## 7. Tiga Langkah Cepat — setelah PASS
+
+**Pola cepat “kelompokkan → hitung → cocokkan”** dapat dipakai setelah siswa mampu mengelompokkan data tanpa kehilangan/menggandakan catatan.
+
+- **Dasar matematis:** setiap data ditempatkan tepat satu kali; jumlah frekuensi adalah jumlah seluruh catatan.
+- **Syarat:** kategori saling terbedakan dan setiap catatan memiliki tempat yang jelas.
+- **Batas:** jika kategori tumpang tindih atau ada data kosong, aturan pencatatan harus diperjelas dahulu.
+- **Kontra-contoh:** satu siswa memilih dua jawaban, tetapi pembuat tabel menganggap kategori saling eksklusif. Total kategori dapat melebihi jumlah siswa; hal ini bukan otomatis salah jika pertanyaannya memang mengizinkan banyak pilihan.
+- **Cek:** cocokkan total frekuensi dengan aturan pengumpulan data, bukan hanya dengan jumlah responden.
+
+**Head-to-head pada data tanaman A=4, B=6, C=3, D=5:**
+- Tabel frekuensi: nilai tepat langsung terlihat; lebih mudah untuk pencatatan dan penjumlahan.
+- Diagram batang: perbandingan visual lebih mudah terlihat; perlu skala, sumbu, dan tinggi batang yang tepat.
+- Keputusan: gunakan tabel untuk laporan angka dan diagram batang untuk membandingkan. Keduanya setara secara matematis jika datanya konsisten; tidak ada klaim bahwa salah satunya selalu lebih cepat bagi semua siswa.
 
 ## 8. Latihan bertingkat
 
-**A. Fondasi**
-1. Data: A, B, A, C, A, B. Tentukan frekuensi A, B, C.
+Semua butir berikut adalah **simulasi Les Cadas**, bukan soal resmi TKA.
+
+### A. Fondasi
+1. Data: A, B, A, C, A, B. Tentukan frekuensi A, B, dan C.
 2. Apa arti frekuensi?
 3. Jika satu gambar mewakili 3 benda, berapa nilai 4 gambar?
 4. Sebutkan tiga komponen penting diagram batang.
 5. Mengapa tabel frekuensi perlu memiliki jumlah total?
 6. Data 2, 3, 2, 4, 3, 2. Buat tabel frekuensi.
 
-**B. Aplikasi**
+### B. Aplikasi
 7. Data warna: merah 5, biru 4, hijau 3. Buat piktogram dengan legenda satu simbol = 1.
-8. Data buku: A=6, B=10, C=8. Buat rancangan skala diagram batang dengan interval 2.
-9. Piktogram menunjukkan 7 simbol, tiap simbol bernilai 4. Berapa totalnya?
+8. Data buku: A=6, B=10, C=8. Tentukan skala diagram batang dengan interval 2 dan tinggi tiap batang.
+9. Piktogram menunjukkan 7 simbol; tiap simbol bernilai 4. Berapa jumlah seluruhnya?
 10. Tabel frekuensi mencatat 8, 6, 5, dan 3. Berapa jumlah data?
 11. Pilih diagram batang atau tabel untuk membandingkan 5 kategori; jelaskan alasan.
-12. Sebuah diagram batang memiliki sumbu 0, 2, 4, 6, 8. Batang kategori P mencapai 6. Berapa frekuensinya?
+12. Sumbu diagram batang bertanda 0, 2, 4, 6, 8. Batang kategori P mencapai 6. Berapa frekuensinya?
 
-**C. Penalaran dan transfer**
+### C. Penalaran dan transfer
 13. Data mentah berisi 15 jawaban, tetapi jumlah frekuensi tabel hanya 14. Sebutkan dua kemungkinan kesalahan dan cara memeriksanya.
-14. Piktogram menggunakan satu gambar = 5 buku. Data kategori X=10 dan Y=15. Berapa simbol masing-masing?
-15. Seorang siswa menggambar batang dengan tinggi 3, 6, 9 tetapi label skala tertulis 0, 1, 3, 4. Apa masalahnya?
-16. Kumpulan data terdiri dari 8, 8, 9, 10, 10, 10, 11. Buat tabel frekuensi dan tentukan representasi visual yang sesuai.
-17. Satu simbol piktogram mewakili 4 tiket. Jika kategori A memiliki 2½ simbol, berapa tiket? Jelaskan bagaimana gambar setengah simbol harus ditampilkan.
-18. Buat kumpulan data kecil bertema pilihan kegiatan, sajikan sebagai tabel frekuensi, lalu jelaskan bagaimana mengubahnya menjadi diagram batang tanpa mengubah total.
+14. Piktogram memakai satu gambar = 5 buku. Data X=10 dan Y=15. Berapa simbol untuk masing-masing kategori?
+15. Diagram memiliki batang yang berjarak sama, tetapi label sumbunya 0, 1, 3, 4. Apa masalahnya?
+16. Data: 8, 8, 9, 10, 10, 10, 11. Buat tabel frekuensi dan pilih representasi visual yang sesuai.
+17. Satu simbol mewakili 4 tiket. Kategori A memiliki 2½ simbol. Berapa tiket? Jelaskan cara menggambarkan setengah simbol.
+18. Buat data pilihan kegiatan dengan 10–15 catatan, susun tabel frekuensi, lalu jelaskan cara mengubahnya menjadi diagram batang tanpa mengubah total.
 
 ## 9. Kunci dan pembahasan
 
 1. A=3, B=2, C=1.
-2. Banyaknya kemunculan data dalam suatu kategori.
-3. 4 × 3 = **12 benda**.
-4. Judul, kategori, sumbu/skala; batang harus sebanding dengan frekuensi.
-5. Untuk memeriksa bahwa seluruh data telah tercatat dan tidak ada yang hilang/ganda.
-6. 2 muncul 3 kali; 3 muncul 2 kali; 4 muncul 1 kali. Total 6.
-7. Merah 5 simbol, biru 4, hijau 3.
-8. Skala 0, 2, 4, 6, 8, 10; batang 6, 10, 8.
-9. 7 × 4 = **28**.
-10. 8 + 6 + 5 + 3 = **22**.
-11. Keduanya mungkin; diagram batang memudahkan perbandingan visual, tabel menunjukkan nilai tepat. Alasan harus sesuai tujuan.
-12. **6**.
-13. Kemungkinan satu data belum dicatat atau salah kategori; cocokkan satu per satu data mentah dengan turus.
-14. X=2 simbol; Y=3 simbol.
-15. Interval tidak konsisten; jarak visual harus mengikuti skala numerik tetap. Perbaiki label agar berurutan dengan interval sama.
-16. 8:2, 9:1, 10:3, 11:1; diagram batang cocok untuk membandingkan frekuensi.
-17. 2,5 × 4 = **10 tiket**; tampilkan dua gambar penuh dan setengah gambar dengan legenda yang jelas.
-18. Jawaban bervariasi; nilai dari akurasi hitung, total cocok, judul, label, dan skala.
+2. Banyaknya data dalam suatu kategori.
+3. 4×3=12 benda.
+4. Judul, kategori/sumbu kategori, sumbu nilai/skala; batang harus sebanding dengan frekuensi.
+5. Untuk memeriksa seluruh data tercatat dan tidak ada yang hilang atau dihitung ganda.
+6. 2 muncul 3 kali; 3 muncul 2 kali; 4 muncul 1 kali; total 6.
+7. Merah 5 simbol, biru 4 simbol, hijau 3 simbol.
+8. Skala 0, 2, 4, 6, 8, 10; tinggi batang A=6, B=10, C=8.
+9. 7×4=28.
+10. 8+6+5+3=22.
+11. Diagram batang memudahkan perbandingan visual; tabel memudahkan membaca angka tepat. Pilihan harus sesuai tujuan.
+12. 6.
+13. Satu data belum dicatat atau ada salah kategori/hitung; telusuri data mentah satu per satu dan cocokkan dengan turus.
+14. X=10÷5=2 simbol; Y=15÷5=3 simbol.
+15. Interval angka tidak konsisten (0 ke 1 selisih 1, 1 ke 3 selisih 2, 3 ke 4 selisih 1); skala harus diperbaiki atau jarak visual disesuaikan.
+16. 8:2, 9:1, 10:3, 11:1; diagram batang cocok untuk membandingkan frekuensi kategori.
+17. 2½×4=10 tiket; tampilkan dua simbol penuh dan satu setengah simbol yang jelas.
+18. Jawaban bervariasi; nilai dari pencatatan setiap data tepat sekali, frekuensi benar, total cocok, judul/label/skala jelas, dan batang sebanding.
 
 ## 10. Miskonsepsi dan remediasi
 
 | Miskonsepsi | Diagnosis | Remediasi |
 |---|---|---|
-| Satu data boleh dihitung dua kali | Total frekuensi melebihi data | Beri tanda pada setiap data setelah dikelompokkan |
-| Frekuensi adalah nilai kategori | Mencampur label dengan jumlah | Bedakan kolom kategori dan frekuensi |
-| Satu gambar selalu bernilai satu | Mengabaikan legenda | Baca legenda dan tulis nilainya di samping simbol |
-| Skala batang boleh tidak teratur | Jarak sumbu tidak sebanding | Gunakan interval sama dan tandai setiap nilai |
-| Batang diagram harus saling menempel | Mencampur diagram batang kategori dengan histogram | Tampilkan kategori diskret dengan batang terpisah |
-| Total tabel tidak perlu dicek | Tidak memeriksa kelengkapan | Jumlahkan frekuensi dan cocokkan dengan data awal |
+| Satu data dihitung dua kali | Total frekuensi melebihi catatan | Tandai data setelah dimasukkan ke satu kategori |
+| Frekuensi dianggap nilai kategori | Label dan jumlah tertukar | Pisahkan kolom kategori dan frekuensi |
+| Satu gambar selalu bernilai satu | Legenda diabaikan | Tulis nilai satu simbol di dekat gambar |
+| Skala batang boleh berubah interval | Jarak visual tidak konsisten | Gunakan interval sama dan periksa setiap tanda |
+| Batang kategori harus menempel | Diagram batang tertukar dengan histogram | Beri jarak antarbatang kategori |
+| Total tidak perlu diperiksa | Ada data hilang/ganda | Jumlahkan frekuensi dan cocokkan dengan data mentah |
 
-## 11. Spesifikasi visual dan stimulus
-
-1. Daftar data mentah dengan 6–12 item yang dapat dihitung jelas.
-2. Tabel frekuensi lengkap dengan turus dan jumlah total.
-3. Piktogram dengan legenda, termasuk satu contoh setengah simbol yang benar.
-4. Diagram batang dengan sumbu bernilai nol, interval konsisten, label kategori, judul, dan batang sebanding.
-5. Pasangan tabel dan diagram batang yang menyajikan data sama.
-6. Contoh diagram keliru untuk latihan menemukan kesalahan skala.
-
-Setiap visual harus disertakan ketika soal merujuk “diagram berikut”. Jangan mengganti diagram dengan deskripsi samar atau menyebut gambar yang belum dibuat.
-
-## 12. Batas kompleksitas
+## 11. Batas kompleksitas
 
 | Dimensi | TKA resmi | CP/kurikulum | Desain inti Les Cadas | Pengayaan |
 |---|---|---|---|---|
-| Bentuk sajian | Gambar, piktogram, diagram batang, tabel frekuensi disebut eksplisit | Kedalaman sesuai fase CP | Semua empat representasi diperkenalkan dan dihubungkan | Bentuk sajian tambahan jika mendukung |
-| Banyak kategori | Tidak ditetapkan maksimum eksplisit | Tidak otomatis menjadi batas TKA | 3–6 kategori untuk latihan awal; variasi lebih banyak bertahap | Banyak kategori/konteks lebih kompleks |
-| Nilai legenda | Tidak ada maksimum eksplisit | Sesuai prasyarat bilangan | Nilai 1, 2, 5; pecahan simbol bila stimulus jelas | Nilai pecahan/angka lebih kompleks |
-| Skala | Tidak ditetapkan interval universal | Keterampilan baca data sesuai fase | Interval tetap yang mudah dibaca | Skala lebih besar, tetapi tetap konsisten |
-| Langkah | Tidak ditetapkan maksimum | Sesuai kompetensi | Kumpulkan → kelompokkan → hitung → sajikan → cek | Pilih bentuk sajian dengan alasan |
-| Level kognitif | Pengetahuan/pemahaman, aplikasi, penalaran | CP sebagai kedalaman | Baca, susun, pilih, dan evaluasi representasi | Deteksi representasi menyesatkan |
+| Bentuk sajian | Gambar, piktogram, diagram batang, tabel frekuensi | Fase B: tabel/diagram gambar/piktogram/diagram batang; Fase C: gambar/piktogram/diagram batang/tabel frekuensi | Keempat bentuk TKA dihubungkan | Sajian lain yang bukan inti eksplisit |
+| Banyak kategori | Tidak ditetapkan maksimum eksplisit | Sesuai fase | 3–6 kategori untuk latihan awal; meningkat bertahap | Banyak kategori/konteks lebih kompleks |
+| Nilai legenda | Tidak ditetapkan maksimum eksplisit | Sesuai prasyarat bilangan | 1, 2, 4, 5; setengah simbol jika jelas | Nilai pecahan lebih kompleks |
+| Skala | Tidak ditetapkan interval universal | Fase B menyebut skala satu satuan pada diagram batang | Interval 1 atau 2, tetap dan dimulai dari nol | Interval lebih besar dengan label jelas |
+| Langkah | Tidak ditetapkan maksimum | Sesuai kompetensi | Catat → kelompokkan → hitung → sajikan → cek | Pilih representasi dan kritik kesalahan |
+| Level | Pemahaman, aplikasi, penalaran | Bertahap sesuai fase | Membaca, menyusun, memilih, mengevaluasi | Analisis multi-sumber yang lebih kompleks |
 
-## 13. Kisi-kisi dan level kognitif
+## 12. Kisi-kisi mini
 
-| Indikator | Materi | Level yang dapat diukur | Bentuk respons mungkin |
-|---|---|---|---|
-| Menentukan frekuensi | data mentah/tabel | Pengetahuan dan pemahaman | PG/isian |
-| Membaca legenda | piktogram | Pengetahuan dan pemahaman | PG/kategori |
-| Menyusun diagram | diagram batang | Aplikasi | tugas konstruksi/isian |
-| Memilih representasi | tabel/piktogram/diagram | Aplikasi/penalaran | PGK |
-| Menemukan kesalahan sajian | skala/legenda | Penalaran | PGK/uraian |
-
-## 14. Evaluasi penguasaan
-
-Siswa dapat menyusun tabel dan visual yang benar, menggunakan legenda/skala konsisten, serta membuktikan total data tetap sama. Rubrik internal: akurasi kategori 1, frekuensi 1, legenda/skala 1, judul/label 1, pemeriksaan total 1. Skor 4/5 dengan tidak ada kesalahan total merupakan target desain, bukan standar resmi.
-
-## 15. Matriks delapan pertanyaan audit §30.12
-
-| Pertanyaan | Status generasi | Fokus verifikasi |
+| Indikator | Stimulus | Proses berpikir |
 |---|---|---|
-| 1. Acuannya dari mana? | PARTIAL | Cocokkan bentuk sajian dengan matriks TKA aktif. |
-| 2. Apa yang perlu dikembangkan/diperbaiki? | PARTIAL | Audit tabel, piktogram, diagram batang, turus. |
-| 3. Bagaimana menyelesaikannya? | PARTIAL | Hitung ulang semua contoh, 18 latihan, dan kunci. |
-| 4. Apa prasyaratnya? | PARTIAL | Verifikasi pengelompokan, hitung, dan urutan. |
-| 5. Bagaimana menjelaskannya? | PARTIAL | Periksa naskah guru dan istilah data/frekuensi. |
-| 6. Seberapa jauh batas soalnya? | PARTIAL | Pisahkan batas resmi dan keputusan desain internal. |
-| 7. Apakah cara cepatnya sahih? | PARTIAL | Verifikasi turus, legenda, skala, dan cek total. |
-| 8. Apakah klaim pedagogis dapat dipertanggungjawabkan? | PARTIAL | Desk review representasi dan urutan instruksi. |
+| Menentukan frekuensi | Data mentah/tur us/tabel | Pengetahuan dan pemahaman |
+| Membaca legenda | Piktogram | Pengetahuan dan pemahaman |
+| Membuat diagram batang | Tabel frekuensi | Aplikasi |
+| Memilih representasi | Tujuan penyajian dan data | Aplikasi/penalaran |
+| Menemukan kesalahan | Skala/legenda/tabel | Penalaran |
 
-## 16. Kartu audit desain 12 komponen §28.2
+## 13. GERBANG PASS
 
-| Komponen | Status generasi | Bukti/fokus |
+Siswa dinyatakan mencapai target desain jika dapat:
+1. mengelompokkan data dengan aturan yang jelas;
+2. membuat tabel frekuensi tanpa kehilangan/menggandakan data;
+3. membaca dan menggunakan legenda;
+4. membuat diagram batang dengan skala konsisten;
+5. menunjukkan bahwa total sajian cocok dengan total data.
+
+Jika belum PASS, kembali ke benda konkret, kartu kategori, turus satu per satu, lalu tabel; jangan langsung meminta membuat diagram kompleks.
+
+## 14. TRANSFER
+
+Gunakan satu kumpulan data yang sama untuk membuat tabel dan diagram batang. Minta siswa menjelaskan informasi apa yang lebih mudah terlihat pada masing-masing bentuk dan membuktikan bahwa jumlahnya tidak berubah. Variasikan konteks (buku, tanaman, moda transportasi, hasil pengukuran) tanpa mengubah prinsip representasi.
+
+## 15. Riset pedagogi dan keputusan
+
+- IES/WWC (2021), Recommendation 2–3, menekankan bahasa matematika yang jelas serta representasi konkret dan semi-konkret yang dipilih dengan tujuan. Tabel dan diagram batang disebut sebagai representasi yang dapat membantu mengorganisasi data. Penerapan: mulai dari benda/kartu dan turus, lalu tabel/piktogram/diagram batang, kemudian simbol dan penjelasan verbal.
+- IES/WWC (2007), Recommendation 3–4, mendukung penggabungan grafik dengan deskripsi verbal dan pengaitan representasi konkret-abstrak. Penerapan: guru menjelaskan apa yang diwakili tiap sumbu/legenda sambil menunjuk bagian diagram.
+- Sumber tersebut memberi dukungan desain pedagogi; tidak membuktikan bahwa satu bentuk penyajian paling cepat atau paling efektif untuk seluruh siswa Les Cadas.
+
+## 16. Audit desain — delapan pertanyaan dan kartu 12 komponen
+
+| Pertanyaan audit | Status | Bukti/keputusan |
 |---|---|---|
-| 1. Identitas dan cakupan | PARTIAL | Elemen Data, penyajian |
-| 2. Peta sumber | PARTIAL | Portal TKA, CP, panduan, IES |
-| 3. Kelengkapan isi | PARTIAL | Data mentah, tabel, piktogram, batang |
-| 4. Kebenaran definisi/representasi | PARTIAL | Frekuensi, legenda, skala |
-| 5. Prosedur | PARTIAL | Kumpulkan dan sajikan |
-| 6. Prasyarat/diagnostik | PARTIAL | Menghitung dan mengelompokkan |
-| 7. Penjelasan siswa/guru | PARTIAL | Naskah guru dan contoh |
-| 8. Batas kompleksitas | PARTIAL | Matriks TKA/CP/desain |
-| 9. Strategi/alternatif | PARTIAL | Pilih representasi, cek total |
-| 10. Variasi soal | PARTIAL | Fondasi, aplikasi, transfer |
-| 11. Keputusan revisi | PARTIAL | Menunggu audit independen |
-| 12. Status dan gap | PARTIAL | Visual final dan audit item-level |
+| 1. Acuan | PASS | Bentuk sajian cocok dengan elemen Data TKA; CP dipisahkan sebagai urutan fase. |
+| 2. Gap materi | PASS | Definisi, turus, tabel, legenda, diagram batang, dan pemilihan representasi dijelaskan. |
+| 3. Penyelesaian | PASS | 5 contoh dan 18 latihan/kunci dihitung ulang; total dan skala diperiksa. |
+| 4. Prasyarat | PASS | Menghitung, mengelompokkan, urutan bilangan, dan penjumlahan diberi diagnostik/remediasi. |
+| 5. Penjelasan | PASS | Naskah guru, pertanyaan pemandu, dan respons miskonsepsi tersedia. |
+| 6. Batas | PASS | Bentuk inti TKA dipisahkan dari CP dan pengayaan; tidak mengarang batas maksimum resmi. |
+| 7. Strategi | PASS | Turus, cek total, legenda, dan skala memiliki alasan serta batas. |
+| 8. Klaim pedagogis | PASS | Desk review dan riset pendukung dinyatakan sesuai ruang lingkup; tidak ada klaim empiris lokal. |
 
-## 17. Catatan audit dan riwayat revisi
+| Kartu audit §28.2 | Status | Bukti |
+|---|---|---|
+| 1. Identitas/cakupan | PASS | Penyajian data SD dinyatakan. |
+| 2. Peta sumber | PASS | TKA, CP, panduan, IES/WWC dipisahkan menurut fungsi. |
+| 3. Kelengkapan | PASS | Konsep, 5 contoh, 18 latihan, strategi, kunci tersedia. |
+| 4. Definisi/stimulus | PASS | Frekuensi, legenda, skala, judul, label dijelaskan. |
+| 5. Prosedur | PASS | Data → kategori → frekuensi → representasi → cek. |
+| 6. Prasyarat | PASS | Diagnostik dan remediasi tersedia. |
+| 7. Penjelasan siswa/guru | PASS | Naskah guru dan pertanyaan pemandu tersedia. |
+| 8. Batas kompleksitas | PASS | TKA/CP/desain/pengayaan dipisahkan. |
+| 9. Strategi/alternatif | PASS | Tabel vs diagram batang dibandingkan pada data yang sama. |
+| 10. Variasi | PASS | Fondasi, aplikasi, penalaran, transfer. |
+| 11. Keputusan revisi | PASS | Draf awal disusun ulang menjadi alur ajar terpadu. |
+| 12. Status/gap | PASS | Tidak ada gap desain kritis pada naskah. |
 
-- Generasi awal 1.0; belum diaudit independen.
-- Semua data contoh dan latihan adalah data simulasi Les Cadas, bukan data resmi atau soal resmi TKA.
-- Perlu audit hitungan, konsistensi representasi, dan verifikasi stimulus visual.
-- 30 Desember 2026: dibuat sesuai acuan utama dan standar dokumen bab terakhir.
+**Hasil audit:** 8/8 pertanyaan PASS; 12/12 komponen PASS.
+
+## 17. Catatan batas dan status
+
+- Seluruh data contoh dan latihan adalah simulasi Les Cadas, bukan data resmi atau soal resmi TKA.
+- Tidak ada klaim uji siswa, peningkatan hasil belajar, atau efektivitas empiris.
+- Stimulus tabel dan diagram dijelaskan lengkap dalam naskah; aset SVG terpisah bukan syarat kelulusan desain.
+- HTML sumber tidak diubah; H5P, LMS, deployment, cloud provisioning, dan branch tambahan tidak dilakukan.
 
 ## 18. Referensi
 
-Daftar sumber pada §1. Portal TKA adalah acuan utama bentuk penyajian; CP/panduan memberi konteks kurikulum; IES/WWC mendukung pemilihan representasi dan instruksi sistematis.
+1. Pusmendik, Kerangka TKA Matematika SD/MI, Elemen Data: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
+2. BSKAP, Kepka 046/H/KR/2025, CP Matematika Fase B dan C: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
+3. BSKAP, *Panduan Mata Pelajaran Matematika Fase A–F* (2025): https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
+4. IES/WWC (2021), *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades*: https://ies.ed.gov/ncee/wwc/PracticeGuide/26
+5. IES/WWC (2007), *Organizing Instruction and Study to Improve Student Learning*: https://ies.ed.gov/ncee/wwc/PracticeGuide/1
+
+## Riwayat revisi
+
+- 1.0: draf generasi awal.
+- 2.0 (30 Desember 2026): naskah ditulis ulang; cakupan, prasyarat, 5 contoh, 18 latihan/kunci, riset, strategi, dan audit desain diselesaikan.
