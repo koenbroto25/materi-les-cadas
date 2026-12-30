@@ -102,7 +102,7 @@ Jadi 35% = 7/20.
 ### Contoh 4 — pecahan dengan desimal berhingga
 Ubah 3/8 menjadi desimal dan persen.
 1. 3 ÷ 8 = 0,375.
-2. 0,375 × 100% = 37,5%.
+2. 0,375 × 100 = 37,5, sehingga 0,375 = 37,5%.
 3. Pemeriksaan: 37,5/100 = 0,375.
 Jadi 3/8 = 0,375 = 37,5%.
 
