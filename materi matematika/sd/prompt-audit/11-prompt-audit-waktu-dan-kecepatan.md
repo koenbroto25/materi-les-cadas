@@ -12,9 +12,8 @@ Audit secara independen kebenaran matematika, cakupan TKA/CP, kedalaman penjelas
 ## Batas tindakan dan ruang lingkup
 
 - Audit langsung dokumen hasil revisi. Tidak perlu provenance tracking atau rekonsiliasi HTML.
-- Uji siswa, pilot, dan evaluasi efektivitas lapangan bukan bagian audit dan bukan blocker.
 - Tidak boleh membuat klaim empiris tanpa bukti.
-- Jangan mengubah HTML sumber, membuat branch lain, deploy, membuat H5P, atau provision cloud.
+- Jangan membuat branch lain, deploy, membuat H5P, atau provision cloud.
 - Jangan membuat laporan audit terpisah; catatan dan revisi berada di dokumen materi.
 
 ## Sumber yang wajib diperiksa
@@ -88,4 +87,4 @@ Nilai dengan bukti:
 - **LULUS AUDIT DESAIN:** seluruh gap kritis tertutup dan semua contoh/latihan/kunci telah diperiksa.
 - **BELUM LULUS:** masih ada kesalahan hitung, kalender ambigu, satuan salah, model kecepatan tidak tepat, atau penjelasan belum memadai.
 
-Fetch ulang materi dan prompt dari `main`; pastikan branch hanya `main` dan tidak ada ketentuan provenance HTML atau uji siswa yang dijadikan blocker.
+Fetch ulang materi dan prompt dari `main`; pastikan branch hanya `main`, seluruh pemeriksaan substantif tercatat, dan status akhir sesuai bukti.
