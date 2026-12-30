@@ -191,3 +191,67 @@ Bentuk yang mungkin relevan: PG dan bentuk respons lain yang ditetapkan kerangka
 **QA awal:** contoh 24 × 15 = 360; 156 ÷ 12 = 13; 48 ÷ 7 = 6 sisa 6; 28 + 36 + 32 = 96; 96 × 3 = 288; 288 ÷ 24 = 12 telah dihitung ulang. Latihan dan kunci pada dokumen ini diperiksa secara aritmetis saat penyusunan, tetapi belum menjalani audit independen formal per butir.
 
 **Status gerbang:** DRAF DIBUAT; belum lulus audit rinci per bab, belum verifikasi HTML mentah/orisinal, belum uji siswa. Tidak ada klaim efektivitas atau waktu.
+
+
+---
+
+## 14. Addendum standar terbaru §30.12 — revisi 0.2
+
+> Status: **DRAF REVISI TERSTRUKTUR — belum lulus audit desain dan belum diuji pada siswa.**
+
+### 1. Acuan dan fungsi sumber
+- Normatif TKA: Perka BSKAP 047/H/AN/2025 (https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf) dan portal resmi SD (https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/); dipakai untuk kompetensi eksplisit, bukan menebak batas digit.
+- Kurikulum: CP Matematika Fase C, Kepka BSKAP 046/H/KR/2025 (https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf); konteks CP, bukan batas maksimum TKA.
+- Pedagogi: Panduan Mata Pelajaran Matematika 2025 (https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf); IES/WWC https://ies.ed.gov/ncee/WWC/PracticeGuide/15/Published; EEF https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3. Referensi pendukung, bukan aturan TKA Indonesia.
+
+### 2. Provenance materi awal HTML
+Sumber: materi matematika/rangkuman materi tka matematika SD.html, subbab 0.4. Peta berikut ditelusuri dari teks hasil ekstraksi/salinan repo. Kesamaan dengan HTML mentah/orisinal **belum diverifikasi**; status raw provenance **BLOCKED/UNVERIFIED** sampai file asli dibandingkan. HTML tidak diubah.
+
+| Bagian | Identitas butir | Isi awal yang ditelusuri | Keputusan |
+|---|---|---|---|
+| Ringkasan materi | Ringkasan | Bilangan cacah; distributif; pembagian bersisa 17:5=3 sisa 2; konteks 17 permen/5 anak | DIPERTAHANKAN; bedakan pembagian partitif dan kuotitif. |
+| Soal 1 | Soal 1 | 24×15; uraikan 15=10+5; tips 25×16 via 25×4×4 | DIPERTAHANKAN; 24×15=360; tips memakai asosiatif/komutatif. |
+| Soal 2 | Soal 2 | 156÷12; 12×10=120 dan 12×3=36; hasil 13 | DIPERTAHANKAN; cek 12×13=156. |
+| Soal 3 | Soal 3 | 48 dibagi 7; sisa 6; tips sisa lebih kecil pembagi | DIPERTAHANKAN; 48=7×6+6 dan 0≤6<7. |
+
+### 3. Penyelesaian lengkap dan alasan matematis untuk butir HTML
+1. HTML Soal 1: 24×15=24×(10+5)=240+120=360, dengan distributif. Cek 360÷15=24. Tips 25×16=(25×4)×4=100×4=400, sah dengan pengelompokan faktor.
+2. HTML Soal 2: 156÷12. 12×10=120, sisa 36=12×3, jadi hasil 10+3=13. Cek 12×13=156.
+3. HTML Soal 3: 7×6=42 dan 48−42=6. Identitas 48=7×6+6 serta 0≤6<7 membuktikan hasil. Tiap anak menerima 6 permen; tersisa 6.
+
+### 4. Prasyarat
+Membaca bilangan dan nilai tempat; makna tambah/kurang; perkalian sebagai kelompok sama banyak; pembagian partitif/kuotitif; fakta dasar operasi.
+
+### 5. Penjelasan guru siap disampaikan
+“Tentukan dulu apa yang ditanyakan. Perkalian dapat berarti beberapa kelompok sama banyak. Pembagian bisa berarti membagi rata kepada sejumlah penerima atau mencari banyak kelompok berukuran tertentu. Periksa hasil dengan operasi kebalikan, lalu tafsirkan sisa sesuai cerita.”
+
+### 6. Matriks batas resmi, CP, dan desain latihan
+| Dimensi | Batas resmi TKA | CP/kurikulum | Batas desain latihan Les Cadas (usulan, belum diuji) | Pengayaan |
+|---|---|---|---|---|
+| Digit | Empat operasi bilangan cacah; maksimum digit tidak dinyatakan. | CP Fase C menyebut operasi bilangan cacah sampai 100.000 pada capaian terkait; bukan batas maksimum TKA. | Bertahap: 2 digit ± 2 digit; 2 digit × 1 digit; 2–3 digit ÷ 1 digit dengan sisa sederhana. | 2 digit × 2 digit; 3–5 digit; pembagian 2 digit. |
+| Jumlah operasi | Operasi kombinasi dapat muncul; batas jumlah operasi tidak dinyatakan. | Bukan batas TKA. | Inti 1–2 operasi; lanjutan 3 operasi dengan tanda kurung. | Konteks multi-tahap. |
+| Pembagian | Pembagian bilangan cacah. | — | Pembagi positif; sisa 0≤r<b. | Interpretasi sisa sesuai kebutuhan konteks. |
+Rentang ini usulan internal, bukan batas resmi.
+
+### 7. Validitas strategi/cara cepat
+- Distributif: a(b+c)=ab+ac; cek dengan perkalian langsung atau estimasi.
+- Pengelompokan 25×16=(25×4)×4 sah karena komutatif/asosiatif perkalian; tidak boleh mengubah urutan operasi campuran sembarangan.
+- Pembagian: a=bq+r dan 0≤r<b; periksa kedua syarat.
+- Operasi kombinasi: tanda kurung, kali/bagi sebelum tambah/kurang, operasi setingkat dari kiri ke kanan.
+
+### 8. Efektivitas
+Status: **BELUM DIUJI PADA SISWA**. Tidak ada klaim waktu tercepat, efektivitas, peningkatan akurasi, atau peningkatan pemahaman. Pilot kelak wajib mengukur: (a) waktu mulai–selesai per butir dengan aturan seragam; (b) akurasi/skor per jenis; (c) jenis dan frekuensi kesalahan; (d) pemahaman melalui alasan lisan/tertulis dan representasi; (e) retensi bila ada tes tunda; (f) transfer ke konteks baru dengan struktur matematika sama. Catat jumlah/karakteristik peserta, instrumen, kondisi, pembanding bila ada, hasil agregat, variasi, dan keterbatasan.
+
+### 9. Matriks status sementara delapan dimensi
+| Dimensi | Status | Bukti/catatan |
+|---|---|---|
+| Acuan resmi/kurikulum/pedagogi | PARTIAL | Sumber terdaftar; pemetaan klaim per bagian masih perlu audit rinci. |
+| Provenance HTML asli | BLOCKED | Teks ekstraksi repo tersedia; raw HTML asli belum diverifikasi. |
+| Penyelesaian dan alasan | PARTIAL | Butir HTML utama dihitung ulang; semua butir lain wajib dihitung ulang. |
+| Prasyarat | PARTIAL | Prasyarat dicatat; diagnostik dan progresi perlu diuji. |
+| Penjelasan guru | PARTIAL | Naskah ditambahkan; perlu review guru/visual. |
+| Batas kompleksitas | PARTIAL | Batas resmi dipisahkan dari CP dan usulan desain; usulan belum disahkan/uji. |
+| Cara cepat | PARTIAL | Syarat dan cek dicatat; seluruh kasus batas perlu audit. |
+| Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
+
+**Status bab tetap: DRAF REVISI — BELUM LULUS AUDIT DESAIN.**
