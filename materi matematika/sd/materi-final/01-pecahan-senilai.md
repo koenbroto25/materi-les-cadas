@@ -207,9 +207,9 @@ Uji siswa/pilot bukan bagian dari ruang lingkup atau gerbang audit desain. Tidak
 | Penjelasan guru | PARTIAL | Naskah ditambahkan; perlu review guru/visual. |
 | Batas kompleksitas | PARTIAL | Batas resmi dipisahkan dari CP dan usulan desain; usulan belum disahkan/uji. |
 | Cara cepat | PARTIAL | Syarat dan cek dicatat; seluruh kasus batas perlu audit. |
-| Efektivitas | NOT TESTED | Protokol disiapkan; belum ada data siswa. |
+| Klaim empiris | N/A | Uji siswa bukan gerbang audit desain; tidak ada klaim efektivitas empiris. |
 
-**Status bab pada saat catatan lama ditulis: BELUM LULUS AUDIT DESAIN; status terkini ditetapkan pada §16.**
+**Catatan historis:** status lama digantikan oleh status audit pada §16.
 
 ---
 
@@ -328,14 +328,14 @@ Pertanyaan guru: “Apa yang tetap?” (nilai/ukuran bagian yang diambil); “Ap
 | Cara cepat | PARTIAL | Faktor pengali/pembagi sah; perlu uji kasus penyebut target yang tidak dapat dicapai dengan pengali bulat dan strategi pemeriksaan. |
 | Klaim empiris | N/A | Tidak ada klaim efektivitas atau waktu; uji siswa bukan gerbang audit desain. |
 
-**Keputusan audit:** BELUM LULUS. Materi diperdalam, tetapi visual final dan verifikasi independen seluruh soal masih perlu diselesaikan. Uji siswa bukan kriteria atau blocker audit desain.
+**Catatan keputusan audit versi sebelumnya (digantikan §16):** BELUM LULUS. Alasan aktif dan status terkini hanya mengikuti §16; provenance mentah dan uji siswa bukan blocker.
 
 
 ---
 
 ## 12. Revisi desain pedagogis 2.0 — Tiga Langkah Solutif
 
-**Status:** REVISI DESAIN 2.0 — BELUM DIAUDIT. Bagian ini menjadi alur belajar siswa yang diprioritaskan atas penyajian prosedur lama. Materi lama tetap menjadi referensi isi dan perlu direkonsiliasi saat audit.
+**Status historis:** REVISI DESAIN 2.0; bagian ini telah ditinjau dalam audit §16 dan bukan status aktif. Bagian ini menjadi alur belajar siswa yang diprioritaskan atas penyajian prosedur lama. Materi lama tetap menjadi referensi isi dan perlu direkonsiliasi saat audit.
 
 ### A. Tujuan sederhana
 “Saya bisa menunjukkan dua pecahan yang nilainya sama, karena bagian yang diambil tetap mewakili bagian yang sama dari satu keseluruhan.”
