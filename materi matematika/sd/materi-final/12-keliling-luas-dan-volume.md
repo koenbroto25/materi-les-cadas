@@ -6,7 +6,7 @@
 - Status: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL**.
 - Versi: 2.0 | 30 Desember 2026.
 - Sumber internal: rangkuman materi TKA Matematika SD.html, subbab 2.6; rumus dan cakupan diperketat.
-- Batas klaim: belum diuji pada siswa; tidak ada klaim efektivitas empiris.
+- Batas klaim: penilaian dilakukan melalui desk review; tidak ada klaim empiris tentang efektivitas atau kecepatan.
 
 **Inti TKA eksplisit:**
 - keliling dan luas bangun datar: segitiga, segiempat, dan segi banyak;
