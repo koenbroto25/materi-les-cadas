@@ -1,94 +1,102 @@
-# PROMPT AUDIT BAB 1.6 — KPK, FPB, DAN FAKTOR
+# PROMPT AUDIT SUBSTANTIF BAB 1.6 — KPK, FPB, dan Faktor
 
-## Dokumen target dan acuan wajib
-Audit: `materi matematika/sd/materi-final/06-kpk-fpb-dan-faktor.md`.
+## Mandat dan standar yang mengikat
+Audit matematis, kurikuler, pedagogis, editorial, dan kelengkapan secara independen. Jangan memberi PASS hanya karena file memiliki heading atau checklist. Materi yang dangkal harus diperdalam menjadi naskah yang dapat dipakai guru dan siswa. Edit dokumen materi target secara langsung; jangan membuat laporan audit terpisah.
 
-Baca lebih dahulu acuan utama terkini:
-`materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`
-Prioritaskan §4, §6.1, §8, §18.1, §28, dan §30.
+**Target:** `materi matematika/sd/materi-final/06-kpk-fpb-dan-faktor.md.md`  
+**Acuan global:** `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`  
+**Branch:** `main` saja.  
+**Sumber internal:** `materi matematika/rangkuman materi tka matematika SD.html`, subbab 1.6.  
+**Status awal:** draf; jangan menganggap hasil kerja sebelumnya sudah lulus.
 
-Sumber resmi:
-- Perka BSKAP 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
-- Portal TKA SD dan contoh resmi: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
-- CP Matematika Fase C, Kepka BSKAP 046/H/KR/2025: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
+Baca utuh §4, §6.1, §7–§10, §13, §18.1, §22–§25, §28, §30.5–§30.12, dan catatan batch yang relevan. Baca seluruh target, seluruh prompt lama, serta bagian HTML subbab yang tersedia. Periksa sumber resmi aktual sebelum membuat klaim cakupan.
 
-Sumber internal: `materi matematika/rangkuman materi tka matematika SD.html`, subbab 1.6. Blob GitHub bukan bukti bahwa HTML mentah/orisinal telah diverifikasi.
+## Hierarki sumber wajib
+1. Perka BSKAP 047/H/AN/2025 dan portal resmi TKA SD: norma cakupan/kompetensi/level/bentuk soal.
+2. Kepka BSKAP 046/H/KR/2025 dan CP Matematika: urutan, kedalaman, prasyarat; bukan otomatis batas maksimum TKA.
+3. Panduan Mata Pelajaran Matematika 2025: implementasi dan pedagogi kurikulum.
+4. IES/WWC dan EEF yang relevan: dukungan pedagogi, bukan norma TKA.
+5. HTML sumber: provenance materi internal, bukan otoritas kebenaran matematika.
+6. Analisis matematis independen: verifikasi definisi, langkah, strategi, soal, opsi, dan kunci.
 
-## Mandat
-Audit faktor, kelipatan, KPK, dan FPB bilangan asli. Fokus pada pemahaman makna, pemilihan model yang tepat, dan interpretasi hasil dalam konteks. Jangan menjadikan kata kunci cerita sebagai satu-satunya penentu KPK atau FPB.
+Pisahkan sumber normatif, kurikulum, pedagogi, materi internal, dan analisis mandiri. Catat judul/nomor/tahun/penerbit/tautan/bagian/fungsi sumber. Jangan mengutip sumber yang tidak dibaca.
 
-## Prosedur audit wajib
-1. Baca acuan utama; cocokkan cakupan dengan §18.1.
-2. Bedakan inti TKA eksplisit dari prasyarat/pengayaan. Faktorisasi prima boleh menjadi metode pendukung, tetapi jangan menambahkan batas angka resmi yang tidak dinyatakan.
-3. Periksa definisi faktor, kelipatan, faktor persekutuan, kelipatan persekutuan, FPB, KPK, dan bilangan prima.
-4. Hitung ulang semua daftar faktor/kelipatan, faktorisasi prima, KPK, FPB, jawaban soal, dan kunci.
-5. Periksa metode daftar faktor/kelipatan dan faktorisasi prima. Untuk faktorisasi prima, FPB menggunakan faktor prima yang sama dengan pangkat terkecil; KPK menggunakan seluruh faktor prima dengan pangkat terbesar.
-6. Pastikan KPK merupakan kelipatan semua bilangan yang diminta dan paling kecil.
-7. Pastikan FPB membagi habis semua bilangan dan paling besar di antara faktor persekutuan.
-8. Audit konteks KPK: kejadian berulang, waktu awal, interval, dan pertanyaan “berapa lama lagi” harus jelas. Bedakan waktu awal (sudah bersama sekarang) dari waktu pertemuan berikutnya.
-9. Audit konteks FPB: pastikan pembagian identik, isi tiap kelompok sesuai syarat, tidak ada sisa, dan jumlah kelompok/ukuran kelompok yang ditanya tidak tertukar.
-10. Periksa visual garis waktu, tabel kelipatan, pasangan faktor, pohon faktor, dan model kelompok.
-11. Audit prasyarat, diagnostik, naskah guru, worked examples, latihan bertahap, miskonsepsi, remediasi, dan retrieval practice.
-12. Petakan soal ke tiga level kognitif berdasarkan proses yang diperlukan.
-13. Verifikasi contoh resmi pada portal SD; contoh tiga sekolah dengan interval 2, 3, dan 4 minggu memiliki KPK 12 minggu. Jangan mengklaim simulasi sebagai soal resmi.
-14. Periksa rentang desain bilangan dan jumlah operand. Pisahkan CP, rentang desain sementara, pengayaan, dan batas resmi.
-15. Jangan menyatakan metode paling cepat/efektif tanpa uji.
+## Delapan pertanyaan wajib §30.12 — masing-masing diberi status dan bukti
+1. **Acuannya dari mana?** Verifikasi kerangka TKA, CP, panduan 2025, konsep matematika dan pedagogi. Buat peta klaim → sumber → bagian → fungsi.
+2. **Materi awal berasal dari mana?** Petakan setiap definisi, contoh, soal, tips, rumus, dan visual HTML ke dokumen revisi. Beri status DIPERTAHANKAN, DIREVISI, DIKEMBANGKAN, DIPINDAHKAN, TIDAK DIGUNAKAN, atau BELUM DAPAT DIVERIFIKASI. Jangan mengarang nomor/identitas.
+3. **Bagaimana menyelesaikannya?** Hitung ulang setiap contoh, latihan, opsi, dan kunci. Untuk tiap butir tulis diketahui/ditanya → model → strategi dan alasan → semua langkah/jawaban antara → satuan/interpretasi → pemeriksaan.
+4. **Apa prasyaratnya?** Kelompokkan wajib master, perlu lancar, penguat, pengayaan; beri alasan, indikator penguasaan, diagnostik, dan remediasi.
+5. **Bagaimana menjelaskannya?** Susun naskah guru yang dapat langsung dipakai; hubungan konkret–representasi–simbol, pertanyaan pemandu, respons yang diharapkan, contoh kerja, miskonsepsi, dan respons guru.
+6. **Seberapa jauh batas soalnya?** Buat matriks terpisah: batas resmi TKA, CP/kurikulum, dan desain latihan internal. Jika sumber resmi tidak menyebut limit, tulis persis: “Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa.” Semua rentang internal diberi alasan dan status sementara.
+7. **Apakah cara cepatnya sahih?** Untuk tiap strategi: dasar/bukti, syarat/domain, contoh valid, contoh gagal/kontra-contoh, batas, alternatif umum, cek jawaban, dan jumlah keputusan matematis. Klaim efisiensi hanya kandidat sampai diuji.
+8. **Apakah efektif?** Tanpa pilot: BELUM DIUJI PADA SISWA. Rancang metrik waktu (definisi mulai/selesai), akurasi, pola kesalahan, penjelasan/representasi, retensi bila diukur, dan transfer; catat peserta, instrumen, kondisi, pembanding, keterbatasan.
 
-## Fokus khusus
-- Bedakan faktor dan kelipatan secara eksplisit.
-- KPK tidak selalu hasil perkalian semua bilangan; periksa kelipatan persekutuan.
-- FPB bukan otomatis bilangan terkecil atau jumlah terkecil.
-- Dalam konteks keranjang, jelaskan mengapa jumlah keranjang harus membagi habis setiap jenis benda dan mengapa FPB memaksimalkan jumlahnya.
-- Dalam konteks jadwal, tentukan apakah yang dicari kejadian pertama setelah saat ini atau kejadian pada waktu tertentu.
-- Contoh HTML awal: KPK(6,8)=24; FPB(24,36)=12; KPK(4,6,8)=24. Verifikasi ulang semua langkah.
-- Soal portal resmi: tiga sekolah berolahraga setiap 2, 3, 4 minggu; verifikasi kembali jawaban 12 minggu.
+## Kartu audit 12 komponen §28.2
+Beri PASS / PARTIAL / FAIL / BLOCKED dengan bukti dan tindakan pada:
+1. Identitas dan cakupan.
+2. Peta sumber.
+3. Inventaris isi awal.
+4. Audit kebenaran definisi/notasi/rumus/domain/satuan/stimulus.
+5. Prosedur penyelesaian.
+6. Prasyarat wajib master.
+7. Penjelasan untuk siswa.
+8. Batas kompleksitas/angka.
+9. Strategi dan alternatif.
+10. Uji variasi: rutin, variasi, batas, transfer/penalaran.
+11. Keputusan revisi per unsur.
+12. Status dan gap.
 
-## Keluaran audit
-Edit dokumen materi target yang sama. Tambahkan status audit, peta cakupan, inventaris sumber, hasil hitung ulang semua butir, koreksi konsep/representasi, keputusan mempertahankan atau merevisi metode, kebutuhan visual, kisi-kisi, remediasi, batas kompleksitas, dan riwayat revisi. Jangan buat laporan audit terpisah.
+## Standar kedalaman materi §30.6–§30.7
+Materi tidak boleh berhenti pada definisi singkat + beberapa contoh + 5 soal. Pastikan ada:
+- konsep dan alasan matematis, bukan mantra prosedural;
+- urutan pengajaran yang jelas dan sesuai prasyarat;
+- naskah guru dengan pertanyaan pemandu dan kemungkinan respons siswa;
+- contoh kerja untuk seluruh subtipe utama;
+- langkah 0 memahami, pemilihan model, setiap operasi dan jawaban antara, cek, jawaban dengan interpretasi;
+- latihan bertingkat fondasi–aplikasi–penalaran/transfer dengan kunci dan pembahasan penuh;
+- variasi representasi dan konteks;
+- miskonsepsi: sumber kesalahan, diagnosis, respons guru, latihan pemulihan;
+- rubrik mastery dan remediasi/pengayaan;
+- spesifikasi visual/diagram dengan legenda dan pemeriksaan anti-ambigu;
+- batas kompleksitas per dimensi;
+- kisi-kisi dengan kompetensi, indikator, stimulus, bentuk respons, level kognitif dan alasan;
+- status audit dan riwayat revisi.
 
-Status: LULUS AUDIT DESAIN / LULUS BERSYARAT / BELUM LULUS. “TERUJI PADA SISWA” hanya bila ada bukti nyata.
+Jangan menambah soal hanya demi jumlah. Tiap soal harus menguji indikator berbeda atau variasi penting. Semua kunci diverifikasi independen.
+
+## Fokus audit khusus bab
+Audit faktor vs kelipatan, faktor/kelipatan persekutuan, definisi FPB/KPK positif terkecil/terbesar, daftar vs faktorisasi prima, pangkat minimum/maksimum, konteks paket identik vs peristiwa berulang, fase awal jadwal, asumsi periode tetap, dua/tiga bilangan, dan identitas FPB×KPK hanya untuk dua bilangan positif.
+
+## Pemeriksaan TKA dan bentuk soal
+- Pastikan label soal resmi hanya untuk butir yang benar-benar ada pada sumber pemerintah dan seluruh stimulus visualnya dapat dibaca.
+- Bedakan contoh resmi, adaptasi dari contoh resmi, dan simulasi Les Cadas.
+- Jangan memaksakan bentuk PG/PGK jika tidak cocok; jelaskan bentuk respons yang relevan.
+- Petakan Knowing & Understanding, Applying, Reasoning dengan alasan proses berpikir; satu indikator dapat muncul pada beberapa level.
+- Jangan mengklaim prediksi frekuensi soal.
+
+## Gerbang batas kompleksitas
+Untuk setiap dimensi relevan, tabelkan: pernyataan resmi, bukti, batas CP, desain inti internal, variasi/pengayaan, alasan dan status validasi. Jangan mengubah rentang CP menjadi limit TKA. Jangan mengklaim target waktu 1/1,5/2/2,5 menit sebagai standar.
+
+## Provenance dan visual
+Gunakan salinan HTML repo sebagai bahan telusur yang tersedia; catat RAW BYTE BELUM DIVERIFIKASI. Ini catatan provenance, bukan alasan menghentikan audit desain. Setiap gambar yang tidak tersedia harus diberi spesifikasi visual lengkap dan status BELUM ADA ASET; jangan mengarang seolah gambar telah dibuat atau diverifikasi.
+
+## Keluaran wajib di dokumen materi
+1. Revisi substansial materi di tempat yang relevan; jangan hanya menambah checklist.
+2. Matriks 8 pertanyaan dengan PASS/PARTIAL/FAIL/BLOCKED dan bukti.
+3. Kartu audit 12 komponen.
+4. Inventaris provenance dan keputusan per unsur HTML.
+5. Daftar hitung ulang seluruh contoh/latihan/opsi/kunci.
+6. Matriks batas TKA vs CP vs desain internal.
+7. Daftar strategi, syarat, kontra-contoh, alternatif dan cek.
+8. Rencana uji siswa tanpa klaim efektivitas.
+9. Gap tersisa dan status.
+10. Riwayat revisi singkat.
+
+## Status akhir yang diizinkan
+- LULUS AUDIT DESAIN hanya jika semua gap kritis tertutup dan delapan pertanyaan PASS atau pengecualian diterima secara eksplisit.
+- LULUS BERSYARAT hanya jika tidak ada kesalahan matematika/ruang lingkup kritis, tetapi gap nonkritis/visual masih terbuka dan dinyatakan jelas.
+- BELUM LULUS jika materi masih dangkal, perhitungan belum lengkap, atau gap kritis tersisa.
+- Efektivitas tetap BELUM DIUJI PADA SISWA sampai ada pilot nyata.
 
 ## Batas tindakan
-Jangan mengubah HTML, membuat branch baru, membuat laporan audit terpisah, H5P, cloud provisioning, atau deployment. Jangan mengubah acuan utama kecuali indeks/status yang didukung. Gunakan branch main dan fetch ulang file untuk verifikasi.
-
-## Checklist
-- [ ] Definisi faktor dan kelipatan tidak tertukar.
-- [ ] Semua faktor, kelipatan, KPK, FPB dihitung ulang.
-- [ ] Faktorisasi prima dan pangkat minimum/maksimum tepat.
-- [ ] Pemodelan KPK/FPB sesuai struktur konteks.
-- [ ] Jawaban akhir diinterpretasikan sesuai pertanyaan.
-- [ ] Soal resmi dan simulasi dibedakan.
-- [ ] Visual dan penjelasan guru memadai.
-- [ ] Status audit terpisah dari uji siswa.
-- [ ] File diverifikasi di main.
-
-
-## Addendum wajib — standar acuan terbaru §30.12
-Audit wajib menjawab delapan pertanyaan: (1) acuan resmi TKA, CP, panduan matematika dan sumber pedagogi dengan bagian/URL/fungsi; (2) provenance HTML per nomor soal/contoh/tips/rumus/visual, tanpa mengarang nomor dan tanpa menganggap ekstraksi repo sebagai raw HTML; (3) hitung ulang semua contoh, latihan, opsi, kunci beserta model, setiap langkah, alasan, interpretasi, dan cek; (4) prasyarat dan diagnostik; (5) naskah guru, representasi, miskonsepsi dan respons; (6) batas resmi TKA vs CP vs desain latihan internal; (7) bukti/syarat/batas/kontra-contoh/alternatif/cek cara cepat; (8) efektivitas: BELUM DIUJI PADA SISWA tanpa pilot, rencanakan waktu, akurasi, pola kesalahan, pemahaman, retensi, dan transfer.
-
-Untuk bab KPK/FPB, audit khusus: bedakan model jadwal berulang dari pembagian kelompok identik; jangan memilih dari kata kunci saja; uji waktu awal yang sama/berbeda; buktikan minimal KPK dan maksimal FPB; verifikasi faktorisasi prima (pangkat terbesar untuk KPK, terkecil untuk FPB); uji strategi mulai dari kelipatan terbesar terhadap kasus yang tidak efisien; catat jumlah operand dan rentang angka sebagai usulan desain internal saja bila sumber resmi tidak menetapkannya.
-
-Sumber tambahan untuk dinilai: Panduan Mata Pelajaran Matematika 2025 https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf ; IES elementary mathematics guide https://ies.ed.gov/ncee/wwc/PracticeGuide/26 ; EEF KS2/KS3 https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3 . Pisahkan sumber normatif dan pedagogi.
-
-Di dokumen materi yang sama, buat matriks PASS/PARTIAL/FAIL/BLOCKED dengan bukti/tindakan. Jangan buat laporan audit terpisah; jangan naikkan status sebelum gap kritis selesai. HTML tidak diubah, branch main saja, tanpa H5P/cloud/deployment. Fetch ulang hasil edit.
-
-### Delapan pertanyaan wajib — checklist eksplisit §30.12
-- **Acuannya dari mana?** Verifikasi kerangka resmi TKA, CP, Panduan Matematika 2025, dan referensi konsep/pedagogi; catat bagian dan fungsi masing-masing.
-- **Materi awal berasal dari mana?** Telusuri HTML subbab 1.6, Soal 1–3, ringkasan, contoh, dan tips; beri status provenance dan jangan mengklaim raw HTML terverifikasi.
-- **Bagaimana menyelesaikannya?** Hitung ulang setiap contoh/latihan/kunci dengan model, langkah antara, alasan, interpretasi, dan cek.
-- **Apa prasyaratnya?** Periksa faktor, kelipatan, pembagian habis, bilangan prima, dan diagnostik.
-- **Bagaimana menjelaskannya?** Nilai naskah guru, representasi jadwal/kelompok, dan respons terhadap miskonsepsi.
-- **Seberapa jauh batas soalnya?** Pisahkan batas resmi TKA, CP, dan rentang desain internal; jika tidak disebut resmi, tulis tidak ditetapkan eksplisit.
-- **Apakah cara cepatnya sahih?** Buktikan faktorisasi prima dan strategi kelipatan; uji syarat, kasus batas, alternatif, dan pemeriksaan.
-- **Apakah efektif?** Tanpa pilot, tulis BELUM DIUJI PADA SISWA; siapkan metrik waktu, akurasi, pola kesalahan, pemahaman, retensi, dan transfer.
-
-
-### Rumusan delapan pertanyaan persis sesuai acuan induk
-1. **Acuannya dari mana?** — sumber resmi TKA, CP/kurikulum, konsep matematika, dan pedagogi.
-2. **Materi awal berasal dari mana?** — HTML asli, nomor soal, contoh, tips, rumus, dan visual.
-3. **Bagaimana menyelesaikannya?** — langkah lengkap, alasan matematis, interpretasi, dan pemeriksaan.
-4. **Apa prasyaratnya?** — keterampilan yang harus dikuasai sebelumnya dan diagnostiknya.
-5. **Bagaimana menjelaskannya?** — penjelasan sederhana siap disampaikan guru kepada siswa.
-6. **Seberapa jauh batas soalnya?** — digit, nilai, operand, operasi, dan kompleksitas konteks dengan label resmi/CP/desain.
-7. **Apakah cara cepatnya sahih?** — bukti, syarat, batas, alternatif, kontra-contoh, dan cek jawaban.
-8. **Apakah efektif?** — waktu, akurasi, kesalahan, pemahaman, retensi/transfer; status NOT TESTED jika belum ada pilot.
+Jangan mengubah HTML sumber; jangan membuat branch selain main; jangan deploy, membuat H5P, atau provision cloud. Jangan membuat laporan audit terpisah. Setelah mengedit, fetch ulang file target dan prompt, verifikasi branch main, heading, kunci, dan status.
