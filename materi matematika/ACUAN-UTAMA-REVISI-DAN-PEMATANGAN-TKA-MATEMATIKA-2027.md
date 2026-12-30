@@ -1937,3 +1937,69 @@ Satu dokumen bab yang gagal pada satu gerbang kritis tidak boleh diberi label fi
 6. HTML sumber tidak diubah. Karena §19, raw HTML asli harus diperiksa dari unggahan asli yang valid, bukan file hasil ekstraksi GitHub.
 7. Setelah setiap batch, verifikasi dokumen final bab, perbarui indeks/status induk, dan pastikan seluruh pekerjaan tetap di branch `main`.
 
+
+
+### 30.12 Standar wajib delapan pertanyaan untuk setiap materi dan prompt audit
+
+Ketentuan ini berlaku untuk **seluruh bab SD dan SMP**, baik dokumen materi maupun prompt audit khusus. Ketentuan ini melengkapi dan memperketat gerbang penerimaan pada §30.10. Dokumen tidak dapat dinyatakan final hanya karena penjelasan konsep dan contoh hitungnya benar; seluruh dimensi berikut harus dapat ditelusuri.
+
+#### 30.12.1 Delapan pertanyaan wajib
+
+| Pertanyaan | Isi minimum yang wajib tercatat dalam dokumen materi | Instruksi wajib dalam prompt audit |
+|---|---|---|
+| 1. Acuannya dari mana? | Kerangka resmi TKA dan subkompetensi; CP/kurikulum yang relevan; referensi konsep matematika; sumber pedagogi atau sumber lain. Cantumkan judul/nomor/tahun, penerbit, URL atau identitas sumber, bagian yang digunakan, tanggal pemeriksaan bila dinamis, serta fungsi sumber. | Verifikasi sumber satu per satu; pastikan sumber resmi tidak dicampur dengan referensi pendukung; tandai klaim yang tidak memiliki dukungan. |
+| 2. Materi awal berasal dari mana? | Jejak ke HTML asli: nama file, bagian/subjudul, nomor soal atau identitas butir, contoh, tips, rumus, gambar/diagram yang digunakan. Nyatakan apakah unsur dipertahankan, diperbaiki, dipindahkan, diperluas, atau tidak dipakai, beserta alasan. | Cocokkan dengan HTML asli yang benar-benar dapat diakses. Jangan mengarang nomor soal atau menganggap hasil ekstraksi GitHub sebagai raw HTML. Jika sumber asli tidak tersedia, tandai provenance sebagai BLOCKED/UNVERIFIED dan daftar bukti yang masih diperlukan. |
+| 3. Bagaimana menyelesaikannya? | Penyelesaian lengkap untuk setiap contoh utama: identifikasi informasi, model/representasi, pemilihan operasi/rumus, setiap langkah dan jawaban antara, alasan matematis, satuan, interpretasi, serta pemeriksaan hasil. | Hitung ulang secara independen; periksa semua langkah, alasan, satuan, pembulatan, opsi dan kunci. Jangan hanya memeriksa jawaban akhir. |
+| 4. Apa prasyaratnya? | Pengetahuan dan keterampilan yang harus dikuasai sebelumnya; hubungan dengan bab sebelumnya; diagnostik singkat untuk mendeteksi prasyarat yang belum dikuasai. | Pastikan prasyarat benar-benar diperlukan, urutannya logis, dan materi tidak mengandaikan keterampilan yang belum diajarkan. |
+| 5. Bagaimana menjelaskannya? | Penjelasan sederhana yang dapat langsung diucapkan guru kepada siswa; urutan konkret → gambar/model → simbol bila sesuai; pertanyaan pemandu; contoh kerja; miskonsepsi dan respons guru. | Uji keterbacaan, ketepatan bahasa, konsistensi istilah, kualitas representasi, dan apakah guru dapat menggunakannya tanpa harus menebak langkah yang hilang. |
+| 6. Seberapa jauh batas soalnya? | Matriks kompleksitas: domain/topik, digit atau besar bilangan, banyak suku/operasi, pembilang/penyebut, tanda bilangan, koefisien, bentuk akar, jumlah bangun/informasi, panjang konteks, representasi, dan tuntutan kognitif—pilih dimensi yang relevan untuk bab. | Pisahkan secara eksplisit batas resmi TKA, batas kurikulum/CP, dan batas desain latihan Les Cadas. Verifikasi setiap klaim terhadap sumber. |
+| 7. Apakah cara cepatnya sahih? | Untuk setiap trik/strategi cepat: dasar atau bukti matematis, syarat penggunaan, contoh valid, contoh ketika tidak berlaku, batas, metode alternatif yang lebih umum, dan cara memeriksa jawaban. | Uji validitas dan domain berlakunya; cari kasus batas/kontra-contoh; pastikan cara cepat tidak menggantikan pemahaman konsep atau dipakai di luar syaratnya. |
+| 8. Apakah efektif? | Rencana atau hasil evaluasi yang mencakup waktu, akurasi, pola kesalahan, pemahaman konseptual, retensi bila diukur, dan transfer ke soal/konteks baru. Bedakan hipotesis desain, hasil uji terbatas, dan bukti pilot siswa. | Periksa data, instrumen, jumlah/pemilihan peserta, prosedur, definisi metrik, pembanding, dan keterbatasan. Tanpa uji siswa, tulis NOT TESTED; jangan menyebut metode tercepat/terefektif atau mengklaim peningkatan hasil. |
+
+#### 30.12.2 Aturan batas resmi versus batas desain latihan
+
+1. **Batas resmi TKA** hanya boleh dinyatakan jika dokumen resmi yang relevan secara eksplisit menyebutkannya. Cantumkan sumber dan kutipan/parafrasa yang tepat.
+2. Jika sumber resmi menyebut kompetensi tetapi tidak menyebut maksimum digit, penyebut, jumlah operasi, koefisien, atau kompleksitas konteks, tulis: **“Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa.”**
+3. **Batas CP/kurikulum** dicatat terpisah. Jangan otomatis mengubah rentang bilangan dalam CP menjadi batas maksimum soal TKA.
+4. **Batas desain latihan Les Cadas** boleh ditetapkan untuk mengatur progresi pembelajaran. Beri label “keputusan desain internal”, jelaskan alasan pedagogisnya, rentang inti dan pengayaan, serta contoh soal pada tiap tingkat.
+5. Untuk setiap dimensi yang relevan, gunakan format minimal berikut:
+
+| Dimensi | Pernyataan resmi TKA | Bukti/sumber resmi | Batas desain inti Les Cadas | Pengayaan/variasi | Alasan desain |
+|---|---|---|---|---|---|
+
+6. Jangan menetapkan angka universal untuk seluruh bab. Misalnya, perkalian 2 digit × 1 digit versus 2 digit × 2 digit, banyak digit pembilang/penyebut, kebutuhan KPK pada penyebut berbeda, kompleksitas koefisien/pecahan/bilangan negatif/bentuk akar, atau banyaknya bangun dan informasi pada geometri harus diputuskan per kompetensi berdasarkan bukti dan tujuan desain.
+7. Jika tidak ada dasar yang cukup untuk menetapkan rentang latihan, tulis “perlu keputusan desain” alih-alih membuat angka seolah-olah sudah tervalidasi.
+
+#### 30.12.3 Ketentuan khusus provenance HTML
+
+- Setiap bab harus memiliki peta asal materi yang menghubungkan unsur HTML ke bagian dokumen baru.
+- Identitas butir harus stabil dan dapat diperiksa: nomor soal asli jika tersedia; jika tidak tersedia, gunakan judul bagian/posisi/identitas sementara yang jelas dan jangan menciptakan nomor.
+- Catat status tiap unsur: DIPERTAHANKAN, DIREVISI, DIKEMBANGKAN, DIPINDAHKAN, TIDAK DIGUNAKAN, atau BELUM DAPAT DIVERIFIKASI.
+- Kutipan, gambar, tips, atau contoh yang tidak dapat dicocokkan dengan sumber asli harus dinyatakan belum terverifikasi.
+- Bila raw HTML asli belum tersedia, bab tetap dapat dikembangkan dari sumber resmi dan referensi yang valid, tetapi provenance HTML tidak boleh dinyatakan lulus.
+
+#### 30.12.4 Ketentuan efektivitas dan klaim pedagogis
+
+- Kelayakan matematis/desain tidak sama dengan efektivitas pada siswa.
+- Sebelum pilot, tulis **BELUM DIUJI PADA SISWA** dan nyatakan metrik yang kelak akan dikumpulkan.
+- Minimal metrik pilot: waktu pengerjaan (dengan definisi awal/akhir), akurasi, jenis/pola kesalahan, bukti pemahaman (misalnya penjelasan alasan atau representasi), serta transfer ke butir/konteks baru.
+- Laporkan ukuran dan karakteristik kelompok, kondisi pelaksanaan, instrumen, hasil agregat, variasi, dan keterbatasan. Jangan menggeneralisasi hasil kelompok kecil.
+- Klaim “lebih cepat”, “lebih mudah”, “efektif”, atau “meningkatkan pemahaman” harus disertai data yang relevan. Jika belum ada data, gunakan bahasa hipotesis atau tujuan desain.
+
+#### 30.12.5 Format wajib untuk prompt audit per bab
+
+Setiap prompt audit harus memerintahkan auditor untuk:
+1. membaca dokumen induk dan sumber bab yang relevan;
+2. memetakan semua delapan pertanyaan di atas terhadap isi bab;
+3. membuat matriks batas resmi TKA vs CP/kurikulum vs desain latihan internal;
+4. menelusuri provenance HTML per soal/contoh/tips tanpa mengarang identitas;
+5. menghitung ulang contoh, latihan, opsi, dan kunci secara independen;
+6. menguji validitas trik/cara cepat, syarat, batas, kontra-contoh, alternatif, dan pemeriksaan jawaban;
+7. menilai kesiapan penjelasan guru dan prasyarat siswa;
+8. memisahkan status audit desain dari status uji efektivitas siswa;
+9. mengedit dokumen materi bab secara langsung dan mencatat hasil/gap di dokumen tersebut, bukan membuat laporan audit terpisah kecuali diminta;
+10. menyatakan setiap gap sebagai PASS, PARTIAL, FAIL, atau BLOCKED beserta bukti dan tindakan lanjut.
+
+#### 30.12.6 Gerbang penerimaan tambahan
+
+Sebelum bab berstatus MATERI FINAL, seluruh delapan pertanyaan harus dijawab dan diverifikasi. Untuk setiap pertanyaan, statusnya harus PASS atau memiliki pengecualian yang secara eksplisit diterima pemilik materi; provenance yang terhalang tidak boleh disamarkan sebagai PASS. Efektivitas siswa dapat tetap berstatus NOT TESTED dan tidak boleh diklaim, tetapi rencana pengukuran wajib tersedia. Prompt audit juga harus memuat delapan dimensi tersebut secara eksplisit agar tidak ada standar yang hanya muncul di materi tetapi tidak diuji oleh prompt.
