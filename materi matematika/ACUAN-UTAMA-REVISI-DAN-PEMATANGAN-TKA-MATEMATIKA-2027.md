@@ -1438,3 +1438,122 @@ Gunakan format seragam berikut di dalam pembaruan dokumen acuan:
 **Urutan prioritas audit:** mulai dari strategi yang berisiko salah konsep atau salah cakupan; lanjutkan ke strategi yang sering dipakai dan berpotensi menimbulkan miskonsepsi; kemudian strategi efisiensi/mental math; terakhir strategi pengayaan. Semua 32 subbab tetap harus tercakup.
 
 **Keputusan pemeliharaan dokumen:** seluruh hasil audit, koreksi, keputusan strategi, materi tambahan, dan status pengujian wajib ditulis di dokumen acuan tunggal ini. Jangan membuat dokumen audit terpisah, checklist terpisah, roadmap terpisah, atau file tambahan tanpa persetujuan eksplisit. Jangan mengubah dua HTML sumber, membuat branch baru, atau melakukan deployment tanpa izin.
+## 28. Standar Acuan dan Audit Bertahap per Bab/Subbab
+
+**Keputusan pemilik materi (30 Desember 2026):** audit tidak harus menyelesaikan banyak bab sekaligus. Pekerjaan dapat dimulai dari **1 bab, 2 bab, atau maksimal 3 bab per batch**, lalu hasilnya diperiksa dan dicatat sebelum melanjutkan batch berikutnya. Kualitas dan ketertelusuran lebih penting daripada jumlah bab yang dinyatakan selesai.
+
+Setiap bab/subbab harus memiliki acuan yang jelas: sumber kompetensi, sumber konsep, asal contoh/soal, status penggunaan HTML asli, prosedur penyelesaian, prasyarat yang wajib dikuasai, penjelasan yang akan disampaikan kepada siswa, dan batas kompleksitas soal yang sesuai jenjang.
+
+### 28.1 Hierarki acuan dan provenance wajib
+
+Acuan tidak boleh ditulis sekadar “sesuai kurikulum” atau “dari internet”. Untuk setiap bab/subbab, catat sumber dan fungsi sumbernya.
+
+| Prioritas | Jenis acuan | Fungsi dan aturan |
+|---|---|---|
+| 1 | Kerangka resmi TKA aktif dari Pusmendik/BSKAP dan regulasi yang berlaku | Menetapkan kompetensi, cakupan, proses berpikir, konteks, serta batas eksplisit jika memang dinyatakan. Ini acuan utama untuk klaim tentang TKA. |
+| 2 | Dokumen kurikulum/capaian pembelajaran resmi dan buku teks resmi/referensi pemerintah yang sesuai jenjang | Memeriksa urutan konsep, tingkat kedalaman, istilah, dan prasyarat pembelajaran. Tidak boleh dianggap sebagai batas soal TKA jika tidak dinyatakan dalam kerangka TKA. |
+| 3 | HTML asli SD/SMP dalam repo dan salinan Markdown | Sumber provenance isi materi, contoh, soal, langkah, tips, dan ilustrasi yang sedang diaudit. Harus ditunjuk secara spesifik: nama file, subbab, judul/nomor soal, atau kutipan pendek yang dapat ditemukan. HTML asli bukan bukti bahwa konsep atau strategi otomatis benar. |
+| 4 | Sumber pedagogi/riset yang dapat dipercaya | Mendukung pilihan representasi, urutan pengajaran, worked examples, latihan, retrieval, dan strategi belajar. Tidak menggantikan kerangka resmi untuk menetapkan cakupan TKA. |
+| 5 | Analisis matematis mandiri dan hasil uji butir | Memverifikasi rumus, syarat, jawaban, efisiensi, variasi, dan kontra-contoh. Semua perhitungan perlu diperiksa independen. |
+
+**Format sumber minimal per subbab:**
+- **Acuan kompetensi:** nama dokumen/halaman resmi, penerbit, tahun/versi, tautan, kompetensi atau bagian yang relevan.
+- **Acuan konsep/prasyarat:** buku/dokumen kurikulum atau referensi matematika yang sesuai, bab/halaman bila tersedia.
+- **Acuan materi asal:** file HTML SD/SMP, subbab, nomor soal/contoh, dan ringkasan bagian yang dipakai.
+- **Acuan strategi:** sumber riset/pedagogi atau pembuktian matematis; jelaskan strategi mana yang didukung.
+- **Status bukti:** primer/resmi, pendukung, sumber materi internal, atau hipotesis yang masih harus diuji.
+
+Jika sumber HTML tidak mencantumkan sumber asal sebuah rumus/teknik, tulis **“sumber asal tidak dicantumkan pada HTML; diverifikasi secara matematis melalui …”**. Jangan mengarang asal-usul metode. Jika dokumen resmi tidak menentukan batas digit atau rentang angka, tulis **“tidak ditetapkan secara eksplisit dalam acuan resmi yang diperiksa”**.
+
+### 28.2 Kartu audit wajib untuk setiap bab/subbab
+
+Setiap bab/subbab baru boleh dinyatakan selesai diaudit jika kartu berikut terisi:
+
+1. **Identitas dan cakupan:** jenjang, bab/subbab, kompetensi TKA yang dituju, serta label inti eksplisit/prasyarat/pendukung/pengayaan.
+2. **Peta sumber:** acuan resmi, acuan konsep, HTML asli (bila digunakan), dan referensi strategi.
+3. **Inventaris isi awal:** ringkasan teori, semua tipe soal/contoh, cara cepat, rumus, tips, dan jawaban yang terdapat pada HTML/Markdown.
+4. **Audit kebenaran:** definisi, notasi, rumus, satuan, domain, syarat, jawaban, dan stimulus.
+5. **Prosedur penyelesaian:** langkah dari membaca soal sampai jawaban, dengan alasan matematis pada setiap keputusan penting.
+6. **Prasyarat wajib:** apa yang harus sudah dikuasai siswa sebelum bab diajarkan; indikator sederhana untuk menyatakan prasyarat telah dikuasai.
+7. **Penjelasan untuk siswa:** bahasa sederhana, representasi, analogi yang tidak menyesatkan, contoh terpandu, dan miskonsepsi.
+8. **Batas kompleksitas/angka:** rentang bilangan, digit, penyebut, operasi, bentuk representasi, dan kompleksitas konteks yang layak untuk jenjang.
+9. **Strategi dan alternatif:** cara standar, cara cepat, kondisi pemilihan, jumlah langkah, kontra-contoh, serta cek jawaban.
+10. **Uji variasi:** soal rutin, variasi, batas penggunaan, dan transfer/penalaran beserta verifikasi jawaban.
+11. **Keputusan revisi:** pertahankan, perbaiki, pindahkan ke pengayaan, atau hapus setelah dasar keputusan dijelaskan.
+12. **Status dan gap:** yang sudah diverifikasi, belum memiliki sumber, belum diuji, atau memerlukan keputusan lanjutan.
+
+### 28.3 Cara menyusun langkah penyelesaian
+
+Setiap contoh soal harus menjelaskan proses secara utuh dan konsisten:
+
+- **Langkah 0 — Pahami soal:** identifikasi yang diketahui, yang ditanya, satuan, batas/domain, dan informasi yang tidak relevan.
+- **Langkah 1 — Pilih representasi/strategi:** tentukan operasi, diagram, tabel, model, atau rumus; jelaskan mengapa pilihan itu cocok.
+- **Langkah inti — Kerjakan:** tampilkan transformasi/perhitungan tanpa lompatan yang mengubah makna.
+- **Langkah cek — Verifikasi:** substitusi, operasi balik, estimasi, cek satuan, atau pemeriksaan gambar sesuai topik.
+- **Jawaban — Interpretasi:** tulis hasil dengan satuan dan makna sesuai pertanyaan.
+
+Langkah 0 dan pemeriksaan boleh tidak ditampilkan sebagai nomor tersendiri pada soal sangat sederhana, tetapi fungsi pemahaman dan verifikasi tetap harus dipenuhi. Jumlah langkah bukan kosmetik. Untuk membandingkan strategi, hitung tindakan/keputusan matematis yang benar-benar dilakukan, bukan banyaknya baris penulisan.
+
+### 28.4 Prasyarat dan definisi “wajib master”
+
+Prasyarat harus dibedakan menjadi:
+- **Wajib master:** tanpa penguasaan ini siswa cenderung tidak dapat memahami prosedur inti atau akan melakukan kesalahan mendasar.
+- **Perlu lancar:** belum harus otomatis/cepat, tetapi siswa perlu dapat menggunakannya dengan bantuan ringan.
+- **Penguat:** mempermudah representasi atau pemilihan strategi, namun bukan syarat untuk memulai konsep.
+- **Pengayaan:** tidak wajib untuk mencapai kompetensi inti yang sedang diajarkan.
+
+Untuk setiap prasyarat, cantumkan konsep/keterampilan, mengapa dibutuhkan, indikator penguasaan yang dapat diamati, tes diagnostik singkat, dan tindakan remedial bila belum dikuasai. Jangan menganggap siswa menguasai prasyarat hanya karena materi tersebut pernah diajarkan di kelas sebelumnya.
+
+### 28.5 Penjelasan langsung kepada siswa
+
+Penjelasan siswa tidak boleh hanya berupa rumus dan instruksi “pindah ruas”, “kali silang”, “pakai rumus”, atau mnemonic. Setiap strategi harus memiliki:
+- **Makna:** apa yang sedang dihitung/dibandingkan/dicari?
+- **Representasi:** gambar, benda, garis bilangan, tabel, diagram, atau simbol yang membantu.
+- **Alasan:** mengapa operasi atau transformasi tersebut sah?
+- **Contoh berpikir:** guru mengucapkan proses pemilihan strategi secara singkat.
+- **Kesalahan umum:** contoh kesalahan dan cara memperbaikinya.
+- **Bahasa ringkas untuk diingat:** ringkasan yang akurat, tidak menghapus syarat penggunaan.
+
+Analogi harus membantu konsep, bukan menggantikan definisi. Hindari kalimat yang lucu tetapi secara matematis ambigu.
+
+### 28.6 Batas kompleksitas soal dan angka menurut jenjang
+
+**Penting:** batas digit perkalian, besarnya bilangan, jumlah digit penyebut pecahan, atau angka maksimum tidak boleh diklaim sebagai “limit resmi TKA” kecuali dokumen resmi yang diperiksa memang menyebutkannya. Kerangka kompetensi dapat menyebut jenis kemampuan tanpa menentukan maksimum digit. Dalam keadaan demikian, dokumen harus membedakan batas resmi (jika ada bukti eksplisit), rentang desain latihan yang dipilih tim materi, dan variasi pengayaan di luar rentang inti latihan.
+
+**Tidak boleh menetapkan satu batas angka universal untuk seluruh SD atau SMP.** Kompleksitas harus mengikuti kompetensi, operasi, beban langkah, konteks, dan tujuan soal. TKA SD juga tidak otomatis berarti semua operasi hanya memakai satu digit atau dua digit.
+
+Untuk setiap subbab, buat tabel batas dengan kolom: rentang angka; banyak digit operand/hasil antara/hasil akhir; rentang pembilang dan penyebut; jumlah operasi berurutan; bentuk representasi; kompleksitas konteks; asumsi/domain; dan status batas (resmi eksplisit / keputusan desain latihan / pengayaan).
+
+Contoh penerapan:
+- **Perkalian SD:** audit harus menguji apakah latihan inti memerlukan 1 digit × 1 digit, 2 digit × 1 digit, 2 digit × 2 digit, atau bentuk lain. Keputusan akhir dicocokkan dengan kompetensi, tahap kelas, contoh resmi yang tersedia, dan tujuan item. Jangan menyebut 2 digit × 2 digit sebagai maksimum TKA jika sumber resmi tidak menetapkannya.
+- **Pecahan SD:** periksa pembilang/penyebut satu atau dua digit, penyebut sama/berbeda, kebutuhan KPK, penyederhanaan, serta operasi pecahan dengan bilangan asli sesuai kompetensi. Banyak digit bukan satu-satunya ukuran kesulitan; 7/12 dan 5/8 dapat lebih menantang daripada pecahan berangka besar dengan pola mudah.
+- **SMP:** uji variasi bilangan bulat positif/negatif, pecahan/desimal, koefisien, akar/pangkat, dan kompleksitas aljabar sesuai kompetensi. Hindari menaikkan digit semata-mata agar soal tampak sulit.
+- **Geometri:** batas kompleksitas dapat berupa jumlah bangun gabungan, banyak informasi ukuran, bentuk diagram, kebutuhan visualisasi, dan jumlah relasi, bukan digit saja.
+- **Data/peluang:** kompleksitas dapat berupa jumlah kategori/data, skala grafik, banyak tahap interpretasi, ukuran ruang sampel, dan jenis kesimpulan.
+
+Rentang desain awal harus diuji dengan siswa sasaran dan disesuaikan. Jika belum ada bukti, tandai **“rentang desain sementara—belum divalidasi”**.
+
+### 28.7 Proses kerja bertahap: 1–3 subbab per batch
+
+1. Pilih 1, 2, atau 3 subbab yang berdekatan/berkaitan atau satu subbab prioritas.
+2. Kumpulkan sumber resmi dan sumber konsep; identifikasi lokasi materi pada HTML asli.
+3. Inventarisasi semua contoh, prosedur, tips, dan jawaban dari materi awal.
+4. Audit matematis dan batas cakupan.
+5. Petakan prasyarat wajib master dan buat indikator diagnostik.
+6. Rancang penjelasan siswa serta prosedur langkah demi langkah.
+7. Tetapkan rentang angka/kompleksitas latihan inti, variasi, dan pengayaan; beri label sumber batasnya.
+8. Bandingkan cara standar dan cara cepat; uji variasi serta kontra-contoh.
+9. Tulis keputusan dan status batch di dokumen acuan ini.
+10. Setelah batch diperiksa, lanjut ke batch berikutnya.
+
+Satu batch boleh berakhir dengan status **BELUM SELESAI** jika sumber, keputusan batas, atau validasi belum memadai. Jangan memaksakan status lulus demi menutup batch.
+
+### 28.8 Definisi selesai untuk satu bab/subbab
+
+Subbab dinyatakan **LULUS AUDIT DESAIN** hanya jika acuan kompetensi dan sumber materi dapat dilacak; asal materi HTML ditandai dengan tepat atau dinyatakan tidak diketahui; semua contoh/strategi yang dipertahankan telah diperiksa matematis; prosedur dan alasan langkah dapat diikuti; prasyarat wajib master dan indikator penguasaan ditetapkan; penjelasan siswa sesuai jenjang; batas angka/kompleksitas dinyatakan jujur sebagai batas resmi atau keputusan desain sementara; kondisi penggunaan, kontra-contoh, dan pemeriksaan hasil tersedia; serta soal variasi telah diverifikasi.
+
+Status **TERUJI PADA SISWA** tetap terpisah dan baru diberikan setelah pilot yang memadai. Lulus audit desain bukan bukti empiris bahwa metode paling cepat/efektif.
+
+### 28.9 Aturan pembaruan dokumen
+
+Semua kartu audit, daftar sumber, hasil batch, keputusan batas angka, koreksi, dan status harus dimasukkan ke dokumen acuan tunggal ini. Jangan membuat dokumen audit terpisah. HTML asli tetap tidak diubah sampai ada izin. Upgrade Markdown hanya direvisi setelah temuan audit yang relevan tersedia; jangan menganggapnya final sebelum seluruh subbab yang terkait selesai diperiksa.
