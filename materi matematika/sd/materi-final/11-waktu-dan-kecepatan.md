@@ -348,7 +348,7 @@ Kriteria:
 | Keputusan revisi | PARTIAL | Menunggu audit independen. |
 | Status dan gap | PARTIAL | Belum audit independen seluruh butir. |
 
-## 17. Referensi
+## 18. Referensi
 
 1. Pusat Asesmen Pendidikan, **Kerangka TKA Matematika SD/MI**, elemen Pengukuran: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
 2. BSKAP, **Keputusan Kepala BSKAP Nomor 046/H/KR/2025**, CP Fase A, B, C: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
