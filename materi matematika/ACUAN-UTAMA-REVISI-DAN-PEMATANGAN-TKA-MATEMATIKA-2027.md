@@ -2236,3 +2236,48 @@ Setiap bab berisi tujuan, prasyarat dan diagnostik, konsep, naskah guru, contoh 
 2. Lakukan kontrol mutu lintas bab untuk konsistensi istilah volume/kapasitas/berat, waktu/durasi/kecepatan, keliling/luas/volume, notasi, dan satuan.
 3. Setelah batch 2.4–2.6 dituntaskan, lanjutkan 2.7 Sudut dan Penaksiran sesuai urutan indeks SD.
 4. Status akhir tiap bab ditentukan oleh hasil audit desain substantif.
+
+
+## 30.19 Riset dan generasi batch kelima SD 2.7, 3.1–3.2 (30 Desember 2026)
+
+### 30.19.1 Standar dan sumber yang digunakan
+
+Dokumen acuan utama dibaca ulang, termasuk standar struktur unit §9, standar isi §30.6–§30.7, audit bertahap dan kartu 12 komponen §28.1–§28.2, serta delapan pertanyaan wajib §30.12. Dokumen materi terakhir 2.6 Keliling, Luas, dan Volume serta prompt audit 2.6 dibaca sebagai contoh standar generasi terakhir. Pola yang dipertahankan: dokumen mandiri, batas TKA/CP/desain internal, tujuan terukur, prasyarat/diagnostik, konsep, naskah guru, contoh beralasan, latihan bertingkat, kunci, miskonsepsi/remediasi, strategi dan batas, spesifikasi visual, kisi-kisi, matriks delapan pertanyaan, kartu 12 komponen, referensi, dan prompt audit khusus.
+
+Riset sumber:
+1. **Portal resmi TKA Matematika SD/MI — Pusat Asesmen Pendidikan.** https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
+   - Besar sudut dan penaksiran ukuran tercantum pada Geometri dan Pengukuran.
+   - Penyajian data eksplisit mencakup gambar, piktogram, diagram batang, dan tabel frekuensi.
+   - Pengambilan informasi dan penggunaan data merupakan kompetensi eksplisit pada elemen Data.
+   - Kerangka juga mengukur pengetahuan/pemahaman, aplikasi, dan penalaran; contoh resmi pada portal menunjukkan stimulus diagram dan pernyataan Benar/Salah maupun pilihan ganda kompleks.
+2. **Kepka BSKAP 046/H/KR/2025 tentang CP.** https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
+   - Digunakan untuk konteks urutan pembelajaran/prasyarat, bukan untuk mengubah cakupan eksplisit TKA atau menciptakan batas maksimum angka yang tidak dinyatakan.
+3. **Panduan Mata Pelajaran Matematika Fase A–F (2025).** https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
+   - Digunakan sebagai konteks pembelajaran dan pengembangan representasi serta penalaran data/geometri.
+4. **IES/WWC, Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades (2021).** https://ies.ed.gov/ncee/wwc/PracticeGuide/26
+   - Mendukung instruksi sistematis, bahasa matematis yang jelas, pemilihan representasi konkret/semi-konkret secara sengaja, dan pembelajaran soal cerita. Sumber ini bukan standar kompetensi TKA.
+
+### 30.19.2 Cakupan dan keputusan desain
+
+- **2.7 Sudut dan Penaksiran:** besar sudut dan penaksiran ukuran merupakan kompetensi eksplisit TKA. Klasifikasi sudut, sudut acuan, dan pembacaan busur derajat digunakan sebagai struktur pengajaran pendukung. Tidak diklaim sebagai daftar limit resmi atau batas maksimum sudut.
+- **3.1 Penyajian Data:** empat representasi yang disebut eksplisit—gambar, piktogram, diagram batang, tabel frekuensi—dibahas; fokus pada pembentukan data, kategori, frekuensi, legenda, skala, dan konsistensi total.
+- **3.2 Interpretasi Data:** fokus pada pengambilan informasi dan penggunaan data: membaca, membandingkan, menghitung total/selisih/perubahan, memilih pernyataan yang didukung, dan membatasi kesimpulan. Statistik formal tingkat SMP tidak dimasukkan sebagai inti tanpa dasar.
+
+### 30.19.3 File yang dibuat pada main
+
+| Bab | Dokumen materi | Prompt audit | Status generasi |
+|---|---|---|---|
+| 2.7 Sudut dan Penaksiran | `sd/materi-final/13-sudut-dan-penaksiran.md` | `sd/prompt-audit/13-prompt-audit-sudut-dan-penaksiran.md` | DRAF GENERASI 1.0 |
+| 3.1 Penyajian Data | `sd/materi-final/14-penyajian-data.md` | `sd/prompt-audit/14-prompt-audit-penyajian-data.md` | DRAF GENERASI 1.0 |
+| 3.2 Interpretasi Data | `sd/materi-final/15-interpretasi-data.md` | `sd/prompt-audit/15-prompt-audit-interpretasi-data.md` | DRAF GENERASI 1.0 |
+
+Setiap materi memiliki 18 latihan berjenjang (fondasi, aplikasi, penalaran/transfer), contoh kerja, kunci pembahasan, spesifikasi visual, matriks delapan pertanyaan dan kartu audit 12 komponen. Ketiga prompt mengarahkan audit item-level dan revisi langsung pada materi target.
+
+### 30.19.4 Pemeriksaan awal dan status
+
+- Enam file dibuat langsung pada branch `main`; tidak dibuat branch lain.
+- Status seluruhnya **DRAF GENERASI 1.0 / BELUM DIAUDIT**. Pembuatan dan keberadaan prompt bukan bukti audit independen telah lulus.
+- Visual diagram/busur/diagram data yang disebut dalam spesifikasi belum dianggap aset final sampai benar-benar dibuat dan diperiksa. Soal yang membutuhkan visual wajib memiliki stimulus nyata sebelum dinyatakan lulus.
+- Langkah berikutnya: audit substantif tiga bab menggunakan prompt masing-masing; periksa setiap contoh, 18 latihan, jawaban, skala, satuan, dan visual; revisi langsung pada dokumen materi; lalu perbarui status di dokumen induk.
+- Setelah batch ini, seluruh 15 subbab SD telah memiliki dokumen materi dan prompt audit generasi awal. Tahap berikutnya adalah audit desain, bukan menyatakan semua materi SD telah final.
+- Tidak ada H5P, deployment, cloud provisioning, atau perubahan HTML sumber.
