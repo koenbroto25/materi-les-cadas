@@ -3392,3 +3392,109 @@ Blob prompt final:
 - **Belum dilakukan:** pilot siswa, pengukuran waktu/akurasi/retensi/transfer empiris, aset SVG terpisah, integrasi LMS/H5P, deployment, dan provisioning cloud.
 - HTML sumber tidak diubah. Tidak ada branch tambahan.
 - Bab 2.4, 2.1, 2.2, 2.3, 2.5, dan 2.6 kini sudah memiliki materi final dan prompt audit. Tindak lanjut yang masuk akal adalah audit silang seluruh Bab 2 untuk konsistensi istilah, dependensi, dan jalur diagnostik, bukan langsung mengklaim seluruh materi telah diuji di kelas.
+
+
+## 30.37 Generasi dan audit desain SMP batch kelima — 3.1 Sudut, 3.2 Teorema Pythagoras, 3.3 Kekongruenan dan Kesebangunan (31 Desember 2026)
+
+**Status batch: SELESAI — 3/3 materi dan 3/3 prompt audit dibuat, diperiksa, dan diverifikasi pada branch main.** Ketiga materi berstatus LULUS AUDIT DESAIN berdasarkan desk review dan pemeriksaan matematis; ini bukan pilot atau validasi empiris pada siswa.
+
+### 30.37.1 Acuan dan rekonsiliasi sebelum generasi
+
+1. Dokumen acuan utama dibaca kembali, termasuk standar sumber/cakupan, §27 strategi cepat, §28 audit 12 komponen, §30.12 audit delapan pertanyaan, §30.21, §30.32.8–§30.32.11, dan hasil batch §30.36.
+2. Materi SMP 2.5 Fungsi dan 2.6 Barisan dan Deret beserta prompt audit dibaca sebagai pattern editorial dan audit terbaru: diagnostik adaptif SIAP/HAMPIR SIAP/PERLU PEMATANGAN, remediasi selektif, Three-Step, PASS, strategi cepat bersyarat, latihan, transfer, audit 8 pertanyaan, kartu 12 komponen.
+3. HTML asli rangkuman materi TKA Matematika SMP diperiksa pada 3.1–3.3. Bagian 3.1 Sudut dan 3.2 Pythagoras memiliki materi awal dan contoh; 3.3 Kesebangunan hanya berupa judul tanpa uraian/contoh/latihan. Materi 3.1–3.2 diperluas dan dikoreksi secara editorial; 3.3 dibangun sebagai unit mandiri. HTML tidak diubah.
+4. Matriks resmi Pusmendik TKA SMP diperiksa kembali pada 31 Desember 2026. Cakupan eksplisit:
+   - 3.1: hubungan sudut pada dua garis berpotongan dan dua garis sejajar yang dipotong transversal, termasuk sudut dalam segitiga;
+   - 3.2: Teorema Pythagoras;
+   - 3.3: kekongruenan dan kesebangunan bangun datar.
+   Kompetensi menuntut pemahaman, aplikasi, dan penalaran. Matriks juga menampilkan stimulus geometri visual/kontekstual, termasuk rangka jembatan dan penalaran kesebangunan segitiga.
+5. CP Fase D dan Panduan Matematika Fase A–F digunakan sebagai konteks kurikulum secara terpisah dari cakupan eksplisit TKA. Keputusan jumlah latihan, bentuk diagnostik, dan batas angka adalah desain internal Les Cadas.
+
+Sumber utama:
+- Pusmendik, Kerangka TKA Matematika SMP: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+- Perka BSKAP 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/tka/page/download_file/700298_47
+- Kepka BSKAP 046/H/KR/2025 dan Panduan Matematika Fase A–F (2025).
+- Kemendiknas/Kemendikdasmen, Pembelajaran Kesebangunan di SMP: https://repositori.kemendikdasmen.go.id/15144/1/11.PEMBELAJARAN%20KESEBANGUNAN%20DI%20SMP.pdf
+
+### 30.37.2 Hasil generasi
+
+| Subbab | Materi final | Prompt audit | Contoh | Latihan + kunci | Transfer | Status |
+|---|---|---|---:|---:|---:|---|
+| 3.1 Sudut | smp/materi-final/10-sudut.md | smp/prompt-audit/10-prompt-audit-sudut.md | 6 | 18 | 4 | LULUS AUDIT DESAIN |
+| 3.2 Pythagoras | smp/materi-final/11-teorema-pythagoras.md | smp/prompt-audit/11-prompt-audit-teorema-pythagoras.md | 6 | 18 | 4 | LULUS AUDIT DESAIN |
+| 3.3 Kongruen dan Sebangun | smp/materi-final/12-kekongruenan-dan-kesebangunan.md | smp/prompt-audit/12-prompt-audit-kekongruenan-dan-kesebangunan.md | 6 | 18 | 4 | LULUS AUDIT DESAIN |
+
+Total batch: **18 contoh kerja, 54 latihan beserta 54 kunci, dan 12 tugas transfer dengan panduan jawaban.** Setiap materi memuat tujuan, prasyarat/diagnostik adaptif, naskah guru, pertanyaan pemandu, Three-Step, strategi cepat, miskonsepsi/remediasi, batas kompleksitas, kisi-kisi, PASS, riset/keputusan desain, audit delapan pertanyaan, dan kartu 12 komponen.
+
+### 30.37.3 Keputusan cakupan dan pedagogi
+
+**3.1 Sudut**
+- Memisahkan relasi pada garis berpotongan dari sifat yang hanya sah jika garis sejajar.
+- Meliputi bertolak belakang, berpelurus, sehadap, dalam/luar berseberangan, dalam/luar sepihak, dan jumlah sudut segitiga.
+- Menegaskan bahwa tampilan gambar saja bukan bukti garis sejajar.
+- Rantai penalaran harus menyebut alasan pada setiap langkah.
+
+**3.2 Teorema Pythagoras**
+- Teorema hanya digunakan pada segitiga siku-siku.
+- Hipotenusa adalah sisi di depan sudut 90° dan merupakan sisi terpanjang.
+- Memisahkan kuadrat panjang dari panjang sisi; setelah memperoleh c², ambil akar positif.
+- Tripel Pythagoras dan kelipatannya merupakan strategi bantu yang diverifikasi, bukan pengganti pemahaman.
+- Menyamakan satuan sebelum menghitung dan membedakan bentuk akar eksak dari desimal pendekatan.
+
+**3.3 Kekongruenan dan Kesebangunan**
+- Kongruen berarti bentuk dan ukuran sama; sebangun berarti bentuk sama dengan sisi bersesuaian sebanding.
+- Urutan titik/korespondensi ditetapkan sebelum membandingkan sisi.
+- Kriteria kongruen: SSS, SAS, ASA/AAS; SSA bukan kriteria umum.
+- Kriteria kesebangunan: AA, SSS sebanding, SAS dengan sudut apit sama.
+- AAA cukup untuk kesebangunan, bukan kongruensi.
+- Faktor skala panjang k menghasilkan faktor skala luas k².
+
+### 30.37.4 Pemeriksaan matematis dan auto-audit
+
+Pemeriksaan representatif dan hitung ulang seluruh 18 latihan/kunci dan 4 panduan transfer per materi:
+- Sudut: 180°−118°=62°; 180°−112°=68°; (2x+20)+(x+10)=180 memberi x=50; 2x+3x+60=180 memberi x=24; sudut bertolak belakang 4x−5=75 memberi x=20; hubungan sudut pada garis sejajar hanya digunakan jika sejajar diberikan.
+- Pythagoras: 6-8-10; 5-12-13; tangga 5-3-4; diagonal 9-12-15; √74≈8,60; √97≈9,85; diagonal persegi panjang 8-15-17. Sisi 6,7,10 bukan tripel siku-siku karena 36+49≠100.
+- Kongruensi/kesebangunan: faktor panjang 6/4=1,5; faktor luas untuk rasio 2:5 adalah 4:25; 81 cm² dengan faktor panjang 1/3 menjadi 9 cm²; persegi panjang 4×6 dan 6×9 sebangun dengan faktor 1,5; luas 20 cm² pada skala 2:3 menjadi 45 cm².
+
+**Auto-audit struktur repositori:** keenam file di-fetch ulang dari main. Ketiga materi masing-masing berisi 6 contoh, 18 latihan, 18 kunci, dan 4 transfer. Ketiga prompt memuat hierarki sumber, batas cakupan, fokus matematis, audit delapan pertanyaan, rubrik strategi, kartu 12 komponen, dan gerbang tindakan. Cross-audit memeriksa kesinambungan: relasi sudut/segitiga mendukung prasyarat kesebangunan AA; Pythagoras dipertahankan sebagai kompetensi geometri terpisah; rasio menjadi prasyarat utama 3.3.
+
+**Catatan:** skor strategi pada materi adalah desk-review desain (0–2 per dimensi, maksimum 16), bukan hasil pengukuran siswa. Waktu, akurasi, retensi, beban kognitif, dan transfer empiris **BELUM DIUJI**. Audit ini tidak menggantikan pilot siswa.
+
+### 30.37.5 Skor strategi desk review
+
+| Materi | Strategi | Skor | Status |
+|---|---|---:|---|
+| Sudut | Bertolak belakang/berpelurus | 16/16 | Layak desain |
+| Sudut | Relasi garis sejajar | 16/16 | Layak desain |
+| Sudut | Jumlah sudut segitiga | 16/16 | Layak desain |
+| Sudut | Rantai relasi | 15/16 | Layak dengan tuntutan alasan |
+| Pythagoras | Rumus langsung | 16/16 | Layak desain |
+| Pythagoras | Tripel/kelipatan | 16/16 | Layak desain |
+| Pythagoras | Selisih kuadrat | 16/16 | Layak desain |
+| Pythagoras | Estimasi akar | 15/16 | Layak dengan batas aproksimasi |
+| Kongruen/sebangun | Korespondensi | 16/16 | Layak desain |
+| Kongruen/sebangun | Kriteria kongruensi | 15/16 | Layak dengan batas SSA |
+| Kongruen/sebangun | Kriteria kesebangunan | 16/16 | Layak desain |
+| Kongruen/sebangun | Rasio sisi/faktor skala | 16/16 | Layak desain |
+| Kongruen/sebangun | Rasio luas k² | 16/16 | Layak desain |
+
+### 30.37.6 Verifikasi repositori dan commit
+
+Semua file dibuat pada branch main. Branch search mengembalikan hanya branch main; tidak ada branch tambahan.
+
+**Prompt audit**
+- 3.1 Sudut: commit d2e3978ba76d957101b7ce913e0108224e645851; blob final e633dbf4bf075fb89212006fd95b752f4670d89d.
+- 3.2 Pythagoras: commit 87a06282bbe9388038a8eac45922c0bb189f9c5c; blob final f42457af99cff9f408c090c972dbcb42c5854ba0.
+- 3.3 Kongruen/sebangun: commit 6e621fa7d1b17eb87610d9924c107a002bd1d086; blob final b438752fc4257aad4becf2002bb935cc3eb8bf76.
+
+**Materi**
+- 3.1 Sudut: commit e6adbdb989e77041db8277d34cb1514125dc5f6a; blob final 3e6b8809698517014edc81f079a9bfdc17e2206e.
+- 3.2 Pythagoras: commit cd5891848aee1dec55a2e9bf897d0ba75bd4c08f; blob final 36a07771e3b87e5d965f1c32ff77f8769161d6a5.
+- 3.3 Kongruen/sebangun: commit fe6f53fc8dcf2ec8a686f2898609705789b12fb8; blob final 9a77903350100437f655a1687dadc2b60f5da374.
+
+### 30.37.7 Batas dan tindak lanjut
+
+- **Selesai:** 3 materi, 3 prompt audit, desk audit matematis, auto-audit struktur, cross-audit, dan pembaruan acuan utama.
+- **Belum dilakukan:** pilot siswa, pengukuran empiris waktu/akurasi/retensi/transfer, aset SVG/diagram terpisah, integrasi LMS/H5P, deployment, dan provisioning cloud.
+- HTML sumber tidak diubah. Tidak ada branch tambahan.
+- Batch berikutnya mengikuti urutan bab geometri pada acuan; sebelum generasi, periksa kembali matriks resmi dan sumber HTML serta pola materi/prompt terbaru.
