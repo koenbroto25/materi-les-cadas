@@ -62,7 +62,7 @@ Tuliskan angka persen sebagai per seratus, lalu sederhanakan:
 - 40% = 40/100 = 2/5.
 
 ### D. Pecahan ke persen
-Ubah menjadi pecahan berpenyebut 100 bila memungkinkan atau hitung nilai desimal lalu kalikan 100%.
+Ubah menjadi pecahan berpenyebut 100 bila memungkinkan atau hitung nilai desimal, kalikan dengan 100, lalu tulis simbol % pada hasil.
 - 3/8 = 0,375 = 37,5%.
 
 Tidak semua hasil persen berupa bilangan bulat. Murid harus memahami nilai, bukan hanya menghafal pola.
@@ -79,6 +79,12 @@ Gunakan petak 10 × 10 untuk persen, batang pecahan untuk pecahan, dan tabel nil
 
 ### Contoh 1 — pecahan ke desimal dan persen
 Ubah 3/4 menjadi desimal dan persen.
+
+**DITANYAKAN:** bentuk desimal dan persen yang setara dengan 3/4.
+
+**DIKETAHUI:** 3/4; penyebut dapat diubah menjadi 100.
+
+**TIGA LANGKAH DASAR —**
 1. Ubah penyebut 4 menjadi 100 dengan mengalikan 25.
 2. 3/4 = 75/100.
 3. 75/100 = 0,75.
@@ -87,6 +93,12 @@ Jadi 3/4 = 0,75 = 75%.
 
 ### Contoh 2 — desimal ke pecahan dan persen
 Ubah 0,4 menjadi pecahan paling sederhana dan persen.
+
+**DITANYAKAN:** pecahan paling sederhana dan persen dari 0,4.
+
+**DIKETAHUI:** 0,4 = 4/10.
+
+**TIGA LANGKAH DASAR —**
 1. 0,4 berarti 4 persepuluh = 4/10.
 2. Sederhanakan 4/10 dengan membagi 2 menjadi 2/5.
 3. Ubah ke persen: 0,4 × 100 = 40, sehingga 0,4 = 40%.
@@ -94,6 +106,12 @@ Jadi 0,4 = 2/5 = 40%.
 
 ### Contoh 3 — persen ke pecahan
 Ubah 35% menjadi pecahan paling sederhana.
+
+**DITANYAKAN:** pecahan paling sederhana yang setara dengan 35%.
+
+**DIKETAHUI:** persen berarti per seratus; 35%=35/100.
+
+**TIGA LANGKAH DASAR —**
 1. 35% = 35/100.
 2. Bagi pembilang dan penyebut dengan 5.
 3. 35/100 = 7/20.
@@ -101,6 +119,12 @@ Jadi 35% = 7/20.
 
 ### Contoh 4 — pecahan dengan desimal berhingga
 Ubah 3/8 menjadi desimal dan persen.
+
+**DITANYAKAN:** desimal dan persen eksak dari 3/8.
+
+**DIKETAHUI:** 3/8; operasi 3÷8.
+
+**TIGA LANGKAH DASAR —**
 1. 3 ÷ 8 = 0,375.
 2. 0,375 × 100 = 37,5, sehingga 0,375 = 37,5%.
 3. Pemeriksaan: 37,5/100 = 0,375.
@@ -108,6 +132,12 @@ Jadi 3/8 = 0,375 = 37,5%.
 
 ### Contoh 5 — representasi lebih dari satu
 Nyatakan 125% sebagai pecahan dan desimal. (Contoh pendukung/lanjutan, bukan indikator inti yang berdiri sendiri.)
+
+**DITANYAKAN:** pecahan dan desimal yang setara dengan 125%.
+
+**DIKETAHUI:** 125%=125/100; ini contoh pendukung/pengayaan.
+
+**TIGA LANGKAH DASAR —**
 1. 125% = 125/100.
 2. Sederhanakan dengan membagi 25: 125/100 = 5/4.
 3. 125% = 1,25.
