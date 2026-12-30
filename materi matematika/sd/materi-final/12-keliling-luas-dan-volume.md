@@ -309,7 +309,20 @@ Kriteria:
 - menghubungkan volume dengan kubus satuan;
 - memeriksa hasil dan menafsirkan konteks.
 
-## 18. Kartu audit desain awal
+## 18. Matriks delapan pertanyaan audit awal
+
+| Pertanyaan audit §30.12 | Status generasi | Fokus verifikasi |
+|---|---|---|
+| 1. Acuannya dari mana? | PARTIAL | Cocokkan cakupan TKA, CP Fase B/C, dan panduan. |
+| 2. Apa yang perlu dikembangkan atau diperbaiki? | PARTIAL | Periksa kedalaman keliling, luas, volume, dan bangun gabungan. |
+| 3. Bagaimana menyelesaikannya? | PARTIAL | Hitung ulang semua contoh, 20 latihan, rumus, dan kunci. |
+| 4. Apa prasyaratnya? | PARTIAL | Periksa operasi, pengukuran, bentuk dasar, petak, dan kubus satuan. |
+| 5. Bagaimana menjelaskannya? | PARTIAL | Periksa model batas, daerah, ruang, dan naskah guru. |
+| 6. Seberapa jauh batas soalnya? | PARTIAL | Pastikan cakupan TKA/CP terpisah dan materi di luar inti diberi label. |
+| 7. Apakah strategi dan cara cepatnya sahih? | PARTIAL | Periksa dekomposisi, komplemen, sisi luar, rumus, dan volume gabungan. |
+| 8. Apakah klaim pedagogis dapat dipertanggungjawabkan? | PARTIAL | Periksa urutan konkret–visual–simbol dan remediasi. |
+
+## 19. Kartu audit desain awal
 
 | Komponen §28.2 | Status awal | Fokus pemeriksaan |
 |---|---|---|
