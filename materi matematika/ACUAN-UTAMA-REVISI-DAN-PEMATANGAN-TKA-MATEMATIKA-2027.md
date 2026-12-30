@@ -3825,3 +3825,20 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 - Materi versi 2.1 berhasil ditulis ke branch `main` dan di-fetch ulang setelah commit; blob final `60a6c10217df9944ee3a9236b455fa2c8648d6c6`.
 - HTML sumber tidak diubah. Tidak ada branch tambahan, H5P, deployment, provisioning cloud, atau uji siswa yang dilakukan.
 - Pertahankan status **LULUS AUDIT DESAIN** untuk SD 2.5 versi 2.1. Jangan menyatakan verifikasi ulang langsung Panduan Fase A–F; keterbatasan sumber tetap dicatat terbuka.
+
+
+## 30.45 SD 2.6 — Keliling, Luas, dan Volume
+
+### 30.45.1 Hasil audit dan revisi
+- Naskah SD 2.6 versi 3.0 menggantikan versi 2.0 yang memiliki gap cakupan segi banyak: portal Kerangka TKA SD mencantumkan keliling dan luas segitiga, segiempat, dan segi banyak, sedangkan versi sebelumnya belum memberi contoh/latihan segi banyak.
+- Versi 3.0 menambahkan contoh trapesium, latihan segi enam beraturan dan trapesium, tujuh contoh kerja dengan pola DITANYAKAN–DIKETAHUI–Siapkan/Kerjakan/Selesaikan, 21 latihan bertingkat, kunci, naskah guru, GERBANG PASS, TRANSFER, batas kompleksitas, dan peta klaim–sumber.
+- Pemeriksaan matematis yang dilaporkan dalam audit eksternal: 104 identitas eksak dan 39 pemeriksaan butir, tanpa kegagalan. Angka tersebut dicatat sebagai hasil audit eksternal; bukan hasil eksekusi ulang skrip oleh sesi ini.
+- Pemeriksaan independen sesi ini menemukan satu presisi geometri yang perlu diperjelas: dekomposisi trapesium menjadi persegi panjang ditambah satu segitiga hanya berlaku pada konfigurasi trapesium siku-siku yang dinyatakan. Naskah diperbaiki dengan memberi syarat trapesium siku-siku pada contoh dan latihan numerik terkait, serta mengganti pembuktian rumus umum trapesium dengan konstruksi dua trapesium kongruen menjadi jajargenjang.
+- Rumus umum luas trapesium tetap berlaku untuk semua trapesium: setengah jumlah sisi sejajar dikalikan jarak tegak lurus antarsisi sejajar. Rumus ini tidak berlaku untuk segi empat sembarang.
+- Aset visual terpisah belum dibuat. Hal tersebut bukan blocker desain karena seluruh stimulus latihan memuat ukuran yang diperlukan dalam teks; tidak ada klaim uji siswa atau efektivitas empiris.
+- Keterbatasan sumber dicatat: PDF Perka BSKAP 047/H/AN/2025 dan Kepka BSKAP 046/H/KR/2025 tidak berhasil diunduh saat audit eksternal; klaim cakupan inti dilaporkan diverifikasi langsung pada portal Pusmendik, sedangkan rumusan CP dikorroborasi melalui salinan Lampiran II.
+
+### 30.45.2 Status dan batas pekerjaan
+- Status: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL**, setelah klarifikasi geometri trapesium di atas.
+- Status ini merupakan desk review materi dan verifikasi hitungan; bukan hasil uji empiris/pilot siswa.
+- Materi SD 2.6 dan bagian ini pada ACUAN diperbarui di branch `main` saja. Tidak dibuat branch tambahan; HTML sumber, H5P, deployment, dan cloud provisioning tidak diubah.
