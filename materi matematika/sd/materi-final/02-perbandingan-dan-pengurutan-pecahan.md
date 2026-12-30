@@ -436,6 +436,10 @@ PASS bila siswa dapat membandingkan kasus penyebut sama, pembilang sama (pecahan
 
 Jumlah langkah dibandingkan secara struktural; tidak ada klaim waktu nyata lebih cepat.
 
+
+
+**Catatan pembatasan pedagogis dari WWC:** Panduan IES/WWC 2021, Recommendation 4 (Number Lines), secara khusus mendorong benchmark dan pemahaman besar-kecil pecahan; panel menyatakan perkalian silang tidak membantu siswa membangun pemahaman pecahan yang bermakna dan menyarankan agar siswa tidak kembali ke prosedur itu selama intervensi. Karena itu, di materi ini perkalian silang bukan metode utama, bukan remediasi, dan tidak diajarkan sebelum konsep kuat. Jika tetap dicantumkan untuk transfer/kelanjutan, posisinya hanya sebagai alternatif simbolik setelah PASS, disertai bukti domain penyebut positif dan tetap didampingi benchmark/representasi. Sumber: IES/WWC (2021), *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades*, Recommendation 4, https://ies.ed.gov/ncee/wwc/Docs/PracticeGuide/WWC2021006-Math-PG.pdf (bagian Recommendation 4, sekitar hlm. 29 dan seterusnya). Temuan ini adalah panduan pedagogi intervensi, bukan larangan normatif TKA.
+
 ### 16.6 Teknik cepat setelah PASS
 **Perkalian silang untuk pecahan positif:** karena b,d>0, mengalikan kedua sisi pertidaksamaan dengan bd yang positif tidak membalik arah pertidaksamaan. Maka a/b<c/d iff ad<bc. Tiga tahap: (1) siapkan dua hasil kali silang; (2) hitung ad dan bc; (3) bandingkan dan tulis relasi pecahan. Kontra-contoh batas: jangan terapkan aturan verbal “penyebut lebih besar maka pecahan lebih kecil” pada pecahan bertanda tanpa analisis tanda. Jika penyebut negatif, normalkan tanda dahulu.
 
