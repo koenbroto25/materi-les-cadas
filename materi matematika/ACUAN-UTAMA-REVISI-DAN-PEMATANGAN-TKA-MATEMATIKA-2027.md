@@ -2809,3 +2809,77 @@ Prompt audit 2.1–2.7 diperbarui untuk meminta delapan pertanyaan audit, kartu 
 
 ### 30.30.7 Verifikasi GitHub
 Semua tujuh materi dan tujuh prompt audit diperbarui pada branch main, kemudian di-fetch ulang. Branch main terverifikasi; HEAD sebelum pembaruan dokumen induk adalah 3226154f6f28e1bf31e9f1fa2c2f44e40ce54b15. Tidak ada branch lain dibuat. Commit final dokumen induk akan menjadi HEAD setelah bagian ini disimpan.
+
+
+---
+
+## 30.31 Finalisasi batch SD 3.1–3.2 dan pembaruan indeks aktif — 30 Desember 2026
+
+### 30.31.1 Keputusan dan status
+
+Materi SD 3.1 Penyajian Data dan SD 3.2 Interpretasi Data telah dibaca ulang bersama dokumen acuan, materi/prompt batch sebelumnya, dan draf awal kedua bab. Keduanya ditulis ulang menjadi naskah aktif mandiri. Prompt audit 14 dan 15 diselaraskan dengan §30.12, §30.21, dan standar editorial yang berlaku.
+
+| Subbab | Dokumen materi final | Prompt audit | Contoh kerja | Latihan + kunci | Status |
+|---|---|---|---:|---:|---|
+| SD 3.1 Penyajian Data | `sd/materi-final/14-penyajian-data.md` | `sd/prompt-audit/14-prompt-audit-penyajian-data.md` | 5 | 18 | **LULUS AUDIT DESAIN** |
+| SD 3.2 Interpretasi Data | `sd/materi-final/15-interpretasi-data.md` | `sd/prompt-audit/15-prompt-audit-interpretasi-data.md` | 5 | 18 | **LULUS AUDIT DESAIN** |
+
+Total batch: **10 contoh kerja dan 36 latihan beserta kunci** diperiksa ulang. Seluruh butir adalah simulasi Les Cadas, bukan soal resmi TKA. Tidak ditemukan kesalahan hitung/kunci atau ambiguitas cakupan kritis pada versi final yang diperiksa.
+
+### 30.31.2 Riset dan hierarki sumber
+
+1. **Norma TKA:** portal resmi Pusmendik, Kerangka TKA Matematika SD/MI, Elemen Data, sub-elemen Penyajian dan Penggunaan Data. Bentuk sajian yang disebut eksplisit: gambar, piktogram, diagram batang, dan tabel frekuensi; kompetensinya meliputi pengambilan informasi dan penggunaan data.
+2. **CP/prasyarat:** Kepka BSKAP 046/H/KR/2025. Fase B mengurutkan, membandingkan, menyajikan, menganalisis, dan menginterpretasi data melalui tabel, diagram gambar, piktogram, dan diagram batang dengan skala satu satuan. Fase C mengembangkan data banyak benda dan hasil pengukuran dalam gambar, piktogram, diagram batang, dan tabel frekuensi untuk memperoleh informasi. CP memberi urutan perkembangan, bukan batas maksimum TKA.
+3. **Panduan pembelajaran:** Panduan Mata Pelajaran Matematika Fase A–F (2025), bagian Analisis Data dan Peluang Fase B/C.
+4. **Pedagogi:** IES/WWC (2021), *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades*, Recommendation 2–3 dan 5 (bahasa matematika, representasi konkret/semi-konkret, pemodelan soal cerita); IES/WWC (2007), *Organizing Instruction and Study to Improve Student Learning*, Recommendation 3–4 (menggabungkan grafik dengan deskripsi verbal dan menghubungkan representasi konkret-abstrak); IES/WWC (2012), *Effective Problem-Solving Instruction, Part 1: Visual Representations* (memilih tabel/diagram untuk mengorganisasi informasi dan mengidentifikasi informasi relevan). Sumber ini mendukung desain pedagogi, bukan norma TKA Indonesia.
+5. **Verifikasi matematika:** seluruh frekuensi, nilai legenda, skala, total, selisih, rasio, satuan, periode, dan kesimpulan diperiksa secara independen.
+
+Tautan:
+- https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
+- https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
+- https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
+- https://ies.ed.gov/ncee/wwc/PracticeGuide/26
+- https://ies.ed.gov/ncee/wwc/PracticeGuide/1
+- https://ies.ed.gov/ncee/WWC/Docs/PracticeGuide/wwc_mps_pg_vr.pdf
+
+### 30.31.3 Keputusan substantif
+
+- **SD 3.1:** definisi data mentah, kategori, frekuensi, turus, tabel, piktogram, legenda, diagram batang, skala, dan pemilihan representasi diperjelas. Pemeriksaan total frekuensi wajib dilakukan. Diagram batang kategori memakai batang terpisah, interval konsisten, label/satuan, dan skala nol pada contoh inti. Tabel frekuensi dibandingkan langsung dengan diagram batang pada dataset yang sama.
+- **SD 3.2:** membaca judul, periode, kategori, satuan, skala, dan legenda diwajibkan sebelum mengambil nilai. Nilai, terbesar/terkecil, selisih, total, perubahan, dan “berapa kali” dibedakan. Total kehadiran tidak disamakan otomatis dengan individu unik. Kesimpulan dibatasi pada periode/kelompok yang tercatat; hubungan tidak otomatis menjadi sebab-akibat; “tidak dapat ditentukan dari data yang tersedia” dipakai bila memang tidak ada informasinya.
+- Mean, median, modus, jangkauan statistik, diagram garis/lingkaran, peluang, histogram, dan inferensi statistik formal tidak dijadikan kompetensi inti dua bab ini tanpa dasar eksplisit dalam matriks TKA yang diperiksa. Batas numerik/kompleksitas yang tidak dinyatakan sumber resmi diberi label keputusan desain internal, bukan aturan TKA.
+
+### 30.31.4 Penerapan standar pedagogis §30.21
+
+Kedua materi menerapkan urutan **DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR → GERBANG PASS → TIGA LANGKAH CEPAT → TRANSFER**, dengan:
+- konsep dan bahasa siswa mendahului prosedur;
+- naskah guru dan pertanyaan pemandu;
+- prasyarat, diagnostik, miskonsepsi, dan remediasi;
+- head-to-head strategi pada data yang sama;
+- alasan, syarat, batas, kontra-contoh, dan pemeriksaan;
+- tidak ada klaim efektivitas/kecepatan empiris.
+
+Prompt audit 14–15 diperbarui agar memuat hierarki sumber, standar editorial, delapan pertanyaan audit, kartu 12 komponen, fokus khusus per bab, dan batas tindakan. Uji siswa/pilot tidak dijadikan gerbang, sesuai ketentuan acuan.
+
+### 30.31.5 Status aset dan produksi
+
+- Tabel dan data stimulus yang digunakan tersedia langsung dalam naskah; tidak ada pertanyaan yang bergantung pada diagram eksternal yang tidak disediakan.
+- Aset SVG terpisah dan rendering lintas perangkat tidak dibuat dalam batch ini dan bukan blocker kelulusan desain naskah.
+- HTML sumber tidak diubah.
+- H5P, integrasi LMS, deployment, cloud provisioning, dan branch tambahan tidak dilakukan.
+
+### 30.31.6 Indeks status SD aktif
+
+| Area | Status aktif per 30 Desember 2026 |
+|---|---|
+| SD 1.1–1.3 | **LULUS AUDIT DESAIN** — §30.27 |
+| SD 1.4–1.6 | **LULUS AUDIT DESAIN** — §30.29 |
+| SD 2.1–2.7 | **LULUS AUDIT DESAIN** — §30.30 |
+| SD 3.1 Penyajian Data | **LULUS AUDIT DESAIN** — §30.31 |
+| SD 3.2 Interpretasi Data | **LULUS AUDIT DESAIN** — §30.31 |
+| Materi SMP | **BELUM DIFINALKAN** |
+| Aset visual terpisah SD | **BELUM DIBUAT/RENDER FINAL**; bukan blocker desain naskah |
+| H5P dan produksi LMS | **BELUM DIMULAI / MENUNGGU OTORISASI** |
+
+### 30.31.7 Verifikasi dan batas klaim
+
+Keempat file materi/prompt diperbarui di branch `main` dan di-fetch ulang setelah commit. Dokumen acuan ini menjadi indeks aktif terbaru setelah pembaruan. Kelulusan berarti audit desain dokumen dan pemeriksaan matematika internal, bukan klaim hasil uji siswa atau efektivitas empiris. Tidak ada perubahan HTML sumber, branch lain, H5P, deployment, atau cloud provisioning.
