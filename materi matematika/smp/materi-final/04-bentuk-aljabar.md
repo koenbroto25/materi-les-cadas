@@ -265,11 +265,33 @@ Siswa siap jika dapat membedakan ekspresi/persamaan, mengenali bagian bentuk, me
 3. Dua siswa menulis (4(a+3)-a) dan (3a+12). Apakah setara? Jelaskan.
 4. Rancang ekspresi yang memiliki tiga suku, dua variabel, dan tepat satu pasangan suku sejenis. Sederhanakan.
 
+## 14.1 Panduan jawaban transfer
+
+1. Biaya = 3.000+2.000h; untuk 4 jam, Rp11.000.
+2. (K=2((3x-1)+(x+2))=8x+2). Dari 8x+2=30 diperoleh x=3,5 cm; panjang = 3(3,5)−1 = 9,5 cm; lebar = 3,5+2 = 5,5 cm.
+3. Contoh: (x+2=x+2) adalah identitas; (x+2=x+3) kontradiksi.
+4. Contoh (2x+3y+5x) memiliki tiga suku, dua variabel, dan satu pasangan suku sejenis; hasil sederhananya (7x+3y).
+
 ## 15. Riset pedagogi dan keputusan desain
 
 IES/WWC *Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students* (2015, revisi 2019) merekomendasikan penggunaan soal terselesaikan untuk menganalisis penalaran, perhatian pada struktur representasi aljabar, dan pemilihan strategi alternatif. Panduan itu memberi rating bukti yang berbeda untuk rekomendasi (dua rekomendasi berstatus bukti minimal dan pemilihan strategi alternatif berstatus bukti moderat); bab ini mengadopsi desain worked examples, representasi struktur, dan perbandingan strategi tanpa mengklaim telah menguji hasilnya di Les Cadas. IES/REL Algebra Toolkit juga menekankan diskusi contoh benar/salah dan bahasa matematis presisi.
 
 Implementasi: variabel dikenalkan lewat konteks harga, suku lewat pengelompokan, distributif lewat model kelompok/luas, lalu simbolik; contoh salah disandingkan dengan perbaikannya; strategi dibandingkan setelah konsep dan prosedur dasar dipahami.
+
+## 16. Audit desain — delapan pertanyaan dan kartu 12 komponen
+
+### 16.1 Audit strategi menurut §27.3 dan §27.6
+
+Skor desk-review desain (0–2 per dimensi; maksimum 16), bukan hasil uji siswa:
+
+| Strategi | Benar | Langkah | Efisiensi struktural | Jenjang | Prasyarat | Batas | Cek | Cakupan | Total | Status |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| Gabung suku sejenis | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
+| Distributif | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
+| Faktor persekutuan | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
+| Substitusi bertanda | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
+
+Pemetaan butir: gabung suku sejenis (latihan 5–7, 10–11; kontra #15; transfer #4); distributif (contoh 3, latihan 8–10 dan 16–17; kontra pada miskonsepsi distribusi tidak lengkap); faktor persekutuan (latihan 13 dan bentuk transfer); substitusi (contoh 4, latihan 11–12). Protokol §27.6 belum menjadi pilot: uji rutin/variasi/kontra/transfer diwakili oleh butir desain dan pemeriksaan matematis; waktu, akurasi siswa, dan retensi **BELUM DIUJI**. Skor menilai kelayakan desain, bukan efektivitas.
 
 ## 16. Audit desain — delapan pertanyaan dan kartu 12 komponen
 
