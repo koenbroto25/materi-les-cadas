@@ -68,7 +68,12 @@ Contoh: −4 adalah bulat, rasional, dan real; 0,125 adalah rasional; (sqrt2) ir
 - Bentuk akar: bandingkan kuadratnya hanya jika kedua bilangan nonnegatif; misalnya (sqrt{10}<sqrt{12}) karena 10<12.
 - Notasi ilmiah: samakan pangkat 10 atau bandingkan koefisien setelah eksponen disetarakan.
 
-### 4.3 Sifat operasi
+### 4.3 Operasi aritmetika dan sifat operasi
+
+Operasi pada bilangan real meliputi penjumlahan, pengurangan, perkalian, dan pembagian dengan memperhatikan domain. Pembagian dengan nol tidak terdefinisi. Untuk bilangan bertanda, penjumlahan/pengurangan dapat dipahami melalui perpindahan pada garis bilangan; perkalian/pembagian tanda mengikuti pola hasil kali.
+
+Contoh singkat: \\(-7+12=5\\); \\(-3-5=-8\\); \\((-4)\\times(-6)=24\\); \\(18\\div(-3)=-6\\). Pada pecahan, kalikan pembilang dengan pembilang dan penyebut dengan penyebut; pembagian pecahan dilakukan dengan mengalikan kebalikan pembagi yang bukan nol. Untuk operasi campuran, dahulukan tanda kurung, pangkat/akar, kali/bagi dari kiri ke kanan, lalu tambah/kurang dari kiri ke kanan.
+
 
 | Sifat | Bentuk | Contoh | Batas penting |
 |---|---|---|---|
@@ -145,7 +150,16 @@ Pertanyaan pemandu:
 2. **Kerjakan:** (2^{-2}=1/4); (sqrt{50}=5sqrt2).
 3. **Selesaikan:** (1/4+5sqrt2). Tidak dapat dijumlahkan menjadi satu suku sejenis. Cek pendekatan: sekitar 7,321.
 
-### Contoh 5 — Notasi ilmiah
+### Contoh 5 — Operasi bilangan bertanda dan urutan operasi
+
+**Ditanyakan:** hitung \\(18-2\\times(-3)+(-8)\\div2\\).  
+**Diketahui:** operasi campuran dengan bilangan bulat.
+
+1. **Siapkan:** kerjakan kali dan bagi sebelum tambah/kurang.
+2. **Kerjakan:** \\(2\\times(-3)=-6\\); \\((-8)\\div2=-4\\); sehingga 18−(−6)+(−4)=18+6−4=20.
+3. **Selesaikan:** hasil 20. Cek: 18+6−4=20.
+
+### Contoh 6 — Notasi ilmiah
 
 **Ditanyakan:** tulis 0,000072 dalam notasi ilmiah.  
 **Diketahui:** koefisien harus minimal 1 dan kurang dari 10.
@@ -277,7 +291,7 @@ IES/WWC *Teaching Strategies for Improving Algebra Knowledge* merekomendasikan p
 |---|---|---|
 | 1. Acuan | PASS | Matriks resmi TKA Bilangan Real dan sumber CP/pedagogi dipisah |
 | 2. Perbaikan | PASS | Himpunan, sifat, faktor prima, pangkat, akar, notasi ilmiah dibahas |
-| 3. Penyelesaian | PASS | 5 contoh, 18 latihan, 18 kunci diperiksa ulang |
+| 3. Penyelesaian | PASS | 6 contoh, 18 latihan, 18 kunci diperiksa ulang |
 | 4. Prasyarat | PASS | Diagnostik adaptif dan jalur remediasi disediakan |
 | 5. Penjelasan | PASS | Naskah guru, garis bilangan, contoh dan miskonsepsi tersedia |
 | 6. Batas | PASS | TKA/CP/desain internal dibedakan |
@@ -317,4 +331,4 @@ IES/WWC *Teaching Strategies for Improving Algebra Knowledge* merekomendasikan p
 
 ## Riwayat revisi
 - 1.0: draf generasi awal.
-- 2.0 (30 Desember 2026): ditulis ulang; cakupan, diagnostik adaptif, 5 contoh, 18 latihan/kunci, strategi, transfer, dan audit desain dilengkapi.
+- 2.0 (30 Desember 2026): ditulis ulang; cakupan, diagnostik adaptif, 6 contoh, 18 latihan/kunci, strategi, transfer, dan audit desain dilengkapi.
