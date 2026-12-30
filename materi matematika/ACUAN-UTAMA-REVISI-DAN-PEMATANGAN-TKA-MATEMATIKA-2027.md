@@ -3182,3 +3182,76 @@ Commit penting:
 - Materi 2.2: `549fe503a45ffe292cf63334b17ea4f023439010`
 
 **Batas:** aset SVG terpisah, LMS/H5P, deployment, cloud provisioning, dan pilot siswa tidak dikerjakan. HTML sumber tidak diubah. Branch tambahan tidak dibuat.
+
+
+## 30.35 Generasi dan audit desain SMP batch ketiga — 2.3 SPLDV (30 Desember 2026)
+
+**Status batch: SELESAI — materi SMP 2.3 dan prompt audit substantif dibuat, direvisi, dan diverifikasi pada branch \`main\`; status materi LULUS AUDIT DESAIN.** Ini merupakan desk audit desain dan pemeriksaan matematis, bukan klaim telah diuji pada siswa.
+
+### 30.35.1 Acuan yang dibaca dan rekonsiliasi
+
+1. Dokumen acuan utama dibaca kembali, khususnya §5–§9, §18.2, §26.4, §27.1–§27.10, §28, §30.21, §30.32.8–§30.32.11, dan hasil batch §30.34.
+2. Materi SMP 2.4 Bentuk Aljabar dan 2.1 Persamaan Linear Satu Variabel serta prompt auditnya dibaca sebagai prasyarat langsung; 2.2 Pertidaksamaan Linear Satu Variabel dibaca untuk kesinambungan alur kesetaraan/operasi.
+3. HTML asli \`rangkuman materi tka matematika SMP.html\` dibaca pada bagian 2.3 SPLDV. HTML menjadi bahan awal, tidak diubah.
+4. Matriks resmi Pusmendik TKA SMP diperiksa kembali pada 30 Desember 2026. Matriks secara eksplisit menempatkan **Sistem Persamaan Linear Dua Variabel** di sub-elemen Persamaan dan Pertidaksamaan Linier. Level kognitif mencakup pengetahuan/pemahaman, aplikasi, dan penalaran.
+5. Panduan Mata Pelajaran Matematika Fase A–F (2025) digunakan sebagai konteks pedagogis/kurikulum. Catatan panduan menyebut SPLTV sebagai pendalaman SPLDV; karena matriks TKA yang dirujuk secara eksplisit menyebut SPLDV, SPLTV tidak dimasukkan ke materi inti dan hanya dicatat sebagai pengayaan/pendalaman terpisah.
+
+Sumber utama:
+- Pusmendik, Kerangka TKA Matematika SMP: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+- Perka BSKAP 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
+- Panduan Matematika Fase A–F (2025): https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
+- IES/WWC, *Teaching Strategies for Improving Algebra Knowledge*: https://ies.ed.gov/ncee/wwc/practiceguide/20
+- IES/REL Algebra Toolkit: https://ies.ed.gov/ncee/rel/algebra-middle-and-high-school/
+
+### 30.35.2 Hasil generasi
+
+| Materi | Prompt audit | Contoh | Latihan + kunci | Transfer | Status |
+|---|---|---:|---:|---:|---|
+| \`smp/materi-final/07-sistem-persamaan-linear-dua-variabel.md\` | \`smp/prompt-audit/07-prompt-audit-sistem-persamaan-linear-dua-variabel.md\` | 6 | 18 | 4 | **LULUS AUDIT DESAIN** |
+
+Materi memuat diagnostik adaptif untuk 2.4, 2.1, P0, P3, P4, dan P5; tiga status SIAP/HAMPIR SIAP/PERLU PEMATANGAN; remediasi selektif dan retest; definisi pasangan solusi; tiga kemungkinan banyak solusi; eliminasi, substitusi, grafik; enam contoh kerja; 18 latihan beserta kunci; empat tugas transfer; naskah guru; miskonsepsi; batas kompleksitas; kisi-kisi; riset; audit delapan pertanyaan; dan kartu 12 komponen.
+
+### 30.35.3 Keputusan pedagogis dan strategi
+
+- **Eliminasi:** pilihan langsung saat koefisien salah satu variabel sama/berlawanan; jika belum sama, kalikan seluruh ruas secara sah.
+- **Substitusi:** cocok saat variabel mudah diisolasi; gunakan tanda kurung saat memasukkan ekspresi.
+- **Grafik:** dipakai untuk memahami titik potong dan hubungan dua garis; pembacaan visual dapat berupa perkiraan dan harus dikonfirmasi bila nilai eksak diperlukan.
+- **Jumlah solusi:** satu titik potong berarti satu solusi; garis sejajar berbeda berarti tidak ada solusi; garis berimpit berarti tak hingga solusi.
+- Strategi dibandingkan head-to-head pada sistem yang sama. Tidak ada klaim waktu tercepat atau efektivitas empiris.
+
+### 30.35.4 Pemeriksaan matematis dan koreksi audit
+
+- Contoh eliminasi: \`x+y=10\`, \`x−y=4\` menghasilkan (7,3), dan kedua persamaan benar.
+- Contoh eliminasi koefisien sama: \`3x+2y=16\`, \`x+2y=8\` menghasilkan (4,2).
+- Contoh substitusi: \`y=2x+1\`, \`x+y=10\` menghasilkan (3,7).
+- Model tiket: \`2d+3a=39.000\`, \`d+2a=23.000\` menghasilkan dewasa Rp9.000 dan anak Rp7.000; kedua total diperiksa ulang.
+- Contoh grafik: \`x+y=6\`, \`x−y=2\` menghasilkan titik potong (4,2).
+- Sistem \`2x+4y=10\` dan \`x+2y=7\` tidak memiliki solusi; sistem \`2x+4y=10\` dan \`x+2y=5\` memiliki tak hingga solusi.
+- Audit menemukan dua isu pada draf generasi pertama: perhitungan contoh tiket dan redaksi latihan analisis kesalahan. Keduanya direvisi sebelum status akhir; contoh tiket kini menghasilkan Rp9.000/Rp7.000 dengan verifikasi kedua total, dan latihan #15 kini menargetkan kesalahan tanda yang benar-benar salah.
+- Seluruh 18 kunci dan empat panduan transfer diperiksa secara aritmetis/aljabar pada naskah final. Tidak ditemukan kesalahan kritis yang tersisa pada pemeriksaan ini.
+
+### 30.35.5 Status strategi dan audit desain
+
+| Strategi | Skor desk review | Status |
+|---|---:|---|
+| Eliminasi | 16/16 | Layak desain |
+| Substitusi | 16/16 | Layak desain |
+| Grafik/titik potong | 15/16 | Layak dengan batas pembacaan visual |
+
+Skor 0–2 pada delapan dimensi §27.3/§27.6 menilai ketepatan, langkah, efisiensi struktural, jenjang, prasyarat, batas, pemeriksaan, dan cakupan. Skor bukan bukti efektivitas. Delapan pertanyaan audit dan kartu 12 komponen pada materi berstatus PASS berdasarkan desk review.
+
+### 30.35.6 Verifikasi repositori dan commit
+
+Semua file ditulis pada branch \`main\`; tidak ada branch tambahan.
+
+- Prompt audit awal: \`082b6cfdb3bb26cdafc300a91f4b091aff0eb113\`
+- Materi generasi awal: \`fe4c0e72c391351d0d85efad4c3c7d63d910f58b\`
+- Revisi audit materi: \`d837f8f408b1916dbff9f1d4735d38689ae06ad1\`
+- Blob materi final: \`a28a84154e60f2584829c28507ade0a4d79a2162\`
+
+### 30.35.7 Batas dan tindak lanjut
+
+- **Selesai:** materi inti SPLDV, prompt audit, desk audit matematis, dan pencatatan acuan.
+- **Belum dilakukan:** pilot siswa, pengukuran waktu/akurasi/retensi/transfer empiris, aset SVG, integrasi LMS/H5P, deployment, dan provisioning cloud.
+- HTML asli tidak diubah. Tidak ada branch tambahan.
+- Berikutnya pada roadmap Bab 2 adalah 2.5 Fungsi; 2.6 Barisan dan Deret menyusul sesuai dependensi P3/P5/P6.
