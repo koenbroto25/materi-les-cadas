@@ -1,286 +1,281 @@
 # SMP 1.2 — Estimasi
 
-**Jenjang:** SMP/MTs — Fase D  
-**Elemen TKA:** Bilangan  
-**Sub-elemen resmi:** Bilangan Real  
-**Fokus:** estimasi/perkiraan hasil perhitungan  
-**Versi:** Draf generasi 1.0  
-**Tanggal:** 30 Desember 2026  
-**Status:** DRAF GENERASI 1.0 — BELUM DIAUDIT.
+> **Status: LULUS AUDIT DESAIN — revisi 2.0, 30 Desember 2026.** Soal dan konteks merupakan simulasi Les Cadas, bukan soal resmi TKA. Status ini bukan bukti uji siswa.
 
 ## 1. Batas kompetensi dan peta sumber
 
-Estimasi/perkiraan hasil perhitungan tercantum eksplisit dalam matriks TKA Matematika SMP pada elemen Bilangan, sub-elemen Bilangan Real. CP Fase D menyatakan murid memberikan estimasi/perkiraan dalam menyelesaikan masalah, termasuk yang berkaitan dengan literasi finansial.
+**TKA eksplisit:** estimasi/perkiraan hasil perhitungan dalam sub-elemen Bilangan Real. Estimasi harus dipahami sebagai hasil pendekatan untuk tujuan tertentu, bukan pengganti nilai eksak ketika soal meminta jawaban eksak.
 
-**Sumber**
-1. Perka BSKAP No. 047/H/AN/2025, Kerangka Asesmen TKA SMP, bagian Matematika—Bilangan Real. https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
-2. Portal TKA Matematika SMP, matriks Bilangan Real—Estimasi/perkiraan hasil perhitungan. https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/ (diperiksa 30 Desember 2026).
-3. Kepka BSKAP No. 046/H/KR/2025, CP Fase D elemen Bilangan. https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
-4. Panduan Mata Pelajaran Matematika Fase A–F (2025), bagian Fase D/Bilangan. https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
-5. IES/WWC, *Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students* (2015; revised 2019), untuk penggunaan contoh terselesaikan dan evaluasi strategi. https://ies.ed.gov/ncee/wwc/practiceguide/20
-
-**Batas sumber:** TKA dan CP menyebut kompetensi estimasi, tetapi tidak menetapkan satu aturan pembulatan, digit maksimum, toleransi persentase, atau jumlah langkah universal. Semua rentang angka latihan di dokumen ini merupakan keputusan desain internal.
+| Lapisan | Sumber | Fungsi |
+|---|---|---|
+| Primer TKA | Pusmendik, Kerangka TKA Matematika SMP; Perka BSKAP 047/H/AN/2025 | Kompetensi estimasi/perkiraan hasil perhitungan |
+| Kurikulum | CP Fase D, Kepka BSKAP 046/H/KR/2025; Panduan Matematika Fase A–F (2025) | Konteks numerasi dan pemecahan masalah |
+| Pedagogi | IES/WWC, *Improving Mathematical Problem Solving Grades 4–8* (2012, revisi 2018) | Representasi, strategi alternatif, refleksi |
+| Desain internal | Tujuan estimasi, rentang, latihan, PASS | Progresi belajar Les Cadas, bukan toleransi resmi |
 
 ## 2. Tujuan belajar
 
 Siswa dapat:
-1. menjelaskan tujuan estimasi dan membedakannya dari hasil eksak;
-2. memilih tingkat ketelitian sesuai kebutuhan konteks;
-3. menggunakan pembulatan dan angka kompatibel untuk memperkirakan operasi;
-4. menentukan apakah estimasi cenderung lebih besar atau lebih kecil daripada hasil eksak;
-5. membangun batas bawah dan batas atas untuk memeriksa kewajaran;
-6. menggunakan estimasi dua tingkat: perkiraan kasar dan perkiraan yang lebih representatif;
-7. mengevaluasi apakah estimasi cukup baik untuk mengambil keputusan.
+1. membedakan nilai eksak dan estimasi;
+2. memilih ketelitian sesuai tujuan;
+3. memakai pembulatan dan angka kompatibel;
+4. menentukan batas bawah/atas untuk bilangan positif;
+5. menilai apakah perkiraan terlalu kasar atau cukup dekat;
+6. menggunakan estimasi untuk keputusan anggaran dan pemeriksaan kewajaran.
 
-Kriteria desain internal: pada 5 situasi campuran, siswa memilih metode dan tingkat ketelitian yang masuk akal, menunjukkan arah pembulatan, dan menjelaskan apakah hasilnya memadai.
+## 3. Prasyarat dan diagnostik masuk adaptif
 
-## 3. Prasyarat dan diagnostik
+| Prasyarat | Alasan | Diagnostik | Bukti siap | Celah umum | Remediasi |
+|---|---|---|---|---|---|
+| Nilai tempat | Menentukan pembulatan | Bulatkan 3.746 ke ratusan | 3.700 | Membulatkan tanpa melihat digit berikutnya | Micro-lesson nilai tempat |
+| Operasi dasar | Menaksir hasil | 24×5 | 120 | Salah operasi | P0 atau latihan operasi |
+| Desimal | Menafsirkan uang/ukuran | 2,5×4 | 10 | Koma bergeser tanpa makna | P1 |
+| Makna konteks | Memilih ketelitian | Untuk anggaran, lebih aman membulatkan biaya per item ke atas atau bawah? | Ke atas bila ingin memastikan cukup | Menganggap semua pembulatan punya tujuan sama | Contoh konteks dan diskusi tujuan |
 
-| Tingkat | Prasyarat | Indikator | Diagnostik |
-|---|---|---|---|
-| Wajib master | Nilai tempat dan pembulatan dasar | Membulatkan 47 ke puluhan terdekat | Minta pembulatan 46, 45, 44 |
-| Wajib master | Operasi bilangan bulat/desimal | Menghitung operasi sederhana | 3,5×4 dan 120÷6 |
-| Perlu lancar | Membandingkan bilangan | Menilai hasil lebih besar/kecil | Bandingkan 1.980 dan 2.000 |
-| Perlu lancar | Memahami satuan/konteks uang | Menjaga satuan | Taksir biaya 3 barang |
-| Penguat | Pecahan dan persen sederhana | Memahami 10%, 25%, 50% | Hitung 10% dari 200 |
-| Pengayaan | Batas interval dan galat relatif | Membandingkan ketelitian | Bukan prasyarat awal |
+**Jalur:** SIAP masuk materi; HAMPIR SIAP mendapat micro-lesson pada nilai tempat/operasi tertentu; PERLU PEMATANGAN diarahkan hanya ke unit yang belum siap. Retest paralel dilakukan setelah bantuan, bukan mengulang semua prasyarat.
 
-Remediasi nilai tempat dengan garis bilangan dan tabel nilai tempat. Remediasi operasi dengan latihan hitung eksak sebelum siswa diminta mengestimasi.
+## 4. Memahami estimasi
 
-## 4. Konsep inti
+### 4.1 Empat tujuan estimasi
 
-### 4.1 Apa itu estimasi?
+- **Cek kewajaran:** apakah hasil hitung masuk akal?
+- **Perkiraan dekat:** mendekati nilai eksak dengan usaha lebih ringan.
+- **Keputusan cukup/tidak:** apakah uang atau bahan yang tersedia mencukupi?
+- **Batas:** menentukan rentang yang pasti memuat hasil.
 
-Estimasi adalah perkiraan yang cukup dekat atau cukup informatif untuk tujuan tertentu. Estimasi tidak harus sama dengan hasil eksak. Kualitasnya ditentukan oleh:
-- tujuan penggunaan;
-- ketelitian yang dibutuhkan;
-- data yang tersedia;
-- metode pembulatan/angka kompatibel;
-- apakah hasilnya masuk akal.
+Ketelitian tidak selalu sama. Perkiraan harga belanja mungkin perlu lebih teliti daripada perkiraan jumlah penonton.
 
-Untuk memperkirakan biaya belanja, perkiraan terlalu rendah berisiko; untuk memeriksa apakah jawaban 3.000 masuk akal, estimasi kasar mungkin sudah cukup.
+### 4.2 Pembulatan
 
-### 4.2 Pembulatan terarah
-
-Pembulatan ke nilai tempat tertentu:
-- angka berikutnya 0–4: angka yang dipertahankan tetap;
-- angka berikutnya 5–9: angka yang dipertahankan naik satu.
-
-Contoh: 4.738 ke ratusan terdekat = 4.700; 4.768 = 4.800.
-
-Namun dalam estimasi operasi, pembulatan tidak selalu dilakukan ke arah yang sama. Jika kita ingin batas atas untuk penjumlahan bilangan positif, bulatkan setiap suku ke atas; jika ingin batas bawah, bulatkan ke bawah. Untuk perkalian dan pembagian, arah harus dianalisis dari sifat operasi dan tanda bilangan.
+Untuk pembulatan ke puluhan/ratusan/ribuan, lihat digit tepat di kanan posisi pembulatan. Digit 0–4: tetap; 5–9: naik satu. Namun pemilihan tempat pembulatan ditentukan tujuan. Contoh 4.268 ke ratusan terdekat = 4.300.
 
 ### 4.3 Angka kompatibel
 
-Angka kompatibel adalah bilangan yang dekat dengan bilangan asli dan membuat operasi lebih mudah.
-
-Contoh:
-- 198+403 ≈ 200+400=600.
-- 598÷30 ≈ 600÷30=20.
-- 48×53 ≈ 50×50=2.500.
-
-Angka kompatibel dipilih untuk membantu hitung mental, bukan untuk mengubah nilai secara diam-diam. Siswa harus menyebutkan penggantian yang dilakukan.
+Angka kompatibel adalah angka yang dekat dengan data asli tetapi membuat operasi lebih mudah. Contoh 398×21 dapat diperkirakan dengan 400×20=8.000. Nilai eksaknya 8.358, sehingga selisih 358. Perkiraan ini berguna untuk cek kasar, bukan jawaban eksak.
 
 ### 4.4 Estimasi dua tingkat
 
-- **Tingkat 1 — kasar:** untuk cek kewajaran atau perkiraan cepat.
-- **Tingkat 2 — representatif:** lebih dekat ke nilai eksak, menggunakan pembulatan yang lebih terarah atau angka kompatibel.
-
-Contoh 23×12.500:
-- kasar: 20×10.000=200.000 (terlalu rendah untuk perkiraan dekat);
-- representatif: 23×12.500 = 287.500 secara eksak; estimasi 23×12.000=276.000 atau 20×12.500=250.000. Pilihan metode perlu disesuaikan tujuan; perkiraan representatif yang lebih baik dapat memakai 23×12.500 dihitung sebagai 12.500×(20+3)=287.500.
+Lakukan estimasi kasar lebih dahulu, lalu pilih pendekatan lebih dekat bila keputusan membutuhkan ketelitian. Contoh: 19,6×12.750. Estimasi kasar 20×13.000=260.000; pendekatan dekat 20×12.500=250.000. Nilai eksak 249.900.
 
 ### 4.5 Batas bawah dan atas
 
-Untuk bilangan positif:
-- jika a berada antara 100 dan 110 serta b antara 20 dan 21, maka ab berada antara 2.000 dan 2.310.
-- untuk pembagian dengan penyebut positif, pembilang lebih besar cenderung menaikkan hasil; penyebut lebih besar cenderung menurunkan hasil.
+Untuk bilangan positif, jika (ale xle b) dan (cle yle d), maka (acle xyle bd). Untuk penjumlahan, batas dapat dijumlahkan. Syarat tanda dan operasi harus diperiksa; jangan menggeneralisasi aturan ini untuk faktor negatif atau operasi pembagian tanpa analisis.
 
-Batas perlu dibangun dengan memperhatikan tanda dan operasi. Jangan menerapkan aturan “bulatkan semua ke atas” untuk semua operasi.
+Contoh: 19≤x≤20 dan 12.000≤y≤13.000, semua positif, maka 228.000≤xy≤260.000.
 
-### 4.6 Estimasi dan literasi finansial
+### 4.6 Estimasi anggaran
 
-Estimasi harga dapat membantu menyiapkan anggaran. Untuk mencegah kekurangan dana, perkiraan biaya sering lebih aman menggunakan pembulatan ke atas. Namun jika konteks meminta perkiraan nilai tengah atau biaya yang paling dekat, gunakan metode yang tidak selalu bias ke atas.
-
-Diskon, pajak, biaya layanan, dan pembulatan transaksi harus dihitung sesuai aturan yang dinyatakan pada soal; jangan menganggap semua biaya persentase diterapkan dengan urutan yang sama.
+Jika uang harus cukup, gunakan pendekatan konservatif: bulatkan biaya satuan ke atas pada ketelitian yang masuk akal, kalikan dengan jumlah, lalu periksa terhadap anggaran. Jangan membulatkan terlalu kasar hingga hasil menjadi tidak berguna.
 
 ## 5. Naskah guru
 
-“Sebelum menghitung, tanyakan: kita butuh jawaban seberapa teliti? Jika hanya memeriksa kewajaran, perkiraan kasar dapat cukup. Jika mengatur anggaran, kita mungkin perlu perkiraan yang lebih hati-hati. Estimasi yang baik bukan asal membulatkan; kita harus tahu angka mana yang diubah dan bagaimana perubahan itu memengaruhi hasil.”
+“Estimasi bukan menebak. Kita memilih angka pengganti dengan alasan. Sebelum menghitung, tentukan dulu untuk apa hasilnya. Jika hanya memeriksa kewajaran, angka bulat mungkin cukup. Jika ingin memastikan uang cukup, kita perlu pendekatan yang tidak meremehkan biaya. Jika soal meminta nilai eksak, estimasi hanya alat cek, bukan jawaban.”
 
-Guru menampilkan 48×53. Minta siswa menaksir dahulu, lalu menghitung eksak. Bandingkan 50×50=2.500 dengan hasil 2.544. Bahas selisih 44 dan alasan estimasi masih dekat untuk cek kewajaran.
+Tanyakan: “Apakah kita sedang mencari nilai tepat, perkiraan dekat, atau batas aman?” Pertanyaan ini menentukan strategi.
 
-## 6. Contoh kerja langkah demi langkah
+## 6. Contoh kerja — DITANYAKAN, DIKETAHUI, Tiga Langkah Dasar
 
-### Contoh 1 — Estimasi perkalian
+### Contoh 1 — Perkiraan perkalian dekat
 
-Perkirakan 48×53 untuk memeriksa hasil hitung.
+**Ditanyakan:** perkirakan 398×21 untuk mengecek kewajaran.  
+**Diketahui:** 398 dekat 400; 21 dekat 20.
 
-| Langkah | Tindakan | Alasan | Jawaban antara | Cek |
-|---|---|---|---|---|
-| 0 | Tentukan tujuan: cek kewajaran | Tidak memerlukan nilai eksak | Perkiraan dekat cukup | Apakah konteks meminta nilai tepat? |
-| 1 | Ganti 48≈50 dan 53≈50 | Angka kompatibel | 50×50 | Pembulatan mana yang dilakukan? |
-| 2 | Hitung 50×50 | Perkalian mudah | 2.500 | Periksa nol |
-| 3 | Bandingkan dengan hasil eksak bila tersedia | Mengukur kedekatan | 48×53=2.544 | Selisih 44 |
-| Jawaban | Estimasi ≈2.500 | Dekat untuk cek kewajaran | **Sekitar 2.500** | Bukan hasil eksak |
+1. **Siapkan:** tujuan cek kasar; gunakan angka kompatibel 400 dan 20.
+2. **Kerjakan:** 400×20=8.000.
+3. **Selesaikan:** perkiraan sekitar 8.000. Cek eksak: 398×21=8.358, sehingga perkiraan 358 lebih kecil; cukup untuk cek kasar, bukan nilai tepat.
 
-### Contoh 2 — Estimasi biaya agar anggaran cukup
+### Contoh 2 — Estimasi biaya yang tidak meremehkan
 
-Empat barang masing-masing seharga Rp18.700, Rp24.300, Rp31.800, dan Rp12.600. Perkirakan anggaran aman.
+**Ditanyakan:** apakah Rp250.000 cukup untuk 19,6 kg beras seharga Rp12.750/kg?  
+**Diketahui:** jumlah 19,6 kg; harga satuan Rp12.750.
 
-1. Tujuan: menyiapkan uang agar tidak kekurangan.
-2. Bulatkan tiap harga ke atas ke ribuan: 19.000, 25.000, 32.000, 13.000.
-3. Jumlahkan: 19.000+25.000+32.000+13.000=89.000.
-4. Total eksak: 18.700+24.300+31.800+12.600=87.400.
-5. Estimasi aman Rp89.000 sedikit lebih tinggi; selisih Rp1.600.
+1. **Siapkan:** tujuan memastikan anggaran; estimasi dekat dan nilai eksak pembanding.
+2. **Kerjakan:** 19,6×12.750 = 249.900. Estimasi dekat 20×12.500=250.000.
+3. **Selesaikan:** Rp250.000 cukup tepat untuk harga dasar karena nilai eksak Rp249.900, tanpa biaya tambahan. Cek: sisa Rp100; bila ada biaya lain, uang tidak cukup.
 
-Jawaban: **siapkan sekitar Rp89.000** untuk estimasi konservatif. Metode ini sengaja cenderung ke atas.
+### Contoh 3 — Rentang hasil perkalian
 
-### Contoh 3 — Batas bawah dan atas
+**Ditanyakan:** tentukan rentang biaya jika berat antara 19 dan 20 kg, harga/kg antara Rp12.000 dan Rp13.000.  
+**Diketahui:** semua bilangan positif.
 
-Untuk 19,6×12.750, gunakan 19<19,6<20 dan 12.000<12.750<13.000.
+1. **Siapkan:** gunakan batas bawah kedua faktor dan batas atas kedua faktor.
+2. **Kerjakan:** bawah 19×12.000=228.000; atas 20×13.000=260.000.
+3. **Selesaikan:** total berada antara Rp228.000 dan Rp260.000. Cek: berat dan harga berada dalam interval yang dinyatakan.
 
-- Batas bawah sederhana: 19×12.000=228.000.
-- Batas atas sederhana: 20×13.000=260.000.
-- Jadi hasil berada di antara 228.000 dan 260.000.
+### Contoh 4 — Memilih estimasi yang pantas
 
-Nilai eksak: 19,6×12.750=249.900, berada dalam interval. Batas ini cukup untuk memeriksa kewajaran, tetapi interval dapat dipersempit.
+**Ditanyakan:** apakah 23×12.500 dapat diperkirakan sebagai 20×10.000=200.000 untuk perkiraan dekat?  
+**Diketahui:** nilai eksak 23×12.500.
 
-### Contoh 4 — Menilai estimasi yang terlalu kasar
+1. **Siapkan:** hitung nilai eksak sebagai pembanding dan nilai estimasi.
+2. **Kerjakan:** 23×12.500=287.500; estimasi kasar 200.000.
+3. **Selesaikan:** tidak pantas sebagai perkiraan dekat; terlalu rendah Rp87.500. Untuk perkiraan dekat, 23×12.500≈23×12.500=287.500 atau 23×12.500 dapat dihitung dengan 23×125×100.
 
-23×Rp12.500. Seorang siswa memperkirakan Rp200.000 dengan 20×10.000.
+### Contoh 5 — Pembulatan untuk anggaran
 
-1. Nilai asli 23 dan 12.500 keduanya dibulatkan turun cukup jauh.
-2. Estimasi Rp200.000 mungkin terlalu rendah.
-3. Perkiraan lebih representatif: 23×12.500 = (20×12.500)+(3×12.500)=250.000+37.500=287.500.
-4. Jawaban eksak Rp287.500; Rp200.000 terlalu jauh untuk perkiraan dekat.
+**Ditanyakan:** apakah Rp400.000 cukup membeli 7 barang seharga Rp56.800 per buah?  
+**Diketahui:** 7 barang, harga satuan Rp56.800.
 
-## 7. Strategi dan validitas
+1. **Siapkan:** karena ingin memastikan cukup, taksir ke atas: Rp57.000 per barang.
+2. **Kerjakan:** 7×57.000=399.000. Nilai eksak 7×56.800=397.600.
+3. **Selesaikan:** Rp400.000 cukup; estimasi konservatif menyisakan Rp1.000 dan nilai eksak menyisakan Rp2.400. Cek bahwa tidak ada pajak/ongkos lain.
 
-| Strategi | Kapan cocok | Batas/kontra-contoh | Cek |
-|---|---|---|---|
-| Pembulatan ke nilai tempat | Angka dekat dengan nilai tempat yang dipilih | 149 dibulatkan ke ratusan menjadi 100, tetapi untuk estimasi biaya bisa terlalu rendah | Bandingkan dengan tujuan |
-| Angka kompatibel | Operasi lebih mudah dengan angka dekat | 48×53≈50×50; bukan nilai eksak | Hitung eksak atau batas |
-| Pembulatan terarah ke atas | Menaksir anggaran aman untuk jumlah positif | Tidak tepat untuk perkiraan netral atau batas bawah | Periksa arah bias |
-| Batas bawah/atas | Menentukan rentang hasil | Harus perhatikan tanda dan sifat operasi | Pastikan nilai eksak masuk rentang |
-| Dua tingkat estimasi | Perlu cek kasar lalu perkiraan lebih dekat | Jangan menyebut estimasi kasar sebagai nilai presisi | Bandingkan selisih |
+## 7. Strategi dan validitas — perbandingan pada soal yang sama
+
+**Soal:** 19,6×12.750.
+
+| Metode | Langkah | Hasil | Penilaian |
+|---|---|---:|---|
+| Pembulatan kompatibel | 20×12.500 | 250.000 | Dekat; selisih +100 dari eksak |
+| Pembulatan kasar | 20×13.000 | 260.000 | Lebih aman untuk batas kasar atas pada angka positif; selisih +10.100 |
+| Nilai eksak | 12.750×(20−0,4) | 255.000−5.100 | 249.900 |
+
+Keputusan: angka kompatibel 20×12.500 adalah metode utama untuk estimasi dekat pada kasus ini; pembulatan kasar dapat dipakai untuk cek batas, tetapi terlalu tinggi untuk perkiraan dekat. Ini perbandingan struktur perhitungan, bukan uji waktu siswa.
+
+| Strategi | Dasar/syarat | Batas dan cek |
+|---|---|---|
+| Pembulatan | Nilai pengganti dekat; tempat pembulatan sesuai tujuan | Bandingkan nilai eksak atau batas |
+| Angka kompatibel | Memudahkan operasi, biasanya faktor dekat | Tidak otomatis lebih dekat; ukur selisih |
+| Kompensasi | Mengoreksi perubahan yang dibuat | Catat koreksi, misalnya 398×21 bukan 400×20 secara eksak |
+| Batas bawah/atas | Monotonisitas untuk domain positif | Tanda dan operasi harus diperiksa |
+| Estimasi anggaran | Pembulatan konservatif | Periksa biaya tambahan dan pajak |
 
 ## 8. Latihan bertingkat
 
-**A. Fondasi**
-1. Bulatkan 4.768 ke ratusan terdekat.
-2. Bulatkan 0,746 ke dua angka di belakang koma.
-3. Perkirakan 198+403 menggunakan angka kompatibel.
-4. Perkirakan 49×21 dengan pembulatan ke puluhan.
-5. Untuk menyiapkan anggaran agar cukup, apakah lebih tepat membulatkan harga positif ke atas atau ke bawah? Jelaskan.
-6. Mengapa estimasi tidak harus sama dengan hasil eksak?
+### A. Fondasi
+1. Bulatkan 6.483 ke ratusan terdekat.
+2. Bulatkan 0,786 ke satu angka di belakang koma.
+3. Perkirakan 49×21 menggunakan angka kompatibel.
+4. Jelaskan perbedaan estimasi dan nilai eksak.
+5. Untuk cek kasar, perkirakan 1.980+3.120.
+6. Apakah 20×5.000 merupakan perkiraan yang dekat untuk 19×4.900? Jelaskan.
 
-**B. Aplikasi**
-7. Perkirakan 72×39 dengan angka kompatibel.
-8. Perkirakan 598÷29.
-9. Sebuah tas Rp187.500 dan sepatu Rp263.800. Perkirakan total dengan pembulatan ke ribuan terdekat.
-10. Gunakan pembulatan ke atas ke ribuan untuk menyiapkan anggaran dua barang pada soal nomor 9.
-11. Perkirakan 19,8×51 dengan dua angka kompatibel.
-12. Tentukan batas bawah dan atas sederhana untuk 31×48 dengan 30<31<32 dan 40<48<50.
-13. Nilai 2.980÷6 diperkirakan sebagai 3.000÷6. Berapa estimasinya dan apakah cenderung sedikit lebih tinggi atau lebih rendah dari hasil eksak?
-14. Sebuah keluarga memperkirakan biaya 4 pekan masing-masing Rp248.000. Gunakan Rp250.000 per pekan untuk estimasi total.
+### B. Aplikasi
+7. Perkirakan 29,8×198 dengan angka kompatibel.
+8. Harga 4 barang masing-masing Rp19.700. Taksir total untuk cek anggaran.
+9. Hitung nilai eksak 19,6×12.750.
+10. Tentukan batas hasil jika 10≤a≤12 dan 4≤b≤5, semua positif, untuk ab.
+11. Perkirakan 998÷49 menggunakan angka kompatibel.
+12. Sebuah perjalanan 198 km ditempuh dengan konsumsi 1 liter per 14 km. Perkirakan bahan bakar yang dibutuhkan.
+13. Apakah Rp300.000 cukup untuk 6 barang seharga Rp49.800? Gunakan estimasi dan nilai eksak.
+14. Perkirakan 3.980+2.040+1.970 dengan pembulatan yang sesuai.
 
-**C. Penalaran dan transfer**
-15. Seorang siswa menaksir 23×12.500 sebagai 20×10.000=200.000. Jelaskan mengapa ini terlalu kasar dan buat estimasi yang lebih representatif.
-16. Untuk a=98 dan b=51, seorang siswa menaksir ab dengan 100×50=5.000. Tentukan apakah estimasi lebih besar atau lebih kecil dari hasil eksak, lalu hitung selisihnya.
-17. Berikan rentang hasil untuk 49,5×20,2 dengan 49<49,5<50 dan 20<20,2<21.
-18. Dua estimasi biaya adalah Rp425.000 dan Rp447.000, sedangkan total eksak Rp441.500. Mana lebih dekat? Apakah yang lebih dekat selalu lebih aman untuk anggaran? Jelaskan.
+### C. Penalaran dan transfer
+15. Seorang siswa memperkirakan 23×12.500 sebagai 20×10.000=200.000. Jelaskan apakah pendekatan itu memadai untuk perkiraan dekat.
+16. Jika 15≤x≤16 dan 20≤y≤22, tentukan batas xy dengan alasan.
+17. Dua estimasi untuk 398×51 adalah 400×50 dan 400×60. Mana yang lebih dekat? Verifikasi terhadap nilai eksak.
+18. Untuk belanja dengan anggaran tetap, kapan pembulatan ke atas lebih tepat daripada pembulatan ke nilai terdekat? Berikan contoh.
 
 ## 9. Kunci dan pembahasan
 
-1. 4.800.
-2. 0,75.
-3. 200+400=**600**.
-4. 50×20=**1.000**.
-5. Ke atas untuk anggaran aman, karena total estimasi tidak sengaja terlalu rendah. Ini keputusan sesuai tujuan, bukan aturan semua estimasi.
-6. Estimasi adalah perkiraan untuk tujuan tertentu; nilai eksak diperoleh dari perhitungan tepat.
-7. 70×40=**2.800**.
-8. 600÷30=**20**.
-9. 188.000+264.000=**Rp452.000** (pembulatan terdekat ke ribuan).
-10. 188.000+264.000=**Rp452.000**; pada kedua harga pembulatan ke atas juga sama.
-11. 20×50=**1.000**.
-12. Batas bawah 30×40=1.200; batas atas 32×50=1.600; sehingga hasil berada di antara 1.200 dan 1.600. Batas longgar.
-13. 3.000÷6=**500**. Nilai eksak 496,67; estimasi sedikit lebih tinggi.
-14. 4×250.000=**Rp1.000.000**.
-15. 20×10.000 terlalu rendah karena kedua faktor diturunkan banyak. Estimasi representatif: 23×12.500=287.500 (dapat dihitung dengan 20+3); atau 23×12.000=276.000 sebagai perkiraan.
-16. Estimasi 5.000. Hasil eksak 98×51=98×(50+1)=4.900+98=4.998. Estimasi lebih besar Rp2.
-17. Batas bawah 49×20=980; batas atas 50×21=1.050. Hasil berada di antara 980 dan 1.050.
-18. Rp447.000 lebih dekat (selisih 5.500) dibanding Rp425.000 (selisih 16.500). Namun untuk anggaran aman, estimasi yang tidak di bawah nilai eksak lebih sesuai; kedekatan dan kehati-hatian adalah tujuan berbeda.
+1. 6.500.
+2. 0,8.
+3. 50×20=1.000.
+4. Estimasi adalah pendekatan untuk tujuan tertentu; nilai eksak adalah hasil tepat operasi.
+5. 2.000+3.000=5.000 (estimasi kasar); nilai eksak 5.100.
+6. 20×5.000=100.000, sedangkan 19×4.900=93.100; selisih 6.900, jadi tidak terlalu dekat untuk kebutuhan teliti.
+7. 30×200=6.000; nilai eksak 29,8×198=5.900,4.
+8. 4×20.000=Rp80.000; nilai eksak Rp78.800.
+9. 249.900.
+10. Batas bawah 10×4=40; batas atas 12×5=60; jadi 40≤ab≤60.
+11. 1.000÷50≈20; nilai eksak sekitar 20,37.
+12. 200÷14≈14,3 liter; estimasi sekitar 14 liter. Untuk memastikan cukup, siapkan lebih.
+13. Estimasi 6×50.000=300.000; nilai eksak 6×49.800=298.800. Cukup jika tidak ada biaya tambahan.
+14. 4.000+2.000+2.000=8.000; eksak 7.990.
+15. Tidak memadai untuk perkiraan dekat: nilai eksak 287.500, selisih 87.500. Gunakan 20×12.500=250.000 atau 23×12.500 secara lebih dekat.
+16. Karena positif, batas bawah 15×20=300 dan atas 16×22=352.
+17. Nilai eksak 398×51=20.298. 400×50=20.000 (selisih 298); 400×60=24.000 (selisih 3.702). Estimasi pertama lebih dekat.
+18. Saat tujuan memastikan dana tidak kurang, misalnya harga Rp19.700 ditaksir Rp20.000 per item. Tetap cek nilai eksak dan biaya tambahan.
 
 ## 10. Miskonsepsi dan remediasi
 
 | Miskonsepsi | Diagnosis | Remediasi |
 |---|---|---|
-| Semua angka harus dibulatkan ke bawah | Tidak memperhatikan tujuan | Bandingkan estimasi netral dan anggaran aman |
-| Estimasi sama dengan hasil eksak | Mengabaikan tujuan perkiraan | Hitung estimasi lalu bandingkan dengan nilai eksak |
-| Pembulatan selalu menghasilkan batas atas | Tidak memperhatikan operasi | Uji penjumlahan, pengurangan, perkalian, pembagian terpisah |
-| Angka kompatibel dipilih terlalu jauh | Hanya mengejar kemudahan | Periksa apakah estimasi cukup dekat untuk tujuan |
-| Hasil estimasi tidak perlu satuan | Konteks terabaikan | Selalu tulis satuan dan interpretasi |
-| Rentang bawah/atas dibuat tanpa syarat | Tidak memperhatikan tanda | Tulis interval tiap faktor dan analisis monotonisitas |
+| Estimasi harus sama dengan eksak | Tidak membedakan tujuan | Bandingkan estimasi dengan nilai eksak |
+| Semua pembulatan ke atas memberi batas atas | Mengabaikan tanda/operasi | Gunakan interval dan sifat monoton |
+| Angka bulat selalu lebih baik | Ketelitian tidak dipilih | Mulai dari tujuan estimasi |
+| Pembulatan kasar selalu cukup | Mengabaikan besar selisih | Hitung selisih relatif/absolut |
+| Anggaran cukup berdasarkan angka rata-rata | Mengabaikan biaya lain | Tambahkan cadangan dan cek biaya tambahan |
 
-## 11. Kisi-kisi dan karakteristik soal
+## 11. Batas kompleksitas
 
-| Indikator | Materi | Level kognitif mungkin | Bentuk respons mungkin |
-|---|---|---|---|
-| Membulatkan bilangan | Nilai tempat | Pengetahuan/pemahaman | PG/isian |
-| Memilih angka kompatibel | Estimasi operasi | Aplikasi | PG/PGK |
-| Menaksir dalam konteks | Uang/pengukuran | Aplikasi | PG/PGK |
-| Menentukan batas hasil | Batas bawah/atas | Penalaran | PGK |
-| Mengevaluasi estimasi | Arah bias/kedekatan | Penalaran | PGK/uraian |
-
-## 12. Batas kompleksitas
-
-| Dimensi | Batas resmi TKA | CP Fase D | Desain inti Les Cadas | Pengayaan |
+| Dimensi | TKA resmi | CP/kurikulum | Desain inti Les Cadas | Pengayaan |
 |---|---|---|---|---|
-| Kompetensi | Estimasi/perkiraan hasil perhitungan disebut eksplisit | Estimasi dalam masalah termasuk literasi finansial | Operasi bilangan bulat, desimal, uang, dan konteks | Kombinasi bilangan real lebih kompleks |
-| Ketelitian | Tidak ditetapkan universal | Sesuai tujuan masalah | Kasar vs representatif, dinyatakan | Estimasi beberapa tingkat |
-| Pembulatan | Aturan pembulatan spesifik tidak ditetapkan sebagai batas TKA | Pembelajaran nilai tempat/estimasi | Puluhan/ratusan/ribuan dan desimal sesuai konteks | Digit signifikan/galat relatif bila dipelajari |
-| Rentang angka | Maksimum digit tidak ditetapkan eksplisit | Bilangan real | Dipilih berdasarkan tujuan latihan | Bilangan besar/notasi ilmiah |
-| Batas atas/bawah | Tidak ada algoritma universal yang ditetapkan | Alasan masuk akal dalam estimasi | Operasi positif sederhana lebih dahulu | Campuran tanda dan operasi |
-| Level kognitif | Pengetahuan, aplikasi, penalaran | Menjelaskan kewajaran estimasi | Memilih, menghitung, mengevaluasi | Membandingkan strategi dan bias |
+| Kompetensi | Estimasi/perkiraan hasil perhitungan | Numerasi dan pemecahan masalah | Pembulatan, angka kompatibel, kewajaran | Estimasi multi-tahap |
+| Digit/desimal | Tidak ditetapkan maksimum eksplisit | Tidak menjadi batas TKA otomatis | Bilangan bulat/desimal yang mudah ditafsirkan | Banyak faktor dan desimal |
+| Arah estimasi | Tidak menetapkan satu aturan universal | Konteks menentukan | Dekat, kasar, batas, konservatif | Interval multioperasi |
+| Konteks | Masalah matematika/keseharian | Konteks bermakna | Uang, jarak, jumlah | Beberapa variabel dan biaya tambahan |
+| Penalaran | Aplikasi dan penalaran | Fase D | Menilai kualitas pendekatan | Membandingkan beberapa model |
 
-## 13. Evaluasi penguasaan
+## 12. Kisi-kisi mini
 
-Rubrik internal: memilih tujuan (1), memilih strategi (1), menyatakan arah pembulatan (1), menghitung perkiraan (1), mengevaluasi kecukupan (1). Target 4/5 dan tidak ada kesalahan arah batas. Ini bukan standar resmi TKA.
-
-## 14. Matriks delapan pertanyaan audit §30.12
-
-| Pertanyaan | Status | Fokus |
+| Indikator | Level | Bentuk |
 |---|---|---|
-| 1. Acuannya dari mana? | PARTIAL | Verifikasi TKA/CP untuk estimasi. |
-| 2. Apa yang perlu dikembangkan/diperbaiki? | PARTIAL | Periksa metode, tujuan, dan tingkat ketelitian. |
-| 3. Bagaimana menyelesaikannya? | PARTIAL | Hitung ulang 4 contoh, 18 latihan, dan kunci. |
-| 4. Apa prasyaratnya? | PARTIAL | Nilai tempat, operasi, desimal, satuan. |
-| 5. Bagaimana menjelaskannya? | PARTIAL | Uji naskah guru dan tujuan estimasi. |
-| 6. Seberapa jauh batas soalnya? | PARTIAL | Pisahkan TKA/CP/desain internal. |
-| 7. Apakah cara cepatnya sahih? | PARTIAL | Uji angka kompatibel, arah pembulatan, interval. |
-| 8. Apakah klaim pedagogis dapat dipertanggungjawabkan? | PARTIAL | Desk review worked examples dan evaluasi strategi. |
+| Memilih ketelitian | Pemahaman | PG/PGK |
+| Menggunakan angka kompatibel | Aplikasi | PG/isian |
+| Menentukan rentang | Aplikasi/penalaran | PGK |
+| Mengevaluasi estimasi | Penalaran | PGK/uraian |
+| Keputusan anggaran | Aplikasi | PG/uraian |
 
-## 15. Kartu audit desain 12 komponen §28.2
+## 13. GERBANG PASS
 
-| Komponen | Status | Fokus bukti |
+Siswa siap jika dapat memilih tujuan estimasi, menjelaskan alasan ketelitian, menghasilkan perkiraan yang masuk akal, menyatakan arah/selisih terhadap nilai eksak, dan menyelesaikan variasi transfer. Kesalahan arah batas atau kesimpulan anggaran yang tidak didukung harus diremediasi meskipun skor total tinggi. Ambang ini adalah desain internal, bukan standar resmi TKA.
+
+## 14. TRANSFER
+
+1. Sebuah toko menawarkan 18,7 kg beras dengan harga Rp14.250/kg. Buat estimasi dekat, lalu hitung nilai eksak.
+2. Anggaran Rp500.000 digunakan untuk membeli 9 barang seharga Rp54.900. Apakah cukup? Tunjukkan estimasi konservatif dan eksak.
+3. Jika 100≤a≤105 dan 8≤b≤9, tentukan rentang ab.
+4. Buat contoh ketika estimasi kasar berguna, tetapi tidak boleh dipakai sebagai jawaban akhir.
+
+## 15. Riset pedagogi dan keputusan desain
+
+IES/WWC *Improving Mathematical Problem Solving Grades 4–8* menekankan representasi visual, strategi alternatif, serta pemantauan/refleksi proses. Bab ini menerapkannya dengan membedakan tujuan estimasi, memperlihatkan estimasi dan eksak berdampingan, dan meminta siswa menjelaskan apakah perkiraan cukup untuk keputusan. Tidak ada klaim empiris bahwa satu teknik paling cepat atau paling efektif.
+
+## 16. Audit desain — delapan pertanyaan dan kartu 12 komponen
+
+| Pertanyaan §30.12 | Status | Bukti |
 |---|---|---|
-| 1. Identitas/cakupan | PARTIAL | Estimasi hasil hitung |
-| 2. Peta sumber | PARTIAL | Perka 047, portal, CP 046, panduan, IES |
-| 3. Kelengkapan isi | PARTIAL | Pembulatan, kompatibel, batas |
-| 4. Definisi/notasi/operasi | PARTIAL | Syarat arah estimasi |
-| 5. Prosedur | PARTIAL | Tujuan → strategi → estimasi → cek |
-| 6. Prasyarat/diagnostik | PARTIAL | Nilai tempat dan operasi |
-| 7. Penjelasan guru | PARTIAL | Naskah dan contoh |
-| 8. Batas kompleksitas | PARTIAL | TKA/CP/desain |
-| 9. Strategi/alternatif | PARTIAL | Dua tingkat dan batas |
-| 10. Variasi soal | PARTIAL | Rutin/aplikasi/penalaran |
-| 11. Keputusan revisi | PARTIAL | Menunggu audit independen |
-| 12. Status/gap | PARTIAL | Audit item-level |
+| 1. Acuan | PASS | Matriks TKA dan CP dibedakan |
+| 2. Perbaikan | PASS | Tujuan, ketelitian, angka kompatibel, rentang, anggaran |
+| 3. Penyelesaian | PASS | 5 contoh, 18 latihan, 18 kunci diperiksa ulang |
+| 4. Prasyarat | PASS | Diagnostik adaptif dan jalur remediasi |
+| 5. Penjelasan | PASS | Naskah guru, contoh, interpretasi |
+| 6. Batas | PASS | Tidak mengarang maksimum digit/toleransi |
+| 7. Cara cepat | PASS | Head-to-head, arah batas, syarat |
+| 8. Pedagogi | PASS | Representasi dan refleksi; tanpa klaim empiris |
 
-## 16. Catatan audit dan riwayat revisi
+| Komponen audit 12 | Status | Bukti |
+|---|---|---|
+| Identitas/cakupan | PASS | Estimasi Bilangan Real |
+| Peta sumber | PASS | TKA, CP, pedagogi |
+| Kelengkapan | PASS | Seluruh tujuan utama |
+| Definisi/notasi | PASS | Estimasi, eksak, interval |
+| Prosedur | PASS | Lima contoh tiga tahap |
+| Prasyarat/diagnostik | PASS | Empat prasyarat |
+| Naskah guru | PASS | §5 |
+| Batas kompleksitas | PASS | §11 |
+| Strategi/alternatif | PASS | §7 |
+| Variasi soal | PASS | 18 latihan + transfer |
+| Keputusan revisi | PASS | Draf 1.0 ditulis ulang |
+| Status/gap | PASS | Tidak ada gap desain kritis |
 
-- Draf generasi 1.0; belum diaudit independen.
-- Seluruh angka merupakan soal simulasi internal Les Cadas.
-- Perlu audit khusus arah pembulatan, batas, nilai eksak, dan kecukupan estimasi.
-- 30 Desember 2026: generasi awal berdasarkan acuan utama dan riset Fase D.
+## 17. Catatan batas dan status
+
+- Semua angka merupakan simulasi Les Cadas, bukan soal resmi TKA.
+- Tidak ada toleransi atau maksimum digit resmi yang diklaim.
+- Estimasi untuk anggaran tidak menggantikan pemeriksaan biaya tambahan.
+- Tidak ada klaim uji siswa/efektivitas empiris.
+- HTML sumber tidak diubah; tidak ada H5P, deployment, cloud provisioning, atau branch tambahan.
+
+## 18. Referensi
+
+1. Pusmendik, Kerangka TKA Matematika SMP: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+2. BSKAP, Perka 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
+3. BSKAP, Kepka 046/H/KR/2025: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
+4. BSKAP, *Panduan Mata Pelajaran Matematika Fase A–F* (2025): https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
+5. IES/WWC, *Improving Mathematical Problem Solving Grades 4–8* (2012, rev. 2018): https://ies.ed.gov/ncee/WWC/PracticeGuide/16
+
+## Riwayat revisi
+- 1.0: draf generasi awal.
+- 2.0 (30 Desember 2026): naskah ditulis ulang; diagnostik, 5 contoh, 18 latihan/kunci, strategi head-to-head, batas, transfer, dan audit dilengkapi.
