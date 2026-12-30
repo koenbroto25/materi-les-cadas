@@ -169,6 +169,8 @@ Pertanyaan pemandu:
 | Keluarkan faktor persekutuan | Distributif arah balik | Bentuk seperti 6x+12 | Hanya faktor yang membagi semua suku | Kembangkan kembali |
 | Substitusi dengan tanda kurung | Definisi nilai ekspresi dan urutan operasi | Variabel bernilai negatif | Jangan hilangkan tanda negatif/pangkat | Hitung ulang dengan urutan operasi |
 
+**Contoh faktor persekutuan:** (8x+20=4(2x+5)). Cek dengan mengembangkan kembali: (4(2x+5)=8x+20). Jangan mengambil faktor yang tidak membagi semua koefisien/konstanta.
+
 **Head-to-head:** sederhanakan (3(x+5)+2x).
 
 - **Kembangkan dahulu:** (3x+15+2x=5x+15).
