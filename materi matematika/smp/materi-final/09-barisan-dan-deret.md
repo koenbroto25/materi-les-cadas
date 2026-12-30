@@ -261,7 +261,7 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 13. 5+10+15+20=50.
 14. 1+3+5+7+9=25.
 15. Selisih berikutnya 9; suku berikutnya 17+9=26.
-16. Asumsi yang dipakai adalah beda tetap +3. Aturan lain dapat dibuat untuk empat suku awal; tanpa keterangan aturan, 16 adalah kelanjutan paling sederhana berdasarkan beda tetap, bukan satu-satunya kemungkinan logis.
+16. Asumsi yang dipakai adalah beda tetap +3. Aturan lain juga dapat cocok dengan empat suku awal tetapi memberi suku kelima berbeda, misalnya aturan yang memakai +3 pada tiga perubahan pertama lalu +4 pada perubahan berikutnya. Tanpa keterangan aturan, 16 adalah kelanjutan paling sederhana berdasarkan beda tetap, bukan satu-satunya kemungkinan logis.
 17. a₈=16; S₈=8(2+16)/2=72.
 18. Jawaban bervariasi. Contoh 20,18,16,14,12,10; deretnya 20+18+16+14+12+10=90.
 
