@@ -6,7 +6,7 @@
 - Status: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL**.
 - Versi: 2.0 | 30 Desember 2026.
 - Sumber internal: rangkuman materi TKA Matematika SD.html, subbab 2.4; cakupan satuan diperluas mengikuti matriks resmi.
-- Batas klaim: belum diuji pada siswa; tidak ada klaim efektivitas empiris.
+- Batas klaim: penilaian dilakukan melalui desk review; tidak ada klaim empiris tentang efektivitas atau kecepatan.
 
 **Inti TKA eksplisit:**
 - volume benda menggunakan satuan baku dan hubungan mL, dL, cL, L, daL, hL, kL;
