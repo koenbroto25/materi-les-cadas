@@ -76,28 +76,27 @@ Contoh singkat: \\(-7+12=5\\); \\(-3-5=-8\\); \\((-4)\\times(-6)=24\\); \\(18\\d
 
 | Sifat | Bentuk | Contoh | Batas penting |
 |---|---|---|---|
-| Komutatif | (a+b=b+a); (ab=ba) | 7+4=4+7 | Tidak berlaku umum pada pengurangan/pembagian |
-| Asosiatif | ((a+b)+c=a+(b+c)); ((ab)c=a(bc)) | (2×5)×4=2×(5×4) | Tidak berlaku umum pada pengurangan/pembagian |
-| Distributif | (a(b+c)=ab+ac) | 6(10+2)=60+12 | Juga (a(b-c)=ab-ac) |
+| Komutatif | \\(a+b=b+a\\); \\(ab=ba\\) | 7+4=4+7 | Tidak berlaku umum pada pengurangan/pembagian |
+| Asosiatif | \\((a+b)+c=a+(b+c)\\); \\((ab)c=a(bc)\\) | (2×5)×4=2×(5×4) | Tidak berlaku umum pada pengurangan/pembagian |
+| Distributif | \\(a(b+c)=ab+ac\\) | 6(10+2)=60+12 | Juga \\(a(b-c)=ab-ac\\) |
 
 Sifat operasi adalah alasan sah untuk mengubah susunan. Jangan mengubah urutan atau pengelompokan pada pengurangan/pembagian seolah-olah sifat komutatif/asosiatif berlaku.
 
 ### 4.4 Faktor prima dan pangkat
 
-Bilangan prima memiliki tepat dua faktor positif: 1 dan dirinya sendiri. Faktorisasi prima menulis bilangan sebagai hasil kali bilangan-bilangan prima. Contoh (60=2^2\\timesimes3\\timesimes5).
+Bilangan prima memiliki tepat dua faktor positif: 1 dan dirinya sendiri. Faktorisasi prima menulis bilangan sebagai hasil kali bilangan-bilangan prima. Contoh \\(60=2^2\\times3\\times5\\).
 
 Untuk \\(a\\ne0\\): \\(a^0=1\\), dan \\(a^{-n}=1/a^n\\). Pangkat negatif bukan berarti hasilnya negatif. Misalnya \\(2^{-3}=1/8\\). Basis nol tidak boleh diberi pangkat negatif.
 
 ### 4.5 Bentuk akar
 
-\\(\\sqrt a\\) adalah akar kuadrat utama dan bernilai nonnegatif untuk \\(a\\ge0\\). Jika (a) mengandung faktor kuadrat sempurna, keluarkan faktor tersebut: (sqrt{72}=sqrt{36\\timesimes2}=6sqrt2).
+\\(\\sqrt a\\) adalah akar kuadrat utama dan bernilai nonnegatif untuk \\(a\\ge0\\). Jika (a) mengandung faktor kuadrat sempurna, keluarkan faktor tersebut: \\(\\sqrt{72}=\\sqrt{36\\times2}=6\\sqrt2\\).
 
-Akar tidak dapat didistribusikan terhadap penjumlahan: (sqrt{a+b}
-esqrt a+sqrt b) secara umum. Contoh \\(\\sqrt{9+16}=5\\), sedangkan \\(\\sqrt9+\\sqrt{16}=7\\).
+Akar tidak dapat didistribusikan terhadap penjumlahan: \\(\\sqrt{a+b}\\ne\\sqrt a+\\sqrt b\\) secara umum. Contoh \\(\\sqrt{9+16}=5\\), sedangkan \\(\\sqrt9+\\sqrt{16}=7\\).
 
 ### 4.6 Notasi ilmiah
 
-Bentuk baku (a\\timesimes10^n), dengan \\(1\\le |a|<10\\) dan \\(n\\) bilangan bulat. Contoh 4.500.000 = (4,5\\timesimes10^6); 0,00032 = (3,2\\timesimes10^{-4}). Banyaknya perpindahan koma menentukan pangkat, bukan perkiraan bebas.
+Bentuk baku \\(a\\times10^n\\), dengan \\(1\\le |a|<10\\) dan \\(n\\) bilangan bulat. Contoh 4.500.000 = \\(4,5\\times10^6\\); 0,00032 = \\(3,2\\times10^{-4}\\). Banyaknya perpindahan koma menentukan pangkat, bukan perkiraan bebas.
 
 ## 5. Naskah penjelasan guru
 
@@ -123,12 +122,12 @@ Pertanyaan pemandu:
 
 ### Contoh 2 — Memilih sifat operasi
 
-**Ditanyakan:** hitung (25\\timesimes16\\timesimes4) secara efisien.  
+**Ditanyakan:** hitung (25\\times16\\times4) secara efisien.  
 **Diketahui:** tiga faktor positif.
 
 1. **Siapkan:** kelompokkan 25 dan 4 karena hasilnya 100.
-2. **Kerjakan:** ((25\\timesimes4)\\timesimes16=100\\timesimes16=1.600).
-3. **Selesaikan:** hasil 1.600. Cek alternatif (25\\timesimes(16\\timesimes4)=25\\timesimes64=1.600).
+2. **Kerjakan:** ((25\\times4)\\times16=100\\times16=1.600).
+3. **Selesaikan:** hasil 1.600. Cek alternatif (25\\times(16\\times4)=25\\times64=1.600).
 
 ### Contoh 3 — Faktorisasi prima
 
@@ -137,7 +136,7 @@ Pertanyaan pemandu:
 
 1. **Siapkan:** bagi berulang dengan prima terkecil.
 2. **Kerjakan:** 360=2×180=2×2×90=2×2×2×45=2³×3²×5.
-3. **Selesaikan:** (360=2^3\\timesimes3^2\\timesimes5). Cek hasil kali: 8×9×5=360.
+3. **Selesaikan:** (360=2^3\\times3^2\\times5). Cek hasil kali: 8×9×5=360.
 
 ### Contoh 4 — Pangkat dan akar
 
@@ -164,7 +163,7 @@ Pertanyaan pemandu:
 
 1. **Siapkan:** geser koma ke kanan sampai angka 7,2.
 2. **Kerjakan:** koma bergeser 5 tempat ke kanan, sehingga pangkatnya −5.
-3. **Selesaikan:** (7,2\\timesimes10^{-5}). Cek: geser koma lima tempat ke kiri menghasilkan 0,000072.
+3. **Selesaikan:** \\(7,2\\times10^{-5}\\). Cek: geser koma lima tempat ke kiri menghasilkan 0,000072.
 
 ## 7. Strategi cepat setelah PASS
 
@@ -176,7 +175,7 @@ Pertanyaan pemandu:
 | Faktorisasi | Bagi dengan prima terkecil | Teorema faktorisasi prima | Jangan berhenti pada faktor komposit | Kalikan faktor |
 | Pangkat negatif | Balik menjadi kebalikan | Basis bukan nol | \\(0^{-n}\\) tidak terdefinisi | Ubah ke pecahan |
 
-**Head-to-head:** (99\\timesimes15)  
+**Head-to-head:** (99\\times15)  
 - Cara langsung: 99×15 = 99×(10+5) = 990+495 = 1.485.  
 - Kompensasi: (100−1)×15 = 1.500−15 = 1.485.  
 Kedua cara benar. Kompensasi menggunakan satu pengurangan setelah perkalian sederhana; efisiensinya struktural pada angka dekat 100, bukan klaim waktu tercepat untuk semua siswa.
@@ -197,7 +196,7 @@ Kedua cara benar. Kompensasi menggunakan satu pengurangan setelah perkalian sede
 9. Sederhanakan (sqrt{98}).
 10. Hitung (3^{-2}).
 11. Ubah 6.250.000 ke notasi ilmiah.
-12. Ubah (4,08\\timesimes10^{-3}) ke desimal.
+12. Ubah \\(4,08\\times10^{-3}\\) ke desimal.
 13. Urutkan (sqrt{16}, 4,1, 4,05) dari terkecil.
 14. Faktorkan 540 menjadi faktor prima.
 
