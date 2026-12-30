@@ -71,3 +71,13 @@ Untuk bab KPK/FPB, audit khusus: bedakan model jadwal berulang dari pembagian ke
 Sumber tambahan untuk dinilai: Panduan Mata Pelajaran Matematika 2025 https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf ; IES elementary mathematics guide https://ies.ed.gov/ncee/wwc/PracticeGuide/26 ; EEF KS2/KS3 https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3 . Pisahkan sumber normatif dan pedagogi.
 
 Di dokumen materi yang sama, buat matriks PASS/PARTIAL/FAIL/BLOCKED dengan bukti/tindakan. Jangan buat laporan audit terpisah; jangan naikkan status sebelum gap kritis selesai. HTML tidak diubah, branch main saja, tanpa H5P/cloud/deployment. Fetch ulang hasil edit.
+
+### Delapan pertanyaan wajib — checklist eksplisit §30.12
+- **Acuannya dari mana?** Verifikasi kerangka resmi TKA, CP, Panduan Matematika 2025, dan referensi konsep/pedagogi; catat bagian dan fungsi masing-masing.
+- **Materi awal berasal dari mana?** Telusuri HTML subbab 1.6, Soal 1–3, ringkasan, contoh, dan tips; beri status provenance dan jangan mengklaim raw HTML terverifikasi.
+- **Bagaimana menyelesaikannya?** Hitung ulang setiap contoh/latihan/kunci dengan model, langkah antara, alasan, interpretasi, dan cek.
+- **Apa prasyaratnya?** Periksa faktor, kelipatan, pembagian habis, bilangan prima, dan diagnostik.
+- **Bagaimana menjelaskannya?** Nilai naskah guru, representasi jadwal/kelompok, dan respons terhadap miskonsepsi.
+- **Seberapa jauh batas soalnya?** Pisahkan batas resmi TKA, CP, dan rentang desain internal; jika tidak disebut resmi, tulis tidak ditetapkan eksplisit.
+- **Apakah cara cepatnya sahih?** Buktikan faktorisasi prima dan strategi kelipatan; uji syarat, kasus batas, alternatif, dan pemeriksaan.
+- **Apakah efektif?** Tanpa pilot, tulis BELUM DIUJI PADA SISWA; siapkan metrik waktu, akurasi, pola kesalahan, pemahaman, retensi, dan transfer.
