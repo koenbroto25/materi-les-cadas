@@ -318,7 +318,20 @@ Kriteria:
 - menafsirkan kecepatan dengan satuan benar;
 - memeriksa hasil dan menjelaskan asumsi.
 
-## 16. Kartu audit desain awal
+## 16. Matriks delapan pertanyaan audit awal
+
+| Pertanyaan audit §30.12 | Status generasi | Fokus verifikasi |
+|---|---|---|
+| 1. Acuannya dari mana? | PARTIAL | Cocokkan kompetensi TKA, CP durasi waktu/rasio satuan, dan panduan. |
+| 2. Apa yang perlu dikembangkan atau diperbaiki? | PARTIAL | Periksa waktu kejadian, durasi, kalender, dan kecepatan. |
+| 3. Bagaimana menyelesaikannya? | PARTIAL | Hitung ulang semua contoh, 18 latihan, interval, dan kunci. |
+| 4. Apa prasyaratnya? | PARTIAL | Periksa jam, operasi 60/24/7, desimal, dan konversi jarak. |
+| 5. Bagaimana menjelaskannya? | PARTIAL | Periksa garis waktu, jam, kalender, tabel jarak-waktu, dan naskah guru. |
+| 6. Seberapa jauh batas soalnya? | PARTIAL | Pisahkan cakupan resmi, CP, dan desain internal. |
+| 7. Apakah strategi dan cara cepatnya sahih? | PARTIAL | Periksa garis waktu, rumus laju, konversi, dan rata-rata. |
+| 8. Apakah klaim pedagogis dapat dipertanggungjawabkan? | PARTIAL | Periksa urutan konsep dan representasi melalui desk review. |
+
+## 17. Kartu audit desain awal
 
 | Komponen §28.2 | Status awal | Fokus pemeriksaan |
 |---|---|---|
