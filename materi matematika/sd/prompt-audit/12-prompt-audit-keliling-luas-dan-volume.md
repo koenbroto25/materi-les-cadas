@@ -11,7 +11,6 @@ Audit independen dan revisi langsung materi target dari sisi matematika, cakupan
 
 ## Batas tindakan dan ruang lingkup
 
-- Nilai langsung materi hasil revisi; tidak perlu provenance tracking atau pencocokan HTML.
 - Jangan membuat klaim empiris tanpa bukti.
 - Jangan membuat branch lain, deploy, membuat H5P, atau provision cloud.
 - Audit dan revisi berada di dokumen materi, bukan laporan terpisah.
@@ -40,7 +39,7 @@ Beri status dan bukti:
 5. **Bagaimana menjelaskannya?** Pastikan benang/batas, petak/daerah, kubus/ruang, serta naskah guru terhubung secara konseptual.
 6. **Seberapa jauh batas soalnya?** Pisahkan TKA, CP, dan desain internal; jangan membuat batas digit/rumus resmi yang tidak dinyatakan.
 7. **Apakah strategi dan cara cepatnya sahih?** Buktikan rumus, dekomposisi, komplemen, sisi luar, kubus satuan, dan volume gabungan.
-8. **Apakah klaim pedagogis dapat dipertanggungjawabkan?** Nilai urutan konkret → gambar → simbol, representasi, dan remediasi melalui desk review; tanpa pilot.
+8. **Apakah klaim pedagogis dapat dipertanggungjawabkan?** Nilai urutan konkret → gambar → simbol, representasi, dan remediasi melalui desk review.
 
 ## Kartu audit 12 komponen §28.2
 
@@ -90,4 +89,4 @@ Beri status dan bukti:
 - **LULUS AUDIT DESAIN:** seluruh gap kritis tertutup; semua hitungan, label, satuan, dan stimulus benar.
 - **BELUM LULUS:** masih ada kesalahan rumus/hitung, sisi gabungan ambigu, satuan dimensi salah, cakupan meluas tanpa label, atau visual tidak memadai.
 
-Fetch ulang materi dan prompt dari `main`; verifikasi branch hanya `main`. Jangan menjadikan provenance HTML atau uji siswa sebagai blocker.
+Fetch ulang materi dan prompt dari `main`; verifikasi branch hanya `main`..
