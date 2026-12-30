@@ -343,7 +343,7 @@ Tegaskan perbedaan 0,5 dan 0,5%: yang pertama bernilai setengah; yang kedua bera
 | Penjelasan guru | PARTIAL | Tambahkan alasan nilai tempat dan perbedaan eksak/pembulatan. |
 | Batas soal | PARTIAL | Tempat desimal dan persen di atas 100 diberi label keputusan desain/pengayaan. |
 | Cara cepat | PARTIAL | Konversi basis 10 sah; perlu cegah salah skala dan pembulatan dini. |
-| Efektivitas | PASS untuk status transparan | BELUM DIUJI; rencana pilot wajib, tanpa klaim kecepatan. |
+| Klaim empiris | N/A | Tidak ada klaim efektivitas atau waktu; uji siswa bukan gerbang audit desain. |
 
 **Keputusan audit:** BELUM LULUS. Revisi substansi ditambahkan; perlu pencocokan provenance, visual, dan verifikasi independen seluruh butir.
 
