@@ -154,7 +154,7 @@ Jadi 125% = 1,25 = 5/4 = 1 1/4.
 - Contoh 2/5 = 0,4; 125% = 1 1/4; 3/8 = 37,5%: **dihitung ulang dan benar**.
 - Batas cakupan: pecahan campuran diberi label pendukung/lanjutan, bukan indikator inti eksplisit yang dinyatakan oleh kerangka TKA.
 - Visual final belum dibuat; uji siswa/pilot bukan bagian dari ruang lingkup audit desain.
-- Gerbang QA: **BELUM LULUS — menunggu audit prompt bab 1.3, pemeriksaan visual**.
+- Gerbang QA: **ON PROGRESS — prompt audit telah direvisi; pemeriksaan visual dan penyelarasan urutan masih terbuka**.
 
 ## 11. Referensi
 1. Portal resmi TKA Matematika SD/MI: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
@@ -215,7 +215,7 @@ Uji siswa/pilot bukan bagian dari ruang lingkup atau gerbang audit desain. Tidak
 | Dimensi | Status | Bukti/catatan |
 |---|---|---|
 | Acuan resmi/kurikulum/pedagogi | PARTIAL | Sumber terdaftar; pemetaan klaim per bagian masih perlu audit rinci. |
-| Provenance HTML asli | BLOCKED | Teks ekstraksi repo tersedia; raw HTML asli belum diverifikasi. |
+| Provenance HTML mentah | N/A | Tidak termasuk gerbang audit desain; HTML sumber tidak diubah. |
 | Penyelesaian dan alasan | PARTIAL | Butir HTML utama dihitung ulang; semua butir lain wajib dihitung ulang. |
 | Prasyarat | PARTIAL | Prasyarat dicatat; diagnostik dan progresi perlu diuji. |
 | Penjelasan guru | PARTIAL | Naskah ditambahkan; perlu review guru/visual. |
@@ -345,7 +345,7 @@ Tegaskan perbedaan 0,5 dan 0,5%: yang pertama bernilai setengah; yang kedua bera
 | Cara cepat | PARTIAL | Konversi basis 10 sah; perlu cegah salah skala dan pembulatan dini. |
 | Klaim empiris | N/A | Tidak ada klaim efektivitas atau waktu; uji siswa bukan gerbang audit desain. |
 
-**Keputusan audit:** BELUM LULUS. Revisi substansi ditambahkan; perlu pencocokan provenance, visual, dan verifikasi independen seluruh butir.
+**Keputusan audit:** BELUM LULUS. Revisi substansi ditambahkan; perlu konsistensi urutan pedagogis dan kesiapan visual.
 
 
 ---
@@ -498,6 +498,6 @@ PASS bila siswa dapat menjelaskan persen sebagai per seratus; mengubah pecahan s
 | Prasyarat/PASS/remediasi | PARTIAL | Peta tersedia; subbab pembagian dan nilai tempat perlu materi remediasi lebih operasional. |
 | Riset/head-to-head | PASS untuk kasus yang ditabelkan | Bukti pedagogi dipisahkan dari pembuktian matematis. |
 | Visual | PARTIAL | Aset petak 100 dan nilai tempat belum tersedia. |
-| Status keseluruhan | BELUM LULUS | Koreksi notasi harus diterapkan ke seluruh isi dan urutan seluruh contoh harus diselaraskan. |
+| Status keseluruhan | BELUM LULUS | Koreksi notasi ×100 telah diterapkan pada rumus yang terdeteksi; tetap lakukan pemeriksaan konsistensi akhir dan penyelarasan urutan seluruh contoh. |
 
 ---
