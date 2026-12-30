@@ -91,7 +91,7 @@ Jangan menambahkan status “BELUM DIUJI PADA SISWA”. Jangan menyatakan efekti
 - Bandingkan nilai pecahan positif dengan keseluruhan/garis bilangan yang konsisten.
 - Penyebut sama; pembilang sama untuk pecahan positif; pecahan acuan 0, 1/2, dan 1; penyebut sama melalui kelipatan bersama; model batang dan garis bilangan.
 - Pengurutan tiga atau lebih pecahan, nilai di atas 1, jarak terhadap 1, serta kasus dengan KPK/kelipatan bersama.
-- Perkalian silang harus dibuktikan: untuk b,d>0, a/b<c/d ekuivalen dengan ad<bc karena mengalikan kedua sisi dengan bd yang positif. Jika penyebut negatif, normalkan tanda; jangan menggeneralisasi aturan verbal pembilang/penyebut ke bilangan bertanda.
+- Perkalian silang harus dibuktikan: untuk b,d>0, a/b<c/d ekuivalen dengan ad<bc karena mengalikan kedua sisi dengan bd yang positif. Jika penyebut negatif, normalkan tanda; jangan menggeneralisasi aturan verbal pembilang/penyebut ke bilangan bertanda. Namun, jangan menjadikan perkalian silang metode utama atau strategi remediasi. WWC/IES (2021), Recommendation 4, hlm. 39, menyatakan bahwa perkalian silang tidak membantu pemahaman pecahan yang bermakna dalam konteks intervensi K–6; prioritaskan benchmark, magnitudo relatif, dan garis bilangan. Jika disajikan sebagai alternatif simbolik setelah PASS, jelaskan domain dan asal matematisnya serta bedakan dari pendekatan remediasi.
 - Desimal berulang tidak boleh diperlakukan sebagai desimal eksak yang telah dibulatkan.
 
 ## Soal head-to-head minimum
