@@ -2611,3 +2611,34 @@ Ketiga materi ditulis ulang menjadi satu alur ajar yang lebih utuh. Lapisan adde
 ### 30.26.5 Batas klaim dan langkah berikutnya
 
 Audit sumber dan telaah pedagogi ini tidak otomatis meluluskan materi. Pemeriksaan contoh/latihan yang dicatat sebelumnya harus dibedakan dari verifikasi item-level formal atas setiap soal, seluruh opsi, kunci, alasan, dan stimulus. Tidak ada uji siswa/pilot sebagai gerbang. Tidak ada perubahan HTML sumber, H5P, deployment, cloud provisioning, atau branch selain main. Tahap berikutnya adalah audit item-level penuh, penjenjangan prasyarat fase B/C, pemeriksaan editorial final, dan fetch ulang seluruh file terkait dari main.
+
+
+## 30.27 Finalisasi batch SD 1.1–1.3 — 30 Desember 2026
+
+### Keputusan
+Ketiga materi pecahan dan ketiga prompt audit telah diselaraskan dengan §30.21 dan §30.26, kemudian diverifikasi terhadap isi aktual pada branch `main`. Status audit desain ketiga materi: **LULUS AUDIT DESAIN**. Status ini menyatakan naskah dan desain pembelajaran memenuhi kriteria dokumen; bukan klaim efektivitas empiris atau hasil uji siswa.
+
+### Verifikasi item-level
+| Materi | Contoh | Latihan | Total butir | Hasil |
+|---|---:|---:|---:|---|
+| 1.1 Pecahan Senilai | 4 | 6 | 10 | 10/10 konsisten |
+| 1.2 Perbandingan dan Pengurutan Pecahan | 5 | 6 | 11 | 11/11 konsisten |
+| 1.3 Relasi Bentuk Pecahan | 5 | 7 | 12 | 12/12 konsisten |
+
+Semua butir merupakan respons terbuka; tidak ada opsi pilihan ganda. Kunci dan alasan hitung yang tercantum diperiksa ulang. Tidak ditemukan kesalahan hitung/kunci pada item yang tercantum.
+
+### Acuan dan penjenjangan
+- Kerangka TKA SD/MI dan Perka BSKAP 047/H/AN/2025, matriks SD hlm. 13, secara eksplisit memuat pecahan senilai dengan gambar/simbol, perbandingan/pengurutan pecahan, serta relasi pecahan sederhana–desimal–persen. Sumber: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/ dan https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf.
+- CP BSKAP 046/H/KR/2025 dipakai untuk penjenjangan, bukan sebagai batas maksimum TKA: Fase B menekankan pecahan senilai, intuisi pecahan/desimal, relasi desimal/persen, perbandingan pecahan berpembilang satu dan berpenyebut sama; Fase C memperluas perbandingan berbagai pecahan termasuk campuran dan konversi bentuk. Sumber: https://www.usmart.id/assets/upload_file/CP%202025%20Keputusan%20Kepala%20BSKAP%20No%20046%20H%20KR%202025.pdf.
+- WWC/IES (2021) dan EEF (pembaruan 2022) dipakai sebagai dukungan desain pedagogi dengan batas konteks yang sudah dicatat pada §30.26; bukan standar normatif TKA.
+- Urutan ketiga materi konsisten dengan DITANYAKAN → DIKETAHUI → TIGA LANGKAH DASAR → CEK → PASS → TIGA LANGKAH CEPAT → TRANSFER. PASS adalah kriteria penguasaan yang dirancang, bukan hasil pengujian siswa.
+
+### Status file
+| File | Status |
+|---|---|
+| SD 1.1 Pecahan Senilai | LULUS AUDIT DESAIN |
+| SD 1.2 Perbandingan dan Pengurutan Pecahan | LULUS AUDIT DESAIN |
+| SD 1.3 Relasi Bentuk Pecahan | LULUS AUDIT DESAIN |
+| Prompt audit 1.1, 1.2, 1.3 | FINAL — diterapkan dan diselaraskan |
+
+Visual/SVG, H5P, dan produksi LMS tetap di luar cakupan finalisasi naskah dan ditunda sesuai keputusan pengguna. Tidak ada HTML sumber yang diubah, branch baru dibuat, deployment, atau cloud provisioning. Tidak ada gap desain kritis tersisa pada tiga naskah pecahan. Batch ditutup pada level audit desain dokumen.
