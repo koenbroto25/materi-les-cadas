@@ -1877,8 +1877,8 @@ Tabel tersebut adalah format penjelasan, bukan kewajiban bahwa setiap soal memil
 | Subbab | Dokumen materi | Prompt audit | Status kerja |
 |---|---|---|---|
 | 1.1 Pecahan Senilai | [01-pecahan-senilai.md](sd/materi-final/01-pecahan-senilai.md) | [01-prompt-audit-pecahan-senilai.md](sd/prompt-audit/01-prompt-audit-pecahan-senilai.md) | DRAF + ADDENDUM §30.12; audit rinci belum dijalankan |
-| 1.2 Perbandingan dan Pengurutan Pecahan | [02-perbandingan-dan-pengurutan-pecahan.md](sd/materi-final/02-perbandingan-dan-pengurutan-pecahan.md) | [02-prompt-audit-perbandingan-pengurutan-pecahan.md](sd/prompt-audit/02-prompt-audit-perbandingan-pengurutan-pecahan.md) | DRAF DIBUAT; audit per bab belum dijalankan |
-| 1.3 Relasi Bentuk Pecahan | [03-relasi-bentuk-pecahan.md](sd/materi-final/03-relasi-bentuk-pecahan.md) | [03-prompt-audit-relasi-bentuk-pecahan.md](sd/prompt-audit/03-prompt-audit-relasi-bentuk-pecahan.md) | DRAF DIBUAT; audit per bab belum dijalankan |
+| 1.2 Perbandingan dan Pengurutan Pecahan | [02-perbandingan-dan-pengurutan-pecahan.md](sd/materi-final/02-perbandingan-dan-pengurutan-pecahan.md) | [02-prompt-audit-perbandingan-pengurutan-pecahan.md](sd/prompt-audit/02-prompt-audit-perbandingan-pengurutan-pecahan.md) | DRAF + ADDENDUM §30.12; audit rinci belum dijalankan |
+| 1.3 Relasi Bentuk Pecahan | [03-relasi-bentuk-pecahan.md](sd/materi-final/03-relasi-bentuk-pecahan.md) | [03-prompt-audit-relasi-bentuk-pecahan.md](sd/prompt-audit/03-prompt-audit-relasi-bentuk-pecahan.md) | DRAF + ADDENDUM §30.12; audit rinci belum dijalankan |
 
 **Ringkasan batch:** enam file dibuat pada branch main pada 30 Desember 2026. Ketiga dokumen materi berstatus draf, bukan materi final. Tiga prompt audit sudah disediakan untuk audit berikutnya. Portal resmi TKA SD diperiksa kembali pada tanggal tersebut dan masih menyebut pecahan senilai menggunakan gambar/simbol, perbandingan/pengurutan pecahan, serta relasi pecahan sederhana–desimal–persen. Contoh baru di dokumen bab merupakan materi/simulasi Les Cadas, bukan soal resmi.
 
@@ -1889,8 +1889,8 @@ Tabel tersebut adalah format penjelasan, bukan kewajiban bahwa setiap soal memil
 | Subbab | Dokumen materi | Prompt audit | Status kerja |
 |---|---|---|---|
 | 1.4 Operasi Bilangan Cacah | [04-operasi-bilangan-cacah.md](sd/materi-final/04-operasi-bilangan-cacah.md) | [04-prompt-audit-operasi-bilangan-cacah.md](sd/prompt-audit/04-prompt-audit-operasi-bilangan-cacah.md) | DRAF + ADDENDUM §30.12; audit rinci ditunda sesuai ritme batch |
-| 1.5 Operasi Bilangan Pecahan | [05-operasi-bilangan-pecahan.md](sd/materi-final/05-operasi-bilangan-pecahan.md) | [05-prompt-audit-operasi-bilangan-pecahan.md](sd/prompt-audit/05-prompt-audit-operasi-bilangan-pecahan.md) | DRAF DIBUAT; audit per bab ditunda sesuai ritme batch |
-| 1.6 KPK, FPB, dan Faktor | [06-kpk-fpb-dan-faktor.md](sd/materi-final/06-kpk-fpb-dan-faktor.md) | [06-prompt-audit-kpk-fpb-dan-faktor.md](sd/prompt-audit/06-prompt-audit-kpk-fpb-dan-faktor.md) | DRAF DIBUAT; audit per bab ditunda sesuai ritme batch |
+| 1.5 Operasi Bilangan Pecahan | [05-operasi-bilangan-pecahan.md](sd/materi-final/05-operasi-bilangan-pecahan.md) | [05-prompt-audit-operasi-bilangan-pecahan.md](sd/prompt-audit/05-prompt-audit-operasi-bilangan-pecahan.md) | DRAF + ADDENDUM §30.12; audit rinci ditunda sesuai ritme batch |
+| 1.6 KPK, FPB, dan Faktor | [06-kpk-fpb-dan-faktor.md](sd/materi-final/06-kpk-fpb-dan-faktor.md) | [06-prompt-audit-kpk-fpb-dan-faktor.md](sd/prompt-audit/06-prompt-audit-kpk-fpb-dan-faktor.md) | DRAF + ADDENDUM §30.12; audit rinci ditunda sesuai ritme batch |
 
 **Riset dan keputusan batch:** Perka BSKAP 047/H/AN/2025 dan portal resmi TKA SD diperiksa kembali. Operasi empat hitung bilangan cacah serta kelipatan/faktor/KPK/FPB termasuk cakupan eksplisit. Operasi pecahan dibatasi pada tambah/kurang pecahan dan kali/bagi pecahan dengan bilangan asli; perkalian pecahan dengan pecahan dan pembagian pecahan dengan pecahan tidak dimasukkan ke materi inti. Contoh resmi portal yang relevan ditinjau: konteks kebutuhan dus buku untuk beberapa kelas (operasi gabungan), pembagian batang 320 cm menjadi potongan 15 cm (interpretasi sisa), dan jadwal tiga sekolah dengan interval 2, 3, 4 minggu (KPK 12 minggu). Contoh resmi diberi label sumber dan tidak diklaim sebagai soal buatan Les Cadas.
 
