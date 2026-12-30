@@ -571,6 +571,9 @@ Contoh dan pembahasan latihan di bawah memakai pola yang sama. Untuk soal langsu
 | Belum lancar faktor/FPB | Latih pasangan faktor 12 dan 18 sebelum penyederhanaan | Dapat menemukan FPB dan memeriksa FPB hasil = 1 |
 | Hanya menghafal kali silang | Kembali ke batang/garis bilangan dan penyederhanaan; kali silang hanya cek lanjutan | Dapat menjelaskan kesetaraan tanpa bergantung pada kali silang |
 
+### 17.5 Aset visual yang sudah dibuat
+File SVG: `materi matematika/sd/aset-visual/01-pecahan-senilai.svg`. Aset menampilkan batang 3/4 dan 6/8 dengan keseluruhan sama serta titik yang sama pada garis bilangan. File sudah dibuat di main; pemeriksaan sumber SVG dilakukan, tetapi pemeriksaan rendering lintas perangkat belum dilakukan.
+
 ### 17.5 Spesifikasi aset visual yang masih harus dibuat
 1. **Batang pecahan senilai:** dua batang dengan panjang total identik; baris pertama 4 bagian sama besar dengan 3 diarsir; baris kedua 8 bagian sama besar dengan 6 diarsir. Label 3/4=6/8.
 2. **Garis bilangan:** interval 0–1; pembagian perempat di atas dan perdelapan di bawah; titik 3/4 dan 6/8 tepat segaris.
