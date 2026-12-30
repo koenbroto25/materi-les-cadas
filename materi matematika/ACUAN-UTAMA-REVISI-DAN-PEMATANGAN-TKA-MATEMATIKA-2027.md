@@ -2029,6 +2029,16 @@ Acuan berikut ditambahkan setelah pemeriksaan sumber pada 30 Desember 2026. Fung
 **Blocker aktual batch:** visual final untuk tampak bangun ruang belum dibuat sebagai aset terpisah; audit desain rinci belum dijalankan sesuai ritme drafting batch; uji siswa belum dilakukan. Tidak ada pekerjaan provenance HTML yang diperlukan. Tidak ada branch selain main, deployment, cloud provisioning, atau H5P.
 
 
+
+
+### 30.9.4 Indeks batch keempat SD — 2.4 sampai 2.6
+
+| Subbab | Dokumen materi | Prompt audit | Status kerja |
+|---|---|---|---|
+| 2.4 Satuan Volume dan Berat | [10-satuan-volume-dan-berat.md](sd/materi-final/10-satuan-volume-dan-berat.md) | [10-prompt-audit-satuan-volume-dan-berat.md](sd/prompt-audit/10-prompt-audit-satuan-volume-dan-berat.md) | DRAF GENERASI 1.0; menunggu audit desain independen |
+| 2.5 Waktu dan Kecepatan | [11-waktu-dan-kecepatan.md](sd/materi-final/11-waktu-dan-kecepatan.md) | [11-prompt-audit-waktu-dan-kecepatan.md](sd/prompt-audit/11-prompt-audit-waktu-dan-kecepatan.md) | DRAF GENERASI 1.0; menunggu audit desain independen |
+| 2.6 Keliling, Luas, dan Volume | [12-keliling-luas-dan-volume.md](sd/materi-final/12-keliling-luas-dan-volume.md) | [12-prompt-audit-keliling-luas-dan-volume.md](sd/prompt-audit/12-prompt-audit-keliling-luas-dan-volume.md) | DRAF GENERASI 1.0; menunggu audit desain independen |
+
 ### 30.14 Keputusan operasional penggunaan HTML awal dan status batch SD
 
 1. HTML awal merupakan bahan referensi untuk memahami materi terdahulu, bukan objek provenance audit.
@@ -2170,3 +2180,57 @@ Keputusan ini melengkapi §19 dan menggantikan seluruh ketentuan terdahulu yang 
 4. Tidak boleh menjadikan provenance, format/struktur HTML, kesamaan byte, atau ketersediaan file HTML sebagai status, gap, blocker, atau gerbang penerimaan.
 5. Audit menilai langsung materi hasil revisi berdasarkan matematika, kesesuaian TKA/CP, kedalaman, urutan pengajaran, prasyarat, latihan dan kunci, strategi, visual, serta kualitas editorial.
 6. Seluruh ketentuan lama yang meminta provenance HTML dianggap **SUPERSEDED BY §30.17**.
+
+
+## 30.18 Riset dan generasi batch keempat SD 2.4–2.6 (30 Desember 2026)
+
+### 30.18.1 Standar yang digunakan
+
+Dokumen acuan utama dibaca ulang bersama dokumen materi terakhir 2.3 Satuan Panjang dan prompt audit terakhir 2.3. Struktur generasi mempertahankan pola materi mandiri, naskah guru, prasyarat/diagnostik, konsep, contoh langkah demi langkah, latihan bertingkat, kunci pembahasan, miskonsepsi/remediasi, strategi, batas kompleksitas, proses kognitif, visual, dan kartu audit. Prompt audit dibuat khusus per topik.
+
+Keputusan §30.16 dan §30.17 berlaku: tidak ada uji siswa sebagai blocker dan tidak ada provenance HTML. Materi dinilai langsung sebagai dokumen hasil pengembangan.
+
+### 30.18.2 Riset sumber dan keputusan cakupan
+
+1. **Kerangka TKA SD/MI — portal resmi Pusat Asesmen Pendidikan.** https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
+   - Satuan volume TKA: mL, dL, cL, L, daL, hL, kL.
+   - Satuan berat TKA: mg, dg, cg, g, dag, hg, kg.
+   - Waktu: detik, menit, jam, hari, pekan, bulan, tahun.
+   - Laju perubahan (kecepatan).
+   - Keliling dan luas bangun datar: segitiga, segiempat, segi banyak.
+   - Volume bangun ruang: kubus, balok, dan gabungannya.
+2. **Kepka BSKAP 046/H/KR/2025 tentang CP.** https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
+   - Fase B: pengukuran berat dengan satuan baku, hubungan g–kg, serta pengukuran/estimasi luas dan volume dengan satuan tidak baku dan satuan baku berupa bilangan cacah.
+   - Fase C: menghitung durasi waktu; menentukan keliling dan luas segitiga, segiempat, segi banyak dan gabungannya; mengonstruksi/mengurai kubus, balok, dan gabungannya; serta penalaran proporsional/rasio satuan.
+3. **Panduan Mata Pelajaran Matematika Fase A–F (2025).** https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
+   - Bagian pengukuran Fase B menjelaskan alat dan satuan baku, hubungan g–kg, luas/volume dari satuan tidak baku menuju satuan baku, kubus satuan, dan liter.
+   - Bagian Fase C menjelaskan keliling/luas bangun datar dan gabungan, penghitungan durasi waktu, serta hubungan laju perubahan: kecepatan sebagai jarak terhadap waktu tempuh.
+4. **IES/WWC, Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades (2021).** https://ies.ed.gov/ncee/wwc/PracticeGuide/26
+   - Mendukung penggunaan instruksi sistematis, bahasa matematis yang jelas, serta representasi konkret dan semi-konkret seperti tiles, kubus satuan, penggaris, benda geometri, dan wadah. Ini referensi pedagogi, bukan norma TKA.
+
+**Koreksi penting tentang batas CP/TKA:** TKA menyebut daftar satuan volume/berat yang lebih luas daripada contoh hubungan satuan eksplisit pada CP Fase B. Materi karena itu mengajarkan semua daftar satuan TKA, tetapi tidak mengklaim seluruh daftar itu merupakan kutipan langsung CP Fase B. Kecepatan adalah cakupan eksplisit TKA; CP Fase C memberi fondasi durasi dan penalaran proporsional/rasio satuan, tetapi tidak boleh dikutip seolah rumusan CP menulis formula kecepatan secara verbatim. TKA menyebut volume kubus/balok/gabungan; luas permukaan bangun ruang dan bangun sisi lengkung tidak dimasukkan ke inti 2.6.
+
+### 30.18.3 Materi dan prompt yang dibuat
+
+| Bab | Fokus pengembangan | Status generasi |
+|---|---|---|
+| 2.4 Satuan Volume dan Berat | Pemilihan besaran/alat, kapasitas dan volume, tujuh satuan kapasitas, tujuh satuan berat, konversi faktor satuan, satuan campuran, hubungan cm³–mL dan dm³–L, estimasi, miskonsepsi. | DRAF GENERASI 1.0 |
+| 2.5 Waktu dan Kecepatan | Saat vs durasi, konversi waktu non-desimal, kalender, garis waktu lintas tengah malam, kecepatan/jarak/waktu, konversi unit rate, rata-rata sederhana. | DRAF GENERASI 1.0 |
+| 2.6 Keliling, Luas, dan Volume | Makna tepi/daerah/ruang, keliling dan luas segitiga/segiempat/poligon, bangun gabungan, kubus/balok/kombinasi, satuan persegi/kubik, batas luas permukaan. | DRAF GENERASI 1.0 |
+
+Setiap bab berisi tujuan, prasyarat dan diagnostik, konsep, naskah guru, contoh kerja, 18–20 latihan bertingkat, kunci dan pembahasan, miskonsepsi/remediasi, strategi dan validitas, batas TKA/CP/desain internal, proses kognitif, spesifikasi visual, rubrik penguasaan, kartu audit desain, dan referensi. Setiap bab juga memiliki prompt audit substantif yang memerintahkan pemeriksaan dan revisi langsung pada dokumen target.
+
+### 30.18.4 Pemeriksaan awal sebelum audit
+
+- Enam file dibuat pada branch `main`: tiga materi dan tiga prompt audit.
+- Setiap prompt memiliki target path yang cocok dengan materi pasangannya.
+- Isi generasi masih berstatus DRAF GENERASI 1.0; pembuatan dokumen bukan bukti bahwa seluruh butir telah lulus audit independen.
+- Audit berikutnya harus memeriksa seluruh contoh, latihan, opsi bila ada, kunci, rumus, satuan, batas kompetensi, dan spesifikasi visual; revisi dilakukan langsung pada dokumen materi.
+- Tidak ada HTML yang diubah, tidak ada provenance tracking, tidak ada pilot/uji siswa, tidak ada branch selain `main`, deployment, H5P, atau cloud provisioning.
+
+### 30.18.5 Urutan pekerjaan berikutnya
+
+1. Audit substantif 2.4–2.6 menggunakan tiga prompt yang baru dibuat; periksa setiap hitungan dan perbaiki kelemahan materi.
+2. Lakukan kontrol mutu lintas bab untuk konsistensi istilah volume/kapasitas/berat, waktu/durasi/kecepatan, keliling/luas/volume, notasi, dan satuan.
+3. Setelah batch 2.4–2.6 dituntaskan, lanjutkan 2.7 Sudut dan Penaksiran sesuai urutan indeks SD.
+4. Status akhir tiap bab ditentukan oleh audit desain, bukan oleh uji siswa atau provenance HTML.
