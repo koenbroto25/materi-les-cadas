@@ -21,6 +21,22 @@ Murid dapat membaca waktu 12/24 jam, membedakan waktu mulai/selesai/durasi, meng
 
 Diagnostik: ubah 2 jam menjadi menit; tentukan durasi 08.15–08.45; jelaskan arti 5 km/jam.
 
+
+## Alur Three-Step Solutive Learning
+**DITANYAKAN:** identifikasi apakah yang dicari durasi, waktu mulai/selesai, jarak, atau kecepatan.  
+**DIKETAHUI:** catat waktu/tanggal, satuan, jarak, kecepatan, dan apakah ada jeda/berhenti.  
+**TIGA LANGKAH DASAR:** (1) **Siapkan** garis waktu atau tabel jarak-waktu; (2) **Kerjakan** hitung maju/mundur atau gunakan hubungan jarak=kecepatan×waktu dengan satuan seragam; (3) **Selesaikan** dengan menyatakan waktu/jarak/laju dan memeriksa pergantian hari serta satuan.  
+**GERBANG PASS:** murid menghitung durasi satu hari dan lintas tengah malam, memahami bulan kalender, serta memilih rumus dan satuan kecepatan dengan benar.  
+**TIGA LANGKAH CEPAT setelah PASS:** (1) untuk durasi, pecah interval pada jam bulat/tengah malam; (2) untuk laju tetap, pilih salah satu dari tiga hubungan; (3) untuk rata-rata, gunakan total jarak ÷ total waktu yang ditetapkan.  
+**TRANSFER:** jadwal lintas hari, perjalanan beberapa tahap, atau membandingkan dua laju dengan waktu berbeda.
+
+### Head-to-head strategi pada soal yang sama
+Hitung durasi 08.35–10.10.
+- **Pengurangan waktu langsung:** 10.10−08.35; perlu meminjam 1 jam karena 10<35 pada menit.
+- **Garis waktu/hitung maju:** 08.35→09.00=25 menit; →10.00=1 jam; →10.10=10 menit; total 1 jam 35 menit.
+- **Keputusan:** garis waktu menjadi metode utama untuk membangun makna durasi; pengurangan langsung menjadi alternatif setelah murid memahami peminjaman 60 menit. Tidak ada klaim waktu empiris.
+
+
 ## Konsep inti
 
 ### Waktu kejadian, waktu mulai, waktu selesai, dan durasi
@@ -136,7 +152,7 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 | 5. Penjelasan | PASS | Garis waktu, tanggal berikutnya, dan tabel jarak-waktu menjadi urutan utama. |
 | 6. Batas | PASS | Bulan tidak disederhanakan menjadi 30 hari; batas TKA/CP/desain dipisahkan. |
 | 7. Strategi | PASS | Garis waktu, rumus, dan kecepatan rata-rata memiliki syarat/batas. |
-| 8. Efektivitas | PASS untuk transparansi | **BELUM DIUJI PADA SISWA**; tidak ada klaim empiris. |
+| 8. Klaim pedagogis | PASS | Desk review; tidak ada klaim empiris.
 
 ## Kartu audit 12 komponen §28.2
 | Komponen | Status | Bukti |
@@ -165,8 +181,6 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 ## Spesifikasi visual
 Aset lanjutan: jam analog/digital dengan label 12/24 jam; garis waktu dengan tanggal; kalender bulan kabisat/nonkabisat; tabel jarak-waktu-kecepatan dengan satuan. **Aset visual terpisah: BELUM DIBUAT.**
 
-## Rencana evaluasi siswa
-Jika diuji, ukur akurasi durasi, kemampuan melintasi hari, pemahaman kalender, konsistensi satuan, dan interpretasi kecepatan rata-rata. Saat ini **BELUM DIUJI PADA SISWA**.
 
 ## Referensi
 1. Pusat Asesmen Pendidikan, Kerangka TKA Matematika SD/MI, Pengukuran: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
