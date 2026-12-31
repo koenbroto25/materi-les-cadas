@@ -4,7 +4,7 @@
 **Branch kerja:** `main` saja  
 **Lokasi materi:** `materi matematika/sd/materi-final/`  
 **Tanggal dokumen:** 31 Desember 2026  
-**Status dokumen:** LEDGER CROSS-AUDIT — INVENTARIS 15 MATERI DAN CROSS-CHECK BATCH 1–2 TERCATAT; AUDIT MENYELURUH BELUM TUNTAS  
+**Status dokumen:** CROSS-AUDIT ITEM-LEVEL 15/15 TERCATAT; REKONSILIASI LINTAS MATERI DAN ASET VISUAL TERSEDIA DIPERIKSA; BATAS RENDER/PROVENANCE TETAP DINYATAKAN  
 **Status acceptance SD:** HOLD / BELUM DITETAPKAN
 
 ---
@@ -985,3 +985,92 @@ Metode: **NON-BLIND CROSS-CHECK**. Semua item di bawah diperiksa setelah kunci t
 - Materi 15: 6 contoh dan 21 latihan/kunci konsisten.
 - Status batch 11–15: **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis, data, kunci, dan interpretasi pada snapshot yang diperiksa.
 - Pemeriksaan ini tidak menggantikan uji tampilan HTML pada perangkat, aksesibilitas visual, atau pilot siswa.
+
+
+## 24. Rekonsiliasi lintas materi, prompt audit, dan aset visual
+
+### 24.1 Pasangan materi–prompt
+
+Seluruh 15 prompt audit di `materi matematika/sd/prompt-audit/` di-fetch ulang dari `main`. Masing-masing target path cocok dengan materi final bernomor/topik sama.
+
+| Materi | Prompt audit | Status pasangan |
+|---:|---|---|
+| 01 | `01-prompt-audit-pecahan-senilai.md` | Cocok |
+| 02 | `02-prompt-audit-perbandingan-pengurutan-pecahan.md` | Cocok |
+| 03 | `03-prompt-audit-relasi-bentuk-pecahan.md` | Cocok |
+| 04 | `04-prompt-audit-operasi-bilangan-cacah.md` | Cocok |
+| 05 | `05-prompt-audit-operasi-bilangan-pecahan.md` | Cocok |
+| 06 | `06-prompt-audit-kpk-fpb-dan-faktor.md` | Cocok |
+| 07 | `07-prompt-audit-bangun-datar.md` | Cocok |
+| 08 | `08-prompt-audit-bangun-ruang-dan-visualisasi.md` | Cocok |
+| 09 | `09-prompt-audit-satuan-panjang.md` | Cocok |
+| 10 | `10-prompt-audit-satuan-volume-dan-berat.md` | Cocok |
+| 11 | `11-prompt-audit-waktu-dan-kecepatan.md` | Cocok |
+| 12 | `12-prompt-audit-keliling-luas-dan-volume.md` | Cocok |
+| 13 | `13-prompt-audit-sudut-dan-penaksiran.md` | Cocok |
+| 14 | `14-prompt-audit-penyajian-data.md` | Cocok |
+| 15 | `15-prompt-audit-interpretasi-data.md` | Cocok |
+
+Hasil: 15/15 prompt tersedia dan menunjuk materi target yang tepat. Prompt merupakan spesifikasi audit; keberadaannya tidak menggantikan bukti pemeriksaan pada §§19–23.
+
+### 24.2 Pemeriksaan konsistensi konsep antarmateri
+
+| Hubungan | Titik silang yang diperiksa | Hasil |
+|---|---|---|
+| 01 → 02 | Pecahan senilai menjadi prasyarat penyamaan penyebut/perbandingan; aturan pengali sama konsisten | Konsisten |
+| 02 → 03 | Magnitudo pecahan dan pecahan di atas 1 menjadi jembatan relasi desimal/persen; tanda eksak vs pendekatan dijaga | Konsisten |
+| 03 → 05 | Konversi pecahan/desimal/persen tidak mengubah aturan operasi pecahan; pecahan campuran dipakai sebagai bentuk hasil >1 | Konsisten |
+| 05 → 06 | KPK penyebut dipakai pada penjumlahan/pengurangan; definisi KPK dan metode faktorisasi selaras | Konsisten |
+| 07 → 13 | Jumlah sudut segitiga 180° pada bangun datar dipakai sebagai sifat/cek pada materi sudut; tidak ada kontradiksi | Konsisten |
+| 08 → 12 | Kubus adalah balok khusus; volume dihitung dengan lapisan/kubus satuan dan rumus p×l×t; konversi cm³ ke liter konsisten | Konsisten |
+| 09 → 12 | Satuan panjang cm/m menjadi dasar dimensi luas dan volume; faktor panjang tidak disalahgunakan sebagai faktor luas/volume | Konsisten |
+| 10 → 12 | 1 cm³=1 mL dan 1 dm³=1 L; massa kg/g dipisahkan dari kapasitas L/mL | Konsisten |
+| 11 → 13 | Durasi dan satuan waktu terpisah dari pengukuran sudut; penaksiran tetap menyebut satuan dan pembanding | Konsisten |
+| 14 → 15 | Tabel/piktogram/diagram batang dan legenda/skala dipakai konsisten; interpretasi membatasi kesimpulan pada data yang tersedia | Konsisten |
+
+**Catatan:** pemeriksaan silang di atas adalah rekonsiliasi definisi, aturan, satuan, dan asumsi yang tampak pada materi final. Ini bukan klaim bahwa seluruh sumber kurikulum eksternal diverifikasi ulang dari awal pada sesi ini.
+
+### 24.3 Aset visual yang tersedia
+
+Direktori `materi matematika/sd/aset-visual/` pada `main` berisi tiga SVG. Ketiganya diperiksa pada isi sumber SVG:
+
+| Aset | Isi matematis | Hasil |
+|---|---|---|
+| `01-pecahan-senilai.svg` | Dua batang panjang sama, 3/4 dan 6/8; titik pada garis bilangan 3/4=6/8 | Konsisten |
+| `02-perbandingan-pecahan.svg` | Batang 2/5 lebih panjang dari 2/7; garis bilangan menempatkan 3/8<1/2<5/9 | Konsisten |
+| `03-relasi-bentuk-pecahan.svg` | Kisi 10×10 dengan 25 kotak diarsir; teks 25/100=0,25=25%, 0,4=40%, 0,04=4%, 0,375=37,5% | Konsisten |
+
+Tidak ditemukan ketidaksesuaian matematis pada koordinat/label utama yang tertulis dalam tiga SVG tersebut. Batas pemeriksaan: sumber SVG dibaca sebagai kode; tidak dilakukan pengujian render lintas browser, ukuran layar, kontras aktual, atau aksesibilitas pembaca layar. Direktori aset visual tidak memuat SVG terpisah untuk materi 04–15; stimulus materi tersebut berupa teks, tabel, kisi, diagram monospace, atau deskripsi yang terdapat di naskah.
+
+### 24.4 Rekap cakupan pemeriksaan item-level
+
+| Materi | Contoh kerja | Latihan utama | Transfer/struktur khusus | Status pemeriksaan matematika tertulis |
+|---:|---:|---:|---|---|
+| 01 | 4 | 6 | 3 transfer | PASS — non-blind |
+| 02 | 5 | 6 | 3 transfer | PASS — non-blind |
+| 03 | 5 | 7 | 4 transfer/pendukung | PASS — non-blind |
+| 04 | 5 | 7 | 7 latihan | PASS — non-blind |
+| 05 | 7 | 23 | Transfer dalam butir 19–23 | PASS — non-blind |
+| 06 | 7 | 20 | Fase awal berbeda; PGK | PASS — non-blind |
+| 07 | 7 | 18 | Konvensi inklusif; komposisi | PASS — non-blind |
+| 08 | 6 | 18 | Proyeksi/orientasi; subbutir | PASS — non-blind |
+| 09 | 5 | 12 | Skala peta | PASS — non-blind |
+| 10 | 9 | 23 | Subbutir konversi; PGK | PASS — non-blind |
+| 11 | 5 | 14 | Kecepatan rata-rata/berhenti | PASS — non-blind |
+| 12 | 7 heading / 8 kasus | 21 | Irisan/rongga; subbutir | PASS — non-blind |
+| 13 | 7 | 21 | Empat pernyataan PGK; jam | PASS — non-blind |
+| 14 | 6 | 20 | PGK Kategori dan MCMA | PASS — non-blind |
+| 15 | 6 | 21 | Subpertanyaan dan interpretasi | PASS — non-blind |
+
+Semua 15 materi sekarang memiliki catatan item-level di dokumen ini. Hitungan latihan adalah nomor utama; jumlah subrespons dapat lebih besar.
+
+### 24.5 Keputusan akhir setelah audit item-level dan rekonsiliasi
+
+1. **Audit matematika tertulis:** PASS pada 15/15 materi untuk seluruh contoh, latihan, dan kunci yang direkonsiliasi dalam §§19–23. Label wajib: **NON-BLIND ITEM-LEVEL CROSS-CHECK**.
+2. **Konsistensi lintas materi:** PASS pada hubungan konsep dan satuan yang tercatat pada §24.2.
+3. **Pasangan prompt audit:** PASS inventaris 15/15 pada §24.1.
+4. **Aset visual yang tersedia:** 3/3 SVG yang ada diperiksa secara matematis pada §24.3.
+5. **Batas yang belum diuji:** render SVG lintas browser/perangkat, kontras dan aksesibilitas visual aktual, serta kesetaraan/provenance byte HTML sumber lama. Materi teks tidak diuji sebagai pilot kepada siswa.
+6. **Tidak ada revisi materi final:** semua blob SHA 15 materi yang di-fetch ulang tetap identik dengan snapshot §18.2. Perubahan sesi ini hanya pada dokumen cross-audit.
+
+**Status akhir:** **ITEM-LEVEL CROSS-AUDIT MATEMATIKA 15/15 = PASS (NON-BLIND)**. **ALL CROSS-AUDIT END-TO-END = HOLD TERBATAS** sampai pengujian render/aksesibilitas visual dan pemeriksaan provenance yang memang diperlukan selesai. Jangan menyamakan PASS matematika tertulis dengan sertifikasi visual atau hasil belajar siswa.
