@@ -5,7 +5,7 @@
 **Audit date:** 31 Desember 2026  
 **Purpose:** inventory and reconciliation of worked examples, exercise items, PG/PGK options, transfer prompts, keys, and stimulus sufficiency.
 
-> **Method note:** each prompt is treated as the primary source. Calculations are reconstructed from the stated values/conditions, then compared with the published key; the key is not used as the calculation method. For open-response tasks, acceptance is based on mathematical validity, assumptions, units, and the stated response criteria rather than a unique wording.
+> **Method note:** calculations were independently reconstructed from the prompt data/conditions and compared with the published key; the key was not used as the calculation method. **Limitation:** this was not a strictly key-blinded audit. The repository files expose prompts and keys together, and key text was visible during inventory. Therefore this ledger records an independent mathematical cross-check, but it does not certify the user's stricter requirement of recalculation in a key-hidden workflow. For open-response tasks, acceptance is based on mathematical validity, assumptions, units, and stated response criteria rather than unique wording.
 
 ## 1. Reconciliation summary
 
@@ -1586,8 +1586,8 @@ PG/PGK are included within the 385 exercise items. They are not additional items
 
 ## 8. Acceptance decision
 
-**CONTENT DESK ACCEPTANCE: PASS** for the 17 authored lesson files at the audited `main` snapshot, subject to the following boundaries:
-- This is a content/math desk acceptance, not a student pilot, not a rendering/HTML acceptance, and not CI status.
+**CONTENT CROSS-CHECK: PASS; STRICT BLIND ACCEPTANCE: NOT CERTIFIED.** The 17 authored lesson files have a completed inventory and independent mathematical cross-check, but final acceptance is held because the key-hidden condition was not enforced.
+- This is an independent content/math cross-check, not a technically key-blinded audit, student pilot, rendering/HTML acceptance, or CI status.
 - Separate production SVG/H5P assets described in some chapters remain unproduced; they are not prerequisites for answering the current text-complete exercise prompts.
 - Official-source image examples are not reproduced as if fully known when their images are unavailable.
 - All 385 exercise items have matching numbered key entries; all 116 worked-example headings and 70 transfer prompts are inventoried.
@@ -1606,3 +1606,8 @@ All 17 source files were fetched from `main` before this ledger was written. The
 - Chapter 17 probability wording precision commit: `68071466fa7ec044012432849b2604c9b6baae32`.
 - All 17 chapter files now include `Acceptance konten item-level — 31 Desember 2026` notes and point to this ledger.
 - Final decision: **CONTENT DESK ACCEPTANCE PASS** for the text content and keyed items inventoried here. This is separate from student testing, visual-asset production, HTML rendering, and CI status.
+
+
+## 11. Audit-procedure limitation — strict key blinding
+
+The user explicitly requested recalculation **without seeing the key**. The review performed here independently reconstructed answers from question data and then compared them with the keys, but the repository source places keys in the same Markdown files and key text was visible during inventory. It would be inaccurate to certify this as a strict blind audit. Accordingly, the arithmetic cross-check is complete at desk-review level, but **final acceptance remains on hold** until a key-hidden worksheet/review pass is performed and signed off. Do not interpret the per-chapter content desk PASS notes as a claim that strict blinding occurred.
