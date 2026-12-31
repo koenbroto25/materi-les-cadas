@@ -3952,3 +3952,31 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 - Materi versi 2.1 dan catatan ini diterapkan pada `main`, kemudian di-fetch ulang untuk verifikasi isi.
 - HTML sumber tidak diubah; tidak dibuat branch lain; tidak ada H5P, deployment, cloud provisioning, atau uji siswa/pilot.
 - Pertahankan status **LULUS AUDIT DESAIN** untuk SMP 1.2 versi 2.1.
+
+
+## 30.51 Audit SMP 1.3 — Rasio (31 Desember 2026)
+
+### 30.51.1 Hasil audit dan keputusan
+- Materi final: `materi matematika/smp/materi-final/03-rasio.md`, versi 3.0; diterapkan pada branch `main`.
+- Status: **LULUS AUDIT DESAIN**. Materi memuat batas kompetensi, lima prasyarat dan diagnostik adaptif, konsep rasio/bagian-keseluruhan/rasio senilai/unit rate/skala/senilai/berbalik nilai, diagram pita dan garis bilangan ganda, tabel rasio, lima urutan naskah guru, sembilan contoh (termasuk contoh portal yang diberi label), 22 latihan dengan kunci, empat transfer berkunci, strategi head-to-head, PASS, remediasi, kisi-kisi, delapan pertanyaan audit, dan kartu 12 komponen.
+- Prompt audit `materi matematika/smp/prompt-audit/03-prompt-audit-rasio.md` diperiksa pada `main`; mandat, hierarki sumber, standar pedagogis §30.21, adaptasi prasyarat §30.32, delapan pertanyaan §30.12, kartu 12 komponen, dan batas tindakan selaras. Prompt tidak diubah.
+- Laporan audit eksternal yang diserahkan pemilik materi menyatakan 33 pemeriksaan terprogram untuk butir baru serta pemeriksaan manual ulang seluruh butir lama; angka tersebut dicatat sebagai hasil laporan eksternal, bukan klaim bahwa seluruh skrip eksternal dijalankan ulang pada sesi pembaruan repositori ini.
+- Pemeriksaan matematis terarah sesi ini mencocokkan antara lain: 8:12=2:3 dan 8:20=2:5; 5 buku dari harga Rp42.500/5 = Rp8.500/buku; 3 L cat untuk 24 m² memberi 40 m² pada 5 L dengan daya tutup tetap; 6×10=12×5=60 pekerja-hari; 3,6 cm pada skala 1:50.000 = 1,8 km; campuran A:B=3:5 dengan B=2,5 L memberi total 4 L; 12×60=18×40=720 pekerja-hari; 0,5 kg seharga Rp35.000 berarti Rp70.000/kg dan simulasi 2,25 kg bernilai Rp157.500; 4,5 cm pada skala 1:200.000 = 9 km; Rp138.000/12×7 = Rp80.500; serta empat kunci transfer dan konversi satuannya.
+- Tiga klarifikasi substantif dilakukan sebelum penerapan:
+  1. §4.1: definisi tidak lagi membatasi semua perbandingan pada kuantitas sejenis. Materi membedakan perbandingan bagian/ukuran sejenis dari laju antarjenis yang satuannya harus dipertahankan, serta menjelaskan pekerja–hari melalui produk konstan.
+  2. §4.5: diagram pita dan garis bilangan ganda kini benar-benar ditampilkan sebagai diagram teks dengan posisi/titik sepadan, bukan hanya dijelaskan secara verbal. Tabel rasio tetap dipertahankan.
+  3. Contoh portal No. 5: berat pada stimulus gambar tidak ter-render. Berat 2,25 kg kini dinyatakan sebagai pilihan untuk simulasi adaptasi yang menghasilkan Rp157.500 (opsi B), bukan diklaim sebagai rekonstruksi pasti berat pada soal asli. Kunci B yang tampil di portal tetap dibedakan dari stimulus adaptasi.
+- Tidak ditemukan salah hitung pada sampel contoh, latihan, dan transfer yang diperiksa. Aset visual produksi terpisah belum dibuat; diagram teks kini tersedia pada naskah. Tidak ada klaim pilot siswa atau efektivitas empiris.
+
+### 30.51.2 Sumber dan batas verifikasi
+- **Portal resmi Pusmendik, Kerangka TKA Matematika SMP:** matriks Bilangan Real secara eksplisit mencantumkan “Rasio (skala, proporsi, dan laju perubahan)” serta “Perbandingan senilai dan berbalik nilai”. Contoh publik No. 4 (rasio disinfektan A:B=3:5, B=2,5 L, kunci B=4,0 L) dan No. 6 (12 pekerja×60 hari, 18 pekerja, kunci B=40 hari) diperiksa langsung. Pada No. 5, berat cabai tampil sebagai gambar yang tidak ter-render pada ekstraksi yang diperiksa; kunci portal B=Rp157.500 terlihat, tetapi berat stimulus asli tidak dapat dipastikan. `https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/`.
+- **Perka BSKAP 047/H/AN/2025:** unduhan PDF langsung timeout pada pemeriksaan yang dilaporkan; rujukan isi matriks untuk bab ini bersandar pada portal resmi dan bacaan terdokumentasi di master record, bukan klaim unduhan PDF baru.
+- **CP Fase D:** digunakan sebagai konteks kurikulum berdasarkan bacaan terdokumentasi pada §30.33; PDF resmi tidak berhasil diunduh ulang pada pemeriksaan yang dilaporkan. CP tidak diperlakukan sebagai batas maksimum TKA.
+- **IES/REL Appalachia, Handout 2c (2025):** sumber langsung memperlihatkan diagram pita untuk representasi kuantitatif dan garis bilangan ganda untuk rasio/laju, termasuk contoh pemetaan pasangan nilai. `https://ies.ed.gov/rel-appalachia/2025/01/station-3-problem-solving-tools-and-resources`.
+- **IES/WWC, Improving Mathematical Problem Solving in Grades 4 Through 8 (2012; revisi 2018):** Recommendation 3 mendukung pengajaran representasi visual; Recommendation 4 mendukung paparan beberapa strategi pemecahan masalah. Sumber pedagogi, bukan norma TKA Indonesia. `https://ies.ed.gov/ncee/WWC/PracticeGuide/16`.
+
+### 30.51.3 Verifikasi repositori dan batas pekerjaan
+- Materi versi 3.0 diterapkan pada `main` dan di-fetch ulang setelah commit. Prompt audit tetap tidak diubah karena selaras.
+- Catatan SMP 1.2 §30.50 dan seluruh catatan terdahulu dipertahankan.
+- HTML sumber tidak diubah; tidak dibuat branch lain; tidak ada H5P, deployment, cloud provisioning, atau uji siswa/pilot.
+- Pertahankan status **LULUS AUDIT DESAIN** untuk SMP 1.3 versi 3.0.
