@@ -733,3 +733,135 @@ Checklist review blueprint:
 ## Riwayat revisi (tambahan)
 
 - **0.3 — 31 Desember 2026:** menyederhanakan persetujuan manusia: balasan “approved” dari pemilik materi cukup untuk menetapkan status APPROVED; audit khusus AI dipisahkan sebagai tahap setelah persetujuan manusia.
+
+
+---
+
+## 17. Revisi arsitektur perjalanan — Pretest mandiri dan routing oleh LMS
+
+Ketentuan ini menjadi acuan terbaru dan menggantikan flowchart/urutan diagnostik sebelumnya yang menempatkan diagnostik di dalam alur Full HTML. Desain sesi pengajaran inti dan aktivitas yang sudah ada tetap menjadi bahan desain, tetapi penempatan dan routing mengikuti arsitektur baru ini.
+
+### 17.1 Struktur sesi bab
+
+| Session ID | Artefak | Bentuk | Status |
+|---|---|---|---|
+| S00 | Pretest kesiapan prasyarat | 1 HTML mandiri | Wajib semua murid |
+| SP1 | Penguatan prasyarat sesuai gap | 1 HTML | Kondisional |
+| SP2 | Penguatan prasyarat lanjutan | 1 HTML | Kondisional |
+| S01 | Full HTML — pembelajaran inti | 1 HTML | Wajib semua murid |
+| S02+ | Latihan mandiri/penguatan | HTML atau H5P per sesi | Sesuai kebutuhan |
+| S-FINAL | Final test bab | Sesi asesmen tersendiri | Wajib |
+| S-REMED | Remediasi dan retest | Sesi/aktivitas sesuai gap | Kondisional |
+
+Jumlah sesi prasyarat dapat satu atau dua. Sesi hanya dimasukkan bila hasil pretest menunjukkan kesenjangan yang relevan.
+
+### 17.2 Kebijakan routing
+1. Semua murid memulai dari S00 Pretest.
+2. Pretest menguji prasyarat yang dipetakan ke Skill ID dengan kriteria lulus per kompetensi.
+3. Jika semua prasyarat kritis terpenuhi, LMS melewati SP1 dan SP2 lalu membuka S01.
+4. Jika ada kesenjangan, LMS memilih hanya sesi prasyarat yang relevan.
+5. Setelah sesi prasyarat, LMS mengevaluasi evidence baru. Jika masih ada gap, berikan penguatan/recheck terarah; jangan membuat loop tanpa batas.
+6. Setelah prasyarat kritis terpenuhi, LMS membuka S01.
+7. S01 Full HTML wajib untuk semua murid dan mencakup penjelasan/video, checkpoint, metode tiga langkah sesuai materi, serta praktik terbimbing sampai murid mampu menerapkannya.
+8. Latihan lanjutan dapat dipisahkan menjadi sesi HTML atau H5P; setiap sesi mempunyai flowchart sendiri.
+9. Final test, remediasi, dan retest mengikuti aturan blueprint.
+
+### 17.3 Master flowchart perjalanan bab
+
+~~~mermaid
+flowchart TD
+ A["Murid membuka bab"] --> B["S00 — PRETEST (1 HTML mandiri)"]
+ B --> C["LMS menerima evidence per Skill ID"]
+ C --> D{"Semua prasyarat kritis terpenuhi?"}
+ D -->|"Ya"| G["S01 — FULL HTML inti (wajib)"]
+ D -->|"Tidak"| E["LMS memilih sesi prasyarat relevan"]
+ E --> F["SP1 — HTML prasyarat"]
+ F --> H{"Kompetensi prasyarat terpenuhi?"}
+ H -->|"Ya"| G
+ H -->|"Tidak, ada gap lain"| I["SP2 — HTML prasyarat lanjutan"]
+ H -->|"Tidak, gap sama"| J["Penguatan/recheck terarah"]
+ I --> K{"Semua prasyarat kritis terpenuhi?"}
+ K -->|"Ya"| G
+ K -->|"Tidak"| J
+ J --> L["LMS menyimpan evidence dan menentukan dukungan berikutnya"]
+ L --> H
+ G --> M["Latihan mandiri HTML/H5P"]
+ M --> N["S-FINAL — Final test bab"]
+ N --> O{"Lulus?"}
+ O -->|"Ya"| P["Bab selesai + laporan belajar"]
+ O -->|"Tidak"| Q["Peta gap per kompetensi"]
+ Q --> R["S-REMED — remediasi spesifik"]
+ R --> S["Retest dengan butir paralel"]
+ S --> O
+~~~
+
+### 17.4 Flowchart S00 — Pretest HTML
+
+~~~mermaid
+flowchart TD
+ A["LMS membuka S00 dan mengirim launch context"] --> B["HTML memuat butir pretest"]
+ B --> C["Murid menjawab butir diagnostik"]
+ C --> D["Validasi dan simpan respons"]
+ D --> E{"Masih ada butir?"}
+ E -->|"Ya"| C
+ E -->|"Tidak"| F["Kirim evidence per Skill ID ke LMS"]
+ F --> G["Tampilkan penutup: hasil sedang dipetakan"]
+ G --> H["LMS menghitung profil kesiapan dan menentukan routing"]
+~~~
+
+### 17.5 Flowchart sesi prasyarat SP1/SP2
+
+Setiap artefak prasyarat mempunyai flowchart tersendiri.
+
+~~~mermaid
+flowchart TD
+ A["LMS membuka sesi prasyarat terpilih"] --> B["HTML memuat konten sesi ini saja"]
+ B --> C["Penjelasan/video mikro dan visual"]
+ C --> D["Checkpoint"]
+ D --> E{"Kompetensi sesi terpenuhi?"}
+ E -->|"Ya"| F["Kirim evidence kelulusan sesi"]
+ E -->|"Tidak"| G["Feedback spesifik dan hint"]
+ G --> H["Praktik ulang/representasi alternatif"]
+ H --> D
+ F --> I["LMS mengevaluasi prasyarat tersisa"]
+~~~
+
+### 17.6 Flowchart S01 — Full HTML sesi inti
+
+S01 merupakan satu pengalaman HTML utuh, bukan beberapa halaman yang memutus hubungan penjelasan dan praktik terbimbing.
+
+~~~mermaid
+flowchart TD
+ A["LMS membuka S01 — Full HTML Inti"] --> B["Orientasi tujuan dan tantangan pembuka"]
+ B --> C["Video/penjelasan konsep inti"]
+ C --> D["Checkpoint konsep"]
+ D --> E{"Pemahaman memadai?"}
+ E -->|"Belum"| F["Feedback dan visual alternatif"]
+ F --> C
+ E -->|"Ya"| G["Penjelasan prosedur dan metode tiga langkah"]
+ G --> H["Contoh kerja dengan think-aloud"]
+ H --> I["Praktik terbimbing"]
+ I --> J{"Langkah dan alasan tepat?"}
+ J -->|"Belum"| K["Feedback sesuai error code dan hint"]
+ K --> I
+ J -->|"Ya"| L["Latihan integrasi/transfer mini"]
+ L --> M["Ringkasan dan bukti penguasaan sesi"]
+ M --> N["Kirim evidence ke LMS"]
+~~~
+
+### 17.7 Batas tanggung jawab dan kinerja
+- LMS adalah pemilik alur antar-sesi dan status perjalanan murid.
+- HTML hanya menjalankan sesi yang dibuka dan mengirim evidence.
+- Hasil pretest tidak dipakai HTML untuk menentukan routing bab; LMS mengevaluasi hasil per kompetensi.
+- Semua murid wajib menyelesaikan S01 meskipun langsung lulus pretest.
+- Guru boleh menyisipkan latihan tambahan di antara sesi wajib sesuai kebutuhan kelas/individu; LMS mempertahankan urutan inti dan mencatat aktivitas tambahan terpisah.
+- S00, SP1, SP2, S01, latihan HTML/H5P, dan S-FINAL menjadi unit pemuatan terpisah.
+- LMS memuat manifest ringan terlebih dahulu, lalu artefak dan aset sesi saat diperlukan.
+- Evidence dan progress tersimpan di LMS; setiap sesi mempunyai versi artefak dan kontrak event yang jelas.
+
+### 17.8 Keputusan yang belum dikunci
+- Ambang lulus ditetapkan per Skill ID setelah butir diagnostik dan rubrik divalidasi; tidak ada ambang angka universal yang diasumsikan.
+- Jumlah dan cakupan SP1/SP2 mengikuti pemetaan prasyarat aktual.
+- Final test, remediasi, dan retest masih perlu dipetakan ke kompetensi dan butir paralel.
+- Status blueprint tetap DRAFT; revisi ini bukan approval produksi.
+
