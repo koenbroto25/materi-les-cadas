@@ -421,3 +421,11 @@ IES/WWC *Teaching Strategies for Improving Algebra Knowledge in Middle and High 
 - **Status:** PEMERIKSAAN TERARAH / PARTIAL — catatan ini tidak menggantikan audit ulang seluruh butir.
 - Pemeriksaan representatif: Contoh 3 (360=2³×3²×5), Contoh 4 (2⁻²+√50=1/4+5√2), Contoh 5 (hasil 20), latihan 14 (540=2²×3³×5), 15, 17, 19–23, serta transfer T1–T4. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang setiap butir 1–23.
 - **Batas:** contoh, latihan, transfer, opsi, dan kunci yang tidak disebut eksplisit belum boleh dianggap sudah dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
+
+
+### Acceptance konten item-level — 31 Desember 2026
+- **Ledger:** `materi matematika/ledger-item-level-17-materi.md`.
+- **Inventaris bab:** 6 contoh kerja; 23 latihan dengan 23 entri kunci; 4 PG; 1 PGK; 4 soal transfer.
+- **Pemeriksaan:** nomor latihan dan kunci cocok 1–23; perhitungan contoh/latihan diperiksa dari data soal; opsi PG/PGK (jika ada) dan stimulus diperiksa; soal transfer ditinjau sesuai domain, asumsi, satuan, dan kriteria jawaban terbuka.
+- **Hasil:** tidak ditemukan mismatch aritmetika/kunci pada bab ini. **CONTENT DESK ACCEPTANCE: PASS.** Ini bukan klaim uji siswa, rendering, atau CI.
+- **Batas visual:** aset pendukung yang dinyatakan belum diproduksi tetap berstatus aset produksi; butir yang ada dapat dijawab dari data teks pada naskah.
