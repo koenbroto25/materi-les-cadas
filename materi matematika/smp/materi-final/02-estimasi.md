@@ -327,3 +327,14 @@ Pemeriksaan langsung sumber pada 31 Desember 2026:
 - 1.0: draf generasi awal.
 - 2.0 (30 Desember 2026): naskah ditulis ulang; diagnostik, 5 contoh, 18 latihan/kunci, strategi head-to-head, batas, transfer, dan audit dilengkapi.
 - 2.1 (31 Desember 2026): audit final ini — notasi pertidaksamaan §4.5 diperbaiki dan dilengkapi syarat konsistensi arah faktor dengan kontra-contoh 19,6×10,3; pembedaan pembulatan sebelum operasi vs pembulatan hasil akhir (§4.2); Contoh 4 diperbaiki (sarana perkiraan dekat yang pantas) dan diberi Cek; TIGA LANGKAH CEPAT disusun sebagai bagian tersendiri setelah PASS (tiga cara cepat tiga tahap + head-to-head + keputusan per metode); kunci transfer ditambahkan; kunci 12 dan 15 diperjelas; verifikasi item-level 28 butir dengan nilai eksak; sumber diverifikasi langsung dengan catatan akses CP.
+
+### Cross-audit CA-005 — Konsistensi jalur konsep lintas materi (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P2 (tidak ditemukan konflik substansi pada sambungan yang diperiksa).
+- **Materi pembanding:** SMP 1.1 Sifat Bilangan; SMP 1.3 Rasio.
+- **Lokasi yang diperiksa:** §3 prasyarat; §4.2–4.6; contoh anggaran dan batas bawah/atas.
+- **Bukti dan analisis:** Estimasi menggunakan nilai tempat, operasi bilangan, pembulatan, dan angka kompatibel. Bab membedakan pembulatan sebelum operasi (perkiraan) dari pembulatan hasil eksak, serta menegaskan bahwa pembulatan campuran faktor bukan otomatis batas atas/bawah. Rasio/unit rate tetap mempertahankan satuan dan tidak diganti oleh estimasi.
+- **Keputusan:** Pertahankan syarat arah batas dan pernyataan bahwa estimasi bukan jawaban eksak ketika nilai eksak diminta.
+- **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
+- **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
+- **Commit:** dicatat pada log pusat `cross-audit.md`.
