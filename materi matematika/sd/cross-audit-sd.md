@@ -234,3 +234,42 @@ Daftar ini adalah daftar target verifikasi, bukan pernyataan bahwa semua sumber 
 | Tanggal | Perubahan |
 |---|---|
 | 31 Desember 2026 | Dokumen cross-audit SD dibuat sebagai protokol, inventaris awal 15 materi final, dan baseline status. Belum ada hasil audit baru yang diklaim. |
+
+
+## 14. Hasil baseline repository — 31 Desember 2026
+
+Pemeriksaan struktur repository pada `main` menemukan:
+- **15/15** file materi final pada direktori `materi-final/`.
+- **15/15** file prompt audit pada direktori `prompt-audit/`.
+- Materi 01–15 memiliki pasangan prompt audit bernomor sesuai topik.
+- Seluruh 15 materi memuat klaim status audit terdahulu dengan label `LULUS AUDIT DESAIN` atau `LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL`. Ini adalah **status yang tertulis di naskah**, belum merupakan pengesahan ulang oleh cross-audit ini.
+
+### Pemetaan status terdahulu dan catatan yang perlu direkonsiliasi
+
+| Materi | Status yang tertulis pada materi | Catatan baseline / pemeriksaan lanjutan |
+|---|---|---|
+| 01 Pecahan Senilai | LULUS AUDIT DESAIN, 30 Desember 2026 | Prompt audit khusus tersedia; perlu petakan bukti item-level terdahulu dan ruang lingkup audit. |
+| 02 Perbandingan dan Pengurutan Pecahan | LULUS AUDIT DESAIN, 30 Desember 2026 | Klaim verifikasi seluruh contoh/latihan/kunci perlu direkonsiliasi dengan ledger dan bukti independen. |
+| 03 Relasi Bentuk Pecahan | LULUS AUDIT DESAIN, 30 Desember 2026 | Periksa konsistensi konversi eksak vs pendekatan dan batas pengayaan sesuai bukti yang tercatat. |
+| 04 Operasi Bilangan Cacah | LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL | Struktur naskah lebih ringkas/berbeda dari format materi 05–15; periksa cakupan contoh, latihan, dan bukti auditnya. |
+| 05 Operasi Bilangan Pecahan | LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL | Naskah panjang dengan bagian latihan bertingkat; perlu inventaris item aktual dan pemeriksaan kunci. |
+| 06 KPK, FPB, dan Faktor | LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL | Ada klaim gap nonkritis terkait aset visual dan akses ulang sumber CP; verifikasi batas klaim dan bukti. |
+| 07 Bangun Datar | LULUS AUDIT DESAIN | Naskah menyebut 7 contoh dan 18 latihan dihitung ulang; verifikasi ledger/bukti dan seluruh stimulus. |
+| 08 Bangun Ruang dan Visualisasi | LULUS AUDIT DESAIN, revisi 3.0 | Naskah menyatakan hitung ulang independen; periksa kelengkapan stimulus visual dan semua item yang merujuknya. |
+| 09 Satuan Panjang | LULUS AUDIT DESAIN, 31 Desember 2026 | Naskah menyebut 7 contoh dan 12 latihan; inventaris ulang dan rekonsiliasi item. |
+| 10 Satuan Volume dan Berat | LULUS AUDIT DESAIN, audit substantif 31 Desember 2026 | Naskah mengklaim seluruh contoh/latihan/opsi/kunci dihitung ulang; validasi bukti, satuan, dan stimulus. |
+| 11 Waktu dan Kecepatan | LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL | Catatan materi menyebut sebagian referensi CP tidak diverifikasi ulang langsung; jangan menghapus batas ini saat acceptance. |
+| 12 Keliling, Luas, dan Volume | LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL | Periksa batas cakupan volume, dimensi, bangun gabungan, dan klaim stimulus lengkap. |
+| 13 Sudut dan Penaksiran | LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL | Naskah menyebut gap nonkritis aset visual dan akses ulang PDF CP; verifikasi dampak pada item. |
+| 14 Penyajian Data | LULUS AUDIT DESAIN | Naskah menyebut 6 contoh dan 20 latihan/kunci; validasi ledger, skala, legenda, dan bentuk PGK. |
+| 15 Interpretasi Data | LULUS AUDIT DESAIN | Naskah menyebut 76 pemeriksaan; periksa pemetaan 76 pemeriksaan terhadap seluruh contoh, latihan, transfer, dan stimulus. |
+
+### Kesimpulan baseline
+
+- Inventaris file lengkap secara struktur: **15 materi + 15 prompt audit**.
+- Belum tersedia dalam dokumen cross-audit ini satu ledger terpadu yang membuktikan jumlah total item, cakupan tiap item, hasil independen, dan rekonsiliasi kunci untuk 15 materi.
+- Status PASS pada materi individual tetap merupakan klaim/status terdahulu sampai bukti pendukungnya direkonsiliasi.
+- Belum ada kesimpulan bahwa ada kesalahan matematika pada materi tertentu; belum ada pula dasar untuk menyatakan tidak ada kesalahan.
+- Tahap berikutnya adalah inventaris item-level 15/15, dimulai dengan ekstraksi daftar contoh/latihan dan pemetaan nomor kunci, kemudian audit horizontal.
+
+**Mode pemeriksaan baseline:** pemeriksaan struktur direktori, judul/heading, dan pernyataan status yang tertulis. Ini bukan hitung ulang independen seluruh item dan bukan blind audit.
