@@ -364,3 +364,14 @@ Pemeriksaan anti-ambigu semua aset: semua ukuran berlabel; pasangan rusuk bertem
 ## Riwayat revisi
 - 1.0 (31 Desember 2026): materi HTML diperluas; koreksi selimut kerucut; diagnostik, 6 contoh, 18 latihan/kunci, 4 transfer, dan audit ditambahkan.
 - 2.0 (31 Desember 2026): audit substantif ulang — seluruh contoh ditulis ulang dalam format DITANYAKAN–DIKETAHUI–Tiga Langkah dengan cek; koreksi kedua klaim HTML (juring kerucut; prisma segiempat = balok) ditegaskan; ditambah rumus sudut juring θ=(r/s)×360° dengan syarat; latihan ditambah 2 butir (ukuran rusuk sisi tegak; susunan jumlah-tepat-yang-tidak-sah) menjadi 20; head-to-head hitung-komponen-vs-uji-lipatan dan hitung-vs-ukur pada soal yang sama; naskah guru diperlengkapi tabel respons; diagnostik diperlengkapi kolom alasan/miskonsepsi; matriks batas enam dimensi; kisi-kisi berstimulus dan berlevel; pemetaan butir per strategi §27.6; tingkat klaim dipisahkan; daftar hitung ulang dan spesifikasi visual/instruksi model ditambahkan; referensi dirapikan (kutipan buku tak terverifikasi dihapus, Perka 047 ditambahkan); seluruh butir diverifikasi independen (18 pemeriksaan eksak, 0 gagal).
+
+### Cross-audit CA-003 — Konsistensi jalur konsep lintas materi (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P2 (tidak ditemukan konflik substansi pada sambungan yang diperiksa).
+- **Materi pembanding:** SMP 3.6 Luas dan Volume Bangun Ruang.
+- **Lokasi yang diperiksa:** §1 batas cakupan; §4 jaring-jaring prisma, tabung, limas, kerucut.
+- **Bukti dan analisis:** Jaring-jaring diposisikan sebagai susunan bidang datar yang dapat dilipat tanpa celah/tumpang tindih. Luas permukaan hanya koneksi pendukung, sedangkan volume prisma/limas/bola ditempatkan pada sub-elemen Pengukuran di SMP 3.6. Tidak ada klaim bahwa luas permukaan adalah butir eksplisit TKA pada bab ini.
+- **Keputusan:** Pertahankan batas antara kompetensi objek/jaring-jaring dan kompetensi pengukuran volume.
+- **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
+- **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
+- **Commit:** dicatat pada log pusat `cross-audit.md`.
