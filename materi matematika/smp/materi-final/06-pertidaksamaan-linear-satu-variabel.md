@@ -101,7 +101,7 @@ Semua angka berlabel; skala jarak konsisten; dapat dibaca hitam-putih.
 
 ## 5. Naskah penjelasan guru
 
-“Persamaan mencari satu titik keseimbangan; pertidaksamaan mencari seluruh daerah yang memenuhi. Menambah/mengurangi kedua ruas dengan bilangan yang sama hanya menggeser semua nilai — urutan tidak berubah. Mengalikan dengan bilangan negatif berbeda: semua nilai dicerminikan terhadap nol, dan pencerminan menukar urutan. Karena itu kita bicara tentang **operasi pada kedua ruas**, bukan tentang ada-tidaknya tanda minus di soal.”
+“Persamaan mencari satu titik keseimbangan; pertidaksamaan mencari seluruh daerah yang memenuhi. Menambah/mengurangi kedua ruas dengan bilangan yang sama hanya menggeser semua nilai — urutan tidak berubah. Mengalikan dengan bilangan negatif berbeda: semua nilai dicerminkan terhadap nol, dan pencerminan menukar urutan. Karena itu kita bicara tentang **operasi pada kedua ruas**, bukan tentang ada-tidaknya tanda minus di soal.”
 
 Pertanyaan pemandu, respons yang diharapkan, dan respons korektif:
 - “Apakah 5 ikut menjadi solusi pada \(x\le5\)? Bagaimana kamu tahu?” *(Diharapkan: ya, karena \(5\le5\) benar — tanda \(\le\) memuat “sama dengan”.)* Jika menjawab tidak: uji langsung \(5\le5\), lalu bandingkan dengan \(x<5\).
@@ -111,6 +111,10 @@ Pertanyaan pemandu, respons yang diharapkan, dan respons korektif:
 - “Kita dapat \(n\le12{,}5\). Berapa maksimum kotak utuh?” *(Diharapkan: 12, karena jumlah kotak bilangan cacah — periksa endpoint konteks.)* Jika menjawab 12,5 atau 13: tanyakan “bisakah ada 0,5 kotak? cek 13 ke soal.”
 
 Urutan representasi: garis bilangan konkret (posisi, kiri–kanan) → contoh bilangan kecil (\(2<5\)) → simbol dan prosedur. Bahasa operasi presisi: “kurangi 4 **pada kedua ruas**”, bukan “pindahkan 4”.
+
+### Gerbang kesiapan awal — PASS prasyarat
+
+Sebelum mengerjakan contoh kerja, siswa harus memperoleh **PASS** pada lima baris diagnostik §3: persamaan linear satu variabel (2.1), penyederhanaan bentuk aljabar (2.4), substitusi bertanda (P3), urutan bilangan negatif (P0), serta kesetaraan/operasi invers dua ruas (P4). PASS dapat diperoleh langsung atau setelah micro-lesson dan retest paralel pada baris yang gagal. Jika P0 atau P4 belum PASS, siswa belum melanjutkan ke contoh karena keduanya kritis untuk memahami pembalikan tanda dan operasi setara. Gerbang ini adalah keputusan desain internal Les Cadas, bukan standar resmi TKA.
 
 ## 6. Contoh kerja — DITANYAKAN, DIKETAHUI, Tiga Langkah Dasar
 
