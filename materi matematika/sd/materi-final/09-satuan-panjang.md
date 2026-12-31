@@ -275,7 +275,7 @@ Setiap faktor, arah konversi, operasi, dan kunci dihitung ulang independen pada 
 | Pertanyaan | Status | Bukti/keputusan |
 |---|---|---|
 | 1. Acuan | PASS | Redaksi TKA dan Perka 047/2025 hlm. 14 diverifikasi langsung; CP/panduan sebagai urutan; WWC/EEF sebagai pedagogi; fungsi sumber dipisahkan. |
-| 2. Asal materi | PASS | Gap substantif diperbaiki: label tiga langkah pada contoh, gerbang PASS siswa, cara cepat pasca-PASS, tantangan transfer; aturan “geser koma” dijaga dengan syarat faktor dan arah. |
+| 2. Asal materi | PASS | Gap substantif diperbaiki: label tiga langkah pada contoh, gerbang PASS murid, cara cepat pasca-PASS, tantangan transfer; aturan “geser koma” dijaga dengan syarat faktor dan arah. |
 | 3. Penyelesaian | PASS | 5 contoh, 12 latihan/kunci, dan 3 tantangan dihitung ulang, termasuk konversi, selisih bacaan, satuan campuran, estimasi, dan skala. |
 | 4. Prasyarat | PASS | Nilai tempat, faktor 10, alat ukur, dan penulisan satuan diuji lewat diagnostik; klasifikasi wajib/lancar/penguat/pengayaan tersedia. |
 | 5. Penjelasan | PASS | Alur ukur langsung → satuan → konversi → konteks → cek; naskah guru dan miskonsepsi-respons tersedia. |
@@ -292,11 +292,11 @@ Setiap faktor, arah konversi, operasi, dan kunci dihitung ulang independen pada 
 | 4. Definisi/notasi/rumus/domain | PASS | Satuan, kesetaraan, faktor, dan arah konversi benar dan didefinisikan. |
 | 5. Prosedur dan jawaban antara | PASS | Contoh menampilkan DITANYAKAN–DIKETAHUI–tiga langkah–Cek lengkap. |
 | 6. Prasyarat/diagnostik | PASS | Diagnostik nilai tempat, faktor 10, dan alat ukur tersedia. |
-| 7. Penjelasan siswa dan naskah guru | PASS | Bahasa siswa sederhana; naskah guru dan urutan pengukuran tersedia. |
+| 7. Penjelasan murid dan naskah guru | PASS | Bahasa murid sederhana; naskah guru dan urutan pengukuran tersedia. |
 | 8. Batas kompleksitas | PASS | Batas resmi, CP, dan desain internal dipisahkan dalam tabel. |
 | 9. Strategi dan alternatif | PASS | Tangga vs faktor satuan, penyamaan satuan, estimasi, skala — semuanya dengan syarat/batas. |
 | 10. Variasi rutin/aplikasi/batas/transfer | PASS | Konversi, campuran, perbandingan, estimasi, skala, tantangan transfer. |
-| 11. Keputusan revisi | PASS | Label tiga langkah, PASS siswa, cara cepat, transfer, dan penghapusan bagian provenance diterapkan. |
+| 11. Keputusan revisi | PASS | Label tiga langkah, PASS murid, cara cepat, transfer, dan penghapusan bagian provenance diterapkan. |
 | 12. Status/gap kritis | PASS | Tidak ada gap naskah kritis; gap aset nonkritis dicatat. |
 
 ## Status visual dan aset
@@ -313,4 +313,4 @@ Spesifikasi aset lanjutan (jika kelak dibuat): penggaris dengan titik nol yang t
 ## Riwayat revisi
 - 0.1: draf awal.
 - 2.0 (30 Desember 2026): naskah disatukan; urutan satuan, faktor konversi, pengukuran dari nol, estimasi, latihan, kunci, dan audit diterapkan.
-- 2.1 (31 Desember 2026): audit final ini — Contoh 1–5 dilengkapi label DITANYAKAN/DIKETAHUI/tiga langkah dan Cek; gerbang PASS siswa, cara cepat pasca-PASS (dengan batas dan kontra-contoh), dan tantangan transfer ditambahkan; bagian provenance dihapus dan digantikan keputusan desain pada kartu audit; batas kompleksitas dipertajam (CP Fase B menyebut relasi cm–m, relasi tujuh satuan milik cakupan TKA); verifikasi item-level dan riset diperbarui dengan tanggal pemeriksaan sumber.
+- 2.1 (31 Desember 2026): audit final ini — Contoh 1–5 dilengkapi label DITANYAKAN/DIKETAHUI/tiga langkah dan Cek; gerbang PASS murid, cara cepat pasca-PASS (dengan batas dan kontra-contoh), dan tantangan transfer ditambahkan; bagian provenance dihapus dan digantikan keputusan desain pada kartu audit; batas kompleksitas dipertajam (CP Fase B menyebut relasi cm–m, relasi tujuh satuan milik cakupan TKA); verifikasi item-level dan riset diperbarui dengan tanggal pemeriksaan sumber.
