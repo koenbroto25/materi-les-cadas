@@ -184,7 +184,7 @@ Semua butir adalah simulasi Les Cadas, bukan soal resmi TKA.
 | 4. Definisi/notasi/domain | PASS | Durasi, kalender, laju, dan rata-rata dibedakan. |
 | 5. Prosedur | PASS | Contoh menyertakan garis waktu dan satuan. |
 | 6. Prasyarat | PASS | Diagnostik membaca jam dan konversi tersedia. |
-| 7. Penjelasan siswa | PASS | Naskah guru dan urutan konsep tersedia. |
+| 7. Penjelasan murid | PASS | Naskah guru dan urutan konsep tersedia. |
 | 8. Batas kompleksitas | PASS | Tidak mengarang limit waktu/angka resmi. |
 | 9. Strategi | PASS | Hitung maju, konversi, dan rumus dibatasi dengan syarat. |
 | 10. Variasi | PASS | Durasi, tengah malam, kalender, kecepatan, rata-rata. |
