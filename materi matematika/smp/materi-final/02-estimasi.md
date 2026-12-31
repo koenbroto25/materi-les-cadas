@@ -344,3 +344,11 @@ Pemeriksaan langsung sumber pada 31 Desember 2026:
 - **Status:** PEMERIKSAAN TERARAH / PARTIAL — catatan ini tidak menggantikan audit ulang seluruh butir.
 - Pemeriksaan representatif: Contoh 2 (19,6×12.750=249.900), Contoh 3 (228.000≤xy≤260.000), Contoh 5 (397.600 eksak; batas atas 399.000), latihan 7, 9–10, 13, 16–17, dan transfer 1–3. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang setiap butir 1–18.
 - **Batas:** contoh, latihan, transfer, opsi, dan kunci yang tidak disebut eksplisit belum boleh dianggap sudah dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
+
+
+### Acceptance konten item-level — 31 Desember 2026
+- **Ledger:** `materi matematika/ledger-item-level-17-materi.md`.
+- **Inventaris bab:** 5 contoh kerja; 18 latihan dengan 18 entri kunci; 0 PG; 0 PGK; 4 soal transfer.
+- **Pemeriksaan:** nomor latihan dan kunci cocok 1–18; perhitungan contoh/latihan diperiksa dari data soal; opsi PG/PGK (jika ada) dan stimulus diperiksa; soal transfer ditinjau sesuai domain, asumsi, satuan, dan kriteria jawaban terbuka.
+- **Hasil:** tidak ditemukan mismatch aritmetika/kunci pada bab ini. **CONTENT DESK ACCEPTANCE: PASS.** Ini bukan klaim uji siswa, rendering, atau CI.
+- **Batas visual:** aset pendukung yang dinyatakan belum diproduksi tetap berstatus aset produksi; butir yang ada dapat dijawab dari data teks pada naskah.
