@@ -4003,3 +4003,28 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 - Catatan terdahulu §30.49–§30.51 dan bagian lain ACUAN dipertahankan.
 - HTML sumber tidak diubah; tidak dibuat branch tambahan; tidak ada H5P, deployment, cloud provisioning, atau uji siswa/pilot.
 - Pertahankan status **LULUS AUDIT DESAIN** untuk SMP 2.4 revisi 2.1.
+
+## 30.53 Audit SMP 2.1 — Persamaan Linear Satu Variabel (31 Desember 2026)
+
+### 30.53.1 Hasil audit dan keputusan
+- Materi final: `materi matematika/smp/materi-final/05-persamaan-linear-satu-variabel.md`, revisi 3.1; diterapkan langsung pada `main`.
+- Status: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL** berdasarkan naskah revisi dan laporan audit yang diserahkan. Klaim 70 pemeriksaan eksak/0 kegagalan berasal dari laporan audit eksternal; jumlah tersebut tidak dijalankan ulang secara penuh pada sesi penerapan repositori ini. Pemeriksaan terarah sesi ini dilakukan pada ketepatan operasi dua ruas, tiga kasus solusi, kunci transfer 2, bukti inspeksi, dan pemetaan strategi.
+- HTML sumber `rangkuman materi tka matematika SMP.html` dibaca pada bagian 2.1. Naskah sumber memperkenalkan persamaan linear satu variabel, model timbangan, dan tiga contoh; namun menggunakan instruksi mekanis “pindahkan angka/variabel” dan tidak mengembangkan identitas/kontradiksi. HTML dipertahankan tanpa perubahan.
+- Prompt `materi matematika/smp/prompt-audit/05-prompt-audit-persamaan-linear-satu-variabel.md` dibaca dan tetap tidak diubah. Target v3.1 memenuhi gerbang minimum 5 contoh dan 18 latihan (memiliki 7 contoh dan 20 latihan), diagnostik, transfer, delapan pertanyaan, kartu 12 komponen, pemetaan strategi, serta pemisahan validitas matematis/kelayakan desain/efektivitas siswa.
+- Temuan v2.0 yang diperbaiki pada v3.0: heading §16 ganda; P1 pecahan tidak ada dalam diagnostik; tidak ada contoh kerja identitas/kontradiksi; pemetaan strategi §27.6 tidak ada; head-to-head belum membandingkan metode berbeda pada soal yang sama; daftar hitung ulang dan spesifikasi visual belum tersedia; beberapa pembahasan masih memakai “pindah ruas” secara mekanis.
+- Revisi v3.0 menambahkan prasyarat P1 dan retest paralel, contoh identitas/kontradiksi, tiga kasus solusi dan larangan membagi koefisien nol, head-to-head, 20 latihan, lima transfer, pemetaan strategi, matriks batas enam dimensi, kisi-kisi, daftar hitung ulang, dan spesifikasi visual.
+- **Koreksi audit v3.1:** alur belajar disusun eksplisit menjadi PASS kesiapan prasyarat → contoh DITANYAKAN/DIKETAHUI/Tiga Langkah Dasar → latihan → PASS akhir → strategi cepat → transfer. Perkalian kedua ruas kini dibatasi pada pengali bukan nol agar transformasi ekuivalen tidak kehilangan informasi. Klaim kasus identitas/kontradiksi diposisikan sebagai target desain penalaran internal, bukan rincian yang diklaim eksplisit dalam sumber TKA. Inspeksi satu kandidat dinyatakan hanya mengonfirmasi kandidat, bukan membuktikan keunikan; beberapa tebakan gagal tidak membuktikan kontradiksi. Kunci transfer 2 menurunkan panjang sisi dari keliling dibagi tiga secara eksplisit. Salah ketik dan spesifikasi diagram garis bilangan diperbaiki.
+- Pemetaan strategi mengikuti §27.6: operasi invers dua ruas, penyederhanaan struktur, dan inspeksi/penalaran balik masing-masing memiliki butir rutin, variasi, kontra/batas, serta transfer/penalaran. Pada inspeksi, latihan 13 secara eksplisit mengajarkan bahwa tebakan yang gagal bukan bukti tidak ada solusi; reduksi 5=9 adalah bukti. Transfer 3 membedakan substitusi sebagai uji dugaan dari penyederhanaan sebagai pembuktian.
+- Tingkat klaim tetap dipisahkan: valid secara matematis; layak secara desain; efektivitas pada siswa **BELUM DIUJI**. Tidak ada klaim bahwa strategi tertentu paling cepat atau paling efektif pada siswa.
+
+### 30.53.2 Sumber dan batas verifikasi
+- **Pusmendik, Kerangka TKA Matematika SMP:** secara eksplisit mencantumkan “Persamaan linear satu variabel” di elemen Aljabar, sub-elemen Persamaan dan Pertidaksamaan Linier; kompetensi mencakup memahami, mengaplikasikan, dan bernalar lebih tinggi. Bentuk soal resmi dicatat pada portal per contoh soal. https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+- **IES/WWC, Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students** (rilis April 2015, revisi Januari 2019): tiga rekomendasi terkonfirmasi; rekomendasi 1 dan 2 memiliki tingkat bukti minimal, rekomendasi 3 tingkat bukti moderat. Sumber pedagogi AS, bukan standar TKA Indonesia. https://ies.ed.gov/ncee/wwc/practiceguide/20
+- **IES/REL, Toolkit to Support Evidence-Based Algebra Instruction:** Module 2 mendukung penggunaan bahasa matematika presisi, misalnya “subtract 5 from both sides”, dan membedakan bahasa “move over” yang berpotensi menyesatkan. Sumber pedagogi, bukan standar TKA Indonesia. https://ies.ed.gov/ncee/rel/algebra-middle-and-high-school/
+- PDF Perka BSKAP 047/H/AN/2025 dan Kepka BSKAP 046/H/KR/2025 dilaporkan gagal diunduh pada audit yang diserahkan; batas ini dicatat. Cakupan inti diverifikasi melalui portal resmi Pusmendik. CP dan Panduan Matematika Fase A–F digunakan sebagai konteks kurikulum, bukan batas maksimum TKA.
+
+### 30.53.3 Verifikasi repositori dan batas pekerjaan
+- Materi v3.1 dan catatan ini diterapkan langsung pada `main`, lalu di-fetch ulang. Prompt audit tidak diubah karena selaras.
+- §30.49–§30.52 dipertahankan; catatan ini menggunakan nomor §30.53 berikutnya.
+- HTML sumber tidak diubah; tidak dibuat branch tambahan; tidak ada H5P, deployment, cloud provisioning, atau uji siswa/pilot.
+- Status akhir **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL**, dengan catatan klaim 70 pemeriksaan berasal dari laporan eksternal dan tidak diulang penuh pada sesi penerapan ini.
