@@ -29,7 +29,7 @@ Setelah belajar, murid dapat:
 | Wajib master | KPK dua bilangan kecil | Menentukan penyebut sama terkecil | Menemukan KPK tanpa daftar panjang | “KPK 4 dan 6?” (jawaban: 12) | Bab 1.6: kelipatan persekutuan terkecil |
 | Perlu lancar | Penjumlahan/pengurangan cacah sampai 100; tabel perkalian kecil; pembagian sederhana | Beban hitung inti agar ringan | 7×8, 56÷7, 36−29 lancar | 5 soal fakta dasar 1 menit | Latihan kelancaran singkat bertahap |
 | Penguat | Garis bilangan pecahan; pecahan campuran sebagai bentuk nilai sama (bab 1.3) | Membantu interpretasi hasil > 1 | Menuliskan 7/5 sebagai 1 2/5 | “Tulis 7/5 sebagai pecahan campuran” | Bab 1.3: relasi bentuk pecahan |
-| Pengayaan | Pecahan×pecahan dan pecahan÷pecahan | Bukan kompetensi inti eksplisit; hanya untuk siswa yang sudah PASS | Di luar target bab ini | — | Bagian pengayaan di akhir bab |
+| Pengayaan | Pecahan×pecahan dan pecahan÷pecahan | Bukan kompetensi inti eksplisit; hanya untuk murid yang sudah PASS | Di luar target bab ini | — | Bagian pengayaan di akhir bab |
 
 ## 3. Alur Three-Step Solutive Learning
 **DITANYAKAN:** operasi apa yang diminta — jumlah, selisih, kelipatan berapa, atau pembagian menjadi berapa bagian sama; apakah jawaban harus disederhanakan atau ditulis campuran; apa satuannya.
@@ -37,7 +37,7 @@ Setelah belajar, murid dapat:
 **TIGA LANGKAH DASAR:** (1) **Siapkan** — pastikan unit pecahan sama (samakan penyebut melalui pecahan senilai ke KPK, atau kenali n kelompok / n bagian sama); (2) **Kerjakan** — operasikan pembilang (tambah/kurang), atau kalikan pembagi penyebut, lalu tulis jawaban antara; (3) **Selesaikan** — sederhanakan, tulis hasil dengan satuan dan interpretasi (termasuk bentuk campuran bila hasil > 1), lalu cek.
 **GERBANG PASS:** murid menjelaskan mengapa penyebut disamakan, mengerjakan setiap tipe operasi dengan benar termasuk konteks, dan memeriksa jawaban dengan cara balik/kewajaran.
 **TIGA LANGKAH CEPAT setelah PASS:** (1) tambah/kurang dua pecahan via kali silang hanya bila angkanya kecil: untuk penjumlahan, (a/b)+(c/d)=(a×d+c×b)/(b×d); untuk pengurangan, (a/b)−(c/d)=(a×d−c×b)/(b×d); (2) n×a/b langsung (n×a)/b; (3) (a/b)÷n langsung a/(b×n), atau (a÷n)/b bila pembilang habis dibagi n.
-**TRANSFER:** variasikan penyebut, konteks (pita, tepung, air, tali), hasil > 1, pengurangan dari 1, dua operasi berurutan, dan analisis pekerjaan siswa lain.
+**TRANSFER:** variasikan penyebut, konteks (pita, tepung, air, tali), hasil > 1, pengurangan dari 1, dua operasi berurutan, dan analisis pekerjaan murid lain.
 
 ### Head-to-head strategi pada soal yang sama
 **1/2+1/5.** Cara KPK: 5/10+2/10=7/10 (3 keputusan: cari KPK, ubah dua pecahan, jumlahkan). Cara kali silang: (1×5+1×2)/(2×5)=7/10 (3 keputusan: dua perkalian silang, satu penjumlahan). Untuk penyebut kecil, keduanya setara secara struktural.
@@ -83,9 +83,9 @@ Hasil boleh lebih dari 1 (pecahan tak wajar), misalnya 3×2/5=6/5. Nilai 6/5 dap
 ## 5. Naskah guru
 Kalimat kunci untuk diucapkan: “Penyebut itu ukuran potongan. Pembilang itu banyak potongan. Sebelum menggabungkan potongan, ukurannya harus sama dulu — sama seperti cm dan m harus disamakan dulu.”
 
-Urutan mengajar: konkret (pita kertas dilipat/dipotong) → gambar (pita bergaris, garis bilangan) → simbol. Guru berpikir lantang pada satu contoh tipe, lalu siswa mengerjakan contoh serupa, lalu variasi.
+Urutan mengajar: konkret (pita kertas dilipat/dipotong) → gambar (pita bergaris, garis bilangan) → simbol. Guru berpikir lantang pada satu contoh tipe, lalu murid mengerjakan contoh serupa, lalu variasi.
 
-| Pertanyaan pemandu | Respons siswa yang diharapkan | Respons guru bila keliru |
+| Pertanyaan pemandu | Respons murid yang diharapkan | Respons guru bila keliru |
 |---|---|---|
 | “2 pensil merah ditambah 3 pensil merah, berapa? Kenapa bisa langsung dijumlah?” | “5 pensil; satuannya sama-sama pensil.” | Tegaskan: yang bisa langsung dijumlah adalah satuan yang sama. |
 | “2 cm ditambah 3 m, boleh langsung 5?” | “Tidak; satuannya beda, harus disamakan dulu.” | Minta mengubah cm ke m (atau sebaliknya) sebelum menjumlah. |
@@ -263,7 +263,7 @@ Semua butir adalah **simulasi Les Cadas**, bukan soal resmi TKA.
 | Mengalikan pecahan dengan bilangan asli | Kelompok berulang; konteks | PG | Aplikasi (memodelkan n kelompok) |
 | Membagi pecahan dengan bilangan asli | Pita dibagi sama; konteks | PG | Aplikasi (pembagian sama besar) |
 | Menyelesaikan masalah konteks dua langkah | Cerita pendek (panjang, massa, volume) | PG | Aplikasi/penalaran (memodelkan, memilih urutan operasi) |
-| Menilai pekerjaan siswa | Jawaban siswa yang salah | PGK kategori Benar/Salah (cocok dengan contoh resmi portal untuk materi ini) atau PG | Penalaran (menganalisis, mengevaluasi) |
+| Menilai pekerjaan murid | Jawaban murid yang salah | PGK kategori Benar/Salah (cocok dengan contoh resmi portal untuk materi ini) atau PG | Penalaran (menganalisis, mengevaluasi) |
 | Menilai klaim umum tentang operasi | Pernyataan “selalu lebih kecil” | PGK kategori; uraian singkat | Penalaran (kontra-contoh, generalisasi terbatas) |
 | Membandingkan dua cara sah | Dua penyelesaian benar | Uraian singkat | Penalaran (mengevaluasi efisiensi struktural) |
 
@@ -283,12 +283,12 @@ Rubrik lulus internal (desain): seluruh butir fondasi (1–6) benar; sedikitnya 
 ## 14. TRANSFER
 - Ubah konteks: pita (panjang), tepung/beras (massa), air jus (volume), jarak berjalan — satuan dan tafsiran berubah, struktur operasi tetap.
 - Ubah struktur angka: penyebut terkait (2 dan 4) vs saling prima (3 dan 4; 5 dan 3) agar pilihan KPK teruji.
-- Beri pekerjaan siswa mengandung dua jenis kesalahan (penyebut dijumlah; ÷n diganti ×n) dan minta murid menandai keduanya.
+- Beri pekerjaan murid mengandung dua jenis kesalahan (penyebut dijumlah; ÷n diganti ×n) dan minta murid menandai keduanya.
 - Minta murid membuat sendiri: satu soal tambah yang hasilnya tepat 1, satu soal bagi yang hasilnya 1/4, satu soal yang jawabannya lebih dari 1.
 - Bandingkan dua penyelesaian benar dari soal yang sama dan minta murid memilih mana yang lebih ringkas beserta alasannya.
 
 ## 15. Riset pedagogi dan keputusan penerapan
-1. **IES/What Works Clearinghouse (2010), _Developing Effective Fractions Instruction for Kindergarten Through 8th Grade_.** Rekomendasi panduan: mulai dari pemahaman informal berbagi; perlakukan pecahan sebagai bilangan dengan garis bilangan sebagai representasi penting; bantu siswa memahami **mengapa** prosedur hitung pecahan masuk akal sebelum latihan. Penerapan: aturan penyamaan penyebut dan rumus a/(b×n) selalu diberi alasan unit, bukan hafalan; garis bilangan dipakai untuk hasil > 1. Sumber konteks AS K–8; dukungan desain, bukan norma TKA. https://ies.ed.gov/ncee/WWC/PracticeGuide/15/Published
+1. **IES/What Works Clearinghouse (2010), _Developing Effective Fractions Instruction for Kindergarten Through 8th Grade_.** Rekomendasi panduan: mulai dari pemahaman informal berbagi; perlakukan pecahan sebagai bilangan dengan garis bilangan sebagai representasi penting; bantu murid memahami **mengapa** prosedur hitung pecahan masuk akal sebelum latihan. Penerapan: aturan penyamaan penyebut dan rumus a/(b×n) selalu diberi alasan unit, bukan hafalan; garis bilangan dipakai untuk hasil > 1. Sumber konteks AS K–8; dukungan desain, bukan norma TKA. https://ies.ed.gov/ncee/WWC/PracticeGuide/15/Published
 2. **IES/WWC (2021), _Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades_, Rekomendasi 1–3.** Instruksi sistematis, bahasa matematika jelas, representasi konkret/semi-konkret. Penerapan: pita kertas → gambar pita/garis bilangan → simbol; naskah guru memuat pertanyaan pemandu dan respons korektif. https://ies.ed.gov/ncee/wwc/PracticeGuide/26
 3. **Education Endowment Foundation (pembaruan 2022), _Improving Mathematics in Key Stages 2 and 3_.** Representasi bertujuan, worked examples, dan koneksi konsep–prosedur. Penerapan: urutan contoh 1–7 bertingkat (penyebut sama → terkait → berbeda → ×asli → ÷asli → dari 1 → dua operasi), latihan bertingkat fondasi–aplikasi–penalaran. Konteks Inggris KS2–KS3; adaptasi kritis. https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3
 4. **Panduan Mata Pelajaran Matematika 2025 (Kemendikdasmen).** Dipakai sebagai konteks implementasi CP sesuai catatan verifikasi batch pada dokumen induk (§30.9.2); akses langsung dokumen gagal saat audit ini sehingga tidak dikutip per rumusan. https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
@@ -316,7 +316,7 @@ Tidak ada klaim bahwa pendekatan tertentu paling cepat atau paling efektif secar
 | 5. Bagaimana menjelaskannya | PASS | Naskah guru dengan pertanyaan pemandu, respons diharapkan, dan respons korektif (§5); contoh kerja Tiga Langkah dengan jawaban antara (§6). |
 | 6. Seberapa jauh batas soalnya | PASS | Matriks §11 memisahkan batas resmi (dinyatakan “tidak ditetapkan secara eksplisit…” bila tidak ada), batas CP, dan desain internal berlabel sementara. |
 | 7. Apakah cara cepatnya sahih | PASS | Kali silang diberi dasar (b×d = penyebut persekutuan), syarat (dua pecahan, angka kecil), kontra-contoh (7/12+5/8 → 116/96), dan alternatif (KPK); (a÷n)/b diberi syarat habis-bagi; head-to-head pada soal sama (§3, §7). |
-| 8. Apakah klaim pedagogis dapat dipertanggungjawabkan | PASS | Setiap keputusan pedagogis merujuk sumber atau alasan desain; tidak ada klaim empiris; uji siswa/pilot di luar ruang lingkup audit sesuai keputusan pemilik §30.16 dan karena itu tidak menjadi gerbang. |
+| 8. Apakah klaim pedagogis dapat dipertanggungjawabkan | PASS | Setiap keputusan pedagogis merujuk sumber atau alasan desain; tidak ada klaim empiris; uji murid/pilot di luar ruang lingkup audit sesuai keputusan pemilik §30.16 dan karena itu tidak menjadi gerbang. |
 
 | Kartu audit §28.2 | Status | Bukti |
 |---|---|---|
@@ -326,7 +326,7 @@ Tidak ada klaim bahwa pendekatan tertentu paling cepat atau paling efektif secar
 | 4. Kebenaran definisi/notasi/rumus/domain/satuan/stimulus | PASS | Domain pembagi n≥1 dinyatakan; nol tidak terdefinisi; satuan (meter/kg/L) pada semua soal konteks; notasi a/b konsisten. |
 | 5. Prosedur penyelesaian | PASS | Tiga Langkah Dasar dengan jawaban antara dan cek pada seluruh contoh. |
 | 6. Prasyarat wajib master | PASS | §2 lengkap dengan diagnostik dan remediasi. |
-| 7. Penjelasan untuk siswa | PASS | §5 naskah guru operasional; bahasa siswa pada §4. |
+| 7. Penjelasan untuk murid | PASS | §5 naskah guru operasional; bahasa murid pada §4. |
 | 8. Batas kompleksitas/angka | PASS | §11 memisahkan resmi/CP/desain/pengayaan; tidak ada limit yang diklaim resmi tanpa bukti. |
 | 9. Strategi dan alternatif | PASS | §3 head-to-head; §7 strategi cepat bersyarat; cek kewajaran; jumlah keputusan dibandingkan. |
 | 10. Uji variasi | PASS | Fondasi (penyebut sama, dari 1), aplikasi (KPK, konteks, dua langkah), penalaran (analisis kesalahan, konstruksi, kontra-contoh, banding cara). |
@@ -399,7 +399,7 @@ Pemeriksaan anti-ambigu setiap aset: bagian sama besar terlihat; keseluruhan dib
 - Semua soal pada naskah ini adalah simulasi Les Cadas; tidak ada butir yang diklaim sebagai soal resmi. Portal resmi memuat contoh soal pecahan (PG dan PGK kategori), tetapi ekstraksi teksnya tidak lengkap (nilai pecahan pada stimulus tidak terbaca), sehingga tidak ada contoh resmi yang direproduksi; ketidaklengkapan ini dicatat, bukan disembunyikan.
 - Perka BSKAP 047/H/AN/2025 dan PDF CP 046/H/KR/2025 tidak dapat diunduh saat audit (waktu tunggu habis); matriks cakupan diverifikasi melalui portal resmi Pusmendik (31 Desember 2026) dan rumusan CP dikorroborasi melalui salinan Lampiran II; keterbatasan ini dicatat apa adanya.
 - Aset visual belum dibuat (§19); menurut keputusan induk, status ini menyangkut tahap produksi dan bukan blocker kelulusan naskah.
-- Uji siswa/pilot berada di luar ruang lingkup audit desain sesuai keputusan pemilik materi (§30.16); naskah tidak memuat rencana pengukuran dan tidak membuat klaim efektivitas/kecepatan. Prompt audit lama yang masih menyebut rencana uji siswa dan provenance byte dianggap digantikan oleh keputusan tersebut.
+- Uji murid/pilot berada di luar ruang lingkup audit desain sesuai keputusan pemilik materi (§30.16); naskah tidak memuat rencana pengukuran dan tidak membuat klaim efektivitas/kecepatan. Prompt audit lama yang masih menyebut rencana uji murid dan provenance byte dianggap digantikan oleh keputusan tersebut.
 - **Keputusan akhir: LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL.** Seluruh contoh, latihan, kunci, dan cek diverifikasi independen; batas cakupan §4.1 dipertahankan; delapan pertanyaan §30.12 dan 12 komponen §28.2 terisi PASS dengan bukti.
 
 ## Referensi
