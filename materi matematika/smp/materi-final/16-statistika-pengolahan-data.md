@@ -427,3 +427,14 @@ Skor 0–2 per dimensi: ketepatan, langkah, efisiensi, jenjang, prasyarat, batas
 - 1.0 — 31 Desember 2026: materi 4.1 diperluas dari ukuran satu kelompok menjadi penyajian, interpretasi, perbandingan kelompok, strategi cepat sahih, latihan, transfer, dan audit.
 - 2.1 — 31 Desember 2026: review LLM ulang menemukan uraian pengecoh D20 tidak konsisten (rata-rata kategori 6,0 tidak sesuai dengan opsi A yang tertulis 5). Frekuensi diubah menjadi 4×2, 6×5, 8×3; mean berbobot 6,2, sedangkan rata-rata kategori 6,0 kini menjadi pengecoh B yang jelas. Kunci C dihitung ulang.
 - 2.0 — 31 Desember 2026: audit substantif mandiri. Contoh resmi No. 26–28 portal diperiksa langsung dan strukturnya dicerminkan (contoh 6–8: mean acuan bertanda, nilai hilang, pemilihan telur; bagian D: 7 butir PG/PGK termasuk evaluasi pernyataan tren); frekuensi kumulatif untuk median tabel; urutan kerja + pengecekan tren "seluruh pasangan"; diagnostik diperkaya deteksi miskonsepsi + retest per baris; alur enam tahap §30.21 eksplisit; latihan 18 → 25; butir 16 (mean frekuensi) diganti angkanya agar cara salah tidak lagi kebetulan sama dengan kunci; miskonsepsi baru (tren dari dua titik, tanda deviasi); kisi-kisi dengan butir; batas kompleksitas dalam tabel; verifikasi penuh 134 pemeriksaan independen — dua kekeliruan draf ditemukan dan dikoreksi sebelum finalisasi (opsi ganda sah pada butir telur D25 → dirancang ulang; kunci pengecoh No. 20 kebetulan sama dengan kunci → diberi catatan dan butir pembeda di L16). Status: **LULUS AUDIT DESAIN**.
+
+### Cross-audit CA-004 — Konsistensi jalur konsep lintas materi (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P2 (tidak ditemukan konflik substansi pada sambungan yang diperiksa).
+- **Materi pembanding:** SMP 4.2 Peluang.
+- **Lokasi yang diperiksa:** §4–§5; frekuensi tabel, ukuran data, mean/median/modus/range.
+- **Bukti dan analisis:** Statistika merangkum data dan frekuensi untuk menjawab pertanyaan data; ukuran pemusatan/penyebaran (mean, median, modus, range) tidak disamakan dengan peluang. Frekuensi tabel digunakan sebagai banyak kemunculan dan penyebut total data ketika menghitung ukuran statistik.
+- **Keputusan:** Pertahankan perbedaan ukuran statistik dari probabilitas kejadian.
+- **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
+- **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
+- **Commit:** dicatat pada log pusat `cross-audit.md`.
