@@ -588,3 +588,114 @@ Metode: **NON-BLIND CROSS-CHECK**. Naskah dan kunci tersedia selama pemeriksaan.
 - Materi 04: 5 contoh terbimbing dan 7 latihan diperiksa; seluruh hitungan/kunci konsisten.
 - Status matematika tertulis: **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk item yang tercantum.
 - Belum menjadi pengesahan visual/provenance sumber atau uji siswa; acceptance keseluruhan tetap HOLD.
+
+
+## 21. Audit item-level terperinci — materi 05–07
+
+Metode: **NON-BLIND CROSS-CHECK**. Semua perhitungan dibandingkan dengan soal dan kunci pada snapshot `main`; hasil di bawah tidak mengklaim blind audit.
+
+### 21.1 Materi 05 — Operasi bilangan pecahan
+
+**Contoh kerja:** C1 (2/7+3/7=5/7); C2 (1/2+1/4=3/4); C3 (5/6-1/3=1/2); C4 (3×2/5=6/5=1,1/5); C5 (3/4÷3=1/4); C6 (1-3/8=5/8); C7 (3/4-1/8+1/2=6/8-1/8+4/8=9/8=1,1/8). **Ketujuh contoh konsisten.**
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 05-L1 | 3/8+2/8=5/8 | Konsisten |
+| 05-L2 | 4/9+2/9=6/9=2/3 | Konsisten |
+| 05-L3 | 7/10−1/5=7/10−2/10=1/2 | Konsisten |
+| 05-L4 | 1−2/5=5/5−2/5=3/5 | Konsisten |
+| 05-L5 | 5×2/7=10/7=1 3/7 | Konsisten |
+| 05-L6 | 4/5÷2=4/10=2/5 | Konsisten |
+| 05-L7 | 2/3+1/6=5/6 | Konsisten |
+| 05-L8 | 1/2+1/5=5/10+2/10=7/10 | Konsisten |
+| 05-L9 | 2/3+3/4=8/12+9/12=17/12=1 5/12 | Konsisten |
+| 05-L10 | 7/8−3/4=1/8 | Konsisten |
+| 05-L11 | 9/10−2/5=5/10=1/2 | Konsisten |
+| 05-L12 | 2/5+1/3=6/15+5/15=11/15 | Konsisten |
+| 05-L13 | 7×2/9=14/9=1 5/9 | Konsisten |
+| 05-L14 | 5/8÷2=5/16 | Konsisten |
+| 05-L15 | 5/6÷3=5/18 meter | Konsisten |
+| 05-L16 | 3/4−1/8=5/8 kg | Konsisten |
+| 05-L17 | 7/8÷2=7/16 meter | Konsisten |
+| 05-L18 | 5/6−1/3+1/2=5/6−2/6+3/6=1 L | Konsisten |
+| 05-L19 | 1/2+1/3=3/6+2/6=5/6; 2/5 mustahil karena lebih kecil dari 1/2 | Konsisten |
+| 05-L20 | Contoh 1/2÷2=1/4 dan 3/4÷3=1/4 | Konsisten |
+| 05-L21 | 4×3/5=12/5>3/5; untuk n≥2 dan pecahan positif, n·a/b>a/b | Konsisten |
+| 05-L22 | 2/3÷2=2/6=1/3, bukan 2/3×2 | Konsisten |
+| 05-L23 | 9/10÷3=9/30=3/10=(9÷3)/10 | Konsisten |
+
+**Pemeriksaan strategi cepat:** rumus ((a/b)+(c/d)=(ad+bc)/(bd)) dan pengurangan ((ad-bc)/(bd)) sah untuk penyebut positif; naskah membatasi domain dan menyebut pemeriksaan dengan penyebut sama. Tidak ditemukan kesalahan matematika pada 7 contoh dan 23 latihan/kunci.
+
+### 21.2 Materi 06 — KPK, FPB, dan faktor
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 06-CA | Faktor 18 = 1,2,3,6,9,18 | Konsisten |
+| 06-CB | KPK(6,8)=24 | Konsisten |
+| 06-CC | FPB(24,36)=12; 12 paket, masing-masing 2 apel dan 3 jeruk | Konsisten |
+| 06-CD | 24=2³×3 dan 36=2²×3²; FPB=12, KPK=72 | Konsisten |
+| 06-CE | KPK(2,3,4)=12 minggu | Konsisten dengan asumsi mulai bersama |
+| 06-CF | Jadwal mulai hari 0 dan 2, interval 6 dan 8; pertama bertemu hari 18, berikutnya berjarak 24 | Konsisten |
+| 06-CG | Untuk dua bilangan: (24×36)/FPB 12 = KPK 72; pembatasan identitas untuk dua bilangan dinyatakan | Konsisten |
+| 06-L1 | Faktor 20 = 1,2,4,5,10,20 | Konsisten |
+| 06-L2 | Lima kelipatan positif pertama 7 = 7,14,21,28,35 | Konsisten |
+| 06-L3 | FPB(18,30)=6 | Konsisten |
+| 06-L4 | KPK(6,9)=18 | Konsisten |
+| 06-L5 | FPB(12,18)=6; KPK=36 | Konsisten |
+| 06-L6 | Faktor 36 = 1,2,3,4,6,9,12,18,36; berhenti di pasangan 6×6 | Konsisten |
+| 06-L7 | KPK(8,12)=24 menit | Konsisten |
+| 06-L8 | FPB(30,42)=6 paket; 5 merah dan 7 biru per paket | Konsisten |
+| 06-L9 | KPK(6,8,15)=120 | Konsisten |
+| 06-L10 | KPK(15,20)=60 menit; 06.00+60 menit=07.00 | Konsisten |
+| 06-L11 | FPB(72,96)=24 cm; masing-masing 3 dan 4 potongan | Konsisten |
+| 06-L12 | FPB(36,48,60)=12 | Konsisten |
+| 06-L13 | KPK(12,18)=36; kejadian bersama ke-3 setelah detik 0 adalah detik 108 | Konsisten |
+| 06-L14 | KPK(4,6)=12, bukan 24 | Konsisten |
+| 06-L15 | FPB(8,12)=4; FPB(4,8)=4 sebagai contoh pendukung | Konsisten |
+| 06-L16 | Relatif prima 4 dan 9: FPB=1, KPK=36 | Konsisten |
+| 06-L17 | Pernyataan: Benar, Benar, Salah, Salah | Konsisten |
+| 06-L18 | Faktor 48 sekaligus kelipatan 6 pada opsi: 12, 24, 48 | Konsisten |
+| 06-L19 | KPK(9,12)=36, bukan 108; FPB=3 | Konsisten |
+| 06-L20 | Fase awal berbeda: hari pertama 18; jarak berikutnya 24 hari | Konsisten |
+
+**Temuan:** asumsi fase awal sama dibedakan dari fase awal berbeda; identitas FPB×KPK secara eksplisit dibatasi pada dua bilangan. Kunci PGK 17 dan MCMA 18 cocok dengan himpunan jawaban. Tidak ditemukan kesalahan hitung pada 7 contoh dan 20 latihan/kunci.
+
+### 21.3 Materi 07 — Bangun datar
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 07-C1 | Sisi 5,5,8 memenuhi 5+5>8; klasifikasi sama kaki | Konsisten |
+| 07-C2 | 35°+55°+90°=180°; siku-siku | Konsisten |
+| 07-C3 | Sisi 6,6,6 → sama sisi; sudut 60°,60°,60° → lancip | Konsisten |
+| 07-C4 | Empat sudut siku-siku memastikan persegi panjang; tanpa data empat sisi sama, belum pasti persegi | Konsisten |
+| 07-C5 | Dua pasang sisi berhadapan sejajar → jajar genjang; tidak otomatis memenuhi sifat khusus persegi panjang/belah ketupat | Konsisten |
+| 07-C6 | Empat sisi sama dan tanpa sudut siku-siku → belah ketupat; kondisi (v) menyingkirkan persegi | Konsisten |
+| 07-C7 | Potongan persegi diagonal: dua segitiga sama kaki siku-siku; susunan yang dijelaskan dapat membentuk persegi dan jajar genjang | Konsisten |
+| 07-L1 | Tiga ruas garis membentuk segitiga dengan 3 titik sudut | Konsisten |
+| 07-L2 | 7+7>10; segitiga sama kaki dapat dibentuk | Konsisten |
+| 07-L3 | 40°+50°+90°=180°; segitiga siku-siku | Konsisten |
+| 07-L4 | Klasifikasi sisi dan sudut menjawab dua dasar berbeda | Konsisten |
+| 07-L5 | 5 ruas garis = segilima; 8 = segidelapan | Konsisten |
+| 07-L6 | Empat ruas garis + satu busur bukan segi banyak | Konsisten |
+| 07-L7 | 6,6,6 → sama sisi; 60°,60°,60° → lancip | Konsisten |
+| 07-L8 | Empat sisi sama, tanpa siku-siku → belah ketupat | Konsisten |
+| 07-L9 | Empat sudut siku-siku dan sisi berhadapan sama → persegi panjang; persegi belum pasti | Konsisten |
+| 07-L10 | 5,5,8,8 dengan pasangan sama berdekatan → layang-layang, bukan belah ketupat | Konsisten |
+| 07-L11 | Dua persegi sisi 4 cm menempel penuh → persegi panjang 4×8 cm | Konsisten |
+| 07-L12 | Potongan diagonal persegi → dua segitiga identik, sama kaki, siku-siku | Konsisten |
+| 07-L13 | Jajar genjang termasuk trapesium pada konvensi inklusif, bukan eksklusif | Konsisten dengan konvensi yang dinyatakan |
+| 07-L14 | Empat sisi sama, dua pasang sejajar, diagonal tegak lurus, tanpa siku-siku → belah ketupat | Konsisten |
+| 07-L15 | Persegi memenuhi seluruh sifat persegi panjang; pernyataan murid salah | Konsisten |
+| 07-L16 | Belah ketupat adalah jajar genjang karena dua pasang sisi berhadapan sejajar | Konsisten |
+| 07-L17 | Rotasi 45° tidak mengubah sifat penentu persegi panjang | Konsisten |
+| 07-L18 | Dua segitiga hasil potong diagonal dapat disusun kembali menjadi persegi panjang atau jajar genjang sesuai sisi tempel | Konsisten; syarat susunan dijelaskan |
+
+**Catatan geometri:** klasifikasi segitiga menurut sisi/sudut dipisahkan; konvensi sama kaki dan trapesium inklusif disebut eksplisit. Jawaban nama bangun mengikuti sifat, bukan orientasi gambar. Tidak ditemukan kesalahan pada 7 contoh dan 18 latihan/kunci yang diperiksa.
+
+### 21.4 Kesimpulan batch 05–07
+
+- Materi 05: 7 contoh dan 23 latihan/kunci konsisten.
+- Materi 06: 7 contoh dan 20 latihan/kunci konsisten.
+- Materi 07: 7 contoh dan 18 latihan/kunci konsisten.
+- Tidak ditemukan kesalahan matematika kritis pada item tertulis yang diperiksa.
+- Status batch 05–07: **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis dan konsistensi jawaban. Audit visual eksternal dan uji siswa tidak diklaim selesai.
