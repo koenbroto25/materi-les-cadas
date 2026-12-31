@@ -459,3 +459,11 @@ Head-to-head eliminasi/substitusi tersedia pada sistem yang sama di §7. Laporan
 - **Revisi:** judul diubah menjadi “Eliminasi dengan koefisien y yang sama”. Tidak ada perubahan pada persamaan, langkah, hasil, atau kunci.
 - **Verifikasi terarah:** substitusi ((4,2)) memberi (3(4)+2(2)=16) dan (4+2(2)=8). Contoh 1, 3, 4, 5, 6 dan butir latihan/PGK yang ditampilkan pada bagian yang dibaca diperiksa terhadap substitusi/eliminasi dasar; belum menjadi bukti hitung ulang menyeluruh seluruh butir pada bab.
 - **Status:** koreksi label diterapkan; audit ulang item-level menyeluruh tetap perlu ditutup dalam acceptance register.
+
+
+### Acceptance konten item-level — 31 Desember 2026
+- **Ledger:** `materi matematika/ledger-item-level-17-materi.md`.
+- **Inventaris bab:** 6 contoh kerja; 24 latihan dengan 24 entri kunci; 3 PG; 2 PGK; 4 soal transfer.
+- **Pemeriksaan:** nomor latihan dan kunci cocok 1–24; perhitungan contoh/latihan diperiksa dari data soal; opsi PG/PGK (jika ada) dan stimulus diperiksa; soal transfer ditinjau sesuai domain, asumsi, satuan, dan kriteria jawaban terbuka.
+- **Hasil:** tidak ditemukan mismatch aritmetika/kunci pada bab ini. **CONTENT DESK ACCEPTANCE: PASS.** Ini bukan klaim uji siswa, rendering, atau CI.
+- **Batas visual:** aset pendukung yang dinyatakan belum diproduksi tetap berstatus aset produksi; butir yang ada dapat dijawab dari data teks pada naskah.
