@@ -1,8 +1,8 @@
 # AI Audit Reference — Pedoman Audit Blueprint Pembelajaran Les Cadas
 
 - **Status:** Standar acuan audit AI; dokumen tata kelola dan pemeriksaan desain.
-- **Versi:** 1.0
-- **Tanggal:** 31 Desember 2026
+- **Versi:** 1.1
+- **Tanggal:** 1 Januari 2027
 - **Cakupan:** master blueprint universal dan seluruh blueprint mata pelajaran/bab Les Cadas.
 - **Berlaku untuk:** AI auditor, instructional designer, penulis materi, subject-matter reviewer, guru/akademisi, developer LMS, dan QA.
 - **Hubungan dokumen:** melengkapi `master-blueprint.md`, blueprint khusus mata pelajaran/bab, serta `lms-recommendation.md`.
@@ -38,6 +38,19 @@ Urutan sumber kebenaran untuk audit:
 7. Dokumen/artefak turunan setelah blueprint disetujui.
 
 Jika sumber saling bertentangan, auditor tidak boleh diam-diam memilih salah satunya. Catat konflik, dampak, sumber yang bertentangan, dan keputusan yang diperlukan. Jangan mengarang standar kurikulum, fakta materi, jawaban, atau kebijakan yang tidak tersedia.
+
+### 2.2 Pisahkan otoritas berdasarkan jenis keputusan
+
+Daftar di atas bukan urutan yang membuat satu dokumen selalu mengalahkan semua dokumen lain. Gunakan otoritas sesuai domain:
+
+- **Kebenaran kurikulum dan asesmen:** sumber resmi yang berlaku dan telah diverifikasi. Keputusan pemilik tidak dapat mengubah fakta atau ketentuan resmi; konflik harus diangkat.
+- **Keputusan produk dan pedagogi Les Cadas:** keputusan eksplisit pemilik yang terdokumentasi, sepanjang tidak bertentangan dengan ketentuan kurikulum, keselamatan, atau hukum yang berlaku.
+- **Kebenaran materi bab:** materi sumber final dan rujukan bidang studi yang dapat diverifikasi. Jika materi sumber diduga salah, jangan menyalinnya sebagai fakta; tandai dan minta verifikasi ahli.
+- **Standar desain:** master blueprint menetapkan prinsip universal; blueprint bab menerapkannya secara spesifik dan tidak boleh menghapus persyaratan universal tanpa alasan dan persetujuan.
+- **Implementasi teknis:** spesifikasi LMS dan bukti implementasi aktual. lms-recommendation.md adalah rekomendasi desain, bukan bukti bahwa fitur sudah tersedia.
+- **Artefak turunan:** harus konsisten dengan blueprint yang telah disetujui dan tidak boleh menjadi sumber keputusan yang mengubahnya secara diam-diam.
+
+Auditor wajib menandai apakah suatu pernyataan adalah fakta terverifikasi, ketentuan resmi, keputusan pemilik, asumsi, atau rekomendasi. Jika statusnya tidak jelas, nyatakan sebagai belum terverifikasi.
 
 ### 2.1 Prinsip provenance dan versi
 
@@ -290,16 +303,26 @@ Prioritaskan temuan yang dapat menyebabkan salah ajar, salah routing, mastery pa
 | **OBSERVATION** | Saran/risiko yang perlu dipantau, belum terbukti sebagai defect | Pilihan media perlu diuji pada perangkat sasaran |
 
 Keputusan audit:
-- **PASS:** tidak ada BLOCKER/CRITICAL/MAJOR terbuka; bukti desain cukup dan batas verifikasi dinyatakan.
-- **PASS WITH CONDITIONS:** tidak ada BLOCKER/CRITICAL; terdapat MAJOR terbatas dengan mitigasi, pemilik tindakan, dan tenggat/tahap yang jelas.
-- **CHANGES REQUIRED:** terdapat BLOCKER/CRITICAL atau MAJOR yang menghalangi kesiapan.
-- **NOT AUDITABLE:** sumber/versi/evidence penting tidak tersedia.
 
-AI tidak boleh menurunkan severity untuk membuat hasil terlihat lulus. Setiap pengecualian harus disertai alasan eksplisit.
+- **PASS:** tidak ada BLOCKER, CRITICAL, atau MAJOR yang masih terbuka. Bukti desain memadai untuk ruang lingkup audit dan batas verifikasi dinyatakan.
+- **PASS WITH CONDITIONS:** tidak ada BLOCKER/CRITICAL. Hanya MAJOR yang secara eksplisit diterima sebagai pekerjaan tertunda yang boleh tersisa, dan masing-masing wajib memiliki mitigasi sementara, risiko residual, penanggung jawab, tenggat/tahap penutupan, serta persetujuan pemilik. Status ini bukan izin produksi; kondisi harus ditutup sebelum gerbang produksi yang mensyaratkannya.
+- **CHANGES REQUIRED:** terdapat BLOCKER/CRITICAL, atau MAJOR yang belum diperbaiki maupun belum diterima secara eksplisit beserta mitigasinya.
+- **NOT AUDITABLE:** sumber, versi, atau evidence penting tidak tersedia sehingga kesimpulan yang andal tidak dapat dibuat.
+
+Severity dan keputusan tidak boleh dinegosiasikan demi memperoleh status lulus. Catat alasan setiap pengecualian dan pihak yang menerimanya. Skor tidak mengubah keputusan severity. **PASS bukan persetujuan manusia, persetujuan akademik, bukti efektivitas belajar, atau izin produksi/deployment.**
 
 ## 9. Skor audit — bukan pengganti keputusan
 
-Gunakan dimensi berikut sebagai ringkasan diagnostik, bukan angka tunggal yang menyamarkan blocker:
+Gunakan dimensi berikut sebagai ringkasan diagnostik, bukan angka tunggal yang menyamarkan blocker. Beri rating tiap dimensi dengan skala yang sama:
+
+- **0 — Tidak ada:** tidak dibahas atau tidak ada bukti.
+- **1 — Lemah:** disebutkan, tetapi tidak operasional atau banyak celah.
+- **2 — Parsial:** ada rancangan, namun masih ada gap penting.
+- **3 — Memadai:** memenuhi persyaratan untuk ruang lingkup audit dengan bukti yang dapat ditelusuri.
+- **4 — Kuat:** terintegrasi, konsisten, teruji secara statis, dan memiliki kriteria verifikasi yang jelas.
+- **N/A — Tidak relevan:** hanya boleh dipakai dengan alasan spesifik; jangan gunakan untuk menghindari penilaian yang sulit.
+
+Jika skor numerik dihitung, gunakan (rating ÷ 4) × bobot. Untuk N/A, keluarkan bobot dari penyebut dan nyatakan dimensi yang dikecualikan. Skor total hanya alat diagnostik; tidak ada ambang skor yang otomatis menghasilkan PASS. Keputusan tetap mengikuti severity dan kecukupan evidence.
 
 | Dimensi | Bobot panduan |
 |---|---:|
@@ -350,6 +373,11 @@ Setiap kompetensi target harus memiliki jalur yang dapat ditelusuri. Jika satu m
 10. Jika perlu perubahan substantif, usulkan revisi dan jelaskan dampaknya; jangan mengubah blueprint yang sudah disetujui tanpa otorisasi.
 11. AI tidak boleh menyatakan human approval atau academic acceptance atas nama pemilik/guru.
 12. AI generation ≠ pedagogical approval.
+13. Auditor wajib memeriksa privasi dan perlindungan data murid: minimisasi data, tujuan penggunaan yang jelas, akses terbatas, retensi/penghapusan, keamanan penyimpanan dan transmisi, serta larangan memasukkan data pribadi/sensitif murid ke layanan AI yang tidak disetujui.
+14. Auditor wajib memeriksa potensi bias atau perlakuan tidak adil berdasarkan gender, disabilitas, bahasa, latar sosial-ekonomi, budaya, wilayah, dan akses/perangkat. Periksa apakah butir, rubrik, routing, media, dan feedback menciptakan hambatan yang tidak relevan dengan kompetensi.
+15. Untuk murid anak, periksa kesesuaian usia, transparansi yang dapat dipahami, keterlibatan orang tua/wali atau mekanisme persetujuan yang berlaku, dan perlindungan dari profiling atau pemantauan berlebihan.
+16. AI tidak boleh menjadi satu-satunya pengambil keputusan untuk keputusan pendidikan berdampak tinggi. Keputusan penilaian, penempatan, atau intervensi yang berdampak signifikan harus dapat ditinjau manusia dan memiliki mekanisme koreksi.
+17. Periksa aksesibilitas melalui kriteria yang dapat diuji (misalnya navigasi keyboard, struktur heading/label, kontras, teks alternatif, caption/transkrip, fokus, reduced motion, dan alternatif untuk media/interaksi). Pernyataan “accessible” tanpa bukti uji harus ditandai NOT VERIFIED.
 
 ## 12. Gerbang persetujuan dan urutan kerja
 
@@ -421,6 +449,10 @@ Jangan menyembunyikan temuan terbuka dalam catatan umum.
 - [ ] Memiliki severity, keputusan, dan format laporan.
 - [ ] Membedakan audit desain dari pengujian runtime dan bukti empiris.
 - [ ] Tidak menggantikan approval manusia atau review ahli.
+- [ ] Memuat pemeriksaan privasi, minimisasi data, keamanan, bias, fairness, dan perlindungan anak.
+- [ ] Menilai aksesibilitas dengan kriteria yang dapat diuji dan membedakan desain dari hasil pengujian.
+- [ ] Menyediakan skala penilaian yang konsisten serta keputusan yang tidak bergantung pada skor total.
+- [ ] Mempunyai mekanisme self-audit, versioning, dan change control.
 - [ ] Tidak memberi izin produksi/deployment dengan sendirinya.
 
 ## 15. Batas kemampuan dan kewajiban kejujuran
@@ -429,7 +461,28 @@ AI dapat memeriksa konsistensi logika, kelengkapan rancangan, ketepatan yang dap
 
 Jika evidence belum tersedia, tandai **NOT VERIFIED**, bukan PASS.
 
+## 16. Self-audit, pemeliharaan, dan perubahan standar
+
+Dokumen pedoman audit ini juga harus diaudit. Sebelum digunakan pada blueprint baru atau saat terjadi revisi besar, auditor harus memeriksa:
+
+1. **Konsistensi internal:** tidak ada definisi, severity, keputusan, bobot, atau gerbang yang saling bertentangan.
+2. **Konsistensi dengan keputusan pemilik:** perubahan keputusan pedagogi/produk yang terdokumentasi sudah tercermin, tanpa mengubah keputusan lama secara diam-diam.
+3. **Kecukupan lintas mata pelajaran:** contoh domain tidak berubah menjadi kewajiban universal; kebutuhan khas tiap mata pelajaran tetap dapat dinilai.
+4. **Kecukupan bukti:** setiap kriteria audit memiliki cara verifikasi dan batas klaim.
+5. **Perlindungan murid:** privasi, fairness, aksesibilitas, kesesuaian usia, dan learner safety tercakup.
+6. **Keterlaksanaan:** auditor dapat menerapkan pedoman tanpa menebak status approval, ruang lingkup, atau standar keputusan.
+7. **Uji konsistensi keputusan:** gunakan sekurangnya satu contoh hipotetis PASS, PASS WITH CONDITIONS, CHANGES REQUIRED, dan NOT AUDITABLE untuk memastikan aturan menghasilkan keputusan yang konsisten.
+
+### Change control
+
+- Setiap perubahan standar harus mencatat versi, tanggal, alasan, bagian yang berubah, dampak pada audit terdahulu, dan commit SHA.
+- Perubahan yang mengubah prinsip atau gerbang approval harus diperlakukan sebagai perubahan substantif dan memerlukan keputusan pemilik.
+- Audit terdahulu tidak otomatis berubah akibat pembaruan standar. Jika revisi memengaruhi hasil, lakukan impact review dan audit ulang pada dokumen terkait.
+- Jangan mengubah blueprint hanya karena standar audit diperbarui. Ajukan temuan/rekomendasi, lalu ikuti gerbang persetujuan blueprint.
+- Status standar audit dan status blueprint adalah dua hal berbeda.
+
 ---
 
 ## Riwayat revisi
 - **1.0 — 31 Desember 2026:** pedoman acuan audit AI lintas mata pelajaran berdasarkan prinsip dan keputusan pedagogi Les Cadas; mencakup universal-vs-subject-specific, adaptive journey, LMS orchestration, evidence, severity, traceability, approval, dan batas klaim.
+- **1.1 — 1 Januari 2027:** audit dan perbaikan tata kelola sumber berdasarkan domain otoritas, logika keputusan severity, rubrik skor, privasi dan perlindungan anak, bias/fairness, aksesibilitas teruji, serta self-audit dan change control.
