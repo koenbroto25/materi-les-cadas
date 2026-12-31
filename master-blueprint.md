@@ -2,7 +2,7 @@
 ## Pedoman Universal Produksi Pembelajaran Digital Matematika Les Cadas
 
 - **Status:** Standar induk wajib dibaca sebelum merancang, menulis, membuat, menguji, atau memperbarui paket pembelajaran digital untuk setiap bab.
-- **Versi:** 2.0
+- **Versi:** 2.1
 - **Tanggal:** 31 Desember 2026
 - **Bahasa:** Indonesia.
 - **Cakupan:** seluruh jenjang dan materi matematika Les Cadas yang diputuskan untuk dikembangkan menjadi pengalaman belajar digital.
@@ -34,7 +34,31 @@ Sebelum menghasilkan artefak untuk satu bab, proses produksi wajib:
 
 **Jangan langsung generate HTML dari materi final tanpa blueprint khusus.** Materi final adalah sumber isi; blueprint khusus adalah rancangan pengalaman belajar dan instruksi produksi.
 
-### 1.2 Hierarki dokumen
+### 1.2 Gerbang persetujuan blueprint — larangan produksi sebelum APPROVED
+
+**ATURAN WAJIB DAN TIDAK BOLEH DILANGGAR:** developer, AI agent, instructional designer, atau anggota tim produksi **dilarang membuat, mengubah, atau menghasilkan dokumen turunan/artefak produksi apa pun sebelum blueprint khusus materi berstatus `APPROVED` secara eksplisit oleh pemilik/approver yang berwenang.**
+
+Dokumen/artefak yang dilarang dibuat sebelum approval antara lain: naskah video terpisah, storyboard terpisah, visual brief, prompt produksi aset, bank soal terpisah, answer key, rubrik, activity map H5P, file HTML, kode aplikasi, manifest/package, file konfigurasi, dan dokumen QA. Semua rincian itu harus terlebih dahulu ditulis di dalam `blueprint.md` agar direview sebagai satu rancangan terpadu.
+
+Sebelum approval, hanya boleh:
+1. Membaca dan mengaudit sumber materi serta sumber resmi.
+2. Membuat atau memperbarui **satu-satunya dokumen kerja**, yaitu `blueprint.md` khusus bab.
+3. Menambahkan diagram, flowchart, tabel, naskah narasi, rancangan soal, visual brief, dan spesifikasi teknis sebagai bagian di dalam blueprint.
+4. Memperbaiki blueprint berdasarkan komentar reviewer.
+5. Menyampaikan gap/pertanyaan melalui percakapan atau komentar review; jangan membuat dokumen laporan baru.
+
+Status wajib:
+- `DRAFT`: sedang disusun; produksi turunan dilarang.
+- `IN_REVIEW`: diajukan untuk diperiksa; produksi turunan dilarang.
+- `CHANGES_REQUESTED`: perlu revisi; produksi turunan dilarang.
+- `APPROVED`: persetujuan eksplisit telah diberikan; produksi boleh dimulai sesuai ruang lingkup yang disetujui.
+- `SUPERSEDED`: digantikan versi blueprint lebih baru; produksi harus memeriksa dampak versi.
+
+Approval harus tercatat di blueprint dengan nama/peran approver, tanggal, versi/commit yang disetujui, dan batas persetujuannya. Diam, komentar positif umum, atau permintaan “lanjutkan” yang tidak jelas **bukan** approval blueprint. Jika approval hanya untuk sebagian sesi, bagian lain tetap terkunci.
+
+Setelah APPROVED, perubahan substantif pada kompetensi, routing, naskah, soal, rubrik, visual utama, H5P, atau aturan mastery yang memengaruhi rancangan wajib mengubah status menjadi `IN_REVIEW` atau `CHANGES_REQUESTED`; produksi pada bagian terdampak berhenti sampai persetujuan ulang. Perbaikan teknis minor yang tidak mengubah rancangan dapat mengikuti change log dan QA.
+
+### 1.3 Hierarki dokumen
 
 Urutan sumber kebenaran:
 
@@ -268,6 +292,7 @@ Prinsip utama:
 - Satu materi dapat memiliki banyak sesi HTML. Tidak wajib seluruh bab dibuat sebagai satu HTML raksasa.
 
 ### 4.5 Arsitektur sesi
+### 4.5 Arsitektur sesi
 
 Contoh struktur sesi:
 1. Identitas sesi dan tujuan.
@@ -284,6 +309,65 @@ Contoh struktur sesi:
 12. Gerbang untuk lanjut/ulang/remediasi.
 
 Blueprint khusus harus menentukan sesi mana yang memiliki struktur ini dan apa yang berbeda antar sesi.
+
+### 4.6 Flowchart interaksi dan routing HTML wajib
+
+Setiap blueprint khusus **wajib memuat flowchart visual rinci untuk seluruh perjalanan HTML siswa**, bukan hanya daftar sesi atau alur linear. Flowchart menunjukkan layar/scene, pilihan siswa, validasi respons, feedback, cabang benar/salah, bantuan, retry, routing berikutnya, dan kondisi keluar.
+
+Minimal flowchart harus memperlihatkan:
+- entry/welcome dan orientasi tujuan;
+- tantangan pembuka yang memancing rasa ingin tahu;
+- diagnostik dan cabang berdasarkan skill;
+- sesi video/narasi dan titik pause/checkpoint;
+- input atau pilihan siswa;
+- respons benar, salah, tidak lengkap, dan tidak valid;
+- feedback spesifik dan representasi alternatif;
+- latihan terbimbing dan pengurangan bantuan;
+- kondisi lanjut/unlock;
+- latihan mandiri/H5P;
+- final test;
+- remediasi, retest, dan loop kembali ke skill terkait;
+- completion, refleksi, dan learning report.
+
+Flowchart dibuat minimal pada dua tingkat:
+1. **Student journey map:** routing besar antar sesi/halaman.
+2. **Interactive exercise flow:** alur rinci untuk setiap jenis interaksi penting, misalnya manipulasi visual, drag-and-drop, isian langkah, short essay, pilihan ganda, analisis kesalahan, dan checkpoint video.
+
+Gunakan Mermaid flowchart atau diagram teks terstruktur yang mudah dipahami developer. Setiap node harus memiliki ID/label konsisten dengan Session ID, Activity ID, Skill ID, Error Code, dan aksi UI. Setiap cabang keputusan harus menyebut kondisi pemicunya; jangan memakai panah ambigu.
+
+### 4.7 UX yang menarik, memuaskan, dan berorientasi siswa
+
+Pedagogi adalah fondasi, tetapi pengalaman harus juga menyenangkan, mudah dipahami, terasa responsif, dan memberi kepuasan saat siswa berhasil. Blueprint khusus wajib menetapkan strategi UX konkret untuk:
+- **Curiosity:** pembuka berupa misteri, tantangan, pertanyaan, atau situasi yang mengundang siswa mencoba.
+- **Agency:** siswa mempunyai kendali melalui pilihan strategi, manipulasi visual, prediksi, atau eksplorasi yang aman.
+- **Visible progress:** tujuan, progres, dan langkah berikutnya terlihat tanpa membuat remediasi terasa sebagai hukuman.
+- **Immediate meaningful feedback:** feedback menjelaskan mengapa respons tepat/keliru dan apa yang dapat dicoba berikutnya.
+- **Small wins:** tantangan dipecah menjadi keberhasilan kecil yang bermakna.
+- **Delight with purpose:** animasi, karakter, suara, cerita, dan gamifikasi memperjelas konsep atau memberi rasa pencapaian, bukan mengganggu.
+- **Low friction:** instruksi ringkas, tombol jelas, input sesuai usia, navigasi tidak membingungkan, progres tidak hilang.
+- **Emotional safety:** kesalahan menjadi informasi belajar; hindari label negatif, hukuman, leaderboard mempermalukan, atau tekanan waktu yang tidak perlu.
+- **Satisfying closure:** sesi berakhir dengan rangkuman, bukti kemajuan, dan tujuan berikutnya yang jelas.
+
+Tetapkan contoh microcopy, state UI, animasi/transisi, feedback, indikator progres, dan reward. Jangan menganggap gamifikasi otomatis menarik; keterpahaman, beban kognitif, dan kepuasan harus diuji bersama murid.
+
+### 4.8 Spesifikasi interactive exercise wajib
+
+Untuk setiap aktivitas interaktif utama, tulis:
+1. Skill yang dituju dan alasan aktivitas cocok.
+2. Tampilan awal dan instruksi siswa.
+3. Objek yang dapat disentuh/digeser/dipilih/diisi.
+4. Urutan aksi yang diharapkan.
+5. Validasi respons dan aturan jawaban ekuivalen.
+6. State benar, salah, belum lengkap, dan input tidak valid.
+7. Feedback/microcopy tiap state.
+8. Hint bertingkat dan kapan muncul.
+9. Retry, reset, dan batas percobaan bila relevan.
+10. Kondisi lulus dan routing berikutnya.
+11. Event/data yang dicatat.
+12. Perilaku ponsel, keyboard, dan aksesibilitas.
+13. Fallback jika interaksi tidak berjalan.
+
+Jangan hanya menulis “buat latihan drag and drop”. Developer harus memahami persis apa yang dilihat siswa, apa yang dilakukan, bagaimana sistem merespons, dan kapan siswa berpindah tahap.
 
 ---
 
@@ -368,7 +452,7 @@ Permintaan agar folder bab berisi dokumen sumber dan blueprint berarti sumber ma
 - data integrasi Cadas;
 - QA dan acceptance.
 
-Jika spesifikasi terlalu panjang, subdokumen boleh dibuat, tetapi `blueprint.md` wajib menjadi indeks sumber kebenaran dan menautkan semua subdokumen.
+**Sebelum status APPROVED, subdokumen dan dokumen turunan tidak boleh dibuat sama sekali.** Seluruh spesifikasi harus berada dalam satu `blueprint.md` agar dapat direview secara utuh. Setelah APPROVED, dokumen turunan boleh dibuat bila membantu produksi, tetapi tidak boleh menyimpang dari blueprint yang disetujui. `blueprint.md` tetap menjadi indeks dan sumber instruksi utama.
 
 ---
 
@@ -445,7 +529,7 @@ Lalu tuliskan routing secara eksplisit:
 - remediasi;
 - status selesai dan data yang dilaporkan ke Cadas.
 
-Jangan hanya memberi daftar halaman. Jelaskan apa yang dilihat, dilakukan, dan diputuskan siswa di setiap tahap.
+Jangan hanya memberi daftar halaman. Jelaskan apa yang dilihat, dilakukan, dan diputuskan siswa di setiap tahap. Sertakan student journey flowchart dan flowchart interaksi rinci sesuai §4.6–§4.8.
 
 ### 6.6 Spesifikasi setiap sesi HTML
 
@@ -472,6 +556,12 @@ Setiap sesi harus memiliki subbagian atau dokumen mandiri yang menjelaskan:
 19. Jalur bila lulus.
 20. Data yang disimpan Cadas.
 21. Aksesibilitas dan fallback.
+
+Setiap spesifikasi sesi HTML wajib menambahkan:
+21. Flowchart sesi dan interactive exercise.
+22. Microcopy, animasi/transisi, indikator progres, dan feedback states.
+23. Mekanisme engagement dan kepuasan siswa serta alasan pedagogisnya.
+
 
 ### 6.7 Naskah dan storyboard video wajib
 
@@ -1089,7 +1179,10 @@ Blueprint setiap bab wajib mengikuti urutan ini. Jika suatu bagian tidak relevan
 21. Pemetaan sumber ke output video/HTML/H5P/soal/visual.
 22. Struktur package dan kontrak data.
 23. QA dan acceptance criteria.
-24. Status pekerjaan, gap, dan keputusan terbuka.
+24. Student journey flowchart.
+25. Flowchart interactive exercise per jenis aktivitas.
+26. UX engagement, kepuasan, microcopy, feedback states, dan interaksi visual.
+27. Status approval, pekerjaan, gap, dan keputusan terbuka.
 25. Riwayat revisi.
 
 ### 16.1 Template peta sesi
@@ -1178,6 +1271,10 @@ Blueprint batch tidak menggantikan blueprint tiap bab. Ia menggunakan skill map 
 ### 20.1 Wajib
 - Membaca master blueprint dan sumber materi.
 - Membuat blueprint khusus sebelum produksi.
+- Menunggu status `APPROVED` eksplisit sebelum membuat dokumen/artefak turunan apa pun.
+- Menyimpan semua rancangan rinci dalam satu blueprint selama status belum APPROVED.
+- Menyertakan student journey flowchart dan flowchart interactive exercise.
+- Merancang UX menarik dan memuaskan tanpa mengorbankan akurasi/pedagogi.
 - Menempatkan blueprint khusus di folder bab.
 - Memetakan prasyarat, sesi, video, checkpoint, latihan, H5P, final test, remediasi, visual, dan data Cadas.
 - Menyelesaikan penjelasan dan praktik terbimbing dalam satu sesi HTML yang koheren.
@@ -1196,6 +1293,7 @@ Blueprint batch tidak menggantikan blueprint tiap bab. Ia menggunakan skill map 
 - Jumlah visual dan jenis animasi.
 
 ### 20.3 Dilarang
+- Membuat naskah, storyboard, visual brief, prompt aset, bank soal terpisah, rubrik terpisah, H5P, HTML, manifest, atau dokumen QA sebelum blueprint khusus berstatus APPROVED.
 - Generate langsung tanpa blueprint khusus.
 - Copy pola satu materi ke materi lain tanpa analisis sumber.
 - Mengubah kompetensi inti tanpa verifikasi.
@@ -1291,3 +1389,4 @@ Blueprint khusus setiap kandidat harus dibuat dalam folder babnya masing-masing.
 
 - **1.0:** rancangan awal yang masih mencampur standar universal dengan pilihan pilot dan contoh materi.
 - **2.0 — 31 Desember 2026:** dipisahkan menjadi pedoman universal; ditambahkan standar folder per bab, template blueprint khusus, struktur sesi HTML utuh, spesifikasi naskah/storyboard video, checkpoint, bank soal, H5P, final test, remediasi, traceability sumber-ke-output, visual, integrasi Cadas, tata kelola versi, dan aturan bahwa pilot hanya registry, bukan norma universal.
+- **2.1 — 31 Desember 2026:** menambahkan hard approval gate yang melarang dokumen/artefak turunan sebelum blueprint disetujui eksplisit; mewajibkan student journey flowchart, interactive exercise flowchart, dan spesifikasi UX engagement/kepuasan siswa.
