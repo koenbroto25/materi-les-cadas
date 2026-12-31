@@ -277,3 +277,26 @@ Pemetaan butir per §27.6 (rutin/variasi/kontra/transfer): korespondensi — rut
 ## Riwayat revisi
 1.0 — 31 Desember 2026: unit mandiri dibuat karena HTML hanya berisi judul; diagnostik, contoh, latihan, transfer, dan audit ditambahkan.
 1.1 — 31 Desember 2026: audit substantif dengan prompt final — head-to-head proporsi vs faktor skala ditambahkan, cek pada contoh 1–3 dan 5 dilengkapi, miskonsepsi "menyimpulkan dari rupa gambar" ditambahkan, status visual/stimulus diperjelas (contoh resmi No. 19 bergambar; butir materi numerik), kartu audit diberi bukti, transfer 2 diubah menjadi tugas penuh dengan jawaban, 29 pemeriksaan independen lulus, dan klaim sumber diberi status verifikasi.
+
+### Cross-audit CA-006 — Konsistensi jalur konsep lintas materi (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P2 (tidak ditemukan konflik substansi pada sambungan yang diperiksa).
+- **Materi pembanding:** SMP 3.1 Sudut; SMP 3.2 Pythagoras; SMP 3.5 Transformasi Geometri.
+- **Lokasi yang diperiksa:** §4.1–4.2; §5; korespondensi sudut/sisi dan faktor skala.
+- **Bukti dan analisis:** Kesebangunan memakai sudut bersesuaian sama dan sisi bersesuaian sebanding; kongruensi menambahkan kesamaan ukuran. Ini konsisten dengan sudut segitiga dan menjadi dasar faktor skala yang dipakai dalam dilatasi.
+- **Keputusan:** Pertahankan pemisahan kriteria kongruensi/kesebangunan dan arah faktor skala.
+- **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
+- **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
+- **Commit:** dicatat pada log pusat `cross-audit.md`.
+
+
+### Cross-audit CA-002 — Konsistensi jalur konsep lintas materi (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P2 (tidak ditemukan konflik substansi pada sambungan yang diperiksa).
+- **Materi pembanding:** SMP 3.5 Transformasi Geometri; SMP 3.6 Luas dan Volume Bangun Ruang.
+- **Lokasi yang diperiksa:** §6 Faktor skala dan luas; contoh dan latihan rasio luas.
+- **Bukti dan analisis:** Bab menetapkan faktor luas sebagai kuadrat faktor skala panjang (k²). Ini konsisten dengan dilatasi di SMP 3.5 dan pembedaan luas permukaan k² terhadap volume k³ di SMP 3.6.
+- **Keputusan:** Pertahankan arah faktor skala dan jangan memakai k sebagai faktor luas/volume tanpa pangkat yang sesuai.
+- **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
+- **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
+- **Commit:** dicatat pada log pusat `cross-audit.md`.
