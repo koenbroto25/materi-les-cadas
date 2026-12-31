@@ -4181,3 +4181,51 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 - Patch 3.3 dan 3.5 tidak diterapkan mentah sebagai patch terpisah karena materi lengkap revisi yang diserahkan telah menjadi sumber pembaruan; catatan auditnya dinormalisasi menjadi §30.58 dan §30.59 agar tidak bertabrakan pada nomor §30.58.
 - HTML sumber tidak diubah. Tidak dibuat branch lain, H5P, deployment, atau cloud provisioning. Uji siswa/pilot tidak menjadi gerbang audit desain.
 - Verifikasi akhir wajib mencocokkan materi, prompt, dan catatan ini dari `main`; klaim angka pemeriksaan eksternal tetap dibedakan dari pemeriksaan yang dilakukan pada sesi ini.
+
+
+## 30.67 Protokol audit silang lintas materi SMP 1.1–4.2 (31 Desember 2026)
+
+### 30.67.1 Tujuan dan ruang lingkup
+Audit silang memeriksa konsistensi antarmateri SMP 1.1–4.2 sebagai satu rangkaian belajar dan satu paket persiapan TKA. Audit ini tidak menggantikan audit substantif per bab, tidak otomatis menyatakan seluruh butir soal benar, dan tidak mengubah HTML sumber. Cakupan mencakup materi final, prompt audit yang relevan, kisi-kisi/pemetaan TKA, serta catatan keputusan dalam ACUAN ini.
+
+### 30.67.2 Dimensi pemeriksaan wajib
+1. **Konsistensi konsep dan istilah:** definisi, notasi, simbol, satuan, konvensi, syarat rumus, dan batas penerapan tidak saling bertentangan.
+2. **Urutan prasyarat dan progresi:** konsep yang dipakai pada bab berikutnya telah diperkenalkan atau diberi pengantar yang memadai; tingkat formalitas dan kompleksitas meningkat secara wajar.
+3. **Konsistensi representasi:** hubungan antara bahasa, simbol, tabel, diagram, grafik, gambar, dan model kontekstual dijelaskan dengan cara yang sejalan.
+4. **Konsistensi prosedur:** algoritma, strategi, cara cepat, pembulatan, ketelitian, satuan, dan pemeriksaan jawaban menggunakan prinsip yang sama serta menyebutkan syaratnya.
+5. **Kualitas soal dan kunci:** stimulus cukup, redaksi tidak multi-tafsir, opsi tunggal/jamak sesuai format, kunci dan pembahasan cocok, serta distraktor didukung alasan yang benar.
+6. **Kesesuaian cakupan:** setiap topik diberi label inti TKA eksplisit, prasyarat/pendukung, atau pengayaan. CP dan dukungan pedagogis tidak diperlakukan sebagai bukti otomatis bahwa suatu topik adalah kisi-kisi eksplisit TKA.
+7. **Konsistensi asesmen:** distribusi pengetahuan/pemahaman, aplikasi, dan penalaran serta format PG/PGK digunakan secara masuk akal; tidak ada klaim level atau format resmi yang tidak didukung sumber.
+8. **Keterlacakan:** setiap temuan menunjuk file dan bagian/butir, bukti pembanding, dampak, rekomendasi, serta status penanganan.
+
+### 30.67.3 Jalur pemeriksaan lintas bab
+- **Bilangan dan estimasi (1.1–1.2):** operasi, sifat bilangan, faktorisasi, pangkat/akar, notasi ilmiah, pembulatan, estimasi, kewajaran hasil, dan konsistensi satuan sebagai dasar pemodelan.
+- **Rasio (1.3) dengan aljabar (2.1–2.6):** rasio senilai/berbalik nilai, skala dan laju; transisi ke variabel, persamaan/pertidaksamaan, SPLDV, bentuk aljabar, fungsi, serta barisan/deret. Periksa agar istilah “rasio”, “laju”, “variabel”, “relasi”, “fungsi”, dan “pola” tidak dipakai dengan makna bergeser.
+- **Geometri (3.1–3.6):** sudut → Pythagoras → kongruensi/kesebangunan → jaring-jaring → transformasi → luas/volume. Periksa korespondensi, ukuran/satuan, syarat bangun, hubungan 2D–3D, serta pemisahan tinggi tegak, tinggi sisi, rusuk, dan garis pelukis.
+- **Data dan peluang (4.1–4.2):** konsistensi tabel/grafik, frekuensi, mean/median/modus/range, perbandingan kelompok, peluang teoretis/empiris, frekuensi relatif, dan frekuensi harapan. Pastikan kesimpulan tidak melampaui informasi atau ukuran sampel.
+- **Lintas seluruh paket:** format instruksi, notasi, tingkat kesulitan, konteks, jumlah dan struktur latihan, label TKA/CP/pengayaan, serta pola pembahasan dan kunci.
+
+### 30.67.4 Klasifikasi temuan dan aturan keputusan
+Setiap temuan diberi satu status:
+- **KONSISTEN:** tidak ditemukan konflik pada aspek yang dibandingkan.
+- **PERLU KLARIFIKASI:** maksud mungkin benar, tetapi istilah, syarat, atau konteks belum cukup eksplisit.
+- **KONFLIK:** dua atau lebih dokumen menyatakan hal yang tidak dapat sama-sama benar dalam konteks yang sama.
+- **BELUM DAPAT DIVERIFIKASI:** bukti sumber, gambar, lampiran, atau perhitungan yang diperlukan belum tersedia/terbaca.
+
+Tingkat risiko: **P0** (kesalahan konsep/kunci atau cakupan resmi yang berpotensi menyesatkan), **P1** (ketidakselarasan penting yang mengganggu pembelajaran/asesmen), **P2** (klarifikasi, konsistensi editorial, atau peningkatan kualitas). Perubahan hanya dilakukan setelah bukti dan konsekuensinya jelas. Bila bukti tidak cukup, catat gap; jangan menebak atau mengisi dari pengetahuan umum tanpa menandainya sebagai inferensi.
+
+### 30.67.5 Format matriks hasil
+Matriks audit silang minimal memuat: ID temuan; materi/file dan lokasi; materi/file pembanding; aspek; kutipan/rumusan yang dibandingkan; status; risiko; dasar bukti/sumber; rekomendasi; keputusan; file yang perlu diubah; verifikasi setelah perubahan. Temuan yang tidak memerlukan perubahan tetap dicatat sebagai konsisten atau keputusan dipertahankan.
+
+### 30.67.6 Urutan pelaksanaan dan gerbang verifikasi
+1. Inventarisasi seluruh 17 materi SMP 1.1–4.2, prompt audit terkait, dan indeks/status pada ACUAN; catat versi dan commit yang diperiksa.
+2. Susun peta konsep/prasyarat serta kamus istilah, notasi, satuan, dan konvensi bersama.
+3. Jalankan perbandingan berpasangan pada jalur lintas bab §30.67.3 dan pemeriksaan paket menyeluruh; tandai seluruh klaim yang memerlukan sumber resmi.
+4. Audit ulang butir yang terdampak konflik, termasuk hitung independen untuk contoh/soal/kunci terkait. Jangan menyatakan seluruh bank soal tervalidasi hanya karena sampel atau skrip eksternal lulus.
+5. Prioritaskan P0, kemudian P1, lalu P2. Ajukan atau terapkan koreksi terarah pada materi sumber dan selaraskan prompt bila referensi/mandatnya berubah.
+6. Fetch ulang file yang berubah dari branch main, periksa diff, cocokkan materi–prompt–ACUAN, dan catat hasil serta batas pemeriksaan.
+
+Gerbang akhir audit silang adalah: tidak ada temuan P0 terbuka; setiap P1 memiliki keputusan dan pemilik tindak lanjut; seluruh P2 tercatat; klaim sumber resmi dapat dilacak; dan semua perubahan terverifikasi pada main. Status “lulus audit silang” hanya boleh diberikan setelah gerbang ini dipenuhi.
+
+### 30.67.7 Batasan operasional
+Seluruh pekerjaan tetap pada branch `main`. Tidak membuat branch lain, tidak mengubah HTML sumber, tidak melakukan deployment, tidak memproduksi H5P, dan tidak melakukan provisioning cloud. Audit silang adalah review dokumen/konsep/soal; bukan uji empiris siswa atau validasi efektivitas pembelajaran.
