@@ -4,7 +4,7 @@
 **Branch kerja:** `main` saja  
 **Lokasi materi:** `materi matematika/sd/materi-final/`  
 **Tanggal dokumen:** 31 Desember 2026  
-**Status dokumen:** CROSS-AUDIT MATEMATIKA TERTULIS 15/15 TERCATAT; REKONSILIASI KONSEP LINTAS MATERI; GAP PENERIMAAN NONVISUAL MASIH TERBUKA  
+**Status dokumen:** CROSS-AUDIT MATEMATIKA TERTULIS 15/15 TERCATAT; REKONSILIASI KONSEP LINTAS MATERI; GAP PENERIMAAN LAIN MASIH TERBUKA  
 **Status acceptance SD:** HOLD / BELUM DITETAPKAN
 
 ---
@@ -917,7 +917,7 @@ Metode: **NON-BLIND CROSS-CHECK**. Semua item di bawah diperiksa setelah kunci t
 | 14-C2 | Legenda 1 simbol=2: A=8, B=6, C=10; total 24 | Konsisten |
 | 14-C3 | Batang A/B/C/D =4/6/3/5; total 18 | Konsisten |
 | 14-C4 | Diagram batang untuk perbandingan; tabel untuk angka tepat; total tetap 120 | Konsisten |
-| 14-C5 | Interval 2 harus berjarak visual sama | Konsisten |
+| 14-C5 | Interval 2 harus berjarak sama | Konsisten |
 | 14-C6 | Piktogram: Rina 10, Dika 8, Siti 3; Benar/Salah = B/S/B | Konsisten |
 | 14-L1 | A=3, B=2, C=1 | Konsisten |
 | 14-L2 | Frekuensi = banyak data dalam kategori | Konsisten |
@@ -933,7 +933,7 @@ Metode: **NON-BLIND CROSS-CHECK**. Semua item di bawah diperiksa setelah kunci t
 | 14-L12 | Batang P pada 6 → frekuensi 6 | Konsisten |
 | 14-L13 | Selisih data mentah 15 dengan frekuensi 14 menunjukkan data hilang/salah kategori; pemeriksaan ulang tepat | Konsisten |
 | 14-L14 | 10÷5=2 simbol; 15÷5=3 simbol | Konsisten |
-| 14-L15 | Sumbu 0,1,3,4 memiliki interval tak sama; skala visual salah | Konsisten |
+| 14-L15 | Sumbu 0,1,3,4 memiliki interval tak sama; skala tidak konsisten | Konsisten |
 | 14-L16 | Data 8,8,9,10,10,10,11 → frekuensi 8:2, 9:1, 10:3, 11:1 | Konsisten |
 | 14-L17 | 2½ simbol×4 tiket=10 tiket | Konsisten |
 | 14-L18 | Jawaban terbuka; kriteria total, turus, label, skala dan batang sebanding dinyatakan | Konsisten |
