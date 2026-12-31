@@ -203,7 +203,7 @@ Prioritas awal:
 | 01 Pecahan Senilai | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
 | 02 Perbandingan dan Pengurutan Pecahan | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
 | 03 Relasi Bentuk Pecahan | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
-| 04 Operasi Bilangan Cacah | PASS — non-blind | PASS | HOLD — diagnostik/PASS/remediasi belum lengkap | PARTIAL — istilah siswa/murid | HOLD |
+| 04 Operasi Bilangan Cacah | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
 | 05 Operasi Bilangan Pecahan | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
 | 06 KPK, FPB, dan Faktor | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
 | 07 Bangun Datar | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
