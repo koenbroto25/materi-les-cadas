@@ -564,3 +564,11 @@ Pemetaan strategi telah diperbaiki agar setiap strategi memiliki butir transfer 
 - **Status:** PEMERIKSAAN TERARAH / PARTIAL — catatan ini tidak menggantikan audit ulang seluruh butir.
 - Pemeriksaan representatif: Contoh 1–8 (a₁₀=31; a₈=33; a₇=0; posisi 55 adalah 11; S₆=78; prediksi beda berubah), latihan 7–18, 21–28, dan transfer T1–T4. Hasil yang diperiksa konsisten; aturan pola tak unik dinyatakan sebagai asumsi, bukan kepastian.
 - **Batas:** contoh, latihan, transfer, opsi, dan kunci yang tidak disebut eksplisit belum boleh dianggap sudah dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
+
+
+### Acceptance konten item-level — 31 Desember 2026
+- **Ledger:** `materi matematika/ledger-item-level-17-materi.md`.
+- **Inventaris bab:** 8 contoh kerja; 28 latihan dengan 28 entri kunci; 3 PG; 1 PGK; 4 soal transfer.
+- **Pemeriksaan:** nomor latihan dan kunci cocok 1–28; perhitungan contoh/latihan diperiksa dari data soal; opsi PG/PGK (jika ada) dan stimulus diperiksa; soal transfer ditinjau sesuai domain, asumsi, satuan, dan kriteria jawaban terbuka.
+- **Hasil:** tidak ditemukan mismatch aritmetika/kunci pada bab ini. **CONTENT DESK ACCEPTANCE: PASS.** Ini bukan klaim uji siswa, rendering, atau CI.
+- **Batas visual:** aset pendukung yang dinyatakan belum diproduksi tetap berstatus aset produksi; butir yang ada dapat dijawab dari data teks pada naskah.
