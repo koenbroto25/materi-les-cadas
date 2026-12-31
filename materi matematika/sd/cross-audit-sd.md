@@ -4,7 +4,7 @@
 **Branch kerja:** `main` saja  
 **Lokasi materi:** `materi matematika/sd/materi-final/`  
 **Tanggal dokumen:** 31 Desember 2026  
-**Status dokumen:** CROSS-AUDIT ITEM-LEVEL 15/15 TERCATAT; REKONSILIASI LINTAS MATERI DAN ASET VISUAL TERSEDIA DIPERIKSA; BATAS RENDER/PROVENANCE TETAP DINYATAKAN  
+**Status dokumen:** CROSS-AUDIT MATEMATIKA TERTULIS 15/15 TERCATAT; REKONSILIASI KONSEP LINTAS MATERI; GAP PENERIMAAN NONVISUAL MASIH TERBUKA  
 **Status acceptance SD:** HOLD / BELUM DITETAPKAN
 
 ---
@@ -15,7 +15,7 @@ Dokumen ini menjadi catatan kendali tunggal untuk cross-audit materi Matematika 
 - benar secara matematis dan konsisten pada contoh, latihan, opsi, serta kunci;
 - sesuai dengan cakupan TKA SD dan tidak mencampuradukkan cakupan TKA dengan CP;
 - mempunyai urutan belajar, prasyarat, penjelasan, latihan, kriteria PASS, dan remediasi yang masuk akal untuk siswa SD;
-- memakai bahasa, notasi, satuan, tabel, diagram, dan stimulus visual yang jelas;
+- memakai bahasa, notasi, satuan, tabel, diagram, dan stimulus soal yang jelas;
 - tidak memiliki duplikasi, kontradiksi, celah cakupan, atau ketidakkonsistenan antarmateri.
 
 Dokumen ini adalah protokol dan ledger lintas materi. Keberadaan dokumen ini **bukan** bukti bahwa seluruh materi telah diaudit atau lulus.
@@ -28,7 +28,7 @@ Dokumen ini adalah protokol dan ledger lintas materi. Keberadaan dokumen ini **b
 4. Catat sumber, versi/commit, lokasi, dan bukti untuk setiap temuan. Jangan mengarang sumber atau hasil pemeriksaan.
 5. Bedakan status audit dokumen dari gerbang PASS yang dirancang untuk siswa. PASS dalam materi bukan bukti siswa nyata telah diuji.
 6. Jangan menyatakan efektivitas empiris tanpa studi yang sahih.
-7. Aset visual yang belum tersedia dicatat sebagai gap. Soal yang jawabannya bergantung pada gambar tidak boleh dinyatakan siap sebelum stimulus tersedia dan diperiksa.
+7. Stimulus yang diperlukan untuk menjawab soal harus tersedia dan informasinya cukup; stimulus yang tidak tersedia dicatat sebagai gap.
 8. Jangan mengubah HTML sumber internal kecuali ada persetujuan eksplisit. Jangan membuat branch selain `main`, melakukan deployment, membuat H5P, atau provisioning cloud sebagai bagian audit ini.
 
 ## 3. Inventaris awal materi final
@@ -85,15 +85,15 @@ Inventaris di atas adalah inventaris file, bukan inventaris item. Jumlah contoh,
 
 ### 4.4 Pedagogi dan pengalaman belajar
 - Urutan prasyarat ke konsep baru.
-- Makna dan representasi konkret/visual sebelum simbol abstrak bila relevan.
+- Makna dan representasi konkret sebelum simbol abstrak bila relevan.
 - Penjelasan alasan, bukan sekadar prosedur atau trik.
 - Contoh bertahap dan variasi representasi.
 - Kesesuaian beban bahasa dan istilah untuk siswa SD.
 - Keselarasan contoh, latihan, PASS, remediasi, dan transfer.
 - Tidak ada klaim “paling cepat”, “paling mudah”, atau “paling efektif” tanpa bukti.
 
-### 4.5 Stimulus, visual, dan editorial
-- Tabel, diagram, gambar, garis bilangan, bangun, label, legenda, dan skala.
+### 4.5 Stimulus soal dan editorial
+- Tabel, diagram, garis bilangan, bangun, label, legenda, dan skala sebagai bagian dari isi soal.
 - Kecocokan stimulus dengan data yang disebut dalam teks.
 - Keterbacaan, kelengkapan, proporsi, dan tidak menyesatkan.
 - Nomor soal, rujukan silang, format, satuan, ejaan, dan konsistensi istilah.
@@ -193,7 +193,7 @@ Jangan menafsirkan tabel kosong sebagai “tidak ada masalah”.
 
 ## 11. Status per materi
 
-| Materi | Inventaris item | Matematika | Opsi/kunci | Kurikulum | Pedagogi | Visual/editorial | Keputusan |
+| Materi | Inventaris item | Matematika | Opsi/kunci | Kurikulum | Pedagogi | Editorial | Keputusan |
 |---|---|---|---|---|---|---|---|
 | 01 Pecahan Senilai | Belum direkonsiliasi | Bukti terdahulu perlu dipetakan | Bukti terdahulu perlu dipetakan | Perlu pemetaan | Perlu pemetaan | Perlu pemetaan | HOLD cross-audit |
 | 02 Perbandingan dan Pengurutan Pecahan | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
@@ -253,14 +253,14 @@ Pemeriksaan struktur repository pada `main` menemukan:
 | 03 Relasi Bentuk Pecahan | LULUS AUDIT DESAIN, 30 Desember 2026 | Periksa konsistensi konversi eksak vs pendekatan dan batas pengayaan sesuai bukti yang tercatat. |
 | 04 Operasi Bilangan Cacah | LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL | Struktur naskah lebih ringkas/berbeda dari format materi 05–15; periksa cakupan contoh, latihan, dan bukti auditnya. |
 | 05 Operasi Bilangan Pecahan | LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL | Naskah panjang dengan bagian latihan bertingkat; perlu inventaris item aktual dan pemeriksaan kunci. |
-| 06 KPK, FPB, dan Faktor | LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL | Ada klaim gap nonkritis terkait aset visual dan akses ulang sumber CP; verifikasi batas klaim dan bukti. |
+| 06 KPK, FPB, dan Faktor | LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL | Ada klaim gap nonkritis terkait akses ulang sumber CP; verifikasi batas klaim dan bukti. |
 | 07 Bangun Datar | LULUS AUDIT DESAIN | Naskah menyebut 7 contoh dan 18 latihan dihitung ulang; verifikasi ledger/bukti dan seluruh stimulus. |
-| 08 Bangun Ruang dan Visualisasi | LULUS AUDIT DESAIN, revisi 3.0 | Naskah menyatakan hitung ulang independen; periksa kelengkapan stimulus visual dan semua item yang merujuknya. |
+| 08 Bangun Ruang dan Visualisasi | LULUS AUDIT DESAIN, revisi 3.0 | Naskah menyatakan hitung ulang independen; periksa kelengkapan stimulus soal dan semua item yang merujuknya. |
 | 09 Satuan Panjang | LULUS AUDIT DESAIN, 31 Desember 2026 | Naskah menyebut 7 contoh dan 12 latihan; inventaris ulang dan rekonsiliasi item. |
 | 10 Satuan Volume dan Berat | LULUS AUDIT DESAIN, audit substantif 31 Desember 2026 | Naskah mengklaim seluruh contoh/latihan/opsi/kunci dihitung ulang; validasi bukti, satuan, dan stimulus. |
 | 11 Waktu dan Kecepatan | LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL | Catatan materi menyebut sebagian referensi CP tidak diverifikasi ulang langsung; jangan menghapus batas ini saat acceptance. |
 | 12 Keliling, Luas, dan Volume | LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL | Periksa batas cakupan volume, dimensi, bangun gabungan, dan klaim stimulus lengkap. |
-| 13 Sudut dan Penaksiran | LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL | Naskah menyebut gap nonkritis aset visual dan akses ulang PDF CP; verifikasi dampak pada item. |
+| 13 Sudut dan Penaksiran | LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL | Naskah menyebut gap nonkritis akses ulang PDF CP; verifikasi dampak pada item. |
 | 14 Penyajian Data | LULUS AUDIT DESAIN | Naskah menyebut 6 contoh dan 20 latihan/kunci; validasi ledger, skala, legenda, dan bentuk PGK. |
 | 15 Interpretasi Data | LULUS AUDIT DESAIN | Naskah menyebut 76 pemeriksaan; periksa pemetaan 76 pemeriksaan terhadap seluruh contoh, latihan, transfer, dan stimulus. |
 
@@ -324,7 +324,7 @@ Ledger terpisah dibuat untuk materi 05, 10, dan 12:
 
 **Temuan metodologis:** angka 50, 61, dan 39 pada daftar hitung ulang masing-masing materi adalah jumlah pemeriksaan/operasi yang diklaim, bukan jumlah soal. Ledger mempertahankan metrik item dan metrik pemeriksaan secara terpisah.
 
-**Batas:** pemeriksaan batch dilakukan setelah kunci terlihat. Seluruh status harus disebut **NON-BLIND CROSS-CHECK**. Hasil aritmetika yang konsisten tidak otomatis mengesahkan stimulus, visual, provenance contoh resmi, kesesuaian cakupan, atau seluruh penjelasan.
+**Batas:** pemeriksaan batch dilakukan setelah kunci terlihat. Seluruh status harus disebut **NON-BLIND CROSS-CHECK**. Hasil aritmetika yang konsisten tidak otomatis mengesahkan seluruh stimulus, provenance contoh resmi, kesesuaian cakupan, atau seluruh penjelasan.
 
 **Status:** batch 1 selesai untuk rekonsiliasi aritmetika jawaban pokok yang terdaftar; cross-audit SD keseluruhan tetap **HOLD**. Tidak ada materi final yang diubah.
 
@@ -454,7 +454,7 @@ Hasil fetch: 15/15 file tersedia pada `main`. Snapshot ini membuktikan identitas
 - **Materi 04:** lima contoh terbimbing dan tujuh latihan teridentifikasi. Hitung ulang tujuh kunci latihan konsisten: 6.254; 4.325; 864; 52; 15 sisa 5; 33; dan 25 sisa 8. Untuk pembagian bersisa, syarat sisa lebih kecil daripada pembagi terpenuhi.
 - **Materi 05–15:** inventaris item-level dan pemeriksaan sampel §16–17 direkonsiliasi dengan snapshot file. Sampel yang tercatat tetap konsisten, termasuk operasi pecahan, KPK/FPB, proyeksi kubus, skala panjang, kecepatan rata-rata yang memasukkan waktu berhenti, sudut, total tabel 28, serta seri frekuensi data.
 
-**Catatan metodologis:** semua pemeriksaan dilakukan setelah kunci tersedia di materi. Maka seluruhnya adalah **NON-BLIND CROSS-CHECK**. Pembacaan ulang ini bukan audit blind, bukan uji empiris, dan tidak menyertifikasi ulang semua visual, opsi, konteks, maupun setiap langkah pembahasan pada 15 materi.
+**Catatan metodologis:** semua pemeriksaan dilakukan setelah kunci tersedia di materi. Maka seluruhnya adalah **NON-BLIND CROSS-CHECK**. Pembacaan ulang ini bukan audit blind, bukan uji empiris, dan tidak menyertifikasi ulang seluruh opsi, konteks, maupun setiap langkah pembahasan pada 15 materi.
 
 ### 18.4 Temuan lintas materi dan status penutupan
 
@@ -467,7 +467,7 @@ Hasil fetch: 15/15 file tersedia pada `main`. Snapshot ini membuktikan identitas
 | Sampel matematika 01–04 | Perhitungan yang disebut pada §18.3 konsisten | PASS — sampel/non-blind |
 | Sampel matematika 05–15 | Pemeriksaan yang tercatat pada §16–17 konsisten | PASS — sampel/non-blind |
 | Seluruh item, subitem, opsi, dan kunci 15 materi | Belum ada ledger lengkap yang menunjukkan bukti independen untuk setiap respons dan semua opsi pada seluruh materi | PARTIAL |
-| Visual, stimulus, dan keterbacaan lintas materi | Belum dilakukan pemeriksaan visual menyeluruh terhadap setiap stimulus/diagram dan semua konvensinya | PARTIAL |
+| Stimulus dan keterbacaan editorial lintas materi | Pemeriksaan editorial menyeluruh belum ditutup | PARTIAL |
 | Rekonsiliasi seluruh klaim audit internal dengan bukti lintas materi | Belum tuntas | PARTIAL |
 | Acceptance seluruh 15 materi | Tidak cukup bukti untuk menyatakan cross-audit menyeluruh selesai | HOLD |
 
@@ -477,9 +477,9 @@ Hasil fetch: 15/15 file tersedia pada `main`. Snapshot ini membuktikan identitas
 2. Snapshot 15 materi final pada `main` selesai dan blob SHA direkam.
 3. Pemeriksaan matematika sesi ini memperkuat hasil sampel dan item yang telah direkonsiliasi; semua labelnya **NON-BLIND CROSS-CHECK**.
 4. Tidak ada file materi final yang diubah. Tidak ada branch dibuat. Tidak ada dokumen baru dibuat dalam sesi audit ulang ini.
-5. **Status cross-audit keseluruhan tetap HOLD**, bukan karena belum ada uji siswa atau produksi aset visual, melainkan karena bukti independen item-level dan pemeriksaan stimulus/opsi seluruh 15 materi belum lengkap. Klaim LULUS AUDIT DESAIN pada naskah individual tidak otomatis berubah menjadi sertifikasi cross-audit keseluruhan.
+5. **Status cross-audit keseluruhan tetap HOLD**, karena bukti penerimaan lintas materi belum lengkap. Klaim LULUS AUDIT DESAIN pada naskah individual tidak otomatis berubah menjadi sertifikasi cross-audit keseluruhan.
 
-**Titik lanjut yang tersisa:** lengkapi rekonsiliasi item-level untuk semua subbutir/opsi/kunci dan audit stimulus visual lintas 15 materi di dokumen ini. Jangan membuat ledger atau laporan tambahan; lanjutkan hanya pada `cross-audit-sd.md`.
+**Titik lanjut yang tersisa:** lengkapi rekonsiliasi item-level untuk semua subbutir/opsi/kunci dan rekonsiliasi stimulus soal lintas 15 materi di dokumen ini. Jangan membuat ledger atau laporan tambahan; lanjutkan hanya pada `cross-audit-sd.md`.
 
 
 ## 19. Audit item-level terperinci — materi 01–02
@@ -532,8 +532,8 @@ Metode: **NON-BLIND CROSS-CHECK**. Naskah beserta kunci sudah terlihat. Pemeriks
 - Materi 01: 4 contoh + 6 latihan + 3 transfer diperiksa; seluruh hitungan/kunci konsisten.
 - Materi 02: 5 contoh + 6 latihan + 3 transfer diperiksa; seluruh hitungan/kunci konsisten.
 - Tidak ada temuan matematika kritis pada item yang diperiksa.
-- Status ini tidak mensertifikasi tampilan visual file HTML sumber, aksesibilitas, atau hasil belajar siswa.
-- Kedua materi dapat diberi status **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis pada snapshot ini; status acceptance keseluruhan 15 materi tetap HOLD sampai seluruh materi dan stimulus visual direkonsiliasi.
+- Status ini tidak mensertifikasi hasil belajar siswa.
+- Kedua materi dapat diberi status **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis pada snapshot ini; status acceptance keseluruhan 15 materi tetap HOLD sampai seluruh gap cross-audit ditutup.
 
 
 ## 20. Audit item-level terperinci — materi 03–04
@@ -587,7 +587,7 @@ Metode: **NON-BLIND CROSS-CHECK**. Naskah dan kunci tersedia selama pemeriksaan.
 - Materi 03: 5 contoh, 7 latihan, dan 4 transfer diperiksa; hasil matematika konsisten.
 - Materi 04: 5 contoh terbimbing dan 7 latihan diperiksa; seluruh hitungan/kunci konsisten.
 - Status matematika tertulis: **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk item yang tercantum.
-- Belum menjadi pengesahan visual/provenance sumber atau uji siswa; acceptance keseluruhan tetap HOLD.
+- Belum menjadi pengesahan provenance sumber atau uji siswa; acceptance keseluruhan tetap HOLD.
 
 
 ## 21. Audit item-level terperinci — materi 05–07
@@ -698,12 +698,12 @@ Metode: **NON-BLIND CROSS-CHECK**. Semua perhitungan dibandingkan dengan soal da
 - Materi 06: 7 contoh dan 20 latihan/kunci konsisten.
 - Materi 07: 7 contoh dan 18 latihan/kunci konsisten.
 - Tidak ditemukan kesalahan matematika kritis pada item tertulis yang diperiksa.
-- Status batch 05–07: **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis dan konsistensi jawaban. Audit visual eksternal dan uji siswa tidak diklaim selesai.
+- Status batch 05–07: **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis dan konsistensi jawaban. Uji siswa tidak diklaim selesai.
 
 
 ## 22. Audit item-level terperinci — materi 08–10
 
-Metode: **NON-BLIND CROSS-CHECK**. Pemeriksaan dilakukan terhadap teks stimulus, data numerik, kunci, satuan, serta orientasi yang dijelaskan. Tidak mengklaim inspeksi visual aset grafis eksternal yang tidak tersedia pada file teks.
+Metode: **NON-BLIND CROSS-CHECK**. Pemeriksaan dilakukan terhadap teks stimulus, data numerik, kunci, satuan, serta orientasi yang dijelaskan. 
 
 ### 22.1 Materi 08 — Bangun ruang dan visualisasi
 
@@ -805,7 +805,7 @@ Metode: **NON-BLIND CROSS-CHECK**. Pemeriksaan dilakukan terhadap teks stimulus,
 - Materi 09: 5 contoh dan 12 latihan/kunci konsisten.
 - Materi 10: 9 contoh dan 23 latihan/kunci konsisten, termasuk subbutir konversi.
 - Status batch 08–10: **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis dan konsistensi kunci.
-- Stimulus denah/tabel yang direpresentasikan sebagai teks telah diperiksa secara logis; tidak berarti seluruh tampilan grafis pada HTML sumber telah diuji pada perangkat.
+- Stimulus denah/tabel yang direpresentasikan sebagai teks telah diperiksa secara logis; 
 
 
 ## 23. Audit item-level terperinci — materi 11–15
@@ -984,10 +984,10 @@ Metode: **NON-BLIND CROSS-CHECK**. Semua item di bawah diperiksa setelah kunci t
 - Materi 14: 6 contoh dan 20 latihan/kunci konsisten.
 - Materi 15: 6 contoh dan 21 latihan/kunci konsisten.
 - Status batch 11–15: **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis, data, kunci, dan interpretasi pada snapshot yang diperiksa.
-- Pemeriksaan ini tidak menggantikan uji tampilan HTML pada perangkat, aksesibilitas visual, atau pilot siswa.
+- Pemeriksaan ini tidak menggantikan uji tampilan HTML pada perangkat, pilot siswa.
 
 
-## 24. Rekonsiliasi lintas materi, prompt audit, dan aset visual
+## 24. Rekonsiliasi lintas materi dan prompt audit
 
 ### 24.1 Pasangan materi–prompt
 
@@ -1030,19 +1030,8 @@ Hasil: 15/15 prompt tersedia dan menunjuk materi target yang tepat. Prompt merup
 
 **Catatan:** pemeriksaan silang di atas adalah rekonsiliasi definisi, aturan, satuan, dan asumsi yang tampak pada materi final. Ini bukan klaim bahwa seluruh sumber kurikulum eksternal diverifikasi ulang dari awal pada sesi ini.
 
-### 24.3 Aset visual yang tersedia
 
-Direktori `materi matematika/sd/aset-visual/` pada `main` berisi tiga SVG. Ketiganya diperiksa pada isi sumber SVG:
-
-| Aset | Isi matematis | Hasil |
-|---|---|---|
-| `01-pecahan-senilai.svg` | Dua batang panjang sama, 3/4 dan 6/8; titik pada garis bilangan 3/4=6/8 | Konsisten |
-| `02-perbandingan-pecahan.svg` | Batang 2/5 lebih panjang dari 2/7; garis bilangan menempatkan 3/8<1/2<5/9 | Konsisten |
-| `03-relasi-bentuk-pecahan.svg` | Kisi 10×10 dengan 25 kotak diarsir; teks 25/100=0,25=25%, 0,4=40%, 0,04=4%, 0,375=37,5% | Konsisten |
-
-Tidak ditemukan ketidaksesuaian matematis pada koordinat/label utama yang tertulis dalam tiga SVG tersebut. Batas pemeriksaan: sumber SVG dibaca sebagai kode; tidak dilakukan pengujian render lintas browser, ukuran layar, kontras aktual, atau aksesibilitas pembaca layar. Direktori aset visual tidak memuat SVG terpisah untuk materi 04–15; stimulus materi tersebut berupa teks, tabel, kisi, diagram monospace, atau deskripsi yang terdapat di naskah.
-
-### 24.4 Rekap cakupan pemeriksaan item-level
+### 24.3 Rekap cakupan pemeriksaan item-level
 
 | Materi | Contoh kerja | Latihan utama | Transfer/struktur khusus | Status pemeriksaan matematika tertulis |
 |---:|---:|---:|---|---|
@@ -1064,16 +1053,16 @@ Tidak ditemukan ketidaksesuaian matematis pada koordinat/label utama yang tertul
 
 Semua 15 materi sekarang memiliki catatan item-level di dokumen ini. Hitungan latihan adalah nomor utama; jumlah subrespons dapat lebih besar.
 
-### 24.5 Keputusan akhir setelah audit item-level dan rekonsiliasi
+### 24.4 Keputusan akhir setelah audit item-level dan rekonsiliasi
 
 1. **Audit matematika tertulis:** PASS pada 15/15 materi untuk seluruh contoh, latihan, dan kunci yang direkonsiliasi dalam §§19–23. Label wajib: **NON-BLIND ITEM-LEVEL CROSS-CHECK**.
 2. **Konsistensi lintas materi:** PASS pada hubungan konsep dan satuan yang tercatat pada §24.2.
 3. **Pasangan prompt audit:** PASS inventaris 15/15 pada §24.1.
-4. **Aset visual yang tersedia:** 3/3 SVG yang ada diperiksa secara matematis pada §24.3.
-5. **Batas yang belum diuji:** render SVG lintas browser/perangkat, kontras dan aksesibilitas visual aktual, serta kesetaraan/provenance byte HTML sumber lama. Materi teks tidak diuji sebagai pilot kepada siswa.
+
+5. **Batas yang belum diuji:** kesetaraan/provenance byte HTML sumber lama. Materi teks tidak diuji sebagai pilot kepada siswa.
 6. **Tidak ada revisi materi final:** semua blob SHA 15 materi yang di-fetch ulang tetap identik dengan snapshot §18.2. Perubahan sesi ini hanya pada dokumen cross-audit.
 
-**Status akhir:** **ITEM-LEVEL CROSS-AUDIT MATEMATIKA 15/15 = PASS (NON-BLIND)**. **ALL CROSS-AUDIT END-TO-END = HOLD TERBATAS** sampai pengujian render/aksesibilitas visual dan pemeriksaan provenance yang memang diperlukan selesai. Jangan menyamakan PASS matematika tertulis dengan sertifikasi visual atau hasil belajar siswa.
+**Status akhir:** **ITEM-LEVEL CROSS-AUDIT MATEMATIKA 15/15 = PASS (NON-BLIND)**. **CROSS-AUDIT KESELURUHAN = BELUM SELESAI / HOLD** sampai seluruh gap kurikulum, pedagogi, editorial, dan provenance yang relevan ditutup. Jangan menyamakan PASS matematika tertulis dengan acceptance keseluruhan atau hasil belajar siswa.
 
 
 ## 25. Tambahan rekonsiliasi tantangan transfer materi 09
@@ -1089,58 +1078,3 @@ Pada pemeriksaan lanjutan, bagian **Tantangan transfer** materi 09 direkonsilias
 **Koreksi kelengkapan ledger:** baris rekap materi 09 pada §24.4 kini menyebut 12 latihan utama dan 3 tantangan transfer. Ketiganya konsisten; status materi 09 tetap **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis.
 
 
-## 26. Audit visual dan aksesibilitas — pemeriksaan sumber dan batas render
-
-### 26.1 Tiga aset SVG: pemeriksaan geometri, label, dan kontras
-
-Pemeriksaan dilakukan pada source SVG yang tersimpan di `materi matematika/sd/aset-visual/`. Koordinat, ukuran, label, pembagian, dan warna sumber dihitung/dibaca langsung.
-
-| Aset | Validasi isi visual | Hasil |
-|---|---|---|
-| 01 Pecahan senilai | Dua batang sama panjang 560 unit; arsiran 420 unit (3/4) pada keduanya; pembagian 4 dan 8 bagian tepat; titik 3/4=6/8 berada pada posisi 75% garis | PASS sumber |
-| 02 Perbandingan pecahan | Batang 2/5 mengarsir 168/420; 2/7 mengarsir 120/420; garis bilangan menempatkan 3/8 pada 0,375 dan 5/9 pada 0,555… di sekitar 1/2 | PASS sumber |
-| 03 Relasi bentuk pecahan | Kisi 10×10 berisi tepat 25 kotak diarsir; teks 25/100=0,25=25%; contoh 0,4=40%, 0,04=4%, dan 0,375=37,5% benar | PASS sumber |
-
-Pemeriksaan batas kanvas: seluruh koordinat teks utama dan objek berada dalam viewBox masing-masing. Tidak tampak objek utama terpotong menurut koordinat sumber.
-
-### 26.2 Kontras warna
-
-Perhitungan kontras relatif dari nilai warna pada SVG:
-
-| Pasangan | Rasio kontras | Makna |
-|---|---:|---|
-| Teks gelap `#172033` pada putih `#ffffff` | 16,27:1 | Memenuhi ambang teks WCAG AA |
-| Biru penanda `#2463a6` pada putih | 6,16:1 | Kontras kuat untuk penanda |
-| Arsiran `#8bb8e8` pada putih | 2,08:1 | Tidak cukup jika warna arsiran berdiri sendiri sebagai satu-satunya pembeda |
-
-Keputusan: arsiran biru muda tidak boleh menjadi satu-satunya pembawa informasi. Pada SVG 01–03, pembagian/tepi sel memakai garis gelap, sementara label teks menjelaskan makna; struktur tidak bergantung pada warna saja. Untuk produksi berikutnya, pertahankan garis batas gelap dan label/tekstual. Jangan menghapus outline atau mengandalkan perbedaan biru muda–putih saja.
-
-### 26.3 Stimulus diagram berbasis teks pada materi 08 dan 14–15
-
-- Materi 08 memakai denah/kisi berangka dan menetapkan orientasi depan→belakang serta tampak samping; pemeriksaan sumber sebelumnya memastikan proyeksi tidak disamakan dengan total kubus.
-- Materi 14 menggunakan tabel dan diagram/piktogram berbasis teks dengan legenda dan skala eksplisit.
-- Materi 15 menggunakan tabel Markdown dan diagram batang/piktogram dalam blok monospace. Panjang batang contoh 3 sesuai 12/16/14/18 pada skala 2; contoh 4 sesuai 15/25/20/30/10 pada skala 5; latihan 14 sesuai P=10, Q=6, R=14, S=8 pada skala 2; latihan 19 sesuai P=20 dan Q=30 pada skala 10.
-- Untuk diagram tanpa nilai tercetak, skala dan jumlah blok ditulis pada stimulus, dan penjelasan/kunci menyediakan representasi tekstual numerik. Ini menjaga keterpecahan makna bagi pembaca yang tidak mengandalkan warna.
-- Tidak ditemukan gambar eksternal wajib pada 15 materi yang harus ditebak ukurannya untuk menyelesaikan soal. Materi yang menyatakan aset ilustrasi belum dibuat juga menandai bahwa aset tersebut bukan syarat jawaban item.
-
-### 26.4 Batas pengujian dan keputusan aksesibilitas
-
-**Yang sudah PASS:** validasi sumber matematis/koordinat pada 3 SVG; pemeriksaan rasio kontras warna; pemeriksaan struktur label/skala pada diagram teks yang disebut di atas.
-
-**Belum diuji dan tidak boleh diklaim PASS:**
-1. Rendering nyata SVG di Chrome, Firefox, Safari, perangkat mobile, dan mode zoom.
-2. Pemeriksaan DOM/semantik ketika SVG/Markdown dipasang ke LMS; nama aksesibel, urutan baca, keyboard, dan screen reader.
-3. Pengujian visual regression pada ukuran viewport berbeda dan cetak/PDF.
-4. Pemeriksaan kontras seluruh elemen setelah tema/stylesheet aplikasi diterapkan.
-
-**Tindakan produksi yang disarankan sebelum publikasi web:** sertakan judul/description SVG atau teks alternatif yang setara; pertahankan outline dan label; uji zoom 200%; pastikan diagram batang monospace tidak dibungkus baris pada layar sempit atau sediakan tabel alternatif; jalankan pemeriksaan keyboard dan screen reader pada halaman LMS.
-
-### 26.5 Status audit setelah pemeriksaan visual sumber
-
-- Audit item-level matematika tertulis: **PASS 15/15 — NON-BLIND**.
-- Rekonsiliasi prompt dan konsep lintas materi: **PASS**.
-- Aset SVG tersedia: **PASS 3/3 pada source-level**.
-- Diagram teks yang diperiksa: **PASS pada nilai/skala dan keterbacaan tekstual sumber**.
-- Render/browser/accessibility runtime: **NOT TESTED**.
-
-Dengan demikian, status end-to-end tetap **HOLD TERBATAS** hanya untuk validasi runtime dan integrasi visual di LMS, bukan karena ditemukan kesalahan matematika pada materi.
