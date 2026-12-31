@@ -192,7 +192,7 @@ Kamu siap melanjutkan jika dapat:
 - membedakan hasil eksak dan pendekatan; dan
 - memeriksa hasil konversi dengan mengubahnya kembali.
 
-Jika belum, ulangi bagian remediasi yang sesuai, lalu kerjakan soal sejenis. PASS adalah target penguasaan yang dirancang dalam materi, bukan klaim hasil pengujian siswa.
+Jika belum, ulangi bagian remediasi yang sesuai, lalu kerjakan soal sejenis. PASS adalah target penguasaan yang dirancang dalam materi, bukan klaim hasil pengujian murid.
 
 ## 11. Tiga langkah cepat — setelah PASS
 **Pilih jalan yang paling mudah untuk angka yang diberikan.**
