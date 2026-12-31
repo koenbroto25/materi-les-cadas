@@ -410,3 +410,11 @@ IES/REL Appalachia menyediakan alat representasi untuk pemecahan masalah rasio, 
 - **Status:** PEMERIKSAAN TERARAH / PARTIAL — catatan ini tidak menggantikan audit ulang seluruh butir.
 - Pemeriksaan representatif: Contoh 1 (8:12=2:3; 8:20=2:5), Contoh 3–5 (40 m²; 5 hari; 1,8 km), Contoh 7–9 (4,0 L; 40 hari; adaptasi 2,25 kg = Rp157.500), latihan 10–13 dan 18–22. Hasil yang diperiksa konsisten; stimulus berat pada contoh portal No. 5 tetap secara jujur diberi label adaptasi, bukan rekonstruksi.
 - **Batas:** contoh, latihan, transfer, opsi, dan kunci yang tidak disebut eksplisit belum boleh dianggap sudah dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
+
+
+### Acceptance konten item-level — 31 Desember 2026
+- **Ledger:** `materi matematika/ledger-item-level-17-materi.md`.
+- **Inventaris bab:** 9 contoh kerja; 22 latihan dengan 22 entri kunci; 2 PG; 2 PGK; 4 soal transfer.
+- **Pemeriksaan:** nomor latihan dan kunci cocok 1–22; perhitungan contoh/latihan diperiksa dari data soal; opsi PG/PGK (jika ada) dan stimulus diperiksa; soal transfer ditinjau sesuai domain, asumsi, satuan, dan kriteria jawaban terbuka.
+- **Hasil:** tidak ditemukan mismatch aritmetika/kunci pada bab ini. **CONTENT DESK ACCEPTANCE: PASS.** Ini bukan klaim uji siswa, rendering, atau CI.
+- **Batas visual:** aset pendukung yang dinyatakan belum diproduksi tetap berstatus aset produksi; butir yang ada dapat dijawab dari data teks pada naskah.
