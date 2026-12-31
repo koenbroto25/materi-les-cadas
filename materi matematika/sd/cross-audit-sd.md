@@ -806,3 +806,182 @@ Metode: **NON-BLIND CROSS-CHECK**. Pemeriksaan dilakukan terhadap teks stimulus,
 - Materi 10: 9 contoh dan 23 latihan/kunci konsisten, termasuk subbutir konversi.
 - Status batch 08–10: **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis dan konsistensi kunci.
 - Stimulus denah/tabel yang direpresentasikan sebagai teks telah diperiksa secara logis; tidak berarti seluruh tampilan grafis pada HTML sumber telah diuji pada perangkat.
+
+
+## 23. Audit item-level terperinci — materi 11–15
+
+Metode: **NON-BLIND CROSS-CHECK**. Semua item di bawah diperiksa setelah kunci terlihat. Untuk item terbuka, pemeriksaan mencakup contoh jawaban sah dan kecukupan alasan; tidak membatasi jawaban hanya pada satu bentuk yang setara.
+
+### 23.1 Materi 11 — Waktu dan kecepatan
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 11-C1 | 08.35→09.00=25 menit; →10.00=60; →10.10=10; total 1 j 35 m | Konsisten |
+| 11-C2 | 22.40→24.00=1 j 20 m; 00.00→01.15=1 j 15 m; total 2 j 35 m | Konsisten |
+| 11-C3 | 12 km/jam×2,5 jam=30 km | Konsisten |
+| 11-C4 | 150 km÷50 km/jam=3 jam | Konsisten |
+| 11-C5 | (60+40) km÷(1+1) jam=50 km/jam | Konsisten |
+| 11-L1 | 3 menit×60=180 detik | Konsisten |
+| 11-L2 | 2,5 jam×60=150 menit | Konsisten |
+| 11-L3 | 4 pekan×7=28 hari | Konsisten |
+| 11-L4 | 07.25→08.10=45 menit | Konsisten |
+| 11-L5 | 09.40→11.05=1 jam 25 menit | Konsisten |
+| 11-L6 | 21.50→24.00=2 j 10 m; →00.20=20 m; total 2 j 30 m | Konsisten |
+| 11-L7 | Februari tahun kabisat=29 hari | Konsisten |
+| 11-L8 | 15 km/jam×3 jam=45 km | Konsisten |
+| 11-L9 | 180 km÷60 km/jam=3 jam | Konsisten |
+| 11-L10 | 12 km÷2 jam=6 km/jam | Konsisten |
+| 11-L11 | 30 menit=0,5 jam; 2,4÷0,5=4,8 km/jam | Konsisten |
+| 11-L12 | 80+60=140 km; waktu termasuk berhenti=2+0,5+1=3,5 jam; rata-rata=40 km/jam | Konsisten dengan instruksi termasuk berhenti |
+| 11-L13 | Bulan kalender berjumlah 28/29/30/31 hari | Konsisten |
+| 11-L14 | Rata-rata dua laju tidak selalu 50; harus memakai total jarak÷total waktu dan durasi tiap tahap | Konsisten |
+
+**Catatan:** definisi waktu perjalanan pada butir 12 menyebut berhenti ikut dihitung; karena itu total waktu 3,5 jam benar. Naskah tidak menyamakan satu bulan dengan 30 hari dan tidak memakai rata-rata aritmetika laju sebagai aturan universal.
+
+### 23.2 Materi 12 — Keliling, luas, dan volume
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 12-C1 | K persegi panjang 8×5 = 2(8+5)=26 cm | Konsisten |
+| 12-C2 | Luas segitiga = ½×10×6=30 cm² | Konsisten |
+| 12-C3 | Luas L = 8×6−3×2=42 cm²; dekomposisi 8×4+5×2=42 | Konsisten |
+| 12-C4 | Potongan tepat di sudut: keliling 28−3−2+3+2=28 cm | Konsisten |
+| 12-C5 | Trapesium: ½(10+6)×4=32 cm² | Konsisten |
+| 12-C6 | Volume balok 6×4×3=72 cm³ | Konsisten |
+| 12-C7a | Gabungan tanpa tumpang tindih: 2×3×2 + 1×2×2 = 12+4=16 cm³ | Konsisten |
+| 12-C7b | Balok 6×4×4 dikurangi rongga 2×2×2 = 96−8=88 cm³ | Konsisten |
+| 12-L1 | Persegi sisi 7: K=28 cm | Konsisten |
+| 12-L2 | Persegi panjang 9×4: K=26 cm | Konsisten |
+| 12-L3 | Segitiga sisi 5,6,7: K=18 cm | Konsisten |
+| 12-L4 | Persegi panjang 8×5: L=40 cm² | Konsisten |
+| 12-L5 | Persegi sisi 6: L=36 cm² | Konsisten |
+| 12-L6 | Segitiga alas 12, tinggi tegak lurus 5: L=30 cm² | Konsisten |
+| 12-L7 | Kubus sisi 4: V=64 cm³ | Konsisten |
+| 12-L8 | Balok 8×3×2: V=48 cm³ | Konsisten |
+| 12-L9 | Luas 10×8 dikurangi 2×3 = 74 cm² | Konsisten |
+| 12-L10 | Luas L 7×5 dikurangi 2×2 = 31 cm² | Konsisten |
+| 12-L11 | Segi enam beraturan sisi 5: K=6×5=30 cm | Konsisten |
+| 12-L12 | Potongan sudut tidak mengubah keliling persegi panjang 7×5: 24 cm | Konsisten |
+| 12-L13 | Trapesium siku-siku: 5×4 + ½×4×4 = 28 cm² | Konsisten |
+| 12-L14 | Kebun 12×8: pagar 40 m; rumput 96 m² | Konsisten |
+| 12-L15a/b | Akuarium 50×30×40=60.000 cm³=60 L | Konsisten |
+| 12-L16 | Gabungan tanpa tumpang tindih: 24+18=42 cm³ | Konsisten |
+| 12-L17 | Bagian kedua 90−35=55 cm³ | Konsisten |
+| 12-L18 | Luas segitiga ½×10×6=30 cm², bukan 60 | Konsisten |
+| 12-L19 | 24+12−6 irisan=30 cm³ | Konsisten |
+| 12-L20a/b | Potongan sudut: 32 cm; potongan tengah sisi: 36 cm | Konsisten |
+| 12-L21 | Persegi 6×6 dan persegi panjang 8×4 sama-sama K=24 cm, luas 36 dan 32 cm² | Konsisten |
+
+**Catatan:** satuan panjang/luas/volume dibedakan; tinggi segitiga dinyatakan tegak lurus; komplemen dipakai hanya bila potongan berada di dalam; irisan volume dikurangkan satu kali. Tidak ditemukan kesalahan hitung pada 7 heading contoh (8 kasus karena 7a/7b) dan 21 latihan/kunci.
+
+### 23.3 Materi 13 — Sudut dan penaksiran
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 13-CA | 125° berada di antara 90° dan 180° → tumpul | Konsisten |
+| 13-CB | Busur: nol pada kaki awal; 65° dipilih, bukan 115° | Konsisten |
+| 13-CC | Putaran 12 ke 3 searah jarum jam = ¼×360°=90° | Konsisten dengan arah yang dinyatakan |
+| 13-CD | Sedikit lebih lebar dari 90° dan jauh dari 180° → sekitar 110° | Konsisten dengan deskripsi, bukan ukur presisi |
+| 13-CE | Empat kali penggaris 30 cm ≈120 cm | Konsisten sebagai taksiran |
+| 13-CF | Sudut bertolak belakang 40°; dua sudut bersebelahan 140° | Konsisten |
+| 13-CG | 125°+x=180° → x=55° | Konsisten |
+| 13-L1 | 40° lancip | Konsisten |
+| 13-L2 | 90° siku-siku | Konsisten |
+| 13-L3 | 150° tumpul | Konsisten |
+| 13-L4 | Setengah putaran=180° | Konsisten |
+| 13-L5 | Panjang kaki tidak menentukan besar sudut; bukaan yang menentukan | Konsisten |
+| 13-L6 | Orientasi berbeda tidak mengubah bukaan yang sama | Konsisten |
+| 13-L7 | 118° pada skala nol kaki awal → tumpul | Konsisten |
+| 13-L8 | 90°−34°=56° | Konsisten |
+| 13-L9 | Taksiran paling dekat di bawah 90° dari opsi =85° | Konsisten |
+| 13-L10 | Putaran 12 ke 6 searah jarum jam=180° | Konsisten |
+| 13-L11 | 180°−25°=155°; tumpul | Konsisten |
+| 13-L12 | 5×25 cm≈125 cm | Konsisten sebagai taksiran |
+| 13-L13 | Setengah 1 L≈500 mL | Konsisten |
+| 13-L14 | 90°+x+35°=180° →55° | Konsisten |
+| 13-L15 | Bertolak belakang 75°; sudut samping 105° masing-masing | Konsisten |
+| 13-L16 | Pukul 05.00, jarum tepat pada angka: sudut terkecil 150° | Konsisten dengan asumsi jarum tepat pada tanda |
+| 13-L17 | Sudut lancip pada busur dua skala: 35°, bukan 145° | Konsisten |
+| 13-L18 | Sudut tumpul pada opsi: 95° dan 145° | Konsisten |
+| 13-L19 | (a) Benar; (b) Benar; (c) Salah; (d) Benar | Konsisten |
+| 13-L20 | Segitiga: 180°−55°−65°=60° | Konsisten |
+| 13-L21 | Tinggi pintu paling masuk akal sekitar 2 m | Konsisten sebagai estimasi berbasis pembanding |
+
+**Catatan:** pembacaan busur memakai skala yang nolnya berada pada kaki awal; taksiran diberi kata “sekitar”; asumsi jarum jam tepat pada angka dinyatakan. Tidak ditemukan kesalahan matematika pada 7 contoh dan 21 latihan/kunci.
+
+### 23.4 Materi 14 — Penyajian data
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 14-C1 | Data warna merah 3, biru 3, hijau 1, kuning 1; total 8 | Konsisten |
+| 14-C2 | Legenda 1 simbol=2: A=8, B=6, C=10; total 24 | Konsisten |
+| 14-C3 | Batang A/B/C/D =4/6/3/5; total 18 | Konsisten |
+| 14-C4 | Diagram batang untuk perbandingan; tabel untuk angka tepat; total tetap 120 | Konsisten |
+| 14-C5 | Interval 2 harus berjarak visual sama | Konsisten |
+| 14-C6 | Piktogram: Rina 10, Dika 8, Siti 3; Benar/Salah = B/S/B | Konsisten |
+| 14-L1 | A=3, B=2, C=1 | Konsisten |
+| 14-L2 | Frekuensi = banyak data dalam kategori | Konsisten |
+| 14-L3 | 4 simbol×3 benda=12 benda | Konsisten |
+| 14-L4 | Komponen diagram: judul, kategori/sumbu kategori, sumbu nilai/skala | Konsisten |
+| 14-L5 | Total tabel memeriksa data hilang/ganda | Konsisten |
+| 14-L6 | Data 2,3,2,4,3,2 → 2:3; 3:2; 4:1; total 6 | Konsisten |
+| 14-L7 | Merah 5, biru 4, hijau 3 simbol | Konsisten |
+| 14-L8 | Skala interval 2: A=6, B=10, C=8 | Konsisten |
+| 14-L9 | 7 simbol×4=28 | Konsisten |
+| 14-L10 | 8+6+5+3=22 | Konsisten |
+| 14-L11 | Tabel vs diagram dipilih sesuai kebutuhan angka tepat/perbandingan | Konsisten |
+| 14-L12 | Batang P pada 6 → frekuensi 6 | Konsisten |
+| 14-L13 | Selisih data mentah 15 dengan frekuensi 14 menunjukkan data hilang/salah kategori; pemeriksaan ulang tepat | Konsisten |
+| 14-L14 | 10÷5=2 simbol; 15÷5=3 simbol | Konsisten |
+| 14-L15 | Sumbu 0,1,3,4 memiliki interval tak sama; skala visual salah | Konsisten |
+| 14-L16 | Data 8,8,9,10,10,10,11 → frekuensi 8:2, 9:1, 10:3, 11:1 | Konsisten |
+| 14-L17 | 2½ simbol×4 tiket=10 tiket | Konsisten |
+| 14-L18 | Jawaban terbuka; kriteria total, turus, label, skala dan batang sebanding dinyatakan | Konsisten |
+| 14-L19 | Diagram pengunjung: total 50; Rabu bukan terbanyak; selisih 15−5=10 → B/S/B | Konsisten |
+| 14-L20 | Tabel ekskul total 28; benar hanya (1) dan (2) | Konsisten |
+
+**Catatan:** nilai total 28 pada butir 20, bukan 27; kunci memilih (1) dan (2) dengan benar. Skala, legenda, jumlah data, dan pernyataan Benar/Salah konsisten pada item yang diperiksa.
+
+### 23.5 Materi 15 — Interpretasi data
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 15-C1 | Buku: tertinggi 25, terendah 18, selisih 7 | Konsisten |
+| 15-C2 | Piktogram 4+3+2=9 simbol; 9×3=27 tanaman | Konsisten |
+| 15-C3 | Diagram batang 12,16,14,18; total 60; pernyataan B/B/S | Konsisten |
+| 15-C4 | Skala 5: nilai 15,25,20,30,10; total 100; pernyataan B/S/S | Konsisten |
+| 15-C5 | B=12 terbanyak dalam pekan tercatat; klaim “selalu” tidak didukung | Konsisten |
+| 15-C6 | Stok tertinggi 24 sebagai acuan sementara, bukan jaminan kebutuhan | Konsisten |
+| 15-L1 | Terbanyak Selasa=15 | Konsisten |
+| 15-L2 | Tersedikit Rabu=9 | Konsisten |
+| 15-L3 | 15−9=6 | Konsisten |
+| 15-L4 | 4+6+5=15 | Konsisten |
+| 15-L5 | 11−7=4 | Konsisten |
+| 15-L6 | Judul/satuan diperlukan untuk menghindari salah tafsir | Konsisten |
+| 15-L7a/b | 6+4=10 siswa; selisih 2 siswa | Konsisten dengan kelompok terpisah |
+| 15-L8 | 14+18+16=48; B terbanyak | Konsisten |
+| 15-L9 | Y=20; X=12; selisih 8 | Konsisten |
+| 15-L10 | 25−20=5 unit | Konsisten |
+| 15-L11 | Total kehadiran 114; bukan otomatis 114 individu unik | Konsisten |
+| 15-L12 | Rabu 22 adalah nilai terbesar pada tiga hari yang ditampilkan | Konsisten |
+| 15-L13 | Total air 325 L; A−B=25 L | Konsisten |
+| 15-L14a/b/c | P=10, Q=6, R=14, S=8; R terbesar; R−P=4 | Konsisten |
+| 15-L15a/b/c | Angka 2 dan 6 seri 5 kali; total 20; frekuensi 2 lima kali frekuensi 5 | Konsisten |
+| 15-L16 | Kenaikan penjualan bersamaan hujan tidak membuktikan sebab tunggal | Konsisten |
+| 15-L17 | Kunjungan akhir pekan tidak dapat disimpulkan dari data Senin–Jumat | Konsisten |
+| 15-L18 | 15−10=5; 15÷10=1,5 | Konsisten |
+| 15-L19 | 30÷20=1,5; Q bukan dua kali P | Konsisten |
+| 15-L20 | A=C=24; B paling sedikit; total 66; klaim lintas periode tidak didukung | Konsisten |
+| 15-L21 | Acuan tertinggi 35 kursi plus cadangan; keterbatasan tiga pertemuan disebut | Konsisten sebagai rekomendasi bersyarat |
+
+**Catatan:** kesimpulan dibatasi pada periode dan kategori yang disajikan; jumlah kehadiran dibedakan dari jumlah individu unik; data bersamaan tidak diperlakukan sebagai bukti sebab-akibat. Nilai seri pada butir 15-L15 dinyatakan benar oleh kunci.
+
+### 23.6 Kesimpulan batch 11–15
+
+- Materi 11: 5 contoh dan 14 latihan/kunci konsisten.
+- Materi 12: 7 heading contoh (8 kasus) dan 21 latihan/kunci konsisten.
+- Materi 13: 7 contoh dan 21 latihan/kunci konsisten.
+- Materi 14: 6 contoh dan 20 latihan/kunci konsisten.
+- Materi 15: 6 contoh dan 21 latihan/kunci konsisten.
+- Status batch 11–15: **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis, data, kunci, dan interpretasi pada snapshot yang diperiksa.
+- Pemeriksaan ini tidak menggantikan uji tampilan HTML pada perangkat, aksesibilitas visual, atau pilot siswa.
