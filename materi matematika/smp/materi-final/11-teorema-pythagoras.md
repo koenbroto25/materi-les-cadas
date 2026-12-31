@@ -328,3 +328,15 @@ Skor per delapan dimensi pada §8: rumus langsung 16/16; tripel/kelipatan 16/16;
 - **Tindakan/revisi:** seluruh kemunculan b < c < a+b diganti menjadi a < c, b < c, dan c < a+b.
 - **Verifikasi:** rumus dan contoh 5–7 menghasilkan c=√74≈8,60; kedua kaki 5 dan 7 lebih pendek dari c, dan c<12. Verifikasi simbolik juga berlaku untuk semua segitiga siku-siku nondegenerat.
 - **Commit:** dicatat pada log cross-audit.
+
+
+### Cross-audit CA-006 — Konsistensi jalur konsep lintas materi (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P2 (tidak ditemukan konflik substansi pada sambungan yang diperiksa).
+- **Materi pembanding:** SMP 3.1 Sudut; SMP 3.3 Kekongruenan dan Kesebangunan; SMP 3.6 Luas dan Volume Bangun Ruang.
+- **Lokasi yang diperiksa:** §4.1–4.2; definisi hipotenusa, syarat siku-siku, satuan.
+- **Bukti dan analisis:** Teorema Pythagoras dibatasi pada segitiga siku-siku; hipotenusa adalah sisi di depan sudut 90° dan merupakan sisi terpanjang. Syarat satuan sejenis ditegaskan. CA-007 terpisah memperjelas pemeriksaan kewajaran kedua kaki.
+- **Keputusan:** Pertahankan syarat penerapan; tidak boleh dipakai pada segitiga sembarang.
+- **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
+- **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
+- **Commit:** dicatat pada log pusat `cross-audit.md`.
