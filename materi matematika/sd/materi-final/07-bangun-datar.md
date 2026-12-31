@@ -389,7 +389,7 @@ Jika belum PASS: kembali ke benda konkret — kartu bangun, guntingan, kertas be
 | 2. Apa yang perlu dikembangkan/diperbaiki? | PASS | Dari audit v2.0: komposisi/dekomposisi ditambah sebagai isi teruji (tuntutan CP yang semula hanya dijanjikan pada tujuan/kisi-kisi); sifat diagonal dikembangkan (contoh soal resmi memakainya); butir layang-layang dan konvensi nama paling khusus ditambah; contoh ditulis ulang dalam format tiga tahap; latihan dibertingkat dengan kunci terpisah; catatan materi awal dipertahankan ringkas mengikuti pola §30.40, tanpa peta provenance per unsur HTML. |
 | 3. Bagaimana menyelesaikannya? | PASS | 7 contoh dan 18 latihan/kunci dihitung ulang independen: ketaksamaan segitiga (5+5>8; 7+7>10; 6+6>9), jumlah sudut (35+55+90; 40+50+90; 60×3; 45+45+90), eliminasi opsi pada soal sifat, dan penyusunan potongan (persegi→dua segitiga; setengah puturan→jajar genjang; dibalik pada kaki→segitiga sama kaki). |
 | 4. Apa prasyaratnya? | PASS | Tabel prasyarat bertingkat + diagnostik per baris + 3 pertanyaan diagnostik awal (§3). |
-| 5. Bagaimana menjelaskannya? | PASS | Naskah guru, urutan mengajar enam langkah, dan pertanyaan pemandu (§5); bahasa siswa konsisten satu istilah per konsep. |
+| 5. Bagaimana menjelaskannya? | PASS | Naskah guru, urutan mengajar enam langkah, dan pertanyaan pemandu (§5); bahasa murid konsisten satu istilah per konsep. |
 | 6. Seberapa jauh batas soalnya? | PASS | Matriks §11 memisahkan batas TKA resmi, CP, desain inti, dan pengayaan; tiga dimensi dinyatakan “Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa”. Batas bab memisahkan 2.2, 2.6, 2.7. |
 | 7. Apakah cara cepatnya sahih? | PASS | Pola “tandai→cocokkan→pilih nama terjamin” dan trik 180° dilengkapi dasar matematis, syarat, batas, kontra-contoh, alternatif, dan cek (§7); head-to-head enam aspek diakhiri keputusan metode utama/tidak direkomendasikan. |
 | 8. Apakah klaim pedagogis dapat dipertanggungjawabkan? | PASS | Desk review atas koherensi representasi, contoh kerja, latihan bertingkat, remediasi, dan jenjang; sumber pedagogi dikutip sesuai fungsinya; tidak ada klaim empiris. Pengecualian nonkritis: dokumen Panduan Matematika 2025 tidak dapat diakses ulang saat audit (server tidak merespons); klaim penempatan Fase B tidak bergantung padanya karena diverifikasi langsung dari CP. |
@@ -402,7 +402,7 @@ Jika belum PASS: kembali ke benda konkret — kartu bangun, guntingan, kertas be
 | 4. Definisi/notasi/domain/stimulus | PASS | Definisi penentu–akibat untuk enam segiempat; konvensi sama kaki, trapesium, dan nama paling khusus dinyatakan; semua stimulus berupa data lengkap dalam teks. |
 | 5. Prosedur dan jawaban antara | PASS | Setiap contoh memuat DITANYAKAN, DIKETAHUI, tiga langkah, jawaban antara, satuan, dan cek. |
 | 6. Prasyarat/diagnostik | PASS | Tabel empat tingkat, diagnostik per baris, tiga pertanyaan awal, jalur remediasi. |
-| 7. Penjelasan siswa/naskah guru | PASS | Naskah guru, urutan mengajar, pertanyaan pemandu, bahasa langsung. |
+| 7. Penjelasan murid/naskah guru | PASS | Naskah guru, urutan mengajar, pertanyaan pemandu, bahasa langsung. |
 | 8. Batas kompleksitas | PASS | Matriks §11 memisahkan empat lapis batas; klaim batas resmi hanya bila tercantum di matriks. |
 | 9. Strategi dan alternatif | PASS | Metode utama (daftar sifat), alternatif (hitung sisi untuk segi banyak), yang tidak direkomendasikan (tebak rupa), beserta syarat dan kontra-contoh. |
 | 10. Variasi rutin/aplikasi/batas/transfer | PASS | Fondasi (1–6), aplikasi (7–13), penalaran/transfer (14–18); kontra-contoh dan data parsial tersedia. |
@@ -414,7 +414,7 @@ Jika belum PASS: kembali ke benda konkret — kartu bangun, guntingan, kertas be
 ## 17. Catatan batas dan status
 
 - Seluruh contoh dan latihan adalah simulasi Les Cadas, bukan soal resmi TKA. Pengecualian label: Contoh 6 dan Latihan 14 adalah adaptasi contoh resmi dan diberi label demikian; contoh resmi TKA dirujuk polanya pada §1, tidak disalin kata per kata sebagai butir milik naskah.
-- Status LULUS AUDIT DESAIN menyatakan kelayakan isi dan desain berdasarkan desk review dan perhitungan ulang; bukan klaim efektivitas empiris atau hasil uji siswa.
+- Status LULUS AUDIT DESAIN menyatakan kelayakan isi dan desain berdasarkan desk review dan perhitungan ulang; bukan klaim efektivitas empiris atau hasil uji murid.
 - Semua stimulus berupa data lengkap di dalam teks (panjang sisi, besar sudut, daftar sifat, deskripsi potongan); tidak ada butir yang bergantung pada gambar berskala. Aset ilustrasi terpisah untuk produksi visual belum dibuat; bukan syarat kelulusan desain.
 - HTML sumber tidak diubah; tidak ada branch selain main, H5P, deployment, atau cloud provisioning.
 
