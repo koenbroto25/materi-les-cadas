@@ -435,3 +435,9 @@ Pemeriksaan anti-ambigu: nilai kotak konsisten, satuan koin seragam, tanda opera
 - **Tindakan/revisi:** tidak ada perubahan matematika; catatan ini ditambahkan untuk menjaga keterlacakan lintas bab.
 - **Verifikasi:** file diambil dari branch `main` dan dibandingkan dengan ACUAN-UTAMA §30.32.8–§30.32.9 dan §30.52–§30.55.
 - **Commit:** dicatat pada log commit cross-audit.
+
+
+### Pemeriksaan siklus lanjutan — 31 Desember 2026
+- **Status:** PEMERIKSAAN TERARAH / PARTIAL — catatan ini tidak menggantikan audit ulang seluruh butir.
+- Pemeriksaan representatif: Contoh 3–7 (x=8; x=6; x=15; umur 10/15; identitas/kontradiksi), latihan 8–20, termasuk konteks bilangan cacah pada latihan 19 dan model 2p+3.000=17.000 pada latihan 20. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang setiap butir 1–20.
+- **Batas:** contoh, latihan, transfer, opsi, dan kunci yang tidak disebut eksplisit belum boleh dianggap sudah dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
