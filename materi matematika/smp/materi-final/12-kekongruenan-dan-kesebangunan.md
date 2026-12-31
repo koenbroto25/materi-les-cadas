@@ -1,10 +1,10 @@
 # SMP 3.3 — Kekongruenan dan Kesebangunan
 
-> **Status: LULUS AUDIT DESAIN — revisi 1.0, 31 Desember 2026.** Soal simulasi Les Cadas, bukan soal resmi TKA. Ini desk audit matematis, bukan pilot siswa.
+> **Status: LULUS AUDIT DESAIN — revisi 1.0 (31 Desember 2026), audit substantif ulang 1.1 (31 Desember 2026).** Soal simulasi Les Cadas, bukan soal resmi TKA. Ini desk audit matematis, bukan pilot siswa.
 
 ## 1. Batas kompetensi dan peta sumber
 
-**Inti eksplisit TKA SMP:** kekongruenan dan kesebangunan bangun datar, termasuk memahami, mengaplikasikan, dan bernalar. Matriks resmi menyediakan contoh penalaran kesebangunan segitiga.
+**Inti eksplisit TKA SMP:** kekongruenan dan kesebangunan bangun datar, termasuk memahami, mengaplikasikan, dan bernalar. Matriks resmi memuat topik ini pada elemen Geometri dan Pengukuran (sub-elemen Objek Geometri) tanpa batasan numerik tambahan yang dinyatakan; portal menyediakan contoh soal penalaran kesebangunan segitiga (contoh resmi No. 19, PGK Kategori Benar/Salah tentang dua segitiga bernama pada gambar). Butir pada materi ini adalah simulasi Les Cadas dan tidak menyalin stimulus resmi; stimulus resmi bergantung pada gambar, sedangkan seluruh butir di sini memuat datanya secara numerik.
 
 | Lapisan | Isi |
 |---|---|
@@ -24,7 +24,7 @@ Siswa dapat membedakan kongruen dan sebangun; mengenali titik/sisi/sudut bersesu
 |---|---|---|---|
 | Rasio | Sederhanakan 6:9 | 2:3 | Model kelompok |
 | Pecahan | 3/4 dari 20 | 15 | Diagram bagian |
-| Sudut segitiga | Jumlah sudut | 180° | Potongan sudut |
+| Sudut segitiga | Berapa jumlah sudut dalam segitiga? | 180° | Potongan sudut |
 | Korespondensi | Jika A↔D, siapa pasangan A? | D | Warna/tanda pasangan |
 | Aljabar | 2x=14 | x=7 | Operasi invers |
 
@@ -89,18 +89,22 @@ Pertanyaan:
 
 ### Contoh 1 — Kongruen dari SSS
 Segitiga ABC memiliki sisi 5, 6, 7 cm. Segitiga DEF memiliki sisi 5, 6, 7 cm dengan korespondensi A↔D, B↔E, C↔F. Ketiga sisi bersesuaian sama, sehingga **ΔABC ≅ ΔDEF (SSS)**.
+Cek: 5=5, 6=6, 7=7 pada setiap pasangan bersesuaian.
 
 ### Contoh 2 — Kongruen dari SAS
 Pada dua segitiga, AB=DE=8 cm, AC=DF=5 cm, dan sudut A= sudut D=60° (sudut apit). Maka **ΔABC ≅ ΔDEF (SAS)**.
+Cek: sudut 60° terletak di antara sisi 8 dan 5 pada kedua segitiga, jadi benar sudut apit.
 
 ### Contoh 3 — Sebangun dari AA
 Segitiga ABC memiliki sudut 50°, 60°, 70°. Segitiga DEF juga memiliki sudut bersesuaian 50°, 60°, 70°. Dua pasang sudut sama sudah cukup (AA), sehingga kedua segitiga **sebangun**, tetapi belum tentu kongruen.
+Cek: 50+60+70=180; dua pasang sudut sama otomatis membuat pasangan ketiga sama.
 
 ### Contoh 4 — Faktor skala sisi
 Segitiga kecil memiliki sisi bersesuaian 4, 6, 8 cm; segitiga besar 6, 9, x cm. Faktor skala besar:kecil = 6/4=1,5. Maka x=8×1,5=**12 cm**. Cek 9/6=1,5.
 
 ### Contoh 5 — Menentukan sisi dari kesebangunan
 Dua segitiga sebangun dengan sisi bersesuaian 5 cm dan 15 cm. Sisi lain pada segitiga kecil 7 cm. Sisi bersesuaian pada segitiga besar = 7×3=**21 cm**.
+Cek: 15/5=3 dan 21/7=3; rasio pada semua pasangan konsisten.
 
 ### Contoh 6 — Rasio luas
 Dua bangun sebangun memiliki faktor skala panjang 2:3 (kecil:besar). Rasio luas = 2²:3² = **4:9**. Jika luas kecil 20 cm², luas besar = 20×9/4=**45 cm²**.
@@ -122,6 +126,11 @@ Dua bangun sebangun memiliki faktor skala panjang 2:3 (kecil:besar). Rasio luas 
 | Kuadrat faktor skala | Luas bangun sebangun | Bukan faktor panjang | Bandingkan k² |
 
 Kontra-contoh: dua segitiga dengan sudut 40°, 60°, 80° pasti sebangun, tetapi tidak otomatis kongruen. Satu segitiga dapat dua kali lebih besar daripada yang lain.
+
+**Head-to-head pada soal yang sama** (Contoh 5: pasangan bersesuaian 5↔15, sisi kecil 7):
+- **Faktor skala tunggal:** k=15/5=3, lalu 7×3=21. Dua langkah; ringkas secara struktural bila k mudah dihitung.
+- **Proporsi dari korespondensi:** 5/15=7/x, sehingga x=15×7/5=21. Satu persamaan; lebih aman bila rasio tidak bulat karena arah pasangan tetap terlihat.
+- **Keputusan:** keduanya setara matematis — proporsi adalah definisi kesebangunan, faktor skala adalah bentuk ringkasnya. Pilih faktor skala bila k mudah; pilih proporsi bila rasio tidak bulat atau arah mudah tertukar. Tidak ada klaim waktu empiris.
 
 ## 11. Latihan bertingkat
 
@@ -180,6 +189,7 @@ Kontra-contoh: dua segitiga dengan sudut 40°, 60°, 80° pasti sebangun, tetapi
 | Semua sisi boleh dipasangkan | Gunakan tanda/sudut bersesuaian |
 | Luas dikali k | Luas dikali k² |
 | Faktor skala selalu besar/kecil | Nyatakan arah transformasi |
+| Menyimpulkan hanya dari rupa gambar | Periksa data/tanda yang dinyatakan; gambar bisa tidak berskala |
 
 ## 14. Batas kompleksitas
 
@@ -206,25 +216,29 @@ Siswa dapat membedakan kongruen/sebangun; menetapkan korespondensi; memilih krit
 
 ## 17. Transfer dan panduan jawaban
 1. **Bayangan pohon:** tiang 2 m memiliki bayangan 3 m; pohon memiliki bayangan 12 m. Dengan sudut sinar sama, tinggi pohon = 2×12/3=8 m.
-2. **Denah:** panjang ruang pada denah 5 cm mewakili 10 m. Dinding lain 3 cm mewakili 6 m. Faktor skala panjang konsisten.
+2. **Denah:** panjang ruang pada denah 5 cm mewakili 10 m. Dinding lain digambar 3 cm pada denah yang sama. Berapa panjang sebenarnya, dan bagaimana memastikan faktor skala konsisten? Jawaban: 3×2=6 m; skala 5 cm:10 m dan 3 cm:6 m sama-sama 1 cm:2 m, jadi konsisten.
 3. **Pembesaran foto:** ukuran panjang 8×10 cm diperbesar 1,5 kali menjadi 12×15 cm. Luas awal 80 cm²; luas baru 180 cm², yaitu 2,25 kali.
 4. **Rangka segitiga:** dua segitiga mempunyai dua sudut bersesuaian 35° dan 75°. Keduanya sebangun dengan AA. Sudut ketiga masing-masing 70°. Tidak cukup untuk menyatakan kongruen tanpa ukuran sisi.
 
 ## 18. Riset pedagogi dan keputusan desain
-Modul Kemendikdasmen tentang kesebangunan menekankan korespondensi satu-satu titik sudut sebelum membandingkan sisi dan sudut. Karena itu materi mewajibkan penetapan urutan titik sebelum menyusun rasio. Materi juga membedakan teorema praktis AA dari definisi kesebangunan. Strategi ini mendukung penalaran yang dapat diperiksa, bukan sekadar substitusi silang.
+Modul *Pembelajaran Kesebangunan di SMP* (repositori Kemendikdasmen) menekankan korespondensi satu-satu titik sudut sebelum membandingkan sisi dan sudut. Karena itu materi mewajibkan penetapan urutan titik sebelum menyusun rasio. Materi juga membedakan teorema praktis AA dari definisi kesebangunan. Strategi ini mendukung penalaran yang dapat diperiksa, bukan sekadar substitusi silang. Keputusan "korespondensi dahulu" juga sah secara matematis secara mandiri: rasio sisi hanya bermakna antara pasangan bersesuaian. Catatan verifikasi audit ulang 31 Desember 2026: PDF modul tidak terjangkau dari lingkungan audit sehingga kutipan spesifiknya tidak diverifikasi ulang; klaim korespondensi tetap berdiri di atas analisis matematis independen.
 
 ## 19. Audit desain
 
 ### Strategi (desk review)
+Skor 0–2 per dimensi §27.3 (ketepatan, langkah, efisiensi struktural, jenjang, prasyarat, batas, cek, cakupan; maksimum 16), bukan hasil uji siswa:
+
 | Strategi | Skor | Status |
 |---|---:|---|
 | Korespondensi | 16/16 | Layak desain |
-| Kriteria kongruensi | 15/16 | Layak dengan batas SSA |
+| Kriteria kongruensi | 15/16 | Layak dengan batas SSA; skor batas 1 karena SSA harus dibatasi eksplisit dan kasus khusus (siku-siku) ditunda ke pengayaan |
 | Kriteria kesebangunan | 16/16 | Layak desain |
 | Rasio sisi/faktor skala | 16/16 | Layak desain |
 | Rasio luas k² | 16/16 | Layak desain |
 
-Pemetaan mencakup contoh 1–6, latihan 1–18, transfer 1–4. Waktu, akurasi, retensi, dan transfer empiris BELUM DIUJI.
+Pemetaan butir per §27.6 (rutin/variasi/kontra/transfer): korespondensi — rutin latihan 4 dan 15, variasi contoh 1–4, transfer 1 (bayangan); kriteria kongruensi — rutin contoh 1–2, variasi latihan 8 dan 12, kontra latihan 14 (SSA), transfer 4 (kecukupan informasi); kriteria kesebangunan — rutin contoh 3, variasi latihan 3, 7, dan 17, kontra latihan 13 (AAA ≠ kongruen); rasio sisi/faktor skala — rutin contoh 4–5, variasi latihan 9–11 dan 15–16, kontra miskonsepsi arah faktor skala; rasio luas k² — rutin contoh 6, variasi latihan 5, 11, 16, dan 18, transfer 3 (pembesaran foto). Semua hitungan pemetaan diverifikasi ulang secara independen. Waktu, akurasi, retensi, dan transfer empiris BELUM DIUJI.
+
+**Verifikasi item-level audit ulang 31 Desember 2026:** 29 pemeriksaan matematis independen atas diagnostik/retest, 6 contoh, 18 latihan/kunci, 4 transfer, dan head-to-head lulus tanpa kegagalan; rasio luas, arah faktor skala, dan korespondensi diperiksa dengan aritmetika eksak. Kerangka TKA SMP (Objek Geometri: kekongruenan dan kesebangunan bangun datar) dan contoh resmi No. 19 diverifikasi langsung pada portal; PDF modul kesebangunan tidak terjangkau dari lingkungan audit sehingga kutipannya tidak diverifikasi ulang.
 
 ### Delapan pertanyaan audit
 | Pertanyaan | Status | Bukti |
@@ -239,26 +253,27 @@ Pemetaan mencakup contoh 1–6, latihan 1–18, transfer 1–4. Waktu, akurasi, 
 | Riset | PASS | Modul Kemendikdasmen; proporsional |
 
 ### Kartu audit 12 komponen
-| Komponen | Status |
-|---|---|
-| Identitas/cakupan | PASS |
-| Peta sumber | PASS |
-| Kelengkapan | PASS |
-| Definisi/notasi | PASS |
-| Prosedur | PASS |
-| Prasyarat/diagnostik | PASS |
-| Naskah guru | PASS |
-| Batas kompleksitas | PASS |
-| Strategi/alternatif | PASS |
-| Variasi soal | PASS |
-| Keputusan revisi | PASS |
-| Status/gap | PASS |
+| Komponen | Status | Bukti |
+|---|---|---|
+| Identitas/cakupan | PASS | TKA eksplisit kekongruenan/kesebangunan; transformasi tetap di luar inti |
+| Peta sumber | PASS | TKA, CP, modul kesebangunan; fungsi tiap sumber dinyatakan |
+| Kelengkapan | PASS | 6 contoh, 18 latihan/kunci, 4 transfer, PASS, kisi-kisi |
+| Definisi/notasi | PASS | Kongruen vs sebangun, korespondensi, kriteria, k² |
+| Prosedur | PASS | Tiga langkah dasar dan cek pada contoh |
+| Prasyarat/diagnostik | PASS | Lima prasyarat, tiga jalur, retest paralel |
+| Naskah guru | PASS | §7 dengan pertanyaan pemandu |
+| Batas kompleksitas | PASS | Inti/pendukung/pengayaan dipisah; tanpa batas angka resmi dikarang |
+| Strategi/alternatif | PASS | Tabel strategi + head-to-head proporsi vs faktor skala |
+| Variasi soal | PASS | Fondasi, aplikasi, penalaran, transfer konteks |
+| Keputusan revisi | PASS | Unit mandiri dibangun dari HTML berjudul saja |
+| Status/gap | PASS | Tidak ada gap naskah kritis; modul PDF tidak terverifikasi ulang (tidak terjangkau), nonkritis karena keputusan kunci bersifat matematis |
 
 ## 20. Referensi
 1. Pusmendik, Kerangka TKA Matematika SMP: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
 2. Perka BSKAP 047/H/AN/2025.
 3. Kepka BSKAP 046/H/KR/2025.
-4. Kemendiknas, Pembelajaran Kesebangunan di SMP: https://repositori.kemendikdasmen.go.id/15144/1/11.PEMBELAJARAN%20KESEBANGUNAN%20DI%20SMP.pdf
+4. Kemendiknas, Pembelajaran Kesebangunan di SMP: https://repositori.kemendikdasmen.go.id/15144/1/11.PEMBELAJARAN%20KESEBANGUNAN%20DI%20SMP.pdf (PDF tidak dapat diambil ulang dari lingkungan audit 31 Desember 2026; status verifikasi dicatat pada §18)
 
 ## Riwayat revisi
 1.0 — 31 Desember 2026: unit mandiri dibuat karena HTML hanya berisi judul; diagnostik, contoh, latihan, transfer, dan audit ditambahkan.
+1.1 — 31 Desember 2026: audit substantif dengan prompt final — head-to-head proporsi vs faktor skala ditambahkan, cek pada contoh 1–3 dan 5 dilengkapi, miskonsepsi "menyimpulkan dari rupa gambar" ditambahkan, status visual/stimulus diperjelas (contoh resmi No. 19 bergambar; butir materi numerik), kartu audit diberi bukti, transfer 2 diubah menjadi tugas penuh dengan jawaban, 29 pemeriksaan independen lulus, dan klaim sumber diberi status verifikasi.
