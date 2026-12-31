@@ -4,7 +4,7 @@
 **Branch kerja:** `main` saja  
 **Lokasi materi:** `materi matematika/sd/materi-final/`  
 **Tanggal dokumen:** 31 Desember 2026  
-**Status dokumen:** CROSS-AUDIT MATEMATIKA TERTULIS 15/15 TERCATAT; REKONSILIASI KONSEP LINTAS MATERI; GAP PENERIMAAN LAIN MASIH TERBUKA  
+**Status dokumen:** REKONSILIASI TKA/CP 15/15 PASS; MATEMATIKA TERTULIS 15/15 PASS (NON-BLIND); PEDAGOGI 14/15 PASS + 1 HOLD; EDITORIAL PARTIAL; ACCEPTANCE AKHIR HOLD  
 **Status acceptance SD:** HOLD / BELUM DITETAPKAN
 
 ---
@@ -37,21 +37,21 @@ Direktori `materi matematika/sd/materi-final/` saat penyusunan dokumen berisi 15
 
 | No. | Materi | File | Status audit dalam dokumen ini |
 |---:|---|---|---|
-| 01 | Pecahan Senilai | `01-pecahan-senilai.md` | Belum direkonsiliasi ulang |
-| 02 | Perbandingan dan Pengurutan Pecahan | `02-perbandingan-dan-pengurutan-pecahan.md` | Belum diaudit |
-| 03 | Relasi Bentuk Pecahan | `03-relasi-bentuk-pecahan.md` | Belum diaudit |
-| 04 | Operasi Bilangan Cacah | `04-operasi-bilangan-cacah.md` | Belum diaudit |
-| 05 | Operasi Bilangan Pecahan | `05-operasi-bilangan-pecahan.md` | Belum diaudit |
-| 06 | KPK, FPB, dan Faktor | `06-kpk-fpb-dan-faktor.md` | Belum diaudit |
-| 07 | Bangun Datar | `07-bangun-datar.md` | Belum diaudit |
-| 08 | Bangun Ruang dan Visualisasi | `08-bangun-ruang-dan-visualisasi.md` | Belum diaudit |
-| 09 | Satuan Panjang | `09-satuan-panjang.md` | Belum diaudit |
-| 10 | Satuan Volume dan Berat | `10-satuan-volume-dan-berat.md` | Belum diaudit |
-| 11 | Waktu dan Kecepatan | `11-waktu-dan-kecepatan.md` | Belum diaudit |
-| 12 | Keliling, Luas, dan Volume | `12-keliling-luas-dan-volume.md` | Belum diaudit |
-| 13 | Sudut dan Penaksiran | `13-sudut-dan-penaksiran.md` | Belum diaudit |
-| 14 | Penyajian Data | `14-penyajian-data.md` | Belum diaudit |
-| 15 | Interpretasi Data | `15-interpretasi-data.md` | Belum diaudit |
+| 01 | Pecahan Senilai | `01-pecahan-senilai.md` | Item-level PASS; status akhir pada §32 |
+| 02 | Perbandingan dan Pengurutan Pecahan | `02-perbandingan-dan-pengurutan-pecahan.md` | Item-level PASS; status akhir pada §32 |
+| 03 | Relasi Bentuk Pecahan | `03-relasi-bentuk-pecahan.md` | Item-level PASS; status akhir pada §32 |
+| 04 | Operasi Bilangan Cacah | `04-operasi-bilangan-cacah.md` | Item-level PASS; status akhir pada §32 |
+| 05 | Operasi Bilangan Pecahan | `05-operasi-bilangan-pecahan.md` | Item-level PASS; status akhir pada §32 |
+| 06 | KPK, FPB, dan Faktor | `06-kpk-fpb-dan-faktor.md` | Item-level PASS; status akhir pada §32 |
+| 07 | Bangun Datar | `07-bangun-datar.md` | Item-level PASS; status akhir pada §32 |
+| 08 | Bangun Ruang dan Visualisasi | `08-bangun-ruang-dan-visualisasi.md` | Item-level PASS; status akhir pada §32 |
+| 09 | Satuan Panjang | `09-satuan-panjang.md` | Item-level PASS; status akhir pada §32 |
+| 10 | Satuan Volume dan Berat | `10-satuan-volume-dan-berat.md` | Item-level PASS; status akhir pada §32 |
+| 11 | Waktu dan Kecepatan | `11-waktu-dan-kecepatan.md` | Item-level PASS; status akhir pada §32 |
+| 12 | Keliling, Luas, dan Volume | `12-keliling-luas-dan-volume.md` | Item-level PASS; status akhir pada §32 |
+| 13 | Sudut dan Penaksiran | `13-sudut-dan-penaksiran.md` | Item-level PASS; status akhir pada §32 |
+| 14 | Penyajian Data | `14-penyajian-data.md` | Item-level PASS; status akhir pada §32 |
+| 15 | Interpretasi Data | `15-interpretasi-data.md` | Item-level PASS; status akhir pada §32 |
 
 **Catatan khusus materi 01:** terdapat file prompt audit khusus dan materi 01 berstatus `LULUS AUDIT DESAIN — 30 Desember 2026`. Status tersebut diperlakukan sebagai bukti audit terdahulu yang harus dipetakan dan diverifikasi ruang lingkupnya; bukan otomatis menjadi hasil cross-audit 15 materi. Jangan mengulang pemeriksaan yang sudah memiliki bukti memadai, tetapi jangan pula menganggap seluruh item sudah lolos tanpa memeriksa catatan dan cakupan buktinya.
 
@@ -183,51 +183,51 @@ Prioritas awal:
 3. Dahulukan temuan yang dapat mengubah jawaban/kunci, membuat soal ambigu, atau mengajarkan konsep keliru.
 4. Setelah itu tutup gap kurikulum, pedagogi, stimulus, dan editorial.
 
-## 10. Register temuan
+## 10. Register temuan — hasil cross-audit akhir
 
-| ID | Materi | Temuan | Dampak | Tindakan | Status |
+| ID | Area | Temuan / hasil | Dampak | Tindakan / keputusan | Status |
 |---|---|---|---|---|---|
-| — | — | Belum ada temuan cross-audit yang dicatat dalam dokumen ini. | — | Audit belum dimulai. | OPEN / NOT ASSESSED |
+| SD-CA-001 | Cakupan TKA | 15/15 materi dipetakan ke matriks resmi tiga elemen TKA SD; tidak ditemukan topik inti yang tidak memiliki materi pasangan. | Tinggi | Pemetaan dan batas pengayaan dicatat pada §28. | PASS |
+| SD-CA-002 | CP dan fase | Fase B/C digunakan untuk prasyarat dan urutan belajar, tidak dijadikan batas maksimum TKA. | Tinggi | Rekonsiliasi sumber resmi dan fase dicatat pada §§27–28. | PASS |
+| SD-CA-003 | Pedagogi materi 04 | Materi 04 belum memiliki diagnostik prasyarat, gerbang PASS siswa, dan langkah remediasi terstruktur seperti standar audit. | Sedang | Perlu revisi materi final 04 sebelum acceptance penuh. Materi final tidak diubah dalam sesi ini. | HOLD |
+| SD-CA-004 | Editorial lintas materi | Istilah “murid” dan “siswa” digunakan bergantian; materi 15 menggunakan “siswa” secara konsisten, sementara materi lain bercampur. | Rendah | Tetapkan “murid” sebagai istilah baku mengikuti bahasa CP resmi; normalisasi perlu diterapkan pada materi final. | PARTIAL |
+| SD-CA-005 | Provenance sumber HTML lama | Kesetaraan byte dan provenance lengkap HTML sumber lama tidak dibuktikan pada audit ini. | Rendah | Tidak dipakai sebagai dasar klaim cakupan normatif atau penerimaan isi final; catatan batas tetap dipertahankan. | NON-BLOCKING / NOT VERIFIED |
+| SD-CA-006 | Matematika dan kunci | Catatan item-level 15/15 konsisten pada pemeriksaan tertulis yang telah direkam. Seluruhnya non-blind karena kunci telah terlihat. | Tinggi | Pertahankan label NON-BLIND; jangan klaim blind audit. | PASS — NON-BLIND |
+| SD-CA-007 | Konsistensi antarmateri | Definisi, satuan, operasi, prasyarat, dan pembagian topik utama 01–15 konsisten pada titik silang yang dicatat. | Sedang | Ringkasan pada §24.2 dan §28. | PASS |
+| SD-CA-008 | Pasangan prompt audit | 15/15 prompt audit berpasangan dengan materi final bernomor/topik yang tepat. | Sedang | Bukti inventaris pada §24.1. | PASS |
 
-Jangan menafsirkan tabel kosong sebagai “tidak ada masalah”.
+## 11. Status per materi — ringkasan terkini
 
-## 11. Status per materi
+| Materi | Matematika tertulis | TKA/CP | Pedagogi | Editorial | Acceptance |
+|---|---|---|---|---|---|
+| 01 Pecahan Senilai | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
+| 02 Perbandingan dan Pengurutan Pecahan | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
+| 03 Relasi Bentuk Pecahan | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
+| 04 Operasi Bilangan Cacah | PASS — non-blind | PASS | HOLD — diagnostik/PASS/remediasi belum lengkap | PARTIAL — istilah siswa/murid | HOLD |
+| 05 Operasi Bilangan Pecahan | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
+| 06 KPK, FPB, dan Faktor | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
+| 07 Bangun Datar | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
+| 08 Bangun Ruang dan Visualisasi | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
+| 09 Satuan Panjang | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
+| 10 Satuan Volume dan Berat | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
+| 11 Waktu dan Kecepatan | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
+| 12 Keliling, Luas, dan Volume | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
+| 13 Sudut dan Penaksiran | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
+| 14 Penyajian Data | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
+| 15 Interpretasi Data | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
 
-| Materi | Inventaris item | Matematika | Opsi/kunci | Kurikulum | Pedagogi | Editorial | Keputusan |
-|---|---|---|---|---|---|---|---|
-| 01 Pecahan Senilai | Belum direkonsiliasi | Bukti terdahulu perlu dipetakan | Bukti terdahulu perlu dipetakan | Perlu pemetaan | Perlu pemetaan | Perlu pemetaan | HOLD cross-audit |
-| 02 Perbandingan dan Pengurutan Pecahan | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
-| 03 Relasi Bentuk Pecahan | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
-| 04 Operasi Bilangan Cacah | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
-| 05 Operasi Bilangan Pecahan | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
-| 06 KPK, FPB, dan Faktor | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
-| 07 Bangun Datar | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
-| 08 Bangun Ruang dan Visualisasi | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
-| 09 Satuan Panjang | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
-| 10 Satuan Volume dan Berat | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
-| 11 Waktu dan Kecepatan | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
-| 12 Keliling, Luas, dan Volume | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
-| 13 Sudut dan Penaksiran | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
-| 14 Penyajian Data | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
-| 15 Interpretasi Data | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
+**Interpretasi:** PASS pada matematika tertulis dan cakupan kurikulum tidak otomatis menjadi acceptance akhir. Satu gap pedagogi materi 04 dan normalisasi editorial lintas materi masih terbuka.
 
-## 12. Sumber dan acuan
+## 12. Sumber dan acuan yang benar-benar diverifikasi
 
-Gunakan sumber primer resmi untuk klaim normatif. Saat audit dilaksanakan, catat judul, penerbit, tahun/versi, URL, bagian yang benar-benar dibaca, temuan relevan, dan batas penggunaannya.
+1. **Peraturan Kepala BSKAP Nomor 047/H/AN/2025**, *Kerangka Asesmen Tes Kemampuan Akademik Jenjang SD/MI/Sederajat dan SMP/MTs/Sederajat*, ditetapkan 24 Juli 2025. Dibaca pada salinan PDF resmi Pusmendik; bagian II untuk bentuk soal dan bagian III untuk muatan, kompetensi, serta matriks SD. URL: https://pusmendik.kemendikdasmen.go.id/tka/page/download_file/990684_47
+2. **Portal Kerangka TKA Matematika SD/MI Pusmendik**, diperiksa pada sesi cross-audit ini. Matriks saat ini menampilkan tiga elemen (Bilangan, Geometri dan Pengukuran, Data) serta rincian sub-elemen SD. URL: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
+3. **Keputusan Kepala BSKAP Nomor 046/H/KR/2025**, *Capaian Pembelajaran pada Pendidikan Anak Usia Dini, Jenjang Pendidikan Dasar, dan Jenjang Pendidikan Menengah*. Salinan resmi dibaca untuk CP Matematika Fase B dan C. URL: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
+4. **Panduan Mata Pelajaran Matematika Fase A–F dan Fase F Tingkat Lanjut**, BSKAP/Pusat Kurikulum dan Pembelajaran, 2025. Bagian CP Fase B/C dan bagian pemetaan materi esensial digunakan untuk menguji prasyarat, urutan, serta kedalaman. URL: https://repositori.kemendikdasmen.go.id/33608/1/5.%20Final%20Panduan%20Mata%20Pelajaran%20Matematika_12_09_2025_Revisi%203.pdf
+5. **Siaran Pers Kemendikdasmen Nomor 520/sipers/A6/VI/2026**, 23 Juni 2026. Menegaskan perubahan CP 2026 hanya pada Agama dan Budi Pekerti; CP mata pelajaran lain tetap mengacu pada Kepka 046/H/KR/2025. URL: https://www.kemendikdasmen.go.id/siaran-pers/15636-capaian-pembelajaran-baru-telah-terbit-yang-berubah-hanya-mata-pelajaran-agama-dan-budi-pekerti
+6. **Acuan internal:** `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md` dan `materi matematika/rangkuman materi tka matematika SD.html`. Dipakai sebagai sumber histori/desain internal, bukan pengganti sumber normatif pemerintah.
 
-Acuan internal yang telah teridentifikasi:
-- `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`
-- `materi matematika/rangkuman materi tka matematika SD.html` (sumber internal; jangan diubah tanpa persetujuan).
-- `materi matematika/sd/prompt-audit/01-prompt-audit-pecahan-senilai.md` (prompt audit khusus materi 01).
-
-Acuan eksternal yang harus diverifikasi dan dibaca pada tahap audit:
-- Sumber resmi Pusmendik/TKA SD yang berlaku untuk kerangka dan bentuk asesmen.
-- Peraturan/ketentuan BSKAP yang berlaku terkait TKA SD.
-- CP Matematika SD/MI yang berlaku untuk prasyarat dan perkembangan kompetensi.
-- Panduan Mata Pelajaran Matematika yang berlaku.
-- Sumber pedagogi tepercaya (misalnya IES/WWC/EEF) hanya untuk mendukung keputusan desain pembelajaran, bukan menetapkan cakupan resmi TKA.
-
-Daftar ini adalah daftar target verifikasi, bukan pernyataan bahwa semua sumber telah dibaca pada penyusunan dokumen.
+**Pemisahan fungsi sumber:** TKA menentukan apa yang dinilai; CP menentukan capaian fase; Panduan membantu menafsirkan urutan dan implementasi pembelajaran. Panduan pedagogi internasional yang dikutip dalam naskah individual hanya pendukung desain, bukan sumber cakupan resmi Indonesia.
 
 ## 13. Riwayat perubahan
 
@@ -1059,10 +1059,10 @@ Semua 15 materi sekarang memiliki catatan item-level di dokumen ini. Hitungan la
 2. **Konsistensi lintas materi:** PASS pada hubungan konsep dan satuan yang tercatat pada §24.2.
 3. **Pasangan prompt audit:** PASS inventaris 15/15 pada §24.1.
 
-5. **Batas yang belum diuji:** kesetaraan/provenance byte HTML sumber lama. Materi teks tidak diuji sebagai pilot kepada siswa.
+5. **Batas bukti non-blocking:** kesetaraan/provenance byte HTML sumber lama tidak diuji dan materi tidak diuji sebagai pilot siswa; keduanya tidak dipakai untuk menyatakan capaian belajar empiris.
 6. **Tidak ada revisi materi final:** semua blob SHA 15 materi yang di-fetch ulang tetap identik dengan snapshot §18.2. Perubahan sesi ini hanya pada dokumen cross-audit.
 
-**Status akhir:** **ITEM-LEVEL CROSS-AUDIT MATEMATIKA 15/15 = PASS (NON-BLIND)**. **CROSS-AUDIT KESELURUHAN = BELUM SELESAI / HOLD** sampai seluruh gap kurikulum, pedagogi, editorial, dan provenance yang relevan ditutup. Jangan menyamakan PASS matematika tertulis dengan acceptance keseluruhan atau hasil belajar siswa.
+**Status item-level:** **15/15 PASS (NON-BLIND)**. Status acceptance akhir diperbarui pada §32.
 
 
 ## 25. Tambahan rekonsiliasi tantangan transfer materi 09
@@ -1078,3 +1078,191 @@ Pada pemeriksaan lanjutan, bagian **Tantangan transfer** materi 09 direkonsilias
 **Koreksi kelengkapan ledger:** baris rekap materi 09 pada §24.4 kini menyebut 12 latihan utama dan 3 tantangan transfer. Ketiganya konsisten; status materi 09 tetap **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis.
 
 
+
+
+## 27. Rekonsiliasi acuan resmi TKA, CP, dan status keberlakuan
+
+### 27.1 Status sumber pada tanggal audit
+
+- Perka BSKAP 047/H/AN/2025 adalah kerangka asesmen SD/MI dan SMP/MTs yang dibaca langsung dari salinan resmi Pusmendik. Portal Kerangka TKA SD Pusmendik yang aktif saat pemeriksaan masih menampilkan matriks tiga elemen SD yang sama.
+- CP Matematika tetap mengacu pada Kepka BSKAP 046/H/KR/2025. Siaran Pers Kemendikdasmen 23 Juni 2026 menyatakan perubahan CP 2026 hanya mencakup Agama dan Budi Pekerti; mata pelajaran lain tidak berubah.
+- Panduan Mata Pelajaran Matematika 2025 digunakan sebagai penjelas perkembangan fase dan contoh pembelajaran, bukan untuk memperluas atau membatasi matriks TKA.
+- Fase B umumnya kelas III–IV; Fase C umumnya kelas V–VI. Materi TKA SD tidak boleh ditolak hanya karena kedalaman CP muncul di fase berbeda; gunakan fase untuk menyusun prasyarat dan urutan.
+
+### 27.2 Isi normatif TKA SD yang menjadi acuan
+
+| Elemen TKA | Sub-elemen / cakupan resmi | Materi final yang mencakup |
+|---|---|---|
+| Bilangan — Bilangan Rasional | Pecahan senilai; perbandingan/pengurutan pecahan; relasi pecahan sederhana–desimal–persen; empat operasi bilangan cacah; tambah/kurang pecahan; kali/bagi pecahan dengan bilangan asli; kelipatan, faktor, KPK, FPB bilangan asli | 01–06 |
+| Geometri dan Pengukuran — Objek Geometri | Bentuk bangun datar (segitiga, segiempat, segi banyak); konstruksi bangun ruang dan visualisasi spasial depan, atas, samping (kubus, balok, gabungannya) | 07–08 |
+| Geometri dan Pengukuran — Pengukuran | Panjang dan satuan; volume dan satuan; berat dan satuan; waktu dan satuan; kecepatan; keliling/luas segitiga, segiempat, segi banyak; volume kubus, balok, gabungan; besar sudut; penaksiran ukuran | 09–13 |
+| Data — Penyajian dan Penggunaan Data | Penyajian gambar, piktogram, diagram batang, tabel frekuensi; pengambilan informasi dan penggunaan data | 14–15 |
+
+### 27.3 Batas CP yang dipakai untuk urutan dan kedalaman
+
+- **Fase B — Bilangan:** bilangan cacah sampai 10.000; tambah/kurang sampai 1.000; kali/bagi sampai 100 dengan benda konkret, gambar, dan simbol; mengenal kelipatan/faktor; membandingkan pecahan pembilang satu dan penyebut sama; pecahan senilai; intuisi pecahan/desimal; relasi pecahan sebagai desimal/persen.
+- **Fase B — Pengukuran:** panjang dan berat dengan satuan baku; hubungan panjang cm–m dan berat g–kg; estimasi luas/volume dengan satuan tidak baku dan baku.
+- **Fase B — Geometri/Data:** ciri segitiga, segiempat, segi banyak; komposisi/dekomposisi bangun datar; tabel, diagram gambar, piktogram, diagram batang dengan skala satu satuan.
+- **Fase C — Bilangan:** bilangan cacah sampai 1.000.000; empat operasi sampai 100.000; KPK/FPB; perbandingan/pengurutan pecahan termasuk campuran; tambah/kurang pecahan; kali/bagi pecahan dengan bilangan asli; perubahan bentuk pecahan; pengurutan desimal satu angka di belakang koma.
+- **Fase C — Pengukuran/Geometri:** keliling/luas segitiga, segiempat, segi banyak dan gabungannya; durasi waktu; besar sudut pada bangun datar/dua garis berpotongan; konstruksi/dekomposisi kubus, balok, gabungan; tampak depan, atas, samping.
+- **Fase C — Data:** mengurutkan, membandingkan, menyajikan, menganalisis data banyak benda dan hasil pengukuran dengan gambar, piktogram, diagram batang, tabel frekuensi untuk memperoleh informasi.
+
+**Batas penting:** TKA mencantumkan daftar satuan panjang, volume, dan berat lebih luas daripada contoh relasi satuan eksplisit CP Fase B. Materi 09–10 boleh melatih seluruh daftar TKA; jangan menulis seolah semua daftar itu dikutip langsung sebagai CP Fase B. TKA juga menyebut kecepatan, sedangkan CP Fase C memberi landasan durasi dan penalaran proporsional/rasio satuan; jangan mengutip rumus kecepatan seolah rumusan CP menuliskannya verbatim.
+
+## 28. Matriks cakupan 15 materi terhadap TKA dan CP
+
+| No. | Materi | Pemetaan TKA | Pemetaan CP/prasyarat | Keputusan cross-audit |
+|---:|---|---|---|---|
+| 01 | Pecahan Senilai | Bilangan Rasional — pecahan senilai dengan gambar/simbol | Fase B: pecahan senilai dan makna pecahan; prasyarat pecahan sebagai bagian dari satu keseluruhan | PASS; cakupan tepat |
+| 02 | Perbandingan dan Pengurutan Pecahan | Bilangan Rasional — perbandingan/pengurutan | Fase B: pembilang satu/penyebut sama; Fase C memperluas berbagai pecahan termasuk campuran | PASS; perluasan Fase C sudah diberi penjenjangan |
+| 03 | Relasi Bentuk Pecahan | Bilangan Rasional — pecahan sederhana, desimal, persen | Fase B membangun intuisi pecahan/desimal dan persen; Fase C memperluas perubahan bentuk | PASS; kesetaraan eksak dibedakan dari pendekatan |
+| 04 | Operasi Bilangan Cacah | Bilangan Rasional — tambah, kurang, kali, bagi bilangan cacah | Fase B sebagai fondasi operasi; Fase C memperluas operasi bilangan cacah sampai 100.000 | PASS cakupan; rentang latihan adalah keputusan desain, bukan batas resmi |
+| 05 | Operasi Bilangan Pecahan | Bilangan Rasional — tambah/kurang pecahan; kali/bagi pecahan dengan bilangan asli | Fase C menyebut operasi tersebut secara eksplisit | PASS; pecahan×pecahan dan pecahan÷pecahan sudah dipisahkan sebagai pengayaan |
+| 06 | KPK, FPB, dan Faktor | Bilangan Rasional — kelipatan, faktor, KPK, FPB bilangan asli | Fase B mengenal kelipatan/faktor; Fase C menyebut KPK/FPB | PASS; metode dan batas bilangan diberi label desain internal |
+| 07 | Bangun Datar | Objek Geometri — segitiga, segiempat, segi banyak | Fase B mendeskripsikan sifat serta komposisi/dekomposisi | PASS; keluarga segiempat dan konvensi klasifikasi dinyatakan |
+| 08 | Bangun Ruang dan Visualisasi | Objek Geometri — kubus, balok, gabungan; tampak depan/atas/samping | Fase C mengonstruksi/mengurai dan mengenali tampak spasial | PASS; bangun sisi lengkung bukan inti |
+| 09 | Satuan Panjang | Pengukuran — panjang dan relasi mm, dm, cm, m, dam, hm, km | Fase B eksplisit cm–m; seluruh daftar satuan berasal dari cakupan TKA | PASS; skala peta ditandai transfer/pengayaan |
+| 10 | Satuan Volume dan Berat | Pengukuran — volume dan relasi ml, dl, cl, l, dal, hl, kl; berat dan relasi mg, dg, cg, g, dag, hg, kg | Fase B eksplisit g–kg dan pengukuran/estimasi volume; daftar lebih luas mengikuti TKA | PASS; massa tidak disamakan dengan kapasitas |
+| 11 | Waktu dan Kecepatan | Pengukuran — waktu, relasi satuan waktu, laju perubahan/kecepatan | Fase C menghitung durasi; rasio satuan memberi landasan kecepatan | PASS; kecepatan rata-rata multi-tahap tetap pengayaan/transfer |
+| 12 | Keliling, Luas, dan Volume | Pengukuran — keliling/luas segitiga, segiempat, segi banyak; volume kubus, balok, gabungan | Fase C keliling/luas dan gabungan; konstruksi/dekomposisi kubus/balok; Fase B membangun luas/volume dengan satuan | PASS; luas permukaan dan bangun sisi lengkung bukan inti |
+| 13 | Sudut dan Penaksiran | Pengukuran — besar sudut dan penaksiran ukuran | Fase C mengukur sudut pada bangun datar/dua garis berpotongan; estimasi dibangun bertahap | PASS; relasi sudut diberi konteks CP, bukan klaim batas TKA |
+| 14 | Penyajian Data | Data — gambar, piktogram, diagram batang, tabel frekuensi | Fase B tabel/diagram gambar/piktogram/diagram batang; Fase C tabel frekuensi dan data hasil pengukuran | PASS; format dan kompleksitas internal dibedakan dari batas resmi |
+| 15 | Interpretasi Data | Data — pengambilan informasi dan penggunaan data | Fase B menganalisis/menginterpretasi; Fase C memperoleh informasi dari data banyak benda/hasil pengukuran | PASS; mean/median/modus dan inferensi formal tidak dijadikan inti |
+
+### 28.1 Cakupan yang tidak boleh disalahlabeli sebagai inti TKA
+
+1. Pecahan dikali pecahan dan pecahan dibagi pecahan pada materi 05.
+2. Tabung, kerucut, bola, prisma non-balok, limas, dan luas permukaan bangun ruang pada materi 08/12.
+3. Skala peta pada materi 09 jika diajarkan sebagai transfer/pengayaan.
+4. Konversi volume–massa melalui massa jenis pada materi 10.
+5. Kecepatan rata-rata beberapa tahap dan waktu berhenti pada materi 11.
+6. Sudut refleks dan konteks sudut yang lebih kompleks pada materi 13.
+7. Mean, median, modus, diagram garis/lingkaran, dan inferensi statistik formal pada materi 14–15.
+
+Batas di atas merupakan keputusan pemisahan inti/pengayaan. Bukan larangan mengajarkan topik lebih luas di luar kebutuhan persiapan TKA.
+
+### 28.2 Kesimpulan cakupan
+
+- Seluruh sub-elemen inti matriks TKA SD mempunyai pasangan materi pada 01–15.
+- Tidak ditemukan materi inti TKA yang tidak memiliki tempat pembelajaran.
+- Tidak ditemukan pengayaan yang secara eksplisit diklaim sebagai batas resmi TKA dalam peta cakupan yang diperiksa.
+- CP dan TKA tidak dicampur: CP dipakai untuk urutan/prasyarat; TKA dipakai untuk cakupan asesmen.
+- Status: **PASS — REKONSILIASI TKA/CP 15/15**.
+
+## 29. Audit pedagogi dan urutan pembelajaran
+
+### 29.1 Kriteria yang diperiksa
+
+1. Tujuan belajar terukur dan sesuai topik.
+2. Prasyarat dinyatakan dan mendahului konsep baru.
+3. Penjelasan membangun makna sebelum prosedur.
+4. Contoh kerja memberi langkah dan alasan, bukan hanya jawaban.
+5. Latihan bergerak dari fondasi ke aplikasi/penalaran/transfer.
+6. Ada cara memeriksa pemahaman dan respons saat murid belum siap.
+7. Pengayaan dipisahkan dari kompetensi inti.
+8. PASS pada materi merupakan target rancangan, bukan bukti empiris siswa telah lulus.
+
+### 29.2 Hasil per materi
+
+| No. | Urutan dan kekuatan pedagogi | Hasil |
+|---:|---|---|
+| 01 | Makna pecahan → kesetaraan → faktor sama/penyederhanaan → contoh → latihan → remediasi → PASS → transfer. Prasyarat dinyatakan. | PASS |
+| 02 | Makna magnitudo → penjenjangan Fase B ke C → strategi perbandingan dari sederhana ke kompleks → contoh → latihan → remediasi → PASS → transfer. | PASS |
+| 03 | Makna tiga representasi → konversi bertahap → eksak vs pendekatan → contoh → latihan → remediasi → PASS → transfer. | PASS |
+| 04 | Makna operasi, strategi sah, penjelasan guru, contoh, latihan, kunci, dan miskonsepsi tersedia. Namun belum ada diagnostik prasyarat, kriteria gerbang PASS siswa, atau langkah remediasi terstruktur yang dapat ditindaklanjuti. | HOLD |
+| 05 | Diagnostik prasyarat → Three-Step → unit pecahan → tambah/kurang → kali/bagi bilangan asli → hasil campuran → contoh → latihan bertingkat → remediasi/PASS → pengayaan. | PASS |
+| 06 | Diagnostik operasi dasar → faktor/kelipatan → persekutuan → prima/faktorisasi → pemilihan KPK/FPB berdasarkan struktur → contoh/latihan bertingkat → remediasi/PASS. | PASS |
+| 07 | Prasyarat unsur bangun → sifat → klasifikasi segitiga/segiempat → hubungan keluarga bangun → komposisi/dekomposisi → contoh/latihan → remediasi/PASS. | PASS |
+| 08 | Arah dan kisi → kubus/balok → denah tinggi → tampak → proyeksi vs total → bagian tersembunyi/kecukupan informasi → contoh/latihan → remediasi/PASS. | PASS |
+| 09 | Diagnostik satuan/nilai tempat/alat ukur → pengukuran → urutan satuan → faktor konversi → estimasi/konteks → contoh/latihan → remediasi/PASS → transfer. | PASS |
+| 10 | Diagnostik besaran dan nilai tempat → bedakan kapasitas/volume dari massa → satuan baku → konversi → contoh/latihan → remediasi/PASS → transfer. | PASS |
+| 11 | Diagnostik membaca jam/operasi 60 → waktu kejadian/durasi → jam 12/24 → kecepatan → garis waktu/tabel → contoh/latihan → remediasi/PASS → transfer. | PASS |
+| 12 | Prasyarat operasi/satuan/area/volume → bedakan keliling, luas, volume → asal rumus → dekomposisi/komplemen → contoh/latihan → remediasi/PASS → transfer. | PASS |
+| 13 | Unsur sudut dan patokan → jenis sudut → busur → hubungan sudut → penaksiran dengan pembanding → contoh/latihan → remediasi/PASS → transfer. | PASS |
+| 14 | Data mentah/kategori/frekuensi → tabel/turus → piktogram → diagram batang → memilih representasi → contoh/latihan → remediasi/PASS → transfer. | PASS |
+| 15 | Diagnostik adaptif → urutan membaca stimulus → mengambil/membandingkan/menghitung → menguji dukungan klaim → batas informasi → contoh/latihan → remediasi/PASS. | PASS |
+
+### 29.3 Temuan pedagogi yang harus ditutup
+
+**SD-CA-003 — Materi 04 (P2, acceptance blocker):**
+- Tambahkan diagnostik singkat untuk nilai tempat, fakta operasi, dan makna pembagian.
+- Tambahkan gerbang PASS yang menyatakan indikator penguasaan minimum sebelum murid berpindah.
+- Tambahkan remediasi yang menghubungkan miskonsepsi pada §8 dengan latihan pemulihan dan tes ulang.
+- Pertahankan contoh/latihan dan kunci yang sudah diperiksa; jangan mengubah cakupan atau menambah batas angka seolah-olah berasal dari TKA.
+
+Tidak ada kekurangan pedagogi setara yang ditemukan pada 14 materi lainnya berdasarkan struktur dan isi yang diperiksa. Ketiadaan uji siswa/pilot bukan kegagalan desk audit pedagogi dan tidak boleh diganti dengan klaim efektivitas.
+
+**Status pedagogi:** **14/15 PASS; 1/15 HOLD (materi 04)**.
+
+## 30. Audit editorial dan konsistensi istilah
+
+### 30.1 Konvensi editorial yang ditetapkan
+
+| Area | Konvensi yang dipakai |
+|---|---|
+| Subjek belajar | Gunakan **murid** secara konsisten dalam narasi Les Cadas, mengikuti istilah CP resmi. Gunakan “siswa” hanya jika mengutip sumber atau istilah resmi yang memang memakai kata tersebut. |
+| Pengajar | Gunakan **guru**. |
+| Bilangan | Gunakan **bilangan cacah**, **bilangan asli**, **pembilang**, **penyebut**, **pecahan senilai**, **pecahan campuran**, dan **pecahan sederhana** sesuai makna. |
+| Operasi | Tulis penjumlahan, pengurangan, perkalian, pembagian; simbol +, −, ×, ÷ digunakan konsisten. |
+| Desimal | Gunakan koma desimal dan titik pemisah ribuan sesuai konvensi Indonesia; jangan memakai titik desimal pada narasi Indonesia. |
+| Satuan | Simbol satuan SI tidak diberi titik dan konsisten kapitalisasinya: mm, cm, m, km, mL, L, mg, g, kg, cm², cm³. Beri spasi antara angka dan simbol satuan. |
+| Waktu/kecepatan | Bedakan waktu kejadian, waktu mulai/selesai, durasi; gunakan km/jam atau satuan laju lain secara konsisten. |
+| Data | Gunakan kategori, frekuensi, tabel frekuensi, piktogram, diagram batang, legenda, skala, total, selisih, dan periode dengan makna yang tetap. |
+| Label asesmen | **Gerbang PASS** adalah kriteria rancangan materi, bukan hasil uji siswa. **Pengayaan/transfer** tidak disamakan dengan kompetensi inti TKA. |
+| Penamaan alur | “Tiga Langkah Dasar” adalah istilah Indonesia untuk alur kerja; “Three-Step Solutive Learning” hanya dipakai saat merujuk nama kerangka internal. |
+
+### 30.2 Hasil pemeriksaan editorial
+
+- Pemakaian istilah **murid/siswa** tidak konsisten di seluruh 15 materi. Materi 01–03 dan 15 menggunakan “siswa”; beberapa materi 04–14 mencampur “murid” dan “siswa”. Ini tidak mengubah makna matematika, tetapi perlu dinormalisasi.
+- Struktur judul tujuan belajar berbeda antara materi 01–03 (“Apa yang akan dipelajari?”) dan materi berikutnya (“Tujuan belajar/pembelajaran”). Perbedaan ini masih dapat diterima; bukan kesalahan isi.
+- Label latihan dan kunci bervariasi (“Coba sendiri”, “Latihan formatif dan kunci”, “Latihan bertingkat dan kunci”), tetapi fungsi latihan dan kunci tetap dapat dikenali.
+- Materi 09 dan 11 menyajikan kunci langsung di bawah daftar latihan, bukan subjudul terpisah “Kunci dan pembahasan”; format ini masih jelas.
+- Notasi angka desimal Indonesia dan pemisah ribuan secara umum konsisten pada item yang diperiksa. Angka seperti 3.485 pada materi 04 adalah pemisah ribuan, bukan titik desimal.
+- Materi 10 membedakan kapasitas/volume dari massa dan tidak menyatakan hubungan universal 1 L = 1 kg. Pemakaian kata “berat” pada judul mengikuti redaksi matriks TKA; penjelasan massa tidak boleh dicampur dengan kapasitas.
+- Materi 14–15 membedakan penyajian data dari pengambilan informasi/penggunaan data. Statistik formal tidak diposisikan sebagai kompetensi inti TKA SD.
+- Tidak ditemukan kontradiksi istilah matematika lintas materi yang mengubah definisi, operasi, atau satuan pada titik silang yang telah diperiksa.
+
+### 30.3 Keputusan editorial
+
+**SD-CA-004 — Normalisasi “murid/siswa” (P3, nonmatematis):** standar editorial telah ditetapkan, tetapi penerapan pada 15 file final belum dilakukan. Karena instruksi kerja sesi ini membatasi perubahan pada dokumen cross-audit, tidak ada materi final yang diedit.
+
+**Status editorial:** **PARTIAL — audit selesai, normalisasi sumber menunggu persetujuan perubahan materi final**.
+
+## 31. Bukti integritas dan batas pemeriksaan
+
+1. Seluruh 15 file final di-fetch ulang dari branch `main`; blob SHA cocok dengan snapshot §18.2.
+2. Semua 15 pasangan prompt audit telah dipetakan pada §24.1.
+3. Audit matematika tertulis 15/15 tercatat pada §§19–23 dan §24.3; metode **NON-BLIND**, bukan blind audit.
+4. Rekonsiliasi TKA/CP 15/15 tercatat pada §§27–28.
+5. Pemeriksaan pedagogi 15/15 tercatat pada §29.
+6. Pemeriksaan editorial lintas materi tercatat pada §30.
+7. Tidak ada perubahan pada 15 file materi final dalam sesi ini. Tidak ada branch baru. Tidak ada file atau ledger tambahan dibuat.
+8. Provenance byte HTML sumber lama dan uji empiris kepada murid tidak diklaim selesai; keduanya tidak digunakan sebagai bukti kelulusan atau efektivitas.
+
+## 32. Keputusan acceptance 15 materi
+
+### 32.1 Ringkasan status
+
+| Area | Hasil |
+|---|---|
+| Inventaris materi dan prompt | 15/15 PASS |
+| Matematika tertulis dan kunci | 15/15 PASS — NON-BLIND |
+| Rekonsiliasi cakupan TKA | 15/15 PASS |
+| Rekonsiliasi CP dan urutan fase | 15/15 PASS |
+| Konsistensi konsep lintas materi | PASS pada titik silang yang tercatat |
+| Pedagogi | 14/15 PASS; materi 04 HOLD |
+| Editorial | PARTIAL; normalisasi istilah “murid/siswa” belum diterapkan |
+| Provenance HTML lama | Tidak diverifikasi; non-blocking untuk keputusan isi final |
+| Uji empiris/pilot | Tidak dilakukan; tidak ada klaim hasil belajar |
+
+### 32.2 Keputusan
+
+**CROSS-AUDIT SUBSTANTIF: SELESAI. ACCEPTANCE FINAL 15/15: BELUM DAPAT DITERBITKAN.**
+
+Dua pekerjaan sumber yang masih diperlukan sebelum acceptance final:
+1. Revisi pedagogi materi 04: diagnostik, gerbang PASS, remediasi, dan tes ulang.
+2. Normalisasi editorial istilah “murid/siswa” pada materi final sesuai standar §30.1.
+
+Tidak ada temuan matematika atau cakupan TKA/CP yang masih terbuka pada audit yang tercatat. Namun, dua temuan di atas tidak boleh ditutup hanya dengan mengubah status pada dokumen kendali. Keduanya memerlukan perubahan nyata pada materi final dan pemeriksaan ulang setelah revisi.
+
+**Status akhir yang jujur:** 15/15 lulus cross-check matematika tertulis dan cakupan kurikulum; 14/15 lulus audit pedagogi; acceptance keseluruhan tetap **HOLD** sampai perubahan sumber untuk materi 04 dan normalisasi editorial disetujui, diterapkan, dan diverifikasi ulang.
