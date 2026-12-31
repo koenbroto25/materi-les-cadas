@@ -58,7 +58,7 @@ Panjang sisi adalah bilangan positif. **c² adalah kuadrat panjang, bukan panjan
 Tripel: 3–4–5; 5–12–13; 8–15–17; 7–24–25. Kelipatannya juga tripel: 6–8–10, 9–12–15, 10–24–26. Tripel mempercepat pengenalan hasil, tetapi: (i) tetap periksa sisi mana yang hipotenusa; (ii) tidak semua soal berbentuk tripel — jika tidak cocok, gunakan akar; (iii) verifikasi tetap dengan jumlah kuadrat.
 
 ### 4.2 Cek kewajaran panjang
-Pada segitiga siku-siku: hipotenusa lebih panjang dari setiap kaki, tetapi lebih pendek daripada jumlah kedua kaki (b < c < a+b). Contoh: kaki 5 dan 7 → 7 < c < 12; hasil √74 ≈ 8,60 masuk rentang. Hasil di luar rentang pasti salah tanpa perlu substitusi.
+Pada segitiga siku-siku: hipotenusa lebih panjang dari setiap kaki, tetapi lebih pendek daripada jumlah kedua kaki (a < c, b < c, dan c < a+b). Contoh: kaki 5 dan 7 → 7 < c < 12; hasil √74 ≈ 8,60 masuk rentang. Hasil di luar rentang pasti salah tanpa perlu substitusi.
 
 ### 4.3 Spesifikasi visual dan representasi
 - **V1 — Segitiga siku-siku berlabel:** segitiga dengan sudut 90° bertanda kotak di titik B; label kaki a (BC) dan b (AB); hipotenusa c (AC) diberi tebal dan keterangan “di depan sudut 90°, sisi terpanjang”. Anti-ambigu: huruf titik sudut tercantum; tanda siku bukan sekadar “terlihat siku”.
@@ -131,7 +131,7 @@ Spesifikasi tersedia pada naskah; aset gambar terpisah belum diproduksi (bukan b
 ## 7. Tiga langkah dasar (ringkas)
 1. **DITANYAKAN:** sisi mana yang dicari (hipotenusa/kaki) dan satuan jawabannya.
 2. **DIKETAHUI:** segitiga siku-siku (di mana 90°-nya?), sisi mana hipotenusa, panjang sisi lain, satuan.
-3. **TIGA LANGKAH DASAR:** identifikasi sisi → pilih penjumlahan/pengurangan kuadrat → hitung akar, tulis satuan, cek substitusi dan kewajaran (b < c < a+b).
+3. **TIGA LANGKAH DASAR:** identifikasi sisi → pilih penjumlahan/pengurangan kuadrat → hitung akar, tulis satuan, cek substitusi dan kewajaran (a < c, b < c, dan c < a+b).
 
 ## 8. Strategi cepat setelah PASS — skor desk review §27.3
 
@@ -247,7 +247,7 @@ Kontra-contoh umum: segitiga bersisi 5, 6, 8 tidak boleh dianggap siku-siku — 
 | Mengevaluasi kesalahan prosedur | Pekerjaan siswa | Penalaran | Uraian | 17, 18 |
 
 ## 14. Gerbang PASS
-Siswa dapat: mengidentifikasi sudut siku-siku dan hipotenusa; memilih penjumlahan atau pengurangan kuadrat sesuai sisi yang dicari; mengambil akar; menyamakan satuan; memeriksa hasil dengan substitusi kuadrat dan kewajaran b < c < a+b. Salah memilih hipotenusa atau memakai rumus pada segitiga sembarang memerlukan remediasi meskipun skor total tinggi. Kriteria ini desain internal, bukan standar resmi TKA.
+Siswa dapat: mengidentifikasi sudut siku-siku dan hipotenusa; memilih penjumlahan atau pengurangan kuadrat sesuai sisi yang dicari; mengambil akar; menyamakan satuan; memeriksa hasil dengan substitusi kuadrat dan kewajaran a < c, b < c, dan c < a+b. Salah memilih hipotenusa atau memakai rumus pada segitiga sembarang memerlukan remediasi meskipun skor total tinggi. Kriteria ini desain internal, bukan standar resmi TKA.
 
 ## 15. Transfer dan panduan jawaban
 1. **Tangga pemadam:** panjang tangga 15 m, jarak kaki dari dinding 9 m. Tinggi dicapai = √(15²−9²) = √(225−81) = √144 = **12 m**. Panduan: tangga = hipotenusa; tinggi = kaki.
@@ -256,7 +256,7 @@ Siswa dapat: mengidentifikasi sudut siku-siku dan hipotenusa; memilih penjumlaha
 4. **Rangka atap:** dua kaki siku-siku 8 m dan 15 m. Penyangga diagonal = √(64+225) = √289 = **17 m**. Panduan: siswa harus menandai sudut siku-siku pada model rangka sebelum menghitung.
 
 ## 16. Riset pedagogi dan keputusan desain
-Urutan materi dimulai dari identifikasi sudut siku-siku dan makna hipotenusa, kemudian hubungan kuadrat, rumus, dan aplikasi — mengurangi risiko siswa menghafal a²+b²=c² tanpa mengenali kapan rumus berlaku. IES/WWC *Improving Mathematical Problem Solving Grades 4–8* (2012, rev. 2018; tautan hidup 31 Des 2026) mendukung penggunaan representasi visual dan pemantauan proses pada pemecahan masalah geometri; prinsip ini diterapkan melalui spesifikasi visual V1–V3, urutan identifikasi-sebelum-substitusi, dan cek kewajaran b < c < a+b. Tripel disajikan sebagai strategi efisien yang wajib diverifikasi. Referensi mendukung alasan desain; tidak ada klaim empiris pada siswa Les Cadas.
+Urutan materi dimulai dari identifikasi sudut siku-siku dan makna hipotenusa, kemudian hubungan kuadrat, rumus, dan aplikasi — mengurangi risiko siswa menghafal a²+b²=c² tanpa mengenali kapan rumus berlaku. IES/WWC *Improving Mathematical Problem Solving Grades 4–8* (2012, rev. 2018; tautan hidup 31 Des 2026) mendukung penggunaan representasi visual dan pemantauan proses pada pemecahan masalah geometri; prinsip ini diterapkan melalui spesifikasi visual V1–V3, urutan identifikasi-sebelum-substitusi, dan cek kewajaran a < c, b < c, dan c < a+b. Tripel disajikan sebagai strategi efisien yang wajib diverifikasi. Referensi mendukung alasan desain; tidak ada klaim empiris pada siswa Les Cadas.
 
 ## 17. Audit desain
 
@@ -316,4 +316,15 @@ Skor per delapan dimensi pada §8: rumus langsung 16/16; tripel/kelipatan 16/16;
 
 ## Riwayat revisi
 - 1.0 (31 Desember 2026): materi HTML diperdalam; diagnostik, contoh, 18 latihan, transfer, dan audit ditambahkan (batch §30.37).
-- 2.0 (31 Desember 2026, audit substantif): seluruh contoh ditulis ulang ke format DITANYAKAN–DIKETAHUI–tiga langkah dengan cek kewajaran b < c < a+b; ditambah cek kewajaran (§4.2), spesifikasi visual V1–V3 (§4.3), naskah guru lima urutan dengan respons diharapkan, lapisan D simulasi format resmi (PG/PGK Kategori/PGK MCMA; 4 butir → total 22 latihan berkunci), skor strategi per delapan dimensi §27.3 dengan justifikasi, miskonsepsi dengan diagnosis dan latihan pemulihan, matriks batas dengan frasa resmi, kisi-kisi dengan stimulus dan pemetaan butir, peta sumber dengan status pemeriksaan dan temuan tidak adanya contoh resmi publik Pythagoras pada portal, daftar hitung ulang, dan verifikasi independen seluruh butir. Status: **LULUS AUDIT DESAIN** dengan tiga pengecualian nonkritis dinyatakan pada Kartu audit komponen 12.
+- 2.0 (31 Desember 2026, audit substantif): seluruh contoh ditulis ulang ke format DITANYAKAN–DIKETAHUI–tiga langkah dengan cek kewajaran a < c, b < c, dan c < a+b; ditambah cek kewajaran (§4.2), spesifikasi visual V1–V3 (§4.3), naskah guru lima urutan dengan respons diharapkan, lapisan D simulasi format resmi (PG/PGK Kategori/PGK MCMA; 4 butir → total 22 latihan berkunci), skor strategi per delapan dimensi §27.3 dengan justifikasi, miskonsepsi dengan diagnosis dan latihan pemulihan, matriks batas dengan frasa resmi, kisi-kisi dengan stimulus dan pemetaan butir, peta sumber dengan status pemeriksaan dan temuan tidak adanya contoh resmi publik Pythagoras pada portal, daftar hitung ulang, dan verifikasi independen seluruh butir. Status: **LULUS AUDIT DESAIN** dengan tiga pengecualian nonkritis dinyatakan pada Kartu audit komponen 12.
+
+### Cross-audit CA-007 — Pemeriksaan kewajaran hipotenusa (31 Desember 2026)
+- **Status:** DIREVISI — klarifikasi notasi pemeriksaan.
+- **Risiko:** P1 (cek kewajaran sebelumnya hanya menuliskan satu kaki, meskipun a dan b sama-sama didefinisikan sebagai kaki).
+- **Materi pembanding:** SMP 3.1 Sudut; SMP 3.3 Kekongruenan dan Kesebangunan; SMP 3.6 Luas dan Volume Bangun Ruang (pemakaian Pythagoras untuk memperoleh panjang miring bila diperlukan).
+- **Lokasi yang diperiksa:** §4.2, §5.3, contoh kerja, GERBANG PASS, strategi, dan catatan audit yang memakai cek kewajaran.
+- **Bukti dan analisis:** naskah mendefinisikan a dan b sebagai kedua kaki segitiga siku-siku, sedangkan c adalah hipotenusa. Syarat kewajaran panjang harus mencakup kedua kaki: a < c dan b < c; ketaksamaan segitiga memberi c < a+b. Bentuk lama b < c < a+b tidak salah jika b adalah kaki yang dipilih, tetapi tidak menyebut eksplisit bahwa a juga harus lebih pendek dari c.
+- **Keputusan:** perjelas cek kewajaran agar tidak bergantung pada penamaan atau urutan kedua kaki.
+- **Tindakan/revisi:** seluruh kemunculan b < c < a+b diganti menjadi a < c, b < c, dan c < a+b.
+- **Verifikasi:** rumus dan contoh 5–7 menghasilkan c=√74≈8,60; kedua kaki 5 dan 7 lebih pendek dari c, dan c<12. Verifikasi simbolik juga berlaku untuk semua segitiga siku-siku nondegenerat.
+- **Commit:** dicatat pada log cross-audit.
