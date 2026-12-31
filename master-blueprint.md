@@ -1,1162 +1,1293 @@
 # MASTER BLUEPRINT
-## Cadas Adaptive Video Learning untuk Penguasaan Matematika dan Keterampilan Soal TKA
+## Pedoman Universal Produksi Pembelajaran Digital Matematika Les Cadas
 
-- **Status:** Blueprint induk — rancangan pembelajaran dan spesifikasi produk; belum merupakan implementasi HTML.
-- **Versi:** 1.0
+- **Status:** Standar induk wajib dibaca sebelum merancang, menulis, membuat, menguji, atau memperbarui paket pembelajaran digital untuk setiap bab.
+- **Versi:** 2.0
 - **Tanggal:** 31 Desember 2026
-- **Bahasa:** Indonesia
-- **Pilot yang direncanakan:** SD — 1.5 Operasi Bilangan Pecahan; SMP — 1.2 Estimasi (judul/cakupan SMP wajib divalidasi terhadap materi final SMP sebelum storyboard dan bank soal dibekukan).
-- **Repositori:** `koenbroto25/materi-les-cadas`
-- **Prinsip sumber kebenaran:** materi final yang telah diaudit tetap menjadi sumber konten dan batas kompetensi; blueprint ini mengatur pengalaman belajar digital, asesmen adaptif, video, aktivitas H5P, dan integrasi Cadas.
+- **Bahasa:** Indonesia.
+- **Cakupan:** seluruh jenjang dan materi matematika Les Cadas yang diputuskan untuk dikembangkan menjadi pengalaman belajar digital.
+- **Berlaku untuk:** instructional designer, penulis materi, penulis naskah video, pembuat visual, pembuat HTML, penyusun H5P, integrator Cadas, auditor konten, dan QA.
+- **Sumber kebenaran konten:** dokumen materi final per bab dan sumber kurikulum/TKA resmi yang diverifikasi.
+- **Lokasi blueprint khusus:** disimpan di folder bab yang sama dengan dokumen materi sumber, sesuai standar §5.
+- **Status implementasi:** dokumen ini adalah pedoman produksi; bukan klaim bahwa semua HTML, video, H5P, aset, atau integrasi telah dibuat.
 
 ---
 
-## 1. Ringkasan eksekutif
+## 1. Tujuan dan cara menggunakan dokumen ini
 
-Cadas Adaptive Video Learning adalah pola pembelajaran digital yang menggabungkan:
+Dokumen ini menetapkan **cara standar Les Cadas mengubah setiap materi matematika menjadi rangkaian pengalaman belajar digital yang menarik, terarah, adaptif, dapat dinilai, dan mudah diintegrasikan ke aplikasi Cadas**.
 
-1. **Diagnosis prasyarat** untuk mengetahui keterampilan dasar yang sudah dan belum dikuasai.
-2. **Video mikro dan visual interaktif** untuk menjelaskan konsep secara singkat dan terarah.
-3. **Praktik langsung** setelah setiap penjelasan, bukan menunggu sampai video panjang selesai.
-4. **Penguasaan operasi matematika dasar** sebelum siswa menghadapi soal cerita yang lebih kompleks.
-5. **TKA Question Detective** untuk melatih siswa memahami pertanyaan, mengidentifikasi data, memilih data relevan, membaca hubungan, dan menyusun model matematika.
-6. **Three-Step Solutive Learning** untuk menyelesaikan model masalah: Siapkan → Kerjakan → Selesaikan.
-7. **Latihan mandiri, variasi soal, dan transfer** untuk membuktikan bahwa siswa dapat menerapkan metode tanpa bantuan.
-8. **Cadas Learning Record** sebagai sumber kebenaran status belajar, progres, dan keputusan mastery.
+Dokumen ini bukan blueprint untuk satu materi tertentu. Ia tidak menetapkan bahwa semua materi harus menggunakan pecahan, estimasi, cerita belanja, atau contoh pilot tertentu. Setiap bab memiliki karakter konsep, prasyarat, representasi, prosedur, konteks, dan jenis soal yang berbeda. Karena itu, setiap bab wajib memiliki blueprint khusus yang menurunkan standar universal ini menjadi desain pembelajaran yang benar-benar sesuai dengan sumber materi bab tersebut.
 
-Tujuan produk bukan sekadar membuat materi menjadi HTML yang menarik. HTML harus bertindak sebagai **pelatih berpikir matematika**: mendeteksi kebutuhan siswa, memberikan bantuan yang tepat, meminta siswa mempraktikkan proses, mengenali pola kesalahan, dan menguji penerapan pada soal baru.
+### 1.1 Aturan wajib setiap kali generate
 
-### Janji pembelajaran
+Sebelum menghasilkan artefak untuk satu bab, proses produksi wajib:
 
-> Siswa memahami apa yang ditanyakan, mengetahui data yang diperlukan, memilih hubungan atau operasi yang tepat, menyelesaikan dengan tiga langkah, lalu memeriksa dan menyatakan jawaban akhir secara benar.
+1. Membaca dokumen ini dari awal sampai akhir atau menggunakan versi lengkap yang telah diverifikasi.
+2. Membaca dokumen materi final bab yang akan dibuat.
+3. Membaca blueprint khusus bab tersebut jika sudah ada.
+4. Memeriksa sumber resmi TKA/CP/kurikulum yang relevan dan mencatat tanggal/verifikasi.
+5. Memeriksa status aset, video, H5P, dan HTML yang sudah tersedia agar tidak membuat duplikat.
+6. Menyusun atau memperbarui blueprint khusus sebelum membuat HTML, video, H5P, atau aset produksi.
+7. Memastikan blueprint khusus sudah cukup rinci untuk dibagi menjadi tugas produksi terpisah tanpa mengarang alur atau tujuan.
+8. Menjalankan audit konten, pedagogi, matematika, visual, dan teknis sebelum menyatakan paket selesai.
 
-### Prinsip desain yang tidak boleh dilanggar
+**Jangan langsung generate HTML dari materi final tanpa blueprint khusus.** Materi final adalah sumber isi; blueprint khusus adalah rancangan pengalaman belajar dan instruksi produksi.
 
-- Jangan menganggap menonton video sampai selesai sebagai bukti penguasaan.
-- Jangan menganggap jawaban akhir benar sebagai bukti bahwa proses berpikir benar.
-- Jangan memaksa siswa yang sudah menguasai prasyarat menonton semua video dasar.
-- Jangan melabeli siswa sebagai lemah; status hanya berlaku untuk keterampilan dan materi yang sedang dipelajari.
-- Jangan mengajarkan kata kunci soal cerita sebagai aturan mekanis. Siswa harus memahami hubungan dalam konteks.
-- Jangan memakai gambar AI untuk menyatakan angka, pecahan, skala, atau relasi matematis yang harus presisi.
-- Jangan menyamakan latihan esai terbuka di modul belajar dengan format resmi soal TKA. Esai dipakai untuk memperlihatkan proses berpikir; bentuk latihan objektif/PG/PGK dapat ditambahkan sesuai kisi-kisi dan contoh resmi yang telah diverifikasi.
-- Jangan menyatakan efektivitas empiris sebelum dilakukan uji coba murid.
+### 1.2 Hierarki dokumen
 
----
+Urutan sumber kebenaran:
 
-## 2. Landasan materi dan batas cakupan pilot
+1. Sumber normatif resmi TKA/CP/kurikulum yang berlaku dan telah diverifikasi.
+2. Materi final Les Cadas yang disetujui/audit.
+3. Keputusan cakupan dan kebijakan pemilik materi yang terdokumentasi.
+4. Blueprint khusus bab.
+5. Dokumen produksi turunan: naskah video, storyboard visual, bank soal, paket H5P, spesifikasi HTML.
+6. Implementasi HTML/H5P dan hasil runtime.
 
-### 2.1 Pilot SD — 1.5 Operasi Bilangan Pecahan
-
-Materi acuan:
-
-`materi matematika/sd/materi-final/05-operasi-bilangan-pecahan.md`
-
-Versi materi final yang dibaca: **2.0, 31 Desember 2026**, berstatus lulus audit desain dan audit matematika internal.
-
-Cakupan inti yang harus dipertahankan:
-
-- Penjumlahan dan pengurangan bilangan pecahan.
-- Perkalian bilangan pecahan dengan bilangan asli.
-- Pembagian bilangan pecahan dengan bilangan asli.
-- Penyederhanaan hasil.
-- Penulisan hasil lebih dari satu sebagai pecahan campuran.
-- Pemeriksaan dengan operasi balik dan kewajaran.
-- Konteks cerita sampai dua operasi berurutan sebagai latihan aplikasi/transfer.
-
-Batas penting dari materi final:
-
-- Pecahan × pecahan dan pecahan ÷ pecahan bukan kompetensi inti eksplisit bab ini; jika ditampilkan, tempatkan sebagai pengayaan terpisah.
-- Pecahan campuran pada inti dipakai sebagai bentuk hasil/interpretasi, bukan sebagai operan latihan inti.
-- Pembagi pada pembagian dengan bilangan asli harus n ≥ 1; pembagian dengan nol tidak terdefinisi.
-- Metode KPK menjadi metode utama untuk menyamakan penyebut. Kali silang hanya alternatif bersyarat setelah pemahaman konsep dan PASS, bukan metode awal.
-- Tiga Langkah Cepat dalam materi final diberikan setelah PASS; jangan mengganti urutan konsep dengan hafalan rumus cepat.
-
-Prasyarat utama dari materi:
-
-1. Makna pembilang dan penyebut.
-2. Pecahan senilai.
-3. KPK.
-4. Kelancaran operasi bilangan dasar.
-5. Penguatan garis bilangan pecahan dan pecahan campuran sebagai representasi nilai.
-
-### 2.2 Pilot SMP — Estimasi
-
-Pilot SMP direncanakan pada materi **Estimasi** karena kompetensi ini dapat memperlihatkan perbedaan antara menghitung, memperkirakan, memilih strategi, dan menafsirkan hasil dalam konteks.
-
-Namun, sebelum produksi, tim wajib membaca materi final SMP yang menjadi sumber dan mengunci:
-
-- Nomor dan judul materi yang benar.
-- Elemen dan batas kompetensi TKA/CP.
-- Jenis estimasi yang benar-benar tercakup.
-- Prasyarat numerasi yang relevan.
-- Contoh, latihan, kunci, dan batas kompleksitas.
-- Istilah dan tiga langkah yang sudah dipakai pada materi final.
-
-Blueprint tidak boleh memperluas materi SMP menjadi batas bawah/atas, interval, atau teknik lain sebagai kompetensi inti kecuali materi final dan sumber kurikulum/TKA yang telah diverifikasi mendukungnya. Contoh anggaran dalam blueprint adalah konteks desain yang perlu disesuaikan dengan cakupan final.
-
-### 2.3 Hierarki sumber kebenaran
-
-Jika terjadi perbedaan, gunakan urutan berikut:
-
-1. Sumber normatif resmi TKA/CP yang telah diverifikasi.
-2. Materi final Les Cadas yang telah diaudit dan keputusan cakupan pemilik materi.
-3. Kunci dan perhitungan yang diverifikasi secara matematis.
-4. Blueprint pengalaman belajar digital ini.
-5. Konten video, visual, dan variasi soal yang diproduksi berdasarkan empat lapisan di atas.
-
-Blueprint tidak berwenang mengubah batas kompetensi materi final secara diam-diam.
+Blueprint khusus tidak boleh memperluas, mengubah, atau mengurangi kompetensi materi final secara diam-diam. Jika ditemukan pertentangan, hentikan bagian yang terdampak, tulis gap/keputusan, dan minta penetapan sumber kebenaran sebelum produksi.
 
 ---
 
-## 3. Model kompetensi: dua lapisan penguasaan
+## 2. Filosofi produk dan janji pembelajaran
 
-Sistem harus membedakan dua kemampuan besar. Keduanya saling terkait, tetapi tidak boleh dicampur menjadi satu skor.
+### 2.1 Produk adalah pelatih berpikir, bukan buku digital
 
-### 3.1 Skill A — Penguasaan matematika dasar
+Pembelajaran HTML Les Cadas tidak boleh hanya menjadi halaman teks yang ditambah gambar, video, kuis, dan animasi. Ia harus mengatur perjalanan belajar siswa:
 
-Siswa mampu:
+- Mengetahui tujuan.
+- Memeriksa kesiapan.
+- Memberikan jalur yang sesuai.
+- Menjelaskan konsep melalui video dan visual yang relevan.
+- Mengajak siswa mencoba segera.
+- Membimbing proses berpikir.
+- Mengidentifikasi pola kesalahan.
+- Mengurangi bantuan secara bertahap.
+- Menguji penerapan mandiri.
+- Melaporkan bukti penguasaan ke Cadas.
 
-- Memahami konsep dan representasi.
-- Melakukan operasi dengan benar.
-- Menjelaskan alasan prosedur.
-- Menuliskan jawaban antara.
-- Memeriksa hasil dengan operasi balik atau kewajaran.
+### 2.2 Janji belajar
 
-Untuk SD 1.5, contohnya adalah memahami unit pecahan, menyamakan penyebut, menjumlah/mengurangkan pembilang, mengalikan atau membagi pecahan dengan bilangan asli, menyederhanakan, dan menafsirkan hasil.
+> Siswa tidak hanya melihat cara menyelesaikan soal. Siswa memahami konsep, mengerti apa yang ditanyakan, memilih data dan strategi yang tepat, mengerjakan dengan langkah yang sahih, menjelaskan hasil, dan membuktikan kemampuannya pada masalah baru.
 
-### 3.2 Skill B — TKA Problem Understanding dan Modelling
+### 2.3 Prinsip utama
 
-Siswa mampu:
-
-1. **DITANYAKAN:** mengidentifikasi apa yang benar-benar diminta soal.
-2. **DIKETAHUI:** menemukan informasi yang diberikan.
-3. **DATA RELEVAN:** memilih informasi yang diperlukan dan mengabaikan informasi yang tidak relevan.
-4. **HUBUNGAN:** memahami perubahan, perbandingan, kelompok, bagian sama besar, atau relasi lain dalam konteks.
-5. **MODEL/OPERASI:** menyusun representasi atau ekspresi matematika yang sesuai sebelum menghitung.
-
-Skill B tidak boleh direduksi menjadi mencari kata kunci. Kata “ditambah”, “tersisa”, “masing-masing”, atau “lebih banyak” tidak selalu cukup untuk menentukan operasi tanpa memahami hubungan dalam cerita.
-
-### 3.3 Skill C — Three-Step Solutive Learning
-
-Setelah model masalah terbentuk, siswa menerapkan:
-
-1. **SIAPKAN:** siapkan representasi, samakan unit bila diperlukan, tentukan urutan dan operasi, serta pastikan informasi cukup.
-2. **KERJAKAN:** jalankan operasi, tampilkan perhitungan antara, dan pertahankan ketelitian.
-3. **SELESAIKAN:** sederhanakan/interpretasikan hasil, sertakan satuan, jawab sesuai pertanyaan, dan periksa kewajaran atau operasi balik.
-
-### 3.4 Bentuk integrasi
-
-`TKA Question Understanding → Mathematical Model → Three-Step Solutive Learning → Final Answer`
-
-DITANYAKAN dan DIKETAHUI bukan pengganti tiga langkah. Keduanya merupakan lapisan pemahaman masalah yang mendahului proses penyelesaian.
+1. **Concept before shortcut:** konsep dan alasan matematis sebelum rumus cepat atau trik.
+2. **Diagnose before teaching:** ukur prasyarat yang relevan sebelum memilih jalur.
+3. **Explain then act:** setiap penjelasan penting langsung diikuti aktivitas.
+4. **One objective per segment:** satu sesi/video/aktivitas mempunyai tujuan yang jelas.
+5. **Model before calculate:** pada soal cerita, pahami dan modelkan masalah sebelum menghitung.
+6. **Process plus answer:** nilai proses dan final answer secara terpisah.
+7. **Guidance fades:** bantuan berkurang bertahap sampai siswa mandiri.
+8. **Transfer proves learning:** penguasaan diuji pada soal baru, bukan hanya mengulang contoh.
+9. **Visuals teach:** setiap visual harus membantu memahami satu relasi atau keputusan.
+10. **Cadas owns mastery:** aplikasi Cadas menjadi sumber kebenaran progres dan status penguasaan.
+11. **Evidence over claims:** bedakan hasil audit desain, tes teknis, dan bukti empiris pembelajaran.
+12. **Reuse the engine, customize the lesson:** kerangka sistem dapat digunakan kembali, tetapi isi dan urutan sesi selalu disesuaikan dengan materi.
 
 ---
 
-## 4. Arsitektur perjalanan belajar
+## 3. Model kompetensi universal
 
-### 4.1 Alur utama
+Blueprint khusus wajib memetakan kompetensi materi ke lapisan berikut. Tidak semua bab harus memiliki bobot atau jumlah sesi sama; gunakan hanya lapisan yang relevan, tetapi jelaskan alasan bila suatu lapisan tidak berlaku.
+
+### 3.1 Lapisan A — Kesiapan prasyarat
+
+Keterampilan yang harus sudah dimiliki sebelum siswa dapat memahami konsep atau prosedur baru. Setiap prasyarat wajib memiliki:
+- ID kompetensi.
+- Deskripsi konkret.
+- Alasan menjadi prasyarat.
+- Materi sumber/asal.
+- Indikator yang bisa diamati.
+- Butir diagnostik.
+- Kriteria lulus.
+- Video atau penjelasan remediasi.
+- Latihan setelah video.
+- Retest.
+- Aturan kembali ke alur utama.
+
+Pisahkan:
+- **Prasyarat kritis:** kegagalan akan menghambat kompetensi target.
+- **Prasyarat penguat:** membantu tetapi tidak selalu harus menjadi blocker.
+- **Pengayaan:** bukan prasyarat dan bukan target wajib.
+
+### 3.2 Lapisan B — Pemahaman konsep
+
+Siswa memahami makna, representasi, hubungan, batas berlakunya aturan, dan alasan sebuah prosedur benar. Blueprint harus menyatakan:
+- Konsep apa yang dipelajari.
+- Miskonsepsi yang mungkin.
+- Representasi paling tepat.
+- Penjelasan/narasi yang harus disampaikan.
+- Apa yang harus mampu dijelaskan siswa setelah sesi.
+- Bukti pemahaman yang dikumpulkan.
+
+### 3.3 Lapisan C — Keterampilan prosedural/operasi
+
+Siswa mampu menjalankan prosedur, operasi, rumus, algoritme, atau strategi materi secara akurat. Blueprint wajib menyatakan:
+- Kapan prosedur dipakai.
+- Kondisi dan batasnya.
+- Urutan langkah.
+- Contoh kerja.
+- Jawaban antara yang harus ditulis.
+- Cara memeriksa hasil.
+- Kesalahan umum dan feedback.
+
+### 3.4 Lapisan D — Memahami dan memodelkan soal
+
+Untuk materi yang melibatkan pemecahan masalah, siswa harus dilatih:
+1. **DITANYAKAN:** apa yang benar-benar diminta?
+2. **DIKETAHUI:** informasi yang diberikan.
+3. **DATA RELEVAN:** data yang diperlukan, data pengalih, atau informasi yang belum cukup.
+4. **HUBUNGAN:** relasi, perubahan, perbandingan, susunan, atau kondisi dalam konteks.
+5. **MODEL:** gambar, tabel, persamaan, ekspresi, diagram, atau operasi yang mewakili masalah.
+
+Tidak semua soal membutuhkan semua sublangkah secara eksplisit. Blueprint harus menentukan sublangkah yang relevan dan tidak membuat ritual pengisian yang tidak membantu.
+
+**Larangan kata kunci mekanis:** jangan mengajarkan bahwa satu kata tertentu selalu menentukan satu operasi. Siswa harus memahami relasi dalam soal.
+
+### 3.5 Lapisan E — Metode penyelesaian tiga langkah
+
+Gunakan metode final materi/standar Les Cadas yang telah disetujui:
+
+1. **SIAPKAN:** pastikan pertanyaan dan model dipahami, data/representasi tepat, unit selaras, dan strategi/operasi disiapkan.
+2. **KERJAKAN:** jalankan proses dengan benar, tulis perhitungan antara, dan tunjukkan keputusan penting.
+3. **SELESAIKAN:** interpretasikan/sederhanakan, periksa kewajaran/operasi balik, sertakan satuan, dan jawab persis yang ditanyakan.
+
+Untuk soal yang tidak berbentuk cerita, blueprint boleh menggunakan tiga langkah yang lebih ringkas tetapi harus konsisten dengan metode pada materi final.
+
+### 3.6 Lapisan F — Penerapan, penalaran, dan transfer
+
+Bentuk aktivitas dapat mencakup:
+- Soal langsung.
+- Variasi angka.
+- Variasi representasi.
+- Soal cerita.
+- Informasi tidak relevan.
+- Informasi tidak cukup.
+- Dua atau lebih tahap penyelesaian bila sesuai cakupan.
+- Mendeteksi dan memperbaiki kesalahan.
+- Membandingkan dua strategi yang sahih.
+- Menjelaskan alasan.
+- Membuat contoh atau soal sendiri.
+- Soal transfer dengan konteks baru.
+
+Blueprint khusus harus membedakan latihan rutin, aplikasi, penalaran, dan transfer. Jangan menaikkan kompleksitas di luar cakupan materi/kurikulum.
+
+---
+
+## 4. Arsitektur perjalanan belajar siswa
+
+### 4.1 Pola perjalanan universal
+
+Urutan berikut adalah kerangka, bukan urutan kaku. Blueprint khusus boleh menggabungkan, memisahkan, atau menghilangkan tahap bila alasan pedagogisnya jelas.
 
 ```text
-MULAI MATERI
-  |
-  v
-TUJUAN BELAJAR + TANTANGAN PEMBUKA
-  |
-  v
-TES DIAGNOSTIK PRASYARAT
-  |
-  +-------------------------------+
-  |                               |
-  v                               v
-PRASYARAT SIAP               ADA PRASYARAT BELUM SIAP
-  |                               |
-  v                               v
-VIDEO KONSEP INTI             PETA KESENJANGAN
-  |                               |
-  v                               v
-PRAKTIK TERBIMBING            VIDEO MIKRO PRASYARAT
-  |                               |
-  |                               v
-  |                           PRAKTIK PRASYARAT
-  |                               |
-  |                               v
-  |                           TES ULANG
-  |                               |
-  +---------------<---------------+
-  |
-  v
-PENGUASAAN OPERASI DASAR
-  |
-  v
-TKA QUESTION DETECTIVE
-  |
-  v
-INTEGRASI MODEL MASALAH + TIGA LANGKAH
-  |
-  v
-LATIHAN MANDIRI DAN VARIASI
-  |
-  v
-TRANSFER / MASTERY CHALLENGE
-  |
-  v
-LAPORAN PENGUASAAN KE CADAS
+WELCOME / TUJUAN / TANTANGAN
+        |
+        v
+DIAGNOSTIK PRASYARAT
+        |
+        +-------------------------------+
+        |                               |
+     SIAP                         BELUM SIAP
+        |                               |
+        v                               v
+KONSEP INTI / VIDEO             PETA KESENJANGAN
+        |                               |
+        v                               v
+PRAKTIK TERBIMBING              VIDEO PRASYARAT
+        |                               |
+        |                               v
+        |                         PRAKTIK PRASYARAT
+        |                               |
+        |                               v
+        |                           RETEST
+        |                               |
+        +---------------<---------------+
+        |
+        v
+PENGUASAAN KONSEP DAN PROSEDUR
+        |
+        v
+PEMODELAN SOAL / TKA THINKING (bila relevan)
+        |
+        v
+INTEGRASI MODEL + TIGA LANGKAH
+        |
+        v
+LATIHAN MANDIRI / H5P / VARIASI
+        |
+        v
+FINAL TEST MATERI
+        |
+   +----+----+
+   |         |
+ PASS      BELUM PASS
+   |         |
+   v         v
+SELESAI   ANALISIS GAP
+             |
+             v
+        REMEDIASI SPESIFIK
+             |
+             v
+          RETEST
+             |
+             +----> kembali ke bagian yang belum dikuasai
 ```
 
-### 4.2 Urutan pedagogis yang wajib
+### 4.2 Urutan belajar bukan satu jalur linear untuk semua siswa
 
-1. Diagnosis prasyarat dilakukan sebelum video inti.
-2. Siswa yang siap boleh langsung ke video inti.
-3. Siswa yang belum siap hanya menerima remediasi untuk kompetensi yang belum dikuasai.
-4. Setelah retest lulus, siswa masuk ke pembelajaran inti pada titik yang sesuai; jangan mengulang bagian yang sudah terbukti dikuasai.
-5. Siswa memahami konsep dan menguasai operasi dasar sebelum menghadapi soal cerita kompleks.
-6. Pengenalan ringan terhadap “apa yang ditanyakan” boleh muncul pada contoh awal, tetapi latihan pemodelan TKA intensif dilakukan setelah fondasi operasi siap.
-7. Siswa kemudian mempelajari TKA Question Detective secara eksplisit.
-8. Setelah mampu membentuk model, siswa menggabungkannya dengan tiga langkah.
-9. Mastery hanya ditetapkan melalui latihan mandiri dan soal transfer tanpa bantuan.
+Sistem harus dapat:
+- Melewati penjelasan yang prasyaratnya telah terbukti dikuasai.
+- Memberi remediasi hanya pada skill yang belum dikuasai.
+- Memungkinkan siswa mengulang video atau sesi.
+- Menyimpan posisi belajar.
+- Kembali ke aktivitas yang tepat setelah retest.
+- Menyediakan jalur alternatif jika siswa gagal berulang.
+- Membedakan belum mencoba, sedang belajar, lulus, dan perlu review.
 
-### 4.3 Status jalur siswa
+### 4.3 Tentukan kapan TKA Question Understanding diajarkan
 
-- **NOT_DIAGNOSED:** belum menjalani diagnostik.
-- **PREREQUISITE_SUPPORT:** mengikuti video dan latihan prasyarat.
-- **READY_FOR_CORE:** seluruh prasyarat kritis lulus.
-- **CORE_LEARNING:** mengikuti video konsep dan praktik inti.
-- **BASIC_OPERATION_PRACTICE:** menguatkan prosedur operasi.
-- **TKA_MODELLING_LEARNING:** belajar membaca dan memodelkan soal.
-- **INTEGRATED_PRACTICE:** menggabungkan pemodelan dan tiga langkah.
-- **INDEPENDENT_PRACTICE:** mengerjakan tanpa bantuan.
-- **MASTERED:** memenuhi kriteria mastery yang telah ditetapkan.
-- **REVIEW_REQUIRED:** perlu mengulang keterampilan spesifik berdasarkan pola kesalahan.
+Blueprint khusus harus memutuskan posisi pembelajaran pemodelan soal:
+- **Pengenalan awal:** siswa boleh diajak memahami pertanyaan secara ringan sejak contoh pertama.
+- **Pengajaran eksplisit:** setelah konsep/prosedur dasar cukup dikuasai, latih DITANYAKAN, DIKETAHUI, data relevan, hubungan, dan model secara khusus.
+- **Integrasi:** setelah model benar, siswa menerapkan prosedur/tiga langkah.
+- **Transfer:** siswa menghadapi variasi soal baru tanpa petunjuk.
 
-Status tidak boleh menjadi label kemampuan permanen atau label karakter siswa.
+Jangan menyatakan bahwa semua materi wajib mempunyai satu modul TKA Detective yang sama. Materi yang lebih konseptual atau simbolik dapat memerlukan penekanan berbeda.
+
+### 4.4 Satu sesi HTML wajib utuh untuk penjelasan dan praktik terbimbing
+
+Prinsip utama:
+- Sesi yang menjelaskan satu konsep/metode harus selesai dalam satu pengalaman HTML yang utuh.
+- Dalam sesi yang sama, video/narasi, visual, checkpoint, praktik terbimbing, feedback, dan ringkasan harus terhubung.
+- Jangan memecah penjelasan video ke satu halaman dan praktik langsungnya ke halaman lain bila pemisahan itu membuat siswa kehilangan konteks.
+- Sesi dapat berisi beberapa segmen video pendek, bukan satu video panjang.
+- Setelah sesi penjelasan dan praktik terbimbing selesai, siswa boleh diarahkan ke latihan lanjutan yang memakai beberapa jenis H5P.
+- Satu materi dapat memiliki banyak sesi HTML. Tidak wajib seluruh bab dibuat sebagai satu HTML raksasa.
+
+### 4.5 Arsitektur sesi
+
+Contoh struktur sesi:
+1. Identitas sesi dan tujuan.
+2. Pengantar masalah/visual.
+3. Penjelasan video mikro pertama.
+4. Checkpoint 1.
+5. Penjelasan video mikro berikutnya.
+6. Checkpoint 2.
+7. Contoh kerja dengan tiga langkah.
+8. Praktik terbimbing yang dikerjakan siswa.
+9. Feedback berdasarkan langkah/kesalahan.
+10. Tantangan transfer mini.
+11. Ringkasan konsep dan rumus/metode yang sahih.
+12. Gerbang untuk lanjut/ulang/remediasi.
+
+Blueprint khusus harus menentukan sesi mana yang memiliki struktur ini dan apa yang berbeda antar sesi.
 
 ---
 
-## 5. Diagnostik prasyarat dan remediasi adaptif
+## 5. Standar struktur folder dan dokumen per materi
 
-### 5.1 Prinsip diagnostik
+### 5.1 Aturan folder
 
-Diagnostik harus menguji keterampilan yang benar-benar diperlukan untuk materi, bukan tes umum yang terlalu panjang. Setiap butir terhubung ke satu `skill_id` dan satu atau lebih `prerequisite_id`.
+Setiap dokumen materi final yang akan diubah menjadi pengalaman belajar digital wajib memiliki folder khusus bernama sama dengan slug bab, di bawah direktori `materi-final` atau lokasi struktur bab yang telah ditetapkan pemilik repo.
 
-Hasil diagnostik disimpan per keterampilan. Skor total saja tidak cukup.
+Contoh sumber:
+`materi matematika/sd/materi-final/01-pecahan-senilai.md`
 
-### 5.2 Diagnostik SD 1.5
+Folder bab wajib:
+`materi matematika/sd/materi-final/01-pecahan-senilai/`
 
-| Prasyarat | Contoh diagnostik | Jawaban | Bukti yang dicari |
-|---|---|---:|---|
-| Makna pecahan | Berapa banyak unit 1/6 di dalam 5/6? | 5 | Memahami pembilang sebagai banyak unit |
-| Pecahan senilai | Ubah 2/3 menjadi penyebut 12 | 8/12 | Mengalikan pembilang dan penyebut dengan faktor sama |
-| KPK | KPK dari 4 dan 6 | 12 | Menemukan kelipatan persekutuan terkecil |
-| Operasi dasar | 7 × 8 dan 56 ÷ 7 | 56 dan 8 | Kelancaran fakta dasar |
-| Bentuk campuran (penguat) | Tulis 7/5 sebagai pecahan campuran | 1 2/5 | Menginterpretasikan hasil lebih dari satu |
+Dokumen sumber dan blueprint khusus berada di dalam folder tersebut.
 
-Tambahkan item representasi visual untuk menunjukkan 3/5 pada pita yang dibagi lima bagian sama besar.
+### 5.2 Struktur minimum
 
-Aturan keputusan:
+```text
+materi matematika/
+└── sd/
+    └── materi-final/
+        ├── 01-pecahan-senilai.md                 # sumber materi final (dipindahkan secara aman)
+        ├── 01-pecahan-senilai/
+        │   ├── blueprint.md                      # blueprint khusus bab (WAJIB)
+        │   ├── source-map.md                      # peta sumber, versi, cakupan (boleh menjadi bagian blueprint)
+        │   ├── sessions/
+        │   │   ├── S01-...md                      # spesifikasi sesi dan naskah
+        │   │   └── S02-...md
+        │   ├── video/
+        │   │   ├── storyboard/
+        │   │   ├── scripts/
+        │   │   └── captions/
+        │   ├── visuals/
+        │   │   ├── visual-plan.md
+        │   │   ├── prompts/
+        │   │   ├── svg/
+        │   │   └── illustrations/
+        │   ├── h5p/
+        │   │   ├── activity-map.md
+        │   │   └── packages/
+        │   ├── question-bank/
+        │   │   ├── questions.md
+        │   │   ├── answer-key.md
+        │   │   └── rubrics.md
+        │   ├── html/
+        │   │   ├── session-map.md
+        │   │   └── package/
+        │   └── qa/
+        │       ├── content-audit.md
+        │       ├── visual-audit.md
+        │       ├── technical-test.md
+        │       └── acceptance-report.md
+```
 
-- **SIAP:** seluruh prasyarat wajib/master lulus.
-- **HAMPIR SIAP:** satu prasyarat belum mantap; berikan micro-lesson terarah.
-- **PERLU PEMATANGAN:** dua atau lebih prasyarat wajib belum dikuasai; berikan jalur remediasi per keterampilan.
-- Prasyarat penguat tidak otomatis menjadi blocker untuk semua subtopik; keputusan harus mengikuti ketergantungan kompetensi.
+Direktori turunan tidak perlu dibuat kosong. Buat hanya saat file benar-benar ada atau pekerjaan terkait dimulai.
 
-Jangan menggunakan satu rata-rata untuk meluluskan siswa bila satu prasyarat kritis belum dikuasai.
+### 5.3 Pemindahan sumber materi
 
-### 5.3 Remediasi SD
+Permintaan agar folder bab berisi dokumen sumber dan blueprint berarti sumber materi final perlu berada di dalam folder bab. Pemindahan file harus dilakukan dengan aman:
+- Jangan mengubah isi materi final saat memindahkannya.
+- Pertahankan Git history melalui rename/move jika alat alur kerja memungkinkan.
+- Perbarui semua tautan internal yang merujuk lokasi lama.
+- Pastikan tidak ada dua salinan yang kemudian berbeda.
+- Jika pemindahan berisiko atau referensi luas belum diaudit, blueprint khusus boleh dibuat lebih dahulu dan mencatat source path yang masih berada di lokasi lama; tetapi target struktur final tetap satu sumber yang jelas.
+- Jangan menghapus sumber lama sampai semua referensi diperbarui dan verifikasi selesai.
 
-| Pola kesalahan | Intervensi |
+### 5.4 Dokumen blueprint khusus wajib
+
+`blueprint.md` dalam folder bab adalah spesifikasi produksi utama untuk bab tersebut. Dokumen ini harus cukup lengkap sehingga tim produksi dapat memecah pekerjaan menjadi:
+- sesi HTML;
+- naskah video/narasi;
+- storyboard;
+- visual;
+- checkpoint;
+- latihan setelah video;
+- paket H5P;
+- latihan essay/short answer;
+- final test;
+- remediasi;
+- data integrasi Cadas;
+- QA dan acceptance.
+
+Jika spesifikasi terlalu panjang, subdokumen boleh dibuat, tetapi `blueprint.md` wajib menjadi indeks sumber kebenaran dan menautkan semua subdokumen.
+
+---
+
+## 6. Standar isi blueprint khusus per materi
+
+Blueprint khusus **wajib** mempunyai bagian-bagian berikut. Isinya harus spesifik pada sumber materi, bukan salinan teks generik.
+
+### 6.1 Identitas dan provenance
+
+- Jenjang/kelas/fase.
+- Nomor dan judul bab.
+- Material ID.
+- Lokasi dokumen materi sumber.
+- Versi/tanggal sumber.
+- Status audit materi.
+- Sumber TKA/CP/kurikulum yang relevan.
+- Tanggal verifikasi sumber resmi.
+- Pemilik keputusan cakupan.
+- Batas materi dan pengayaan.
+- Catatan ketidakpastian/gap.
+
+### 6.2 Peta kompetensi bab
+
+Tabel wajib:
+
+| Skill ID | Kompetensi | Jenis | Indikator terukur | Materi sumber | Target sesi | Bukti mastery |
+|---|---|---|---|---|---|---|
+
+Kelompokkan kompetensi menjadi prasyarat, konsep, prosedur, pemodelan soal, aplikasi, penalaran, dan transfer sesuai kebutuhan bab.
+
+### 6.3 Peta prasyarat dan dependency
+
+Untuk setiap prasyarat:
+
+| Prerequisite ID | Prasyarat | Kritis/penguat | Alasan | Diagnostik | Kriteria lulus | Video remediasi | Retest |
+|---|---|---|---|---|---|---|---|
+
+Buat graf dependency jika satu skill memerlukan skill lain. Jangan menganggap semua prasyarat harus dikuasai sekaligus bila ada jalur kompetensi yang dapat dipisahkan.
+
+### 6.4 Learning outcomes
+
+Tulis hasil belajar dengan kata kerja yang dapat diamati, misalnya:
+- menjelaskan;
+- menunjukkan;
+- memilih;
+- memodelkan;
+- menghitung;
+- membandingkan;
+- mengoreksi;
+- menafsirkan;
+- memeriksa;
+- menyelesaikan.
+
+Hindari hasil belajar kabur seperti “memahami dengan baik” tanpa bukti perilaku.
+
+### 6.5 Peta sesi dan routing pengalaman
+
+Blueprint harus memuat tabel rute:
+
+| Urutan | Session ID | Nama sesi | Tujuan | Syarat masuk | Aktivitas inti | Gerbang keluar | Jalur gagal | Jalur lulus |
+|---|---|---|---|---|---|---|---|---|
+
+Lalu tuliskan routing secara eksplisit:
+- halaman/aktivitas pertama;
+- keputusan diagnosis;
+- rute untuk siswa siap;
+- rute prasyarat untuk siswa belum siap;
+- retest dan tujuan setelah lulus;
+- urutan sesi konsep/prosedur;
+- sesi Question Detective jika relevan;
+- integrasi tiga langkah;
+- latihan mandiri/H5P;
+- final test;
+- remediasi;
+- status selesai dan data yang dilaporkan ke Cadas.
+
+Jangan hanya memberi daftar halaman. Jelaskan apa yang dilihat, dilakukan, dan diputuskan siswa di setiap tahap.
+
+### 6.6 Spesifikasi setiap sesi HTML
+
+Setiap sesi harus memiliki subbagian atau dokumen mandiri yang menjelaskan:
+
+1. Session ID dan judul.
+2. Jenis sesi: prasyarat, konsep, prosedur, TKA modelling, integrasi, latihan, atau remediasi.
+3. Durasi belajar target (bukan batas keras).
+4. Kompetensi/skill ID.
+5. Prasyarat dan syarat masuk.
+6. Tujuan sesi.
+7. Pesan pembuka/misi.
+8. Urutan layar/scene.
+9. Video yang dipakai dan timestamp segmentasi.
+10. Naskah narasi atau referensi ke script.
+11. Visual per scene dan interaksinya.
+12. Pertanyaan checkpoint per video.
+13. Praktik terbimbing setelah checkpoint.
+14. Jawaban benar dan bentuk ekuivalen.
+15. Feedback setiap miskonsepsi utama.
+16. Rubrik penilaian.
+17. Gerbang keluar.
+18. Jalur bila gagal.
+19. Jalur bila lulus.
+20. Data yang disimpan Cadas.
+21. Aksesibilitas dan fallback.
+
+### 6.7 Naskah dan storyboard video wajib
+
+Untuk setiap video/segmen tulis:
+
+| Field | Isi wajib |
 |---|---|
-| Tidak memahami pembilang/penyebut | Pita pecahan, lipat kertas, arsir bagian sama besar |
-| Pecahan senilai salah | Visual pita yang sama panjang dengan pembagian berbeda |
-| KPK salah | Daftar kelipatan, tabel, dan latihan memilih kelipatan persekutuan |
-| Fakta perkalian/pembagian lemah | Latihan singkat bertahap tanpa mengulang seluruh konsep pecahan |
-| Pecahan campuran salah | Garis bilangan dan pengelompokan satu kesatuan utuh |
+| Video ID | ID unik |
+| Tujuan video | Satu tujuan spesifik |
+| Target durasi | Estimasi durasi |
+| Audiens dan prasyarat | Siapa yang menonton dan apa yang harus diketahui |
+| Narator | Gaya bahasa dan kecepatan |
+| Naskah | Kalimat yang diucapkan, bukan sekadar poin |
+| Adegan | Urutan visual |
+| Visual | ID aset |
+| Gerakan/animasi | Apa yang berubah dan mengapa |
+| On-screen text | Teks ringkas |
+| Pause/checkpoint | Waktu berhenti |
+| Pertanyaan | Pertanyaan setelah segmen |
+| Jawaban | Kunci dan alternatif sah |
+| Feedback | Respons untuk benar/salah |
+| Transisi | Lanjut ke bagian mana |
+| Caption/transkrip | File dan status |
 
-Setelah video remediasi, siswa harus melakukan praktik dan retest. Menonton video saja tidak mengubah status prasyarat menjadi lulus.
+Video tidak boleh hanya direncanakan sebagai judul dan durasi. Narasinya harus cukup rinci untuk direkam/digenerate tanpa menafsirkan ulang konsep.
 
-### 5.4 Diagnostik SMP
+### 6.8 Pertanyaan antarvideo dan checkpoint
 
-Diagnostik final wajib diturunkan dari materi Estimasi SMP yang telah dibaca. Kandidat prasyarat yang perlu diverifikasi terhadap materi final:
+Setiap video atau segmen video wajib memiliki keputusan yang dibuat siswa:
+- prediksi;
+- mengisi jawaban antara;
+- memilih alasan;
+- menyusun representasi;
+- mendeteksi kesalahan;
+- menjawab contoh analog.
 
-- Nilai tempat.
-- Pembulatan bilangan cacah dan desimal.
-- Operasi hitung yang diperlukan.
-- Perbandingan besar-kecil dan kewajaran.
-- Interpretasi konteks beserta satuan.
+Jangan bertanya hanya untuk menjaga perhatian. Pertanyaan harus mengukur tujuan video.
 
-Jangan menambahkan topik interval atau batas bawah/atas sebagai prasyarat wajib sebelum cakupan resmi dan materi final mengonfirmasinya.
+Bila checkpoint gagal:
+- berikan feedback singkat;
+- tampilkan visual/narasi alternatif bila miskonsepsi konseptual;
+- berikan latihan pendek;
+- izinkan replay segmen yang relevan;
+- catat pola kesalahan.
 
----
+Bila checkpoint lulus:
+- lanjutkan ke penjelasan atau praktik berikutnya;
+- jangan mengulang video tanpa alasan.
 
-## 6. Video mikro sebagai tutor, bukan tontonan pasif
+### 6.9 Bank soal dan format respons
 
-### 6.1 Standar video
+Untuk setiap sesi/aktivitas, blueprint harus merinci:
+- soal dan stimulus lengkap;
+- kompetensi;
+- tipe soal;
+- jawaban final;
+- langkah/solusi ideal;
+- alternatif jawaban ekuivalen;
+- rubrik;
+- pola kesalahan;
+- feedback;
+- variasi parameter;
+- sumber/provenance;
+- status pemeriksaan.
 
-- Video inti: target sekitar 2–4 menit per konsep/metode.
-- Video prasyarat: target sekitar 1–2 menit per keterampilan.
-- Durasi merupakan target desain, bukan batas mutlak.
-- Satu video menjawab satu tujuan belajar yang jelas.
-- Setiap penjelasan singkat segera diikuti aktivitas.
-- Video harus mempunyai caption/subtitle dan transkrip.
-- Kontrol pause, replay, kecepatan, dan navigasi harus jelas.
-- Tidak ada auto-play beruntun yang membuat siswa pasif.
-- Video tidak menjadi satu-satunya sumber instruksi; teks ringkas dan visual tetap tersedia.
+Gunakan format yang tepat untuk tujuan:
+- PG/PGK untuk keputusan/asesmen terstruktur;
+- isian numerik untuk hasil pasti;
+- short essay untuk langkah, model, alasan, dan interpretasi;
+- drag-and-drop/matching untuk pengelompokan atau urutan yang memang sesuai;
+- manipulasi visual untuk memahami relasi.
 
-### 6.2 Pola video inti
+Jangan memaksakan semua format pada setiap materi.
 
-1. **Hook/masalah:** tunjukkan pertanyaan yang akan dijawab.
-2. **Konsep:** jelaskan alasan matematis menggunakan visual.
-3. **Langkah 1 — Siapkan:** tampilkan keputusan awal dan jeda untuk respons siswa.
-4. **Langkah 2 — Kerjakan:** tampilkan proses hitung dan jeda untuk mencoba.
-5. **Langkah 3 — Selesaikan:** sederhanakan, tafsirkan, beri satuan, dan periksa.
-6. **Transfer prompt:** berikan satu pertanyaan baru singkat.
+### 6.10 H5P activity map
 
-### 6.3 Contoh storyboard SD: penjumlahan 1/2 + 1/3
+Blueprint harus menyebut:
+- aktivitas mana yang dibuat dalam HTML native;
+- aktivitas mana yang dibuat sebagai H5P;
+- content type H5P dan alasan pemilihannya;
+- apakah H5P menilai jawaban atau hanya memberi pengalaman;
+- event/xAPI yang diharapkan;
+- data yang benar-benar tersedia;
+- pemetaan hasil ke skill ID;
+- mekanisme penyimpanan;
+- fallback jika event atau nilai tidak tersedia.
 
-| Adegan | Durasi target | Visual/narasi | Interaksi |
-|---|---:|---|---|
-| Masalah | 0:00–0:25 | Dua pita 1/2 dan 1/3; ukuran unit berbeda | Prediksi apakah pembilang bisa langsung dijumlah |
-| Konsep | 0:25–0:50 | Pita dibagi menjadi unit yang sama | Pilih alasan penyebut perlu disamakan |
-| Siapkan | 0:50–1:20 | KPK 2 dan 3 = 6; 1/2 menjadi 3/6 dan 1/3 menjadi 2/6 | Isi dua pecahan senilai |
-| Kerjakan | 1:20–1:55 | 3/6 + 2/6 = 5/6 | Selesaikan soal analog |
-| Selesaikan | 1:55–2:25 | Cek kewajaran dan bentuk akhir | Pilih pemeriksaan yang tepat |
-| Transfer | 2:25–2:45 | Angka baru | Jawab tanpa petunjuk |
+H5P bukan pilihan otomatis untuk semua latihan. Gunakan HTML native untuk proses esai/tiga langkah yang membutuhkan rubrik khusus jika lebih tepat. H5P digunakan untuk aktivitas interaktif yang memang didukung content type dan runtime Cadas.
 
-### 6.4 Video remediasi SD: pecahan senilai
+### 6.11 Final test dan remediasi per bab
 
-- Menunjukkan dua pita dengan panjang keseluruhan sama.
-- Memperlihatkan 1/2, 2/4, dan 3/6 memiliki nilai sama.
-- Menjelaskan pembilang dan penyebut dikalikan faktor yang sama.
-- Menghentikan video untuk siswa mengisi bagian kosong.
-- Menampilkan feedback sesuai kesalahan.
-- Mengakhiri dengan retest pendek.
+Blueprint khusus wajib menentukan:
 
-### 6.5 Video SMP
+- tujuan final test;
+- kompetensi yang diukur;
+- jumlah/jenis butir;
+- distribusi level;
+- aturan pemilihan soal;
+- batas waktu bila diperlukan dan punya dasar;
+- kunci dan rubrik;
+- syarat PASS;
+- kondisi belum PASS;
+- peta kesalahan ke sesi remediasi;
+- retest yang berbeda dari soal sebelumnya;
+- aturan status mastery;
+- data laporan.
 
-Storyboard final dibuat setelah audit materi Estimasi SMP. Pola umumnya:
+Final test tidak boleh hanya mengulang checkpoint video atau menggunakan soal yang sama dengan latihan terbimbing.
 
-- Menentukan tujuan estimasi.
-- Memilih pembulatan/angka kompatibel sesuai tujuan.
-- Menghitung perkiraan.
-- Menafsirkan apakah hasil cukup untuk menjawab pertanyaan.
-- Memisahkan estimasi dari nilai eksak.
-- Memeriksa kewajaran.
+### 6.12 Pemetaan sumber ke aset produksi
 
-Jangan menyatakan bahwa pembulatan tertentu merupakan batas atas atau bawah tanpa membuktikan arah pembulatan dan sifat operasi yang digunakan.
+Blueprint harus memiliki tabel traceability:
 
----
+| Source section/paragraph | Unsur yang dipakai | Output produksi | ID output | Status |
+|---|---|---|---|---|
 
-## 7. TKA Question Detective: membaca dan memodelkan soal
+Dengan peta ini, tim tahu bagian sumber mana yang menjadi narasi video, ilustrasi, contoh kerja, latihan, H5P, short essay, atau final test. Satu paragraf boleh dipetakan ke beberapa output; satu output dapat menggabungkan beberapa bagian sumber.
 
-### 7.1 Tujuan
+### 6.13 Mastery dan data Cadas
 
-Membentuk kebiasaan berpikir sebelum menghitung. Siswa belajar membaca soal secara teliti dan menyusun model matematika yang tepat.
+Blueprint wajib menetapkan:
+- skill yang diuji;
+- jenis bukti;
+- aturan skor;
+- skill kritis yang tidak dapat dikompensasi skor total;
+- pengaruh bantuan/hint;
+- syarat latihan mandiri;
+- syarat transfer;
+- data yang dikirim ke Cadas;
+- status yang diperbarui;
+- versi aturan mastery.
 
-### 7.2 Lima keterampilan
-
-1. **FIND THE QUESTION — DITANYAKAN**
-   - Apa yang diminta?
-   - Besaran apa yang harus ditemukan?
-   - Apakah yang diminta nilai akhir, selisih, jumlah bagian, atau keputusan?
-
-2. **FIND THE DATA — DIKETAHUI**
-   - Informasi apa yang tersedia?
-   - Apa nilai, satuan, kondisi, dan relasi yang dinyatakan?
-
-3. **SELECT RELEVANT DATA — DATA RELEVAN**
-   - Data mana yang diperlukan?
-   - Apakah ada informasi yang tidak relevan?
-   - Apakah informasi cukup untuk menjawab?
-
-4. **FIND THE RELATIONSHIP — HUBUNGAN**
-   - Apa yang berubah?
-   - Apakah ada bagian yang diambil, ditambahkan, dibagi sama, dibandingkan, atau dikelompokkan?
-   - Bagaimana urutan peristiwanya?
-
-5. **BUILD THE MODEL — MODEL/OPERASI**
-   - Tulis ekspresi, diagram, tabel, atau representasi matematika.
-   - Pilih operasi dan urutan yang sesuai.
-   - Sebelum menghitung, pastikan model menjawab pertanyaan.
-
-### 7.3 Latihan khusus tanpa menghitung
-
-Sebelum siswa diminta menyelesaikan soal, berikan soal cerita yang hanya meminta:
-
-- Apa yang ditanyakan?
-- Apa yang diketahui?
-- Data mana yang relevan?
-- Hubungan apa yang terjadi?
-- Ekspresi/operasi apa yang akan digunakan?
-
-Contoh:
-
-> Sebuah tali panjangnya 5/6 meter dipotong menjadi 3 bagian sama panjang. Berapa panjang tiap bagian?
-
-Model yang diharapkan:
-
-`(5/6) ÷ 3`
-
-Pada tahap ini siswa belum perlu menghitung 5/18. Tujuan latihan adalah menguji pemodelan masalah.
-
-### 7.4 Latihan mendeteksi informasi tidak relevan
-
-Sediakan cerita dengan satu informasi tambahan yang tidak diperlukan. Siswa harus menjelaskan mengapa informasi itu tidak diperlukan. Jangan membuat informasi pengalih yang membingungkan atau tidak wajar.
-
-### 7.5 Latihan membongkar kesalahan
-
-Tampilkan solusi keliru, misalnya:
-
-`1/2 + 1/3 = 2/5`
-
-Siswa diminta:
-
-- Menunjukkan letak kesalahan.
-- Menjelaskan mengapa cara itu salah.
-- Memperbaiki model/perhitungan.
-- Menulis jawaban benar.
-
-### 7.6 Larangan metode kata kunci
-
-Jangan membuat aturan seperti:
-- “tersisa” selalu berarti pengurangan;
-- “masing-masing” selalu berarti pembagian;
-- “lebih banyak” selalu berarti penjumlahan.
-
-Kata dapat menjadi petunjuk bahasa, tetapi operasi ditentukan oleh hubungan matematis dan apa yang ditanyakan.
+Ambang seperti 80% atau jumlah soal transfer tertentu harus ditandai sebagai rancangan awal sampai divalidasi melalui pilot. Jangan mengklaim angka tersebut sebagai standar resmi.
 
 ---
 
-## 8. Integrasi Three-Step Solutive Learning
+## 7. Video pembelajaran: standar produksi dan pedagogi
 
-### 8.1 Urutan lengkap
+### 7.1 Video mikro, bukan ceramah panjang
 
-`DITANYAKAN → DIKETAHUI → DATA RELEVAN → HUBUNGAN/MODEL → SIAPKAN → KERJAKAN → SELESAIKAN → FINAL ANSWER`
+Gunakan satu video untuk satu konsep/keputusan penting. Durasi ditentukan kompleksitas, usia, dan tujuan; durasi pendek adalah preferensi desain, bukan alasan menghilangkan penjelasan yang diperlukan.
 
-### 8.2 Makna tiga langkah
+Panduan awal:
+- Video konsep/prasyarat sederhana: sekitar 1–2 menit.
+- Video penjelasan inti/metode: sekitar 2–4 menit.
+- Jika lebih panjang, pertimbangkan pemisahan per tujuan dan checkpoint.
+- Jangan memecah terlalu kecil sampai konteks dan alur berpikir hilang.
 
-**LANGKAH 1 — SIAPKAN**
+### 7.2 Pola narasi
 
-- Pastikan model masalah benar.
-- Pilih operasi dan urutannya.
-- Samakan unit pecahan jika diperlukan.
-- Tentukan representasi yang membantu.
-- Tulis rencana singkat.
+- Bahasa sesuai usia, jelas, dan tidak bertele-tele.
+- Narator menyebut apa yang sedang dilihat.
+- Jelaskan alasan, bukan hanya prosedur.
+- Satu istilah untuk satu konsep secara konsisten.
+- Hindari membacakan seluruh teks layar.
+- Tampilkan angka/rumus bersamaan dengan saat dibahas.
+- Tunjukkan peralihan dari konkret → visual → simbol jika cocok.
+- Beri waktu bagi siswa untuk berpikir.
 
-**LANGKAH 2 — KERJAKAN**
+### 7.3 Video dibimbing aktivitas
 
-- Jalankan operasi sesuai model.
-- Tulis perhitungan antara.
-- Perhatikan urutan operasi.
-- Jangan menghilangkan satuan ketika relevan.
-- Periksa tanda, nilai, dan ketelitian.
+Siklus:
+`TONTON SEGMEN → JEDA → PERTANYAAN → RESPONS SISWA → FEEDBACK → LANJUT`
 
-**LANGKAH 3 — SELESAIKAN**
+Jangan mengharuskan siswa menonton video penuh sebelum mencoba. Sebaliknya, jangan memotong narasi setiap beberapa detik tanpa kebutuhan kognitif.
 
-- Sederhanakan atau ubah bentuk hasil bila diperlukan.
-- Tafsirkan hasil dalam konteks.
-- Periksa kewajaran/operasi balik.
-- Jawab persis pertanyaan yang diminta.
-- Sertakan satuan dan kalimat kesimpulan bila soal konteks.
+### 7.4 Video remediasi
 
-### 8.3 Contoh integrasi SD — botol jus
+Video remediasi harus:
+- menarget kesalahan tertentu;
+- memakai representasi alternatif bila video utama gagal;
+- fokus pada satu prasyarat;
+- mengandung latihan;
+- menutup dengan retest;
+- memiliki jalur keluar kembali ke sesi utama.
 
-Soal:
+### 7.5 Standar hasil media
 
-> Sebuah botol berisi 3/4 liter jus. Jus diminum sebanyak 1/8 liter, kemudian ditambahkan lagi 1/2 liter. Berapa liter jus di dalam botol sekarang?
+- File video teroptimasi untuk web dan perangkat seluler.
+- Caption/subtitle tersedia.
+- Transkrip tersedia.
+- Audio jelas.
+- Rumus/angka muncul sebagai teks/vector terpisah bila memungkinkan.
+- Hak penggunaan musik, gambar, suara, dan narator diperiksa.
+- Simpan versi dan provenance file.
 
-**Pemahaman soal**
+---
 
-- DITANYAKAN: isi akhir botol.
-- DIKETAHUI: awal 3/4 L; diminum 1/8 L; ditambah 1/2 L.
-- DATA RELEVAN: ketiga nilai dan urutan peristiwa.
-- HUBUNGAN/MODEL: 3/4 − 1/8 + 1/2.
+## 8. Visual dan ilustrasi: akurasi lebih penting daripada dekorasi
 
-**Tiga langkah**
+### 8.1 Tiga jenis visual
 
-1. Siapkan: KPK(4,8,2)=8; 3/4=6/8; 1/2=4/8.
-2. Kerjakan: 6/8 − 1/8 + 4/8 = 9/8.
-3. Selesaikan: 9/8 L = 1 1/8 L; cek dengan operasi balik dan kewajaran.
+1. **Diagram matematis presisi:** dibuat secara deterministik dengan SVG/HTML/CSS/canvas teruji.
+2. **Ilustrasi konteks:** dapat dibuat melalui ImageGen atau Canva.
+3. **Animasi proses:** dibuat dengan HTML/SVG agar perubahan nilai/relasi dapat diaudit.
 
-**Final answer:** 1 1/8 liter.
+### 8.2 Aturan akurasi
 
-### 8.4 Short essay terstruktur
+Jangan mengandalkan gambar AI untuk:
+- pecahan dan pembagian bagian;
+- skala garis bilangan;
+- sudut atau geometri dengan ukuran tertentu;
+- grafik dan tabel data;
+- label numerik;
+- persamaan;
+- ukuran/proporsi kuantitatif;
+- diagram yang menjadi bukti jawaban.
 
-Setiap latihan utama menyediakan kolom:
+Buat elemen tersebut dalam SVG/kode dengan nilai yang dapat diverifikasi.
 
+### 8.3 Setiap visual wajib memiliki brief
+
+- Visual ID.
+- Skill/konsep.
+- Tujuan belajar.
+- Ukuran/aspect ratio.
+- Komposisi.
+- Objek.
+- Label/teks.
+- Nilai matematis dan sumber data.
+- Interaksi/animasi.
+- Palet/kontras.
+- Larangan visual/anti-ambigu.
+- Metode produksi.
+- Cara validasi.
+- Lokasi output dan versi.
+
+### 8.4 ImageGen dan Canva
+
+Gunakan ImageGen/Canva untuk ilustrasi konteks, karakter, suasana, dan benda yang tidak memerlukan angka presisi. Jangan menghasilkan satu poster penuh berisi rumus yang harus benar. Tambahkan rumus, label, angka, dan keterangan dalam HTML/SVG setelah ilustrasi dibuat.
+
+### 8.5 Audit visual
+
+Periksa:
+- hubungan kuantitatif;
+- skala;
+- proporsi;
+- jumlah bagian;
+- label;
+- keterbacaan;
+- kontras;
+- aksesibilitas;
+- konsistensi dengan narasi;
+- apakah visual benar-benar membantu pemahaman.
+
+---
+
+## 9. Latihan, H5P, dan variasi soal
+
+### 9.1 Peran setelah sesi HTML terbimbing
+
+Sesi HTML yang memadukan penjelasan dan praktik terbimbing harus selesai sebagai satu pengalaman. Setelah itu, siswa dapat masuk ke:
+- latihan penguatan;
+- latihan variasi;
+- latihan penalaran;
+- latihan campuran;
+- final test;
+- remediasi.
+
+Aktivitas tersebut dapat menggunakan H5P, HTML native, atau kombinasi sesuai kebutuhan.
+
+### 9.2 Pemilihan jenis aktivitas
+
+Gunakan:
+- Interactive Video bila pertanyaan terintegrasi ke titik tertentu dalam video.
+- Fill in the Blanks untuk istilah/jawaban antara yang jelas.
+- Drag and Drop untuk relasi/urutan/pengelompokan yang benar-benar cocok.
+- Question Set untuk satu rangkaian latihan.
+- Multiple Choice/Single Choice untuk keputusan terstruktur.
+- HTML native untuk esai, pemodelan multi-tahap, rubrik tiga langkah, dan input yang memerlukan kontrol khusus.
+
+Content type aktual harus diverifikasi terhadap H5P Runtime yang dipakai Cadas.
+
+### 9.3 Variasi soal
+
+Variasi harus tetap mengukur kompetensi yang sama. Perubahan dapat mencakup angka, konteks, representasi, urutan informasi, atau kesalahan yang ditampilkan. Setiap variasi harus:
+- lolos hitung ulang;
+- memiliki satu jawaban atau kriteria yang jelas;
+- tidak ambigu;
+- mempertahankan satuan;
+- sesuai tingkat kesulitan;
+- mempunyai kunci dan rubrik;
+- diuji terhadap batas materi.
+
+### 9.4 Format short essay
+
+Untuk soal yang menilai proses, minta respons terstruktur:
 - DITANYAKAN.
 - DIKETAHUI.
 - DATA RELEVAN.
 - MODEL/OPERASI.
-- LANGKAH 1 — SIAPKAN.
-- LANGKAH 2 — KERJAKAN.
-- LANGKAH 3 — SELESAIKAN.
+- SIAPKAN.
+- KERJAKAN.
+- SELESAIKAN.
 - FINAL ANSWER.
-- OPSIONAL: alasan atau pemeriksaan.
 
-Short essay adalah format latihan untuk membuat proses berpikir terlihat. Untuk simulasi bentuk TKA, bank soal juga dapat menyediakan PG, PGK, atau format lain yang telah dipetakan ke kerangka resmi. Jangan menyebut short essay sebagai format resmi TKA jika sumber resmi tidak menyatakannya.
-
----
-
-## 9. Desain latihan, bank soal, dan variasi adaptif
-
-### 9.1 Tingkatan latihan
-
-| Level | Nama | Bentuk | Bantuan |
-|---|---|---|---|
-| 1 | Guided Recall | Mirip contoh video | Video/petunjuk tersedia |
-| 2 | Guided Application | Angka/konteks berubah | Petunjuk bertahap |
-| 3 | Model Before Calculate | Soal cerita tanpa menghitung dahulu | Bantuan terbatas |
-| 4 | Independent Application | Soal cerita dan operasi mandiri | Tanpa petunjuk |
-| 5 | Error Detective | Menilai dan memperbaiki solusi | Tanpa petunjuk |
-| 6 | Transfer Challenge | Konteks/struktur baru | Tanpa video dan hint |
-
-### 9.2 Pemanfaatan latihan SD yang sudah tersedia
-
-Materi SD 1.5 memiliki 23 latihan bertingkat:
-
-- Latihan 1–6: fondasi.
-- Latihan 7–18: aplikasi.
-- Latihan 19–23: penalaran dan transfer.
-
-Pemetaan awal ke HTML:
-
-| Kelompok | Penggunaan digital |
-|---|---|
-| Fondasi | Penguasaan operasi dasar dan feedback prosedural |
-| Aplikasi simbolik | Kelancaran dan variasi prosedur |
-| Aplikasi cerita | Question Detective dan model matematika |
-| Penalaran | Analisis kesalahan, alasan, dan perbandingan metode |
-| Transfer | Soal baru yang tidak sama dengan video/contoh |
-
-Materi yang sudah ada dipertahankan sebagai sumber. Variasi baru harus menambah konteks atau struktur tanpa keluar dari batas kompetensi.
-
-### 9.3 Aturan variasi soal
-
-Setiap soal harus mempunyai:
-
-- ID unik.
-- Skill ID.
-- Prerequisite ID (jika berlaku).
-- Tingkat kesulitan.
-- Jenis stimulus.
-- Format respons.
-- Kunci jawaban.
-- Bentuk jawaban ekuivalen yang diterima.
-- Rubrik proses.
-- Miskonsepsi yang ditargetkan.
-- Feedback untuk jawaban salah.
-- Aturan satuan/toleransi jika relevan.
-- Provenance: materi/blueprint/sumber yang menjadi dasar.
-
-Randomisasi hanya boleh mengubah parameter yang sudah divalidasi. Jangan menghasilkan angka, satuan, atau konteks yang membuat soal ambigu atau di luar cakupan.
-
-### 9.4 Short essay dan final answer
-
-Pemeriksaan harus memisahkan:
-
-1. Pemahaman pertanyaan.
-2. Pemilihan data.
-3. Model/operasi.
-4. Ketepatan langkah perhitungan.
-5. Interpretasi dan final answer.
-
-Jawaban akhir benar tidak otomatis membuat seluruh proses PASS. Jawaban antara yang benar juga tidak cukup bila kesimpulan tidak menjawab pertanyaan.
-
-### 9.5 Variasi H5P
-
-H5P dapat dipakai untuk aktivitas yang cocok, misalnya:
-
-- Interactive Video.
-- Fill in the Blanks.
-- Drag and Drop.
-- Single Choice/Multiple Choice.
-- Question Set.
-- Summary atau aktivitas penguatan lain yang tersedia pada runtime terpasang.
-
-Pilih content type berdasarkan tujuan pedagogis, bukan karena banyaknya jenis aktivitas. Tidak semua tipe H5P memberikan data jawaban dan xAPI dengan bentuk yang sama; verifikasi tiap tipe yang digunakan.
+Blueprint dapat menghilangkan field yang tidak relevan pada soal langsung, tetapi harus menyatakan alasannya.
 
 ---
 
-## 10. Mastery, gerbang PASS, dan laporan penguasaan
+## 10. Penilaian, mastery, final test, dan remediasi
 
-### 10.1 Dua skor utama
+### 10.1 Jenis asesmen
 
-Cadas harus menyimpan sekurang-kurangnya dua dimensi:
+Pisahkan:
+1. **Diagnostik prasyarat:** mengarahkan jalur awal.
+2. **Checkpoint video:** memeriksa tujuan segmen.
+3. **Praktik terbimbing:** mengecek proses dengan bantuan.
+4. **Latihan mandiri:** mengecek prosedur tanpa bantuan penuh.
+5. **TKA modelling assessment:** mengecek pertanyaan/data/model.
+6. **Final test per bab:** sampel kompetensi bab secara seimbang.
+7. **Transfer:** penerapan pada masalah baru.
 
-- **Mathematical Operation Mastery**
-- **TKA Problem-Solving Mastery**
+### 10.2 Rubrik proses dan jawaban
 
-Status keseluruhan tidak boleh menutupi kelemahan salah satu dimensi.
+Nilai komponen terpisah:
+- Memahami pertanyaan.
+- Memilih data.
+- Membuat model.
+- Menentukan strategi.
+- Ketepatan operasi/langkah.
+- Interpretasi/pemeriksaan.
+- Final answer dan satuan.
 
-### 10.2 Gerbang mastery awal
+Jawaban akhir benar tidak otomatis menutup kesalahan model/prosedur. Model benar tetapi salah hitung memerlukan remediasi berbeda dari model yang salah.
 
-Ambang berikut merupakan rancangan operasional pilot, bukan standar resmi TKA atau bukti empiris efektivitas.
+### 10.3 Final test per bab
 
-**A. Prasyarat**
-- Seluruh prasyarat kritis lulus.
-- Jika ada yang gagal, remediasi dan retest harus tuntas.
+Setiap blueprint khusus harus menetapkan:
+- kisi-kisi;
+- distribusi kompetensi;
+- jumlah butir;
+- format;
+- variasi tingkat kesulitan;
+- rubrik;
+- aturan lulus;
+- ketentuan percobaan;
+- kebijakan waktu bila diperlukan;
+- aturan remediasi dan retest.
 
-**B. Operasi dasar**
-- Target awal minimal 80% pada latihan mandiri.
-- Keterampilan kritis wajib benar; skor agregat tidak dapat menutupi miskonsepsi inti.
-- Siswa dapat menjelaskan alasan prosedur pada contoh terpilih.
+Jangan gunakan kembali soal persis dari video sebagai final test. Gunakan soal baru yang mengukur target yang sama.
 
-**C. TKA Question Detective**
-- Dapat mengidentifikasi pertanyaan.
-- Dapat memilih data relevan.
-- Dapat membangun model/operasi yang tepat.
-- Dapat menjelaskan alasan pemilihan operasi pada soal terpilih.
+### 10.4 Remediasi
 
-**D. Integrasi**
-- Dapat mengerjakan soal cerita menggunakan tiga langkah.
-- Langkah kritis dan final answer harus benar.
-- Tidak bergantung pada video atau hint.
+Remediasi harus diarahkan berdasarkan error code/skill:
+- miskonsepsi konsep → video/visual alternatif;
+- prasyarat gagal → materi prasyarat;
+- kesalahan prosedur → latihan langkah terkait;
+- model soal keliru → Question Detective;
+- interpretasi jawaban salah → latihan satuan/konteks;
+- transfer gagal → variasi konteks dengan bantuan yang dikurangi.
 
-**E. Transfer**
-- Minimal dua soal baru tanpa bantuan sebagai rancangan awal.
-- Soal berbeda konteks atau susunan informasi dari contoh.
-- Jawaban dan proses memenuhi rubrik.
-- Jumlah/jenis butir akhir ditetapkan setelah pilot dan analisis kualitas soal.
+Setelah remediasi, lakukan retest yang setara tetapi bukan salinan soal sebelumnya.
 
-### 10.3 Penanganan hasil yang campuran
+### 10.5 Status mastery
 
-| Hasil | Keputusan |
-|---|---|
-| Operasi dasar lulus, modelling gagal | Tetap berlatih Question Detective; jangan mengulang semua operasi |
-| Modelling lulus, operasi gagal | Remediasi operasi spesifik |
-| Model benar, hitungan salah | Feedback prosedural dan latihan hitung |
-| Final answer benar, proses salah | Belum mastery; minta pembuktian proses |
-| Semua latihan terbimbing lulus, transfer gagal | Belum mastery; tambah variasi konteks dan kurangi bantuan bertahap |
-| Semua kriteria terpenuhi | Mastered |
+Status disimpan per skill, bukan hanya satu nilai bab. Contoh:
+- belum diuji;
+- sedang belajar;
+- perlu prasyarat;
+- konsep dikuasai;
+- prosedur dikuasai;
+- pemodelan soal dikuasai;
+- latihan mandiri lulus;
+- final test lulus;
+- mastered;
+- perlu review.
 
-### 10.4 Laporan siswa
-
-Laporan harus menampilkan:
-
-- Prasyarat yang sudah dikuasai.
-- Prasyarat yang sempat diremediasi.
-- Progres video dan aktivitas.
-- Penguasaan operasi.
-- Penguasaan membaca/memodelkan soal.
-- Kualitas tiga langkah.
-- Kesalahan yang berhasil diperbaiki.
-- Hasil latihan mandiri.
-- Hasil transfer.
-- Status akhir dan rekomendasi latihan berikutnya.
-
-Hindari peringkat atau label yang mempermalukan. Laporan harus membantu siswa memahami langkah belajar berikutnya.
-
----
-
-## 11. Rencana visual dan produksi aset
-
-### 11.1 Prinsip produksi
-
-Bagi visual menjadi tiga kelas:
-
-1. **Visual matematis presisi:** SVG/HTML/CSS yang dibangun secara deterministik.
-2. **Visual konteks/cerita:** ImageGen atau Canva untuk ilustrasi suasana, karakter, benda, dan latar.
-3. **Animasi proses:** SVG/HTML/CSS agar angka, segmen, dan relasi berubah dengan akurat serta dapat dikendalikan siswa.
-
-AI generatif tidak boleh menjadi sumber akhir untuk angka, pecahan, label, skala, garis bilangan, tabel, persamaan, atau diagram kuantitatif. Semua elemen tersebut ditambahkan melalui kode/vektor yang dapat diuji.
-
-### 11.2 Paket visual SD 1.5
-
-| ID aset | Nama | Spesifikasi wajib | Metode |
-|---|---|---|---|
-| SD-FR-V01 | Pita unit pecahan | Panjang total sama; segmen sama besar; arsir dan label 1/2, 1/3, 1/6 | SVG |
-| SD-FR-V02 | Pecahan senilai | 1/2, 2/4, 3/6 memiliki panjang/luas arsiran setara | SVG |
-| SD-FR-V03 | Mesin penyama penyebut | Animasi 1/2→3/6 dan 1/3→2/6; label KPK 6 | SVG/HTML |
-| SD-FR-V04 | Kelompok berulang | Tiga kelompok 2/5 menjadi 6/5; lima unit per satu kesatuan | SVG |
-| SD-FR-V05 | Pembagian sama besar | 3/4 dibagi 3 menjadi tiga bagian 1/4; keseluruhan 1 ditandai | SVG |
-| SD-FR-V06 | Garis bilangan 0–2 | Skala perlima konsisten; 6/5 dan 1 1/5 berimpit | SVG |
-| SD-FR-V07 | Cerita botol jus | Botol, gelas ukur, dan perubahan isi; angka/label ditambahkan di HTML | ImageGen/Canva + SVG |
-| SD-FR-V08 | Detektif soal | Penanda DITANYAKAN, DIKETAHUI, DATA RELEVAN, MODEL | HTML/SVG |
-
-Anti-ambigu:
-- Keseluruhan harus diberi label.
-- Bagian harus sama besar.
-- Warna tidak menjadi satu-satunya pembeda; gunakan arsir, garis, label, atau pola.
-- Garis bilangan harus memakai skala yang konsisten.
-- Ilustrasi botol tidak boleh digunakan sebagai bukti kuantitatif kecuali skala dan levelnya dirancang presisi.
-
-### 11.3 Paket visual SMP Estimasi
-
-Paket final ditetapkan setelah materi SMP diaudit. Kandidat awal:
-
-| ID aset | Nama | Spesifikasi |
-|---|---|---|
-| SMP-ES-V01 | Garis bilangan pembulatan | Posisi angka, titik acuan, dan jarak skala akurat |
-| SMP-ES-V02 | Mesin pembulatan | Menunjukkan nilai awal, ketelitian pembulatan, dan hasil |
-| SMP-ES-V03 | Simulasi konteks | Belanja/anggaran dengan label harga ditambahkan secara presisi melalui HTML |
-| SMP-ES-V04 | Estimasi vs eksak | Dua hasil berdampingan dan selisih yang dihitung |
-| SMP-ES-V05 | Pemeriksa kewajaran | Siswa memilih apakah perkiraan cukup untuk tujuan soal |
-
-Jangan memproduksi diagram batas bawah/atas atau interval sebagai materi inti sebelum diverifikasi pada materi final dan acuan resmi.
-
-### 11.4 Alur produksi visual
-
-1. Buat spesifikasi setiap aset: tujuan pedagogis, dimensi, label, relasi, interaksi, dan anti-ambigu.
-2. Buat ilustrasi konteks melalui ImageGen/Canva bila diperlukan.
-3. Buat diagram matematis presisi dengan SVG/HTML.
-4. Review matematis oleh pemeriksa yang tidak hanya melihat estetika.
-5. Uji responsif pada layar ponsel.
-6. Catat nama aset, versi, checksum, sumber, dan materi yang memakai aset.
-
-### 11.5 Standar tampilan
-
-- Mobile-first.
-- Satu fokus visual utama per layar.
-- Teks singkat, bahasa Indonesia sederhana, istilah matematika konsisten.
-- Kontras memadai dan label tidak bergantung pada warna.
-- Animasi dapat dihentikan, diulang, atau dilewati setelah pemahaman diperiksa.
-- Hindari dekorasi yang tidak membantu konsep.
-- Diagram dan teks harus saling berdekatan.
-- Sediakan mode reduced motion bila memungkinkan.
+Ambang numerik harus ditetapkan per materi dan diberi label awal/teruji. Jangan menyatakan ambang sebagai standar resmi tanpa sumber.
 
 ---
 
-## 12. Arsitektur HTML, H5P, dan Cadas
+## 11. Cadas Learning Record dan integrasi teknis
 
-### 12.1 Pembagian tanggung jawab
+### 11.1 Pembagian tanggung jawab
 
 | Komponen | Tanggung jawab |
 |---|---|
-| HTML Learning Package | Antarmuka, jalur belajar, video, visual, short essay, feedback, navigasi |
-| H5P Runtime | Aktivitas interaktif yang sesuai, kuis, interactive video, dan event/hasil yang didukung |
-| Cadas Learning Engine | Identitas siswa, aturan jalur, mastery, pemetaan skill, rekomendasi latihan |
-| Cadas Learning Record | Penyimpanan percobaan, jawaban, skor, status, progres, dan audit |
-| Content Package | Manifest, konten, media, bank soal, rubrik, konfigurasi, versi |
+| HTML Learning Session | UI, video, visual, navigasi, input, feedback |
+| H5P Runtime | Aktivitas interaktif dan data yang didukung content type |
+| Cadas Learning Engine | Routing, identitas, aturan kelulusan, rekomendasi |
+| Cadas Learning Record | Catatan percobaan, respons, status, versi, audit |
+| Learning Package | Manifest, aset, sesi, konten, rubrik dan konfigurasi |
 
-### 12.2 HTML tidak menjadi sumber kebenaran mastery
+### 11.2 Cadas menjadi sumber kebenaran
 
-HTML boleh menampilkan feedback dan mengatur interaksi lokal, tetapi status resmi mastery harus diputuskan Cadas berdasarkan data tervalidasi dan aturan versi yang diketahui server.
+HTML/H5P tidak boleh mengirim klaim “siswa sudah Mastered” untuk langsung dipercaya. Cadas memvalidasi hasil dan menerapkan aturan versi yang berlaku.
 
-### 12.3 H5P dan xAPI
+### 11.3 Data aktivitas minimum
 
-- H5P dapat mengirim pernyataan xAPI untuk aktivitas yang mendukungnya.
-- xAPI statement bukan jaminan bahwa semua detail jawaban atau semua event tersedia untuk setiap content type.
-- Cadas harus memvalidasi statement dan memetakan hasil ke skill/activity ID.
-- H5P bukan LRS yang otomatis menyimpan seluruh rekam belajar aplikasi.
-- Uji event, skor, respons, completion, dan retry pada setiap content type yang dipakai.
-- Jangan mengasumsikan semua content type mengeluarkan struktur xAPI yang sama.
+Tentukan dan dokumentasikan field yang dibutuhkan. Minimal konsepnya:
+- package_id/version;
+- material_id/version;
+- session_id;
+- student identity dari sesi Cadas;
+- skill_id/prerequisite_id;
+- activity_id/type;
+- attempt_id/number;
+- waktu mulai/selesai;
+- respons atau referensi respons;
+- skor/max score bila tersedia;
+- correctness bila dapat ditentukan;
+- hint/support used;
+- step status;
+- final answer status;
+- feedback code;
+- source engine;
+- validation status;
+- aturan/rubrik versi berapa yang digunakan.
 
-### 12.4 Batas lintas domain
+### 11.4 H5P/xAPI
 
-Dokumentasi H5P menyatakan bahwa JavaScript pada halaman luar tidak dapat begitu saja mengamati interaksi H5P yang di-embed dari domain eksternal. Akses ke dispatcher/event internal memerlukan pola hosting dan komunikasi yang sesuai; jangan mengandalkan `H5P.externalDispatcher` lintas origin tanpa bukti teknis.
+- Verifikasi xAPI/event setiap content type yang dipakai.
+- Jangan mengasumsikan semua content type mengirim jawaban atau detail yang sama.
+- H5P bukan otomatis LRS Cadas.
+- Simpan hasil tervalidasi pada Cadas sesuai kontrak.
+- Deduplicate event/attempt.
+- Pertahankan riwayat retry.
+- Audit versi konten dan kunci.
+- Jangan mengandalkan JavaScript halaman luar untuk membaca event H5P lintas origin tanpa mekanisme yang didukung dan diuji.
+- Jangan melemahkan keamanan origin untuk sekadar menangkap nilai.
 
-Sebelum implementasi, audit arsitektur H5P Cadas dan tentukan salah satu pola yang benar-benar didukung:
+### 11.5 Privasi dan keamanan
 
-- H5P dan kode pemantau berada pada origin yang sama; atau
-- integrasi memakai mekanisme komunikasi resmi/teruji yang tersedia; atau
-- hasil dikirim melalui endpoint/server-side flow yang aman dan didukung.
-
-Jangan menurunkan keamanan browser atau membuka akses lintas origin secara longgar hanya untuk menangkap event.
-
-### 12.5 Kontrak data konseptual
-
-Setiap aktivitas perlu memiliki sekurang-kurangnya:
-
-- `package_id`
-- `package_version`
-- `material_id`
-- `student_id` (dikelola Cadas, bukan dipercaya dari input klien)
-- `skill_id`
-- `prerequisite_id` bila relevan
-- `activity_id`
-- `activity_type`
-- `attempt_id`
-- `attempt_number`
-- `started_at` / `completed_at`
-- `response` atau referensi respons
-- `score` dan `max_score` bila tersedia
-- `correctness` bila dapat ditentukan
-- `hint_used`
-- `video_progress` bila tersedia
-- `step_1_status`, `step_2_status`, `step_3_status` untuk aktivitas yang menilainya
-- `final_answer_status`
-- `feedback_code`
-- `source_engine` (HTML/H5P/Cadas)
-- `validation_status`
-
-Contoh catatan:
-
-| Field | Contoh |
-|---|---|
-| material_id | SD-1.5 |
-| skill_id | FRACTION_EQUIVALENCE |
-| activity_id | SD15-PRE-02 |
-| activity_type | prerequisite_quiz |
-| attempt_number | 2 |
-| score | 4/5 |
-| hint_used | true |
-| mastery_status | in_progress |
-
-Ini adalah kontrak konseptual, bukan skema database final. Skema harus disesuaikan dengan arsitektur Cadas yang telah diaudit.
-
-### 12.6 Validasi dan keamanan
-
-- Identitas siswa diambil dari sesi Cadas yang tervalidasi.
-- Klien tidak boleh mengirim status mastery final yang langsung dipercaya server.
-- Validasi nilai, ID aktivitas, versi paket, dan format jawaban.
-- Cegah duplikasi event dengan event/attempt ID yang stabil.
-- Simpan versi kunci/rubrik yang digunakan saat penilaian.
-- Catat percobaan ulang tanpa menimpa riwayat sebelumnya.
-- Batasi data pribadi yang dikirim ke H5P atau pihak media.
-- Media harus memiliki akses dan kontrol yang sesuai.
-- Jangan mengirim jawaban lengkap/kunci ke klien sebelum diperlukan bila hal itu merusak asesmen.
+- Identitas siswa dikelola oleh autentikasi Cadas.
+- Kirim data minimum yang diperlukan.
+- Batasi akses media dan hasil.
+- Validasi payload di server.
+- Jangan mengekspos answer key final yang tidak seharusnya terlihat.
+- Tentukan retensi data dan akses laporan sesuai kebijakan aplikasi.
+- Jangan mengklaim integrasi selesai sebelum uji end-to-end dilakukan.
 
 ---
 
-## 13. Format Learning Package
+## 12. Standar Learning Package per materi
 
-Setiap materi dibungkus sebagai paket berversi agar Cadas dapat meng-attach materi tanpa menulis ulang mesin pembelajaran.
+Blueprint khusus harus memutuskan apakah satu bab menjadi satu paket dengan banyak sesi atau beberapa paket. Jangan menganggap satu bab harus satu HTML penuh.
 
 Struktur konseptual:
 
 ```text
-SD-1.5-operasi-pecahan/
-├── manifest.json
-├── learning-flow.json
-├── skill-map.json
-├── prerequisite-map.json
-├── mastery-rules.json
-├── question-bank.json
-├── answer-rubrics.json
-├── index.html
-├── videos/
-│   ├── core/
-│   └── prerequisite/
+<material-slug>/
+├── blueprint.md
+├── sessions/
+│   ├── S01-<slug>/
+│   │   ├── session-blueprint.md
+│   │   ├── index.html
+│   │   ├── script.md
+│   │   ├── storyboard.md
+│   │   └── assets/
+│   └── S02-<slug>/
+├── video/
+│   ├── scripts/
+│   ├── storyboards/
+│   ├── renders/
+│   ├── captions/
+│   └── transcripts/
 ├── visuals/
+│   ├── visual-plan.md
+│   ├── prompts/
 │   ├── svg/
 │   └── illustrations/
 ├── h5p/
+│   ├── activity-map.md
+│   └── packages/
+├── question-bank/
+│   ├── questions/
+│   ├── answer-keys/
+│   └── rubrics/
+├── final-test/
+│   ├── blueprint.md
+│   ├── question-set/
+│   └── answer-key/
+├── remediation/
+│   ├── remediation-map.md
 │   └── activities/
-├── captions/
-├── transcripts/
 └── qa/
-    ├── content-validation.json
-    └── asset-validation.json
+    ├── content-audit.md
+    ├── math-audit.md
+    ├── visual-audit.md
+    ├── technical-test.md
+    └── acceptance-report.md
 ```
 
-### 13.1 Manifest minimal
+Buat direktori turunan saat artefaknya mulai dikerjakan. Blueprint khusus tetap menjadi pusat navigasi ke seluruh output.
 
-Manifest harus menjelaskan:
+### 12.1 Manifest
 
-- Package ID dan versi.
-- Judul dan jenjang.
-- Material ID dan versi sumber.
-- Bahasa.
-- Daftar skill.
-- Daftar prerequisite.
-- Daftar aktivitas.
-- Daftar aset/video.
-- Versi runtime/ketergantungan H5P yang dibutuhkan.
-- Aturan mastery yang berlaku.
-- Status validasi dan tanggal audit.
-
-### 13.2 Versi dan provenance
-
-- Perubahan materi sumber harus dicatat.
-- Paket menyimpan versi materi yang menjadi dasar.
-- Soal, rubrik, video, dan aset memiliki versi.
-- Perubahan kunci jawaban harus memicu review dampak terhadap hasil lama.
-- Jangan mengganti paket aktif secara diam-diam ketika siswa sedang mengerjakan percobaan.
+Minimal:
+- package_id;
+- package_version;
+- material_id;
+- source_material_path/version;
+- title/grade/phase;
+- language;
+- session list;
+- skill/prerequisite map;
+- video/visual/H5P assets;
+- question bank version;
+- mastery rule version;
+- runtime requirements;
+- validation state;
+- last audit date.
 
 ---
 
-## 14. Pengalaman antarmuka siswa
+## 13. Standar UX, aksesibilitas, dan perangkat
 
-### 14.1 Struktur layar
-
-1. **Welcome:** tujuan, misi, dan tantangan pembuka.
-2. **Quick Diagnose:** diagnostik prasyarat.
-3. **Learning Path:** hasil dan jalur yang direkomendasikan.
-4. **Prerequisite Studio:** video mikro dan latihan remediasi.
-5. **Concept Studio:** video inti dan visual konsep.
-6. **Guided Practice:** video berhenti pada checkpoint, siswa menjawab.
-7. **Basic Operation Lab:** latihan operasi.
-8. **TKA Question Detective:** membaca, memilih data, dan memodelkan.
-9. **Three-Step Workshop:** latihan Siapkan/Kerjakan/Selesaikan.
-10. **Independent Practice:** short essay dan variasi.
-11. **Mastery Challenge:** soal transfer tanpa bantuan.
-12. **Learning Report:** hasil dan langkah berikutnya.
-
-### 14.2 Prinsip gamifikasi
-
-- Misi dan cerita dipakai untuk memberi konteks, bukan dekorasi semata.
-- Reward diberikan untuk strategi benar, perbaikan kesalahan, dan konsistensi proses.
-- Jangan memberi reward hanya karena cepat.
-- Hindari leaderboard publik untuk kemampuan yang sedang berkembang.
-- Berikan feedback yang spesifik dan tidak mempermalukan.
-- Siswa dapat mengulang latihan tanpa kehilangan progres yang sudah tercatat.
-
-### 14.3 Tutor feedback
-
-Tutor tidak perlu menggunakan AI percakapan pada pilot. Mulai dengan feedback berbasis aturan yang deterministik:
-
-- Jika penyebut dijumlah, tampilkan visual unit pecahan.
-- Jika KPK salah, tampilkan kelipatan.
-- Jika model operasi salah, kembali ke hubungan cerita.
-- Jika perhitungan salah tetapi model benar, berikan latihan prosedur.
-- Jika final answer tanpa satuan, minta interpretasi.
-- Jika estimasi dianggap nilai eksak, tampilkan perbedaan perkiraan dan hasil eksak.
-
-AI dapat dipertimbangkan kemudian untuk bantuan bahasa, tetapi tidak menjadi sumber kunci matematika atau keputusan mastery tanpa verifikasi.
+- Mobile-first dan responsif.
+- Satu tujuan utama per layar.
+- Navigasi sesi jelas dan menampilkan progres yang tidak menyesatkan.
+- Jangan memaksa siswa menonton ulang bagian yang sudah dikuasai.
+- Video dapat pause/replay dan memiliki caption.
+- Teks cukup besar, kontras, dan bahasa sesuai usia.
+- Dukungan keyboard dan pembaca layar dipertimbangkan.
+- Warna tidak menjadi satu-satunya pembeda.
+- Animasi dapat dihentikan atau dikurangi.
+- Jawaban dan feedback tidak hilang tanpa penjelasan.
+- Sediakan state loading, error, unavailable media, dan offline/network recovery sesuai kemampuan aplikasi.
+- Hindari gamifikasi yang mempermalukan siswa atau hanya mengutamakan kecepatan.
 
 ---
 
-## 15. Spesifikasi latihan TKA dan validasi soal
+## 14. QA dan acceptance wajib
 
-### 15.1 Setiap soal harus punya blueprint
+### 14.1 Audit sumber dan cakupan
+- Apakah materi sumber dan versinya benar?
+- Apakah kompetensi sesuai sumber resmi?
+- Apakah pengayaan terpisah?
+- Apakah ada klaim/soal di luar cakupan?
 
-- Kompetensi/indikator.
-- Skill yang diukur.
-- Level proses kognitif.
-- Prasyarat.
-- Stimulus dan data.
-- Pertanyaan eksplisit.
-- Model yang diharapkan.
-- Operasi.
-- Kunci final.
-- Rubrik proses.
-- Miskonsepsi.
-- Format respons.
-- Variasi yang diperbolehkan.
-- Sumber/basis konten.
+### 14.2 Audit matematika
+- Hitung ulang contoh, latihan, semua variasi, dan semua kunci.
+- Periksa domain rumus, tanda, urutan operasi, satuan, pembulatan, dan bentuk ekuivalen.
+- Verifikasi model soal.
+- Verifikasi feedback salah agar tidak memperkuat miskonsepsi.
 
-### 15.2 Pemeriksaan soal
+### 14.3 Audit pedagogi
+- Apakah prasyarat benar-benar diperlukan?
+- Apakah diagnosis membedakan skill?
+- Apakah video menjelaskan alasan?
+- Apakah checkpoint menguji tujuan?
+- Apakah siswa langsung praktik?
+- Apakah soal transfer benar-benar baru?
+- Apakah bantuan dikurangi secara bertahap?
 
-Sebelum masuk paket:
+### 14.4 Audit visual
+- Periksa semua angka/label/skala.
+- Periksa proporsi dan relasi matematika.
+- Periksa mobile/kontras/aksesibilitas.
+- Pastikan visual terkait narasi yang benar.
 
-1. Periksa apakah pertanyaan jelas.
-2. Periksa apakah data cukup dan tidak ambigu.
-3. Periksa apakah data pengalih benar-benar tidak relevan bila digunakan.
-4. Hitung jawaban secara independen.
-5. Verifikasi semua satuan.
-6. Pastikan model yang diharapkan sahih.
-7. Pastikan semua bentuk jawaban ekuivalen yang diterima benar.
-8. Pastikan rubrik tidak memberi PASS pada proses yang salah.
-9. Pastikan variasi tidak mengubah kompetensi atau kesulitan secara tidak sengaja.
-10. Tandai apakah soal merupakan simulasi Les Cadas atau soal resmi yang sumbernya dapat diverifikasi.
+### 14.5 Audit teknis
+- Uji semua routing (lulus/gagal/retest).
+- Uji penyimpanan dan pemulihan progres.
+- Uji H5P event/data.
+- Uji deduplikasi dan retry.
+- Uji permission dan akses media.
+- Uji browser/perangkat target.
+- Uji package version dan backward compatibility.
 
-### 15.3 Pemetaan format
+### 14.6 Pisahkan tiga jenis status
 
-Short essay adalah format pedagogis untuk membuat langkah dan alasan siswa terlihat. Untuk persiapan TKA, latihan dapat pula disajikan dalam bentuk PG/PGK sesuai bentuk yang didukung sumber resmi. Satu kompetensi dapat dilatih dengan beberapa format, tetapi format tidak boleh mengubah konstruk kemampuan yang diukur.
+- **PASS desain/konten:** blueprint, isi, soal, kunci, dan rancangan pedagogis memenuhi review.
+- **PASS teknis:** runtime, penyimpanan, H5P, routing, aksesibilitas teknis, dan browser telah diuji.
+- **Bukti pembelajaran:** data uji murid menunjukkan keterampilan dapat dipakai pada soal baru.
 
----
-
-## 16. Acceptance criteria pilot
-
-### 16.1 Acceptance konten
-
-- Seluruh isi sesuai materi final dan batas TKA/CP yang telah diverifikasi.
-- Tidak ada rumus/operasi di luar cakupan inti yang tampil sebagai kompetensi wajib.
-- Semua contoh, soal, kunci, dan feedback diverifikasi.
-- Semua soal memiliki skill ID, kunci, dan rubrik.
-- Bahasa konsisten menggunakan istilah “murid”.
-- Tidak ada klaim bahwa soal simulasi adalah soal resmi TKA.
-
-### 16.2 Acceptance pedagogis
-
-- Diagnostik menguji prasyarat yang relevan.
-- Jalur SIAP dan BELUM SIAP bekerja sesuai hasil per skill.
-- Remediasi spesifik dan diikuti retest.
-- Video selalu terhubung ke checkpoint praktik.
-- Operasi dasar diuji sebelum latihan cerita kompleks.
-- TKA Question Detective melatih pertanyaan, data, relevansi, hubungan, dan model.
-- Tiga langkah diajarkan setelah model masalah terbentuk.
-- Latihan mandiri mengurangi/menghilangkan bantuan.
-- Mastery memerlukan transfer tanpa bantuan.
-
-### 16.3 Acceptance visual
-
-- Semua diagram matematis presisi diuji terhadap nilai/relasi yang dimaksud.
-- Panjang keseluruhan, pembagian, skala, dan label konsisten.
-- Ilustrasi AI tidak memuat angka/rumus yang tidak diverifikasi.
-- Teks tetap terbaca di layar ponsel.
-- Kontras, subtitle, dan reduced motion diperhatikan.
-
-### 16.4 Acceptance teknis
-
-- Paket dapat dibuka pada perangkat dan browser yang ditetapkan.
-- Responsif pada ponsel dan desktop.
-- Video dan aset memiliki fallback yang layak.
-- Progress tidak hilang ketika halaman dimuat ulang sesuai kontrak penyimpanan.
-- Hasil H5P yang dibutuhkan benar-benar diterima dan dipetakan.
-- Tidak ada ketergantungan pada event lintas domain yang tidak didukung.
-- Jawaban, percobaan, dan versi paket tercatat secara konsisten.
-- Server memvalidasi hasil sebelum mengubah status mastery.
-- Uji keamanan dan privasi selesai.
-
-### 16.5 Acceptance pembelajaran empiris
-
-Setelah acceptance desain dan teknis, lakukan uji coba terbatas bersama murid dengan persetujuan yang sesuai. Ukur:
-
-- Apakah instruksi dipahami?
-- Apakah video cukup singkat dan jelas?
-- Apakah siswa dapat mengulang metode tanpa video?
-- Apakah diagnosis memberi jalur yang tepat?
-- Apakah kesalahan yang sama berkurang setelah remediasi?
-- Apakah siswa dapat mentransfer metode ke soal baru?
-- Apakah waktu dan beban kognitif wajar?
-
-Hasil uji coba harus dilaporkan apa adanya. Jangan menyatakan metode efektif hanya berdasarkan kelulusan tes internal atau keberhasilan teknis HTML.
+Jangan menyatakan ketiganya lulus hanya berdasarkan salah satunya.
 
 ---
 
-## 17. Tahapan implementasi
+## 15. Standar penamaan dan identitas
 
-### Tahap 0 — Validasi blueprint dan sumber
+Gunakan ID konsisten dan stabil:
 
-- Review blueprint ini.
-- Kunci materi SD 1.5 sebagai pilot SD.
-- Baca dan audit materi final Estimasi SMP.
-- Kunci cakupan, prasyarat, dan indikator SMP.
-- Tetapkan ID kompetensi dan skema konten bersama.
+- Materi: `SD-01`, `SMP-01` atau konvensi repo yang telah ditetapkan.
+- Skill: `FRACTION_EQUIVALENCE`, `ROUNDING_PLACE_VALUE`.
+- Prasyarat: `PRE-FRACTION-01`.
+- Sesi: `SD01-S01`.
+- Video: `SD01-VID-S01-01`.
+- Visual: `SD01-VIS-01`.
+- Aktivitas: `SD01-ACT-S01-01`.
+- Soal: `SD01-Q-001`.
+- Rubrik: `SD01-RUBRIC-01`.
+- Final test: `SD01-FT-01`.
 
-**Output:** blueprint disetujui dan source map dua pilot.
-
-### Tahap 1 — Instructional design
-
-- Rancang diagnostik dan remediasi SD/SMP.
-- Rancang storyboard video inti dan prasyarat.
-- Rancang TKA Question Detective.
-- Rancang latihan short essay, model, dan final answer.
-- Tetapkan mastery rubric dan transfer challenge.
-
-**Output:** dua instructional design packs.
-
-### Tahap 2 — Visual production specification
-
-- Finalisasi spesifikasi SVG.
-- Buat storyboard ilustrasi.
-- Buat prompt/brief ImageGen atau Canva.
-- Tetapkan label, ukuran, proporsi, dan validasi.
-- Buat asset manifest.
-
-**Output:** visual production pack yang siap diproduksi.
-
-### Tahap 3 — Shared learning engine
-
-- Bangun alur diagnosis dan jalur.
-- Bangun player video/checkpoint.
-- Bangun short essay dan rubrik.
-- Bangun feedback deterministik.
-- Bangun mastery engine.
-- Bangun Learning Package loader.
-
-**Output:** mesin bersama untuk dua pilot.
-
-### Tahap 4 — Integrasi H5P dan Cadas
-
-- Verifikasi runtime dan content type.
-- Uji xAPI/event dan hasil.
-- Tetapkan mekanisme komunikasi yang aman.
-- Implementasikan penyimpanan hasil.
-- Uji versi paket, retry, dan deduplikasi.
-
-**Output:** integrasi hasil aktivitas yang terverifikasi.
-
-### Tahap 5 — Pilot acceptance
-
-- Uji semua cabang diagnosis.
-- Uji remediasi dan retest.
-- Uji jawaban benar/salah dan ekuivalensi.
-- Uji soal transfer.
-- Uji mobile, aksesibilitas, dan performa.
-- Lakukan uji coba murid terkontrol setelah persetujuan.
-
-**Output:** laporan acceptance terpisah untuk SD dan SMP.
-
-### Tahap 6 — Replikasi ke materi lain
-
-Setelah pilot diterima, gunakan engine yang sama untuk materi lain. Setiap materi harus mempunyai peta prasyarat, skill, storyboard, visual, soal, rubrik, dan acceptance sendiri. Jangan sekadar menyalin template lalu mengganti judul.
+ID harus stabil lintas versi bila kompetensinya sama. Jika konstruk berubah secara substantif, dokumentasikan ID baru atau pemetaan migrasi.
 
 ---
 
-## 18. Risiko utama dan mitigasi
+## 16. Template blueprint khusus
 
-| Risiko | Dampak | Mitigasi |
-|---|---|---|
-| Video terlalu panjang | Siswa pasif dan kehilangan fokus | Pecah menjadi video mikro dengan checkpoint |
-| Diagnostik terlalu sulit/panjang | Salah mengarahkan siswa | Uji validitas butir dan batasi ke prasyarat relevan |
-| Siswa lulus karena menebak | Status siap keliru | Gunakan beberapa bukti/variasi untuk skill kritis |
-| Hanya mengukur final answer | Proses salah tidak terdeteksi | Rubrik langkah dan model |
-| Menghafal kata kunci | Salah memilih operasi | Latihan hubungan cerita dan soal dengan informasi pengalih |
-| Visual matematika salah | Miskonsepsi | SVG deterministik dan review matematika |
-| H5P tidak mengirim data yang diperlukan | Cadas tidak dapat menilai | Uji tiap content type sebelum produksi |
-| Komunikasi lintas domain gagal | Hasil tidak tercatat | Gunakan pola hosting/integrasi yang didukung |
-| Variasi soal tidak setara | Skor tidak sebanding | Validasi parameter dan tingkat kesulitan |
-| Terlalu cepat memberi mastery | Penguasaan semu | Transfer tanpa bantuan dan dua dimensi mastery |
-| Klaim efektivitas berlebihan | Keputusan produk salah | Pisahkan acceptance desain, teknis, dan empiris |
+Blueprint setiap bab wajib mengikuti urutan ini. Jika suatu bagian tidak relevan, beri alasan tertulis, bukan menghilangkannya tanpa keterangan.
 
----
+1. Identitas, versi, dan provenance.
+2. Ringkasan materi dan tujuan digital.
+3. Batas kompetensi, sumber resmi, dan pengayaan.
+4. Peta kompetensi/skill.
+5. Peta prasyarat dan dependency.
+6. Diagnostik, kriteria lulus, dan routing.
+7. Peta konsep dan miskonsepsi.
+8. Peta sesi dan routing experience.
+9. Rincian lengkap setiap sesi HTML.
+10. Storyboard dan naskah setiap video.
+11. Pertanyaan checkpoint antarvideo.
+12. Praktik terbimbing.
+13. TKA Question Understanding/Modelling bila relevan.
+14. Integrasi metode tiga langkah.
+15. Bank soal, variasi, kunci, dan rubrik.
+16. H5P activity map dan spesifikasi content type.
+17. Final test per bab.
+18. Remediasi dan retest.
+19. Mastery rules dan laporan Cadas.
+20. Rencana visual/ilustrasi dan prompt produksi.
+21. Pemetaan sumber ke output video/HTML/H5P/soal/visual.
+22. Struktur package dan kontrak data.
+23. QA dan acceptance criteria.
+24. Status pekerjaan, gap, dan keputusan terbuka.
+25. Riwayat revisi.
 
-## 19. Keputusan yang sudah ditetapkan dan hal yang masih terbuka
+### 16.1 Template peta sesi
 
-### Keputusan desain yang sudah ditetapkan dalam blueprint
+| Session ID | Judul | Tujuan | Prasyarat | Durasi | Video | Checkpoint | Praktik terbimbing | Gate | Jika gagal | Jika lulus |
+|---|---|---|---|---|---|---|---|---|---|---|
 
-- Dua lapisan utama: operasi matematika dasar dan pemahaman/pemodelan soal TKA.
-- DITANYAKAN/DIKETAHUI/data relevan/model mendahului tiga langkah penyelesaian.
-- Tes prasyarat dilakukan sebelum video inti.
-- Siswa yang belum siap mendapat video prasyarat, praktik, dan retest.
-- Video mikro diselingi checkpoint praktik.
-- Operasi dasar dikuasai sebelum latihan cerita kompleks.
-- TKA Question Detective diajarkan eksplisit.
-- Short essay menampilkan proses dan final answer.
-- H5P dipakai untuk aktivitas yang sesuai; Cadas menjadi sumber kebenaran mastery.
-- Visual matematis presisi dibuat dengan SVG/HTML, bukan mengandalkan gambar AI.
-- Pilot SD adalah materi 1.5 Operasi Bilangan Pecahan.
-- Pilot SMP direncanakan pada Estimasi, dengan validasi materi final sebagai prasyarat produksi.
+### 16.2 Template storyboard video
 
-### Hal yang harus divalidasi sebelum coding
+| Waktu | Narasi lengkap | Visual ID | Teks layar | Animasi | Checkpoint | Feedback |
+|---|---|---|---|---|---|---|
 
-- Materi final SMP Estimasi dan batas kompetensinya.
-- Bentuk diagnostik dan jumlah butir.
-- Ambang mastery setelah uji coba.
-- Content type H5P yang akan dipakai.
-- Jalur teknis komunikasi H5P–Cadas.
-- Skema penyimpanan final.
-- Format video, hosting, dan kontrol akses.
-- Spesifikasi aksesibilitas dan perangkat target.
-- Kesiapan naskah video, storyboard, dan seluruh aset visual.
+### 16.3 Template spesifikasi soal
 
----
+| Question ID | Skill | Stimulus/soal | Data/pertanyaan | Model | Langkah | Final answer | Alternatif | Rubrik | Error code |
+|---|---|---|---|---|---|---|---|---|---|
 
-## 20. Definisi keberhasilan produk
+### 16.4 Template traceability
 
-Pilot berhasil secara desain apabila siswa mendapat jalur yang sesuai dengan kebutuhan, memahami konsep, menguasai operasi, dapat membaca dan memodelkan soal, menerapkan tiga langkah, dan mendapat penilaian proses yang transparan.
+| Referensi materi sumber | Tujuan/konsep | Video/script | Sesi HTML | Aktivitas H5P | Soal | Visual |
+|---|---|---|---|---|---|---|
 
-Pilot berhasil secara teknis apabila paket dapat dijalankan, hasil aktivitas tercatat secara aman, dan Cadas dapat menentukan status belajar secara konsisten.
+### 16.5 Template keputusan visual
 
-Pilot baru dapat dinyatakan berhasil secara pembelajaran setelah uji coba bersama murid memberikan bukti bahwa siswa benar-benar mampu menerapkan keterampilan pada soal baru. Ketiga jenis keberhasilan tersebut harus dilaporkan secara terpisah.
-
-**Standar akhir Les Cadas:**
-
-> Bukan sekadar siswa selesai menonton. Bukan sekadar siswa memperoleh skor. Siswa harus memahami pertanyaan, memilih data yang tepat, membangun model matematika, menyelesaikan dengan tiga langkah, dan membuktikan penguasaan pada masalah baru.
+| Visual ID | Konsep | Tujuan belajar | Komposisi | Nilai/label | Metode produksi | Interaksi | Validasi |
+|---|---|---|---|---|---|---|---|
 
 ---
 
-## Referensi dan dokumen sumber
+## 17. Program pilot dan eksperimen
 
-### Dokumen internal
+Pilihan materi pilot **bukan bagian normatif universal**. Pilihan pilot adalah daftar kerja sementara untuk membuktikan apakah standar ini dapat diterapkan pada materi berbeda.
 
-1. [Materi final SD 1.5 Operasi Bilangan Pecahan](materi%20matematika/sd/materi-final/05-operasi-bilangan-pecahan.md).
-2. [Cross-audit SD](materi%20matematika/sd/cross-audit-sd.md).
+Rencana awal yang pernah dibahas:
+- satu materi SD yang memiliki operasi/prosedur dan prasyarat jelas;
+- satu materi SMP yang menuntut pemilihan strategi dan pemahaman konteks.
 
-### Acuan resmi dan pedagogi yang dicatat dalam materi final
+Kandidat awal adalah SD Operasi Bilangan Pecahan dan SMP Estimasi. Keduanya harus memiliki blueprint khusus yang tunduk pada standar universal ini. Kandidat SMP harus divalidasi dari dokumen final sebelum ditetapkan. Pilot boleh berubah setelah analisis materi.
 
-1. Pusat Asesmen Pendidikan, Kerangka TKA Matematika SD/MI: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
-2. Peraturan Kepala BSKAP Nomor 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
-3. Keputusan Kepala BSKAP Nomor 046/H/KR/2025: https://kurikulum.kemendikdasmen.go.id/file/1753929861_manage_file.pdf
-4. IES/WWC, *Developing Effective Fractions Instruction for Kindergarten Through 8th Grade*: https://ies.ed.gov/ncee/WWC/PracticeGuide/15/Published
-5. IES/WWC, *Assisting Students Struggling with Mathematics: Intervention in the Elementary Grades*: https://ies.ed.gov/ncee/wwc/PracticeGuide/26
-6. Education Endowment Foundation, *Improving Mathematics in Key Stages 2 and 3*: https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports/Maths-ks-2-3
-7. H5P Documentation: https://h5p.org/documentation
-8. xAPI Specification: https://github.com/adlnet/xAPI-Spec
+Tujuan pilot:
+- menguji apakah blueprint khusus cukup operasional;
+- menguji satu sesi HTML lengkap dengan video dan praktik terbimbing;
+- menguji jalur prasyarat dan retest;
+- menguji pemetaan soal dan feedback;
+- menguji integrasi H5P dan Cadas;
+- menguji kualitas visual;
+- menguji apakah siswa dapat menerapkan proses tanpa bantuan.
+
+Jangan mengubah keputusan pilot menjadi asumsi bahwa seluruh bab harus memakai urutan dan jenis visual yang sama.
+
+---
+
+## 18. Blueprint ujian lintas bab/batch
+
+Ujian lintas bab, misalnya ujian gabungan beberapa bab, **bukan bagian yang harus diproduksi bersamaan dengan blueprint materi tunggal**.
+
+Ketika program ujian batch dimulai, buat dokumen blueprint terpisah yang:
+- memetakan kompetensi dari beberapa bab;
+- memastikan distribusi kompetensi seimbang;
+- memeriksa prasyarat lintas bab;
+- mengatur stimulus/soal gabungan tanpa mengaburkan konstruk;
+- menetapkan tingkat kesulitan dan kisi-kisi;
+- mempunyai bank soal, kunci, rubrik, aturan randomisasi, dan final test;
+- menghindari pengulangan butir final test bab bila tujuan ujiannya mengukur transfer/cumulative mastery;
+- mengirim hasil ke Cadas per skill dan per bab.
+
+Blueprint batch tidak menggantikan blueprint tiap bab. Ia menggunakan skill map dari blueprint bab sebagai sumber.
+
+---
+
+## 19. Perubahan versi dan tata kelola
+
+- Setiap perubahan blueprint khusus harus mencatat alasan dan dampaknya.
+- Perubahan materi sumber memicu pemeriksaan dampak ke video, soal, visual, H5P, dan HTML.
+- Perubahan kunci/rubrik memicu penilaian ulang terhadap percobaan terdampak bila diperlukan.
+- Versi paket yang sedang digunakan siswa tidak boleh berubah tanpa versioning.
+- Jangan menghapus materi lama yang menjadi sumber hasil belajar tanpa kebijakan migrasi.
+- Catat apa yang selesai, sedang berjalan, terblokir, dan belum dikerjakan.
+- Jangan menyebut file “selesai” bila storyboard/naskah/visual/runtime belum dibuat.
+- Perubahan lintas banyak materi harus memakai standar yang sama dan diverifikasi per folder.
+
+---
+
+## 20. Prinsip keputusan desain — apa yang wajib, fleksibel, dan dilarang
+
+### 20.1 Wajib
+- Membaca master blueprint dan sumber materi.
+- Membuat blueprint khusus sebelum produksi.
+- Menempatkan blueprint khusus di folder bab.
+- Memetakan prasyarat, sesi, video, checkpoint, latihan, H5P, final test, remediasi, visual, dan data Cadas.
+- Menyelesaikan penjelasan dan praktik terbimbing dalam satu sesi HTML yang koheren.
+- Menilai proses dan final answer.
+- Menguji retest dan transfer.
+- Melakukan audit matematika dan visual.
+
+### 20.2 Fleksibel
+- Jumlah sesi per bab.
+- Durasi video sesuai kompleksitas.
+- Jumlah checkpoint.
+- Apakah aktivitas memakai H5P atau HTML native.
+- Apakah soal menggunakan short essay, PG/PGK, atau campuran.
+- Urutan rinci konsep, selama dependency dan alasan pedagogis benar.
+- Tema cerita, karakter, dan gaya ilustrasi.
+- Jumlah visual dan jenis animasi.
+
+### 20.3 Dilarang
+- Generate langsung tanpa blueprint khusus.
+- Copy pola satu materi ke materi lain tanpa analisis sumber.
+- Mengubah kompetensi inti tanpa verifikasi.
+- Menjadikan visual dekoratif sebagai pengganti representasi konsep.
+- Menggunakan AI image sebagai sumber angka atau diagram presisi.
+- Menganggap watch completion sebagai mastery.
+- Menganggap final answer benar sebagai bukti seluruh proses benar.
+- Menganggap H5P otomatis menyimpan seluruh hasil ke Cadas.
+- Menganggap semua content type H5P memberikan data yang sama.
+- Mengklaim uji teknis atau uji murid yang belum dilakukan.
+- Menyatukan final test lintas bab ke blueprint setiap bab; buat blueprint batch terpisah saat dibutuhkan.
+
+---
+
+## 21. Checklist sebelum produksi per materi
+
+### Sumber dan struktur
+- [ ] Master blueprint versi terbaru telah dibaca.
+- [ ] Materi final yang benar telah dibaca.
+- [ ] Sumber resmi dan batas kompetensi diverifikasi.
+- [ ] Folder bab sesuai slug telah dibuat.
+- [ ] Blueprint khusus ada di folder bab.
+- [ ] Tautan sumber/versi/provenance tercatat.
+
+### Pedagogi dan routing
+- [ ] Skill map lengkap.
+- [ ] Peta prasyarat dan dependency lengkap.
+- [ ] Diagnostik dan retest dirancang.
+- [ ] Jalur siap/belum siap ditetapkan.
+- [ ] Peta semua sesi dan routing dibuat.
+- [ ] Sesi HTML penjelasan + praktik terbimbing utuh.
+- [ ] Video dan checkpoint ditentukan.
+- [ ] TKA modelling ditempatkan secara tepat.
+- [ ] Tiga langkah konsisten dengan materi final.
+- [ ] Latihan mandiri dan transfer tersedia.
+
+### Konten produksi
+- [ ] Naskah video lengkap.
+- [ ] Storyboard lengkap.
+- [ ] Pertanyaan checkpoint dan kunci tersedia.
+- [ ] Bank soal dan variasi tersedia.
+- [ ] Rubrik proses dan final answer tersedia.
+- [ ] H5P activity map tersedia.
+- [ ] Final test dan remediasi ditetapkan.
+- [ ] Visual plan dan validasi aset tersedia.
+
+### Integrasi dan acceptance
+- [ ] Skill/activity ID stabil.
+- [ ] Data yang dikirim ke Cadas ditetapkan.
+- [ ] H5P event/score diverifikasi per content type.
+- [ ] Mastery ditentukan server/Cadas.
+- [ ] QA matematika selesai.
+- [ ] QA pedagogi selesai.
+- [ ] QA visual selesai.
+- [ ] QA teknis selesai.
+- [ ] Status acceptance dilaporkan secara terpisah.
+
+---
+
+## 22. Referensi teknis dan pedagogis
+
+Setiap blueprint khusus wajib menambahkan sumber yang benar-benar relevan untuk materinya. Referensi berikut adalah titik awal umum, bukan pengganti verifikasi sumber resmi per bab:
+
+- Pusat Asesmen Pendidikan / portal TKA: https://pusmendik.kemendikdasmen.go.id/tka/
+- Kurikulum dan Capaian Pembelajaran Kemendikdasmen: https://kurikulum.kemendikdasmen.go.id/
+- H5P Documentation: https://h5p.org/documentation
+- xAPI Specification: https://github.com/adlnet/xAPI
+- IES What Works Clearinghouse: https://ies.ed.gov/ncee/wwc/
+- Education Endowment Foundation: https://educationendowmentfoundation.org.uk/education-evidence/guidance-reports
+
+### Aturan kutip/referensi
+- Catat judul, penerbit, tahun, URL, tanggal akses, dan fungsi sumber.
+- Bedakan sumber normatif, sumber pedagogi, dan keputusan desain internal.
+- Jangan menyebut hasil penelitian sebagai bukti langsung efektivitas implementasi Les Cadas.
+- Jangan menyalin soal resmi dalam jumlah atau bentuk yang melanggar hak penggunaan; buat soal simulasi dan beri label dengan jujur.
+
+---
+
+## 23. Pilot registry dan status dokumen turunan
+
+Bagian ini hanya mencatat status pilot sebagai informasi program yang berubah, bukan mengunci isi universal.
+
+| Jenjang | Kandidat | Status | Syarat sebelum blueprint khusus |
+|---|---|---|---|
+| SD | Operasi Bilangan Pecahan | Kandidat pilot | Gunakan materi final yang telah diaudit; validasi ulang pemetaan sumber dan versi |
+| SMP | Estimasi | Kandidat pilot | Baca dokumen final SMP; verifikasi judul, cakupan, prasyarat, dan kunci |
+
+Blueprint khusus setiap kandidat harus dibuat dalam folder babnya masing-masing. Setelah dibuat, tautkan lokasinya pada registry ini.
 
 ---
 
 ## Riwayat revisi
 
-- **1.0 — 31 Desember 2026:** blueprint induk pertama; menyatukan diagnosis prasyarat, video mikro, praktik terbimbing, penguasaan operasi, TKA Question Detective, Three-Step Solutive Learning, latihan short essay, mastery dua dimensi, visual presisi, H5P, integrasi Cadas, dan acceptance pilot.
+- **1.0:** rancangan awal yang masih mencampur standar universal dengan pilihan pilot dan contoh materi.
+- **2.0 — 31 Desember 2026:** dipisahkan menjadi pedoman universal; ditambahkan standar folder per bab, template blueprint khusus, struktur sesi HTML utuh, spesifikasi naskah/storyboard video, checkpoint, bank soal, H5P, final test, remediasi, traceability sumber-ke-output, visual, integrasi Cadas, tata kelola versi, dan aturan bahwa pilot hanya registry, bukan norma universal.
