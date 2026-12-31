@@ -319,7 +319,7 @@ Remediasi bila belum: kembali ke kubus nyata (susun–lihat–gambar) untuk indi
 | 5. Bagaimana menjelaskannya? | PASS | Naskah guru memakai kubus nyata bertanda "DEPAN"; lima pertanyaan pemandu; respons guru untuk tiga kesalahan yang sering muncul; konvensi baris/kolom, makna angka, 0 vs data tak tersedia, dan orientasi gambar samping dinyatakan eksplisit. |
 | 6. Seberapa jauh batas soalnya? | PASS | Tabel dimensi memisahkan batas resmi (semua: "Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa"), desain inti, dan pengayaan, dengan alasan desain. |
 | 7. Apakah cara cepatnya sahih? | PASS | Head-to-head pada soal yang sama dengan keputusan METODE UTAMA/ALTERNATIF/TIDAK DIREKOMENDASIKAN; syarat (denah lengkap, arah ditetapkan), kontra-contoh (7≠9), batas kasus (kedalaman satu baris), makna benar jumlah tinggi tampak (kubus terlihat), dan cek per lapis tersedia. |
-| 8. Apakah klaim pedagogis dapat dipertanggungjawabkan? | PASS | Desk review; status pemeriksaan tiap sumber dinyatakan jujur pada peta sumber; representasi dipilih dengan alasan matematis; tidak ada klaim empiris; tidak ada label uji siswa atau rencana pilot. |
+| 8. Apakah klaim pedagogis dapat dipertanggungjawabkan? | PASS | Desk review; status pemeriksaan tiap sumber dinyatakan jujur pada peta sumber; representasi dipilih dengan alasan matematis; tidak ada klaim empiris; tidak ada label uji murid atau rencana pilot. |
 
 ## 17. Kartu audit 12 komponen §28.2
 | Komponen | Status | Bukti |
@@ -330,7 +330,7 @@ Remediasi bila belum: kembali ke kubus nyata (susun–lihat–gambar) untuk indi
 | 4. Definisi/notasi/stimulus | PASS | Konvensi baris/kolom/angka/0 ditetapkan; semua stimulus berupa tabel denah dan kisi kotak berlabel yang dapat ditafsirkan; gambar samping menyatakan posisi depan di kiri. |
 | 5. Prosedur/jawaban antara | PASS | Contoh 1 memakai format tiga tahap dengan jawaban antara dan cek per lapis; contoh lain menampilkan langkah dan cek eksplisit. |
 | 6. Prasyarat/diagnostik | PASS | Diagnostik adaptif lima prasyarat dengan bukti siap, bantuan, dan tes ulang. |
-| 7. Penjelasan siswa/naskah guru | PASS | Naskah guru, pertanyaan pemandu, dan respons salah tersedia; urutan konkret→kisi→simbol. |
+| 7. Penjelasan murid/naskah guru | PASS | Naskah guru, pertanyaan pemandu, dan respons salah tersedia; urutan konkret→kisi→simbol. |
 | 8. Batas kompleksitas | PASS | Dua tabel batas: lapisan cakupan dan dimensi dengan status batas resmi yang jujur. |
 | 9. Strategi/alternatif | PASS | Enam strategi dengan syarat, batas, kontra-contoh, cara cek, dan label keputusan. |
 | 10. Variasi soal | PASS | Rutin (A), aplikasi (B), penalaran (C), transfer (D) — termasuk kecukupan informasi, kubus tersembunyi, dan kasus batas kedalaman satu baris. |
