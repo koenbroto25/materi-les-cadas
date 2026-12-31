@@ -225,7 +225,7 @@ Pertanyaan pemandu, respons yang diharapkan, dan respons korektif:
 
 1. **Siapkan:** hitung frekuensi relatif tiap kelompok.
 2. **Kerjakan:** A: 7/10 = 0,70; B: 56/100 = 0,56; teoretis 0,5.
-3. **Selesaikan:** frekuensi relatif kelompok B (100 lemparan) lebih dekat ke 0,5 dan lebih stabil; sampel kecil lebih mudah jauh dari teori karena variasi acak.
+3. **Selesaikan:** pada dua hasil yang diamati ini, frekuensi relatif kelompok B (100 lemparan) lebih dekat ke 0,5 daripada kelompok A (10 lemparan). Secara umum, ukuran sampel yang lebih besar cenderung membuat frekuensi relatif lebih stabil di sekitar peluang teoretis, tetapi tidak menjamin setiap sampel besar selalu lebih dekat daripada setiap sampel kecil.
 
 **Cek:** tidak ada jaminan setiap rangkaian 100 lemparan menghasilkan 0,56; yang berlaku adalah kecenderungan makin dekat saat percobaan makin banyak.
 
@@ -512,3 +512,9 @@ Seluruh butir pemetaan dihitung ulang independen (lihat bukti pertanyaan 4). Hea
 - **Status:** PEMERIKSAAN TERARAH / PARTIAL — bukan acceptance final.
 - Contoh 1–8 diperiksa terarah: peluang 1/2, 3/8, 4/5, 9%; frekuensi relatif 0,48; harapan 20; spinner 1/4; sampel 0,70 vs 0,56. Latihan 9–27 dan transfer T1–T4 diperiksa pada rasio, komplemen, dan batas peluang. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang menyeluruh setiap butir.
 - **Batas:** butir yang tidak disebut eksplisit belum boleh dianggap dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
+
+
+### Audit ulang stimulus dan klaim statistik — 31 Desember 2026
+- **Koreksi presisi:** klaim satu hasil sampel 100 lemparan yang lebih dekat ke 0,5 tidak boleh dipakai sendirian untuk menyimpulkan kestabilan umum. Redaksi kini memisahkan observasi pada data yang diberikan dari kecenderungan statistik umum, serta menyatakan bahwa ukuran sampel besar tidak menjamin setiap sampel lebih dekat.
+- **Hasil hitung:** A=7/10=0,70; B=56/100=0,56; jarak dari 0,5 masing-masing 0,20 dan 0,06. Perbandingan numerik benar.
+- **Status:** PASS setelah koreksi redaksi; seluruh contoh, latihan 1–27, dan transfer T1–T4 telah dicatat pada ledger item-level.
