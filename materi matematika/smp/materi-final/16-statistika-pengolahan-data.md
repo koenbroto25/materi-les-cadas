@@ -438,3 +438,9 @@ Skor 0–2 per dimensi: ketepatan, langkah, efisiensi, jenjang, prasyarat, batas
 - **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
 - **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
 - **Commit:** dicatat pada log pusat `cross-audit.md`.
+
+
+### Pemeriksaan siklus lanjutan — 31 Desember 2026
+- **Status:** PEMERIKSAAN TERARAH / PARTIAL — bukan acceptance final.
+- Contoh 1–8 diperiksa terarah: mean 7,6; median tabel frekuensi 75; mean kelompok 9,6; telur tambahan besar+sedang. Latihan 7–18 dan PG/PGK 19–25 diperiksa khusus pada mean berfrekuensi, median genap, tie tren, dan opsi D25; hasil konsisten dengan revisi 2.1. Belum merupakan penghitungan ulang menyeluruh setiap butir.
+- **Batas:** butir yang tidak disebut eksplisit belum boleh dianggap dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
