@@ -4,7 +4,7 @@
 **Branch kerja:** `main` saja  
 **Lokasi materi:** `materi matematika/sd/materi-final/`  
 **Tanggal dokumen:** 31 Desember 2026  
-**Status dokumen:** PROTOKOL AUDIT — INVENTARIS AWAL TERIDENTIFIKASI; AUDIT MENYELURUH BELUM DIMULAI  
+**Status dokumen:** LEDGER CROSS-AUDIT — INVENTARIS 15 MATERI DAN CROSS-CHECK BATCH 1–2 TERCATAT; AUDIT MENYELURUH BELUM TUNTAS  
 **Status acceptance SD:** HOLD / BELUM DITETAPKAN
 
 ---
@@ -403,3 +403,80 @@ Pemeriksaan sampel di atas bukan pengganti audit setiap opsi, setiap stimulus, d
 3. Audit item-level materi 11, 13–15: cek waktu/kecepatan, PGK dan geometri sudut, konsistensi skala/total data, serta klaim yang melampaui data.
 4. Perbarui status per materi hanya jika semua bukti yang disyaratkan sudah tersedia; jangan menaikkan status berdasarkan hitungan contoh/latihan saja.
 
+
+
+## 18. Audit ulang perubahan dan snapshot repository — sesi 31 Desember 2026
+
+Bagian ini menjadi pemeriksaan ulang terhadap perubahan repository yang terjadi sampai akhir sesi. Bagian ini **menggantikan urutan kerja sementara pada §17.5**, tetapi tidak menghapus batas bukti pada §16–17.
+
+### 18.1 Pemeriksaan riwayat perubahan di `main`
+
+Riwayat commit terbaru diperiksa langsung pada branch `main`. Empat commit yang relevan:
+
+| Commit | Isi perubahan | File yang berubah | Hasil audit ulang |
+|---|---|---|---|
+| `7dcb7258050078c3994535cec119a7f2433c21c0` | Penambahan inventaris dan cross-check batch 2 | Hanya `materi matematika/sd/cross-audit-sd.md` | Sesuai ruang lingkup; tidak mengubah materi final |
+| `196450c7959b9fa3f1f06bbf2dfd0755ba564c17` | Rekonsiliasi batch 1 | Hanya `materi matematika/sd/cross-audit-sd.md` | Sesuai ruang lingkup |
+| `3d7015d304f490f43a66a1fc7a5d16b493f5f259` | Penambahan ledger batch 1 | Hanya `materi matematika/sd/ledger-item-level-sd.md` | File tambahan ini sudah ada sebelum instruksi larangan dokumen baru; tidak ada file baru dibuat pada sesi audit ulang ini |
+| `0b42032bad063b78ce7c0951382809b5befd051b` | Baseline inventaris 15 materi | Hanya `materi matematika/sd/cross-audit-sd.md` | Sesuai ruang lingkup |
+
+**Kesimpulan perubahan:** sejak baseline §14, commit batch 1 dan batch 2 yang diperiksa hanya mengubah dokumen cross-audit atau ledger batch 1. Tidak ditemukan perubahan pada 15 file materi final dalam empat commit tersebut. Karena itu, sesi ini tidak boleh dilaporkan sebagai revisi materi ajar; yang diselesaikan adalah rekonsiliasi bukti dan audit ulang dokumen kendali.
+
+### 18.2 Snapshot 15 materi final pada `main`
+
+Seluruh 15 file materi final di-fetch ulang. Blob SHA berikut adalah identitas isi yang diperiksa pada akhir sesi:
+
+| No. | Materi | Blob SHA pada akhir sesi |
+|---:|---|---|
+| 01 | Pecahan senilai | `6372325fa8836dd2584de171524563cd5322b832` |
+| 02 | Perbandingan dan pengurutan pecahan | `a8a62357e75d12cad82520115ff0fcb9ebbef328` |
+| 03 | Relasi bentuk pecahan | `cc4b325d9f9f58064179d79e06b6afef544f3aaa` |
+| 04 | Operasi bilangan cacah | `c6bdaeeb8b3d214bb5f2714615a96a610af1e8e5` |
+| 05 | Operasi bilangan pecahan | `91a76f56b769ca2a523ecdc925fd8912ebfd397c` |
+| 06 | KPK, FPB, dan faktor | `244031ff66d94400c6423e8858f02727a0caebae` |
+| 07 | Bangun datar | `b15a2dbc62230da9f02355ba708fa867e221e84a` |
+| 08 | Bangun ruang dan visualisasi | `a7bc601454453c683b540129252920df7b90f126` |
+| 09 | Satuan panjang | `003ba3e70270f5c1d1958a08d69831c7dc704d8a` |
+| 10 | Satuan volume dan berat | `85bd445f87c4356ad8b6194c34ec399e3e543682` |
+| 11 | Waktu dan kecepatan | `60a6c10217df9944ee3a9236b455fa2c8648d6c6` |
+| 12 | Keliling, luas, dan volume | `b93db9c297b0d1a3bb9ab8ed981ab4968001fc0b` |
+| 13 | Sudut dan penaksiran | `c83414ab1bd24e7381557416daf3f068a21ffad2` |
+| 14 | Penyajian data | `cbba1cfd49bcc34f782a4774b9332ee9549c88fb` |
+| 15 | Interpretasi data | `d39136b73a4063705a4bf0ff67348e016fe4429c` |
+
+Hasil fetch: 15/15 file tersedia pada `main`. Snapshot ini membuktikan identitas versi saat diperiksa, bukan membuktikan bahwa seluruh isi setiap file sudah lulus audit independen.
+
+### 18.3 Rekonsiliasi lintas materi dan pemeriksaan substantif sesi ini
+
+- **Materi 01:** empat contoh dan enam latihan teridentifikasi. Pemeriksaan ulang pecahan senilai, penyederhanaan, faktor pembagi, dan enam kunci menunjukkan hasil konsisten. Klaim internal 10/10 merujuk pada 4 contoh + 6 latihan; transfer tiga butir tetap ruang pemeriksaan tersendiri.
+- **Materi 02:** lima contoh dan enam latihan teridentifikasi. Perbandingan penyebut sama, pembilang sama, acuan setengah, pengurutan, jarak ke 1, dan penyebut sama pada kunci konsisten pada perhitungan yang ditampilkan.
+- **Materi 03:** lima contoh dan tujuh latihan teridentifikasi. Konversi (3/4=0,75=75\%), (0,4=2/5=40\%), (35\%=7/20), (3/8=0,375=37,5\%), dan (1/3=0,333\ldots\) konsisten. Kunci juga membedakan (1/3\approx0,33) dari persamaan eksak. Butir transfer/pengayaan harus tetap dibedakan dari cakupan inti.
+- **Materi 04:** lima contoh terbimbing dan tujuh latihan teridentifikasi. Hitung ulang tujuh kunci latihan konsisten: 6.254; 4.325; 864; 52; 15 sisa 5; 33; dan 25 sisa 8. Untuk pembagian bersisa, syarat sisa lebih kecil daripada pembagi terpenuhi.
+- **Materi 05–15:** inventaris item-level dan pemeriksaan sampel §16–17 direkonsiliasi dengan snapshot file. Sampel yang tercatat tetap konsisten, termasuk operasi pecahan, KPK/FPB, proyeksi kubus, skala panjang, kecepatan rata-rata yang memasukkan waktu berhenti, sudut, total tabel 28, serta seri frekuensi data.
+
+**Catatan metodologis:** semua pemeriksaan dilakukan setelah kunci tersedia di materi. Maka seluruhnya adalah **NON-BLIND CROSS-CHECK**. Pembacaan ulang ini bukan audit blind, bukan uji empiris, dan tidak menyertifikasi ulang semua visual, opsi, konteks, maupun setiap langkah pembahasan pada 15 materi.
+
+### 18.4 Temuan lintas materi dan status penutupan
+
+| Area | Hasil audit ulang | Status |
+|---|---|---|
+| Keberadaan materi final | 15/15 ditemukan dan di-fetch ulang | PASS — inventaris |
+| Keberadaan prompt audit | Baseline sebelumnya menunjukkan 15/15; prompt khusus dipakai sebagai standar, bukan pengganti pemeriksaan isi | PASS — inventaris |
+| Riwayat perubahan sejak baseline | Commit batch 1–2 yang diperiksa hanya mengubah dokumen audit/ledger | PASS — perubahan repository |
+| Identitas versi materi | 15 blob SHA direkam pada §18.2 | PASS — snapshot |
+| Sampel matematika 01–04 | Perhitungan yang disebut pada §18.3 konsisten | PASS — sampel/non-blind |
+| Sampel matematika 05–15 | Pemeriksaan yang tercatat pada §16–17 konsisten | PASS — sampel/non-blind |
+| Seluruh item, subitem, opsi, dan kunci 15 materi | Belum ada ledger lengkap yang menunjukkan bukti independen untuk setiap respons dan semua opsi pada seluruh materi | PARTIAL |
+| Visual, stimulus, dan keterbacaan lintas materi | Belum dilakukan pemeriksaan visual menyeluruh terhadap setiap stimulus/diagram dan semua konvensinya | PARTIAL |
+| Rekonsiliasi seluruh klaim audit internal dengan bukti lintas materi | Belum tuntas | PARTIAL |
+| Acceptance seluruh 15 materi | Tidak cukup bukti untuk menyatakan cross-audit menyeluruh selesai | HOLD |
+
+### 18.5 Keputusan akhir sesi
+
+1. Audit ulang perubahan repository selesai: commit terkait diperiksa dan tidak menunjukkan perubahan pada materi final.
+2. Snapshot 15 materi final pada `main` selesai dan blob SHA direkam.
+3. Pemeriksaan matematika sesi ini memperkuat hasil sampel dan item yang telah direkonsiliasi; semua labelnya **NON-BLIND CROSS-CHECK**.
+4. Tidak ada file materi final yang diubah. Tidak ada branch dibuat. Tidak ada dokumen baru dibuat dalam sesi audit ulang ini.
+5. **Status cross-audit keseluruhan tetap HOLD**, bukan karena belum ada uji siswa atau produksi aset visual, melainkan karena bukti independen item-level dan pemeriksaan stimulus/opsi seluruh 15 materi belum lengkap. Klaim LULUS AUDIT DESAIN pada naskah individual tidak otomatis berubah menjadi sertifikasi cross-audit keseluruhan.
+
+**Titik lanjut yang tersisa:** lengkapi rekonsiliasi item-level untuk semua subbutir/opsi/kunci dan audit stimulus visual lintas 15 materi di dokumen ini. Jangan membuat ledger atau laporan tambahan; lanjutkan hanya pada `cross-audit-sd.md`.
