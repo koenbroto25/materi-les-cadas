@@ -316,7 +316,7 @@ Tingkat klaim dipisahkan (§27.7): ketiganya **valid secara matematis** (diverif
 |---|---|---|---|---|
 | Operasi invers dua ruas | Contoh 1–2; latihan 1–3, 5, 7 | Latihan 8 (variabel dua ruas); latihan 4, 10 (pecahan) | Latihan 13 (koefisien nol → jangan membagi; 5=9) | Latihan 15 (model umur); transfer 1 (paket) |
 | Sederhanakan struktur dulu | Contoh 4; latihan 9 | Contoh 3 (tanpa kurung); latihan 11 (kurung + variabel dua ruas) | Latihan 16 (distribusi salah) | Latihan 17 (jelaskan identitas lewat struktur) |
-| Inspeksi/penalaran balik | Latihan 6 (uji kandidat); contoh inspeksi §15 (3x+2=11) | Uji kandidat pada latihan 8 (x=6) dan latihan 11 (x=5) | Latihan 13: beberapa tebakan yang gagal tidak membuktikan tidak ada solusi; bukti harus melalui reduksi 5=9 | Transfer 3: substitusi menguji dugaan, sedangkan penyederhanaan membuktikan identitas/kontradiksi |
+| Inspeksi/penalaran balik | Latihan 6 (uji kandidat); contoh inspeksi §14 (3x+2=11) | Uji kandidat pada latihan 8 (x=6) dan latihan 11 (x=5) | Latihan 13: beberapa tebakan yang gagal tidak membuktikan tidak ada solusi; bukti harus melalui reduksi 5=9 | Transfer 3: substitusi menguji dugaan, sedangkan penyederhanaan membuktikan identitas/kontradiksi |
 
 Seluruh butir pemetaan diverifikasi hitung ulang (§18).
 
