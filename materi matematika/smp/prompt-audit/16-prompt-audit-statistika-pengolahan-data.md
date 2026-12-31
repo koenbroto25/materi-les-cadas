@@ -55,4 +55,4 @@ Skor 0–2 pada ketepatan, langkah, efisiensi, jenjang, prasyarat, batas, cek, c
 Identitas/cakupan; peta sumber; kelengkapan; definisi/notasi; prosedur; prasyarat/diagnostik; naskah guru; batas kompleksitas; strategi/alternatif; variasi; keputusan revisi; status/gap.
 
 ## Gerbang
-Jangan ubah HTML, buat branch lain, H5P, deploy, atau cloud provisioning. Fetch ulang materi dan prompt dari main; audit 6 contoh, 18 latihan/kunci, 4 transfer; catat hasil di §30.39.
+Jangan ubah HTML, buat branch lain, H5P, deploy, atau cloud provisioning. Fetch ulang materi dan prompt dari main; audit 6 contoh, 18 latihan/kunci, 4 transfer; catat hasil di §30.64.
