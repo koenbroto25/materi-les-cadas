@@ -1087,3 +1087,60 @@ Pada pemeriksaan lanjutan, bagian **Tantangan transfer** materi 09 direkonsilias
 | 09-T3 | 6 cm×50.000=300.000 cm=3.000 m=3 km | Konsisten |
 
 **Koreksi kelengkapan ledger:** baris rekap materi 09 pada §24.4 kini menyebut 12 latihan utama dan 3 tantangan transfer. Ketiganya konsisten; status materi 09 tetap **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis.
+
+
+## 26. Audit visual dan aksesibilitas — pemeriksaan sumber dan batas render
+
+### 26.1 Tiga aset SVG: pemeriksaan geometri, label, dan kontras
+
+Pemeriksaan dilakukan pada source SVG yang tersimpan di `materi matematika/sd/aset-visual/`. Koordinat, ukuran, label, pembagian, dan warna sumber dihitung/dibaca langsung.
+
+| Aset | Validasi isi visual | Hasil |
+|---|---|---|
+| 01 Pecahan senilai | Dua batang sama panjang 560 unit; arsiran 420 unit (3/4) pada keduanya; pembagian 4 dan 8 bagian tepat; titik 3/4=6/8 berada pada posisi 75% garis | PASS sumber |
+| 02 Perbandingan pecahan | Batang 2/5 mengarsir 168/420; 2/7 mengarsir 120/420; garis bilangan menempatkan 3/8 pada 0,375 dan 5/9 pada 0,555… di sekitar 1/2 | PASS sumber |
+| 03 Relasi bentuk pecahan | Kisi 10×10 berisi tepat 25 kotak diarsir; teks 25/100=0,25=25%; contoh 0,4=40%, 0,04=4%, dan 0,375=37,5% benar | PASS sumber |
+
+Pemeriksaan batas kanvas: seluruh koordinat teks utama dan objek berada dalam viewBox masing-masing. Tidak tampak objek utama terpotong menurut koordinat sumber.
+
+### 26.2 Kontras warna
+
+Perhitungan kontras relatif dari nilai warna pada SVG:
+
+| Pasangan | Rasio kontras | Makna |
+|---|---:|---|
+| Teks gelap `#172033` pada putih `#ffffff` | 16,27:1 | Memenuhi ambang teks WCAG AA |
+| Biru penanda `#2463a6` pada putih | 6,16:1 | Kontras kuat untuk penanda |
+| Arsiran `#8bb8e8` pada putih | 2,08:1 | Tidak cukup jika warna arsiran berdiri sendiri sebagai satu-satunya pembeda |
+
+Keputusan: arsiran biru muda tidak boleh menjadi satu-satunya pembawa informasi. Pada SVG 01–03, pembagian/tepi sel memakai garis gelap, sementara label teks menjelaskan makna; struktur tidak bergantung pada warna saja. Untuk produksi berikutnya, pertahankan garis batas gelap dan label/tekstual. Jangan menghapus outline atau mengandalkan perbedaan biru muda–putih saja.
+
+### 26.3 Stimulus diagram berbasis teks pada materi 08 dan 14–15
+
+- Materi 08 memakai denah/kisi berangka dan menetapkan orientasi depan→belakang serta tampak samping; pemeriksaan sumber sebelumnya memastikan proyeksi tidak disamakan dengan total kubus.
+- Materi 14 menggunakan tabel dan diagram/piktogram berbasis teks dengan legenda dan skala eksplisit.
+- Materi 15 menggunakan tabel Markdown dan diagram batang/piktogram dalam blok monospace. Panjang batang contoh 3 sesuai 12/16/14/18 pada skala 2; contoh 4 sesuai 15/25/20/30/10 pada skala 5; latihan 14 sesuai P=10, Q=6, R=14, S=8 pada skala 2; latihan 19 sesuai P=20 dan Q=30 pada skala 10.
+- Untuk diagram tanpa nilai tercetak, skala dan jumlah blok ditulis pada stimulus, dan penjelasan/kunci menyediakan representasi tekstual numerik. Ini menjaga keterpecahan makna bagi pembaca yang tidak mengandalkan warna.
+- Tidak ditemukan gambar eksternal wajib pada 15 materi yang harus ditebak ukurannya untuk menyelesaikan soal. Materi yang menyatakan aset ilustrasi belum dibuat juga menandai bahwa aset tersebut bukan syarat jawaban item.
+
+### 26.4 Batas pengujian dan keputusan aksesibilitas
+
+**Yang sudah PASS:** validasi sumber matematis/koordinat pada 3 SVG; pemeriksaan rasio kontras warna; pemeriksaan struktur label/skala pada diagram teks yang disebut di atas.
+
+**Belum diuji dan tidak boleh diklaim PASS:**
+1. Rendering nyata SVG di Chrome, Firefox, Safari, perangkat mobile, dan mode zoom.
+2. Pemeriksaan DOM/semantik ketika SVG/Markdown dipasang ke LMS; nama aksesibel, urutan baca, keyboard, dan screen reader.
+3. Pengujian visual regression pada ukuran viewport berbeda dan cetak/PDF.
+4. Pemeriksaan kontras seluruh elemen setelah tema/stylesheet aplikasi diterapkan.
+
+**Tindakan produksi yang disarankan sebelum publikasi web:** sertakan judul/description SVG atau teks alternatif yang setara; pertahankan outline dan label; uji zoom 200%; pastikan diagram batang monospace tidak dibungkus baris pada layar sempit atau sediakan tabel alternatif; jalankan pemeriksaan keyboard dan screen reader pada halaman LMS.
+
+### 26.5 Status audit setelah pemeriksaan visual sumber
+
+- Audit item-level matematika tertulis: **PASS 15/15 — NON-BLIND**.
+- Rekonsiliasi prompt dan konsep lintas materi: **PASS**.
+- Aset SVG tersedia: **PASS 3/3 pada source-level**.
+- Diagram teks yang diperiksa: **PASS pada nilai/skala dan keterbacaan tekstual sumber**.
+- Render/browser/accessibility runtime: **NOT TESTED**.
+
+Dengan demikian, status end-to-end tetap **HOLD TERBATAS** hanya untuk validasi runtime dan integrasi visual di LMS, bukan karena ditemukan kesalahan matematika pada materi.
