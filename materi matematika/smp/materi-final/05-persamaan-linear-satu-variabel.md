@@ -424,3 +424,14 @@ Pemeriksaan anti-ambigu: nilai kotak konsisten, satuan koin seragam, tanda opera
 - 2.0 (30 Desember 2026): naskah ditulis ulang; diagnostik, 6 contoh, 18 latihan/kunci, strategi, transfer, riset, dan audit dilengkapi.
 - 3.0 (31 Desember 2026): audit substantif ulang — judul bagian audit yang terduplikasi diperbaiki; prasyarat P1 pecahan ditambahkan pada diagnostik beserta retest paralel; contoh 7 (identitas dan kontradiksi) ditambahkan; tiga kasus solusi dan larangan membagi koefisien nol dipertegas (§4.3); naskah guru diperlengkapi tabel respons diharapkan/koreksi; ditambah head-to-head struktur-vs-langsung dan inspeksi-vs-invers pada soal yang sama; latihan ditambah 2 butir penalaran (domain konteks; konstruksi soal) menjadi 20; pembahasan kunci diperbaiki agar operasi dua ruas eksplisit dan interpretasi lengkap; pemetaan butir per strategi §27.6 ditambahkan; tingkat klaim strategi dipisahkan; matriks batas enam dimensi; kisi-kisi ditambah stimulus dan alasan level; daftar hitung ulang dan spesifikasi visual ditambahkan; seluruh butir diverifikasi independen (70 pemeriksaan eksak, 0 gagal).
 - 3.1 (31 Desember 2026): urutan belajar diperjelas dengan PASS kesiapan prasyarat dan PASS akhir sebelum strategi cepat; strategi cepat dipindahkan setelah gerbang PASS akhir; operasi perkalian dua ruas dibatasi pada pengali bukan nol; batas klaim kasus solusi diperjelas; bukti inspeksi dibedakan dari pembuktian umum; kunci transfer 2 ditulis lengkap; salah ketik dan spesifikasi diagram garis bilangan diperbaiki.
+
+### Cross-audit CA-001 — Penomoran kanonik dan dependensi aljabar (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P1 (register cross-audit; tidak ada salah nomor yang perlu diperbaiki pada isi bab ini)
+- **Materi pembanding:** SMP 2.1 Persamaan Linear Satu Variabel; SMP 2.4 Bentuk Aljabar; SMP 2.3 SPLDV
+- **Lokasi yang diperiksa:** judul bab, §1 batas kompetensi, tabel prasyarat/diagnostik, rujukan silang, dan riwayat revisi yang relevan.
+- **Bukti dan analisis:** ACUAN-UTAMA menetapkan SMP 2.2 adalah Pertidaksamaan Linear Satu Variabel; prasyaratnya mencakup SMP 2.1 dan SMP 2.4. Penomoran pedagogis ini berbeda dari nomor subbab pada HTML sumber lama; keduanya tidak boleh dicampur.
+- **Keputusan:** pertahankan nomor dan substansi bab; koreksi dilakukan pada peta prasyarat dan register cross-audit.
+- **Tindakan/revisi:** tidak ada perubahan matematika; catatan ini ditambahkan untuk menjaga keterlacakan lintas bab.
+- **Verifikasi:** file diambil dari branch `main` dan dibandingkan dengan ACUAN-UTAMA §30.32.8–§30.32.9 dan §30.52–§30.55.
+- **Commit:** dicatat pada log commit cross-audit.
