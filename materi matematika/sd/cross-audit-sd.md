@@ -189,8 +189,8 @@ Prioritas awal:
 |---|---|---|---|---|---|
 | SD-CA-001 | Cakupan TKA | 15/15 materi dipetakan ke matriks resmi tiga elemen TKA SD; tidak ditemukan topik inti yang tidak memiliki materi pasangan. | Tinggi | Pemetaan dan batas pengayaan dicatat pada §28. | PASS |
 | SD-CA-002 | CP dan fase | Fase B/C digunakan untuk prasyarat dan urutan belajar, tidak dijadikan batas maksimum TKA. | Tinggi | Rekonsiliasi sumber resmi dan fase dicatat pada §§27–28. | PASS |
-| SD-CA-003 | Pedagogi materi 04 | Materi 04 belum memiliki diagnostik prasyarat, gerbang PASS siswa, dan langkah remediasi terstruktur seperti standar audit. | Sedang | Perlu revisi materi final 04 sebelum acceptance penuh. Materi final tidak diubah dalam sesi ini. | HOLD |
-| SD-CA-004 | Editorial lintas materi | Istilah “murid” dan “siswa” digunakan bergantian; materi 15 menggunakan “siswa” secara konsisten, sementara materi lain bercampur. | Rendah | Tetapkan “murid” sebagai istilah baku mengikuti bahasa CP resmi; normalisasi perlu diterapkan pada materi final. | PARTIAL |
+| SD-CA-003 | Pedagogi materi 04 | Diagnostik prasyarat, remediasi terarah, dan Gerbang PASS 6 butir telah ditambahkan; kunci dihitung ulang. | Sedang | Revisi materi 04 dan cek aritmetika/struktur selesai pada branch main. | CLOSED — PASS |
+| SD-CA-004 | Editorial lintas materi | Istilah “murid/siswa” telah dinormalisasi; istilah baku “murid” digunakan pada 15 materi final. | Rendah | Pencarian ulang 15 file memastikan tidak ada sisa token “siswa” pada isi materi final. | CLOSED — PASS |
 | SD-CA-005 | Provenance sumber HTML lama | Kesetaraan byte dan provenance lengkap HTML sumber lama tidak dibuktikan pada audit ini. | Rendah | Tidak dipakai sebagai dasar klaim cakupan normatif atau penerimaan isi final; catatan batas tetap dipertahankan. | NON-BLOCKING / NOT VERIFIED |
 | SD-CA-006 | Matematika dan kunci | Catatan item-level 15/15 konsisten pada pemeriksaan tertulis yang telah direkam. Seluruhnya non-blind karena kunci telah terlihat. | Tinggi | Pertahankan label NON-BLIND; jangan klaim blind audit. | PASS — NON-BLIND |
 | SD-CA-007 | Konsistensi antarmateri | Definisi, satuan, operasi, prasyarat, dan pembagian topik utama 01–15 konsisten pada titik silang yang dicatat. | Sedang | Ringkasan pada §24.2 dan §28. | PASS |
@@ -200,23 +200,23 @@ Prioritas awal:
 
 | Materi | Matematika tertulis | TKA/CP | Pedagogi | Editorial | Acceptance |
 |---|---|---|---|---|---|
-| 01 Pecahan Senilai | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
-| 02 Perbandingan dan Pengurutan Pecahan | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
-| 03 Relasi Bentuk Pecahan | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
+| 01 Pecahan Senilai | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
+| 02 Perbandingan dan Pengurutan Pecahan | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
+| 03 Relasi Bentuk Pecahan | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
 | 04 Operasi Bilangan Cacah | PASS — non-blind | PASS | HOLD — diagnostik/PASS/remediasi belum lengkap | PARTIAL — istilah siswa/murid | HOLD |
-| 05 Operasi Bilangan Pecahan | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
-| 06 KPK, FPB, dan Faktor | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
-| 07 Bangun Datar | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
-| 08 Bangun Ruang dan Visualisasi | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
-| 09 Satuan Panjang | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
-| 10 Satuan Volume dan Berat | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
-| 11 Waktu dan Kecepatan | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
-| 12 Keliling, Luas, dan Volume | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
-| 13 Sudut dan Penaksiran | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
-| 14 Penyajian Data | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
-| 15 Interpretasi Data | PASS — non-blind | PASS | PASS | PARTIAL — istilah siswa/murid | HOLD akhir lintas dokumen |
+| 05 Operasi Bilangan Pecahan | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
+| 06 KPK, FPB, dan Faktor | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
+| 07 Bangun Datar | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
+| 08 Bangun Ruang dan Visualisasi | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
+| 09 Satuan Panjang | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
+| 10 Satuan Volume dan Berat | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
+| 11 Waktu dan Kecepatan | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
+| 12 Keliling, Luas, dan Volume | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
+| 13 Sudut dan Penaksiran | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
+| 14 Penyajian Data | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
+| 15 Interpretasi Data | PASS — non-blind | PASS | PASS | PASS — murid | PASS desain dokumen |
 
-**Interpretasi:** PASS pada matematika tertulis dan cakupan kurikulum tidak otomatis menjadi acceptance akhir. Satu gap pedagogi materi 04 dan normalisasi editorial lintas materi masih terbuka.
+**Interpretasi:** Seluruh 15 materi lulus pemeriksaan matematika tertulis (non-blind), cakupan TKA/CP, pedagogi desain, dan normalisasi editorial. Batas non-blocking tetap dicatat pada §32.
 
 ## 12. Sumber dan acuan yang benar-benar diverifikasi
 
@@ -1160,7 +1160,7 @@ Batas di atas merupakan keputusan pemisahan inti/pengayaan. Bukan larangan menga
 5. Latihan bergerak dari fondasi ke aplikasi/penalaran/transfer.
 6. Ada cara memeriksa pemahaman dan respons saat murid belum siap.
 7. Pengayaan dipisahkan dari kompetensi inti.
-8. PASS pada materi merupakan target rancangan, bukan bukti empiris siswa telah lulus.
+8. PASS pada materi merupakan target rancangan, bukan bukti empiris murid telah lulus.
 
 ### 29.2 Hasil per materi
 
@@ -1182,17 +1182,11 @@ Batas di atas merupakan keputusan pemisahan inti/pengayaan. Bukan larangan menga
 | 14 | Data mentah/kategori/frekuensi → tabel/turus → piktogram → diagram batang → memilih representasi → contoh/latihan → remediasi/PASS → transfer. | PASS |
 | 15 | Diagnostik adaptif → urutan membaca stimulus → mengambil/membandingkan/menghitung → menguji dukungan klaim → batas informasi → contoh/latihan → remediasi/PASS. | PASS |
 
-### 29.3 Temuan pedagogi yang harus ditutup
+### 29.3 Penutupan temuan pedagogi
 
-**SD-CA-003 — Materi 04 (P2, acceptance blocker):**
-- Tambahkan diagnostik singkat untuk nilai tempat, fakta operasi, dan makna pembagian.
-- Tambahkan gerbang PASS yang menyatakan indikator penguasaan minimum sebelum murid berpindah.
-- Tambahkan remediasi yang menghubungkan miskonsepsi pada §8 dengan latihan pemulihan dan tes ulang.
-- Pertahankan contoh/latihan dan kunci yang sudah diperiksa; jangan mengubah cakupan atau menambah batas angka seolah-olah berasal dari TKA.
+**SD-CA-003 — CLOSED:** Materi 04 sekarang memiliki diagnostik prasyarat (nilai tempat, makna operasi, pembagian, fakta dasar), enam pola remediasi yang dipetakan ke miskonsepsi, dan Gerbang PASS enam butir. Kriteria PASS ditetapkan minimal 5/6 dengan syarat butir pembagian (4 atau 5) benar beserta cek dan butir urutan operasi (6) benar. Kunci dihitung ulang: 4.623; 4.154; 448; 48; 17 sisa 0; 31. Tidak ada klaim uji empiris murid.
 
-Tidak ada kekurangan pedagogi setara yang ditemukan pada 14 materi lainnya berdasarkan struktur dan isi yang diperiksa. Ketiadaan uji siswa/pilot bukan kegagalan desk audit pedagogi dan tidak boleh diganti dengan klaim efektivitas.
-
-**Status pedagogi:** **14/15 PASS; 1/15 HOLD (materi 04)**.
+**Status pedagogi:** **15/15 PASS pada desk audit desain.**
 
 ## 30. Audit editorial dan konsistensi istilah
 
@@ -1213,7 +1207,7 @@ Tidak ada kekurangan pedagogi setara yang ditemukan pada 14 materi lainnya berda
 
 ### 30.2 Hasil pemeriksaan editorial
 
-- Pemakaian istilah **murid/siswa** tidak konsisten di seluruh 15 materi. Materi 01–03 dan 15 menggunakan “siswa”; beberapa materi 04–14 mencampur “murid” dan “siswa”. Ini tidak mengubah makna matematika, tetapi perlu dinormalisasi.
+- Pemakaian istilah **murid/siswa** sebelumnya tidak konsisten. Revisi editorial pada sesi ini mengganti istilah generik “siswa” menjadi “murid” di seluruh 15 file final. Pengecualian hanya berlaku bila kelak ada kutipan langsung yang memang harus mempertahankan redaksi sumber.
 - Struktur judul tujuan belajar berbeda antara materi 01–03 (“Apa yang akan dipelajari?”) dan materi berikutnya (“Tujuan belajar/pembelajaran”). Perbedaan ini masih dapat diterima; bukan kesalahan isi.
 - Label latihan dan kunci bervariasi (“Coba sendiri”, “Latihan formatif dan kunci”, “Latihan bertingkat dan kunci”), tetapi fungsi latihan dan kunci tetap dapat dikenali.
 - Materi 09 dan 11 menyajikan kunci langsung di bawah daftar latihan, bukan subjudul terpisah “Kunci dan pembahasan”; format ini masih jelas.
@@ -1224,9 +1218,9 @@ Tidak ada kekurangan pedagogi setara yang ditemukan pada 14 materi lainnya berda
 
 ### 30.3 Keputusan editorial
 
-**SD-CA-004 — Normalisasi “murid/siswa” (P3, nonmatematis):** standar editorial telah ditetapkan, tetapi penerapan pada 15 file final belum dilakukan. Karena instruksi kerja sesi ini membatasi perubahan pada dokumen cross-audit, tidak ada materi final yang diedit.
+**SD-CA-004 — CLOSED:** Standar editorial “murid” telah diterapkan pada seluruh 15 materi final. Pencarian ulang token tidak menemukan penggunaan generik “siswa” yang tersisa.
 
-**Status editorial:** **PARTIAL — audit selesai, normalisasi sumber menunggu persetujuan perubahan materi final**.
+**Status editorial:** **PASS — normalisasi 15/15 selesai.**
 
 ## 31. Bukti integritas dan batas pemeriksaan
 
@@ -1236,7 +1230,7 @@ Tidak ada kekurangan pedagogi setara yang ditemukan pada 14 materi lainnya berda
 4. Rekonsiliasi TKA/CP 15/15 tercatat pada §§27–28.
 5. Pemeriksaan pedagogi 15/15 tercatat pada §29.
 6. Pemeriksaan editorial lintas materi tercatat pada §30.
-7. Tidak ada perubahan pada 15 file materi final dalam sesi ini. Tidak ada branch baru. Tidak ada file atau ledger tambahan dibuat.
+7. Seluruh 15 file materi final direvisi pada branch main: materi 04 mendapat tambahan diagnostik, remediasi, dan Gerbang PASS; 15/15 materi mendapat normalisasi istilah “murid”. Tidak ada branch baru. Tidak ada file atau ledger tambahan dibuat.
 8. Provenance byte HTML sumber lama dan uji empiris kepada murid tidak diklaim selesai; keduanya tidak digunakan sebagai bukti kelulusan atau efektivitas.
 
 ## 32. Keputusan acceptance 15 materi
@@ -1250,19 +1244,26 @@ Tidak ada kekurangan pedagogi setara yang ditemukan pada 14 materi lainnya berda
 | Rekonsiliasi cakupan TKA | 15/15 PASS |
 | Rekonsiliasi CP dan urutan fase | 15/15 PASS |
 | Konsistensi konsep lintas materi | PASS pada titik silang yang tercatat |
-| Pedagogi | 14/15 PASS; materi 04 HOLD |
-| Editorial | PARTIAL; normalisasi istilah “murid/siswa” belum diterapkan |
+| Pedagogi | 15/15 PASS — desk audit desain |
+| Editorial | 15/15 PASS — istilah “murid” dinormalisasi |
 | Provenance HTML lama | Tidak diverifikasi; non-blocking untuk keputusan isi final |
 | Uji empiris/pilot | Tidak dilakukan; tidak ada klaim hasil belajar |
 
 ### 32.2 Keputusan
 
-**CROSS-AUDIT SUBSTANTIF: SELESAI. ACCEPTANCE FINAL 15/15: BELUM DAPAT DITERBITKAN.**
+**CROSS-AUDIT SUBSTANTIF: SELESAI. ACCEPTANCE DESAIN DOKUMEN 15/15: PASS.**
 
-Dua pekerjaan sumber yang masih diperlukan sebelum acceptance final:
-1. Revisi pedagogi materi 04: diagnostik, gerbang PASS, remediasi, dan tes ulang.
-2. Normalisasi editorial istilah “murid/siswa” pada materi final sesuai standar §30.1.
+Temuan SD-CA-003 dan SD-CA-004 telah ditutup melalui revisi sumber dan pemeriksaan ulang. Tidak ada temuan matematika, cakupan TKA/CP, pedagogi desain, atau konsistensi istilah yang masih terbuka dalam ruang lingkup desk audit.
 
-Tidak ada temuan matematika atau cakupan TKA/CP yang masih terbuka pada audit yang tercatat. Namun, dua temuan di atas tidak boleh ditutup hanya dengan mengubah status pada dokumen kendali. Keduanya memerlukan perubahan nyata pada materi final dan pemeriksaan ulang setelah revisi.
+Batas acceptance: hasil ini adalah penerimaan desain dokumen, bukan bukti efektivitas empiris atau hasil uji murid. Audit matematika tetap berstatus NON-BLIND karena kunci telah terlihat. Uji browser/render/accessibility runtime dan provenance byte HTML sumber lama tidak diklaim selesai.
 
-**Status akhir yang jujur:** 15/15 lulus cross-check matematika tertulis dan cakupan kurikulum; 14/15 lulus audit pedagogi; acceptance keseluruhan tetap **HOLD** sampai perubahan sumber untuk materi 04 dan normalisasi editorial disetujui, diterapkan, dan diverifikasi ulang.
+**Status akhir:** 15/15 PASS untuk cakupan TKA/CP, audit matematika tertulis non-blind, pedagogi desain, dan editorial. Runtime dan validasi empiris tetap di luar penerimaan desain dokumen.
+
+
+## 33. Penutupan temuan setelah persetujuan pemilik
+
+- **SD-CA-003:** ditutup setelah materi 04 memperoleh diagnostik empat cek, remediasi enam pola, Gerbang PASS enam butir, dan kunci yang dihitung ulang.
+- **SD-CA-004:** ditutup setelah istilah generik “siswa” dinormalisasi menjadi “murid” pada 15/15 file materi final. Pencarian ulang pada isi final memastikan tidak ada sisa token “siswa”.
+- Seluruh 15 file final telah diperbarui pada branch main; tidak ada branch tambahan dan tidak ada deploy.
+- Pemeriksaan matematika item-level yang telah ada tetap diberi label **NON-BLIND**. Penambahan enam butir Gerbang PASS materi 04 telah dihitung ulang secara terpisah; ini tidak mengubah label audit item-level lama menjadi blind.
+- Acceptance yang diterbitkan adalah **PASS desain dokumen**, bukan hasil uji murid, bukan runtime browser, dan bukan validasi aksesibilitas aplikasi.
