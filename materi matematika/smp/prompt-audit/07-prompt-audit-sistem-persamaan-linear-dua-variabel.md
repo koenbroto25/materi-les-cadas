@@ -64,7 +64,7 @@ Lakukan audit substantif dan revisi langsung terhadap materi SMP 2.3. Baca dokum
 Identitas/cakupan; peta sumber; kelengkapan; definisi/notasi/domain; prosedur; prasyarat/diagnostik; naskah guru; batas kompleksitas; strategi/alternatif; variasi soal; keputusan revisi; status/gap. Gunakan PASS/PARTIAL/FAIL/BLOCKED dengan bukti.
 
 ## Gerbang tindakan
-Periksa dan revisi materi target langsung. Jangan mengubah HTML sumber, membuat branch, melakukan H5P, deployment, provisioning cloud, atau mengklaim pilot siswa. Fetch ulang materi dan prompt dari \`main\`, verifikasi file, jawaban, status, serta commit. Catat hasil dan gap pada §30.35 dokumen acuan utama.
+Periksa dan revisi materi target langsung. Jangan mengubah HTML sumber, membuat branch, melakukan H5P, deployment, provisioning cloud, atau mengklaim pilot siswa. Fetch ulang materi dan prompt dari \`main\`, verifikasi file, jawaban, status, serta commit. Catat hasil dan gap pada §30.55 dokumen acuan utama.
 
 ## Riwayat
 Versi 1.0 — 30 Desember 2026; dibuat untuk audit materi SPLDV batch ketiga.
