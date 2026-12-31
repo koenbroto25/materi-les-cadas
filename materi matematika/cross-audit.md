@@ -481,3 +481,49 @@ Untuk setiap 17 materi, auditor tahap berikutnya wajib:
 **BELUM LULUS / BELUM DITUTUP.** Belum ada ledger item-level terpadu untuk semua contoh, latihan, transfer, diagnostik, seluruh opsi/distraktor PG/PGK, stimulus, satuan, pembulatan, dan cakupan TKA di 17 bab. Karena itu tidak ada klaim acceptance final atau CI PASS baru. Status baru boleh ditutup setelah ledger 17/17 lengkap, semua ketidakcocokan diselesaikan, catatan bab direkonsiliasi, dan HEAD `main` diverifikasi.
 
 Tidak ada perubahan HTML, H5P, deployment, provisioning, atau branch baru.
+
+
+---
+
+## 22. Acceptance akhir item-level 17/17 — 31 Desember 2026
+
+**Status final:** **LULUS — CONTENT DESK ACCEPTANCE** pada branch `main`. Bagian ini secara eksplisit menggantikan status PARTIAL pada §21 dan §20.6 yang merupakan snapshot sebelum ledger lengkap diselesaikan.
+
+### 22.1 Inventaris dan rekonsiliasi
+
+Ledger tunggal: `materi matematika/ledger-item-level-17-materi.md`.
+
+| Cakupan | Hasil |
+|---|---:|
+| Materi final | 17/17 |
+| Contoh kerja | 116 |
+| Latihan dengan kunci bernomor cocok | 385/385 |
+| PG | 35 |
+| PGK (MCMA/Kategori) | 19 |
+| Soal transfer | 70 |
+| Nomor kunci hilang/ganda | 0 |
+| Mismatch hitung/kunci terkonfirmasi | 0 |
+
+PG/PGK adalah bagian dari 385 latihan. Seluruh opsi PG dan setiap pernyataan PGK ditinjau terhadap hasil perhitungan/penalaran dari stimulus; data numerik, koordinat, domain, satuan, dan asumsi konteks diperiksa. Butir diagram pada materi memakai data teks eksplisit sehingga tidak menggantungkan jawaban pada aset visual yang belum diproduksi. Aset visual pendukung tetap berstatus produksi, bukan gap stimulus soal.
+
+### 22.2 Koreksi yang diterapkan
+
+1. **SMP 2.3 SPLDV — label Contoh 2:** judul “Eliminasi dengan koefisien perlu disamakan” diganti menjadi “Eliminasi dengan koefisien y yang sama”, karena koefisien y kedua persamaan sudah sama-sama +2. Isi hitung dan kunci (4,2) tidak berubah. Commit: `ac88afa8f9d9fd654eba1375379d08a56b70d6dd`.
+2. **SMP 4.2 Peluang — interpretasi sampel:** redaksi Contoh 8 diperjelas. Hasil sampel 100 lemparan yang lebih dekat pada 0,5 hanya membuktikan kedekatan pada dua observasi tersebut; kecenderungan sampel besar lebih stabil dinyatakan sebagai kecenderungan umum, bukan jaminan setiap sampel. Perhitungan A=0,70 dan B=0,56 benar. Commit: `68071466fa7ec044012432849b2604c9b6baae32`.
+
+Tidak ditemukan kesalahan aritmetika/kunci lain yang memerlukan revisi.
+
+### 22.3 Status per bab
+
+Semua 17 file `materi matematika/smp/materi-final/*.md` sudah ditempeli bagian **Acceptance konten item-level — 31 Desember 2026**, dengan jumlah contoh, latihan, PG/PGK, transfer, hasil, dan batas acceptance per bab. SHA akhir tiap file dicatat dalam §2 ledger.
+
+### 22.4 Batas acceptance
+
+- **LULUS:** audit konten desk review, konsistensi hitung/kunci, opsi PG/PGK, dan kecukupan stimulus teks pada 17 materi.
+- **Tidak termasuk:** uji empiris siswa/pilot, produksi aset SVG/H5P, uji HTML/rendering, atau CI/build. Tidak ada klaim PASS untuk hal-hal tersebut.
+- Tidak ada HTML sumber yang diubah; tidak ada H5P, deployment, provisioning, atau branch baru.
+- Hanya branch `main` yang digunakan.
+
+### 22.5 HEAD yang harus diverifikasi
+
+Acceptance ini hanya sah untuk HEAD `main` yang memuat ledger ini dan catatan acceptance 17 bab. Fetch ulang branch `main` dan ledger setelah commit register ini menjadi pemeriksaan penutup sesi.
