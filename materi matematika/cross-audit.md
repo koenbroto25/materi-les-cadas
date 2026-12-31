@@ -375,3 +375,92 @@ Nomor 2.4 Bentuk Aljabar adalah penempatan pedagogis yang disengaja sebagai fond
 | P0-SCR-11 Istilah/notasi/satuan/pembulatan seluruh bab | Istilah kunci pada jalur yang diperiksa konsisten; sweep global semua simbol, satuan, dan konvensi lintas 17 bab belum selesai | **BELUM DITUTUP** |
 
 **Kesimpulan:** screening P0-SCR-01–09 telah memperoleh keputusan lintas bab berdasarkan bagian yang diperiksa. P0-SCR-10 dan P0-SCR-11 tetap terbuka untuk audit global sumber resmi dan kamus istilah/notasi. Karena itu status yang tepat adalah **cross-audit tahap pertama selesai; audit final penuh belum selesai**.
+
+
+---
+
+## 20. Tahap kedua — verifikasi sumber resmi P0-SCR-10 dan baseline P0-SCR-11
+
+**Tanggal:** 31 Desember 2026  
+**Branch:** `main`  
+**Baseline cross-audit sebelum addendum:** blob `50e6772f3b7f160ab0b7291802f3896bc6ba929e`  
+**Status sesi:** verifikasi sumber primer dan pemetaan awal selesai; kedua gerbang global belum ditutup.
+
+### 20.1 Sumber primer yang diperiksa
+
+Sumber otoritatif untuk klaim cakupan TKA SMP adalah **Peraturan Kepala BSKAP Nomor 047/H/AN/2025 tentang Kerangka Asesmen TKA Jenjang SD/MI/Sederajat dan SMP/MTs/Sederajat**, khususnya Lampiran bagian Matematika SMP, tabel muatan dan kompetensi (halaman cetak 21–25).
+
+URL resmi:
+- https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
+
+Bagian yang diverifikasi:
+- Elemen: Bilangan, Aljabar, Geometri dan Pengukuran, Data dan Peluang.
+- Level kognitif: Pengetahuan dan Pemahaman, Aplikasi, Penalaran.
+- Bentuk soal: pilihan ganda sederhana, PGK MCMA, PGK kategori; jenis soal tunggal dan grup.
+- Submateri: bilangan real; PLSV, PtLSV, SPLDV; bentuk aljabar; fungsi; barisan dan deret berhingga; hubungan sudut; Pythagoras; kongruensi/kesebangunan; jaring-jaring prisma/tabung/limas/kerucut; transformasi tunggal; pengukuran; statistika; peluang kejadian tunggal.
+
+**Batas penting:** CP Kurikulum Merdeka, materi pedagogis, dan pengayaan tidak otomatis menjadi cakupan eksplisit TKA. Tabel resmi TKA adalah dasar label cakupan; CP adalah sumber terpisah untuk menjelaskan kebutuhan pembelajaran yang lebih luas.
+
+### 20.2 Matriks pemetaan awal seluruh 17 materi
+
+| File materi | Pemetaan terhadap kerangka resmi TKA SMP | Status pemetaan |
+|---|---|---|
+| 01 Sifat Bilangan | Bilangan real: sifat/perbandingan, operasi, faktorisasi prima, rasional/irasional, pangkat bulat, akar, notasi ilmiah | TERPETAKAN |
+| 02 Estimasi | Estimasi/perkiraan hasil perhitungan; juga strategi lintas submateri | TERPETAKAN |
+| 03 Rasio | Rasio: skala, proporsi, laju perubahan; senilai dan berbalik nilai | TERPETAKAN |
+| 04 Bentuk Aljabar | Bentuk aljabar; sifat komutatif, asosiatif, distributif | TERPETAKAN |
+| 05 Persamaan Linear Satu Variabel | Persamaan linear satu variabel | TERPETAKAN |
+| 06 Pertidaksamaan Linear Satu Variabel | Pertidaksamaan linear satu variabel | TERPETAKAN |
+| 07 SPLDV | Sistem persamaan linear dua variabel | TERPETAKAN |
+| 08 Fungsi | Relasi/fungsi; domain, kodomain, range dan penyajian | TERPETAKAN |
+| 09 Barisan dan Deret | Barisan berhingga dan deret berhingga | TERPETAKAN |
+| 10 Sudut | Hubungan sudut pada garis berpotongan/sejajar dan sudut segitiga | TERPETAKAN |
+| 11 Pythagoras | Teorema Pythagoras | TERPETAKAN |
+| 12 Kekongruenan dan Kesebangunan | Kekongruenan dan kesebangunan bangun datar | TERPETAKAN |
+| 13 Jaring-jaring Bangun Ruang | Jaring-jaring prisma, tabung, limas, kerucut | TERPETAKAN |
+| 14 Transformasi Geometri | Transformasi tunggal: refleksi, translasi, rotasi, dilatasi pada titik/garis/bangun datar | TERPETAKAN |
+| 15 Luas dan Volume Bangun Ruang | Keliling/luas daerah segi banyak dan lingkaran; volume prisma, limas, bola | TERPETAKAN dengan batas |
+| 16 Statistika/Pengolahan Data | Perumusan pertanyaan, penyajian/interpretasi; mean, median, modus, range; perbandingan pusat/sebaran | TERPETAKAN |
+| 17 Peluang | Peluang dan frekuensi relatif kejadian tunggal | TERPETAKAN |
+
+Pemetaan tabel ini hanya memastikan setiap judul materi memiliki pasangan pada kerangka resmi. Ini **belum membuktikan setiap subbagian, contoh, latihan, soal transfer, dan klaim level kognitif pada file telah tepat**.
+
+### 20.3 Batas cakupan yang wajib dipertahankan
+
+1. **Volume:** kerangka TKA menyebut volume prisma, limas, dan bola. Volume tabung dan kerucut tidak tercantum sebagai submateri eksplisit pada baris Pengukuran TKA SMP. Jika tetap diajarkan, labeli sebagai CP/pengayaan/pendukung sesuai bukti kurikulum; jangan klaim sebagai cakupan eksplisit TKA.
+2. **Jaring-jaring:** prisma, tabung, limas, dan kerucut secara eksplisit tercantum pada submateri Objek Geometri. Jangan mencampur submateri jaring-jaring ini dengan daftar bangun pada submateri volume.
+3. **Peluang:** rumusan eksplisitnya adalah peluang dan frekuensi relatif dari kejadian tunggal. Materi lebih luas seperti distribusi atau kejadian majemuk tidak boleh diberi label inti TKA tanpa dasar sumber yang eksplisit.
+4. **Barisan/deret:** kerangka menyebut barisan berhingga dan deret berhingga; rumus/jenis lanjutan harus diberi label yang proporsional, bukan diasumsikan seluruhnya wajib.
+5. **Fungsi:** domain, kodomain, range dan penyajian semuanya disebut eksplisit; jangan menghilangkan kodomain dari definisi/representasi fungsi.
+6. **Transformasi:** kerangka menyebut transformasi tunggal terhadap titik, garis, dan bangun datar; jangan otomatis mengklaim komposisi transformasi sebagai cakupan eksplisit.
+
+### 20.4 Baseline P0-SCR-11 — audit istilah, simbol, satuan, dan konvensi
+
+Pemeriksaan awal pada 17 file menunjukkan sejumlah konvensi sudah dinyatakan eksplisit, tetapi belum cukup untuk menyatakan konsisten secara global:
+- Pythagoras membedakan kuadrat panjang dan panjang, meminta satuan sisi sama, serta menetapkan hipotenusa sebagai sisi terpanjang.
+- Kesebangunan menggunakan faktor skala panjang dan kuadrat faktor skala untuk luas.
+- Luas/volume memisahkan satuan persegi dan kubik serta memberi aturan bentuk eksak dengan π.
+- Statistika membedakan mean data tunggal dan mean berfrekuensi.
+- Peluang membedakan peluang tak bersatuan, frekuensi relatif, dan frekuensi harapan yang menyatakan banyak kejadian.
+- Transformasi menyebut arah rotasi dan aturan koordinat; pemeriksaan seluruh pusat transformasi belum selesai.
+
+**Risiko pemeriksaan lanjutan:** notasi (a_n)/(S_n), indeks mulai, domain fungsi, simbol ketaksamaan, tanda desimal/pemisah ribuan, penggunaan satuan pada laju, penamaan tinggi tegak/tinggi sisi/garis pelukis, dan aturan pembulatan.
+
+Belum ada konflik global P0 yang dapat ditetapkan hanya dari sweep awal ini. Status yang benar adalah **PARTIAL / BELUM DAPAT DITUTUP** sampai seluruh pemakaian aktual dan butir soal diverifikasi.
+
+### 20.5 Pemeriksaan butir yang masih wajib
+
+Untuk setiap 17 materi, auditor tahap berikutnya wajib:
+1. Inventaris semua contoh, latihan, soal transfer, opsi, kunci, pembahasan, dan stimulus.
+2. Hitung ulang setiap butir secara independen; jangan menggunakan kunci sebagai sumber kebenaran.
+3. Verifikasi kecukupan informasi, asumsi, domain, satuan, pembulatan, dan ketunggalan/kemajemukan jawaban.
+4. Cocokkan setiap butir dengan submateri TKA/CP/pengayaan dan level kognitif secara terpisah.
+5. Catat nomor butir dan hasil perhitungan dalam log per materi; setiap koreksi harus disertai fetch ulang dan SHA baru.
+
+### 20.6 Keputusan sesi
+
+- P0-SCR-10: **PARTIAL** — sumber primer berhasil dibaca dan seluruh 17 judul dipetakan; audit per klaim dan per butir belum selesai.
+- P0-SCR-11: **PARTIAL** — baseline notasi telah dipindai; pemeriksaan pemakaian global dan seluruh butir belum selesai.
+- Audit hitung ulang seluruh butir: **BELUM DIMULAI SEBAGAI SWEEP MENYELURUH**.
+- Tidak ada perubahan pada materi final atau HTML sumber dalam sesi addendum ini.
+- Tidak ada H5P, deployment, provisioning, atau branch baru.
