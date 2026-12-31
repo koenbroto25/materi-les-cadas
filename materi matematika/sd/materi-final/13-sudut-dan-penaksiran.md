@@ -89,7 +89,7 @@ Busur derajat umumnya memiliki dua skala berlawanan yang jumlahnya 180 pada seti
 
 ### Sudut yang berhubungan (inti berbasis CP Fase C)
 - **Sudut pada garis lurus:** beberapa sudut yang bersama-sama menempati satu sisi garis lurus jumlahnya 180°. Alasan: garis lurus = setengah putaran penuh = 180°. Contoh: 125° dan x pada satu garis lurus → x=180°−125°=55°.
-- **Dua garis berpotongan** membentuk empat sudut. **Sudut bertolak belakang sama besar.** Alasan yang dapat dijelaskan ke siswa: sudut A dan sudut C masing-masing berpasangan dengan sudut B yang sama membentuk garis lurus, sehingga keduanya sama-sama 180°−B; karena sama-sama hasil pengurangan dari 180° oleh bilangan yang sama, keduanya sama besar. Dua sudut yang **bersebelahan pada satu garis lurus** disebut **sudut berpelurus** dan jumlahnya 180°. Jika satu sudut 40°: sudut bertolak belakangnya 40°, dua sudut lainnya masing-masing 180°−40°=140°.
+- **Dua garis berpotongan** membentuk empat sudut. **Sudut bertolak belakang sama besar.** Alasan yang dapat dijelaskan ke murid: sudut A dan sudut C masing-masing berpasangan dengan sudut B yang sama membentuk garis lurus, sehingga keduanya sama-sama 180°−B; karena sama-sama hasil pengurangan dari 180° oleh bilangan yang sama, keduanya sama besar. Dua sudut yang **bersebelahan pada satu garis lurus** disebut **sudut berpelurus** dan jumlahnya 180°. Jika satu sudut 40°: sudut bertolak belakangnya 40°, dua sudut lainnya masing-masing 180°−40°=140°.
 - **Sudut segitiga:** ketiga sudut dalam segitiga berjumlah 180°. Sifat ini dibahas pada bab 2.1 Bangun Datar; di sini dipakai sebagai transfer (contoh: dua sudut 55° dan 65° → sudut ketiga 180°−120°=60°).
 
 ### Penaksiran ukuran
@@ -101,11 +101,11 @@ Penaksiran adalah perkiraan dengan **pembanding yang diketahui**, bukan pengukur
 |---|---|
 | Panjang pensil | sekitar 15–18 cm |
 | Tinggi pintu rumah | sekitar 2 m |
-| Panjang penggaris siswa | 30 cm |
+| Panjang penggaris murid | 30 cm |
 | Isi gelas minum | sekitar 200–250 mL |
 | Botol air mineral kecil | sekitar 600 mL (segelas besar sekitar 240–330 mL) |
 | Massa satu apel | sekitar 150–250 g |
-| Massa siswa SD kelas atas | sekitar 25–35 kg |
+| Massa murid SD kelas atas | sekitar 25–35 kg |
 
 Jangan meminta nilai eksak dari gambar yang tidak berskala. Pembanding wajib disebut; satuan dipilih sesuai besaran (derajat untuk sudut; cm/m untuk panjang; mL/L untuk kapasitas; g/kg untuk massa).
 
@@ -178,7 +178,7 @@ Semua butir adalah simulasi Les Cadas; tidak ada contoh soal sudut resmi pada po
 16. Pukul 05.00 dengan kedua jarum menunjuk tepat pada angka, berapa sudut terkecil yang dibentuk jarum jam dan jarum menit?
 
 **C — Penalaran**
-17. Seorang siswa membaca sudut 145° pada busur. Sudut itu terlihat lancip, dan skala yang nolnya berada pada kaki awal menunjukkan 35° pada kaki kedua. Jelaskan kesalahannya dan tentukan besar sudut sebenarnya.
+17. Seorang murid membaca sudut 145° pada busur. Sudut itu terlihat lancip, dan skala yang nolnya berada pada kaki awal menunjukkan 35° pada kaki kedua. Jelaskan kesalahannya dan tentukan besar sudut sebenarnya.
 18. **(Bentuk resmi: PGK MCMA — pilih semua yang benar.)** Manakah yang merupakan sudut tumpul? A. 30°  B. 90°  C. 95°  D. 145°  E. 180°  F. 89°
 19. **(Bentuk resmi: PGK Kategori — nilai Benar/Salah tiap pernyataan.)**
    a. Sudut 91° termasuk sudut tumpul.
@@ -260,7 +260,7 @@ Semua butir adalah simulasi Les Cadas; tidak ada contoh soal sudut resmi pada po
 | Menaksir ukuran non-sudut | Pembanding/wadah | Isian | L2 | 12, 13, 21 |
 | Klasifikasi multi-keputusan | Daftar sudut | **PGK MCMA (resmi)** | L2/L3 (menilai setiap opsi) | 18 |
 | Menilai pernyataan | 4 pernyataan | **PGK Kategori (resmi)** | L3 (evaluasi tiap pernyataan) | 19 |
-| Analisis kesalahan | Jawaban siswa | Uraian | L3 (diagnosis + koreksi) | 17 |
+| Analisis kesalahan | Jawaban murid | Uraian | L3 (diagnosis + koreksi) | 17 |
 | Transfer sifat antarbab | Segitiga | Isian | L3/D (koneksi ke 2.1) | 20 |
 
 Catatan bentuk soal: kerangka resmi mengenal PG, PGK MCMA, PGK Kategori, serta soal tunggal/grup. Butir 1–8, 10–16, 20–21 memakai isian/uraian agar langkah dan alasan terlihat saat pembelajaran; butir 18–19 melatih bentuk respons resmi. Soal grup dapat dibentuk dari satu stimulus jam atau garis berpotongan (mis. butir 15–16 atau 14–15) bila disusun menjadi paket simulasi.
@@ -286,7 +286,7 @@ Catatan bentuk soal: kerangka resmi mengenal PG, PGK MCMA, PGK Kategori, serta s
 | 4. Definisi/notasi/domain | PASS | Sudut/sinar/titik sudut/kaki tepat; rentang jenis memakai batang tepat (<, =); derajat konsisten; domain per asumsi dinyatakan. |
 | 5. Prosedur | PASS | Exemplar tiga tahap + langkah antara; contoh memuat cek dan interpretasi. |
 | 6. Prasyarat | PASS | Empat tingkat + diagnostik + remediasi dengan indikator terukur. |
-| 7. Penjelasan siswa | PASS | Naskah guru + 6 pertanyaan pemandu/respons diharapkan/koreksi. |
+| 7. Penjelasan murid | PASS | Naskah guru + 6 pertanyaan pemandu/respons diharapkan/koreksi. |
 | 8. Batas kompleksitas | PASS | Tabel per dimensi memisahkan resmi/CP/desain/pengayaan. |
 | 9. Strategi | PASS | Tiap strategi punya dasar, syarat, kontra-contoh, cek; dua head-to-head. |
 | 10. Variasi | PASS | Rutin (klasifikasi/baca), aplikasi (hubungan sudut, taksir), batas (91° vs 90°, skala terbalik, 03.30), transfer (segitiga lintas bab, kewajaran satuan); bentuk resmi MCMA/kategori terwakili. |
