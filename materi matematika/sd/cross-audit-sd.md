@@ -273,3 +273,41 @@ Pemeriksaan struktur repository pada `main` menemukan:
 - Tahap berikutnya adalah inventaris item-level 15/15, dimulai dengan ekstraksi daftar contoh/latihan dan pemetaan nomor kunci, kemudian audit horizontal.
 
 **Mode pemeriksaan baseline:** pemeriksaan struktur direktori, judul/heading, dan pernyataan status yang tertulis. Ini bukan hitung ulang independen seluruh item dan bukan blind audit.
+
+
+## 15. Inventaris struktur item — pemetaan awal
+
+Pemetaan ini dihitung dari heading pada 15 naskah final di branch `main`. Angka contoh adalah hitungan heading contoh kerja yang eksplisit; untuk beberapa naskah formatnya memakai label A–G, bukan nomor. Hitungan ini **bukan** pengesahan kebenaran matematis atau hitungan final seluruh subbutir.
+
+| No. | Materi | Contoh kerja terdeteksi | Bagian latihan/kunci | Catatan inventaris |
+|---:|---|---:|---|---|
+| 1 | Pecahan senilai | 4 | Coba sendiri + kunci; tantangan transfer | 6 latihan respons terbuka tercantum dalam naskah. |
+| 2 | Perbandingan dan pengurutan pecahan | 5 | Coba sendiri + kunci; tantangan transfer | 6 latihan utama tercantum dalam naskah. |
+| 3 | Relasi bentuk pecahan | 5 | Coba sendiri + kunci; tantangan transfer | Perlu hitung ulang butir dan subbutir dari bagian latihan. |
+| 4 | Operasi bilangan cacah | Bagian “Contoh terbimbing” (tidak memakai heading Contoh bernomor) | Latihan formatif + kunci | Format berbeda dari naskah 05–15; audit kesetaraan kedalaman dan bukti. |
+| 5 | Operasi bilangan pecahan | 7 | Latihan bertingkat A/B/C + kunci; transfer | Ada daftar hitung ulang khusus pada §17; jadikan ledger sumber utama setelah rekonsiliasi. |
+| 6 | KPK, FPB, dan faktor | 7 (Contoh A–G) | Latihan bertingkat + kunci | Format contoh memakai huruf; latihan perlu dipetakan per subbagian. |
+| 7 | Bangun datar | 7 | Latihan bertingkat A/B/C + kunci; transfer | Inventaris item harus mempertahankan subbutir dan stimulus geometri. |
+| 8 | Bangun ruang dan visualisasi | 6 | Latihan bertingkat A/B/C + kunci; transfer | Stimulus denah/tampak perlu dicatat per item, bukan hanya nomor. |
+| 9 | Satuan panjang | 5 | Latihan bertingkat dan kunci; tantangan transfer + kunci tantangan | Bagian latihan menyebut 12 butir; 3 butir transfer terdeteksi. |
+| 10 | Satuan volume dan berat | 9 | Latihan formatif + kunci | Ada daftar hitung ulang seluruh contoh, latihan, opsi, dan kunci pada §18. |
+| 11 | Waktu dan kecepatan | 5 | Latihan formatif dan kunci | Bagian latihan mencantumkan 14 butir pada inventaris awal; cek ulang format respons dan subbutir. |
+| 12 | Keliling, luas, dan volume | 7 | Latihan bertingkat A/B/C + kunci; transfer | Ada daftar hitung ulang khusus pada §19; rekonsiliasi dengan daftar tersebut. |
+| 13 | Sudut dan penaksiran | 7 (Contoh A–G) | Latihan bertingkat + kunci | Format contoh memakai huruf; inventaris awal mendeteksi 21 butir latihan. |
+| 14 | Penyajian data | 6 | Latihan bertingkat A/B/C + kunci; transfer | Stimulus tabel/piktogram/diagram harus dicatat bersama item. |
+| 15 | Interpretasi data | 6 | Latihan bertingkat A/B/C + kunci; transfer | Materi menyebut 76 pemeriksaan untuk versi 3.0; klaim tersebut belum direkonsiliasi di cross-audit ini. |
+
+### 15.1 Batas keandalan inventaris
+
+- Hitungan contoh pada tabel bersumber dari heading eksplisit dan dapat dipakai sebagai peta navigasi.
+- Hitungan latihan tidak boleh dijumlahkan menjadi total lintas bab karena format daftar, subbutir, dan transfer berbeda; beberapa naskah memiliki daftar hitung ulang khusus yang harus menjadi rujukan.
+- Pemindaian otomatis awal menemukan struktur daftar yang tidak seragam. Karena itu, nilai latihan yang belum diverifikasi tidak dipaksakan menjadi angka final.
+- Status audit tetap **HOLD**. Inventaris struktur bukan verifikasi jawaban, opsi PG/PGK, kecukupan stimulus, atau ketepatan kunci.
+
+### 15.2 Prioritas rekonsiliasi berikutnya
+
+1. Ambil daftar hitung ulang khusus pada §17/§18/§19 untuk materi 05, 10, dan 12, lalu cocokkan dengan item aktual.
+2. Rekonsiliasi format latihan dan subbutir untuk materi 01–04, 06–09, 11, 13–15.
+3. Buat ledger item-level dengan ID unik per butir, jenis respons, stimulus, kunci, status blind/non-blind, hasil hitung ulang, dan bukti.
+4. Lakukan cross-check matematika item demi item; setiap pemeriksaan yang dilakukan setelah kunci terlihat harus berlabel **NON-BLIND CROSS-CHECK**.
+
