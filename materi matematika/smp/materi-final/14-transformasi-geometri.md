@@ -1,6 +1,6 @@
 # SMP 3.5 — Transformasi Geometri
 
-> **Status: LULUS AUDIT DESAIN — revisi 2.0, 31 Desember 2026.** Seluruh butir latihan merupakan simulasi Les Cadas; butir format TKA pada bagian D mengikuti pola dua contoh resmi portal dan dilabeli demikian. Status ini adalah desk audit desain dan hitung ulang independen, bukan klaim uji pada siswa.
+> **Status: LULUS AUDIT DESAIN — revisi 2.1, 31 Desember 2026.** Seluruh butir latihan merupakan simulasi Les Cadas; butir format TKA pada bagian D mengikuti pola dua contoh resmi portal dan dilabeli demikian. Status ini adalah desk audit desain dan hitung ulang independen, bukan klaim uji pada siswa.
 
 ## 1. Batas kompetensi dan peta sumber
 
