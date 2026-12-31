@@ -419,3 +419,14 @@ Catatan skor: (1) *operasi setara* — benar dengan syarat eksplisit (hanya kali
 - 1.0: bahan awal HTML.
 - 2.0 (30 Desember 2026): ditulis ulang; diagnostik adaptif, 6 contoh, 18 latihan/kunci, strategi, transfer, riset, dan audit desain dilengkapi (batch §30.34).
 - 3.0 (31 Desember 2026): audit substantif ulang. Koreksi editorial: heading §16 ganda disatukan (16.1–16.3); seluruh notasi dinormalisasi — artefak `(x>4)`, `(a+c<b+c)`, `\ge`, `\le` dari 2.0 diganti delimiter matematis konsisten dengan SMP 1.1 v3.0; klaim “semua soal simulasi” dikoreksi setelah ditemukan contoh resmi No Soal 13 pada portal. Cakupan: kasus \(a=0\) (semua nilai vs tanpa solusi) kini berkontoh (Contoh 8) dan berlatih (15, 17, 21); peringatan transformasi dengan bentuk memuat variabel + kontra-contoh \(6/x>2\) (§4.6, sesuai fokus prompt); prasyarat P3 substitusi ditambah (5 baris × 7 kolom dengan retest paralel); respons siswa yang diharapkan pada naskah guru; uji titik dua arah (baca gambar → pertidaksamaan); spesifikasi visual §4.7; 8 latihan baru (total 26: 15, 20, 21, dan 5 simulasi format resmi 22–26 PG/MCMA/Kategori dengan analisis pengecoh); head-to-head kedua (menghindari pembagian negatif); pemetaan butir §27.6 per strategi dan skor §27.3 dengan catatan bukti, termasuk satu strategi DITOLAK gagal kritis; kisi-kisi per butir dengan bentuk respons dan alasan level. Verifikasi eksternal yang diserahkan: seluruh 8 contoh + 26 latihan + 4 transfer dilaporkan dihitung ulang independen; tidak ditemukan kesalahan hitung/kunci pada 2.0. Pemeriksaan sesi repositori ini bersifat terarah. HTML sumber tidak diubah; pekerjaan pada branch `main`.
+
+### Cross-audit CA-001 — Penomoran kanonik dan dependensi aljabar (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P1 (register cross-audit; tidak ada salah nomor yang perlu diperbaiki pada isi bab ini)
+- **Materi pembanding:** SMP 2.4 Bentuk Aljabar; SMP 2.1 Persamaan Linear Satu Variabel
+- **Lokasi yang diperiksa:** judul bab, §1 batas kompetensi, tabel prasyarat/diagnostik, rujukan silang, dan riwayat revisi yang relevan.
+- **Bukti dan analisis:** ACUAN-UTAMA menetapkan SMP 2.3 adalah SPLDV; menggunakan fondasi bentuk aljabar dan persamaan. Penomoran pedagogis ini berbeda dari nomor subbab pada HTML sumber lama; keduanya tidak boleh dicampur.
+- **Keputusan:** pertahankan nomor dan substansi bab; koreksi dilakukan pada peta prasyarat dan register cross-audit.
+- **Tindakan/revisi:** tidak ada perubahan matematika; catatan ini ditambahkan untuk menjaga keterlacakan lintas bab.
+- **Verifikasi:** file diambil dari branch `main` dan dibandingkan dengan ACUAN-UTAMA §30.32.8–§30.32.9 dan §30.52–§30.55.
+- **Commit:** dicatat pada log commit cross-audit.
