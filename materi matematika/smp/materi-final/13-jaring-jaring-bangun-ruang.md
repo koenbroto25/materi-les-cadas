@@ -381,3 +381,11 @@ Pemeriksaan anti-ambigu semua aset: semua ukuran berlabel; pasangan rusuk bertem
 - **Status:** PEMERIKSAAN TERARAH / PARTIAL — bukan acceptance final.
 - Contoh 1–6 diperiksa terarah: komponen prisma/limas, selimut tabung 44×10 cm, juring kerucut 216°, dan selisih ukuran 1,4 cm; latihan 7–20 mencakup sudut juring dan kecocokan selimut. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang menyeluruh setiap butir.
 - **Batas:** butir yang tidak disebut eksplisit belum boleh dianggap dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
+
+
+### Acceptance konten item-level — 31 Desember 2026
+- **Ledger:** `materi matematika/ledger-item-level-17-materi.md`.
+- **Inventaris bab:** 6 contoh kerja; 20 latihan dengan 20 entri kunci; 0 PG; 0 PGK; 4 soal transfer.
+- **Pemeriksaan:** nomor latihan dan kunci cocok 1–20; perhitungan contoh/latihan diperiksa dari data soal; opsi PG/PGK (jika ada) dan stimulus diperiksa; soal transfer ditinjau sesuai domain, asumsi, satuan, dan kriteria jawaban terbuka.
+- **Hasil:** tidak ditemukan mismatch aritmetika/kunci pada bab ini. **CONTENT DESK ACCEPTANCE: PASS.** Ini bukan klaim uji siswa, rendering, atau CI.
+- **Batas visual:** aset pendukung yang dinyatakan belum diproduksi tetap berstatus aset produksi; butir yang ada dapat dijawab dari data teks pada naskah.
