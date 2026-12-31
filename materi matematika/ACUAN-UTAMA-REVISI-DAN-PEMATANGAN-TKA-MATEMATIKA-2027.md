@@ -3842,3 +3842,20 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 - Status: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL**, setelah klarifikasi geometri trapesium di atas.
 - Status ini merupakan desk review materi dan verifikasi hitungan; bukan hasil uji empiris/pilot siswa.
 - Materi SD 2.6 dan bagian ini pada ACUAN diperbarui di branch `main` saja. Tidak dibuat branch tambahan; HTML sumber, H5P, deployment, dan cloud provisioning tidak diubah.
+
+
+## 30.46 Audit substantif ulang SD 2.7 — Sudut dan Penaksiran (31 Desember 2026)
+
+### 30.46.1 Hasil audit dan revisi
+- Materi final: `materi matematika/sd/materi-final/13-sudut-dan-penaksiran.md`, versi 3.0, diterapkan pada branch `main`.
+- Prompt audit `sd/prompt-audit/13-prompt-audit-sudut-dan-penaksiran.md` diperiksa pada `main`; mandat, delapan pertanyaan, kartu 12 komponen, batas audit, dan fokus khusus bab selaras dengan ketentuan ACUAN §30.12 dan §30.21.
+- Versi 3.0 memperjelas dua butir cakupan TKA pada sub-elemen Pengukuran: “Besar sudut” dan “Penaksiran ukuran”. Naskah menyatakan dengan tegas bahwa portal tidak menampilkan contoh resmi soal sudut; butir sudut di bab ini merupakan simulasi Les Cadas. Contoh resmi penaksiran ukuran dirujuk secara terbatas karena nilai stimulus hasil ekstraksi terdistorsi.
+- Pengembangan utama: hubungan sudut pada garis lurus dan sudut bertolak belakang (berbasis CP Fase C, bukan klaim rincian TKA), exemplar pembacaan busur dua skala, pertanyaan pemandu guru, tabel pembanding penaksiran ukuran, aturan 30° per angka jam dengan syarat dan kontra-contoh pukul 03.30, cek salah skala, head-to-head strategi, 21 latihan bertingkat dengan pembahasan, serta kisi-kisi dan batas kompleksitas.
+- Laporan audit eksternal mencatat hitung ulang seluruh 5 contoh dan 14 latihan versi 2.0 serta pemeriksaan butir baru tanpa kesalahan hitung/kunci. Angka dan hasil tersebut dicatat sebagai laporan eksternal; bukan klaim bahwa seluruh skrip audit eksternal dieksekusi ulang pada sesi pembaruan repositori ini.
+- Pemeriksaan independen sesi ini menemukan dua kekeliruan istilah geometri pada penjelasan dua garis berpotongan: “sudut bertolak belakang (berapit)” dan “saling berpelengkap” untuk pasangan yang berjumlah 180°. Keduanya dikoreksi menjadi “sudut bertolak belakang” dan “sudut berpelurus”. Hubungan matematis dan semua hasil hitung tetap benar.
+- Aset visual terpisah belum dibuat; spesifikasi enam ilustrasi tersedia. Tidak ada klaim uji siswa atau efektivitas empiris. Keterbatasan verifikasi PDF CP yang dilaporkan audit eksternal tetap dicatat; CP digunakan sebagai konteks pendukung, bukan batas TKA.
+
+### 30.46.2 Status dan batas pekerjaan
+- Status: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL**, setelah koreksi terminologi geometri.
+- Status ini merupakan desk review dan pemeriksaan konsistensi matematis; hasil 104/39 yang diklaim dalam laporan tidak diperlakukan sebagai pengujian ulang independen sesi ini.
+- Materi dan ACUAN diperbarui pada branch `main` saja. Tidak dibuat branch lain; prompt audit dan HTML sumber tidak diubah; tidak ada H5P, deployment, cloud provisioning, atau uji siswa.
