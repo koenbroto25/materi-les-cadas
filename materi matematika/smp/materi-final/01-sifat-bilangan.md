@@ -392,3 +392,14 @@ IES/WWC *Teaching Strategies for Improving Algebra Knowledge in Middle and High 
 - 1.0: draf generasi awal.
 - 2.0 (30 Desember 2026): ditulis ulang; cakupan, diagnostik adaptif, 6 contoh, 18 latihan/kunci, strategi, transfer, dan audit desain dilengkapi.
 - 3.0 (31 Desember 2026): audit final ulang independen. Koreksi: delimiter notasi matematis pada 10 ekspresi yang tampil mentah (antara lain Contoh 2, latihan 9–13, 15, 18, head-to-head, dan transfer 1); kartu audit "5 contoh" menjadi 6; kunci latihan 7 kini memperlihatkan pengelompokan yang diminta soal; deskripsi §1 diselaraskan dengan matriks resmi (termasuk perbandingan senilai/berbalik nilai dan tanggal pemeriksaan). Penambahan: prasyarat kritis nilai tempat/desimal dan pangkat/akar dasar beserta butir paralel per baris (total 6); keunikan faktorisasi prima (Teorema Dasar Aritmetika) dan hasil kali balik; alasan \(a^0=1\) dengan syarat \(a\ne0\) dan status \(0^0\); sifat identitas dan invers; demonstrasi desimal berulang → pecahan; 5 butir simulasi format TKA (4 PG + 1 PGK) dengan analisis pengecoh; kunci transfer T1–T4; respons siswa yang diharapkan pada naskah guru; spesifikasi visual deskriptif; miskonsepsi 22/7, \(2^3=2\times3\), \(0^0\), desimal berulang, dan perpindahan koma. Seluruh butir dihitung ulang independen: 73 pemeriksaan lulus; tidak ada kesalahan hitung pada 2.0.
+
+### Cross-audit CA-001 — Penomoran kanonik dan dependensi aljabar (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P1 (register cross-audit; tidak ada salah nomor yang perlu diperbaiki pada isi bab ini)
+- **Materi pembanding:** SMP 2.4 Bentuk Aljabar; SMP 1.2 Estimasi; SMP 1.3 Rasio
+- **Lokasi yang diperiksa:** judul bab, §1 batas kompetensi, tabel prasyarat/diagnostik, rujukan silang, dan riwayat revisi yang relevan.
+- **Bukti dan analisis:** ACUAN-UTAMA menetapkan SMP 2.4 adalah Bentuk Aljabar dan menjadi fondasi pedagogis bagi SMP 2.1/2.2/2.3. Penomoran pedagogis ini berbeda dari nomor subbab pada HTML sumber lama; keduanya tidak boleh dicampur.
+- **Keputusan:** pertahankan nomor dan substansi bab; koreksi dilakukan pada peta prasyarat dan register cross-audit.
+- **Tindakan/revisi:** tidak ada perubahan matematika; catatan ini ditambahkan untuk menjaga keterlacakan lintas bab.
+- **Verifikasi:** file diambil dari branch `main` dan dibandingkan dengan ACUAN-UTAMA §30.32.8–§30.32.9 dan §30.52–§30.55.
+- **Commit:** dicatat pada log commit cross-audit.
