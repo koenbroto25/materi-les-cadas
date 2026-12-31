@@ -322,7 +322,7 @@ Tidak ada klaim prediksi frekuensi kemunculan butir.
 | 5. Bagaimana menjelaskannya | PASS | §6 naskah guru + tabel pertanyaan pemandu dengan respons diharapkan dan koreksi; contoh kerja Tiga Langkah dengan jawaban antara (§7). |
 | 6. Seberapa jauh batas soalnya | PASS | §13 memisahkan pernyataan resmi (verbatim), CP, desain internal, dan pengayaan; dimensi tanpa dasar resmi ditulis “Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa.” |
 | 7. Apakah cara cepatnya sahih | PASS | Rumus trapesium diberi dasar (derivasi dari dekomposisi), syarat (sisi sejajar, jarak tegak lurus), kontra-contoh (layang-layang; sisi miring sebagai t); aturan keliling potongan diberi dua kasus dengan hitungan; komplemen diberi syarat “penuh di dalam”. |
-| 8. Apakah klaim pedagogis dapat dipertanggungjawabkan | PASS | Semua keputusan desain merujuk sumber atau alasan matematis; tidak ada klaim empiris; uji siswa di luar ruang lingkup audit desain. |
+| 8. Apakah klaim pedagogis dapat dipertanggungjawabkan | PASS | Semua keputusan desain merujuk sumber atau alasan matematis; tidak ada klaim empiris; uji murid di luar ruang lingkup audit desain. |
 
 | Kartu audit §28.2 | Status | Bukti |
 |---|---|---|
@@ -332,7 +332,7 @@ Tidak ada klaim prediksi frekuensi kemunculan butir.
 | 4. Definisi/notasi/rumus/domain/stimulus | PASS | Satuan linear/kuadrat/kubik dibedakan; tinggi tegak lurus; domain rumus trapesium dinyatakan; seluruh stimulus berdimensi lengkap. |
 | 5. Prosedur dan jawaban antara | PASS | Setiap contoh memuat langkah Siapkan–Kerjakan–Selesaikan dengan jawaban antara dan cek. |
 | 6. Prasyarat/diagnostik | PASS | §2 lengkap. |
-| 7. Penjelasan siswa dan naskah guru | PASS | §6 operasional dengan pertanyaan pemandu dan respons korektif. |
+| 7. Penjelasan murid dan naskah guru | PASS | §6 operasional dengan pertanyaan pemandu dan respons korektif. |
 | 8. Batas kompleksitas | PASS | §13 tujuh dimensi dengan pemisahan resmi/CP/desain/pengayaan. |
 | 9. Strategi dan alternatif | PASS | §8 dan §12: syarat, kontra-contoh, alternatif, dan cek untuk tiap strategi; head-to-head dua soal. |
 | 10. Variasi rutin/aplikasi/batas/transfer | PASS (dilengkapi) | Fondasi 8, aplikasi 9, penalaran 4 termasuk irisan, klaim, dan konstruksi; kasus batas (potongan tengah sisi; keliling sama luas beda). |
@@ -395,7 +395,7 @@ Pemeriksaan anti-ambigu tiap aset: skala seragam, semua dimensi berlabel, tanda 
 - Seluruh soal adalah simulasi Les Cadas; tidak ada butir yang diklaim sebagai soal resmi TKA. Contoh resmi portal untuk kompetensi ini tidak direproduksi.
 - Semua stimulus soal pada naskah berdimensi lengkap dan dapat dijawab tanpa gambar; aset visual §21 menyangkut tahap produksi dan bukan blocker audit desain.
 - PDF Perka BSKAP 047/H/AN/2025 dan CP 046/H/KR/2025 tidak dapat diunduh saat audit; matriks cakupan diverifikasi langsung pada portal resmi Pusmendik (31 Desember 2026) dan rumusan CP dikorroborasi melalui salinan Lampiran II — keterbatasan ini dicatat apa adanya.
-- Tidak ada klaim efektivitas empiris; uji siswa/pilot berada di luar ruang lingkup audit desain sesuai keputusan pemilik materi.
+- Tidak ada klaim efektivitas empiris; uji murid/pilot berada di luar ruang lingkup audit desain sesuai keputusan pemilik materi.
 - **Keputusan akhir: LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL.** Delapan pertanyaan dan 12 komponen PASS dengan bukti; tidak ada kesalahan matematika/cakupan kritis.
 
 ## Referensi
