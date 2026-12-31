@@ -50,4 +50,4 @@ Skor 0–2 pada delapan dimensi: ketepatan, langkah, efisiensi, jenjang, prasyar
 Identitas/cakupan; peta sumber; kelengkapan; definisi/notasi; prosedur; prasyarat/diagnostik; naskah guru; batas kompleksitas; strategi/alternatif; variasi; keputusan revisi; status/gap.
 
 ## Gerbang
-Jangan ubah HTML, buat branch lain, H5P, deploy, atau cloud provisioning. Fetch ulang materi dan prompt dari main; audit 6 contoh, 18 latihan/kunci, 4 transfer; catat pada §30.37.
+Jangan ubah HTML, buat branch lain, H5P, deploy, atau cloud provisioning. Fetch ulang materi dan prompt dari main; audit 6 contoh, 18 latihan/kunci, 4 transfer; catat pada §30.61.
