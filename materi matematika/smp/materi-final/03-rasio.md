@@ -393,3 +393,14 @@ IES/REL Appalachia menyediakan alat representasi untuk pemecahan masalah rasio, 
 - 1.0: draf generasi awal.
 - 2.0 (30 Desember 2026): ditulis ulang; diagnostik adaptif, 6 contoh, 18 latihan/kunci, strategi head-to-head, asumsi model, transfer, dan audit dilengkapi.
 - 3.0 (31 Desember 2026): audit final — representasi diperlihatkan (pita, tabel rasio, garis bilangan ganda); naskah guru lima urutan dengan respons diharapkan; tiga contoh portal berlabel ditambahkan (No. 4 dan No. 6 resmi; No. 5 adaptasi dengan catatan render portal); latihan D simulasi format TKA (PG, PGK Kategori, PGK MCMA) ditambahkan sehingga 22 latihan berkunci; transfer diberi kunci; prasyarat operasi desimal ditambahkan; miskonsepsi diberi latihan pemulihan; head-to-head diperluas; seluruh hitungan diverifikasi ulang independen. Status: **LULUS AUDIT DESAIN** dengan dua pengecualian nonkritis dinyatakan pada §16.
+
+### Cross-audit CA-005 — Konsistensi jalur konsep lintas materi (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P2 (tidak ditemukan konflik substansi pada sambungan yang diperiksa).
+- **Materi pembanding:** SMP 1.1 Sifat Bilangan; SMP 1.2 Estimasi; SMP 2.3 SPLDV; SMP 2.5 Fungsi.
+- **Lokasi yang diperiksa:** §4.1–4.8; unit rate, skala, laju perubahan, senilai/berbalik nilai.
+- **Bukti dan analisis:** Rasio dibedakan dari unit rate dan laju; unit rate mempertahankan satuan 'per', skala membandingkan panjang sejenis, dan perbandingan senilai/berbalik nilai diberi syarat model. Ini menyediakan bekal untuk pemodelan di SPLDV/fungsi tanpa menyamakan rasio dengan aturan fungsi.
+- **Keputusan:** Pertahankan definisi dan syarat; jangan menyederhanakan istilah rasio, laju perubahan, dan fungsi menjadi sinonim.
+- **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
+- **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
+- **Commit:** dicatat pada log pusat `cross-audit.md`.
