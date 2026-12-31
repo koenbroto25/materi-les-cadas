@@ -3,7 +3,7 @@
 - **Status approval:** DRAFT — BELUM DI-APPROVE.
 - **Status produksi:** TERKUNCI. Developer dilarang membuat dokumen turunan, naskah/storyboard terpisah, bank soal terpisah, visual brief terpisah, H5P, HTML, manifest, atau artefak produksi sebelum pemilik memberikan approval eksplisit terhadap versi blueprint ini.
 - **Status:** Draf desain instruksional khusus bab; belum menjadi HTML/video/H5P.
-- **Versi:** 0.2
+- **Versi:** 0.3
 - **Tanggal:** 31 Desember 2026
 - **Jenjang:** SD/MI — persiapan TKA Matematika.
 - **Material ID:** SD-01
@@ -713,27 +713,23 @@ flowchart TD
 ## 16. Status approval dan keputusan review
 
 - **Approval status:** DRAFT.
-- **Approver:** belum ditetapkan.
-- **Tanggal approval:** belum ada.
-- **Versi/commit yang disetujui:** belum ada.
-- **Ruang lingkup approval:** belum ada.
-- **Produksi turunan:** DILARANG sampai approval eksplisit tercatat.
+- Balasan eksplisit pemilik materi **“approved”** berarti blueprint ini disetujui dan status berubah menjadi `APPROVED`.
+- Tidak diperlukan formulir atau rincian administratif tambahan untuk persetujuan manusia.
+- Audit khusus AI dilakukan sebagai tahap pemeriksaan terpisah setelah persetujuan manusia.
+- **Produksi turunan:** tetap terkunci sampai pemilik materi menyatakan “approved”.
+
+Checklist di bawah ini adalah alat bantu review, bukan daftar persyaratan administratif yang wajib dicentang satu per satu oleh pemilik materi.
 
 Checklist review blueprint:
-- [ ] Materi sumber dan cakupan tervalidasi.
-- [ ] Skill map dan prerequisite map disetujui.
-- [ ] Student journey flowchart disetujui.
-- [ ] Flowchart interactive exercise disetujui.
-- [ ] Setiap sesi HTML mempunyai alur lengkap.
-- [ ] Video, checkpoint, feedback, dan praktik koheren.
-- [ ] UX engagement dan kepuasan ditinjau.
-- [ ] Final test, mastery, dan remediasi disetujui.
-- [ ] Risiko teknis H5P/Cadas dijelaskan.
-- [ ] Traceability sumber ke output lengkap.
-- [ ] Tidak ada gap kritis yang belum diputuskan.
+- [ ] Materi sumber dan cakupan sudah masuk akal.
+- [ ] Alur belajar dan flowchart utama dapat dipahami.
+- [ ] Aktivitas interaktif cukup jelas untuk dikembangkan.
+- [ ] Video, checkpoint, feedback, dan praktik saling terhubung.
+- [ ] Final test dan remediasi sudah direncanakan.
+- [ ] Gap penting sudah terlihat dan dapat ditindaklanjuti.
 
 ---
 
 ## Riwayat revisi (tambahan)
 
-- **0.2 — 31 Desember 2026:** menambahkan status approval terkunci, student journey flowchart, flowchart interactive exercise untuk manipulasi pita, membuat pecahan senilai, garis bilangan, penyederhanaan dan analisis kesalahan; ditambah spesifikasi microcopy, feedback, engagement, dan kepuasan siswa. Blueprint tetap DRAFT dan belum boleh diproduksi menjadi dokumen/artefak turunan.
+- **0.3 — 31 Desember 2026:** menyederhanakan persetujuan manusia: balasan “approved” dari pemilik materi cukup untuk menetapkan status APPROVED; audit khusus AI dipisahkan sebagai tahap setelah persetujuan manusia.
