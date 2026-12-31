@@ -26,7 +26,7 @@
 
 ## 2. Tujuan belajar
 
-Siswa dapat:
+Murid dapat:
 1. membaca judul, kategori, satuan, periode, skala, dan legenda;
 2. mengambil nilai tertentu dari tabel, piktogram, diagram batang, atau gambar;
 3. membandingkan nilai dan menghitung selisih/total;
@@ -48,7 +48,7 @@ Siswa dapat:
 | Penguat | Mengenali periode dan satuan | Bedakan 12 buku/hari dan 12 buku/minggu | Tulis satuan di samping setiap nilai |
 | Pengayaan | Perkalian/pembagian sederhana | 3 kelompok × 4 | Ajarkan hanya jika soal memang meminta kelipatan/berapa kali |
 
-**Diagnostik awal:** tabel pengunjung Senin 12, Selasa 15, Rabu 9. Siswa menunjukkan nilai Selasa, hari dengan pengunjung paling sedikit, dan selisih Selasa–Rabu. Jawaban: 15; Rabu; 6 pengunjung.
+**Diagnostik awal:** tabel pengunjung Senin 12, Selasa 15, Rabu 9. Murid menunjukkan nilai Selasa, hari dengan pengunjung paling sedikit, dan selisih Selasa–Rabu. Jawaban: 15; Rabu; 6 pengunjung.
 
 **Jalur adaptif:** **SIAP** — lanjut ke konsep inti. **HAMPIR SIAP** — micro-lesson pada prasyarat yang goyah dan satu soal paralel sebelum lanjut. **PERLU PEMATANGAN** — remediasi hanya prasyarat yang gagal, lalu tes ulang. Tes ulang minimum: baca satu nilai dari tabel berlabel; sebut kategori terbesar dari tiga nilai; hitung selisih dua nilai; jelaskan arti legenda piktogram.
 
@@ -56,7 +56,7 @@ Siswa dapat:
 **DITANYAKAN:** apa yang diminta soal — satu nilai, perbandingan, selisih, total, kenaikan/penurunan, periksa pernyataan, kesimpulan, keputusan, atau keputusan "bisakah diketahui"?
 **DIKETAHUI:** baca judul, periode, kategori, satuan, dan skala/legenda; tandai nilai yang relevan dan informasi yang tidak tersedia.
 **TIGA LANGKAH DASAR:** (1) **Siapkan** bentuk sajian dan pasangkan pertanyaan dengan datanya; (2) **Kerjakan** — baca nilai (dari skala/legenda bila perlu), lalu hitung selisih/total/perubahan; (3) **Selesaikan** — nyatakan jawaban dengan satuan/periode, lalu cek terhadap stimulus.
-**GERBANG PASS:** siswa mengambil nilai tanpa salah kategori (termasuk membaca skala), memilih operasi yang sesuai, memeriksa pernyataan terhadap angka, membatasi kesimpulan pada periode yang dicatat, dan menyebut informasi yang tidak dapat diketahui.
+**GERBANG PASS:** murid mengambil nilai tanpa salah kategori (termasuk membaca skala), memilih operasi yang sesuai, memeriksa pernyataan terhadap angka, membatasi kesimpulan pada periode yang dicatat, dan menyebut informasi yang tidak dapat diketahui.
 **TIGA LANGKAH CEPAT setelah PASS:** (1) label → nilai → operasi → batas; (2) baca nilai dari skala dengan "baris × skala" dan periksa klaim antar hari pada semua pasangan; (3) cek satuan, periode, dan kecukupan informasi sebelum menyimpulkan.
 **TRANSFER:** sajian yang sama dalam bentuk berbeda (tabel ↔ diagram ↔ piktogram), konteks baru, klaim yang sengaja melampaui data, dan pertanyaan tentang data yang tidak dicatat.
 
@@ -252,7 +252,7 @@ Stok air kelas: Senin 24 botol, Selasa 18 botol, Rabu 21 botol. Panitia ingin me
 **Head-to-head pada data buku yang sama (Senin 18, Selasa 25, Rabu 21):**
 - **Dari tabel:** angka tepat terlihat langsung; perbandingan dilakukan dengan membaca tiga nilai. Efisien untuk menjawab pertanyaan nilai/total/selisih yang tepat.
 - **Dari diagram batang:** pola terbesar–terkecil lebih terlihat secara visual, tetapi nilai tepat harus dibaca dari skala; jika skala diabaikan, tinggi batang mudah salah tafsir.
-- **Keputusan:** tabel = pilihan utama saat soal meminta angka tepat (nilai, total, selisih); diagram batang membantu saat soal meminta perbandingan atau pola. Keduanya setara jika label, satuan, dan skala benar. Jangan mengklaim satu bentuk selalu lebih cepat bagi semua siswa.
+- **Keputusan:** tabel = pilihan utama saat soal meminta angka tepat (nilai, total, selisih); diagram batang membantu saat soal meminta perbandingan atau pola. Keduanya setara jika label, satuan, dan skala benar. Jangan mengklaim satu bentuk selalu lebih cepat bagi semua murid.
 
 **Pemeriksaan kontra-contoh:** jika grafik menunjukkan nilai 20 dan 30, nilai kedua bukan dua kali pertama; 30÷20=1,5. Jangan menyamakan "selisih 10" dengan "dua kali".
 
@@ -267,13 +267,13 @@ Semua butir berikut adalah **simulasi Les Cadas**, bukan soal resmi TKA. A = fon
 4. Penjualan tiga hari: 4, 6, 5 barang. Hitung total.
 5. Tabel menunjukkan A=7 dan B=11. Berapa selisihnya?
 6. Mengapa judul dan satuan harus dibaca sebelum menjawab?
-7. Gambar kegiatan kelas: Membaca: ● ● ● ● ● ●; Menata buku: ▲ ▲ ▲ ▲. Setiap simbol mewakili satu siswa dan setiap siswa hanya ditampilkan satu kali. (a) Berapa banyak siswa pada gambar? (b) Berapa selisih siswa yang membaca dan yang menata buku?
+7. Gambar kegiatan kelas: Membaca: ● ● ● ● ● ●; Menata buku: ▲ ▲ ▲ ▲. Setiap simbol mewakili satu murid dan setiap murid hanya ditampilkan satu kali. (a) Berapa banyak murid pada gambar? (b) Berapa selisih murid yang membaca dan yang menata buku?
 
 ### B. Aplikasi
 8. Buku kelas A=14, B=18, C=16. Berapa total buku dan kelas mana terbanyak?
-9. Piktogram (satu simbol ■ = 4 siswa): kelas X ■ ■ ■, kelas Y ■ ■ ■ ■ ■. Berapa jumlah siswa kelas Y dan selisih jumlah siswa kedua kelas?
+9. Piktogram (satu simbol ■ = 4 murid): kelas X ■ ■ ■, kelas Y ■ ■ ■ ■ ■. Berapa jumlah murid kelas Y dan selisih jumlah murid kedua kelas?
 10. Produksi Januari 20 unit, Februari 25 unit, Maret 18 unit. Berapa kenaikan dari Januari ke Februari?
-11. Kehadiran: 28, 30, 27, 29 siswa pada empat hari. Berapa total kehadiran? Apakah sama dengan jumlah siswa unik?
+11. Kehadiran: 28, 30, 27, 29 murid pada empat hari. Berapa total kehadiran? Apakah sama dengan jumlah murid unik?
 12. Pernyataan "Rabu paling ramai pada tiga hari yang dicatat." Data Senin 16, Selasa 19, Rabu 22. Apakah didukung?
 13. Penggunaan air rumah A=120 L, B=95 L, C=110 L. Berapa total dan selisih A–B?
 14. Diagram batang (skala: satu baris blok = 2 orang; nilai **tidak** tertulis di ujung batang):
@@ -324,11 +324,11 @@ Q         ███ 30
 4. 4+6+5=15 barang.
 5. 11−7=4.
 6. Agar kategori, periode, dan satuan tidak salah ditafsirkan.
-7. (a) 6+4=10 siswa. (b) 6−4=2 siswa. Kedua kelompok terpisah sesuai keterangan gambar.
+7. (a) 6+4=10 murid. (b) 6−4=2 murid. Kedua kelompok terpisah sesuai keterangan gambar.
 8. Total 14+18+16=48 buku; kelas B terbanyak.
-9. Y=5×4=20 siswa; X=3×4=12; selisih kedua kelas 20−12=8 siswa.
+9. Y=5×4=20 murid; X=3×4=12; selisih kedua kelas 20−12=8 murid.
 10. 25−20=5 unit.
-11. Total kehadiran 28+30+27+29=114. Tidak otomatis 114 siswa unik karena siswa yang sama dapat hadir pada beberapa hari.
+11. Total kehadiran 28+30+27+29=114. Tidak otomatis 114 murid unik karena murid yang sama dapat hadir pada beberapa hari.
 12. Ya; 22 adalah nilai terbesar pada tiga hari yang ditampilkan.
 13. Total 120+95+110=325 L; selisih A–B=120−95=25 L.
 14. Nilai dibaca dari skala: P=5×2=10; Q=3×2=6; R=7×2=14; S=4×2=8. (a) R=14 orang. (b) R terbesar. (c) 14−10=4 orang.
@@ -377,7 +377,7 @@ Q         ███ 30
 
 ## 13. GERBANG PASS
 
-Target desain tercapai jika siswa dapat:
+Target desain tercapai jika murid dapat:
 1. membaca judul, periode, label, satuan, skala/legenda;
 2. mengambil nilai yang relevan tanpa salah kategori, termasuk membaca nilai dari diagram batang berskala;
 3. memilih operasi yang sesuai dengan pertanyaan;
@@ -385,19 +385,19 @@ Target desain tercapai jika siswa dapat:
 5. menyatakan kesimpulan yang didukung angka dan membatasi periodenya;
 6. menyebutkan informasi yang belum dapat diketahui.
 
-Jika belum PASS, kembali ke satu baris tabel atau satu batang diagram, minta siswa menunjuk nilai dan labelnya, lalu susun kalimat "data menunjukkan … pada periode …". Untuk kesulitan skala, latih menghitung "baris × skala" pada diagram dua batang sebelum kembali ke soal penuh.
+Jika belum PASS, kembali ke satu baris tabel atau satu batang diagram, minta murid menunjuk nilai dan labelnya, lalu susun kalimat "data menunjukkan … pada periode …". Untuk kesulitan skala, latih menghitung "baris × skala" pada diagram dua batang sebelum kembali ke soal penuh.
 
 ## 14. TRANSFER
 
 1. **Satu data, dua bentuk.** Data penjualan kue: Senin 10, Selasa 15, Rabu 5. Sajikan sebagai tabel dan sebagai diagram batang (skala 1 baris = 5). Tanyakan total, hari terbanyak, dan selisih terbesar–terkecil dari **kedua** bentuk, lalu diskusikan: bentuk mana yang lebih cepat memberi angka tepat, dan bentuk mana yang lebih memperlihatkan perbandingan? *Panduan:* total 10+15+5=30; terbanyak Selasa; selisih 15−5=10. Tabel memberi angka tepat langsung; diagram memperlihatkan perbandingan tetapi nilainya harus dibaca dari skala.
-2. **Survei sarapan.** Tabel frekuensi: sarapan ya 17, tidak 5, tidak menjawab 3. Periksa: berapa siswa total? Berapa selisih ya–tidak? Apakah klaim "lebih dari setengah siswa sarapan" didukung? Apakah klaim "semua siswa sarapan" didukung? *Panduan:* total 25; selisih 12; 17>12,5 → didukung; "semua" tidak didukung karena ada 5 "tidak" dan 3 "tidak menjawab".
+2. **Survei sarapan.** Tabel frekuensi: sarapan ya 17, tidak 5, tidak menjawab 3. Periksa: berapa murid total? Berapa selisih ya–tidak? Apakah klaim "lebih dari setengah murid sarapan" didukung? Apakah klaim "semua murid sarapan" didukung? *Panduan:* total 25; selisih 12; 17>12,5 → didukung; "semua" tidak didukung karena ada 5 "tidak" dan 3 "tidak menjawab".
 3. **Piktogram cuaca.** Cuaca satu pekan (satu simbol = 1 hari): cerah ■ ■ ■ ■, berawan ■ ■, hujan ■. Berapa hari dalam pekan itu? Apakah klaim "sebagian besar pekan cerah" didukung? Apakah "besok pasti cerah" dapat disimpulkan? *Panduan:* 4+2+1=7 hari; cerah 4 dari 7 → didukung sebagai ringkasan pekan itu; pernyataan tentang besok adalah prediksi, tidak didukung data.
 4. **Data yang hilang.** Gunakan kembali diagram jus pada contoh 4 (Senin 15 sampai Jumat 10 gelas). Tanyakan: berapa gelas terjual Sabtu? *Panduan:* tidak dapat ditentukan dari data yang tersedia — Sabtu tidak tercatat; data lima hari tidak memberi tahu hari keenam.
 
 ## 15. Riset pedagogi dan keputusan
 
 - IES/WWC (2021), Recommendation 2–3 dan 5, mendukung pengajaran bahasa matematika yang jelas, penggunaan representasi semi-konkret yang dipilih dengan tujuan, dan pemodelan eksplisit dalam soal cerita. Penerapan: guru berpikir lantang saat memilih nilai relevan dan menghubungkan angka pada tabel/diagram dengan operasi.
-- IES/WWC (2012), *Improving Mathematical Problem Solving in Grades 4 Through 8* (NCEE 2012-4055), Rekomendasi 3 "Teach students how to use visual representations": tabel, grafik, dan diagram dipakai untuk mengorganisasi informasi soal. Penerapan: siswa menjelaskan mengapa bentuk sajian sesuai untuk pertanyaan tertentu (transfer 1).
+- IES/WWC (2012), *Improving Mathematical Problem Solving in Grades 4 Through 8* (NCEE 2012-4055), Rekomendasi 3 "Teach students how to use visual representations": tabel, grafik, dan diagram dipakai untuk mengorganisasi informasi soal. Penerapan: murid menjelaskan mengapa bentuk sajian sesuai untuk pertanyaan tertentu (transfer 1).
 - Kedua sumber berasal dari konteks kelas/intervensi di Amerika Serikat (K–6 dan kelas 4–8); dipakai sebagai dukungan desain, bukan norma TKA Indonesia dan bukan bukti efektivitas khusus Les Cadas.
 - Keputusan desain internal: diagram batang dan piktogram pada naskah dirender langsung dengan skala/legenda berlabel sehingga setiap soal dapat dijawab tanpa gambar eksternal; contoh 4 sengaja meniru pola soal resmi PGK Kategori (klaim nilai, total, dan perubahan antar hari dalam satu stimulus) karena kedua contoh publik elemen Data memakai format itu. Ini keputusan desain berbasis sumber; tidak ada klaim efektivitas empiris.
 
@@ -409,7 +409,7 @@ Jika belum PASS, kembali ke satu baris tabel atau satu batang diagram, minta sis
 | 2. Gap materi | PASS | Temuan audit atas versi 2.0: referensi "diagram batang" tanpa stimulus yang benar-benar tampil (contoh 3, latihan P/Q), tidak ada latihan membaca nilai dari skala, belum ada tabel frekuensi sungguhan dan stimulus gambar, frasa "selisih X–Y" berpotensi dibaca 12−20, kisi-kisi belum mencantumkan bentuk respons resmi, klaim antar-hari (pola contoh resmi) belum dilatih. Semua ditindaklanjuti pada versi 3.0. |
 | 3. Penyelesaian | PASS | Pemeriksaan versi 2.0 tidak menemukan kesalahan hitung/kunci pada 5 contoh dan 18 latihan. Untuk versi 3.0, laporan audit eksternal mencatat 76 pemeriksaan atas 6 contoh, 21 latihan, dan 4 transfer; seluruhnya dilaporkan cocok dengan kunci. |
 | 4. Prasyarat | PASS | Wajib/lancar/penguat/pengayaan dipisah; tabel diagnostik + remediasi; jalur adaptif SIAP/HAMPIR SIAP/PERLU PEMATANGAN dengan tes ulang minimum. |
-| 5. Penjelasan | PASS | Alur enam tahap §30.21 dinyatakan eksplisit; bahasa siswa; konsep mendahului prosedur; naskah guru dan pertanyaan pemandu; remediasi spesifik untuk kesulitan skala; stimulus dirender sehingga guru tidak perlu menebak diagram yang dimaksud. |
+| 5. Penjelasan | PASS | Alur enam tahap §30.21 dinyatakan eksplisit; bahasa murid; konsep mendahului prosedur; naskah guru dan pertanyaan pemandu; remediasi spesifik untuk kesulitan skala; stimulus dirender sehingga guru tidak perlu menebak diagram yang dimaksud. |
 | 6. Batas | PASS | Tabel dimensi memisahkan TKA resmi (skala, operasi, kategori: "tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa"), CP, desain inti, dan pengayaan. Mean/median/modus/diagram garis-lingkaran/peluang/inferensi formal tidak dijadikan inti. |
 | 7. Strategi cepat | PASS | Pola "label → nilai → operasi → batas" dengan dasar dan batas; head-to-head tabel vs diagram batang pada data sama (mana yang langsung memperlihatkan angka vs pola); kontra-contoh 30 bukan 2×20 (1,5×); klaim antar hari harus diuji pada semua pasangan. |
 | 8. Klaim pedagogis | PASS | Desk review; status pemeriksaan tiap sumber dicatat jujur; keputusan desain (PGK Kategori, stimulus dirender) ditelusuri ke contoh resmi; tidak ada klaim efektivitas/kecepatan empiris. |
@@ -422,7 +422,7 @@ Jika belum PASS, kembali ke satu baris tabel atau satu batang diagram, minta sis
 | 4. Definisi/stimulus | PASS | Semua stimulus (tabel, piktogram berlegenda, diagram batang berskala, gambar simbol kegiatan, tabel frekuensi) tersedia langsung dan tidak ambigu; soal tanpa nilai tercetak menuntut pembacaan skala secara eksplisit. |
 | 5. Prosedur | PASS | Tiap contoh memakai DITANYAKAN → DIKETAHUI → tiga langkah dengan jawaban antara dan cek (cek skala, cek total, cek semua pasangan). |
 | 6. Prasyarat | PASS | Diagnostik adaptif dengan tes ulang minimum. |
-| 7. Penjelasan siswa/guru | PASS | Naskah guru, pertanyaan pemandu, remediasi per miskonsepsi. |
+| 7. Penjelasan murid/guru | PASS | Naskah guru, pertanyaan pemandu, remediasi per miskonsepsi. |
 | 8. Batas kompleksitas | PASS | Dimensi baru "skala/legenda" ditambahkan dengan status batas yang jujur. |
 | 9. Strategi/alternatif | PASS | Tabel vs diagram batang dibandingkan pada data sama dengan keputusan penggunaan. |
 | 10. Variasi | PASS | Fondasi/aplikasi/penalaran/transfer; nilai, selisih, total, kenaikan, antar-hari, seri, "berapa kali", Benar/Salah, keputusan, data hilang. |
@@ -437,7 +437,7 @@ Jika belum PASS, kembali ke satu baris tabel atau satu batang diagram, minta sis
 - Total kehadiran dibedakan dari jumlah individu unik.
 - Kesimpulan kausal tidak dibuat dari data deskriptif.
 - Tidak ada mean, median, modus, jangkauan statistik, peluang, atau inferensi statistik formal sebagai prasyarat inti.
-- Tidak ada klaim uji siswa, peningkatan hasil belajar, atau efektivitas empiris.
+- Tidak ada klaim uji murid, peningkatan hasil belajar, atau efektivitas empiris.
 - HTML sumber tidak diubah; H5P, LMS, deployment, cloud provisioning, dan branch tambahan tidak dilakukan.
 
 ## 18. Referensi
