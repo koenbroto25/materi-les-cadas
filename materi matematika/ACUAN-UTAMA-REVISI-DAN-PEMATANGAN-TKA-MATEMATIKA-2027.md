@@ -3927,3 +3927,28 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 - Dokumen induk diperbarui dengan nomor §30.49 karena §30.43–§30.48 telah digunakan oleh catatan audit sebelumnya. Salinan ACUAN yang diunggah membawa penomoran §30.43 untuk SMP 1.1 yang bertabrakan dengan riwayat pada `main`; karena itu salinan tersebut tidak menggantikan dokumen induk di repositori.
 - Prompt audit SMP 1.1 tidak diubah karena tidak termasuk berkas yang diunggah pada batch ini. HTML sumber tidak diubah; tidak ada branch tambahan, H5P, deployment, cloud provisioning, atau uji siswa/pilot.
 - Pertahankan status **LULUS AUDIT DESAIN** untuk SMP 1.1 versi 3.0.
+
+
+## 30.50 Audit SMP 1.2 — Estimasi (31 Desember 2026)
+
+### 30.50.1 Hasil audit dan keputusan
+- Materi final: `materi matematika/smp/materi-final/02-estimasi.md`, versi 2.1; diterapkan pada branch `main`.
+- Status: **LULUS AUDIT DESAIN**. Naskah membedakan nilai eksak dan estimasi, empat tujuan estimasi, pembulatan, angka kompatibel, estimasi dua tingkat, batas bawah/atas untuk faktor positif, keputusan anggaran, diagnostik adaptif, lima contoh kerja, 18 latihan beserta kunci, empat tugas transfer beserta kunci, gerbang PASS, tiga strategi cepat setelah PASS, kisi-kisi mini, delapan pertanyaan audit, dan kartu 12 komponen.
+- Prompt audit `materi matematika/smp/prompt-audit/02-prompt-audit-estimasi.md` diperiksa pada `main`; mandat, fokus khusus, urutan pedagogis, delapan pertanyaan, kartu 12 komponen, dan batas tindakan selaras. Prompt tidak diubah.
+- Audit eksternal yang diserahkan pemilik materi menyatakan 28/28 pemeriksaan matematis lulus setelah hitung ulang eksak. Angka tersebut dicatat sebagai hasil laporan eksternal, bukan klaim bahwa seluruh 28 pemeriksaan dijalankan ulang dalam sesi pembaruan repositori ini.
+- Pemeriksaan matematis terarah sesi ini mengonfirmasi antara lain: 398×21=8.358; 19,6×12.750=249.900; rentang 19×12.000 sampai 20×13.000 adalah 228.000–260.000; 23×12.500=287.500; 7×56.800=397.600; 29,8×198=5.900,4; 198÷14≈14,14; dan 6×49.800=298.800. Rumus batas perkalian ac≤xy≤bd sah untuk interval faktor positif yang ditulis dengan urutan batas konsisten.
+- Dua klarifikasi substantif diterapkan sebelum commit:
+  1. §4.2: pembulatan hasil setelah operasi eksak tidak disebut “nilai tak berubah”. Redaksi sekarang membedakan nilai eksak operasi dari angka tampilan yang berubah akibat pembulatan.
+  2. §11 Cepat 3: estimasi konservatif yang batas atasnya melampaui anggaran tidak otomatis membuktikan dana tidak cukup. Redaksi sekarang menyatakan bahwa kecukupan terbukti bila batas atas biaya tidak melebihi anggaran; jika masih melampaui, estimasi perlu diperhalus atau nilai eksak dihitung.
+- Catatan nonkritis: aset visual terpisah tidak diproduksi; stimulus dan strategi disediakan dalam naskah. Tidak ada klaim pilot siswa atau efektivitas empiris.
+
+### 30.50.2 Sumber dan batas verifikasi
+- Kerangka TKA Matematika SMP dan Perka BSKAP 047/H/AN/2025, matriks SMP hlm. 21, dicatat dalam materi sebagai sumber kompetensi “Estimasi/perkiraan hasil perhitungan”; kolom Batasan/Catatan tidak menetapkan batas numerik.
+- CP Fase D dicatat sebagai konteks kurikulum melalui Panduan Mata Pelajaran Matematika Fase A–F (2025), yang memuat estimasi/perkiraan dalam penyelesaian masalah termasuk literasi finansial. PDF Kepka 046/H/KR/2025 tidak berhasil diunduh pada pemeriksaan eksternal dan keterbatasan itu tetap dinyatakan; tidak diklaim sebagai pembacaan langsung PDF.
+- IES/WWC Practice Guide 16 (2012, revisi 2018) digunakan sebagai dukungan pedagogi untuk refleksi, representasi visual, dan beberapa strategi pemecahan masalah, bukan sebagai norma TKA Indonesia.
+- Semua soal/konteks merupakan simulasi Les Cadas, bukan soal resmi TKA. Tidak ada toleransi atau maksimum digit resmi yang dikarang.
+
+### 30.50.3 Verifikasi repositori dan batas pekerjaan
+- Materi versi 2.1 dan catatan ini diterapkan pada `main`, kemudian di-fetch ulang untuk verifikasi isi.
+- HTML sumber tidak diubah; tidak dibuat branch lain; tidak ada H5P, deployment, cloud provisioning, atau uji siswa/pilot.
+- Pertahankan status **LULUS AUDIT DESAIN** untuk SMP 1.2 versi 2.1.
