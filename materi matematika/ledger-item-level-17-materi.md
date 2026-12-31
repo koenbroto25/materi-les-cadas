@@ -27,23 +27,23 @@ PG/PGK are included within the 385 exercise items. They are not additional items
 
 | ID | Materi | Examples | Latihan/key | PG | PGK | Transfer | Source blob SHA on fetch |
 |---|---|---:|---:|---:|---:|---:|---|
-| 01 | SMP 1.1 — Sifat Bilangan | 6 | 23/23 | 4 | 1 | 4 | `0a65c7db33a54a4218674d7e0084d2790a802f71` |
-| 02 | SMP 1.2 — Estimasi | 5 | 18/18 | 0 | 0 | 4 | `b875f4856ddc8de627bf82ccb3833500e0d83ef8` |
-| 03 | SMP 1.3 — Rasio | 9 | 22/22 | 2 | 2 | 4 | `0dd9797407b48fc317540596c68def2d45400333` |
-| 04 | SMP 2.4 — Bentuk Aljabar | 6 | 20/20 | 0 | 0 | 5 | `8ae390818eb3558ae27c9d175d4b5a0f5b149670` |
-| 05 | SMP 2.1 — Persamaan Linear Satu Variabel | 7 | 20/20 | 0 | 0 | 5 | `32124ffe44629264afcd8cefab1e4d19f4a89a13` |
-| 06 | SMP 2.2 — Pertidaksamaan Linear Satu Variabel | 8 | 26/26 | 3 | 2 | 4 | `41aaa1443f635944a349f36f50ee273ac392b2b2` |
-| 07 | SMP 2.3 — Sistem Persamaan Linear Dua Variabel | 6 | 24/24 | 3 | 2 | 4 | `c24bce76963c6505e72490ecc8a6556a2f1b8b70` |
-| 08 | SMP 2.5 — Fungsi | 6 | 23/23 | 3 | 2 | 4 | `26572764fb3d6b1bddfef9d0cb70f07812d6a988` |
-| 09 | SMP 2.6 — Barisan dan Deret | 8 | 28/28 | 3 | 1 | 4 | `72fe7b480e5889af2e322b95c277d2bc30ba34b7` |
-| 10 | SMP 3.1 — Sudut | 6 | 18/18 | 0 | 0 | 4 | `e4596ab2934e27d699f6e7b0c81607008b5a22a7` |
-| 11 | SMP 3.2 — Teorema Pythagoras | 6 | 22/22 | 2 | 2 | 4 | `2da70667af183ad0f84b15fa05ee6451341b27c4` |
-| 12 | SMP 3.3 — Kekongruenan dan Kesebangunan | 6 | 18/18 | 0 | 0 | 4 | `9fa6856605f061870c6784fa74d41f52dd429962` |
-| 13 | SMP 3.4 — Jaring-jaring Bangun Ruang | 6 | 20/20 | 0 | 0 | 4 | `d36053640bbae1ec07cb0f8ffb51cfebb2743bae` |
-| 14 | SMP 3.5 — Transformasi Geometri | 9 | 27/27 | 4 | 2 | 4 | `11d5bafc4caa5d9efa7c019255b6249f0a7029b8` |
-| 15 | SMP 3.6 — Luas dan Volume Bangun Ruang | 6 | 24/24 | 4 | 2 | 4 | `5acb9058bcda9bb21b327eefd3473f16cc1dff01` |
-| 16 | SMP 4.1 — Statistika/Pengolahan Data | 8 | 25/25 | 5 | 2 | 4 | `376684c12d52c8699577d039d63892418af91973` |
-| 17 | SMP 4.2 — Peluang | 8 | 27/27 | 2 | 1 | 4 | `53a271f77ca3fe51f61e3366f5933a4063a5b256` |
+| 01 | SMP 1.1 — Sifat Bilangan | 6 | 23/23 | 4 | 1 | 4 | `558bff2f25181a63e1f5f6643e38cb50efcfede7` |
+| 02 | SMP 1.2 — Estimasi | 5 | 18/18 | 0 | 0 | 4 | `78e6ceefa719f7215b40f6e967e5fd1ca96a2a8c` |
+| 03 | SMP 1.3 — Rasio | 9 | 22/22 | 2 | 2 | 4 | `4973d996e43e77ae88a076fe950ef67e5369297e` |
+| 04 | SMP 2.4 — Bentuk Aljabar | 6 | 20/20 | 0 | 0 | 5 | `438be81f6ed4417d6143391e917c33cf27d897f5` |
+| 05 | SMP 2.1 — Persamaan Linear Satu Variabel | 7 | 20/20 | 0 | 0 | 5 | `686a54e54de3141c3020827110fb1b45c23c67b0` |
+| 06 | SMP 2.2 — Pertidaksamaan Linear Satu Variabel | 8 | 26/26 | 3 | 2 | 4 | `e4a41f09bb668606c7641a24f0b3762e869003ce` |
+| 07 | SMP 2.3 — Sistem Persamaan Linear Dua Variabel | 6 | 24/24 | 3 | 2 | 4 | `5b4aaffffcf675f6a6560787861948c6b78d945b` |
+| 08 | SMP 2.5 — Fungsi | 6 | 23/23 | 3 | 2 | 4 | `828cd66eee920862574a3e402debd12b9e8f8eee` |
+| 09 | SMP 2.6 — Barisan dan Deret | 8 | 28/28 | 3 | 1 | 4 | `94c61c1da38d2de2ee5244777be35014c094cdc7` |
+| 10 | SMP 3.1 — Sudut | 6 | 18/18 | 0 | 0 | 4 | `8504e5c27fa71715c7bef4340d27c0e0cac18ef6` |
+| 11 | SMP 3.2 — Teorema Pythagoras | 6 | 22/22 | 2 | 2 | 4 | `164ae9f0aea9b4ca04bd3ce1b2d91590ba732782` |
+| 12 | SMP 3.3 — Kekongruenan dan Kesebangunan | 6 | 18/18 | 0 | 0 | 4 | `2c991c20c1925cff5680a629e2a084a8d5ba4122` |
+| 13 | SMP 3.4 — Jaring-jaring Bangun Ruang | 6 | 20/20 | 0 | 0 | 4 | `4dfd49fece0607f282fc18c5268a14124bdde43e` |
+| 14 | SMP 3.5 — Transformasi Geometri | 9 | 27/27 | 4 | 2 | 4 | `91d2b1d30551b77785eaf433a0b6a0d273694e4e` |
+| 15 | SMP 3.6 — Luas dan Volume Bangun Ruang | 6 | 24/24 | 4 | 2 | 4 | `9275433dc73ac55326a0c11186ae2b4631206c61` |
+| 16 | SMP 4.1 — Statistika/Pengolahan Data | 8 | 25/25 | 5 | 2 | 4 | `0891104b69394caab225a4e223d4fb5acc3d7f39` |
+| 17 | SMP 4.2 — Peluang | 8 | 27/27 | 2 | 1 | 4 | `8259e234fd389058f8cf5cacfe908249134fbe19` |
 
 **Totals:** 116 examples; 385 exercises with 35 PG + 19 PGK; 70 transfer prompts.
 
@@ -1595,4 +1595,14 @@ PG/PGK are included within the 385 exercise items. They are not additional items
 
 ## 9. Source snapshot
 
+Final per-chapter acceptance notes were appended after the ledger draft. The SHA values in §2 have been refreshed against those updated `main` files.
+
 All 17 source files were fetched from `main` before this ledger was written. Their fetched blob SHAs are recorded in §2. Re-fetch and reconcile them against HEAD before treating this ledger as the final branch acceptance record.
+
+
+## 10. Final reconciliation
+
+- Chapter 07 label correction commit: `ac88afa8f9d9fd654eba1375379d08a56b70d6dd`.
+- Chapter 17 probability wording precision commit: `68071466fa7ec044012432849b2604c9b6baae32`.
+- All 17 chapter files now include `Acceptance konten item-level — 31 Desember 2026` notes and point to this ledger.
+- Final decision: **CONTENT DESK ACCEPTANCE PASS** for the text content and keyed items inventoried here. This is separate from student testing, visual-asset production, HTML rendering, and CI status.
