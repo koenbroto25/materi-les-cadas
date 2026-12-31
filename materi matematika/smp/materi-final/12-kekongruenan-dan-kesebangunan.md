@@ -1,6 +1,6 @@
 # SMP 3.3 — Kekongruenan dan Kesebangunan
 
-> **Status: LULUS AUDIT DESAIN — revisi 1.0 (31 Desember 2026), audit substantif ulang 1.1 (31 Desember 2026).** Soal simulasi Les Cadas, bukan soal resmi TKA. Ini desk audit matematis, bukan pilot siswa.
+> **Status: LULUS AUDIT DESAIN — revisi 1.1, 31 Desember 2026.** Soal simulasi Les Cadas, bukan soal resmi TKA. Ini desk audit matematis, bukan pilot siswa.
 
 ## 1. Batas kompetensi dan peta sumber
 
