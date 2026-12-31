@@ -350,3 +350,14 @@ Pemetaan butir (rutin/variasi/kontra/transfer per §27.6): gabung suku sejenis �
 - 1.0: bahan awal HTML.
 - 2.0 (30 Desember 2026): naskah ditulis ulang; diagnostik, 6 contoh, 20 latihan/kunci, strategi, transfer, riset dan audit desain dilengkapi.
 - 2.1 (31 Desember 2026): audit substantif dengan prompt final — kunci transfer 3 dikoreksi (sebelumnya tidak menjawab pertanyaan), duplikasi heading audit diperbaiki, notasi perkalian rusak diperbaiki, head-to-head ditulis ulang dengan keputusan struktur yang jujur, skor strategi didiferensiasi menurut cakupan inti/pendukung, label pengayaan pada transfer 2, klaim 42 pemeriksaan dari laporan audit eksternal dicatat, tidak dijalankan ulang pada sesi penerapan, dan kerangka TKA SMP serta rekomendasi WWC algebra diverifikasi ulang langsung.
+
+### Cross-audit CA-001 — Penomoran kanonik dan dependensi aljabar (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P1 (register cross-audit; tidak ada salah nomor yang perlu diperbaiki pada isi bab ini)
+- **Materi pembanding:** SMP 2.1 Persamaan Linear Satu Variabel; SMP 2.4 Bentuk Aljabar
+- **Lokasi yang diperiksa:** judul bab, §1 batas kompetensi, tabel prasyarat/diagnostik, rujukan silang, dan riwayat revisi yang relevan.
+- **Bukti dan analisis:** ACUAN-UTAMA menetapkan SMP 2.1 adalah Persamaan Linear Satu Variabel; SMP 2.4 Bentuk Aljabar menjadi prasyarat. Penomoran pedagogis ini berbeda dari nomor subbab pada HTML sumber lama; keduanya tidak boleh dicampur.
+- **Keputusan:** pertahankan nomor dan substansi bab; koreksi dilakukan pada peta prasyarat dan register cross-audit.
+- **Tindakan/revisi:** tidak ada perubahan matematika; catatan ini ditambahkan untuk menjaga keterlacakan lintas bab.
+- **Verifikasi:** file diambil dari branch `main` dan dibandingkan dengan ACUAN-UTAMA §30.32.8–§30.32.9 dan §30.52–§30.55.
+- **Commit:** dicatat pada log commit cross-audit.
