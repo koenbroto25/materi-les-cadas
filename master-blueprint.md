@@ -2,7 +2,7 @@
 ## Pedoman Universal Produksi Pembelajaran Digital Matematika Les Cadas
 
 - **Status:** Standar induk wajib dibaca sebelum merancang, menulis, membuat, menguji, atau memperbarui paket pembelajaran digital untuk setiap bab.
-- **Versi:** 2.1
+- **Versi:** 2.2
 - **Tanggal:** 31 Desember 2026
 - **Bahasa:** Indonesia.
 - **Cakupan:** seluruh jenjang dan materi matematika Les Cadas yang diputuskan untuk dikembangkan menjadi pengalaman belajar digital.
@@ -34,7 +34,7 @@ Sebelum menghasilkan artefak untuk satu bab, proses produksi wajib:
 
 **Jangan langsung generate HTML dari materi final tanpa blueprint khusus.** Materi final adalah sumber isi; blueprint khusus adalah rancangan pengalaman belajar dan instruksi produksi.
 
-### 1.2 Gerbang persetujuan blueprint — larangan produksi sebelum APPROVED
+### 1.2 Gerbang persetujuan blueprint — persetujuan manusia sederhana
 
 **ATURAN WAJIB DAN TIDAK BOLEH DILANGGAR:** developer, AI agent, instructional designer, atau anggota tim produksi **dilarang membuat, mengubah, atau menghasilkan dokumen turunan/artefak produksi apa pun sebelum blueprint khusus materi berstatus `APPROVED` secara eksplisit oleh pemilik/approver yang berwenang.**
 
@@ -47,16 +47,18 @@ Sebelum approval, hanya boleh:
 4. Memperbaiki blueprint berdasarkan komentar reviewer.
 5. Menyampaikan gap/pertanyaan melalui percakapan atau komentar review; jangan membuat dokumen laporan baru.
 
-Status wajib:
+Status blueprint:
 - `DRAFT`: sedang disusun; produksi turunan dilarang.
-- `IN_REVIEW`: diajukan untuk diperiksa; produksi turunan dilarang.
+- `IN_REVIEW`: sedang diajukan untuk persetujuan; produksi turunan dilarang.
 - `CHANGES_REQUESTED`: perlu revisi; produksi turunan dilarang.
-- `APPROVED`: persetujuan eksplisit telah diberikan; produksi boleh dimulai sesuai ruang lingkup yang disetujui.
-- `SUPERSEDED`: digantikan versi blueprint lebih baru; produksi harus memeriksa dampak versi.
+- `APPROVED`: pemilik materi telah menyatakan “approved”; gerbang persetujuan manusia terpenuhi.
+- `SUPERSEDED`: digantikan oleh versi blueprint yang lebih baru.
 
-Approval harus tercatat di blueprint dengan nama/peran approver, tanggal, versi/commit yang disetujui, dan batas persetujuannya. Diam, komentar positif umum, atau permintaan “lanjutkan” yang tidak jelas **bukan** approval blueprint. Jika approval hanya untuk sebagian sesi, bagian lain tetap terkunci.
+**Persetujuan manusia dibuat sederhana.** Balasan eksplisit pemilik materi berupa **“approved”** pada blueprint yang sedang diajukan sudah cukup untuk mengubah status menjadi `APPROVED`. Tidak perlu formulir, checklist persetujuan, atau pencatatan nama, tanggal, commit, dan ruang lingkup secara terpisah. Persetujuan ini adalah keputusan final dari manusia untuk rancangan yang diajukan.
 
-Setelah APPROVED, perubahan substantif pada kompetensi, routing, naskah, soal, rubrik, visual utama, H5P, atau aturan mastery yang memengaruhi rancangan wajib mengubah status menjadi `IN_REVIEW` atau `CHANGES_REQUESTED`; produksi pada bagian terdampak berhenti sampai persetujuan ulang. Perbaikan teknis minor yang tidak mengubah rancangan dapat mengikuti change log dan QA.
+Audit khusus oleh AI merupakan tahap pemeriksaan terpisah setelah persetujuan manusia, bukan syarat administratif tambahan agar manusia dapat menyatakan approved. Jika audit AI menemukan masalah substantif, temuan disampaikan untuk keputusan/revisi; status dapat dikembalikan ke `CHANGES_REQUESTED` bila memang perlu perubahan desain.
+
+Setelah APPROVED, perubahan substantif pada kompetensi, routing, naskah, soal, rubrik, visual utama, H5P, atau aturan mastery yang memengaruhi rancangan harus diajukan kembali kepada pemilik materi. Perbaikan teknis minor yang tidak mengubah rancangan dapat mengikuti change log dan QA.
 
 ### 1.3 Hierarki dokumen
 
