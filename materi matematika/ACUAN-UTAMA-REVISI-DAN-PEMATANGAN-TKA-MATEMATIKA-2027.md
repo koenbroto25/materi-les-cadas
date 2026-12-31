@@ -4229,3 +4229,11 @@ Gerbang akhir audit silang adalah: tidak ada temuan P0 terbuka; setiap P1 memili
 
 ### 30.67.7 Batasan operasional
 Seluruh pekerjaan tetap pada branch `main`. Tidak membuat branch lain, tidak mengubah HTML sumber, tidak melakukan deployment, tidak memproduksi H5P, dan tidak melakukan provisioning cloud. Audit silang adalah review dokumen/konsep/soal; bukan uji empiris siswa atau validasi efektivitas pembelajaran.
+
+
+## 30.68 Dokumen kerja cross-audit SMP 1.1–4.2 (31 Desember 2026)
+
+- Dokumen kerja terperinci: [`materi matematika/cross-audit.md`](cross-audit.md). Dokumen ini memuat daftar wajib 17 materi dengan tautan, peta prasyarat awal, screening P0, matriks temuan, protokol pencatatan langsung pada bab, urutan paket, dan gerbang selesai.
+- Status awal: rancangan dan screening; belum ada P0 yang dinyatakan terkonfirmasi. P0-SCR-01–11 adalah hipotesis pemeriksaan yang wajib diverifikasi terhadap isi materi.
+- Setelah audit, setiap catatan konsistensi/temuan yang relevan harus dicatat langsung pada bab yang dikomentari dengan ID CA yang sama; dokumen cross-audit menjadi register induk dan menyediakan tautan/commit untuk tracking.
+- Seluruh 17 materi SMP 1.1–4.2 adalah scope wajib. Pelaksanaan hanya pada branch `main`; larangan perubahan HTML, branch tambahan, H5P, deployment, dan cloud tetap berlaku.
