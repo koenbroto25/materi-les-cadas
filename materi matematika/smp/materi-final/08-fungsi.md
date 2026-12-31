@@ -484,3 +484,11 @@ Head-to-head pada relasi yang sama ada di §7. Skor menilai desain; waktu, akura
 - **Status:** PEMERIKSAAN TERARAH / PARTIAL — catatan ini tidak menggantikan audit ulang seluruh butir.
 - Pemeriksaan representatif: Contoh 1–6 (domain/kodomain/range, fungsi dengan output berulang, substitusi, domain konteks, uji garis vertikal), latihan 7–17 dan PG/PGK 19–23. Nilai fungsi dan klasifikasi relasi yang diperiksa konsisten; belum merupakan penghitungan ulang menyeluruh semua butir.
 - **Batas:** contoh, latihan, transfer, opsi, dan kunci yang tidak disebut eksplisit belum boleh dianggap sudah dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
+
+
+### Acceptance konten item-level — 31 Desember 2026
+- **Ledger:** `materi matematika/ledger-item-level-17-materi.md`.
+- **Inventaris bab:** 6 contoh kerja; 23 latihan dengan 23 entri kunci; 3 PG; 2 PGK; 4 soal transfer.
+- **Pemeriksaan:** nomor latihan dan kunci cocok 1–23; perhitungan contoh/latihan diperiksa dari data soal; opsi PG/PGK (jika ada) dan stimulus diperiksa; soal transfer ditinjau sesuai domain, asumsi, satuan, dan kriteria jawaban terbuka.
+- **Hasil:** tidak ditemukan mismatch aritmetika/kunci pada bab ini. **CONTENT DESK ACCEPTANCE: PASS.** Ini bukan klaim uji siswa, rendering, atau CI.
+- **Batas visual:** aset pendukung yang dinyatakan belum diproduksi tetap berstatus aset produksi; butir yang ada dapat dijawab dari data teks pada naskah.
