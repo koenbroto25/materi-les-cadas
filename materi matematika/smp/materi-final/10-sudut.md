@@ -404,3 +404,9 @@ Setiap nilai dihitung ulang dengan relasi sudut relevan pada 31 Desember 2026:
 - **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
 - **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
 - **Commit:** dicatat pada log pusat `cross-audit.md`.
+
+
+### Pemeriksaan siklus lanjutan — 31 Desember 2026
+- **Status:** PEMERIKSAAN TERARAH / PARTIAL — catatan ini tidak menggantikan audit ulang seluruh butir.
+- Pemeriksaan representatif: Contoh 1–6 (65°, 62°, 73°, 68°, 65°, 126°) serta latihan 7–18, termasuk sudut berpelurus/berseberangan dan syarat garis sejajar. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang menyeluruh setiap butir.
+- **Batas:** contoh, latihan, transfer, opsi, dan kunci yang tidak disebut eksplisit belum boleh dianggap sudah dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
