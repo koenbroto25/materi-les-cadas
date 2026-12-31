@@ -699,3 +699,110 @@ Metode: **NON-BLIND CROSS-CHECK**. Semua perhitungan dibandingkan dengan soal da
 - Materi 07: 7 contoh dan 18 latihan/kunci konsisten.
 - Tidak ditemukan kesalahan matematika kritis pada item tertulis yang diperiksa.
 - Status batch 05–07: **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis dan konsistensi jawaban. Audit visual eksternal dan uji siswa tidak diklaim selesai.
+
+
+## 22. Audit item-level terperinci — materi 08–10
+
+Metode: **NON-BLIND CROSS-CHECK**. Pemeriksaan dilakukan terhadap teks stimulus, data numerik, kunci, satuan, serta orientasi yang dijelaskan. Tidak mengklaim inspeksi visual aset grafis eksternal yang tidak tersedia pada file teks.
+
+### 22.1 Materi 08 — Bangun ruang dan visualisasi
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 08-C1 | Denah [2,1,0] dan [1,3,2]: total 9; tampak atas 5 petak; per lapis 5+3+1=9 | Konsisten |
+| 08-C2 | Tampak depan maksimum kolom [2,3,2]; tampak samping kanan per baris depan→belakang [2,3] | Konsisten |
+| 08-C3 | Jumlah tinggi tampak depan 2+3+2=7 bukan total 9; selisih 2 kubus tersembunyi dari depan | Konsisten |
+| 08-C4 | Tampak atas semua petak terisi dan tampak depan [2,1]: dua denah yang cocok memberi total 5 dan 6 | Konsisten |
+| 08-C5 | Balok 2×2×1 + tumpukan 1×1×2 tanpa tumpang tindih = 4+2=6 kubus | Konsisten |
+| 08-C6 | Denah [2,1]/[1,3]: total 7; tampak depan [2,3]; terlihat 5; tersembunyi 2 | Konsisten |
+| 08-L1 | Kubus: 6 sisi, 12 rusuk, 8 titik sudut | Konsisten |
+| 08-L2 | Balok: 12 rusuk, 8 titik sudut; sisi berhadapan kongruen | Konsisten |
+| 08-L3 | Kubus merupakan balok khusus dengan panjang=lebar=tinggi | Konsisten |
+| 08-L4 | Denah satu baris [1,3,2] berjumlah 6 | Konsisten |
+| 08-L5 | Denah [1,2]/[2,1] berjumlah 6 | Konsisten |
+| 08-L6 | Denah [3,1]/[0,2]: 3 petak terisi dan total 6 kubus | Konsisten |
+| 08-L7 | Denah [2,1]/[1,3]: total 7; tampak depan [2,3] | Konsisten |
+| 08-L8 | Tampak samping kanan urutan depan→belakang [2,3] | Konsisten |
+| 08-L9 | Denah [1,0,2]/[2,1,1]: total 7; tampak depan [2,1,2] | Konsisten |
+| 08-L10 | Tampak depan [1,3,2] tidak menentukan total; contoh 6 dan 9 kubus sama-sama cocok | Konsisten |
+| 08-L11 | Enam petak terisi berarti minimum 6 kubus; tinggi tidak diketahui dari tampak atas | Konsisten |
+| 08-L12 | Balok 3×2×1 + tumpukan 1×1×2 tanpa tumpang tindih = 8 kubus | Konsisten |
+| 08-L13 | Empat petak terisi dan tampak depan [2,2] memungkinkan total 6, 7, atau 8; min 6, maks 8 | Konsisten |
+| 08-L14 | Denah [1,2]/[2,1]: total 6, tampak depan [2,2], tersembunyi 2 | Konsisten |
+| 08-L15 | Dua denah dengan tampak depan [2,1] dapat berjumlah 3 dan 4 | Konsisten |
+| 08-L16 | Tampak samping kanan dari depan→belakang adalah [2,3], bukan [3,2] | Konsisten |
+| 08-L17 | Satu baris kedalaman [1,2,3] tidak memiliki kubus saling menutupi; total sama dengan jumlah tampak 6 | Konsisten |
+| 08-L18 | Balok 4×3×2 adalah contoh balok bukan kubus | Konsisten |
+
+**Catatan orientasi:** urutan depan→belakang disebut eksplisit; maksimum proyeksi tidak disamakan dengan total kubus. Perbedaan antara 0 (pasti kosong) dan tidak ada data (belum diketahui) juga dijelaskan. Tidak ditemukan kesalahan hitung atau logika proyeksi pada enam contoh dan 18 latihan/kunci.
+
+### 22.2 Materi 09 — Satuan panjang
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 09-C1 | 18 cm×10=180 mm | Konsisten |
+| 09-C2 | 1,45 m×100=145 cm | Konsisten |
+| 09-C3 | 3.600 mm÷1.000=3,6 m | Konsisten |
+| 09-C4 | 1,2 m=120 cm; 120+75=195 cm=1,95 m | Konsisten |
+| 09-C5 | Taksiran 100 cm vs ukur 118 cm; selisih 18 cm | Konsisten |
+| 09-L1 | 7 cm=70 mm | Konsisten |
+| 09-L2 | 4 m=400 cm | Konsisten |
+| 09-L3 | 2,5 km=2.500 m | Konsisten |
+| 09-L4 | 3.400 mm=3,4 m | Konsisten |
+| 09-L5 | 560 cm=5,6 m | Konsisten |
+| 09-L6 | 1,25 m=125 cm | Konsisten |
+| 09-L7 | 2 m−65 cm=200−65=135 cm | Konsisten |
+| 09-L8 | 1,4 km+850 m=1.400+850=2.250 m | Konsisten |
+| 09-L9 | 2.800 mm=2,8 m > 2,6 m; selisih 0,2 m | Konsisten |
+| 09-L10 | Panjang dari tanda 2 cm sampai 17 cm = 17−2=15 cm | Konsisten |
+| 09-L11 | 1,5 m=150 cm; selisih dengan 148 cm = 2 cm | Konsisten |
+| 09-L12 | Skala 1:100.000; 3 cm×100.000=300.000 cm=3 km | Konsisten |
+
+**Catatan:** urutan mm–cm–dm–m–dam–hm–km dan faktor konversinya konsisten. Naskah mengingatkan pengukuran dimulai dari tanda nol, bukan ujung penggaris yang rusak. Butir peta mencantumkan skala sehingga jawaban dapat ditentukan.
+
+### 22.3 Materi 10 — Satuan volume dan berat
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 10-C1 | 2,5 L=2.500 mL | Konsisten |
+| 10-C2 | 750 mL=0,75 L | Konsisten |
+| 10-C3 | 3,4 kg=3.400 g | Konsisten |
+| 10-C4 | 1 kg 250 g+750 g=1.250+750=2.000 g=2 kg | Konsisten |
+| 10-C5 | 600+450=1.050 mL=1,05 L; kelebihan dari 1 L=50 mL | Konsisten |
+| 10-C6 | Kubus rusuk 1 dm: 1 dm³=1 L; massa tidak otomatis 1 kg | Konsisten |
+| 10-C7 | 2,5 kL=2.500 L=2.500.000 mL | Konsisten |
+| 10-C8 | Beras 3.000 g + gula 1.000 g + mi 425 g = 4.425 g; 425 g<500 g; 500 g>425 g | Konsisten dengan kunci resmi P1 dan P3 |
+| 10-C9 | 0,8 hL=80 L; 80÷20=4 pengisian, bukan 5 | Konsisten dengan adaptasi; pernyataan portal yang tidak terbaca tidak disalin |
+| 10-L1 | 4 L=4.000 mL | Konsisten |
+| 10-L2 | 350 mL=0,35 L | Konsisten |
+| 10-L3 | 7 dL=700 mL | Konsisten |
+| 10-L4 | 2,5 kL=2.500 L | Konsisten |
+| 10-L5a/b | 3 daL=30 L; 2,5 hL=250 L | Konsisten |
+| 10-L6 | 450 cL=4,5 L | Konsisten |
+| 10-L7 | 5 kg=5.000 g | Konsisten |
+| 10-L8 | 850 g=0,85 kg | Konsisten |
+| 10-L9a/b | 6 dag=60 g; 3 hg=300 g | Konsisten |
+| 10-L10 | 1.250 mg=1,25 g | Konsisten |
+| 10-L11 | 2,5 dg=250 mg | Konsisten |
+| 10-L12 | 1 kg 350 g=1.350 g | Konsisten |
+| 10-L13 | 1,25 L+350 mL=1.600 mL=1,6 L | Konsisten |
+| 10-L14 | 3×250 g=750 g=0,75 kg | Konsisten |
+| 10-L15 | 2.000−1.450=550 mL | Konsisten |
+| 10-L16 | 2,4 kL=2.400 L=2.400.000 mL | Konsisten |
+| 10-L17 | 250 mL+1,5 L=1.750 mL=1,75 L | Konsisten |
+| 10-L18 | 1.200 g=1,2 kg<1,5 kg | Konsisten |
+| 10-L19 | Liter mengukur volume; kilogram massa; relasi tergantung massa jenis | Konsisten |
+| 10-L20 | Kubus 10 cm: 1.000 cm³=1.000 mL=1 L | Konsisten |
+| 10-L21 | (1) benar; (2) salah karena 2.500 g=25 hg; (3) benar | Konsisten |
+| 10-L22 | 3,2 kL=3.200 L, bukan 32 L | Konsisten |
+| 10-L23 | 0,75 m³=750 L=750.000 mL | Konsisten |
+
+**Catatan satuan:** massa dan kapasitas tidak dicampur; kesetaraan 1 dm³=1 L dan 1 cm³=1 mL dipakai untuk volume, sedangkan konversi massa menggunakan satuan massa. Soal 19 secara tepat menolak generalisasi 1 L=1 kg untuk semua zat. Tidak ditemukan kesalahan hitung pada sembilan contoh dan 23 latihan/kunci.
+
+### 22.4 Kesimpulan batch 08–10
+
+- Materi 08: 6 contoh dan 18 latihan/kunci konsisten pada denah, total kubus, proyeksi, orientasi, dan informasi yang belum cukup.
+- Materi 09: 5 contoh dan 12 latihan/kunci konsisten.
+- Materi 10: 9 contoh dan 23 latihan/kunci konsisten, termasuk subbutir konversi.
+- Status batch 08–10: **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis dan konsistensi kunci.
+- Stimulus denah/tabel yang direpresentasikan sebagai teks telah diperiksa secara logis; tidak berarti seluruh tampilan grafis pada HTML sumber telah diuji pada perangkat.
