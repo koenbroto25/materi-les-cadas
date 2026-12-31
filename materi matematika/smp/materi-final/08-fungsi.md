@@ -478,3 +478,9 @@ Head-to-head pada relasi yang sama ada di §7. Skor menilai desain; waktu, akura
 - **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan.
 - **Verifikasi:** pembacaan silang definisi, domain posisi, notasi, dan contoh representatif di branch `main`; tidak mengklaim menjalankan ulang semua skrip.
 - **Commit:** dicatat pada log pusat `cross-audit.md`.
+
+
+### Pemeriksaan siklus lanjutan — 31 Desember 2026
+- **Status:** PEMERIKSAAN TERARAH / PARTIAL — catatan ini tidak menggantikan audit ulang seluruh butir.
+- Pemeriksaan representatif: Contoh 1–6 (domain/kodomain/range, fungsi dengan output berulang, substitusi, domain konteks, uji garis vertikal), latihan 7–17 dan PG/PGK 19–23. Nilai fungsi dan klasifikasi relasi yang diperiksa konsisten; belum merupakan penghitungan ulang menyeluruh semua butir.
+- **Batas:** contoh, latihan, transfer, opsi, dan kunci yang tidak disebut eksplisit belum boleh dianggap sudah dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
