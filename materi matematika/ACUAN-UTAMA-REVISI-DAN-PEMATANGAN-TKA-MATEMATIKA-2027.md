@@ -3910,3 +3910,20 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 ### 30.48.4 Verifikasi repositori
 - Materi versi 3.0 dan catatan ini diterapkan pada branch `main`; prompt audit 15 tidak diubah karena sudah selaras.
 - Verifikasi akhir dilakukan dengan fetch ulang ketiga file dari `main`; tidak ada branch tambahan.
+
+
+## 30.49 Audit SMP 1.1 — Sifat Bilangan (31 Desember 2026)
+
+### 30.49.1 Hasil audit dan keputusan
+- Materi final: `materi matematika/smp/materi-final/01-sifat-bilangan.md`, versi 3.0; status **LULUS AUDIT DESAIN**.
+- Cakupan inti dikunci pada sub-elemen Bilangan Real: perbandingan dan sifat bilangan, operasi aritmetika, faktorisasi prima, bilangan bulat/rasional/irasional, pangkat bulat, bentuk akar, dan notasi ilmiah. Estimasi dan rasio/perbandingan senilai–berbalik nilai dipetakan ke SMP 1.2 dan 1.3 agar tidak diduplikasi sebagai fokus unit ini.
+- Versi 3.0 memuat enam contoh kerja, 18 latihan fondasi/aplikasi/penalaran, lima soal simulasi PG/PGK, empat tugas transfer, kunci/pembahasan, diagnostik adaptif enam prasyarat, strategi cepat dengan batas penggunaan, miskonsepsi/remediasi, kisi-kisi mini, gerbang PASS, serta delapan pertanyaan audit dan kartu 12 komponen.
+- Materi mencatat 73 pemeriksaan hitung/alternatif independen pada proses auditnya. Catatan ini mempertahankan angka tersebut sebagai hasil yang dinyatakan di dokumen materi; pembaruan repositori ini melakukan desk review dan pemeriksaan konsistensi terarah, bukan mengklaim menjalankan ulang seluruh 73 pemeriksaan.
+- Pemeriksaan terarah tidak menemukan kesalahan hitung pada contoh dan kunci yang ditinjau. Ditemukan satu salah ketik pada redaksi diagnostik nilai tempat (“pulu”); diperbaiki menjadi “empat koma tujuh dua” sebelum commit.
+- Gap nonkritis: aset visual terpisah belum diproduksi; spesifikasi diagram himpunan, garis bilangan, dan perpindahan koma tersedia pada §4.7 materi. Verifikasi ulang unduhan PDF Perka/CP/Panduan tidak dilakukan dalam pembaruan ini; materi menyatakan keterbatasan akses dan merujuk pembacaan terdokumentasi sebelumnya.
+
+### 30.49.2 Verifikasi repositori dan batas pekerjaan
+- Materi versi 3.0 diterapkan pada branch `main` dan akan diverifikasi ulang melalui fetch setelah commit.
+- Dokumen induk diperbarui dengan nomor §30.49 karena §30.43–§30.48 telah digunakan oleh catatan audit sebelumnya. Salinan ACUAN yang diunggah membawa penomoran §30.43 untuk SMP 1.1 yang bertabrakan dengan riwayat pada `main`; karena itu salinan tersebut tidak menggantikan dokumen induk di repositori.
+- Prompt audit SMP 1.1 tidak diubah karena tidak termasuk berkas yang diunggah pada batch ini. HTML sumber tidak diubah; tidak ada branch tambahan, H5P, deployment, cloud provisioning, atau uji siswa/pilot.
+- Pertahankan status **LULUS AUDIT DESAIN** untuk SMP 1.1 versi 3.0.
