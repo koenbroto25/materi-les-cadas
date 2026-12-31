@@ -1,6 +1,6 @@
 # CROSS-AUDIT MATEMATIKA SMP 1.1–4.2
 
-> **Status dokumen:** rancangan kerja dan baseline screening; audit silang substantif belum dimulai/ belum dinyatakan selesai. Catatan P0 pada dokumen ini adalah **hipotesis risiko prioritas untuk diverifikasi**, bukan temuan kesalahan yang sudah terbukti. Setelah setiap pasangan/topik diaudit, hasil wajib dicatat pada dokumen materi yang dikomentari dan ditautkan kembali di log dokumen ini.
+> **Status dokumen:** protokol kerja dan hasil audit silang tahap pertama; 17 materi telah diinventarisasi dan dibaca, jalur lintas bab prioritas telah diperiksa, serta temuan CA-001–CA-007 dicatat. Audit belum boleh dinyatakan selesai sampai seluruh gerbang §12 diverifikasi. Catatan P0 pada dokumen ini adalah **hipotesis risiko prioritas untuk diverifikasi**, bukan temuan kesalahan yang sudah terbukti. Setelah setiap pasangan/topik diaudit, hasil wajib dicatat pada dokumen materi yang dikomentari dan ditautkan kembali di log dokumen ini.
 
 - Repository: https://github.com/koenbroto25/materi-les-cadas
 - Branch kerja: `main` saja
@@ -89,7 +89,7 @@ Nomor bab dipertahankan sebagai struktur repo. Peta prasyarat tidak mengusulkan 
 
 ## 4. Catatan awal P0 — prioritas pemeriksaan, belum temuan terkonfirmasi
 
-> **Penting:** semua butir di bagian ini berstatus `SCREENING / BELUM TERVERIFIKASI`. Label P0 berarti prioritas pemeriksaan tertinggi, bukan pernyataan bahwa kesalahan sudah ditemukan. Setelah dibandingkan langsung dengan isi bab, setiap butir harus ditutup sebagai konsisten, perlu klarifikasi, konflik, atau temuan P0 terkonfirmasi.
+> **Penting:** tabel ini adalah baseline screening. Setelah review langsung, status screening dibaca bersama hasil CA-001–CA-007 di §13–§18. Label P0 adalah prioritas pemeriksaan, bukan otomatis temuan kesalahan.
 
 | ID awal | Jalur yang diperiksa | Risiko yang perlu diuji | Kriteria keputusan |
 |---|---|---|---|
@@ -255,3 +255,93 @@ Nomor 2.4 Bentuk Aljabar adalah penempatan pedagogis yang disengaja sebagai fond
 **Keputusan:** koreksi label dan jalur dependensi di dokumen cross-audit agar mengikuti nomor kanonik di atas. Tidak mengubah substansi maupun nomor judul pada materi final. Jalur pedagogis yang dipertahankan: **2.4 Bentuk Aljabar → 2.1 Persamaan Linear → 2.2 Pertidaksamaan Linear**, dengan **2.3 SPLDV** menggunakan fondasi aljabar dan persamaan. Fungsi 2.5 dan Barisan/Deret 2.6 tetap bernomor sesuai acuan.
 
 **Verifikasi:** judul, rujukan silang, diagnostik/prasyarat dan riwayat revisi pada kelima bab terkait diperiksa langsung dari `main`; ACUAN-UTAMA dibandingkan pada baris §30.32.8–§30.32.9 dan §30.52–§30.55. Tidak ada perubahan isi matematika bab.
+
+
+## 14. Paket A — hasil pemeriksaan fondasi bilangan, estimasi, rasio, dan aljabar
+
+### CA-005 — Bilangan → estimasi → rasio dan pemodelan
+- **Status:** KONSISTEN pada sambungan yang diperiksa.
+- **Risiko:** P2.
+- **Materi:** SMP 1.1, 1.2, 1.3; sambungan ke SMP 2.3 SPLDV dan SMP 2.5 Fungsi.
+- **Bukti:** SMP 1.1 menempatkan operasi dan sifat bilangan sebagai fondasi; SMP 1.2 membedakan estimasi dari hasil eksak serta menguji arah batas; SMP 1.3 mempertahankan urutan rasio, satuan unit rate, skala panjang sejenis, dan syarat model senilai/berbalik nilai.
+- **Keputusan:** konsisten. Tidak ditemukan perubahan makna operasi bilangan ketika digunakan untuk estimasi/rasio. Rasio, laju perubahan, dan fungsi tetap dibedakan.
+- **Catatan bab:** tersedia pada tiga materi terkait.
+
+### CA-001 — Nomor kanonik dan dependensi aljabar
+- **Status:** KONSISTEN setelah koreksi register.
+- **Risiko:** P1 pada register cross-audit; judul materi final dan ACUAN-UTAMA sudah konsisten.
+- **Bukti:** ACUAN-UTAMA §30.32.8–§30.32.9 dan §30.52–§30.55 menetapkan 2.4 Bentuk Aljabar → 2.1 Persamaan Linear → 2.2 Pertidaksamaan Linear; 2.3 adalah SPLDV. Peta awal cross-audit sebelumnya salah menempelkan nomor 2.1–2.4.
+- **Keputusan:** label dan panah dependensi di dokumen ini dikoreksi; judul materi final tidak diubah.
+- **Catatan bab:** SMP 1.1, 2.4, 2.1, 2.2, dan 2.3 memiliki blok CA-001.
+
+**Batas pemeriksaan Paket A:** pemeriksaan silang mencakup definisi, urutan prasyarat, istilah/notasi, contoh representatif, dan batas cakupan. Ini bukan klaim bahwa seluruh latihan atau skrip verifikasi semua bab dijalankan ulang pada sesi ini.
+
+## 15. Paket B — hasil pemeriksaan geometri
+
+### CA-006 — Sudut → Pythagoras → kongruensi/kesebangunan
+- **Status:** KONSISTEN pada sambungan yang diperiksa.
+- **Risiko:** P2.
+- **Materi:** SMP 3.1, 3.2, 3.3; koneksi ke 3.5.
+- **Bukti:** SMP 3.1 mensyaratkan informasi eksplisit garis sejajar sebelum memakai sifat sudut sehadap/berseberangan dan mengidentifikasi sudut siku-siku 90°. SMP 3.2 membatasi Pythagoras pada segitiga siku-siku serta mengidentifikasi hipotenusa di depan sudut 90°. SMP 3.3 membedakan kongruen (ukuran sama) dari sebangun (sudut sama dan sisi sebanding), termasuk AA yang tidak membuktikan kongruensi.
+- **Keputusan:** konsisten; tidak ditemukan pemakaian sifat sudut tanpa syarat atau penyamaan kongruen dengan sebangun pada bagian yang diperiksa.
+- **Catatan bab:** SMP 3.1, 3.2, dan 3.3.
+
+### CA-002 — Faktor skala panjang, luas, dan volume
+- **Status:** KONSISTEN pada sambungan yang diperiksa.
+- **Risiko:** P2.
+- **Materi:** SMP 3.3, 3.5, 3.6.
+- **Bukti:** SMP 3.3 memakai faktor luas k² untuk bangun sebangun; SMP 3.5 menyatakan dilatasi mengubah panjang menurut |k| dan luas menurut k², sementara translasi/refleksi/rotasi adalah isometri; SMP 3.6 membedakan luas permukaan k² dan volume k³ bila seluruh dimensi linear berubah dengan faktor sama, serta memberi kontra-kasus bila hanya tinggi berubah.
+- **Keputusan:** konsisten. Syarat penggunaan k²/k³ dan pembedaan isometri/dilatasi dipertahankan.
+- **Catatan bab:** SMP 3.3, 3.5, dan 3.6.
+
+### CA-003 — Jaring-jaring dan pengukuran bangun ruang
+- **Status:** KONSISTEN pada sambungan yang diperiksa.
+- **Risiko:** P2.
+- **Materi:** SMP 3.4 dan 3.6.
+- **Bukti:** SMP 3.4 menguji bentuk, susunan, pasangan rusuk, dan lipatan jaring-jaring; luas permukaan hanya koneksi pendukung. SMP 3.6 mengukur volume prisma/limas/bola dan membedakan tinggi tegak, luas alas, luas permukaan, serta satuan persegi/kubik.
+- **Keputusan:** konsisten; batas objek/jaring-jaring dan pengukuran volume tidak tercampur.
+- **Catatan bab:** SMP 3.4 dan 3.6.
+
+### CA-007 — Cek kewajaran hipotenusa
+- **Status:** DIREVISI.
+- **Risiko:** P1 (kelengkapan pemeriksaan kewajaran).
+- **Materi:** SMP 3.2 Pythagoras.
+- **Bukti:** a dan b didefinisikan sebagai kedua kaki, sedangkan c adalah hipotenusa. Bentuk lama hanya menuliskan b < c < a+b; bentuk ini tidak menyebut secara eksplisit bahwa a juga harus lebih pendek dari c.
+- **Tindakan:** semua kemunculan diperjelas menjadi **a < c, b < c, dan c < a+b**. Contoh kaki 5 dan 7 menghasilkan c=√74≈8,60 dan memenuhi ketiga syarat.
+- **Catatan bab:** blok CA-007 ditambahkan pada SMP 3.2.
+
+**Batas pemeriksaan Paket B:** definisi, syarat, rumus faktor skala, terminologi tinggi, dan contoh representatif diperiksa. Tidak ada aset gambar terpisah yang diproduksi; spesifikasi visual pada materi tetap menjadi spesifikasi, bukan bukti aset telah dibuat.
+
+## 16. Paket C — data dan peluang
+
+### CA-004 — Statistika, frekuensi relatif, dan peluang
+- **Status:** KONSISTEN pada sambungan yang diperiksa.
+- **Risiko:** P2.
+- **Materi:** SMP 4.1 dan 4.2.
+- **Bukti:** SMP 4.1 mengolah data, frekuensi, mean, median, modus, range, dan perbandingan kelompok. SMP 4.2 membedakan peluang teoretis (dengan syarat hasil dasar sama mungkin), frekuensi relatif f/n dari seluruh percobaan, serta frekuensi harapan n×p sebagai perkiraan.
+- **Keputusan:** konsisten; tidak ditemukan penyamaan frekuensi relatif sampel dengan peluang teoretis atau frekuensi harapan dengan hasil pasti pada bagian yang diperiksa.
+- **Catatan bab:** SMP 4.1 dan 4.2.
+
+**Batas pemeriksaan Paket C:** definisi, penyebut, syarat sama mungkin, interpretasi, dan contoh representatif diperiksa. Klaim hitung ulang 134/59 yang sudah tercantum pada riwayat masing-masing materi tetap merupakan klaim dari audit materi terdahulu; tidak dijalankan ulang sebagai skrip pada sesi cross-audit ini.
+
+## 17. Catatan status dan cakupan pelaksanaan
+
+- Inventaris 17/17 materi final: **dibaca dan diperiksa pada tingkat lintas bab**.
+- Jalur lintas bab yang mendapat keputusan tertulis: CA-001, CA-002, CA-003, CA-004, CA-005, CA-006, CA-007.
+- Temuan konflik matematis P0 terkonfirmasi dari jalur yang diperiksa: **0**.
+- Temuan P1: CA-001 (kesalahan label di peta awal cross-audit, bukan pada materi final) dan CA-007 (cek kewajaran Pythagoras diperjelas).
+- Temuan P2: tidak ada konflik; sambungan yang diperiksa dinyatakan konsisten.
+- Setiap CA-001–CA-006 dicatat pada bab-bab yang terlibat; CA-007 dicatat pada SMP 3.2.
+- Pemeriksaan ini adalah cross-review dokumenter atas isi, definisi, prasyarat, dan contoh representatif. **Tidak** mengklaim menjalankan ulang seluruh skrip, semua butir, semua aset gambar, atau uji siswa untuk 17 materi.
+- Klaim cakupan TKA dipertahankan sesuai atribusi dan batas akses sumber yang sudah tercatat pada setiap bab; CP, pedagogi, dan keputusan internal tidak dipakai sebagai pengganti kerangka TKA.
+- Batas proyek tetap: branch `main` saja; tidak mengubah HTML; tidak membuat H5P; tidak deploy; tidak provisioning cloud.
+
+## 18. Log pelaksanaan cross-audit
+
+| Aktivitas | Materi | Hasil | Commit |
+|---|---|---|---|
+| Koreksi peta penomoran dan CA-001 | SMP 1.1, 2.4, 2.1, 2.2, 2.3 + cross-audit | Peta dependensi diperbaiki; catatan langsung di bab | `49048edf`; `d4d15983`; `43b08346`; `c29b89a5`; `8faa1942`; `d0134a80` |
+| CA-005/006/002/003/004 catatan bab | SMP 1.1–1.3; 3.1–3.6; 4.1–4.2 | Sambungan konsep diperiksa; catatan ditempel pada bab terkait | `0de2bb1c`; `5e0b224e`; `f441d594`; `2da358b0`; `5063d3a1` |
+| CA-007 Pythagoras | SMP 3.2 | Cek kewajaran kedua kaki diperjelas | `0b42d95d` |
+
+**Status akhir sesi:** audit silang tahap pertama selesai untuk seluruh 17 materi pada tingkat pemeriksaan lintas bab; **bukan** sertifikasi final bahwa setiap butir, skrip, dan aset seluruh 17 materi telah diuji ulang. Gerbang §12 tetap berlaku untuk audit final penuh.
