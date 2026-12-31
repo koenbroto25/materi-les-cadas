@@ -389,3 +389,9 @@ Head-to-head pada Latihan 7 tersedia di §7 (dua cara sah, keputusan berdasarkan
 - **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
 - **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
 - **Commit:** dicatat pada log pusat `cross-audit.md`.
+
+
+### Pemeriksaan siklus lanjutan — 31 Desember 2026
+- **Status:** PEMERIKSAAN TERARAH / PARTIAL — bukan acceptance final.
+- Contoh 1–6 diperiksa terarah: volume prisma/limas/bola; 36π cm³; diameter 14 cm menghasilkan 4312/3 cm³ saat π=22/7. Latihan 7–24 diperiksa pada k³, rasio bola 1:8, dan konversi m³ ke cm³. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang menyeluruh setiap butir.
+- **Batas:** butir yang tidak disebut eksplisit belum boleh dianggap dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
