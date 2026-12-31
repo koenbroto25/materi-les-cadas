@@ -1,7 +1,9 @@
 # Blueprint Khusus — 1.1 Pecahan Senilai
 
+- **Status approval:** DRAFT — BELUM DI-APPROVE.
+- **Status produksi:** TERKUNCI. Developer dilarang membuat dokumen turunan, naskah/storyboard terpisah, bank soal terpisah, visual brief terpisah, H5P, HTML, manifest, atau artefak produksi sebelum pemilik memberikan approval eksplisit terhadap versi blueprint ini.
 - **Status:** Draf desain instruksional khusus bab; belum menjadi HTML/video/H5P.
-- **Versi:** 0.1
+- **Versi:** 0.2
 - **Tanggal:** 31 Desember 2026
 - **Jenjang:** SD/MI — persiapan TKA Matematika.
 - **Material ID:** SD-01
@@ -512,3 +514,226 @@ Untuk H5P:
 ## Riwayat revisi
 
 - **0.1 — 31 Desember 2026:** draf blueprint khusus berdasarkan materi final SD 1.1 Pecahan Senilai; mencakup kompetensi, prasyarat, routing, sesi HTML, storyboard dasar, checkpoint, visual, latihan, H5P, final test, remediasi, integrasi, dan QA. Traceability penuh dan naskah video per adegan masih menjadi gap.
+
+
+---
+
+## 14. Student journey flowchart — routing HTML lengkap
+
+Flowchart ini menjadi instruksi routing developer. ID node harus dipertahankan atau dipetakan secara eksplisit saat implementasi.
+
+~~~mermaid
+flowchart TD
+  A["S00 Welcome: Misi Pecahan Senilai"] --> B["Tantangan pembuka: 1/2 dan 2/4 sama atau berbeda?"]
+  B --> C["S01 Diagnostik prasyarat"]
+  C --> D{"Makna pecahan dan notasi siap?"}
+  D -- "Tidak" --> E["S02A: video prasyarat + praktik visual"]
+  E --> F["Retest makna pecahan"]
+  F -- "Lulus" --> G{"Operasi dasar siap?"}
+  F -- "Belum" --> E
+  D -- "Ya" --> G
+  G -- "Tidak" --> H["S02B: micro-lesson perkalian/pembagian"]
+  H --> I["Retest operasi dasar"]
+  I -- "Lulus" --> J["S03: konsep pecahan senilai"]
+  I -- "Belum" --> H
+  G -- "Ya" --> J
+  J --> K["S04: visual lab pita"]
+  K --> L{"Checkpoint visual lulus?"}
+  L -- "Tidak" --> K1["Feedback: cek keseluruhan dan bagian sama besar"]
+  K1 --> K
+  L -- "Ya" --> M["S05: membuat pecahan senilai"]
+  M --> N{"Checkpoint faktor sama lulus?"}
+  N -- "Tidak" --> N1["Feedback: bandingkan faktor pembilang/penyebut"]
+  N1 --> M
+  N -- "Ya" --> O["S06: garis bilangan"]
+  O --> P{"Nilai berada pada titik sama?"}
+  P -- "Tidak" --> O1["Visual alternatif + latihan penempatan"]
+  O1 --> O
+  P -- "Ya" --> Q["S07: penyederhanaan"]
+  Q --> R{"Menyederhanakan dengan faktor sama?"}
+  R -- "Tidak" --> R1["Remediasi prosedur penyederhanaan"]
+  R1 --> Q
+  R -- "Ya" --> S["S08: Question Detective konteks"]
+  S --> T["S09: praktik terpadu + tiga langkah"]
+  T --> U{"Praktik terbimbing memenuhi rubrik?"}
+  U -- "Tidak" --> T1["Feedback sesuai error code + ulang segmen"]
+  T1 --> T
+  U -- "Ya" --> V["S10: latihan mandiri/H5P"]
+  V --> W["S11: final test"]
+  W --> X{"Skill kritis lulus?"}
+  X -- "Tidak" --> Y["Peta gap per skill"]
+  Y --> Z["Remediasi spesifik"]
+  Z --> AA["Retest paralel"]
+  AA -- "Belum lulus" --> Z
+  AA -- "Lulus" --> V
+  X -- "Ya" --> AB["S12: transfer + refleksi"]
+  AB --> AC["Learning report ke Cadas"]
+  AC --> AD["Selesai"]
+~~~
+
+### Ketentuan routing
+- Jika satu siswa gagal lebih dari satu prasyarat, remediasi dilakukan per skill; tidak otomatis mengulang semua.
+- Jika gagal pada checkpoint konsep, jangan meneruskan ke prosedur yang bergantung pada konsep tersebut.
+- Jika model soal benar tetapi hitungan salah, arahkan ke prosedur; jangan mengulang Question Detective.
+- Jika model salah, arahkan ke S08.
+- Jika kesalahan hanya pada interpretasi/penjelasan akhir, arahkan ke bagian S09 yang relevan.
+- Retry tidak boleh menghapus riwayat percobaan sebelumnya.
+- Batas percobaan tidak boleh menghukum siswa; jika perlu, setelah pola gagal berulang tawarkan bantuan alternatif.
+
+---
+
+## 15. Flowchart interactive exercise dan spesifikasi UX
+
+### 15.1 ACT-VIS-01 — Manipulasi pita pecahan
+
+~~~mermaid
+flowchart TD
+  A["Tampilkan dua pita dengan panjang keseluruhan sama"] --> B["Instruksi: arsir 1/2 pada pita A"]
+  B --> C["Murid memilih jumlah bagian dan bagian yang diarsir"]
+  C --> D{"Jumlah bagian sama dengan penyebut dan arsiran sesuai pembilang?"}
+  D -- "Tidak" --> E["Feedback: hitung bagian sama besar; cek pembilang/penyebut"]
+  E --> C
+  D -- "Ya" --> F["Tampilkan pita pembanding 2/4"]
+  F --> G{"Panjang arsiran sama?"}
+  G -- "Tidak" --> H["Hint: bandingkan panjang arsiran, bukan jumlah potongan"]
+  H --> F
+  G -- "Ya" --> I["Animasi overlay: arsiran sejajar"]
+  I --> J["Checkpoint: jelaskan mengapa nilainya sama"]
+  J --> K["Simpan bukti skill SD01-EQUIV-VISUAL"]
+~~~
+
+**Spesifikasi tampilan dan aksi**
+- Pita selalu sama panjang; bagian di dalam pita sama besar.
+- Murid dapat memilih pembagian dan mengarsir dengan tap/click; pada layar kecil gunakan tombol jumlah bagian dan pilihan segmen, bukan drag presisi kecil.
+- Animasi overlay memperlihatkan panjang arsiran yang sama.
+- Label pecahan muncul setelah murid mencoba, agar tidak memberi jawaban sebelum eksplorasi.
+- State salah menjelaskan bagian mana yang belum konsisten; tidak sekadar menampilkan tanda silang.
+- Hint pertama: “Apakah panjang seluruh pita sama?”
+- Hint kedua: “Berapa bagian seluruhnya? Berapa yang diarsir?”
+- Lulus bila representasi sesuai dan murid memilih/menjelaskan kesamaan nilai.
+- Catat jumlah percobaan, hint, jawaban, dan error code.
+
+### 15.2 ACT-RULE-01 — Membuat pecahan senilai
+
+~~~mermaid
+flowchart TD
+  A["Tampilkan 2/5 dan target faktor ×3"] --> B["Murid mengisi pembilang baru"]
+  B --> C["Murid mengisi penyebut baru"]
+  C --> D{"Kedua komponen memakai faktor sama?"}
+  D -- "Tidak" --> E["Feedback: faktor harus sama pada atas dan bawah"]
+  E --> B
+  D -- "Ya" --> F["Tampilkan 6/15"]
+  F --> G["Tanya: mengapa nilainya tetap?"]
+  G --> H{"Alasan menunjukkan faktor sama menjaga nilai?"}
+  H -- "Tidak" --> I["Tampilkan model pita yang dibagi lebih kecil"]
+  I --> G
+  H -- "Ya" --> J["Simpan bukti skill SD01-EQUIV-RULE"]
+~~~
+
+**Spesifikasi UX**
+- Tampilkan pembilang dan penyebut sebagai dua field besar yang jelas.
+- Sorot transformasi ×3 secara sinkron pada kedua field.
+- Jangan memberi nilai benar hanya karena hasil akhir kebetulan ekuivalen; nilai juga konsistensi prosedur yang diminta.
+- Jawaban ekuivalen dapat diterima bila memang memenuhi instruksi dan nilai.
+- Tombol “Coba lagi” mempertahankan soal dan mengosongkan respons, sedangkan “Lihat petunjuk” menampilkan satu hint bertahap.
+
+### 15.3 ACT-NL-01 — Garis bilangan
+
+~~~mermaid
+flowchart TD
+  A["Tampilkan garis 0 sampai 1"] --> B["Murid memilih/menempatkan 1/2"]
+  B --> C["Murid menempatkan 2/4"]
+  C --> D{"Kedua marker pada koordinat sama?"}
+  D -- "Tidak" --> E["Feedback: hitung pembagian interval dan cek posisi"]
+  E --> B
+  D -- "Ya" --> F["Tampilkan label pada titik yang sama"]
+  F --> G["Latihan pasangan lain"]
+  G --> H["Simpan bukti skill SD01-EQUIV-NUMBERLINE"]
+~~~
+
+**Spesifikasi UX**
+- Garis bilangan harus berskala deterministik, bukan gambar AI.
+- Untuk mobile, sediakan tap-to-place atau tombol langkah, bukan drag marker yang terlalu kecil.
+- Marker berbeda bentuk/label, bukan warna saja.
+- Feedback menyebut interval dan posisi yang perlu diperiksa.
+
+### 15.4 ACT-SIMP-01 — Penyederhanaan bertahap
+
+~~~mermaid
+flowchart TD
+  A["Tampilkan pecahan yang akan disederhanakan"] --> B["Murid memilih faktor persekutuan"]
+  B --> C["Murid membagi pembilang dan penyebut"]
+  C --> D{"Faktor sama dan kedua hasil tepat?"}
+  D -- "Tidak" --> E["Feedback: cek faktor yang membagi keduanya"]
+  E --> B
+  D -- "Ya" --> F["Tampilkan bentuk sederhana"]
+  F --> G["Murid membuktikan kesetaraan"]
+  G --> H["Simpan skill SD01-SIMPLIFY"]
+~~~
+
+### 15.5 ACT-ERR-01 — Detektif kesalahan
+
+~~~mermaid
+flowchart TD
+  A["Tampilkan solusi siswa fiktif"] --> B["Murid menandai langkah yang salah"]
+  B --> C["Murid memilih alasan"]
+  C --> D{"Letak dan alasan tepat?"}
+  D -- "Tidak" --> E["Hint: bandingkan operasi pada pembilang dan penyebut"]
+  E --> B
+  D -- "Ya" --> F["Murid memperbaiki solusi"]
+  F --> G["Rubrik menilai identifikasi, alasan, dan perbaikan"]
+  G --> H["Simpan bukti SD01-EQUIV-JUSTIFY"]
+~~~
+
+### 15.6 Microcopy, feedback, dan kepuasan
+
+| Kondisi | Microcopy yang disarankan | Perilaku UI |
+|---|---|---|
+| Pembuka | “Bisakah dua pecahan yang berbeda ternyata menunjukkan nilai yang sama?” | Tantangan singkat, tombol “Coba buktikan” |
+| Respons benar | “Tepat! Panjang bagian yang diarsir sama.” | Animasi overlay singkat, lanjut |
+| Salah konsep | “Coba periksa lagi: apakah seluruh pitanya sama panjang?” | Sorot keseluruhan, bukan merah penuh |
+| Faktor tidak sama | “Nilai pecahan berubah jika atas dan bawah tidak memakai faktor yang sama.” | Sorot kedua operasi |
+| Jawaban belum lengkap | “Kamu sudah menemukan hasilnya. Sekarang jelaskan mengapa nilainya tetap sama.” | Fokus ke field alasan |
+| Hint | “Perhatikan jumlah bagian seluruhnya, lalu bagian yang diarsir.” | Hint muncul bertahap |
+| Lulus sesi | “Berhasil! Kamu sudah bisa menunjukkan pecahan senilai dengan gambar dan angka.” | Progress update dan preview sesi berikutnya |
+| Perlu remediasi | “Kita coba cara lain supaya idenya lebih jelas.” | Tidak memakai kata gagal/tertinggal |
+
+### Prinsip engagement khusus bab
+- Tema: “Laboratorium Pecahan” — siswa menjadi penjelajah yang membuktikan apakah dua representasi menunjukkan nilai sama.
+- Berikan manipulasi pita dan garis bilangan sebagai interaksi utama, bukan dekorasi.
+- Tampilkan progress per skill (misalnya “makna”, “visual”, “membuat”, “menyederhanakan”), bukan hanya progress bar halaman.
+- Gunakan animasi pendek saat dua arsiran overlap atau dua marker bertemu di titik sama.
+- Berikan reward berupa cap/badge “Pembukti Pecahan Senilai” setelah bukti kompetensi terpenuhi; jangan memberi badge hanya karena menonton.
+- Sediakan ringkasan “Yang sudah kamu kuasai” di akhir sesi.
+- Jangan memakai countdown kecuali ada alasan asesmen yang tervalidasi.
+- Hindari leaderboard publik.
+
+---
+
+## 16. Status approval dan keputusan review
+
+- **Approval status:** DRAFT.
+- **Approver:** belum ditetapkan.
+- **Tanggal approval:** belum ada.
+- **Versi/commit yang disetujui:** belum ada.
+- **Ruang lingkup approval:** belum ada.
+- **Produksi turunan:** DILARANG sampai approval eksplisit tercatat.
+
+Checklist review blueprint:
+- [ ] Materi sumber dan cakupan tervalidasi.
+- [ ] Skill map dan prerequisite map disetujui.
+- [ ] Student journey flowchart disetujui.
+- [ ] Flowchart interactive exercise disetujui.
+- [ ] Setiap sesi HTML mempunyai alur lengkap.
+- [ ] Video, checkpoint, feedback, dan praktik koheren.
+- [ ] UX engagement dan kepuasan ditinjau.
+- [ ] Final test, mastery, dan remediasi disetujui.
+- [ ] Risiko teknis H5P/Cadas dijelaskan.
+- [ ] Traceability sumber ke output lengkap.
+- [ ] Tidak ada gap kritis yang belum diputuskan.
+
+---
+
+## Riwayat revisi (tambahan)
+
+- **0.2 — 31 Desember 2026:** menambahkan status approval terkunci, student journey flowchart, flowchart interactive exercise untuk manipulasi pita, membuat pecahan senilai, garis bilangan, penyederhanaan dan analisis kesalahan; ditambah spesifikasi microcopy, feedback, engagement, dan kepuasan siswa. Blueprint tetap DRAFT dan belum boleh diproduksi menjadi dokumen/artefak turunan.
