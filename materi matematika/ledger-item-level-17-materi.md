@@ -187,7 +187,7 @@ PG/PGK are included within the 385 exercise items. They are not additional items
 
 ### 01 — SMP 1.1 — Sifat Bilangan
 - **01-Q01 [Isian/uraian]** Apakah −12 bilangan bulat, rasional, dan real? Jelaskan.  
-  Independent result/key comparison: Ya. −12 bulat, dapat ditulis −12/1, sehingga rasional dan real.  
+  Published key (recorded for reconciliation; independent working not separately recorded per item): Ya. −12 bulat, dapat ditulis −12/1, sehingga rasional dan real.  
   Stimulus: prompt text/data inspected; —; **PASS**.
 - **01-Q02 [Isian/uraian]** Tentukan apakah 0,3333… (angka 3 berulang) rasional atau irasional.  
   Independent result/key comparison: Rasional: 0,333… = 1/3, yaitu rasio dua bilangan bulat.  
@@ -1610,4 +1610,7 @@ All 17 source files were fetched from `main` before this ledger was written. The
 
 ## 11. Audit-procedure limitation — strict key blinding
 
-The user explicitly requested recalculation **without seeing the key**. The review performed here independently reconstructed answers from question data and then compared them with the keys, but the repository source places keys in the same Markdown files and key text was visible during inventory. It would be inaccurate to certify this as a strict blind audit. Accordingly, the arithmetic cross-check is complete at desk-review level, but **final acceptance remains on hold** until a key-hidden worksheet/review pass is performed and signed off. Do not interpret the per-chapter content desk PASS notes as a claim that strict blinding occurred.
+The user explicitly requested recalculation **without seeing the key**. The review performed here inspected the prompt and key content together. Some calculations were independently reconstructed from question data, but a separate, per-item calculation record was not preserved for all 385 exercises, and the key text was visible during inventory. It would be inaccurate to certify this as a strict blind audit. Accordingly, this file is a complete inventory and key-number reconciliation, not a completed key-blinded calculation ledger. **Final acceptance remains on hold** until a key-hidden worksheet is solved and recorded item by item. Do not interpret the per-chapter content desk PASS notes as a claim that strict blinding occurred.
+
+
+**Important evidence distinction:** the `Published key` field reproduces the current chapter key for traceability. It must not be treated as the independent calculation result. A future key-hidden pass must populate a separate independently derived answer/work field before comparing the two.
