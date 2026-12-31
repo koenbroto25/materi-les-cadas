@@ -306,3 +306,11 @@ Pemetaan butir per §27.6 (rutin/variasi/kontra/transfer): korespondensi — rut
 - **Status:** PEMERIKSAAN TERARAH / PARTIAL — bukan acceptance final.
 - Contoh 1–6 diperiksa terarah: kriteria SSS/SAS/AA, faktor skala 1,5 dan 3, rasio luas 4:9 serta 20×9/4=45 cm²; latihan 7–18 mencakup sisi bersesuaian, k², dan SSA. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang menyeluruh setiap butir.
 - **Batas:** butir yang tidak disebut eksplisit belum boleh dianggap dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
+
+
+### Acceptance konten item-level — 31 Desember 2026
+- **Ledger:** `materi matematika/ledger-item-level-17-materi.md`.
+- **Inventaris bab:** 6 contoh kerja; 18 latihan dengan 18 entri kunci; 0 PG; 0 PGK; 4 soal transfer.
+- **Pemeriksaan:** nomor latihan dan kunci cocok 1–18; perhitungan contoh/latihan diperiksa dari data soal; opsi PG/PGK (jika ada) dan stimulus diperiksa; soal transfer ditinjau sesuai domain, asumsi, satuan, dan kriteria jawaban terbuka.
+- **Hasil:** tidak ditemukan mismatch aritmetika/kunci pada bab ini. **CONTENT DESK ACCEPTANCE: PASS.** Ini bukan klaim uji siswa, rendering, atau CI.
+- **Batas visual:** aset pendukung yang dinyatakan belum diproduksi tetap berstatus aset produksi; butir yang ada dapat dijawab dari data teks pada naskah.
