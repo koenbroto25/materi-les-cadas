@@ -415,3 +415,9 @@ IES/WWC *Teaching Strategies for Improving Algebra Knowledge in Middle and High 
 - **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
 - **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
 - **Commit:** dicatat pada log pusat `cross-audit.md`.
+
+
+### Pemeriksaan siklus lanjutan — 31 Desember 2026
+- **Status:** PEMERIKSAAN TERARAH / PARTIAL — catatan ini tidak menggantikan audit ulang seluruh butir.
+- Pemeriksaan representatif: Contoh 3 (360=2³×3²×5), Contoh 4 (2⁻²+√50=1/4+5√2), Contoh 5 (hasil 20), latihan 14 (540=2²×3³×5), 15, 17, 19–23, serta transfer T1–T4. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang setiap butir 1–23.
+- **Batas:** contoh, latihan, transfer, opsi, dan kunci yang tidak disebut eksplisit belum boleh dianggap sudah dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
