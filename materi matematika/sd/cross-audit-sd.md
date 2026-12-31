@@ -1054,7 +1054,7 @@ Tidak ditemukan ketidaksesuaian matematis pada koordinat/label utama yang tertul
 | 06 | 7 | 20 | Fase awal berbeda; PGK | PASS — non-blind |
 | 07 | 7 | 18 | Konvensi inklusif; komposisi | PASS — non-blind |
 | 08 | 6 | 18 | Proyeksi/orientasi; subbutir | PASS — non-blind |
-| 09 | 5 | 12 | Skala peta | PASS — non-blind |
+| 09 | 5 | 12 | 3 tantangan transfer, termasuk skala peta | PASS — non-blind |
 | 10 | 9 | 23 | Subbutir konversi; PGK | PASS — non-blind |
 | 11 | 5 | 14 | Kecepatan rata-rata/berhenti | PASS — non-blind |
 | 12 | 7 heading / 8 kasus | 21 | Irisan/rongga; subbutir | PASS — non-blind |
@@ -1074,3 +1074,16 @@ Semua 15 materi sekarang memiliki catatan item-level di dokumen ini. Hitungan la
 6. **Tidak ada revisi materi final:** semua blob SHA 15 materi yang di-fetch ulang tetap identik dengan snapshot §18.2. Perubahan sesi ini hanya pada dokumen cross-audit.
 
 **Status akhir:** **ITEM-LEVEL CROSS-AUDIT MATEMATIKA 15/15 = PASS (NON-BLIND)**. **ALL CROSS-AUDIT END-TO-END = HOLD TERBATAS** sampai pengujian render/aksesibilitas visual dan pemeriksaan provenance yang memang diperlukan selesai. Jangan menyamakan PASS matematika tertulis dengan sertifikasi visual atau hasil belajar siswa.
+
+
+## 25. Tambahan rekonsiliasi tantangan transfer materi 09
+
+Pada pemeriksaan lanjutan, bagian **Tantangan transfer** materi 09 direkonsiliasi terpisah agar tidak tercampur dengan 12 latihan utama.
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 09-T1 | 2,7 m=270 cm; 2.800 mm=280 cm; 2.900 mm=290 cm. Urutan: 2,7 m < 280 cm < 2.900 mm | Konsisten |
+| 09-T2 | 3,5 m=350 cm; 350−125=225 cm=2,25 m | Konsisten |
+| 09-T3 | 6 cm×50.000=300.000 cm=3.000 m=3 km | Konsisten |
+
+**Koreksi kelengkapan ledger:** baris rekap materi 09 pada §24.4 kini menyebut 12 latihan utama dan 3 tantangan transfer. Ketiganya konsisten; status materi 09 tetap **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis.
