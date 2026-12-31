@@ -440,3 +440,15 @@ Head-to-head eliminasi/substitusi tersedia pada sistem yang sama di §7. Laporan
 - 1.0 (30 Desember 2026): dibuat dari bahan HTML awal; diagnostik, contoh, latihan, strategi, transfer, riset, dan audit desain ditambahkan.
 - 2.0 (31 Desember 2026): audit substantif ulang independen. Verifikasi sumber: matriks SMP pada salinan PDF Perka 047 diperiksa verbatim; **contoh soal resmi SPLDV ditemukan berformat PGK Kategori** (solusi diketahui, pernyataan parameter dinilai Benar/Salah) dan format resminya kini disimulasikan; IES/WWC dan IES/REL diperiksa langsung. Koreksi: redaksi Latihan 15 (urutan pengurangan kini konsisten dengan kesalahan tanda −x=−3 → x=−3 yang ditampilkan); klaim REL tentang “bahasa matematis presisi” disesuaikan dengan isi sumber; label status empiris versi 1.0 dibersihkan sesuai §30.12.4 (desk review, tanpa label operasional). Penambahan: tier D “Simulasi format TKA” (Latihan 20–24: 3 PG + 2 PGK dengan analisis pengecoh); Latihan 19 pemilihan metode substitusi vs eliminasi; strategi “uji konsistensi koefisien” diberi kontra-contoh eksplisit (rasio satu koefisien menyesatkan) dan skor rubrik; spesifikasi visual §4.5; kisi-kisi ditambah bentuk respons dan butir rujukan; batas kompleksitas ditambah baris bentuk respons; miskonsepsi ditambah (tanda −x=−3, rasio tunggal, format PGK); naskah guru ditambah respons siswa yang diharapkan. Audit eksternal melaporkan 57 pemeriksaan lulus; pemeriksaan sesi repositori ini tidak mengulang seluruh skrip tersebut.
 - 2.1 (31 Desember 2026): nomor contoh resmi diperbaiki dari No. 3 menjadi No. 14 sesuai portal Pusmendik; label level kognitif per butir dihapus karena tidak tampil terpisah pada halaman yang diperiksa. Inventaris bagian 2.3 HTML ditambahkan untuk membedakan materi sumber dari perluasan unit. Klaim 57 pemeriksaan diatribusikan kepada laporan audit eksternal; sesi repositori melakukan verifikasi matematis terarah. Tidak ada perubahan HTML, prompt, atau cakupan inti.
+
+
+### Cross-audit CA-001 — Penomoran kanonik dan dependensi aljabar (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P1 (register cross-audit; tidak ada salah nomor yang perlu diperbaiki pada isi bab ini)
+- **Materi pembanding:** SMP 2.4 Bentuk Aljabar; SMP 2.1 Persamaan Linear Satu Variabel; SMP 2.2 Pertidaksamaan; SMP 2.3 SPLDV
+- **Lokasi yang diperiksa:** judul bab, §1 batas kompetensi, tabel prasyarat/diagnostik, rujukan silang, dan riwayat revisi yang relevan.
+- **Bukti dan analisis:** ACUAN-UTAMA menetapkan SMP 2.4 Bentuk Aljabar adalah fondasi simbolik yang diajarkan sebelum persamaan/pertidaksamaan/SPLDV. Penomoran pedagogis ini berbeda dari nomor subbab pada HTML sumber lama; keduanya tidak boleh dicampur.
+- **Keputusan:** pertahankan nomor dan substansi bab; koreksi dilakukan pada peta prasyarat dan register cross-audit.
+- **Tindakan/revisi:** tidak ada perubahan matematika; catatan ini ditambahkan untuk menjaga keterlacakan lintas bab.
+- **Verifikasi:** file diambil dari branch `main` dan dibandingkan dengan ACUAN-UTAMA §30.32.8–§30.32.9 dan §30.52–§30.55.
+- **Commit:** dicatat pada log commit cross-audit.
