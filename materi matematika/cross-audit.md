@@ -464,3 +464,20 @@ Untuk setiap 17 materi, auditor tahap berikutnya wajib:
 - Audit hitung ulang seluruh butir: **BELUM DIMULAI SEBAGAI SWEEP MENYELURUH**.
 - Tidak ada perubahan pada materi final atau HTML sumber dalam sesi addendum ini.
 - Tidak ada H5P, deployment, provisioning, atau branch baru.
+
+
+## 21. Siklus audit lanjutan — 31 Desember 2026
+
+**Status:** PARTIAL — acceptance akhir belum lulus.
+
+- Seluruh 17 materi dibaca ulang pada bagian contoh, latihan, kunci, dan transfer; dilakukan pemeriksaan aritmetika/aljabar/koordinat/satuan secara terarah. Catatan hasil dan batas pemeriksaan ditempel pada masing-masing file.
+- Notasi yang ditinjau: koma desimal, titik pemisah ribuan, simbol relasi, indeks (a_n) dan jumlah (S_n), domain-kodomain-range, satuan panjang/luas/volume, satuan laju, sudut, faktor skala, dan peluang.
+- **Temuan terkonfirmasi:** SMP 2.3 memiliki judul Contoh 2 yang tidak sesuai isi. Koefisien (y) kedua persamaan sudah sama-sama +2, sehingga judul diperbaiki menjadi “Eliminasi dengan koefisien y yang sama”. Isi hitung dan kunci ((4,2)) tetap benar. Commit: `ac88afa8f9d9fd654eba1375379d08a56b70d6dd`.
+- Pada item-item representatif yang disebut di catatan bab, tidak ditemukan ketidakcocokan hitung/kunci. Ini bukan klaim seluruh butir sudah dihitung ulang.
+- Catatan siklus lanjutan ditempelkan pada seluruh 17 file; setiap catatan menyatakan PARTIAL dan menyebut batas cakupannya.
+
+### Gerbang acceptance
+
+**BELUM LULUS / BELUM DITUTUP.** Belum ada ledger item-level terpadu untuk semua contoh, latihan, transfer, diagnostik, seluruh opsi/distraktor PG/PGK, stimulus, satuan, pembulatan, dan cakupan TKA di 17 bab. Karena itu tidak ada klaim acceptance final atau CI PASS baru. Status baru boleh ditutup setelah ledger 17/17 lengkap, semua ketidakcocokan diselesaikan, catatan bab direkonsiliasi, dan HEAD `main` diverifikasi.
+
+Tidak ada perubahan HTML, H5P, deployment, provisioning, atau branch baru.
