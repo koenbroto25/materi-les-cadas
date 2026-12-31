@@ -1,6 +1,6 @@
 # SMP 4.1 — Statistika (Pengolahan Data)
 
-> **Status: LULUS AUDIT DESAIN — revisi 2.0, 31 Desember 2026.** Materi simulasi Les Cadas, bukan soal resmi TKA. Desk audit matematis dan hitung ulang independen (134 pemeriksaan, semua lulus), bukan pilot siswa.
+> **Status: LULUS AUDIT DESAIN — revisi 2.1, 31 Desember 2026.** Materi simulasi Les Cadas, bukan soal resmi TKA. Desk audit matematis dan hitung ulang independen (134 pemeriksaan, semua lulus), bukan pilot siswa.
 
 ## 1. Batas kompetensi dan peta sumber
 
