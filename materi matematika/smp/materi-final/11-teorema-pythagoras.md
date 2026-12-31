@@ -340,3 +340,9 @@ Skor per delapan dimensi pada §8: rumus langsung 16/16; tripel/kelipatan 16/16;
 - **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
 - **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
 - **Commit:** dicatat pada log pusat `cross-audit.md`.
+
+
+### Pemeriksaan siklus lanjutan — 31 Desember 2026
+- **Status:** PEMERIKSAAN TERARAH / PARTIAL — catatan ini tidak menggantikan audit ulang seluruh butir.
+- Pemeriksaan representatif: Contoh 1–6 (10, 12, 4, 15, 15, √74≈8,60), latihan 7–18 dan PG/PGK 19–22; syarat segitiga siku-siku, hipotenusa, dan ketaksamaan segitiga juga ditinjau. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang menyeluruh setiap butir.
+- **Batas:** contoh, latihan, transfer, opsi, dan kunci yang tidak disebut eksplisit belum boleh dianggap sudah dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
