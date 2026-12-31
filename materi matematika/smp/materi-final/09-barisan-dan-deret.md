@@ -558,3 +558,9 @@ Pemetaan strategi telah diperbaiki agar setiap strategi memiliki butir transfer 
 - **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan.
 - **Verifikasi:** pembacaan silang definisi, notasi, syarat beda tetap, dan contoh representatif di branch `main`; tidak mengklaim menjalankan ulang semua skrip.
 - **Commit:** dicatat pada log pusat `cross-audit.md`.
+
+
+### Pemeriksaan siklus lanjutan — 31 Desember 2026
+- **Status:** PEMERIKSAAN TERARAH / PARTIAL — catatan ini tidak menggantikan audit ulang seluruh butir.
+- Pemeriksaan representatif: Contoh 1–8 (a₁₀=31; a₈=33; a₇=0; posisi 55 adalah 11; S₆=78; prediksi beda berubah), latihan 7–18, 21–28, dan transfer T1–T4. Hasil yang diperiksa konsisten; aturan pola tak unik dinyatakan sebagai asumsi, bukan kepastian.
+- **Batas:** contoh, latihan, transfer, opsi, dan kunci yang tidak disebut eksplisit belum boleh dianggap sudah dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
