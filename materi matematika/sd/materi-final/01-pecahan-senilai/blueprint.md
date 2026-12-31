@@ -865,3 +865,10 @@ flowchart TD
 - Final test, remediasi, dan retest masih perlu dipetakan ke kompetensi dan butir paralel.
 - Status blueprint tetap DRAFT; revisi ini bukan approval produksi.
 
+
+
+---
+
+## 18. Acuan audit AI
+
+Audit AI terhadap blueprint bab ini wajib menggunakan `ai-audit-reference.md` bersama `master-blueprint.md`. Audit harus menilai ketepatan materi, pedagogi, pretest dan routing, Full HTML inti, sesi latihan, asesmen, remediasi, transfer, UX, aksesibilitas, evidence, dan implementability LMS. Standar universal tidak boleh dipaksakan menjadi konten matematika yang tidak sesuai; penilaian domain harus tetap mengikuti materi final dan sumber kurikulum. Audit AI dilakukan setelah human approval dan tidak menggantikan review guru/ahli atau uji murid.
