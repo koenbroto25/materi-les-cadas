@@ -375,3 +375,9 @@ Pemeriksaan anti-ambigu semua aset: semua ukuran berlabel; pasangan rusuk bertem
 - **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
 - **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
 - **Commit:** dicatat pada log pusat `cross-audit.md`.
+
+
+### Pemeriksaan siklus lanjutan — 31 Desember 2026
+- **Status:** PEMERIKSAAN TERARAH / PARTIAL — bukan acceptance final.
+- Contoh 1–6 diperiksa terarah: komponen prisma/limas, selimut tabung 44×10 cm, juring kerucut 216°, dan selisih ukuran 1,4 cm; latihan 7–20 mencakup sudut juring dan kecocokan selimut. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang menyeluruh setiap butir.
+- **Batas:** butir yang tidak disebut eksplisit belum boleh dianggap dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
