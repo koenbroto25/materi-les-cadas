@@ -1435,3 +1435,12 @@ Setiap blueprint bab wajib memuat master flowchart bab dan flowchart setiap sesi
 ### 17.7 Dokumen pendamping LMS
 lms-recommendation.md menerjemahkan blueprint menjadi kebutuhan implementasi LMS: orkestrasi sesi, manifest, routing, evidence, mastery, resume, lazy loading, integrasi H5P, keamanan, analitik, dan acceptance criteria. Dokumen ini bukan pengganti blueprint dan bukan izin implementasi atau deployment.
 
+
+
+---
+
+## 18. Acuan audit AI lintas mata pelajaran
+
+Seluruh audit AI terhadap master blueprint maupun blueprint khusus mata pelajaran/bab wajib menggunakan dokumen **`ai-audit-reference.md`** sebagai pedoman audit bersama. Pedoman tersebut menguraikan prinsip pedagogi Les Cadas, pembedaan standar universal dan penyesuaian mata pelajaran, protokol audit, severity, traceability, format laporan, serta batas klaim AI.
+
+Dokumen acuan audit tidak menggantikan hierarki sumber kebenaran materi/kurikulum dan tidak menggantikan persetujuan manusia, review guru/ahli, atau pengujian runtime. Audit AI dilakukan setelah persetujuan manusia sesuai gerbang approval pada master blueprint.
