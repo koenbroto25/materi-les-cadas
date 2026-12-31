@@ -1,6 +1,6 @@
 # SMP 2.4 — Bentuk Aljabar
 
-> **Status: LULUS AUDIT DESAIN — revisi 2.0, 30 Desember 2026.** Seluruh contoh dan latihan merupakan simulasi Les Cadas, bukan soal resmi TKA. Status ini adalah desk audit desain, bukan klaim uji siswa.
+> **Status: LULUS AUDIT DESAIN — revisi 2.0 (30 Desember 2026), audit substantif ulang 2.1 (31 Desember 2026).** Seluruh contoh dan latihan merupakan simulasi Les Cadas, bukan soal resmi TKA. Status ini adalah desk audit desain, bukan klaim uji siswa.
 
 ## 1. Batas kompetensi dan peta sumber
 
@@ -89,7 +89,7 @@ Contoh: (5x+3-2x+7=3x+10). Jangan menggabungkan (3x) dan 10 menjadi (13x).
 
 ### 4.6 Perkalian sederhana dan substitusi
 
-(3x	imes2=6x), dan (2x	imes3x=6x^2). Untuk basis variabel yang sama, (x	imes x=x^2). Ini bukan berarti (x+x=x^2); penjumlahan (x+x=2x).
+(3x\times2=6x), dan (2x\times3x=6x^2). Untuk basis variabel yang sama, (x\times x=x^2). Ini bukan berarti (x+x=x^2); penjumlahan (x+x=2x).
 
 Untuk substitusi, ganti variabel dengan nilai yang diberikan lalu ikuti urutan operasi. Jika (a=-2), maka (a^2=4), sedangkan (-a^2=-4). Tanda kurung membantu membedakan ((-2)^2) dari (-2^2).
 
@@ -171,11 +171,12 @@ Pertanyaan pemandu:
 
 **Contoh faktor persekutuan:** (8x+20=4(2x+5)). Cek dengan mengembangkan kembali: (4(2x+5)=8x+20). Jangan mengambil faktor yang tidak membagi semua koefisien/konstanta.
 
-**Head-to-head:** sederhanakan (3(x+5)+2x).
+**Head-to-head pada soal yang sama:** sederhanakan (3(x+5)+2x).
 
-- **Kembangkan dahulu:** (3x+15+2x=5x+15).
-- **Gabungkan struktur setelah distribusi:** hasil distribusi yang sama, lalu gabungkan koefisien x: (3x+2x=5x), konstanta 15.
-- Kedua cara setara. Bentuk kedua menyorot pengelompokan suku sejenis; keduanya membutuhkan distribusi yang benar. Tidak ada klaim bahwa salah satu selalu lebih cepat.
+- **Distribusi dahulu lalu gabungkan:** (3x+15+2x=5x+15); dua langkah inti: distribusi ke dua suku, lalu gabung koefisien (3+2=5).
+- **Periksa struktur sebelum menghitung:** kenali bahwa hanya (3(x+5)) yang memuat kurung, sehingga distribusi hanya diterapkan pada kelompok itu; (2x) tetap apa adanya. Alur hitungnya sama, tetapi keputusan "di mana distribusi diterapkan" dieksplisitkan dan mengurangi risiko distribusi ganda atau terlewat.
+- **Pemeriksaan:** substitusi x=1 memberi 3(6)+2=20 pada kedua bentuk.
+- Untuk ekspresi satu kurung seperti ini, tidak ada alur aljabar kedua yang berbeda secara material; perbandingan yang bermakna terletak pada ekspresi tanpa kurung, misalnya (7x+4-3x+6), yang dapat digabung langsung tanpa distribusi. Tidak ada klaim bahwa salah satu selalu lebih cepat.
 
 ## 8. Latihan bertingkat
 
@@ -202,6 +203,8 @@ Pertanyaan pemandu:
 16. Apakah (2(x+3)+x) setara dengan (3x+6)? Buktikan.
 17. Keliling persegi dengan sisi (x+2) cm dinyatakan sebagai (4x+8). Jelaskan mengapa.
 18. Buat dua ekspresi berbeda yang setara dengan (5x+10), dan tunjukkan sifat yang digunakan.
+19. Faktorkan (12x+18) dengan faktor persekutuan terbesar.
+20. Faktorkan (15a+25) dengan faktor persekutuan terbesar.
 
 ## 9. Kunci dan pembahasan
 
@@ -222,7 +225,9 @@ Pertanyaan pemandu:
 15. Konstanta 3 tidak sejenis dengan suku x. Hasil benar (6x+3).
 16. Ya. (2x+6+x=3x+6).
 17. Keliling (4(x+2)=4x+8), karena empat sisi sama panjang.
-18. Contoh (5(x+2)) dan (2x+3x+10); bentuk pertama memakai distributif, bentuk kedua memisahkan suku sejenis setelah pengembangan. Keduanya sama dengan (5x+10).
+18. Contoh (5(x+2)) dan (2x+3x+10); bentuk pertama memakai distributif, bentuk kedua menggabungkan suku sejenis (2x+3x=5x). Keduanya sama dengan (5x+10); jawaban lain yang benar juga diterima jika alasannya tepat.
+19. (6(2x+3)).
+20. (5(3a+5)).
 
 ## 10. Miskonsepsi dan remediasi
 
@@ -263,45 +268,47 @@ Siswa siap jika dapat membedakan ekspresi/persamaan, mengenali bagian bentuk, me
 ## 14. TRANSFER
 
 1. Tarif parkir terdiri dari Rp3.000 biaya awal dan Rp2.000 per jam. Tulis ekspresi biaya untuk h jam, lalu hitung untuk 4 jam.
-2. Sebuah persegi panjang memiliki panjang (3x−1) cm dan lebar (x+2) cm. Tulis ekspresi keliling dan sederhanakan. Jika kelilingnya 30 cm, tentukan x, panjang, dan lebarnya.
+2. (Pengayaan — penyelesaian persamaan dibahas penuh di SMP 2.1) Sebuah persegi panjang memiliki panjang (3x−1) cm dan lebar (x+2) cm. Tulis ekspresi keliling dan sederhanakan. Jika kelilingnya 30 cm, tentukan x, panjang, dan lebarnya.
 3. Dua siswa menulis (4(a+3)-a) dan (3a+12). Apakah setara? Jelaskan.
 4. Rancang ekspresi yang memiliki tiga suku, dua variabel, dan tepat satu pasangan suku sejenis. Sederhanakan.
+5. Sebuah persegi panjang memiliki luas (6x+12) cm² dan lebar 6 cm. Faktorkan bentuk luas tersebut, lalu nyatakan panjang persegi panjang dalam bentuk aljabar.
 
 ## 14.1 Panduan jawaban transfer
 
 1. Biaya = 3.000+2.000h; untuk 4 jam, Rp11.000.
 2. (K=2((3x-1)+(x+2))=8x+2). Dari 8x+2=30 diperoleh x=3,5 cm; panjang = 3(3,5)−1 = 9,5 cm; lebar = 3,5+2 = 5,5 cm.
-3. Contoh: (x+2=x+2) adalah identitas; (x+2=x+3) kontradiksi.
+3. Ya, setara. Kembangkan bentuk pertama dengan distributif: (4(a+3)-a=4a+12-a=3a+12), sama dengan bentuk kedua. Cek dengan substitusi, misalnya a=1: 4(4)−1=15 dan 3(1)+12=15. Kesetaraan dibuktikan oleh transformasi yang berlaku untuk semua nilai, bukan oleh satu substitusi saja.
 4. Contoh (2x+3y+5x) memiliki tiga suku, dua variabel, dan satu pasangan suku sejenis; hasil sederhananya (7x+3y).
+5. (6x+12=6(x+2)); karena luas = panjang × lebar dan lebarnya 6 cm, panjangnya (x+2) cm.
 
 ## 15. Riset pedagogi dan keputusan desain
 
-IES/WWC *Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students* (2015, revisi 2019) merekomendasikan penggunaan soal terselesaikan untuk menganalisis penalaran, perhatian pada struktur representasi aljabar, dan pemilihan strategi alternatif. Panduan itu memberi rating bukti yang berbeda untuk rekomendasi (dua rekomendasi berstatus bukti minimal dan pemilihan strategi alternatif berstatus bukti moderat); bab ini mengadopsi desain worked examples, representasi struktur, dan perbandingan strategi tanpa mengklaim telah menguji hasilnya di Les Cadas. IES/REL Algebra Toolkit juga menekankan diskusi contoh benar/salah dan bahasa matematis presisi.
+IES/WWC *Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students* (2015, revisi Januari 2019; kelas 6–12) memuat tiga rekomendasi yang telah diverifikasi ulang pada halaman resminya (31 Desember 2026): (1) gunakan soal terselesaikan untuk menganalisis penalaran aljabar, (2) ajarkan penggunaan struktur representasi aljabar, dan (3) ajarkan siswa memilih strategi alternatif secara sadar. Panduan itu memberi rating bukti yang berbeda untuk rekomendasi (dua rekomendasi berstatus bukti minimal dan pemilihan strategi alternatif berstatus bukti moderat); bab ini mengadopsi desain worked examples, representasi struktur, dan perbandingan strategi tanpa mengklaim telah menguji hasilnya di Les Cadas. IES/REL Algebra Toolkit (panduan pendamping pada Practice Guide 20, modul pembelajaran untuk menerapkan rekomendasi) menekankan diskusi contoh benar/salah dan bahasa matematis presisi.
 
 Implementasi: variabel dikenalkan lewat konteks harga, suku lewat pengelompokan, distributif lewat model kelompok/luas, lalu simbolik; contoh salah disandingkan dengan perbaikannya; strategi dibandingkan setelah konsep dan prosedur dasar dipahami.
 
-## 16. Audit desain — delapan pertanyaan dan kartu 12 komponen
+## 16. Audit desain — strategi, delapan pertanyaan, dan kartu 12 komponen
 
 ### 16.1 Audit strategi menurut §27.3 dan §27.6
 
-Skor desk-review desain (0–2 per dimensi; maksimum 16), bukan hasil uji siswa:
+Skor desk-review desain (0–2 per dimensi; maksimum 16), bukan hasil uji siswa. Skor cakupan 1 diberikan bila strategi berada di luar inti eksplisit sub-elemen TKA (bentuk aljabar dan sifat komutatif/asosiatif/distributif) dan berfungsi sebagai pendukung/penguat:
 
 | Strategi | Benar | Langkah | Efisiensi struktural | Jenjang | Prasyarat | Batas | Cek | Cakupan | Total | Status |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---|
-| Gabung suku sejenis | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
-| Distributif | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
-| Faktor persekutuan | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
-| Substitusi bertanda | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain |
+| Gabung suku sejenis | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain — inti |
+| Distributif | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 16/16 | Layak desain — inti |
+| Faktor persekutuan | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 15/16 | Layak desain — pendukung; distributif arah balik, tidak disebut eksplisit pada sub-elemen TKA |
+| Substitusi bertanda | 2 | 2 | 2 | 2 | 2 | 2 | 2 | 1 | 15/16 | Layak desain — pendukung; menopang makna nilai ekspresi |
 
-Pemetaan butir: gabung suku sejenis (latihan 5–7, 10–11; kontra #15; transfer #4); distributif (contoh 3, latihan 8–10 dan 16–17; kontra pada miskonsepsi distribusi tidak lengkap); faktor persekutuan (contoh cepat 8x+20 dan latihan 13: 6x+18); substitusi (contoh 4, latihan 11–12). Protokol §27.6 belum menjadi pilot: uji rutin/variasi/kontra/transfer diwakili oleh butir desain dan pemeriksaan matematis; waktu, akurasi siswa, dan retensi **BELUM DIUJI**. Skor menilai kelayakan desain, bukan efektivitas.
+Pemetaan butir (rutin/variasi/kontra/transfer per §27.6): gabung suku sejenis — rutin latihan 5–7, variasi 10 dan 16, kontra latihan 15 (konstanta dianggap sejenis), transfer 4 (merancang ekspresi dengan satu pasangan suku sejenis); distributif — rutin contoh 3 dan latihan 8–9, variasi 10 dan 17, kontra miskonsepsi (−2(a−3)=−2a−6) dengan uji substitusi a=5, transfer latihan 18 dan contoh 5; faktor persekutuan — rutin contoh cepat (8x+20=4(2x+5)) dan latihan 19, variasi latihan 13 dan 20, kontra mengambil faktor yang tidak membagi semua suku (misalnya 4x+10 ≠ 4(x+5)), transfer 5 (menafsirkan 6x+12=6(x+2) sebagai panjang setelah membagi luas dengan lebar); substitusi bertanda — rutin contoh 4 dan latihan 11, variasi latihan 12, kontra ((-3)^2) vs (-3^2) pada miskonsepsi, transfer 1 (memasukkan h=4 ke ekspresi biaya). Hitungan dan kunci baru diperiksa secara terarah pada sesi ini. Protokol §27.6 belum menjadi pilot: uji rutin/variasi/kontra/transfer diwakili oleh butir desain dan pemeriksaan matematis; waktu, akurasi siswa, dan retensi **BELUM DIUJI**. Skor menilai kelayakan desain, bukan efektivitas.
 
-## 16. Audit desain — delapan pertanyaan dan kartu 12 komponen
+### 16.2 Delapan pertanyaan audit §30.12 dan kartu 12 komponen §28.2
 
 | Pertanyaan §30.12 | Status | Bukti |
 |---|---|---|
 | 1. Acuan | PASS | Bentuk aljabar dan sifat operasi sesuai matriks TKA; CP dipisahkan |
 | 2. Perbaikan | PASS | Variabel, koefisien, suku, suku sejenis, ekspresi, substitusi |
-| 3. Penyelesaian | PASS | 6 contoh, 18 latihan dan kunci diverifikasi ulang |
+| 3. Penyelesaian | PASS | 6 contoh, 20 latihan dan kunci diperiksa; laporan audit substantif yang diserahkan menyatakan 42 pemeriksaan aritmetika/penalaran lulus, tetapi jumlah pemeriksaan eksternal tersebut tidak dijalankan ulang pada sesi penerapan repositori ini; kunci transfer 3 yang tidak menjawab pertanyaan telah dikoreksi |
 | 4. Prasyarat | PASS | P0/P2/P3 dan distributif aritmetika; jalur adaptif |
 | 5. Penjelasan | PASS | Naskah guru, model konteks, contoh benar/salah |
 | 6. Batas | PASS | TKA/CP/desain/pengayaan dibedakan |
@@ -321,7 +328,7 @@ Pemetaan butir: gabung suku sejenis (latihan 5–7, 10–11; kontra #15; transfe
 | Strategi/alternatif | PASS | §7 |
 | Variasi soal | PASS | Fondasi, aplikasi, penalaran, transfer |
 | Keputusan revisi | PASS | Materi dibangun ulang dari pola HTML awal |
-| Status/gap | PASS | Tidak ada gap desain kritis yang diketahui |
+| Status/gap | PASS | Tidak ada gap desain kritis yang diketahui. Audit ulang 31 Desember 2026 dengan prompt final: kerangka TKA SMP (Bentuk Aljabar: sifat komutatif, asosiatif, distributif) dan tiga rekomendasi WWC algebra diverifikasi ulang langsung; teks penuh CP Fase D dan Panduan Fase A–F tidak terjangkau dari lingkungan audit sehingga kutipan spesifiknya tidak diverifikasi ulang (keduanya berfungsi konteks kurikulum, bukan norma cakupan); duplikasi heading audit, notasi perkalian yang rusak, dan kunci transfer diperbaiki |
 
 ## 17. Catatan batas dan status
 
@@ -341,4 +348,5 @@ Pemetaan butir: gabung suku sejenis (latihan 5–7, 10–11; kontra #15; transfe
 
 ## Riwayat revisi
 - 1.0: bahan awal HTML.
-- 2.0 (30 Desember 2026): naskah ditulis ulang; diagnostik, 6 contoh, 18 latihan/kunci, strategi, transfer, riset dan audit desain dilengkapi.
+- 2.0 (30 Desember 2026): naskah ditulis ulang; diagnostik, 6 contoh, 20 latihan/kunci, strategi, transfer, riset dan audit desain dilengkapi.
+- 2.1 (31 Desember 2026): audit substantif dengan prompt final — kunci transfer 3 dikoreksi (sebelumnya tidak menjawab pertanyaan), duplikasi heading audit diperbaiki, notasi perkalian rusak diperbaiki, head-to-head ditulis ulang dengan keputusan struktur yang jujur, skor strategi didiferensiasi menurut cakupan inti/pendukung, label pengayaan pada transfer 2, klaim 42 pemeriksaan dari laporan audit eksternal dicatat, tidak dijalankan ulang pada sesi penerapan, dan kerangka TKA SMP serta rekomendasi WWC algebra diverifikasi ulang langsung.

@@ -3980,3 +3980,26 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 - Catatan SMP 1.2 §30.50 dan seluruh catatan terdahulu dipertahankan.
 - HTML sumber tidak diubah; tidak dibuat branch lain; tidak ada H5P, deployment, cloud provisioning, atau uji siswa/pilot.
 - Pertahankan status **LULUS AUDIT DESAIN** untuk SMP 1.3 versi 3.0.
+
+## 30.52 Audit SMP 2.4 — Bentuk Aljabar (31 Desember 2026)
+
+### 30.52.1 Hasil audit dan keputusan
+- Materi final: `materi matematika/smp/materi-final/04-bentuk-aljabar.md`, revisi 2.1; diterapkan langsung pada `main`.
+- Status: **LULUS AUDIT DESAIN** setelah koreksi audit substantif dan pelengkapan pemetaan strategi. Materi mencakup bentuk aljabar, suku/koefisien/konstanta, suku sejenis, sifat komutatif/asosiatif/distributif, penyederhanaan, substitusi, enam contoh kerja, 20 latihan berkunci, lima transfer berkunci, remediasi, batas kompleksitas, kisi-kisi, PASS, dan kartu audit.
+- Prompt `materi matematika/smp/prompt-audit/04-prompt-audit-bentuk-aljabar.md` diperiksa pada `main` dan dibiarkan tidak berubah. Mandat, hierarki sumber, delapan pertanyaan, kartu 12 komponen, audit strategi §27.3/§27.6/§27.7, dan batas tindakan selaras. Prompt mensyaratkan sekurang-kurangnya dua butir rutin, dua variasi, satu kontra/batas, dan satu transfer untuk setiap strategi.
+- **Koreksi audit sesi ini:** pemetaan faktor persekutuan sebelumnya belum memenuhi jumlah butir minimum pada prompt. Ditambahkan latihan 19 (12x+18) dan 20 (15a+25), serta transfer 5 yang menafsirkan faktorisasi 6x+12=6(x+2) melalui luas persegi panjang. Pemetaan kini mencakup dua rutin, dua variasi, satu kontra, dan satu transfer. Substitusi bertanda menggunakan contoh 4 dan latihan 11 sebagai rutin, latihan 12 sebagai variasi, perbedaan (-3)^2 dan -3^2 sebagai kontra, serta transfer 1 sebagai penerapan substitusi pada konteks tarif.
+- Kunci transfer 3 diperbaiki: 4(a+3)-a = 4a+12-a = 3a+12; substitusi a=1 menjadi pemeriksaan tambahan, bukan bukti tunggal kesetaraan.
+- Perbaikan lain dari patch: notasi \\times yang rusak diperbaiki, heading audit duplikat dipecah menjadi §16.1/§16.2, head-to-head menjelaskan keputusan struktur tanpa mengklaim metode aljabar kedua yang berbeda secara material, dan transfer 2 diberi label pengayaan karena memerlukan penyelesaian persamaan.
+- Laporan audit yang diserahkan menyatakan 42 pemeriksaan independen lulus. Angka tersebut dicatat sebagai klaim laporan eksternal dan **tidak diklaim dijalankan ulang** pada sesi penerapan ini. Pemeriksaan terarah sesi ini mencakup kunci baru: 12x+18=6(2x+3), 15a+25=5(3a+5), serta 6x+12=6(x+2) dan panjang (x+2) cm untuk lebar 6 cm.
+
+### 30.52.2 Sumber dan batas verifikasi
+- **Pusmendik, Kerangka TKA Matematika SMP:** cakupan inti Bentuk Aljabar pada sub-elemen bentuk aljabar dan sifat operasi (komutatif, asosiatif, distributif) sebagaimana dicatat dalam materi dan riwayat acuan. Portal kerangka: `https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/`.
+- **CP Fase D dan Panduan Matematika Fase A–F (2025):** konteks kurikulum pendukung, bukan batas maksimum TKA. Teks penuh kedua dokumen tidak berhasil diverifikasi ulang dalam audit yang dilaporkan; materi secara eksplisit mencatat batas ini dan tidak menggunakannya untuk memperluas norma cakupan TKA.
+- **IES/WWC, Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students (2015; revisi Januari 2019):** digunakan sebagai dukungan pedagogis untuk worked examples, struktur representasi, dan pemilihan strategi; rating bukti rekomendasi berbeda dan bukan bukti efektivitas materi Les Cadas.
+- **IES/REL Algebra Toolkit:** digunakan sebagai dukungan implementasi pembelajaran aljabar, bukan standar TKA Indonesia.
+
+### 30.52.3 Verifikasi repositori dan batas pekerjaan
+- Materi dan catatan ini diterapkan pada `main`, lalu di-fetch ulang untuk verifikasi. Prompt audit tetap tidak diubah karena selaras.
+- Catatan terdahulu §30.49–§30.51 dan bagian lain ACUAN dipertahankan.
+- HTML sumber tidak diubah; tidak dibuat branch tambahan; tidak ada H5P, deployment, cloud provisioning, atau uji siswa/pilot.
+- Pertahankan status **LULUS AUDIT DESAIN** untuk SMP 2.4 revisi 2.1.
