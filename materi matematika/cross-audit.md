@@ -345,3 +345,13 @@ Nomor 2.4 Bentuk Aljabar adalah penempatan pedagogis yang disengaja sebagai fond
 | CA-007 Pythagoras | SMP 3.2 | Cek kewajaran kedua kaki diperjelas | `0b42d95d` |
 
 **Status akhir sesi:** audit silang tahap pertama selesai untuk seluruh 17 materi pada tingkat pemeriksaan lintas bab; **bukan** sertifikasi final bahwa setiap butir, skrip, dan aset seluruh 17 materi telah diuji ulang. Gerbang §12 tetap berlaku untuk audit final penuh.
+
+
+## 19. CA-008 — Fungsi dan barisan/deret
+- **Status:** KONSISTEN pada sambungan yang diperiksa.
+- **Risiko:** P2.
+- **Materi:** SMP 2.5 Fungsi; SMP 2.6 Barisan dan Deret; fondasi SMP 2.4 Bentuk Aljabar.
+- **Bukti:** fungsi menetapkan tepat satu output untuk setiap input dan membedakan domain/kodomain/range. Barisan adalah daftar suku menurut posisi n; deret adalah penjumlahan suku; aₙ adalah satu nilai suku dan Sₙ adalah jumlah suku pertama. Rumus aₙ dapat dipandang sebagai aturan posisi-ke-nilai, tetapi pola konkret dan beda tetap tetap menjadi dasar pembelajaran.
+- **Keputusan:** konsisten; tidak memaksakan formalisme fungsi sebagai prasyarat wajib untuk memulai pola konkret.
+- **Catatan bab:** blok CA-008 ditambahkan pada SMP 2.5 dan 2.6.
+
