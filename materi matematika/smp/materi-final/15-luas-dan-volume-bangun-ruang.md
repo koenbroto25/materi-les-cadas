@@ -366,3 +366,26 @@ Head-to-head pada Latihan 7 tersedia di §7 (dua cara sah, keputusan berdasarkan
 - 1.0 (31 Desember 2026): materi HTML dipetakan ulang; cakupan TKA volume dibedakan dari CP; contoh, latihan, transfer, dan audit ditambahkan.
 - 2.1 (31 Desember 2026): review LLM ulang meluruskan istilah pada limas (rusuk sisi tegak/tinggi sisi tegak dibedakan dari tinggi tegak; istilah garis pelukis tidak dipakai untuk rusuk limas) dan memperjelas bahwa rumus 1/3 adalah kesetaraan volume, bukan klaim tiga limas sembarang selalu dapat dirakit secara fisik menjadi prisma.
 - 2.0 (31 Desember 2026): audit substantif ulang independen. Verifikasi sumber: matriks Perka 047 sub-elemen Pengukuran diperiksa verbatim; IES/WWC 2021 Rec 2–3 diperiksa langsung; PDF CP/Panduan tidak dapat diakses ulang — dicatat jujur, mengikuti pembacaan terdokumentasi §30.38.1. Koreksi minor: pernyataan cek bola–tabung pada naskah guru ditulis hati-hati (2/3 tabung, bukan setengah). Penambahan: keenam contoh ditulis penuh dalam format DITANYAKAN–DIKETAHUI–Tiga Langkah dengan cek; tier D simulasi format TKA (Latihan 19–24: 4 PG + 2 PGK Kategori) dengan analisis pengecoh; strategi kelima “cek dimensi satuan”; kontra-contoh skala (hanya tinggi berubah ≠ k³) dan bola (diameter 8×); subbab konvensi π dan bentuk jawaban; spesifikasi visual; head-to-head dua cara pada soal yang sama; kisi-kisi dan batas kompleksitas ditambah bentuk respons dan butir; miskonsepsi ditambah kolom “mengapa salah”; naskah guru ditambah respons diharapkan; pemetaan butir per strategi memenuhi protokol §27.6. Seluruh butir dihitung ulang independen: 46 pemeriksaan lulus; tidak ada kesalahan hitung pada 1.0.
+
+### Cross-audit CA-002 — Konsistensi jalur konsep lintas materi (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P2 (tidak ditemukan konflik substansi pada sambungan yang diperiksa).
+- **Materi pembanding:** SMP 3.3 Kekongruenan dan Kesebangunan; SMP 3.5 Transformasi Geometri.
+- **Lokasi yang diperiksa:** §4.6 Skala dan satuan; §7 strategi; latihan 15 dan 22.
+- **Bukti dan analisis:** Bab menyatakan semua ukuran linear berubah dengan faktor k pada bangun sebangun → luas permukaan k² dan volume k³; jika hanya tinggi berubah, volume sebanding tinggi dan bukan k³. Ini konsisten dengan k² pada kesebangunan/dilatasi di bab 3.3 dan 3.5.
+- **Keputusan:** Pertahankan syarat bahwa k³ berlaku bila seluruh dimensi linear berubah proporsional.
+- **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
+- **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
+- **Commit:** dicatat pada log pusat `cross-audit.md`.
+
+
+### Cross-audit CA-003 — Konsistensi jalur konsep lintas materi (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P2 (tidak ditemukan konflik substansi pada sambungan yang diperiksa).
+- **Materi pembanding:** SMP 3.4 Jaring-Jaring Bangun Ruang.
+- **Lokasi yang diperiksa:** §4.1–4.4; luas alas, tinggi tegak, luas permukaan dan volume.
+- **Bukti dan analisis:** Bab 3.6 menggunakan luas alas dan tinggi tegak untuk volume prisma/limas, serta memisahkan luas permukaan sebagai jumlah bidang pembatas. Bab 3.4 membahas bentuk dan susunan bidang jaring-jaring; kedua bab saling melengkapi tanpa menukar luas permukaan dengan volume.
+- **Keputusan:** Pertahankan terminologi tinggi tegak, luas alas, dan satuan persegi/kubik.
+- **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
+- **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
+- **Commit:** dicatat pada log pusat `cross-audit.md`.
