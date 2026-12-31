@@ -1,6 +1,6 @@
 # CROSS-AUDIT MATEMATIKA SMP 1.1–4.2
 
-> **Status dokumen:** protokol kerja dan hasil audit silang tahap pertama; 17 materi telah diinventarisasi dan dibaca, jalur lintas bab prioritas telah diperiksa, serta temuan CA-001–CA-007 dicatat. Audit belum boleh dinyatakan selesai sampai seluruh gerbang §12 diverifikasi. Catatan P0 pada dokumen ini adalah **hipotesis risiko prioritas untuk diverifikasi**, bukan temuan kesalahan yang sudah terbukti. Setelah setiap pasangan/topik diaudit, hasil wajib dicatat pada dokumen materi yang dikomentari dan ditautkan kembali di log dokumen ini.
+> **Status dokumen:** protokol kerja dan hasil audit silang tahap pertama; 17 materi telah diinventarisasi dan dibaca, jalur lintas bab prioritas telah diperiksa, serta temuan CA-001–CA-008 dicatat. Audit belum boleh dinyatakan selesai sampai seluruh gerbang §12 diverifikasi. Catatan P0 pada dokumen ini adalah **hipotesis risiko prioritas untuk diverifikasi**, bukan temuan kesalahan yang sudah terbukti. Setelah setiap pasangan/topik diaudit, hasil wajib dicatat pada dokumen materi yang dikomentari dan ditautkan kembali di log dokumen ini.
 
 - Repository: https://github.com/koenbroto25/materi-les-cadas
 - Branch kerja: `main` saja
@@ -327,11 +327,11 @@ Nomor 2.4 Bentuk Aljabar adalah penempatan pedagogis yang disengaja sebagai fond
 ## 17. Catatan status dan cakupan pelaksanaan
 
 - Inventaris 17/17 materi final: **dibaca dan diperiksa pada tingkat lintas bab**.
-- Jalur lintas bab yang mendapat keputusan tertulis: CA-001, CA-002, CA-003, CA-004, CA-005, CA-006, CA-007.
+- Jalur lintas bab yang mendapat keputusan tertulis: CA-001 sampai CA-008.
 - Temuan konflik matematis P0 terkonfirmasi dari jalur yang diperiksa: **0**.
 - Temuan P1: CA-001 (kesalahan label di peta awal cross-audit, bukan pada materi final) dan CA-007 (cek kewajaran Pythagoras diperjelas).
 - Temuan P2: tidak ada konflik; sambungan yang diperiksa dinyatakan konsisten.
-- Setiap CA-001–CA-006 dicatat pada bab-bab yang terlibat; CA-007 dicatat pada SMP 3.2.
+- Setiap CA-001–CA-006 dan CA-008 dicatat pada bab-bab yang terlibat; CA-007 dicatat pada SMP 3.2.
 - Pemeriksaan ini adalah cross-review dokumenter atas isi, definisi, prasyarat, dan contoh representatif. **Tidak** mengklaim menjalankan ulang seluruh skrip, semua butir, semua aset gambar, atau uji siswa untuk 17 materi.
 - Klaim cakupan TKA dipertahankan sesuai atribusi dan batas akses sumber yang sudah tercatat pada setiap bab; CP, pedagogi, dan keputusan internal tidak dipakai sebagai pengganti kerangka TKA.
 - Batas proyek tetap: branch `main` saja; tidak mengubah HTML; tidak membuat H5P; tidak deploy; tidak provisioning cloud.
@@ -343,6 +343,7 @@ Nomor 2.4 Bentuk Aljabar adalah penempatan pedagogis yang disengaja sebagai fond
 | Koreksi peta penomoran dan CA-001 | SMP 1.1, 2.4, 2.1, 2.2, 2.3 + cross-audit | Peta dependensi diperbaiki; catatan langsung di bab | `49048edf`; `d4d15983`; `43b08346`; `c29b89a5`; `8faa1942`; `d0134a80` |
 | CA-005/006/002/003/004 catatan bab | SMP 1.1–1.3; 3.1–3.6; 4.1–4.2 | Sambungan konsep diperiksa; catatan ditempel pada bab terkait | `0de2bb1c`; `5e0b224e`; `f441d594`; `2da358b0`; `5063d3a1` |
 | CA-007 Pythagoras | SMP 3.2 | Cek kewajaran kedua kaki diperjelas | `0b42d95d` |
+| CA-008 Fungsi–barisan/deret | SMP 2.5 dan 2.6 | Pembedaan domain/input-output, posisi/suku, dan jumlah deret dicatat | `f2b7b649`; `c5a9bf06`; `66897de7` |
 
 **Status akhir sesi:** audit silang tahap pertama selesai untuk seluruh 17 materi pada tingkat pemeriksaan lintas bab; **bukan** sertifikasi final bahwa setiap butir, skrip, dan aset seluruh 17 materi telah diuji ulang. Gerbang §12 tetap berlaku untuk audit final penuh.
 
@@ -355,3 +356,22 @@ Nomor 2.4 Bentuk Aljabar adalah penempatan pedagogis yang disengaja sebagai fond
 - **Keputusan:** konsisten; tidak memaksakan formalisme fungsi sebagai prasyarat wajib untuk memulai pola konkret.
 - **Catatan bab:** blok CA-008 ditambahkan pada SMP 2.5 dan 2.6.
 
+
+
+## 20. Status penutupan screening awal P0-SCR
+
+| Screening | Hasil setelah cross-review | Referensi CA / status |
+|---|---|---|
+| P0-SCR-01 Bilangan → estimasi → rasio | Konsisten pada sambungan yang diperiksa | CA-005 — KONSISTEN |
+| P0-SCR-02 Rasio/laju → SPLDV/fungsi | Konsisten pada definisi rasio/unit rate/laju dan pemisahan aturan fungsi; pemeriksaan konteks soal secara menyeluruh masih dapat diperluas | CA-005, CA-008 — KONSISTEN pada bagian yang diperiksa |
+| P0-SCR-03 Aljabar → persamaan/pertidaksamaan/fungsi/barisan | Nomor kanonik dikoreksi; prasyarat simbolik dan pembedaan aturan posisi ditinjau | CA-001, CA-008 — KONSISTEN setelah koreksi register |
+| P0-SCR-04 Persamaan/pertidaksamaan → SPLDV | Urutan dan nomor kanonik dikoreksi; definisi sistem dan solusi tetap sesuai | CA-001 — KONSISTEN pada sambungan yang diperiksa |
+| P0-SCR-05 Fungsi → barisan/deret | Suku sebagai nilai pada posisi dibedakan dari fungsi umum dan jumlah deret | CA-008 — KONSISTEN |
+| P0-SCR-06 Sudut → Pythagoras → kesebangunan | Syarat siku-siku, hubungan sudut, dan kongruen/sebangun dibedakan | CA-006 — KONSISTEN |
+| P0-SCR-07 Pythagoras/jaring-jaring → pengukuran | Terminologi tinggi tegak dan batas jaring-jaring/volume ditinjau; cek kewajaran Pythagoras diperjelas | CA-003, CA-007 — KONSISTEN setelah revisi |
+| P0-SCR-08 Kesebangunan/dilatasi → skala luas/volume | Faktor panjang, luas k², volume k³, dan isometri dibedakan | CA-002 — KONSISTEN |
+| P0-SCR-09 Statistika → peluang | Frekuensi data, peluang teoretis, frekuensi relatif, dan harapan dibedakan | CA-004 — KONSISTEN |
+| P0-SCR-10 Label cakupan TKA/CP/pengayaan di seluruh 17 bab | Pemisahan dan atribusi dibaca pada setiap materi, tetapi audit ulang independen atas seluruh klaim sumber resmi per butir belum dilakukan | **BELUM DITUTUP** |
+| P0-SCR-11 Istilah/notasi/satuan/pembulatan seluruh bab | Istilah kunci pada jalur yang diperiksa konsisten; sweep global semua simbol, satuan, dan konvensi lintas 17 bab belum selesai | **BELUM DITUTUP** |
+
+**Kesimpulan:** screening P0-SCR-01–09 telah memperoleh keputusan lintas bab berdasarkan bagian yang diperiksa. P0-SCR-10 dan P0-SCR-11 tetap terbuka untuk audit global sumber resmi dan kamus istilah/notasi. Karena itu status yang tepat adalah **cross-audit tahap pertama selesai; audit final penuh belum selesai**.
