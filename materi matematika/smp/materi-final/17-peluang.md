@@ -506,3 +506,9 @@ Seluruh butir pemetaan dihitung ulang independen (lihat bukti pertanyaan 4). Hea
 - **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dapat ditelusuri.
 - **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
 - **Commit:** dicatat pada log pusat `cross-audit.md`.
+
+
+### Pemeriksaan siklus lanjutan — 31 Desember 2026
+- **Status:** PEMERIKSAAN TERARAH / PARTIAL — bukan acceptance final.
+- Contoh 1–8 diperiksa terarah: peluang 1/2, 3/8, 4/5, 9%; frekuensi relatif 0,48; harapan 20; spinner 1/4; sampel 0,70 vs 0,56. Latihan 9–27 dan transfer T1–T4 diperiksa pada rasio, komplemen, dan batas peluang. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang menyeluruh setiap butir.
+- **Batas:** butir yang tidak disebut eksplisit belum boleh dianggap dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
