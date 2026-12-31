@@ -361,3 +361,9 @@ Pemetaan butir (rutin/variasi/kontra/transfer per §27.6): gabung suku sejenis �
 - **Tindakan/revisi:** tidak ada perubahan matematika; catatan ini ditambahkan untuk menjaga keterlacakan lintas bab.
 - **Verifikasi:** file diambil dari branch `main` dan dibandingkan dengan ACUAN-UTAMA §30.32.8–§30.32.9 dan §30.52–§30.55.
 - **Commit:** dicatat pada log commit cross-audit.
+
+
+### Pemeriksaan siklus lanjutan — 31 Desember 2026
+- **Status:** PEMERIKSAAN TERARAH / PARTIAL — catatan ini tidak menggantikan audit ulang seluruh butir.
+- Pemeriksaan representatif: Contoh 2–6 (4x+10; 11x−15; −1; x+12; K=6x+6), latihan 9, 11–13, 15–20 dan substitusi cek. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang setiap butir 1–20.
+- **Batas:** contoh, latihan, transfer, opsi, dan kunci yang tidak disebut eksplisit belum boleh dianggap sudah dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
