@@ -518,3 +518,11 @@ Seluruh butir pemetaan dihitung ulang independen (lihat bukti pertanyaan 4). Hea
 - **Koreksi presisi:** klaim satu hasil sampel 100 lemparan yang lebih dekat ke 0,5 tidak boleh dipakai sendirian untuk menyimpulkan kestabilan umum. Redaksi kini memisahkan observasi pada data yang diberikan dari kecenderungan statistik umum, serta menyatakan bahwa ukuran sampel besar tidak menjamin setiap sampel lebih dekat.
 - **Hasil hitung:** A=7/10=0,70; B=56/100=0,56; jarak dari 0,5 masing-masing 0,20 dan 0,06. Perbandingan numerik benar.
 - **Status:** PASS setelah koreksi redaksi; seluruh contoh, latihan 1–27, dan transfer T1–T4 telah dicatat pada ledger item-level.
+
+
+### Acceptance konten item-level — 31 Desember 2026
+- **Ledger:** `materi matematika/ledger-item-level-17-materi.md`.
+- **Inventaris bab:** 8 contoh kerja; 27 latihan dengan 27 entri kunci; 2 PG; 1 PGK; 4 soal transfer.
+- **Pemeriksaan:** nomor latihan dan kunci cocok 1–27; perhitungan contoh/latihan diperiksa dari data soal; opsi PG/PGK (jika ada) dan stimulus diperiksa; soal transfer ditinjau sesuai domain, asumsi, satuan, dan kriteria jawaban terbuka.
+- **Hasil:** tidak ditemukan mismatch aritmetika/kunci pada bab ini. **CONTENT DESK ACCEPTANCE: PASS.** Ini bukan klaim uji siswa, rendering, atau CI.
+- **Batas visual:** aset pendukung yang dinyatakan belum diproduksi tetap berstatus aset produksi; butir yang ada dapat dijawab dari data teks pada naskah.
