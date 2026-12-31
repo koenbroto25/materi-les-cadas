@@ -68,7 +68,7 @@ Janji editorial **Pahami dahulu. Selesaikan dengan sederhana.**
 Identitas/cakupan; peta sumber; kelengkapan; definisi/notasi/domain; prosedur; prasyarat/diagnostik; naskah guru; batas kompleksitas; strategi/alternatif; variasi soal; keputusan revisi; status/gap. Isi PASS/PARTIAL/FAIL/BLOCKED dengan bukti.
 
 ## Gerbang tindakan
-Revisi materi target menjadi satu naskah mandiri. Jangan mengubah HTML sumber, membuat branch lain, membuat H5P, deploy, provisioning cloud, atau mengklaim pilot. Fetch ulang materi dan prompt dari \`main\`, verifikasi isi, 6 contoh, 18 latihan/kunci, 4 transfer, status dan commit. Catat pada §30.36 dokumen acuan utama.
+Revisi materi target menjadi satu naskah mandiri. Jangan mengubah HTML sumber, membuat branch lain, membuat H5P, deploy, provisioning cloud, atau mengklaim pilot. Fetch ulang materi dan prompt dari \`main\`, verifikasi isi, 6 contoh, 18 latihan/kunci, 4 transfer, status dan commit. Catat pada §30.56 dokumen acuan utama.
 
 ## Riwayat
 Versi 1.0 — 30 Desember 2026.
