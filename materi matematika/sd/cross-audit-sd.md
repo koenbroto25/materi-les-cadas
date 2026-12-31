@@ -534,3 +534,57 @@ Metode: **NON-BLIND CROSS-CHECK**. Naskah beserta kunci sudah terlihat. Pemeriks
 - Tidak ada temuan matematika kritis pada item yang diperiksa.
 - Status ini tidak mensertifikasi tampilan visual file HTML sumber, aksesibilitas, atau hasil belajar siswa.
 - Kedua materi dapat diberi status **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis pada snapshot ini; status acceptance keseluruhan 15 materi tetap HOLD sampai seluruh materi dan stimulus visual direkonsiliasi.
+
+
+## 20. Audit item-level terperinci — materi 03–04
+
+Metode: **NON-BLIND CROSS-CHECK**. Naskah dan kunci tersedia selama pemeriksaan.
+
+### 20.1 Materi 03 — Relasi bentuk pecahan
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 03-C1 | 3/4 = 75/100 = 0,75 = 75% | Konsisten |
+| 03-C2 | 0,4 = 4/10 = 2/5 = 40% | Konsisten |
+| 03-C3 | 35% = 35/100 = 7/20 | Konsisten |
+| 03-C4 | 3/8 = 0,375 = 37,5% | Konsisten |
+| 03-C5 | 1/3 = 0,333…; 0,33 hanya pembulatan dua desimal | Konsisten |
+| 03-L1 | 7/10 = 0,7 = 70% | Konsisten |
+| 03-L2 | 0,25 = 25/100 = 1/4 = 25% | Konsisten |
+| 03-L3 | 60% = 60/100 = 3/5 = 0,6 | Konsisten |
+| 03-L4 | 3/5 = 0,6 = 60% | Konsisten |
+| 03-L5 | 0,08 = 8/100 = 8% | Konsisten |
+| 03-L6 | 1/3 ≠ 0,33; relasi tepatnya 1/3=0,333… dan 1/3≈0,33 | Konsisten |
+| 03-L7 | 9/4 = 2 sisa 1 = 2 1/4 | Konsisten; pendukung |
+| 03-T1 | 3/8 = 37,5%; hasil desimal berhingga karena 8=2³ | Konsisten |
+| 03-T2 | 1/3×100%=33 1/3%; tidak dapat dinyatakan sebagai persen desimal berhingga yang eksak | Konsisten |
+| 03-T3 | 0,5=0,5; 0,5%=0,005; nilai 0,5 seratus kali nilai 0,5% | Konsisten |
+| 03-T4 | 125%=125/100=1,25>1 | Konsisten; pendukung |
+
+**Temuan:** tidak ditemukan kesalahan konversi atau penggunaan tanda sama dengan/pendekatan pada butir yang diperiksa. Batas materi membedakan konversi inti dari pecahan campuran dan persen di atas 100% yang diberi label pendukung.
+
+### 20.2 Materi 04 — Operasi bilangan cacah
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 04-CA | 24×15 = 24×(10+5) = 240+120 = 360 | Konsisten |
+| 04-CB | 156÷12=13; 12×13=156 | Konsisten |
+| 04-CC | 48=7×6+6; 0≤6<7 | Konsisten |
+| 04-CD | 48−6×5+12÷3 = 48−30+4 = 22 | Konsisten |
+| 04-CE | 28+36+32=96; 96×3=288; 288÷24=12 | Konsisten |
+| 04-L1 | 3.485+2.769=6.254 | Konsisten |
+| 04-L2 | 8.000−3.675=4.325 | Konsisten |
+| 04-L3 | 36×24 = 36×20 + 36×4 = 864 | Konsisten |
+| 04-L4 | 936÷18=52; 52×18=936 | Konsisten |
+| 04-L5 | 125=8×15+5; sisa 5<8 | Konsisten |
+| 04-L6 | 72−8×6+45÷5 = 72−48+9 = 33 | Konsisten |
+| 04-L7 | 17×24=408; 408=16×25+8; sisa 8<16 | Konsisten |
+
+**Temuan:** kelima contoh terbimbing dan tujuh latihan cocok dengan operasi, urutan operasi, serta identitas pembagian bersisa. Tidak ditemukan kesalahan hitung atau kunci pada item yang diperiksa. Klaim provenance HTML sumber mentah tetap belum tersertifikasi, sebagaimana dinyatakan dalam naskah.
+
+### 20.3 Kesimpulan batch 03–04
+
+- Materi 03: 5 contoh, 7 latihan, dan 4 transfer diperiksa; hasil matematika konsisten.
+- Materi 04: 5 contoh terbimbing dan 7 latihan diperiksa; seluruh hitungan/kunci konsisten.
+- Status matematika tertulis: **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk item yang tercantum.
+- Belum menjadi pengesahan visual/provenance sumber atau uji siswa; acceptance keseluruhan tetap HOLD.
