@@ -294,7 +294,7 @@ Catatan bentuk soal: kerangka resmi mengenal soal tunggal dan soal grup; butir 7
 | 4. Definisi/notasi/domain | PASS | Domain bilangan asli positif konsisten; 1 bukan prima; KPK didefinisikan sebagai kelipatan persekutuan positif terkecil. |
 | 5. Prosedur | PASS | Tiap contoh memuat pahami→model→langkah→cek→jawaban; exemplar tiga tahap tersedia. |
 | 6. Prasyarat | PASS | Empat tingkat prasyarat + diagnostik + remediasi. |
-| 7. Penjelasan siswa | PASS | Naskah guru dengan pertanyaan pemandu, respons diharapkan, dan koreksi. |
+| 7. Penjelasan murid | PASS | Naskah guru dengan pertanyaan pemandu, respons diharapkan, dan koreksi. |
 | 8. Batas kompleksitas | PASS | Tabel per dimensi memisahkan resmi/CP/desain/pengayaan. |
 | 9. Strategi | PASS | Head-to-head dua masalah; syarat, kontra-contoh, dan keputusan metode utama/alternatif/tips. |
 | 10. Variasi | PASS | Rutin, konteks dua jenis (KPK vs FPB; FPB-jumlah vs FPB-ukuran), batas (fase awal, relatif prima, tiga bilangan), transfer (analisis kesalahan, dualitas). |
@@ -331,4 +331,4 @@ Cek anti-ambigu: semua angka berlabel, skala jarak konsisten, asumsi konteks ter
 
 ## Riwayat revisi
 - 0.1: draf awal versi pendek (101 baris) — definisi, 5 contoh, 12 latihan, status audit internal v1.0 (§30.29 dokumen induk).
-- 2.0 (31 Desember 2026): audit substantif ulang atas permintaan pemilik materi. Naskah diperdalam: struktur Three-Step Solutive Learning, naskah guru dengan respons siswa, prasyarat/diagnostik, 2 contoh baru (fase awal berbeda; identitas FPB×KPK), 8 latihan baru termasuk bentuk resmi kategori/MCMA dan subjenis FPB-ukuran, pembahasan penuh seluruh kunci, miskonsepsi dengan diagnosis-remediasi, head-to-head strategi, batas kompleksitas per dimensi, kisi-kisi per butir, spesifikasi visual, dan kartu audit. Seluruh 7 contoh + 20 latihan diverifikasi ulang independen; tidak ditemukan kesalahan hitung/kunci pada versi 1.0. HTML sumber tidak diubah; pekerjaan pada branch `main`.
+- 2.0 (31 Desember 2026): audit substantif ulang atas permintaan pemilik materi. Naskah diperdalam: struktur Three-Step Solutive Learning, naskah guru dengan respons murid, prasyarat/diagnostik, 2 contoh baru (fase awal berbeda; identitas FPB×KPK), 8 latihan baru termasuk bentuk resmi kategori/MCMA dan subjenis FPB-ukuran, pembahasan penuh seluruh kunci, miskonsepsi dengan diagnosis-remediasi, head-to-head strategi, batas kompleksitas per dimensi, kisi-kisi per butir, spesifikasi visual, dan kartu audit. Seluruh 7 contoh + 20 latihan diverifikasi ulang independen; tidak ditemukan kesalahan hitung/kunci pada versi 1.0. HTML sumber tidak diubah; pekerjaan pada branch `main`.
