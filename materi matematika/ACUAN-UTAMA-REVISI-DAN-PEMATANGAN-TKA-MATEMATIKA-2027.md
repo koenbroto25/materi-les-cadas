@@ -3859,3 +3859,25 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 - Status: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL**, setelah koreksi terminologi geometri.
 - Status ini merupakan desk review dan pemeriksaan konsistensi matematis; hasil 104/39 yang diklaim dalam laporan tidak diperlakukan sebagai pengujian ulang independen sesi ini.
 - Materi dan ACUAN diperbarui pada branch `main` saja. Tidak dibuat branch lain; prompt audit dan HTML sumber tidak diubah; tidak ada H5P, deployment, cloud provisioning, atau uji siswa.
+
+
+## 30.47 Audit SD 3.1 — Penyajian Data (31 Desember 2026)
+
+### 30.47.1 Hasil audit dan keputusan
+- Materi final: `materi matematika/sd/materi-final/14-penyajian-data.md`, versi 3.0; diterapkan pada branch `main` dari naskah revisi yang diserahkan pemilik materi.
+- Prompt audit `materi matematika/sd/prompt-audit/14-prompt-audit-penyajian-data.md` diperiksa pada `main`; mandat, hierarki sumber, delapan pertanyaan, kartu 12 komponen, fokus khusus bab, dan batas tindakan selaras dengan standar audit aktif. Prompt tidak perlu diubah.
+- Status: **LULUS AUDIT DESAIN**. Materi memuat enam contoh kerja dan 20 latihan beserta kunci; delapan pertanyaan audit dan 12 komponen kartu audit dinyatakan PASS dalam naskah. Klaim 30 pemeriksaan hitung berasal dari laporan audit eksternal yang diserahkan pemilik materi; sesi pembaruan repositori ini memeriksa konsistensi isi dan sampel aritmetika, bukan menjalankan ulang seluruh skrip pemeriksaan tersebut.
+- Gap substantif versi 2.0 yang ditutup: representasi pola respons contoh resmi (PGK Kategori dan PGK MCMA) belum terwakili; batas bab belum memasukkan pembacaan sajian yang termasuk cakupan penyajian; kisi-kisi belum mencantumkan bentuk respons dan rujukan butir; pola cepat belum menyatakan alternatif dan batas pemakaian. Versi 3.0 menambahkan Contoh 6 dan Latihan 19–20 berlabel adaptasi pola resmi, memperjelas batas bab, memperbarui kisi-kisi, dan melengkapi strategi.
+- Pemeriksaan isi sesi ini: aritmetika Contoh 1–6 dan kunci Latihan 1–20 yang tampil konsisten; termasuk total piktogram Contoh 6 (10+8+3=21), Latihan 19 (total 50; selisih 10), dan Latihan 20 (hanya pernyataan 1 dan 2 benar; total 28). Satu kekurangan editorial pada kalimat pembukaan murid diperbaiki saat penerapan: frasa tidak gramatikal “apa kalian, semua tercampur” diganti menjadi “yang masih tercampur”.
+
+### 30.47.2 Sumber dan batas verifikasi
+- **Perka BSKAP 047/H/AN/2025 dan portal TKA SD:** matriks Data serta contoh soal resmi diperiksa. Matriks mencantumkan “Penyajian data (gambar, piktogram, diagram batang, dan tabel frekuensi)” serta “Pengambilan informasi dan penggunaan data”. Portal memperlihatkan pola PGK Kategori (Benar/Salah per pernyataan) dan PGK MCMA (memilih semua pernyataan yang benar); contoh resmi yang diperiksa mencakup diagram batang, piktogram, dan tabel. <https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/>.
+- **IES/WWC 2007:** Recommendation 3 (menggabungkan grafik dengan deskripsi verbal) dan Recommendation 4 (menghubungkan representasi abstrak dan konkret) sesuai dengan cara sumber digunakan dalam materi. <https://ies.ed.gov/ncee/wwc/PracticeGuide/1>.
+- **IES/WWC 2021:** Recommendation 2–3 digunakan sebagai dukungan bahasa matematika dan representasi; bukan norma TKA Indonesia. <https://ies.ed.gov/ncee/wwc/PracticeGuide/26>.
+- **CP Fase B/C dan Panduan 2025:** rumusan Fase B yang digunakan dalam naskah merujuk salinan resmi yang dicatat pada materi. Rumusan Fase C dipakai sebagai konteks perkembangan berdasarkan catatan terdokumentasi §30.31.2; unduhan ulang PDF Kepka 046 dan Panduan 2025 gagal pada audit ini. Karena CP/panduan tidak digunakan sebagai batas cakupan TKA, keterbatasan tersebut nonkritis dan dinyatakan terbuka.
+- Aset visual terpisah belum dibuat; stimulus data/legenda/skala pada contoh dan latihan disediakan di dalam teks. Tidak ada klaim pilot siswa atau efektivitas empiris.
+
+### 30.47.3 Verifikasi repositori dan batas pekerjaan
+- Materi v3.0 diterapkan ke `main`; prompt audit 14 tetap tidak berubah karena sudah selaras.
+- HTML sumber tidak diubah. Tidak dibuat branch lain; tidak ada H5P, deployment, cloud provisioning, atau uji siswa.
+- Pertahankan status **LULUS AUDIT DESAIN** untuk SD 3.1 versi 3.0. Aset visual terpisah dapat dibuat pada tahap produksi dan bukan prasyarat kelulusan desain naskah.
