@@ -338,3 +338,9 @@ Pemeriksaan langsung sumber pada 31 Desember 2026:
 - **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
 - **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
 - **Commit:** dicatat pada log pusat `cross-audit.md`.
+
+
+### Pemeriksaan siklus lanjutan — 31 Desember 2026
+- **Status:** PEMERIKSAAN TERARAH / PARTIAL — catatan ini tidak menggantikan audit ulang seluruh butir.
+- Pemeriksaan representatif: Contoh 2 (19,6×12.750=249.900), Contoh 3 (228.000≤xy≤260.000), Contoh 5 (397.600 eksak; batas atas 399.000), latihan 7, 9–10, 13, 16–17, dan transfer 1–3. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang setiap butir 1–18.
+- **Batas:** contoh, latihan, transfer, opsi, dan kunci yang tidak disebut eksplisit belum boleh dianggap sudah dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
