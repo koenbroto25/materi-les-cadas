@@ -4115,3 +4115,69 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 - Materi revisi 2.1 dan catatan ini diterapkan serta di-fetch ulang dari `main`; prompt tetap.
 - Tidak ada perubahan HTML, branch tambahan, H5P, deployment, cloud provisioning, atau uji siswa/pilot.
 - Klaim 65 pemeriksaan berasal dari laporan audit eksternal; pemeriksaan repositori sesi ini terbatas pada 26 pemeriksaan terarah.
+
+## 30.58 Audit substantif ulang SMP 3.3 — Kekongruenan dan Kesebangunan (31 Desember 2026)
+
+- Materi: `smp/materi-final/12-kekongruenan-dan-kesebangunan.md`, revisi 1.1, diterapkan pada `main`.
+- Audit mencakup definisi kongruen/sebangun, korespondensi titik, SSS/SAS/ASA/AAS, AA/SSS/SAS untuk kesebangunan, batas SSA, faktor skala dan luas (k^2), serta head-to-head proporsi vs faktor skala.
+- Materi memuat 6 contoh, 18 latihan berkunci, 4 transfer. Catatan patch/laporan yang diserahkan menyatakan 29 pemeriksaan matematis independen lulus; angka tersebut diatribusikan ke laporan pembuat patch, bukan klaim skrip dijalankan ulang penuh pada sesi ini.
+- Prompt audit diperbarui agar hasil dan gap dicatat pada §30.58. PDF modul kesebangunan tidak berhasil diverifikasi ulang dalam laporan sumber; status akses dipertahankan secara jujur.
+
+## 30.59 Audit substantif ulang SMP 3.5 — Transformasi Geometri (31 Desember 2026)
+
+- Materi: `smp/materi-final/14-transformasi-geometri.md`, revisi 2.1; basis substantif berasal dari materi/patch v2.0 yang diserahkan.
+- Cakupan transformasi tunggal, pusat selain O melalui koordinat relatif, invariant gerak kaku/dilatasi, (k) negatif, luas (k^2), 8 contoh, 27 latihan berkunci, dan 4 transfer.
+- Laporan patch menyatakan hitung ulang independen atas 8 contoh, 27 latihan, dan 4 transfer tanpa kesalahan hitung/kunci pada versi sebelumnya. Review LLM sesi ini membetulkan salah ketik koordinat pada pembahasan Latihan 19: bayangan yang benar adalah ((-4,6)), bukan ((-4,3)); (k=2) tetap benar.
+- Prompt audit diperbarui agar hasil dan gap dicatat pada §30.59. Tidak ada klaim pilot siswa atau efektivitas empiris.
+
+## 30.60 Audit ulang SMP 3.1 — Sudut (31 Desember 2026)
+
+- Materi: `smp/materi-final/10-sudut.md`, revisi 1.1.
+- Pemeriksaan meliputi pasangan sudut pada garis berpotongan, relasi pada garis sejajar-transversal dengan syarat kesejajaran dinyatakan, jumlah sudut segitiga, 6 contoh, 18 latihan berkunci, dan 4 transfer.
+- Nilai numerik pada contoh dan latihan yang ditinjau konsisten dengan relasi sudut yang dinyatakan. Status LULUS AUDIT DESAIN dipertahankan sebagai desk review; tidak ada klaim uji siswa.
+- Prompt audit diperbarui agar hasil dan gap dicatat pada §30.60.
+
+## 30.61 Audit ulang SMP 3.2 — Teorema Pythagoras (31 Desember 2026)
+
+- Materi: `smp/materi-final/11-teorema-pythagoras.md`, revisi 2.0.
+- Cakupan dibatasi pada segitiga siku-siku, hipotenusa, pencarian sisi, tripel, diagonal/jarak, satuan, dan bentuk akar eksak. Materi memuat 6 contoh, 22 latihan berkunci, dan 4 transfer.
+- Dokumen menyatakan seluruh hitungan contoh, latihan, dan transfer diperiksa ulang secara independen. Review sesi ini mengonfirmasi struktur cakupan dan kunci utama yang ditinjau; tidak mengklaim skrip lengkap dijalankan ulang.
+- Prompt audit diperbarui agar hasil dan gap dicatat pada §30.61.
+
+## 30.62 Audit ulang SMP 3.4 — Jaring-Jaring Bangun Ruang (31 Desember 2026)
+
+- Materi: `smp/materi-final/13-jaring-jaring-bangun-ruang.md`, revisi 2.0.
+- Koreksi geometri utama dipertahankan: selimut kerucut berupa juring, bukan selalu setengah lingkaran; prisma segiempat tidak otomatis balok; dan jumlah bidang yang tepat belum cukup untuk menjamin susunan merupakan jaring-jaring sah.
+- Materi memuat 6 contoh, 20 latihan berkunci, dan 4 transfer. Laporan materi menyatakan pemeriksaan manual serta 18 pemeriksaan eksak otomatis lulus; angka pemeriksaan otomatis diatribusikan pada laporan yang diserahkan.
+- Prompt audit diperbarui agar hasil dan gap dicatat pada §30.62.
+
+## 30.63 Audit ulang SMP 3.6 — Luas dan Volume Bangun Ruang (31 Desember 2026)
+
+- Materi: `smp/materi-final/15-luas-dan-volume-bangun-ruang.md`, revisi 2.1.
+- Pemisahan cakupan dipertahankan: volume prisma, limas, dan bola sebagai inti eksplisit TKA; luas permukaan serta tabung/kerucut sebagai konteks pendukung CP.
+- Materi memuat 6 contoh, 24 latihan berkunci, dan 4 transfer. Laporan audit yang diserahkan mencatat 46 pemeriksaan; tidak dinyatakan bahwa seluruh skrip eksternal dijalankan ulang pada sesi ini.
+- Review LLM sesi ini memperjelas dua hal: (1) (V_{limas}=rac13 L_{alas}t) adalah hubungan volume dengan prisma sepadan, bukan klaim tiga limas sembarang selalu dapat disusun secara fisik menjadi prisma; (2) pada limas, rusuk sisi tegak/tinggi sisi tegak dibedakan dari tinggi tegak. Istilah garis pelukis tidak digunakan untuk rusuk limas; istilah itu dipertahankan untuk kerucut.
+- Prompt audit diperbarui agar hasil dan gap dicatat pada §30.63.
+
+## 30.64 Audit ulang SMP 4.1 — Statistika (Pengolahan Data) (31 Desember 2026)
+
+- Materi: `smp/materi-final/16-statistika-pengolahan-data.md`, revisi 2.1.
+- Materi memuat 8 contoh, 25 latihan berkunci, dan 4 transfer; cakupan mencakup perumusan pertanyaan, empat representasi, mean/median/modus/range, tabel frekuensi, perbandingan kelompok, pencilan, serta mean terkonteks.
+- Laporan audit yang diserahkan menyatakan 134 pemeriksaan matematis lulus. Review LLM sesi ini menemukan ketidakcocokan pada analisis pengecoh D20: uraian menyebut rata-rata kategori 6 sebagai opsi A, padahal opsi A bernilai 5. Stimulus D20 diperbaiki menjadi frekuensi 4×2, 6×5, 8×3; mean berbobot (62/10=6{,}2), sedangkan rata-rata kategori (6{,}0) kini menjadi pengecoh B. Kunci C dihitung ulang.
+- Prompt audit diperbarui agar hasil dan gap dicatat pada §30.64.
+
+## 30.65 Audit ulang SMP 4.2 — Peluang (31 Desember 2026)
+
+- Materi: `smp/materi-final/17-peluang.md`, revisi 2.0.
+- Cakupan membedakan peluang teoretis, frekuensi relatif, dan frekuensi harapan; syarat hasil dasar sama mungkin; komplemen; batas inferensi sampel; dan alat tidak seimbang. Materi memuat 8 contoh, 27 latihan berkunci, dan 4 transfer.
+- Laporan materi menyatakan 59 pemeriksaan independen lulus. Angka tersebut diatribusikan pada laporan yang diserahkan; skrip lengkap tidak dijalankan ulang pada sesi ini. Review LLM sesi ini tidak menemukan kesalahan hitung pada butir-butir utama yang ditinjau.
+- Prompt audit diperbarui agar hasil dan gap dicatat pada §30.65.
+
+## 30.66 Rekonsiliasi batch review LLM SMP 3.1–4.2 dan patch terkait (31 Desember 2026)
+
+- Delapan materi SMP 3.1–4.2 diperbarui pada branch `main` dari berkas yang diserahkan; koreksi review sesi ini dicatat pada revisi materi terkait di §30.59, §30.63, dan §30.64.
+- Prompt audit untuk SMP 3.1–4.2 disinkronkan ke nomor catatan aktif §30.58–§30.65. Prompt 2.3, 2.5, dan 2.6 juga disinkronkan ke §30.55–§30.57.
+- Patch Fungsi v2.0 yang diserahkan tidak diterapkan ulang karena materi `08-fungsi.md` di `main` sudah berada pada revisi 2.1 dengan blob berbeda dari basis patch; tidak ada perubahan isi Fungsi pada batch ini.
+- Patch 3.3 dan 3.5 tidak diterapkan mentah sebagai patch terpisah karena materi lengkap revisi yang diserahkan telah menjadi sumber pembaruan; catatan auditnya dinormalisasi menjadi §30.58 dan §30.59 agar tidak bertabrakan pada nomor §30.58.
+- HTML sumber tidak diubah. Tidak dibuat branch lain, H5P, deployment, atau cloud provisioning. Uji siswa/pilot tidak menjadi gerbang audit desain.
+- Verifikasi akhir wajib mencocokkan materi, prompt, dan catatan ini dari `main`; klaim angka pemeriksaan eksternal tetap dibedakan dari pemeriksaan yang dilakukan pada sesi ini.
