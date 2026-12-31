@@ -2,6 +2,7 @@
 ## Pedoman Universal Produksi Pembelajaran Digital Matematika Les Cadas
 
 - **Status:** Standar induk wajib dibaca sebelum merancang, menulis, membuat, menguji, atau memperbarui paket pembelajaran digital untuk setiap bab.
+- **Status audit AI:** CHANGES_REQUESTED — audit 1 Januari 2027 menemukan gap substantif pada cakupan universal lintas mata pelajaran dan konsistensi struktur; lihat hasil audit dalam percakapan.
 - **Versi:** 2.2
 - **Tanggal:** 31 Desember 2026
 - **Bahasa:** Indonesia.
