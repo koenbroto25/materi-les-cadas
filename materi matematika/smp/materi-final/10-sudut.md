@@ -393,3 +393,14 @@ Setiap nilai dihitung ulang dengan relasi sudut relevan pada 31 Desember 2026:
 ## Riwayat revisi
 1.0 — 31 Desember 2026: unit mandiri diperluas dari HTML; diagnostik, contoh, latihan, transfer, dan audit ditambahkan.
 1.1 — 31 Desember 2026: audit final ini — notasi derajat diperbaiki (LaTeX rusak pada Contoh 2, 4, 5 diganti teks derajat); seluruh contoh diberi label Ditanyakan–Diketahui–tiga langkah–Cek; diagram transversal dan tabel pasangan 8 sudut dengan definisi posisi ditambahkan (§4.2); kesejajarannya dinyatakan eksplisit pada Contoh 4 serta Latihan 4, 8, 9, 12, 14 (sesuai aturan “jangan menyimpulkan sejajar dari gambar”); head-to-head strategi pada soal sama dan verifikasi item-level ditambahkan; riset diperbarui dengan sumber terverifikasi (Perka hlm. 23, CP Fase D via Panduan, WWC PG16).
+
+### Cross-audit CA-006 — Konsistensi jalur konsep lintas materi (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P2 (tidak ditemukan konflik substansi pada sambungan yang diperiksa).
+- **Materi pembanding:** SMP 3.2 Pythagoras; SMP 3.3 Kekongruenan dan Kesebangunan.
+- **Lokasi yang diperiksa:** §1–§4; sudut siku-siku, hubungan sudut garis, jumlah sudut segitiga.
+- **Bukti dan analisis:** Sudut siku-siku diidentifikasi sebagai 90° dan hubungan sudut pada garis sejajar mensyaratkan informasi sejajar; jumlah sudut segitiga 180° menjadi bekal identifikasi segitiga siku-siku dan korespondensi sudut. Tidak ditemukan klaim bahwa gambar yang tampak sejajar cukup sebagai bukti.
+- **Keputusan:** Pertahankan larangan menyimpulkan kesejajaran hanya dari rupa diagram.
+- **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
+- **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
+- **Commit:** dicatat pada log pusat `cross-audit.md`.
