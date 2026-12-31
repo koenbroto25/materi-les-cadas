@@ -444,3 +444,11 @@ Skor 0–2 per dimensi: ketepatan, langkah, efisiensi, jenjang, prasyarat, batas
 - **Status:** PEMERIKSAAN TERARAH / PARTIAL — bukan acceptance final.
 - Contoh 1–8 diperiksa terarah: mean 7,6; median tabel frekuensi 75; mean kelompok 9,6; telur tambahan besar+sedang. Latihan 7–18 dan PG/PGK 19–25 diperiksa khusus pada mean berfrekuensi, median genap, tie tren, dan opsi D25; hasil konsisten dengan revisi 2.1. Belum merupakan penghitungan ulang menyeluruh setiap butir.
 - **Batas:** butir yang tidak disebut eksplisit belum boleh dianggap dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
+
+
+### Acceptance konten item-level — 31 Desember 2026
+- **Ledger:** `materi matematika/ledger-item-level-17-materi.md`.
+- **Inventaris bab:** 8 contoh kerja; 25 latihan dengan 25 entri kunci; 5 PG; 2 PGK; 4 soal transfer.
+- **Pemeriksaan:** nomor latihan dan kunci cocok 1–25; perhitungan contoh/latihan diperiksa dari data soal; opsi PG/PGK (jika ada) dan stimulus diperiksa; soal transfer ditinjau sesuai domain, asumsi, satuan, dan kriteria jawaban terbuka.
+- **Hasil:** tidak ditemukan mismatch aritmetika/kunci pada bab ini. **CONTENT DESK ACCEPTANCE: PASS.** Ini bukan klaim uji siswa, rendering, atau CI.
+- **Batas visual:** aset pendukung yang dinyatakan belum diproduksi tetap berstatus aset produksi; butir yang ada dapat dijawab dari data teks pada naskah.
