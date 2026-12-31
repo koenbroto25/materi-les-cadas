@@ -3881,3 +3881,32 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 - Materi v3.0 diterapkan ke `main`; prompt audit 14 tetap tidak berubah karena sudah selaras.
 - HTML sumber tidak diubah. Tidak dibuat branch lain; tidak ada H5P, deployment, cloud provisioning, atau uji siswa.
 - Pertahankan status **LULUS AUDIT DESAIN** untuk SD 3.1 versi 3.0. Aset visual terpisah dapat dibuat pada tahap produksi dan bukan prasyarat kelulusan desain naskah.
+
+
+## 30.48 Audit SD 3.2 — Interpretasi Data (31 Desember 2026)
+
+### 30.48.1 Hasil audit dan keputusan
+- Materi final: `materi matematika/sd/materi-final/15-interpretasi-data.md`, versi 3.0; diterapkan pada branch `main` dari naskah revisi yang diserahkan pemilik materi.
+- Prompt audit `materi matematika/sd/prompt-audit/15-prompt-audit-interpretasi-data.md` diperiksa pada `main`; hierarki sumber, standar editorial, alur Three-Step Solutive Learning, delapan pertanyaan audit, kartu 12 komponen, fokus khusus bab, dan batas tindakan selaras dengan standar aktif. Prompt tidak perlu diubah.
+- Status: **LULUS AUDIT DESAIN**. Naskah memuat enam contoh, 21 latihan berkunci, empat tugas transfer, diagnostik adaptif, kisi-kisi bentuk respons, batas kompleksitas, dan audit desain 8 pertanyaan/12 komponen. Laporan audit eksternal menyatakan 76 pemeriksaan pada versi 3.0 lulus; hasil tersebut dicatat sebagai klaim laporan eksternal, bukan eksekusi ulang skrip oleh sesi pembaruan repositori ini.
+- Pemeriksaan matematika sesi ini mencocokkan jawaban numerik utama: Contoh 1 (25−18=7), Contoh 2 (9 simbol × 3=27), Contoh 3 (total 60, bukan 50), Contoh 4 (nilai 15,25,20,30,10; total 100; selisih berurutan 10,5,10,20), Latihan 1–5, 7–15, 18–21, dan empat transfer. Tidak ditemukan salah hitung pada butir-butir tersebut.
+- Dua klarifikasi dilakukan saat penerapan: (1) Latihan 7 sebelumnya menyebut “foto” tetapi tidak menyertakan gambar; stimulus diganti menjadi gambar simbol dua kelompok yang jelas terpisah agar tidak ada kemungkinan siswa terhitung dua kali. (2) Contoh 6 menyebut nilai tertinggi dari tiga hari sebagai “acuan konservatif”; istilah itu terlalu kuat karena catatan tiga hari tidak menjamin kebutuhan berikutnya tidak lebih tinggi. Redaksi diubah menjadi “acuan awal sementara” dan batas prediksinya ditegaskan.
+- Klaim pada §16 tentang versi 2.0 diperjelas: 5 contoh dan 18 latihan versi 2.0 tidak memiliki kesalahan hitung; 76 pemeriksaan versi 3.0 dilaporkan oleh audit eksternal.
+
+### 30.48.2 Sumber dan status verifikasi
+- **Portal resmi Pusmendik Kerangka TKA SD/MI:** diperiksa langsung. Matriks Data mencantumkan gambar, piktogram, diagram batang, tabel frekuensi, serta pengambilan informasi dan penggunaan data. Contoh publik No. 6 dan No. 7 keduanya berformat PGK Kategori (Benar/Salah); No. 6 menggunakan diagram batang perpustakaan dengan pernyataan nilai/total/perubahan antarhari, sedangkan No. 7 menggunakan piktogram buku dan perbandingan jumlah. <https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/>.
+- **Perka BSKAP 047/H/AN/2025:** PDF tidak berhasil diambil ulang pada audit yang dilaporkan; klaim cakupan ditopang matriks portal resmi, bukan kutipan langsung PDF.
+- **CP Fase B/C dan Panduan Matematika 2025:** unduhan PDF resmi tidak berhasil pada audit yang dilaporkan. Rumusan fase digunakan sebagai konteks perkembangan berdasarkan rekonsiliasi terdokumentasi §30.31; tidak dijadikan batas maksimum TKA dan tidak diklaim sebagai kutipan baru yang diverifikasi langsung.
+- **IES/WWC 2007:** Recommendation 3 adalah menggabungkan grafik dengan deskripsi verbal; Recommendation 4 adalah menghubungkan representasi abstrak dan konkret. Keduanya cocok dengan pemakaian sumber sebagai dukungan desain. <https://ies.ed.gov/ncee/wwc/PracticeGuide/1>.
+- **IES/WWC 2021:** Recommendation 2 (Mathematical Language), 3 (Representations), dan 5 (Word Problems) sesuai dengan uraian materi; panduan ditujukan untuk K–6. <https://ies.ed.gov/ncee/wwc/PracticeGuide/26>.
+- **IES/WWC 2012:** Recommendation 3 pada *Improving Mathematical Problem Solving in Grades 4 Through 8* memang berjudul “Teach students how to use visual representations”; panduan menyebut tabel, grafik, dan diagram. Ini dukungan pedagogi, bukan norma TKA Indonesia. <https://ies.ed.gov/ncee/wwc/PracticeGuide/16>.
+
+### 30.48.3 Status dan batas pekerjaan
+- Delapan pertanyaan audit dan 12 komponen kartu audit tetap PASS pada naskah, dengan pengecualian nonkritis akses PDF Perka/CP/Panduan yang dijelaskan terbuka.
+- Stimulus visual terpisah belum diproduksi sebagai aset SVG; representasi simbol, piktogram, diagram batang blok, tabel, dan frekuensi tersedia langsung di naskah. Aset visual produksi bukan prasyarat kelulusan desain.
+- HTML sumber tidak diubah. Tidak dibuat branch lain; tidak ada H5P, LMS, deployment, cloud provisioning, atau uji siswa/pilot.
+- Pertahankan status **LULUS AUDIT DESAIN** untuk SD 3.2 versi 3.0.
+
+### 30.48.4 Verifikasi repositori
+- Materi versi 3.0 dan catatan ini diterapkan pada branch `main`; prompt audit 15 tidak diubah karena sudah selaras.
+- Verifikasi akhir dilakukan dengan fetch ulang ketiga file dari `main`; tidak ada branch tambahan.
