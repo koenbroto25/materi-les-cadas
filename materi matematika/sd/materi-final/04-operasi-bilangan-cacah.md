@@ -6,7 +6,7 @@
 - Status naskah: **LULUS AUDIT DESAIN DAN AUDIT MATEMATIKA INTERNAL**.
 - Versi: 1.0 | 30 Desember 2026.
 - Acuan induk: `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`.
-- Batas klaim: belum diuji pada siswa; tidak ada klaim efektivitas atau kecepatan empiris.
+- Batas klaim: belum diuji pada murid; tidak ada klaim efektivitas atau kecepatan empiris.
 
 ## 1. Batas cakupan
 **Inti TKA:** penjumlahan, pengurangan, perkalian, dan pembagian bilangan cacah. Kerangka TKA yang dirujuk tidak menetapkan batas digit universal untuk semua butir. Rentang latihan di sini merupakan keputusan desain, bukan batas resmi.
@@ -49,7 +49,7 @@ Mulai dengan benda/gambar, hubungkan ke kalimat matematika, tunjukkan dekomposis
 
 **D. Operasi kombinasi:** 48−6×5+12÷3=48−30+4=22.
 
-**E. Konteks multioperasi:** 28+36+32=96 siswa; 96×3=288 buku; 288÷24=12 dus. Semua dus penuh.
+**E. Konteks multioperasi:** 28+36+32=96 murid; 96×3=288 buku; 288÷24=12 dus. Semua dus penuh.
 
 ## 7. Latihan formatif
 1. Hitung 3.485+2.769.
@@ -76,7 +76,48 @@ Mulai dengan benda/gambar, hubungkan ke kalimat matematika, tunjukkan dekomposis
 - Perkalian tidak harus diajarkan sebagai satu algoritma; dekomposisi dan array membantu memahami.
 - “Masing-masing” tidak selalu berarti perkalian; lihat kuantitas yang diketahui dan ditanyakan.
 
-## 9. Kisi-kisi mini
+## 9. Diagnostik awal dan keputusan prasyarat
+
+Diagnostik ini bukan ujian nilai. Gunakan untuk menentukan apakah murid siap mengikuti contoh terbimbing atau perlu mini-pelajaran terlebih dahulu.
+
+| Cek | Tugas diagnostik | Indikator siap |
+|---|---|---|
+| Nilai tempat | Uraikan 3.485 menjadi ribuan, ratusan, puluhan, dan satuan. | 3.000 + 400 + 80 + 5 |
+| Makna operasi | Ada 6 kantong, tiap kantong berisi 8 kelereng. Pilih operasi dan jelaskan. | 6 × 8 = 48; kelompok sama banyak |
+| Makna pembagian | 24 biskuit dibagi rata kepada 6 anak. Berapa tiap anak? | 24 ÷ 6 = 4; pembagian partitif |
+| Fakta dasar | Hitung 7 × 8 dan 54 ÷ 6. | 56 dan 9 |
+
+**Keputusan:** jika satu indikator belum tercapai, lakukan mini-pelajaran pada indikator itu sebelum masuk ke contoh. Untuk nilai tempat, gunakan blok basis sepuluh/dekomposisi; untuk makna operasi, gambar kelompok atau susunan baris-kolom; untuk pembagian, bandingkan membagi rata dan membentuk kelompok; untuk fakta dasar, gunakan hubungan perkalian-pembagian. Ulangi satu butir diagnostik sejenis sebelum melanjutkan.
+
+## 10. Remediasi terarah
+
+| Tanda kesulitan | Diagnosis yang mungkin | Respons guru dan latihan pemulihan |
+|---|---|---|
+| Salah menyusun tambah/kurang | Nilai tempat belum dipahami atau angka tidak sejajar | Gunakan tabel ribuan-ratusan-puluhan-satuan; dekomposisi dahulu, lalu hitung ulang satu soal sejenis. |
+| Mengalikan dengan menjumlahkan faktor | Makna kelompok sama banyak belum kokoh | Gambar array 3 baris × 4 kolom; tulis penjumlahan berulang 4+4+4=12 dan 3×4=12. |
+| Membagi dengan membalik urutan | Belum membedakan pembagian dari perkalian | Modelkan 24 benda dibagi rata ke 6 kelompok; periksa 6×4=24. |
+| Sisa sama dengan atau lebih besar dari pembagi | Makna kelompok lengkap belum dipahami | Buat kelompok berisi 7 dari 48 benda; pastikan sisa kurang dari 7, lalu tulis 48=7×6+6. |
+| Menghitung operasi kombinasi dari kiri ke kanan tanpa aturan | Urutan operasi belum dipahami | Lingkari kali/bagi dan selesaikan dari kiri ke kanan sebelum tambah/kurang; bandingkan ekspresi dengan tanda kurung. |
+| Menjawab konteks tanpa menafsirkan sisa | Belum menghubungkan hasil hitung dengan pertanyaan | Minta murid menulis kalimat jawaban yang menyebut jumlah per kelompok dan sisa secara terpisah. |
+
+Setelah remediasi, berikan satu soal baru dengan struktur sama tetapi angka berbeda. Murid kembali ke latihan utama jika dapat menjelaskan pilihan operasi dan menunjukkan cek yang sesuai.
+
+## 11. Gerbang PASS — periksa pemahamanmu
+
+Kerjakan tanpa melihat kunci. Gerbang ini adalah kriteria penguasaan rancangan materi, bukan hasil pengujian empiris murid.
+
+1. Hitung 2.764 + 1.859.
+2. Hitung 7.000 − 2.846.
+3. Hitung 28 × 16 dengan dekomposisi.
+4. Hitung 864 ÷ 18 dan periksa dengan perkalian.
+5. Hitung 119 ÷ 7; tulis hasil bagi dan sisa.
+6. Hitung 64 − 6 × 7 + 36 ÷ 4.
+
+**Kunci:** (1) 4.623; (2) 4.154; (3) 28×(10+6)=280+168=448; (4) 48, karena 48×18=864; (5) 17 sisa 0, karena 7×17=119; (6) 64−42+9=31.
+
+**Kriteria PASS:** minimal 5 dari 6 jawaban benar, dengan butir (4) atau (5) benar dan disertai pemeriksaan/identitas pembagian yang sah, serta butir (6) menunjukkan urutan operasi yang benar. Jika belum PASS, gunakan remediasi pada §10 untuk jenis kesalahan yang muncul, lalu kerjakan ulang butir sejenis yang berbeda angka.
+
+## 12. Kisi-kisi mini
 | Indikator | Stimulus | Proses berpikir |
 |---|---|---|
 | Melakukan empat operasi | Ekspresi numerik | Pengetahuan/pemahaman |
@@ -85,14 +126,14 @@ Mulai dengan benda/gambar, hubungkan ke kalimat matematika, tunjukkan dekomposis
 | Menafsirkan sisa | Konteks pembagian | Aplikasi/penalaran |
 | Mengevaluasi strategi | Dua penyelesaian | Penalaran |
 
-## 10. Kompleksitas dan referensi
+## 13. Kompleksitas dan referensi
 Rentang latihan desain: tambah/kurang 3–6 digit; perkalian dua faktor hingga dua digit; pembagian pembagi satu/dua digit; konteks satu sampai tiga tahap. Ini bukan batas resmi TKA. Acuan: Perka BSKAP 047/H/AN/2025 dan portal TKA SD; CP Matematika Fase C, Kepka BSKAP 046/H/KR/2025. Pedoman pedagogi IES/WWC dan EEF adalah pendukung desain, bukan regulasi TKA.
 
-## 11. Catatan audit
+## 14. Catatan audit
 Seluruh 5 contoh terbimbing dan 7 latihan beserta kunci diperiksa ulang:
 - 24×15=360; 156÷12=13; 48÷7=6 sisa 6; 48−30+4=22.
 - 28+36+32=96; 96×3=288; 288÷24=12.
 - 3.485+2.769=6.254; 8.000−3.675=4.325; 36×24=864; 936÷18=52; 125÷8=15 sisa 5; 72−48+9=33; 408÷16=25 sisa 8.
-- Tidak ditemukan kesalahan hitung/kunci pada butir yang tercantum.
+- Tidak ditemukan kesalahan hitung/kunci pada butir yang tercantum. Diagnostik (4 cek), remediasi (6 pola), dan Gerbang PASS (6 butir) ditambahkan; seluruh kunci gerbang dihitung ulang.
 - Provenance HTML sumber mentah belum disertifikasi identik dengan salinan teks yang pernah ditelusuri; HTML sumber tidak diubah.
-- Tidak dilakukan uji siswa/pilot. Status lulus hanya untuk desain naskah dan verifikasi matematika internal.
+- Tidak dilakukan uji murid/pilot. Status lulus hanya untuk desain naskah dan verifikasi matematika internal.
