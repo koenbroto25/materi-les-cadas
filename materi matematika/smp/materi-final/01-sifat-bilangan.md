@@ -403,3 +403,15 @@ IES/WWC *Teaching Strategies for Improving Algebra Knowledge in Middle and High 
 - **Tindakan/revisi:** tidak ada perubahan matematika; catatan ini ditambahkan untuk menjaga keterlacakan lintas bab.
 - **Verifikasi:** file diambil dari branch `main` dan dibandingkan dengan ACUAN-UTAMA §30.32.8–§30.32.9 dan §30.52–§30.55.
 - **Commit:** dicatat pada log commit cross-audit.
+
+
+### Cross-audit CA-005 — Konsistensi jalur konsep lintas materi (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P2 (tidak ditemukan konflik substansi pada sambungan yang diperiksa).
+- **Materi pembanding:** SMP 1.2 Estimasi; SMP 1.3 Rasio.
+- **Lokasi yang diperiksa:** §1, §4.2–4.6, batas cakupan dan tujuan belajar.
+- **Bukti dan analisis:** SMP 1.1 memuat perbandingan/operasi bilangan, faktorisasi, pangkat, akar, dan notasi ilmiah; estimasi serta rasio diperdalam pada SMP 1.2 dan 1.3. Tidak ditemukan prosedur estimasi/rasio yang mengubah definisi operasi bilangan pada bab fondasi.
+- **Keputusan:** Pertahankan pembagian ruang lingkup; gunakan estimasi sebagai strategi cek kewajaran, bukan pengganti hasil eksak.
+- **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
+- **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
+- **Commit:** dicatat pada log pusat `cross-audit.md`.
