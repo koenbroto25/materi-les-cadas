@@ -1,0 +1,435 @@
+# AI Audit Reference — Pedoman Audit Blueprint Pembelajaran Les Cadas
+
+- **Status:** Standar acuan audit AI; dokumen tata kelola dan pemeriksaan desain.
+- **Versi:** 1.0
+- **Tanggal:** 31 Desember 2026
+- **Cakupan:** master blueprint universal dan seluruh blueprint mata pelajaran/bab Les Cadas.
+- **Berlaku untuk:** AI auditor, instructional designer, penulis materi, subject-matter reviewer, guru/akademisi, developer LMS, dan QA.
+- **Hubungan dokumen:** melengkapi `master-blueprint.md`, blueprint khusus mata pelajaran/bab, serta `lms-recommendation.md`.
+- **Batas:** audit AI menilai kelengkapan, konsistensi, keterlacakan, risiko, dan kesiapan desain. Audit AI bukan pengganti persetujuan manusia, verifikasi ahli bidang studi, uji murid, atau pengujian runtime.
+
+---
+
+## 1. Mengapa dokumen ini ada
+
+Les Cadas tidak boleh membangun pembelajaran digital hanya dari materi sumber yang diubah menjadi halaman HTML, video, atau kuis. Setiap paket harus dirancang sebagai pengalaman belajar yang membawa murid dari kesiapan awal menuju pemahaman, penerapan, penguasaan, dan kemampuan menggunakan pengetahuan pada konteks baru.
+
+Pedoman ini mengumpulkan prinsip dan keputusan desain yang telah ditetapkan pemilik Les Cadas melalui diskusi perancangan. Tujuannya agar audit AI:
+1. memahami maksud pedagogi pemilik, bukan sekadar memeriksa apakah dokumen memiliki heading atau checklist;
+2. memeriksa master blueprint sebagai standar universal lintas mata pelajaran;
+3. memeriksa blueprint tiap mata pelajaran/bab terhadap standar universal tanpa memaksakan bentuk pembelajaran yang tidak cocok dengan bidang studi;
+4. menemukan konflik, lubang alur, asumsi yang belum terbukti, dan kebutuhan LMS yang belum ditangani;
+5. memberi rekomendasi perbaikan yang konkret, dapat ditelusuri, dan dapat diuji;
+6. mencegah AI mengklaim desain sudah benar hanya karena dokumennya tampak lengkap.
+
+**Prinsip tertinggi:** keberhasilan pembelajaran murid adalah tujuan; kelengkapan dokumen, teknologi, animasi, dan gamifikasi adalah sarana.
+
+## 2. Dokumen dan hierarki sumber kebenaran
+
+Auditor harus membaca dokumen aktual dari repository `main`, bukan mengandalkan ingatan, ringkasan percakapan, atau salinan lama.
+
+Urutan sumber kebenaran untuk audit:
+1. Sumber resmi kurikulum/standar asesmen yang berlaku dan telah diverifikasi, termasuk CP/TP atau standar bidang studi yang relevan.
+2. Materi sumber final yang menjadi dasar bab.
+3. Keputusan eksplisit pemilik Les Cadas yang terdokumentasi.
+4. `master-blueprint.md` sebagai standar universal.
+5. Blueprint khusus mata pelajaran/bab.
+6. `lms-recommendation.md` untuk implikasi implementasi LMS.
+7. Dokumen/artefak turunan setelah blueprint disetujui.
+
+Jika sumber saling bertentangan, auditor tidak boleh diam-diam memilih salah satunya. Catat konflik, dampak, sumber yang bertentangan, dan keputusan yang diperlukan. Jangan mengarang standar kurikulum, fakta materi, jawaban, atau kebijakan yang tidak tersedia.
+
+### 2.1 Prinsip provenance dan versi
+
+Setiap temuan faktual harus dapat menunjuk ke file, bagian, versi, atau sumber resmi yang mendukungnya. Audit harus mencatat:
+- repository dan branch yang diperiksa (standar kerja: `main`);
+- commit SHA yang diperiksa;
+- nama dan versi dokumen;
+- sumber kurikulum/materi yang digunakan;
+- tanggal akses/verifikasi sumber eksternal bila relevan;
+- bagian yang tidak dapat diverifikasi.
+
+Jangan menyebut audit sebagai audit terhadap versi terkini bila SHA dan isi file belum diperiksa.
+
+## 3. Prinsip inti pedagogi Les Cadas yang wajib dipahami auditor
+
+### 3.1 Pembelajaran harus menghasilkan kemampuan, bukan sekadar konsumsi konten
+
+Murid perlu diberi kesempatan untuk:
+- memahami tujuan dan alasan mempelajari materi;
+- menghubungkan pengetahuan awal dengan konsep baru;
+- melihat/mendengar penjelasan yang sesuai usia;
+- membuat prediksi, memilih, mencoba, memanipulasi, menjelaskan, atau memecahkan masalah;
+- menerima feedback yang membantu memahami proses berpikir;
+- berlatih dengan bantuan yang berkurang secara bertahap;
+- membuktikan kemampuan secara mandiri;
+- menerapkan pengetahuan pada variasi atau konteks baru.
+
+Menonton video, membuka halaman, menyelesaikan klik, atau memperoleh skor kuis tidak otomatis membuktikan penguasaan.
+
+### 3.2 Diagnosis sebelum menentukan jalur belajar
+
+- Pretest merupakan **Sesi 0 tersendiri**, satu HTML mandiri, wajib bagi semua murid.
+- Pretest mengukur prasyarat yang relevan dan dipetakan ke kompetensi/Skill ID.
+- Routing didasarkan pada profil kompetensi, bukan hanya satu nilai total.
+- Murid yang memenuhi seluruh prasyarat kritis boleh melewati seluruh sesi prasyarat.
+- Murid yang belum siap diarahkan ke sesi prasyarat yang benar-benar relevan, umumnya satu atau dua sesi sesuai desain bab.
+- Semua murid tetap wajib menyelesaikan Full HTML sesi inti.
+- Kriteria lulus harus didasarkan pada kualitas butir, rubrik, dan kompetensi; jangan mengarang ambang universal.
+- Pretest tidak boleh menjadi hukuman atau membuat murid mengulang materi yang sudah dikuasai.
+
+### 3.3 Sesi inti harus menjaga kesinambungan pedagogis
+
+Full HTML sesi inti harus menjadi satu pengalaman belajar yang utuh. Untuk materi yang menggunakan video/narasi, konsep, checkpoint, contoh kerja, metode/prosedur, dan praktik terbimbing yang saling terkait harus tetap berada dalam alur sesi yang koheren.
+
+Sesi inti bukan sekadar kumpulan halaman. Murid harus memperoleh penjelasan dan kesempatan menerapkan apa yang baru dipelajari dalam konteks yang sama, dengan feedback dan bantuan bertahap.
+
+### 3.4 Modularitas mengikuti batas pedagogis, bukan pemecahan teknis semata
+
+- Pretest, sesi prasyarat, sesi inti, latihan lanjutan, H5P, final test, dan remediasi dapat menjadi artefak terpisah ketika memiliki tujuan/sesi/routing yang berbeda.
+- Setiap HTML atau aktivitas H5P mandiri mempunyai flowchart sesi sendiri.
+- Satu master flowchart bab menghubungkan semua sesi dan menunjukkan tipe artefak masing-masing.
+- Jangan membuat satu HTML raksasa yang memuat semua jalur bab.
+- Jangan memecah satu pengalaman belajar inti secara berlebihan hingga murid kehilangan konteks.
+- LMS mengorkestrasi perjalanan lintas sesi; HTML/H5P menjalankan sesi.
+
+### 3.5 Penguasaan harus berbasis evidence
+
+Evidence dapat mencakup respons, langkah, alasan, pola kesalahan, penggunaan hint, percobaan, transfer, dan hasil asesmen. Auditor harus memeriksa apakah:
+- setiap tujuan memiliki bukti yang sesuai;
+- bukti mengukur kemampuan yang dimaksud, bukan hanya aktivitas yang mudah dihitung;
+- aturan mastery dinyatakan dan dapat dijelaskan;
+- hasil sesi, mastery kompetensi, dan penyelesaian bab dibedakan;
+- evidence memiliki identitas sesi, aktivitas, attempt, dan versi artefak/rubrik;
+- retest memakai butir paralel yang tidak sekadar mengulang soal yang gagal.
+
+### 3.6 Feedback dan remediasi harus membantu murid maju
+
+Feedback sebaiknya:
+- spesifik terhadap kesalahan atau strategi;
+- menjelaskan mengapa jawaban/proses belum tepat;
+- memberi hint bertahap dan representasi alternatif bila diperlukan;
+- tidak mempermalukan, memberi label negatif, atau menghukum kesalahan;
+- mengurangi bantuan ketika murid semakin mampu.
+
+Remediasi harus ditargetkan pada skill/gap yang ditemukan, bukan otomatis mengulang seluruh bab. Kegagalan berulang perlu jalur bantuan yang masuk akal dan tidak menjadi loop tanpa batas.
+
+### 3.7 UX dan keselamatan belajar
+
+Audit harus memeriksa:
+- curiosity dan pembuka yang mengundang eksplorasi;
+- agency dan kesempatan membuat keputusan;
+- progres yang terlihat dan bermakna;
+- feedback segera yang informatif;
+- small wins dan rasa pencapaian;
+- delight/animasi/gamifikasi yang mendukung konsep, bukan dekorasi berlebihan;
+- navigasi sederhana, instruksi jelas, beban kognitif sesuai usia;
+- emotional safety;
+- penutupan sesi yang memberi ringkasan dan langkah berikutnya.
+
+Jangan menganggap gamifikasi, video, karakter, atau animasi otomatis meningkatkan hasil belajar. Harus ada alasan pedagogis dan cara evaluasinya.
+
+## 4. Universal vs subject-specific: jangan memaksakan satu bentuk ke semua mata pelajaran
+
+Master blueprint menetapkan prinsip universal, bukan template konten yang kaku. Auditor harus membedakan:
+
+### Universal — berlaku lintas mata pelajaran
+- tujuan dan kompetensi dapat ditelusuri;
+- diagnosis kesiapan bila prasyarat relevan;
+- alur belajar dan sesi jelas;
+- penjelasan dan aktivitas saling terhubung;
+- feedback, latihan, asesmen, remediasi, dan transfer;
+- aksesibilitas, kesesuaian usia, keselamatan, dan UX;
+- evidence, mastery, dan progress;
+- flowchart master bab dan flowchart setiap sesi;
+- LMS sebagai pengelola perjalanan lintas sesi;
+- provenance, versioning, dan acceptance evidence.
+
+### Subject-specific — harus disesuaikan
+- bentuk kompetensi dan prasyarat;
+- terminologi, representasi, metode, dan strategi berpikir;
+- jenis media dan aktivitas;
+- bentuk jawaban dan rubrik;
+- jenis miskonsepsi/kesalahan;
+- format asesmen dan transfer;
+- durasi, jumlah sesi, dan urutan pedagogis.
+
+Contoh penerapan:
+- Matematika dapat memerlukan representasi konkret-visual-simbolik, penalaran, pemodelan soal, prosedur, dan pemeriksaan hasil.
+- Bahasa Indonesia dapat memerlukan pemahaman teks, kosakata, inferensi, struktur, tujuan komunikasi, produksi teks, dan revisi.
+- IPA dapat memerlukan observasi, pertanyaan, model/representasi, penalaran bukti, eksperimen aman, dan penjelasan fenomena.
+- IPS dapat memerlukan konteks ruang/waktu, sebab-akibat, perspektif, interpretasi sumber, dan penalaran sosial.
+- PAI dapat memerlukan ketepatan sumber/konsep, pemahaman nilai, refleksi, penerapan yang sesuai usia, dan kehati-hatian dalam menyampaikan perbedaan pendapat.
+
+Contoh tersebut adalah ilustrasi domain, bukan daftar wajib atau pengganti standar kurikulum. Jangan memaksakan metode tiga langkah matematika ke semua mata pelajaran. Metode tiga langkah digunakan bila sesuai materi dan sumber final.
+
+## 5. Arsitektur perjalanan belajar yang harus diaudit
+
+Auditor harus memeriksa keseluruhan perjalanan, bukan hanya satu artefak:
+
+1. **S00 — Pretest (HTML mandiri):** semua murid.
+2. **SP1/SP2 — Prasyarat (HTML terpisah):** kondisional berdasarkan hasil per kompetensi.
+3. **S01 — Full HTML inti:** wajib untuk semua murid; penjelasan, checkpoint, praktik terbimbing, dan tujuan inti terhubung.
+4. **Sesi latihan mandiri:** HTML dan/atau H5P; satu flowchart per sesi/artefak.
+5. **Final test bab:** sesi asesmen tersendiri.
+6. **Remediasi dan retest:** kondisional, spesifik terhadap gap.
+7. **Aktivitas tambahan guru:** dapat disisipkan sesuai kebutuhan kelas/kelompok/individu tanpa merusak jalur wajib.
+
+Master flowchart harus menunjukkan nama, ID, jenis artefak, status wajib/kondisional, dan kondisi routing. Flowchart per sesi harus menunjukkan entry, tindakan murid, validasi, feedback, cabang benar/salah/tidak lengkap, hint, retry, completion, evidence, dan transisi keluar.
+
+## 6. Peran LMS, HTML, H5P, dan konten
+
+### LMS Cadas
+LMS merupakan pusat identitas murid, kelas, kurikulum, penugasan, nilai, progress, dan orkestrasi pembelajaran. LMS mengatur:
+- Session Registry dan Session Manifest;
+- adaptive routing berdasarkan evidence/Skill ID;
+- unlock dan urutan sesi;
+- attempt, progress, resume, dan sinkronisasi;
+- mastery dan status penyelesaian bab;
+- assignment tambahan guru;
+- pelaporan murid/guru dan audit trail.
+
+### HTML
+HTML menjalankan satu sesi yang telah ditetapkan blueprint. HTML menampilkan penjelasan, video, visual, checkpoint, latihan, feedback, dan mengirim evidence. HTML tidak menjadi pengendali seluruh perjalanan bab.
+
+### H5P
+H5P menjadi engine aktivitas interaktif yang dipilih bila sesuai tujuan. H5P bukan pengganti desain pedagogi, LMS, atau evidence validation. Content type, xAPI/event, attempt, dan hasil yang tersedia harus diverifikasi pada runtime nyata; jangan mengasumsikan semua respons/penalaran tersedia.
+
+### Produksi konten dan render
+Tool produksi/render adalah sarana mewujudkan desain yang telah ditetapkan, bukan pemilik keputusan kurikulum atau pedagogi. AI generation bukan pedagogical approval.
+
+## 7. Protokol audit AI
+
+### Tahap 0 — Kunci ruang lingkup dan versi
+- Ambil dokumen langsung dari repository dan branch yang ditetapkan.
+- Catat SHA setiap file.
+- Identifikasi sumber kurikulum dan materi final.
+- Daftar file yang tidak tersedia atau tidak dapat dibaca.
+- Jangan audit file yang hanya diasumsikan ada.
+
+### Tahap 1 — Audit master blueprint
+Periksa apakah master:
+- benar-benar universal dan dapat diterapkan lintas mata pelajaran;
+- memuat prinsip pembelajaran dan aturan journey;
+- memisahkan standar universal dari contoh bidang studi;
+- menetapkan approval, provenance, evidence, flowchart, UX, aksesibilitas, dan QA;
+- tidak saling bertentangan atau menggandakan aturan secara membingungkan;
+- mempunyai mekanisme perubahan/versi yang jelas.
+
+### Tahap 2 — Audit blueprint mata pelajaran/bab
+Periksa:
+- kesetiaan pada materi final dan sumber kurikulum;
+- peta kompetensi, prasyarat, tujuan, dan indikator;
+- urutan pedagogis serta beban kognitif;
+- pretest dan routing;
+- desain setiap sesi dan flowchart;
+- narasi/video/checkpoint bila digunakan;
+- praktik terbimbing, latihan mandiri, dan H5P;
+- asesmen, rubrik, final test, remediasi, retest, transfer;
+- UX, aksesibilitas, keselamatan, dan kesesuaian usia;
+- keterlacakan sumber → kompetensi → sesi → aktivitas → evidence → keputusan LMS.
+
+### Tahap 3 — Audit konsistensi lintas dokumen
+Periksa konflik antara:
+- master blueprint dan blueprint khusus;
+- blueprint dan materi sumber;
+- blueprint dan lms-recommendation;
+- flowchart dan tabel sesi;
+- Skill ID, Session ID, Activity ID, Error Code, rubric, dan manifest;
+- aturan routing, completion, mastery, dan acceptance.
+
+### Tahap 4 — Audit pedagogi kritis
+AI auditor harus menguji desain secara adversarial:
+- Apakah murid benar-benar belajar atau hanya menekan tombol?
+- Apakah pretest mengukur prasyarat yang tepat?
+- Apakah murid yang siap dapat langsung masuk inti tanpa kehilangan pembelajaran wajib?
+- Apakah murid yang belum siap menerima dukungan yang tepat?
+- Apakah setiap penjelasan diikuti kesempatan berpikir/bertindak?
+- Apakah feedback menjelaskan kesalahan?
+- Apakah bantuan berkurang?
+- Apakah final test mengukur transfer, bukan hafalan contoh?
+- Apakah remediasi mengatasi akar kesalahan?
+- Apakah alur dapat diselesaikan murid sesuai usia dan kemampuan perangkat?
+
+### Tahap 5 — Audit teknis dan implementability
+Periksa apakah rancangan dapat diterjemahkan ke LMS/HTML/H5P tanpa menebak:
+- manifest dan ID;
+- status sesi dan dependensi;
+- input/output event;
+- evidence dan attempt;
+- routing dan fallback;
+- lazy loading dan ukuran sesi;
+- resume dan idempotensi;
+- keamanan, authorization, dan validasi payload;
+- accessibility dan perangkat low-end;
+- observability dan acceptance tests.
+
+Jangan mengklaim runtime pass dari pemeriksaan dokumen. Bedakan audit desain, static/schema validation, unit/integration/E2E, H5P runtime, accessibility testing, dan uji murid.
+
+### Tahap 6 — Laporan dan rekomendasi
+Untuk setiap temuan, berikan:
+- ID temuan;
+- tingkat keparahan;
+- file/section/line atau kutipan singkat;
+- prinsip/requirement yang dilanggar;
+- dampak pada pembelajaran murid atau implementasi;
+- bukti dan alasan;
+- tindakan koreksi yang spesifik;
+- kriteria verifikasi setelah perbaikan.
+
+Prioritaskan temuan yang dapat menyebabkan salah ajar, salah routing, mastery palsu, murid terjebak, data hilang, akses tidak aman, atau pengalaman tidak dapat digunakan.
+
+## 8. Severity dan keputusan audit
+
+| Severity | Definisi | Contoh |
+|---|---|---|
+| **BLOCKER** | Risiko mendasar yang membuat desain tidak aman/tidak sahih/tidak dapat dijalankan | Salah konsep atau kunci, tujuan tidak sesuai sumber, routing membuat murid kehilangan materi inti |
+| **CRITICAL** | Mengancam hasil belajar atau validitas evidence secara serius | Pretest salah mengukur prasyarat, mastery tanpa evidence, final test tidak mengukur tujuan |
+| **MAJOR** | Gap penting yang perlu diperbaiki sebelum blueprint siap | Flowchart hilang, feedback tidak spesifik, sesi tidak punya kondisi selesai |
+| **MINOR** | Perbaikan mutu tanpa mengubah inti desain | Microcopy kurang jelas, metadata belum konsisten |
+| **OBSERVATION** | Saran/risiko yang perlu dipantau, belum terbukti sebagai defect | Pilihan media perlu diuji pada perangkat sasaran |
+
+Keputusan audit:
+- **PASS:** tidak ada BLOCKER/CRITICAL/MAJOR terbuka; bukti desain cukup dan batas verifikasi dinyatakan.
+- **PASS WITH CONDITIONS:** tidak ada BLOCKER/CRITICAL; terdapat MAJOR terbatas dengan mitigasi, pemilik tindakan, dan tenggat/tahap yang jelas.
+- **CHANGES REQUIRED:** terdapat BLOCKER/CRITICAL atau MAJOR yang menghalangi kesiapan.
+- **NOT AUDITABLE:** sumber/versi/evidence penting tidak tersedia.
+
+AI tidak boleh menurunkan severity untuk membuat hasil terlihat lulus. Setiap pengecualian harus disertai alasan eksplisit.
+
+## 9. Skor audit — bukan pengganti keputusan
+
+Gunakan dimensi berikut sebagai ringkasan diagnostik, bukan angka tunggal yang menyamarkan blocker:
+
+| Dimensi | Bobot panduan |
+|---|---:|
+| Ketepatan sumber, kurikulum, dan konten | 20 |
+| Kualitas pedagogi dan alignment tujuan-aktivitas-asesmen | 20 |
+| Pretest, routing, dan dukungan adaptif | 10 |
+| Sesi, video, aktivitas, dan kesinambungan belajar | 10 |
+| Asesmen, mastery, remediasi, dan transfer | 15 |
+| UX, aksesibilitas, kesesuaian usia, learner safety | 10 |
+| Integrasi LMS, evidence, performa, dan keamanan | 10 |
+| Traceability, provenance, dan konsistensi dokumen | 5 |
+| **Total** | **100** |
+
+Skor tidak boleh mengompensasi kesalahan kritis. Blueprint dengan skor tinggi tetapi memiliki satu BLOCKER tetap berstatus CHANGES REQUIRED.
+
+## 10. Traceability matrix wajib
+
+Audit harus memeriksa adanya rantai berikut:
+
+| Tahap | Pertanyaan audit |
+|---|---|
+| Sumber | Dari mana konsep/fakta/standar berasal? |
+| Kompetensi | Kemampuan apa yang harus dimiliki murid? |
+| Prasyarat | Apa yang harus sudah dikuasai sebelum belajar? |
+| Pretest | Butir apa yang mengukur prasyarat tersebut? |
+| Routing | Bagaimana hasil menentukan sesi berikutnya? |
+| Pembelajaran | Di sesi mana kompetensi diajarkan? |
+| Aktivitas | Apa yang murid lakukan untuk membangun kemampuan? |
+| Feedback | Bagaimana kesalahan direspons? |
+| Evidence | Bukti apa yang dikumpulkan? |
+| Mastery | Aturan apa yang menyatakan kompetensi dikuasai? |
+| Transfer | Bagaimana kemampuan diuji pada situasi/soal baru? |
+| LMS | Bagaimana progress dan keputusan dicatat serta dilanjutkan? |
+
+Setiap kompetensi target harus memiliki jalur yang dapat ditelusuri. Jika satu mata rantai tidak relevan, blueprint harus menjelaskan alasannya.
+
+## 11. Aturan khusus untuk audit AI
+
+1. AI harus membaca dokumen lengkap yang relevan; jangan hanya membaca ringkasan atau potongan.
+2. AI harus membedakan fakta sumber, keputusan pemilik, asumsi desain, dan rekomendasi auditor.
+3. AI tidak boleh mengarang isi kurikulum, materi, jawaban, hasil uji, atau fitur LMS yang belum diverifikasi.
+4. AI harus mencari counterexample dan edge cases, bukan hanya menyetujui rancangan.
+5. AI harus menguji jalur murid siap, belum siap, sebagian siap, gagal berulang, keluar/masuk kembali, jaringan terputus, dan sesi/artefak gagal dimuat.
+6. AI harus menguji konsistensi semua ID dan referensi.
+7. AI harus menyatakan keterbatasan yang tidak dapat diuji tanpa guru, ahli bidang studi, murid, atau runtime.
+8. AI tidak boleh mengklaim siswa telah belajar hanya berdasarkan keberadaan konten.
+9. AI tidak boleh mengubah prinsip pemilik atau sumber final secara diam-diam.
+10. Jika perlu perubahan substantif, usulkan revisi dan jelaskan dampaknya; jangan mengubah blueprint yang sudah disetujui tanpa otorisasi.
+11. AI tidak boleh menyatakan human approval atau academic acceptance atas nama pemilik/guru.
+12. AI generation ≠ pedagogical approval.
+
+## 12. Gerbang persetujuan dan urutan kerja
+
+Urutan yang berlaku:
+1. Blueprint disusun dan direview oleh pemilik.
+2. Pemilik memberikan persetujuan manusia dengan balasan eksplisit **“approved”**.
+3. Setelah persetujuan manusia, audit AI dilakukan menggunakan pedoman ini.
+4. Jika audit menemukan BLOCKER/CRITICAL atau perubahan desain substantif, sampaikan temuan dan kembalikan status ke CHANGES_REQUESTED untuk keputusan pemilik.
+5. Setelah koreksi dan audit ulang yang diperlukan, barulah artefak turunan dapat diproduksi sesuai gerbang yang berlaku.
+6. Human/teacher/academic review tetap diperlukan untuk penilaian yang membutuhkan keahlian atau observasi pembelajaran nyata.
+
+Audit AI adalah pemeriksaan terpisah setelah human approval, bukan formulir tambahan untuk mempersulit approval manusia.
+
+## 13. Format laporan audit AI
+
+Laporan audit harus memiliki:
+
+### A. Identitas audit
+- repository, branch, commit SHA;
+- dokumen dan versi yang diaudit;
+- sumber kurikulum/materi;
+- tanggal audit;
+- ruang lingkup dan pengecualian.
+
+### B. Executive decision
+- PASS / PASS WITH CONDITIONS / CHANGES REQUIRED / NOT AUDITABLE;
+- skor ringkasan per dimensi;
+- jumlah temuan per severity;
+- batas klaim yang belum diverifikasi.
+
+### C. Temuan
+Gunakan tabel:
+
+| ID | Severity | Dokumen/bagian | Bukti | Dampak | Koreksi | Verifikasi |
+|---|---|---|---|---|---|---|
+
+### D. Simulasi perjalanan murid
+Minimal simulasi:
+- murid lulus semua prasyarat;
+- murid gagal satu prasyarat;
+- murid gagal beberapa prasyarat;
+- murid lulus setelah penguatan;
+- murid gagal berulang;
+- murid kembali setelah keluar/gangguan;
+- murid menyelesaikan sesi inti tetapi belum lulus final test.
+
+### E. Konsistensi lintas dokumen
+Catat konflik ID, istilah, routing, versi, evidence, dan kontrak LMS.
+
+### F. Keputusan tindak lanjut
+Pisahkan:
+- wajib diperbaiki sebelum produksi;
+- perlu validasi ahli/guru;
+- perlu pengujian runtime;
+- saran peningkatan berikutnya.
+
+Jangan menyembunyikan temuan terbuka dalam catatan umum.
+
+## 14. Acceptance criteria untuk pedoman audit ini
+
+- [ ] Dapat digunakan untuk master blueprint dan blueprint lintas mata pelajaran.
+- [ ] Membedakan prinsip universal dan desain khusus mata pelajaran.
+- [ ] Menguji pedagogi, bukan sekadar format dokumen.
+- [ ] Memeriksa pretest, adaptive routing, Full HTML inti wajib, latihan, final test, remediasi, dan transfer.
+- [ ] Memeriksa flowchart master dan flowchart setiap sesi.
+- [ ] Memeriksa UX, aksesibilitas, kesesuaian usia, dan keselamatan murid.
+- [ ] Memeriksa LMS orchestration, evidence, mastery, dan performance.
+- [ ] Memerlukan provenance, commit SHA, dan traceability.
+- [ ] Memiliki severity, keputusan, dan format laporan.
+- [ ] Membedakan audit desain dari pengujian runtime dan bukti empiris.
+- [ ] Tidak menggantikan approval manusia atau review ahli.
+- [ ] Tidak memberi izin produksi/deployment dengan sendirinya.
+
+## 15. Batas kemampuan dan kewajiban kejujuran
+
+AI dapat memeriksa konsistensi logika, kelengkapan rancangan, ketepatan yang dapat dihitung/diverifikasi, keterlacakan, dan risiko implementasi. AI tidak dapat menyimpulkan bahwa murid sungguh memahami materi hanya dari blueprint. Klaim efektivitas belajar memerlukan uji dengan murid dan/atau data pembelajaran yang sahih. Klaim aksesibilitas memerlukan pengujian yang sesuai, bukan sekadar pernyataan desain. Klaim runtime memerlukan eksekusi nyata.
+
+Jika evidence belum tersedia, tandai **NOT VERIFIED**, bukan PASS.
+
+---
+
+## Riwayat revisi
+- **1.0 — 31 Desember 2026:** pedoman acuan audit AI lintas mata pelajaran berdasarkan prinsip dan keputusan pedagogi Les Cadas; mencakup universal-vs-subject-specific, adaptive journey, LMS orchestration, evidence, severity, traceability, approval, dan batas klaim.
