@@ -328,3 +328,78 @@ Ledger terpisah dibuat untuk materi 05, 10, dan 12:
 
 **Status:** batch 1 selesai untuk rekonsiliasi aritmetika jawaban pokok yang terdaftar; cross-audit SD keseluruhan tetap **HOLD**. Tidak ada materi final yang diubah.
 
+
+
+## 17. Rekonsiliasi inventaris item-level — batch 2 (tanpa dokumen tambahan)
+
+Batch 2 mencakup materi 01–04, 06–09, 11, dan 13–15. Seluruh sumber dibaca langsung dari file materi final di branch `main`. Bagian ini hanya memperbarui dokumen induk; tidak membuat file ledger/dokumen baru.
+
+### 17.1 Pemetaan contoh dan latihan
+
+| No. | Materi | Contoh kerja | Latihan inti | Transfer terpisah | Struktur dan catatan |
+|---:|---|---:|---:|---:|---|
+| 1 | Pecahan senilai | 4 | 6 | 3 | Latihan §6, kunci §6; transfer §10. |
+| 2 | Perbandingan dan pengurutan pecahan | 5 | 6 | 3 | Latihan §4, kunci §4; transfer §8. |
+| 3 | Relasi bentuk pecahan | 5 | 7 | 4 | Latihan §8, kunci §8; transfer §12. Butir pendukung 9/4→pecahan campuran diberi label pendukung. |
+| 4 | Operasi bilangan cacah | 5 contoh terbimbing (A–E) | 7 | Tidak terpisah | Format lebih ringkas; contoh A–E mencakup distributif, pembagian eksak/bersisa, operasi kombinasi, dan konteks multioperasi. |
+| 6 | KPK, FPB, dan faktor | 7 (A–G) | 20 | Terintegrasi pada butir 20 dan bagian transfer | Butir 17 PGK Kategori dan 18 PGK MCMA; butir 20 memiliki subbagian (i)/(ii). |
+| 7 | Bangun datar | 7 | 18 | Terintegrasi pada butir 14–18 dan §14 | Latihan A 6, B 7, C 5. Butir 14 merupakan adaptasi pola contoh resmi. |
+| 8 | Bangun ruang dan visualisasi | 6 | 18 | 4 tugas pada §14 | Latihan A 6, B 6, C 6. Butir 6, 11, dan 13 memiliki subbutir; arah depan/kanan adalah bagian stimulus penting. |
+| 9 | Satuan panjang | 5 | 12 | 3 | Latihan §162; transfer §211 dan kunci §216. Naskah juga memiliki verifikasi item-level §252 yang harus direkonsiliasi pada audit substansi. |
+| 11 | Waktu dan kecepatan | 5 | 14 | Terintegrasi pada butir 12 dan 14 | Butir 12 dan 14 ditandai transfer/penalaran; perlu cek asumsi durasi berhenti dan makna kecepatan rata-rata. |
+| 13 | Sudut dan penaksiran | 7 (A–G) | 21 | Terintegrasi pada butir 20–21 | A 7, B 9, C 3, D 2. Butir 18 PGK MCMA dan 19 PGK Kategori. |
+| 14 | Penyajian data | 6 | 20 | Terintegrasi pada butir 13–20 dan §14 | A 6, B 6, C 8. Butir 19 PGK Kategori; 20 PGK MCMA. |
+| 15 | Interpretasi data | 6 | 21 | 4 tugas pada §14 | A 7, B 8, C 6. Butir 7, 14, 15, dan 19 memiliki beberapa subpertanyaan; cek total dan satuan. |
+
+**Catatan hitungan:** jumlah latihan adalah jumlah nomor utama, bukan jumlah semua respons. Subbutir, pernyataan PGK, atau komponen (a)/(b)/(c) perlu ID turunan ketika ledger diperluas. Contoh kerja dihitung dari heading/label contoh, bukan dari jumlah langkah di dalam contoh.
+
+### 17.2 Hasil pemeriksaan struktur dan konsistensi awal
+
+1. **Materi 01–03:** jumlah contoh dan nomor latihan cocok dengan struktur heading dan bagian kunci. Ketiganya menyediakan tantangan transfer terpisah. Belum dilakukan verifikasi aritmetika menyeluruh per item pada batch ini.
+2. **Materi 04:** struktur memang lebih ringkas daripada materi 05–15, tetapi memiliki lima contoh terbimbing dan tujuh latihan. Perbedaan format bukan otomatis kekurangan; yang perlu diperiksa adalah cakupan empat operasi, urutan operasi, pembagian bersisa, serta konteks multioperasi.
+3. **Materi 06:** tujuh contoh dan dua puluh latihan terpetakan. Butir 17–18 memakai PGK; butir 20 menguji fase awal berbeda. Jangan menerapkan KPK biasa tanpa memeriksa apakah dua jadwal mulai pada fase yang sama.
+4. **Materi 07:** 18 latihan cocok dengan tiga tingkat A/B/C. Butir 14–18 memerlukan penalaran sifat bangun; klasifikasi inklusif/eksklusif harus tetap dinyatakan karena memengaruhi jawaban.
+5. **Materi 08:** 18 latihan cocok dengan kunci 1–18. Butir 6, 11, dan 13 memuat subpertanyaan. Proyeksi tampak depan/samping tidak boleh disamakan dengan jumlah seluruh kubus; arah pandang dan urutan depan→belakang adalah bagian wajib stimulus.
+6. **Materi 09:** 12 latihan utama dan tiga transfer terpisah. Naskah mempunyai bagian verifikasi item-level tersendiri; bagian itu perlu dibandingkan dengan item aktual sebelum status angka dianggap final.
+7. **Materi 11:** 14 latihan utama cocok dengan kunci 1–14. Butir 12 (perjalanan dengan jeda) dan 14 (rata-rata dua kecepatan) tidak boleh diselesaikan dengan rata-rata aritmetika sederhana tanpa memperhatikan jarak/waktu yang ditempuh.
+8. **Materi 13:** 21 latihan dan 21 entri kunci. Butir 19 memiliki empat pernyataan Benar/Salah; jumlah respons lebih besar daripada jumlah nomor. Butir 16 mengasumsikan kedua jarum tepat pada angka 5 dan 12, menghasilkan sudut terkecil 150°.
+9. **Materi 14:** 20 latihan dan 20 entri kunci. Butir 19 dan 20 adalah PGK. Pada butir 20, total anggota tabel adalah 28, sehingga pernyataan “total 27” salah; kunci memilih pernyataan (1) dan (2), konsisten.
+10. **Materi 15:** 21 latihan dan 21 entri kunci. Butir 7, 14, 15, dan 19 berisi subpertanyaan; butir 11 membedakan jumlah kehadiran dari jumlah individu unik; butir 16–17 menguji batas kesimpulan kausal dan data yang tidak dicatat.
+
+### 17.3 Pemeriksaan hitung sampel yang dapat dipastikan dari butir terstruktur
+
+| Materi/item | Pemeriksaan | Hasil hitung | Status awal |
+|---|---|---|---|
+| 04-L03 | 36×24 | 36×(20+4)=720+144=864 | Konsisten |
+| 04-L04 | 936÷18 | 52; 52×18=936 | Konsisten |
+| 04-L05 | 125÷8 | 15 sisa 5; 8×15+5=125 dan 0≤5<8 | Konsisten |
+| 04-L06 | 72−8×6+45÷5 | 72−48+9=33 | Konsisten |
+| 06-L09 | KPK(6,8,15) | 2³×3×5=120 | Konsisten |
+| 06-L12 | FPB(36,48,60) | 12 membagi ketiganya; tidak ada faktor bersama lebih besar | Konsisten |
+| 06-L20 | Jadwal fase awal 0 dan 2, interval 6 dan 8 | Pertemuan pertama hari 18; berikutnya berjarak 24 hari | Konsisten dengan garis waktu |
+| 08-L13 | Empat petak terisi, dua kolom tampak [2,2] | Total mungkin 6, 7, atau 8; rentang 6–8 | Konsisten |
+| 09-T03 | Skala peta 1:50.000, jarak 6 cm | 300.000 cm = 3.000 m = 3 km | Konsisten |
+| 11-L12 | 80 km dalam 2 jam, berhenti 30 menit, lalu 60 km dalam 1 jam | Total 140 km / 3,5 jam = 40 km/jam | Konsisten jika yang diminta kecepatan rata-rata seluruh perjalanan termasuk berhenti |
+| 13-L14 | 90° + x + 35° = 180° | x=55° | Konsisten |
+| 14-L20 | Total anggota 12+5+8+3 | 28; klaim total 27 salah | Kunci konsisten |
+| 15-L14 | Skala 1 baris=2; R=7 baris, P=5 baris | R=14, P=10, selisih 4 | Konsisten |
+| 15-L15 | Frekuensi 3+5+2+4+1+5 | 20; angka 2 dan 6 seri tertinggi (5 kali) | Konsisten |
+
+Pemeriksaan sampel di atas bukan pengganti audit setiap opsi, setiap stimulus, dan seluruh kunci. Butir yang tidak tercantum tidak boleh dianggap sudah diverifikasi.
+
+### 17.4 Batas dan status batch 2
+
+- Pemeriksaan struktur dan hitung sampel dilakukan setelah kunci tersedia; labelnya **NON-BLIND CROSS-CHECK**.
+- Tidak dilakukan perubahan pada materi final.
+- Belum dilakukan audit penuh atas semua opsi PG/PGK, gambar, tabel, skala, dan pembahasan.
+- Klaim “lulus audit desain” yang ada di masing-masing naskah tetap merupakan klaim sumber sampai bukti item-level direkonsiliasi.
+- Status batch 2: **INVENTARIS SELESAI; CROSS-CHECK MATEMATIKA MENYELURUH BELUM SELESAI**.
+- Status cross-audit SD keseluruhan tetap **HOLD**.
+
+### 17.5 Urutan kerja selanjutnya
+
+1. Audit item-level materi 01–04: verifikasi semua contoh, latihan, jawaban, notasi, dan batas kompetensi.
+2. Audit item-level materi 06–09: periksa khusus jadwal fase awal (06), klasifikasi inklusif (07), orientasi proyeksi (08), dan bagian verifikasi yang sudah ada (09).
+3. Audit item-level materi 11, 13–15: cek waktu/kecepatan, PGK dan geometri sudut, konsistensi skala/total data, serta klaim yang melampaui data.
+4. Perbarui status per materi hanya jika semua bukti yang disyaratkan sudah tersedia; jangan menaikkan status berdasarkan hitungan contoh/latihan saja.
+
