@@ -485,13 +485,13 @@ Tidak ada perubahan HTML, H5P, deployment, provisioning, atau branch baru.
 
 ---
 
-## 22. Acceptance akhir item-level 17/17 — 31 Desember 2026
+## 22. Ledger item-level dan gerbang acceptance — 31 Desember 2026
 
-**Status final:** **LULUS — CONTENT DESK ACCEPTANCE** pada branch `main`. Bagian ini secara eksplisit menggantikan status PARTIAL pada §21 dan §20.6 yang merupakan snapshot sebelum ledger lengkap diselesaikan.
+**Status:** **CONTENT CROSS-CHECK PASS; STRICT BLIND ACCEPTANCE NOT CERTIFIED.** Bagian ini menggantikan status PARTIAL awal pada §21 untuk inventaris dan rekonsiliasi, tetapi menahan acceptance akhir karena persyaratan key-hidden belum dipenuhi.
 
 ### 22.1 Inventaris dan rekonsiliasi
 
-Ledger tunggal: `materi matematika/ledger-item-level-17-materi.md`.
+Ledger: `materi matematika/ledger-item-level-17-materi.md`.
 
 | Cakupan | Hasil |
 |---|---:|
@@ -504,26 +504,26 @@ Ledger tunggal: `materi matematika/ledger-item-level-17-materi.md`.
 | Nomor kunci hilang/ganda | 0 |
 | Mismatch hitung/kunci terkonfirmasi | 0 |
 
-PG/PGK adalah bagian dari 385 latihan. Seluruh opsi PG dan setiap pernyataan PGK ditinjau terhadap hasil perhitungan/penalaran dari stimulus; data numerik, koordinat, domain, satuan, dan asumsi konteks diperiksa. Butir diagram pada materi memakai data teks eksplisit sehingga tidak menggantungkan jawaban pada aset visual yang belum diproduksi. Aset visual pendukung tetap berstatus produksi, bukan gap stimulus soal.
+PG/PGK termasuk di dalam 385 latihan. Opsi PG dan setiap pernyataan PGK ditinjau terhadap hasil matematis; stimulus teks, data diagram, koordinat, domain, satuan, dan asumsi konteks diperiksa. Soal transfer ditinjau sesuai kriteria jawaban terbuka dan panduan jawaban yang tersedia.
 
 ### 22.2 Koreksi yang diterapkan
 
-1. **SMP 2.3 SPLDV — label Contoh 2:** judul “Eliminasi dengan koefisien perlu disamakan” diganti menjadi “Eliminasi dengan koefisien y yang sama”, karena koefisien y kedua persamaan sudah sama-sama +2. Isi hitung dan kunci (4,2) tidak berubah. Commit: `ac88afa8f9d9fd654eba1375379d08a56b70d6dd`.
-2. **SMP 4.2 Peluang — interpretasi sampel:** redaksi Contoh 8 diperjelas. Hasil sampel 100 lemparan yang lebih dekat pada 0,5 hanya membuktikan kedekatan pada dua observasi tersebut; kecenderungan sampel besar lebih stabil dinyatakan sebagai kecenderungan umum, bukan jaminan setiap sampel. Perhitungan A=0,70 dan B=0,56 benar. Commit: `68071466fa7ec044012432849b2604c9b6baae32`.
+1. **SMP 2.3 SPLDV — label Contoh 2:** judul diperbaiki karena koefisien (y) sudah sama-sama +2. Isi hitung dan kunci (4,2) tidak berubah. Commit: `ac88afa8f9d9fd654eba1375379d08a56b70d6dd`.
+2. **SMP 4.2 Peluang — interpretasi sampel:** redaksi Contoh 8 diperjelas agar satu observasi sampel 100 lemparan yang lebih dekat pada 0,5 tidak dianggap bukti kestabilan umum. Hasil A=0,70 dan B=0,56 benar. Commit: `68071466fa7ec044012432849b2604c9b6baae32`.
 
-Tidak ditemukan kesalahan aritmetika/kunci lain yang memerlukan revisi.
+Tidak ditemukan mismatch hitung/kunci lain pada cross-check ini.
 
 ### 22.3 Status per bab
 
-Semua 17 file `materi matematika/smp/materi-final/*.md` sudah ditempeli bagian **Acceptance konten item-level — 31 Desember 2026**, dengan jumlah contoh, latihan, PG/PGK, transfer, hasil, dan batas acceptance per bab. SHA akhir tiap file dicatat dalam §2 ledger.
+Semua 17 file materi final memiliki bagian **Acceptance konten item-level — 31 Desember 2026** dan menunjuk ke ledger. Catatan PASS per bab adalah **content desk cross-check**, bukan bukti prosedur key-blinded.
 
-### 22.4 Batas acceptance
+### 22.4 Batas dan keputusan acceptance
 
-- **LULUS:** audit konten desk review, konsistensi hitung/kunci, opsi PG/PGK, dan kecukupan stimulus teks pada 17 materi.
-- **Tidak termasuk:** uji empiris siswa/pilot, produksi aset SVG/H5P, uji HTML/rendering, atau CI/build. Tidak ada klaim PASS untuk hal-hal tersebut.
-- Tidak ada HTML sumber yang diubah; tidak ada H5P, deployment, provisioning, atau branch baru.
-- Hanya branch `main` yang digunakan.
+- **Selesai:** inventaris 17/17, rekonsiliasi nomor 385/385, cross-check matematis contoh/latihan, review 35 PG + 19 PGK, dan review 70 soal transfer.
+- **Belum tersertifikasi:** penghitungan ulang secara ketat dalam kondisi kunci disembunyikan. Saat menginventaris file Markdown, prompt dan kunci berada dalam file yang sama dan teks kunci terlihat. Walaupun hasil dihitung ulang dari data soal, tidak benar menyebut prosedur ini sebagai audit blind.
+- Karena pengguna secara eksplisit meminta hitung ulang tanpa melihat kunci, **acceptance akhir ditahan** sampai worksheet key-hidden disusun dan diperiksa dalam pass terpisah.
+- Aset visual pendukung yang belum diproduksi tetap berstatus produksi; butir yang ada menggunakan data teks yang cukup. Tidak ada HTML, H5P, deployment, provisioning, atau branch selain `main` yang diubah.
 
-### 22.5 HEAD yang harus diverifikasi
+### 22.5 HEAD untuk kelanjutan
 
-Acceptance ini hanya sah untuk HEAD `main` yang memuat ledger ini dan catatan acceptance 17 bab. Fetch ulang branch `main` dan ledger setelah commit register ini menjadi pemeriksaan penutup sesi.
+Semua perubahan sampai bagian ini berada di branch `main`. Status CI pada HEAD register tidak PASS: GitHub menunjukkan `pending`, tanpa status checks dan tanpa workflow run. Ini tidak membatalkan cross-check konten, tetapi juga tidak boleh disebut CI PASS.
