@@ -1,6 +1,6 @@
 # Blueprint Khusus — 1.1 Pecahan Senilai
 
-- **Status approval:** DRAFT — BELUM DI-APPROVE.
+- **Status approval:** CHANGES_REQUESTED — persetujuan manusia telah diberikan; audit AI 1 Januari 2027 menemukan gap substantif yang perlu diputuskan/diperbaiki sebelum produksi.
 - **Status produksi:** TERKUNCI. Developer dilarang membuat dokumen turunan, naskah/storyboard terpisah, bank soal terpisah, visual brief terpisah, H5P, HTML, manifest, atau artefak produksi sebelum pemilik memberikan approval eksplisit terhadap versi blueprint ini.
 - **Status:** Draf desain instruksional khusus bab; belum menjadi HTML/video/H5P.
 - **Versi:** 0.3
@@ -712,7 +712,7 @@ flowchart TD
 
 ## 16. Status approval dan keputusan review
 
-- **Approval status:** DRAFT.
+- **Approval status:** CHANGES_REQUESTED — human approval received; AI audit found substantive design gaps.
 - Balasan eksplisit pemilik materi **“approved”** berarti blueprint ini disetujui dan status berubah menjadi `APPROVED`.
 - Tidak diperlukan formulir atau rincian administratif tambahan untuk persetujuan manusia.
 - Audit khusus AI dilakukan sebagai tahap pemeriksaan terpisah setelah persetujuan manusia.
