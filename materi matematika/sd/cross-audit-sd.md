@@ -1,0 +1,236 @@
+# Cross-Audit Materi Matematika SD
+
+**Repositori:** `koenbroto25/materi-les-cadas`  
+**Branch kerja:** `main` saja  
+**Lokasi materi:** `materi matematika/sd/materi-final/`  
+**Tanggal dokumen:** 31 Desember 2026  
+**Status dokumen:** PROTOKOL AUDIT — INVENTARIS AWAL TERIDENTIFIKASI; AUDIT MENYELURUH BELUM DIMULAI  
+**Status acceptance SD:** HOLD / BELUM DITETAPKAN
+
+---
+
+## 1. Tujuan
+
+Dokumen ini menjadi catatan kendali tunggal untuk cross-audit materi Matematika SD. Audit bertujuan memastikan seluruh materi final:
+- benar secara matematis dan konsisten pada contoh, latihan, opsi, serta kunci;
+- sesuai dengan cakupan TKA SD dan tidak mencampuradukkan cakupan TKA dengan CP;
+- mempunyai urutan belajar, prasyarat, penjelasan, latihan, kriteria PASS, dan remediasi yang masuk akal untuk siswa SD;
+- memakai bahasa, notasi, satuan, tabel, diagram, dan stimulus visual yang jelas;
+- tidak memiliki duplikasi, kontradiksi, celah cakupan, atau ketidakkonsistenan antarmateri.
+
+Dokumen ini adalah protokol dan ledger lintas materi. Keberadaan dokumen ini **bukan** bukti bahwa seluruh materi telah diaudit atau lulus.
+
+## 2. Prinsip audit dan batas klaim
+
+1. Audit dilakukan pada isi aktual di branch `main`, bukan hanya pada judul, heading, atau checklist.
+2. Setiap item harus diperiksa. Sampling tidak cukup untuk menyatakan seluruh item dan kunci terverifikasi.
+3. Untuk audit hitung ulang, penyelesaian independen harus dicatat sebelum kunci dibuka/dibandingkan. Jika kunci terlihat selama proses, hasilnya tidak boleh disebut blind/key-hidden.
+4. Catat sumber, versi/commit, lokasi, dan bukti untuk setiap temuan. Jangan mengarang sumber atau hasil pemeriksaan.
+5. Bedakan status audit dokumen dari gerbang PASS yang dirancang untuk siswa. PASS dalam materi bukan bukti siswa nyata telah diuji.
+6. Jangan menyatakan efektivitas empiris tanpa studi yang sahih.
+7. Aset visual yang belum tersedia dicatat sebagai gap. Soal yang jawabannya bergantung pada gambar tidak boleh dinyatakan siap sebelum stimulus tersedia dan diperiksa.
+8. Jangan mengubah HTML sumber internal kecuali ada persetujuan eksplisit. Jangan membuat branch selain `main`, melakukan deployment, membuat H5P, atau provisioning cloud sebagai bagian audit ini.
+
+## 3. Inventaris awal materi final
+
+Direktori `materi matematika/sd/materi-final/` saat penyusunan dokumen berisi 15 berkas berikut:
+
+| No. | Materi | File | Status audit dalam dokumen ini |
+|---:|---|---|---|
+| 01 | Pecahan Senilai | `01-pecahan-senilai.md` | Belum direkonsiliasi ulang |
+| 02 | Perbandingan dan Pengurutan Pecahan | `02-perbandingan-dan-pengurutan-pecahan.md` | Belum diaudit |
+| 03 | Relasi Bentuk Pecahan | `03-relasi-bentuk-pecahan.md` | Belum diaudit |
+| 04 | Operasi Bilangan Cacah | `04-operasi-bilangan-cacah.md` | Belum diaudit |
+| 05 | Operasi Bilangan Pecahan | `05-operasi-bilangan-pecahan.md` | Belum diaudit |
+| 06 | KPK, FPB, dan Faktor | `06-kpk-fpb-dan-faktor.md` | Belum diaudit |
+| 07 | Bangun Datar | `07-bangun-datar.md` | Belum diaudit |
+| 08 | Bangun Ruang dan Visualisasi | `08-bangun-ruang-dan-visualisasi.md` | Belum diaudit |
+| 09 | Satuan Panjang | `09-satuan-panjang.md` | Belum diaudit |
+| 10 | Satuan Volume dan Berat | `10-satuan-volume-dan-berat.md` | Belum diaudit |
+| 11 | Waktu dan Kecepatan | `11-waktu-dan-kecepatan.md` | Belum diaudit |
+| 12 | Keliling, Luas, dan Volume | `12-keliling-luas-dan-volume.md` | Belum diaudit |
+| 13 | Sudut dan Penaksiran | `13-sudut-dan-penaksiran.md` | Belum diaudit |
+| 14 | Penyajian Data | `14-penyajian-data.md` | Belum diaudit |
+| 15 | Interpretasi Data | `15-interpretasi-data.md` | Belum diaudit |
+
+**Catatan khusus materi 01:** terdapat file prompt audit khusus dan materi 01 berstatus `LULUS AUDIT DESAIN — 30 Desember 2026`. Status tersebut diperlakukan sebagai bukti audit terdahulu yang harus dipetakan dan diverifikasi ruang lingkupnya; bukan otomatis menjadi hasil cross-audit 15 materi. Jangan mengulang pemeriksaan yang sudah memiliki bukti memadai, tetapi jangan pula menganggap seluruh item sudah lolos tanpa memeriksa catatan dan cakupan buktinya.
+
+Inventaris di atas adalah inventaris file, bukan inventaris item. Jumlah contoh, latihan, PG, PGK, soal uraian/transfer, opsi, dan entri kunci per materi masih harus dihitung serta direkonsiliasi.
+
+## 4. Area pemeriksaan
+
+### 4.1 Akurasi matematika
+- Definisi, sifat, rumus, operasi, dan batas berlakunya.
+- Setiap langkah hitung dan hasil antara.
+- Konsistensi notasi, tanda operasi, pecahan, desimal, persen, dan pembulatan.
+- Satuan, konversi, dimensi, serta kewajaran konteks.
+- Keunikan jawaban dan kecukupan informasi pada soal.
+- Alternatif penyelesaian yang sah dan kondisi yang membuat metode tidak berlaku.
+
+### 4.2 Seluruh item dan kunci
+- Inventaris setiap contoh, latihan, soal pilihan ganda (PG), pilihan ganda kompleks (PGK), dan transfer.
+- Hitung ulang/selesaikan setiap item tanpa menggunakan kunci sebagai petunjuk.
+- Simpan jawaban dan langkah independen pada lembar kerja terpisah atau ledger sebelum membuka kunci.
+- Periksa semua opsi: kebenaran, distraktor, kemungkinan lebih dari satu jawaban benar, dan opsi yang ekuivalen.
+- Periksa PGK terhadap instruksi dan jumlah jawaban benar.
+- Cocokkan nomor, urutan, dan isi kunci dengan item yang tepat.
+- Catat mismatch, perbaikan, serta bukti verifikasi ulang.
+
+### 4.3 Kurikulum dan cakupan TKA
+- Petakan setiap materi dan subtopik terhadap sumber resmi TKA SD yang berlaku.
+- Petakan prasyarat dan perkembangan kompetensi terhadap CP Matematika yang berlaku.
+- Tandai materi pengayaan/internal Les Cadas secara terpisah; jangan menyebutnya sebagai tuntutan resmi jika sumber tidak menyatakannya.
+- Identifikasi kompetensi yang berulang, tidak tercakup, atau hanya dibahas secara dangkal.
+- Jangan membuat batas angka atau batas materi yang tidak dinyatakan sumber resmi.
+
+### 4.4 Pedagogi dan pengalaman belajar
+- Urutan prasyarat ke konsep baru.
+- Makna dan representasi konkret/visual sebelum simbol abstrak bila relevan.
+- Penjelasan alasan, bukan sekadar prosedur atau trik.
+- Contoh bertahap dan variasi representasi.
+- Kesesuaian beban bahasa dan istilah untuk siswa SD.
+- Keselarasan contoh, latihan, PASS, remediasi, dan transfer.
+- Tidak ada klaim “paling cepat”, “paling mudah”, atau “paling efektif” tanpa bukti.
+
+### 4.5 Stimulus, visual, dan editorial
+- Tabel, diagram, gambar, garis bilangan, bangun, label, legenda, dan skala.
+- Kecocokan stimulus dengan data yang disebut dalam teks.
+- Keterbacaan, kelengkapan, proporsi, dan tidak menyesatkan.
+- Nomor soal, rujukan silang, format, satuan, ejaan, dan konsistensi istilah.
+- Bedakan konten siswa dari catatan guru/audit.
+
+## 5. Audit horizontal antarmateri
+
+Selain audit tiap file, periksa hubungan lintas topik berikut:
+
+| Hubungan | Hal yang harus direkonsiliasi |
+|---|---|
+| 01–03 Pecahan | Makna pecahan, pecahan senilai, perbandingan, pengurutan, representasi, dan bentuk pecahan |
+| 03–05 Bentuk dan operasi pecahan | Konsistensi konversi, nilai pecahan, operasi, penyederhanaan, dan prasyarat |
+| 04–06 Bilangan cacah dan faktor | Operasi, sifat bilangan, faktor, kelipatan, KPK, FPB |
+| 07–08–12 Geometri | Istilah bangun, unsur, jaring-jaring, keliling, luas, volume, dan rumus |
+| 09–12 Pengukuran | Satuan, konversi, luas/volume, konsistensi dimensi dan notasi |
+| 10–11 Pengukuran kontekstual | Berat/massa, volume, waktu, jarak, kecepatan, dan kesesuaian satuan |
+| 13 Geometri dan estimasi | Sudut, pengukuran, penaksiran, toleransi pembulatan |
+| 14–15 Data | Sumber data, tabel/diagram, skala, pembacaan, perbandingan, dan interpretasi |
+
+Temuan lintas materi diberi ID `SD-CA-###`, dengan tingkat dampak dan status penyelesaian.
+
+## 6. Prosedur item-level yang wajib
+
+Untuk setiap materi:
+
+1. Catat commit SHA dan checksum/identitas versi file yang diperiksa.
+2. Hitung item dan petakan nomor item ke bagian/heading sumber.
+3. Buat salinan kerja **question-only** yang menghapus kunci, pembahasan jawaban, dan petunjuk yang membocorkan jawaban.
+4. Selesaikan setiap item secara independen; simpan langkah, hasil, satuan, dan alasan.
+5. Setelah penyelesaian independen dicatat, buka kunci sumber dan lakukan perbandingan.
+6. Periksa seluruh opsi, termasuk opsi salah dan kemungkinan ambiguitas.
+7. Tandai setiap mismatch sebagai temuan, revisi materi, dan ulangi verifikasi item yang terdampak.
+8. Lakukan rekonsiliasi nomor item dan kunci sampai seluruh item memiliki pasangan yang benar.
+9. Simpan bukti ringkas yang dapat diaudit ulang. Jangan mengisi kolom hasil independen dengan menyalin kunci.
+10. Beri status item: `PASS`, `FAIL`, atau `HOLD`.
+
+**Kondisi kejujuran blind audit:** jika solver sudah melihat kunci sebelum hasil independen direkam, beri label `NON-BLIND CROSS-CHECK`, bukan `BLIND`. Jika proses blind tidak dapat dibuktikan, status penerimaan item-level tetap HOLD sampai ada verifikasi independen yang memenuhi syarat.
+
+## 7. Format ledger item-level
+
+Ledger per materi minimal memuat kolom:
+
+| Kolom | Isi |
+|---|---|
+| ID | ID stabil, misalnya SD-01-LAT-001 |
+| Materi | Nomor dan judul materi |
+| Jenis | Contoh / latihan / PG / PGK / transfer |
+| Lokasi | Heading dan nomor item |
+| Stimulus | Teks / tabel / gambar / diagram / lainnya |
+| Hasil independen | Jawaban dan ringkasan langkah sebelum kunci dibuka |
+| Kunci terbit | Isi kunci sumber setelah hasil independen dikunci |
+| Hasil banding | Cocok / tidak cocok / ambigu |
+| Opsi | Semua opsi dan status validitas |
+| Temuan | ID temuan jika ada |
+| Revisi | File/commit/perubahan yang dilakukan |
+| Verifikasi ulang | Bukti bahwa perbaikan benar |
+| Status | PASS / FAIL / HOLD |
+| Mode | BLIND VERIFIED / NON-BLIND CROSS-CHECK |
+
+Jangan mengklaim 100% terverifikasi jika ada item tanpa hasil independen atau tanpa rekonsiliasi kunci.
+
+## 8. Kriteria keputusan
+
+- **PASS:** semua pemeriksaan wajib pada ruang lingkup tersebut selesai, bukti tersedia, dan tidak ada temuan kritis/tinggi yang terbuka.
+- **PARTIAL:** pemeriksaan dilakukan tetapi sebagian ruang lingkup atau bukti belum lengkap.
+- **HOLD:** belum layak diberi keputusan; terdapat bukti penting yang belum tersedia atau blocker belum ditutup.
+- **FAIL:** ditemukan kesalahan material yang belum diperbaiki atau materi tidak memenuhi kriteria.
+
+Status materi `LULUS AUDIT DESAIN` hanya dapat dipertahankan/diberikan jika akurasi matematika, cakupan, pedagogi, item-level, opsi/kunci, dan stimulus yang diperlukan telah diverifikasi; temuan kritis ditutup; serta seluruh bukti tercatat. Status file 01 yang sudah ada harus dievaluasi berdasarkan bukti audit terdahulu dan tidak otomatis menjadi status keseluruhan SD.
+
+## 9. Urutan pelaksanaan dan prioritas
+
+| Tahap | Paket | Keluaran |
+|---|---|---|
+| 0 | Baseline dan provenance | Commit acuan, inventaris file, status audit terdahulu, aturan kerja |
+| 1 | Inventaris item 15/15 | Hitungan contoh/latihan/PG/PGK/transfer dan peta kunci |
+| 2 | Audit konsep dan kurikulum | Peta cakupan, prasyarat, overlap, dan gap |
+| 3 | Audit item-level | Question-only set, hasil independen, rekonsiliasi seluruh opsi/kunci |
+| 4 | Audit pedagogi dan editorial | Temuan urutan, bahasa, representasi, PASS/remediasi, konsistensi |
+| 5 | Revisi dan retest | Perbaikan pada `main`, bukti verifikasi ulang |
+| 6 | Acceptance | Ringkasan final per materi dan lintas materi; daftar gap tersisa |
+
+Prioritas awal:
+1. Audit ulang bukti materi 01 agar status sebelumnya dapat direkonsiliasi tanpa pekerjaan ganda.
+2. Inventarisasi seluruh 15 materi dan seluruh item sebelum menentukan estimasi beban.
+3. Dahulukan temuan yang dapat mengubah jawaban/kunci, membuat soal ambigu, atau mengajarkan konsep keliru.
+4. Setelah itu tutup gap kurikulum, pedagogi, stimulus, dan editorial.
+
+## 10. Register temuan
+
+| ID | Materi | Temuan | Dampak | Tindakan | Status |
+|---|---|---|---|---|---|
+| — | — | Belum ada temuan cross-audit yang dicatat dalam dokumen ini. | — | Audit belum dimulai. | OPEN / NOT ASSESSED |
+
+Jangan menafsirkan tabel kosong sebagai “tidak ada masalah”.
+
+## 11. Status per materi
+
+| Materi | Inventaris item | Matematika | Opsi/kunci | Kurikulum | Pedagogi | Visual/editorial | Keputusan |
+|---|---|---|---|---|---|---|---|
+| 01 Pecahan Senilai | Belum direkonsiliasi | Bukti terdahulu perlu dipetakan | Bukti terdahulu perlu dipetakan | Perlu pemetaan | Perlu pemetaan | Perlu pemetaan | HOLD cross-audit |
+| 02 Perbandingan dan Pengurutan Pecahan | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
+| 03 Relasi Bentuk Pecahan | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
+| 04 Operasi Bilangan Cacah | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
+| 05 Operasi Bilangan Pecahan | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
+| 06 KPK, FPB, dan Faktor | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
+| 07 Bangun Datar | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
+| 08 Bangun Ruang dan Visualisasi | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
+| 09 Satuan Panjang | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
+| 10 Satuan Volume dan Berat | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
+| 11 Waktu dan Kecepatan | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
+| 12 Keliling, Luas, dan Volume | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
+| 13 Sudut dan Penaksiran | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
+| 14 Penyajian Data | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
+| 15 Interpretasi Data | Belum | Belum | Belum | Belum | Belum | Belum | HOLD |
+
+## 12. Sumber dan acuan
+
+Gunakan sumber primer resmi untuk klaim normatif. Saat audit dilaksanakan, catat judul, penerbit, tahun/versi, URL, bagian yang benar-benar dibaca, temuan relevan, dan batas penggunaannya.
+
+Acuan internal yang telah teridentifikasi:
+- `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`
+- `materi matematika/rangkuman materi tka matematika SD.html` (sumber internal; jangan diubah tanpa persetujuan).
+- `materi matematika/sd/prompt-audit/01-prompt-audit-pecahan-senilai.md` (prompt audit khusus materi 01).
+
+Acuan eksternal yang harus diverifikasi dan dibaca pada tahap audit:
+- Sumber resmi Pusmendik/TKA SD yang berlaku untuk kerangka dan bentuk asesmen.
+- Peraturan/ketentuan BSKAP yang berlaku terkait TKA SD.
+- CP Matematika SD/MI yang berlaku untuk prasyarat dan perkembangan kompetensi.
+- Panduan Mata Pelajaran Matematika yang berlaku.
+- Sumber pedagogi tepercaya (misalnya IES/WWC/EEF) hanya untuk mendukung keputusan desain pembelajaran, bukan menetapkan cakupan resmi TKA.
+
+Daftar ini adalah daftar target verifikasi, bukan pernyataan bahwa semua sumber telah dibaca pada penyusunan dokumen.
+
+## 13. Riwayat perubahan
+
+| Tanggal | Perubahan |
+|---|---|
+| 31 Desember 2026 | Dokumen cross-audit SD dibuat sebagai protokol, inventaris awal 15 materi final, dan baseline status. Belum ada hasil audit baru yang diklaim. |
