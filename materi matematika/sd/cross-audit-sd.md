@@ -311,3 +311,20 @@ Pemetaan ini dihitung dari heading pada 15 naskah final di branch `main`. Angka 
 3. Buat ledger item-level dengan ID unik per butir, jenis respons, stimulus, kunci, status blind/non-blind, hasil hitung ulang, dan bukti.
 4. Lakukan cross-check matematika item demi item; setiap pemeriksaan yang dilakukan setelah kunci terlihat harus berlabel **NON-BLIND CROSS-CHECK**.
 
+
+
+## 16. Rekonsiliasi ledger item-level — batch prioritas 1
+
+Ledger terpisah dibuat untuk materi 05, 10, dan 12:
+
+- `ledger-item-level-sd.md` — [lihat ledger item-level batch 1](https://github.com/koenbroto25/materi-les-cadas/blob/main/materi%20matematika/sd/ledger-item-level-sd.md).
+- Materi 05: 7 contoh dan 23 latihan; jawaban pokok yang dicatat konsisten dengan perhitungan ulang.
+- Materi 10: 9 contoh dan 23 latihan; subbutir 5(a/b), 9(a/b), dan 21(1–3) dipisahkan agar jumlah respons tidak tertukar dengan jumlah nomor.
+- Materi 12: 7 heading contoh (8 kasus matematis karena contoh 7a/7b) dan 21 latihan; subbutir 15(a/b) serta 20(a/b) dipisahkan.
+
+**Temuan metodologis:** angka 50, 61, dan 39 pada daftar hitung ulang masing-masing materi adalah jumlah pemeriksaan/operasi yang diklaim, bukan jumlah soal. Ledger mempertahankan metrik item dan metrik pemeriksaan secara terpisah.
+
+**Batas:** pemeriksaan batch dilakukan setelah kunci terlihat. Seluruh status harus disebut **NON-BLIND CROSS-CHECK**. Hasil aritmetika yang konsisten tidak otomatis mengesahkan stimulus, visual, provenance contoh resmi, kesesuaian cakupan, atau seluruh penjelasan.
+
+**Status:** batch 1 selesai untuk rekonsiliasi aritmetika jawaban pokok yang terdaftar; cross-audit SD keseluruhan tetap **HOLD**. Tidak ada materi final yang diubah.
+
