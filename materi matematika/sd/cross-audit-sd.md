@@ -480,3 +480,57 @@ Hasil fetch: 15/15 file tersedia pada `main`. Snapshot ini membuktikan identitas
 5. **Status cross-audit keseluruhan tetap HOLD**, bukan karena belum ada uji siswa atau produksi aset visual, melainkan karena bukti independen item-level dan pemeriksaan stimulus/opsi seluruh 15 materi belum lengkap. Klaim LULUS AUDIT DESAIN pada naskah individual tidak otomatis berubah menjadi sertifikasi cross-audit keseluruhan.
 
 **Titik lanjut yang tersisa:** lengkapi rekonsiliasi item-level untuk semua subbutir/opsi/kunci dan audit stimulus visual lintas 15 materi di dokumen ini. Jangan membuat ledger atau laporan tambahan; lanjutkan hanya pada `cross-audit-sd.md`.
+
+
+## 19. Audit item-level terperinci — materi 01–02
+
+Metode: **NON-BLIND CROSS-CHECK**. Naskah beserta kunci sudah terlihat. Pemeriksaan berikut mencakup contoh, latihan bernomor, transfer, konsistensi aturan, dan kunci; bukan uji siswa.
+
+### 19.1 Materi 01 — Pecahan senilai
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 01-C1 | Model pita 3/4 dan 6/8; 6/8 ÷ 2/2 = 3/4 | Konsisten |
+| 01-C2 | 2/5 dengan penyebut 20; faktor 4 memberi 8/20 | Konsisten |
+| 01-C3 | 9/12 ÷ 3/3 = 3/4 | Konsisten |
+| 01-C4 | 1/3 dengan penyebut 9; faktor 3 memberi pembilang 3 | Konsisten |
+| 01-L1 | 1/3 = 3/9 | Konsisten |
+| 01-L2 | 4/6 = 2/3 setelah dibagi 2 | Konsisten |
+| 01-L3 | 15/25 = 3/5 setelah dibagi 5 | Konsisten |
+| 01-L4 | 5/10 = 1/2; penyebut hasil 2 | Konsisten |
+| 01-L5 | 2/7 tidak sama dengan 2/14; bentuk senilai yang benar 4/14 | Konsisten |
+| 01-L6 | 6/8 = 3/4 setelah dibagi 2 | Konsisten |
+| 01-T1 | Dua pecahan senilai 3/5: 6/10 dan 12/20 | Tugas memiliki banyak jawaban sah |
+| 01-T2 | Contoh pecahan paling sederhana: 2/3; FPB(2,3)=1 | Tugas memiliki banyak jawaban sah |
+| 01-T3 | Uji klaim tambah 2 pada pembilang dan penyebut: 1/2 menjadi 3/4, bukan 1/2 | Kunci konseptual yang diminta benar |
+
+**Catatan:** aturan pecahan senilai menggunakan faktor sama yang tidak nol; penyebut awal dan penyebut hasil tidak boleh nol. Penjelasan materi memenuhi syarat ini. Model keseluruhan sama besar dinyatakan eksplisit. Semua 4 contoh dan 6 latihan konsisten; 3 transfer juga tidak menunjukkan kontradiksi.
+
+### 19.2 Materi 02 — Perbandingan dan pengurutan pecahan
+
+| ID | Pemeriksaan independen | Hasil |
+|---|---|---|
+| 02-C1 | 7/9 > 5/9 karena penyebut sama | Konsisten |
+| 02-C2 | 2/5 > 2/7 untuk pembilang sama dan pecahan positif | Konsisten |
+| 02-C3 | 3/8 < 1/2 < 5/9; 5/9 > 1/2 karena 10/9 > 1 | Konsisten |
+| 02-C4 | KPK(2,4,5)=20; urutan 8/20 < 10/20 < 15/20 | Konsisten |
+| 02-C5 | 3/5 vs 2/3: 9/15 < 10/15; perkalian silang 9 < 10 | Konsisten |
+| 02-L1 | 4/7 < 6/7 | Konsisten |
+| 02-L2 | 3/4 > 3/5; 15/20 > 12/20 | Konsisten |
+| 02-L3 | 1/3=2/6, 3/6, 2/3=4/6 | Konsisten |
+| 02-L4 | Jarak 7/8 ke 1 = 1/8; jarak 5/6 ke 1 = 1/6; 1/8 < 1/6 | Konsisten |
+| 02-L5 | 2/5 > 2/9 untuk pembilang sama dan positif | Konsisten |
+| 02-L6 | 4/5=24/30 < 25/30=5/6 | Konsisten |
+| 02-T1 | 1 < 7/6 < 5/4; urutan naik sesuai nilai 1, 1,166…, 1,25 | Konsisten |
+| 02-T2 | Contoh 3/5 dan 2/3 berada di antara 1/2 dan 3/4 | Tugas memiliki banyak jawaban sah |
+| 02-T3 | Klaim penyebut lebih besar selalu membuat pecahan lebih kecil gugur, misalnya 2/3 > 1/2 | Konsisten |
+
+**Catatan:** aturan pembilang sama dibatasi secara benar pada pecahan positif. Aturan perkalian silang dinyatakan untuk penyebut positif pada penggunaan langsung, dan naskah memperingatkan perlunya menangani tanda penyebut. Tidak ditemukan kesalahan perhitungan pada 5 contoh, 6 latihan, dan 3 transfer.
+
+### 19.3 Kesimpulan batch 01–02
+
+- Materi 01: 4 contoh + 6 latihan + 3 transfer diperiksa; seluruh hitungan/kunci konsisten.
+- Materi 02: 5 contoh + 6 latihan + 3 transfer diperiksa; seluruh hitungan/kunci konsisten.
+- Tidak ada temuan matematika kritis pada item yang diperiksa.
+- Status ini tidak mensertifikasi tampilan visual file HTML sumber, aksesibilitas, atau hasil belajar siswa.
+- Kedua materi dapat diberi status **PASS — NON-BLIND ITEM-LEVEL CROSS-CHECK** untuk matematika tertulis pada snapshot ini; status acceptance keseluruhan 15 materi tetap HOLD sampai seluruh materi dan stimulus visual direkonsiliasi.
