@@ -23,7 +23,7 @@ Contoh soal resmi pada portal TKA untuk elemen ini memperlihatkan dua pola penti
 
 ## 2. Tujuan belajar
 
-Siswa dapat:
+Murid dapat:
 1. membedakan data mentah, kategori, dan frekuensi;
 2. mengelompokkan setiap data tepat satu kali;
 3. membuat tabel frekuensi dan turus;
@@ -46,7 +46,7 @@ Siswa dapat:
 | Penguat | Membaca judul, label, dan tabel | Temukan nilai pada satu baris | Baca judul → kategori → nilai |
 | Pengayaan | Memahami setengah simbol | Jika satu gambar = 4, berapa setengah gambar? | Gunakan gambar yang dibagi dua |
 
-**Diagnostik awal:** data pilihan buah: apel, jeruk, apel, mangga, jeruk, apel. Siswa mengelompokkan dan memperoleh apel 3, jeruk 2, mangga 1; total harus 6. Jika total tidak cocok, ulangi pencatatan satu per satu sebelum membuat diagram.
+**Diagnostik awal:** data pilihan buah: apel, jeruk, apel, mangga, jeruk, apel. Murid mengelompokkan dan memperoleh apel 3, jeruk 2, mangga 1; total harus 6. Jika total tidak cocok, ulangi pencatatan satu per satu sebelum membuat diagram.
 
 ## 4. Memahami data dan representasinya
 
@@ -150,7 +150,7 @@ Data tanaman: kelas A=4, B=6, C=3, D=5 tanaman.
 
 ### Contoh 4 — Memilih representasi
 
-Data moda transportasi 120 siswa terdiri atas 6 kategori. Tujuan pertama adalah membandingkan jumlah tiap kategori; tujuan kedua adalah mencatat angka tepat untuk laporan.
+Data moda transportasi 120 murid terdiri atas 6 kategori. Tujuan pertama adalah membandingkan jumlah tiap kategori; tujuan kedua adalah mencatat angka tepat untuk laporan.
 
 **DITANYAKAN:** Bentuk mana yang sesuai untuk masing-masing tujuan?  
 **DIKETAHUI:** Data kategori dan frekuensi yang sama; dua tujuan berbeda.
@@ -158,7 +158,7 @@ Data moda transportasi 120 siswa terdiri atas 6 kategori. Tujuan pertama adalah 
 **TIGA LANGKAH DASAR**
 1. **Siapkan:** tentukan apakah pembaca perlu membandingkan bentuk visual atau membaca angka tepat.
 2. **Kerjakan:** diagram batang cocok untuk membandingkan; tabel frekuensi cocok untuk mencatat nilai tepat.
-3. **Selesaikan:** kedua bentuk dapat digunakan dan harus mempertahankan total 120 siswa.
+3. **Selesaikan:** kedua bentuk dapat digunakan dan harus mempertahankan total 120 murid.
 
 **Cek:** jumlah frekuensi di tabel dan nilai yang diwakili diagram harus sama-sama 120.
 
@@ -197,12 +197,12 @@ Pernyataan yang dinilai satu per satu:
 
 ## 7. Tiga Langkah Cepat — setelah PASS
 
-**Pola cepat “kelompokkan → hitung → cocokkan”** dapat dipakai setelah siswa mampu mengelompokkan data tanpa kehilangan/menggandakan catatan.
+**Pola cepat “kelompokkan → hitung → cocokkan”** dapat dipakai setelah murid mampu mengelompokkan data tanpa kehilangan/menggandakan catatan.
 
 - **Dasar matematis:** setiap data ditempatkan tepat satu kali; jumlah frekuensi adalah jumlah seluruh catatan.
 - **Syarat:** kategori saling terbedakan dan setiap catatan memiliki tempat yang jelas.
 - **Batas:** jika kategori tumpang tindih atau ada data kosong, aturan pencatatan harus diperjelas dahulu.
-- **Kontra-contoh:** satu siswa memilih dua jawaban, tetapi pembuat tabel menganggap kategori saling eksklusif. Total kategori dapat melebihi jumlah siswa; hal ini bukan otomatis salah jika pertanyaannya memang mengizinkan banyak pilihan.
+- **Kontra-contoh:** satu murid memilih dua jawaban, tetapi pembuat tabel menganggap kategori saling eksklusif. Total kategori dapat melebihi jumlah murid; hal ini bukan otomatis salah jika pertanyaannya memang mengizinkan banyak pilihan.
 - **Alternatif:** menghitung langsung tanpa turus — hanya layak untuk data sedikit yang sudah teratur; semakin banyak dan semakin acak datanya, semakin besar risiko hitung ganda atau terlewat, sehingga turus tetap menjadi metode utama.
 - **Cek:** cocokkan total frekuensi dengan aturan pengumpulan data, bukan hanya dengan jumlah responden.
 
@@ -211,7 +211,7 @@ Pernyataan yang dinilai satu per satu:
 **Head-to-head pada data tanaman A=4, B=6, C=3, D=5:**
 - Tabel frekuensi: nilai tepat langsung terlihat; lebih mudah untuk pencatatan dan penjumlahan.
 - Diagram batang: perbandingan visual lebih mudah terlihat; perlu skala, sumbu, dan tinggi batang yang tepat.
-- Keputusan: gunakan tabel untuk laporan angka dan diagram batang untuk membandingkan. Keduanya setara secara matematis jika datanya konsisten; tidak ada klaim bahwa salah satunya selalu lebih cepat bagi semua siswa.
+- Keputusan: gunakan tabel untuk laporan angka dan diagram batang untuk membandingkan. Keduanya setara secara matematis jika datanya konsisten; tidak ada klaim bahwa salah satunya selalu lebih cepat bagi semua murid.
 
 **Keputusan strategi:** **kelompokkan → hitung → cocokkan = METODE UTAMA** untuk menyusun sajian dari data mentah; menghitung langsung tanpa turus = **ALTERNATIF** untuk data sedikit/terurut; memindahkan nilai dari ingatan tanpa pencatatan = **TIDAK DIREKOMENDASIKAN**. Perbandingan di atas adalah efisiensi struktural, bukan klaim kecepatan terukur.
 
@@ -317,7 +317,7 @@ Catatan bentuk soal: contoh resmi TKA elemen Data yang diperiksa memakai PGK Kat
 
 ## 13. GERBANG PASS
 
-Siswa dinyatakan mencapai target desain jika dapat:
+Murid dinyatakan mencapai target desain jika dapat:
 1. mengelompokkan data dengan aturan yang jelas;
 2. membuat tabel frekuensi tanpa kehilangan/menggandakan data;
 3. membaca dan menggunakan legenda, termasuk setengah simbol;
@@ -329,16 +329,16 @@ Jika belum PASS, kembali ke benda konkret, kartu kategori, turus satu per satu, 
 
 ## 14. TRANSFER
 
-- Gunakan satu kumpulan data yang sama untuk membuat tabel dan diagram batang. Minta siswa menjelaskan informasi apa yang lebih mudah terlihat pada masing-masing bentuk dan membuktikan bahwa jumlahnya tidak berubah.
-- Bungkus beberapa pertanyaan ke dalam pernyataan Benar/Salah agar siswa menilai satu per satu dan menyebut angka sajian yang menjadi dasar keputusan — pola ini juga mengikuti format contoh resmi.
+- Gunakan satu kumpulan data yang sama untuk membuat tabel dan diagram batang. Minta murid menjelaskan informasi apa yang lebih mudah terlihat pada masing-masing bentuk dan membuktikan bahwa jumlahnya tidak berubah.
+- Bungkus beberapa pertanyaan ke dalam pernyataan Benar/Salah agar murid menilai satu per satu dan menyebut angka sajian yang menjadi dasar keputusan — pola ini juga mengikuti format contoh resmi.
 - Variasikan konteks (buku, tanaman, moda transportasi, hasil pengukuran) tanpa mengubah prinsip representasi.
-- Berganti jenis data antarbutir: kadang data mentah acak, kadang tabel jadi, kadang sajian lengkap untuk dibaca — siswa memilih langkah sesuai bentuk data yang diterima, bukan menghafal satu pola.
+- Berganti jenis data antarbutir: kadang data mentah acak, kadang tabel jadi, kadang sajian lengkap untuk dibaca — murid memilih langkah sesuai bentuk data yang diterima, bukan menghafal satu pola.
 
 ## 15. Riset pedagogi dan keputusan penerapan
 
 - IES/WWC (2021), Recommendation 2–3, menekankan bahasa matematika yang jelas serta representasi konkret dan semi-konkret yang dipilih dengan tujuan. Tabel dan diagram batang disebut sebagai representasi yang dapat membantu mengorganisasi data. Penerapan: mulai dari benda/kartu dan turus, lalu tabel/piktogram/diagram batang, kemudian simbol dan penjelasan verbal.
 - IES/WWC (2007), Recommendation 3–4, mendukung penggabungan grafik dengan deskripsi verbal dan pengaitan representasi konkret-abstrak. Penerapan: guru menjelaskan apa yang diwakili tiap sumbu/legenda sambil menunjuk bagian diagram; pernyataan Benar/Salah dilatih dengan menyebut angka sajian, bukan menebak.
-- Sumber tersebut memberi dukungan desain pedagogi; tidak membuktikan bahwa satu bentuk penyajian paling cepat atau paling efektif untuk seluruh siswa Les Cadas.
+- Sumber tersebut memberi dukungan desain pedagogi; tidak membuktikan bahwa satu bentuk penyajian paling cepat atau paling efektif untuk seluruh murid Les Cadas.
 
 ## 16. Audit desain — delapan pertanyaan dan kartu 12 komponen
 
@@ -361,7 +361,7 @@ Jika belum PASS, kembali ke benda konkret, kartu kategori, turus satu per satu, 
 | 4. Definisi/stimulus | PASS | Frekuensi, legenda, skala, judul, label dijelaskan; seluruh stimulus (data, legenda, skala, tabel) tersedia lengkap dalam teks, termasuk stimulus format resmi. |
 | 5. Prosedur | PASS | Data → kategori → frekuensi → representasi → cek; setiap contoh memuat jawaban antara dan cek. |
 | 6. Prasyarat | PASS | Diagnostik dan remediasi tersedia. |
-| 7. Penjelasan siswa/guru | PASS | Pembukaan murid, naskah guru, dan pertanyaan pemandu tersedia. |
+| 7. Penjelasan murid/guru | PASS | Pembukaan murid, naskah guru, dan pertanyaan pemandu tersedia. |
 | 8. Batas kompleksitas | PASS | TKA/CP/desain/pengayaan dipisahkan, termasuk dimensi bentuk respons. |
 | 9. Strategi/alternatif | PASS | Tabel vs diagram batang dibandingkan pada data yang sama; metode utama/alternatif/tidak direkomendasikan diputuskan. |
 | 10. Variasi | PASS | Fondasi, aplikasi, penalaran, transfer, plus dua butir pola format resmi (PGK Kategori/MCMA). |
@@ -373,7 +373,7 @@ Jika belum PASS, kembali ke benda konkret, kartu kategori, turus satu per satu, 
 ## 17. Catatan batas dan status
 
 - Seluruh data contoh dan latihan adalah simulasi Les Cadas, bukan soal resmi TKA. Contoh 6 dan latihan 19–20 adalah adaptasi pola format contoh resmi dan diberi label demikian; soal resmi tidak dikutip kata per kata.
-- Status LULUS AUDIT DESAIN menyatakan kelayakan isi dan desain berdasarkan desk review dan perhitungan ulang; bukan klaim efektivitas empiris atau hasil uji siswa.
+- Status LULUS AUDIT DESAIN menyatakan kelayakan isi dan desain berdasarkan desk review dan perhitungan ulang; bukan klaim efektivitas empiris atau hasil uji murid.
 - Semua stimulus berupa data lengkap di dalam teks (data mentah, nilai legenda, skala, tabel); tidak ada butir yang menuntut pengukuran panjang dari gambar. Aset ilustrasi terpisah untuk produksi visual belum dibuat; bukan syarat kelulusan desain.
 - HTML sumber tidak diubah; tidak ada branch selain main, H5P, deployment, atau cloud provisioning.
 
