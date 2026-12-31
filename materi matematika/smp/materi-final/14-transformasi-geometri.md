@@ -416,3 +416,11 @@ Catatan skor: (1) translasi — syarat eksplisit “vektor sama semua titik” +
 - **Status:** PEMERIKSAAN TERARAH / PARTIAL — bukan acceptance final.
 - Contoh 1–8 diperiksa terarah: translasi, refleksi, rotasi, dilatasi pusat O/non-O; latihan 7–22 dan PG/PGK 23–27 diperiksa pada koordinat bayangan, arah rotasi, dan invariansi. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang menyeluruh setiap butir.
 - **Batas:** butir yang tidak disebut eksplisit belum boleh dianggap dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
+
+
+### Acceptance konten item-level — 31 Desember 2026
+- **Ledger:** `materi matematika/ledger-item-level-17-materi.md`.
+- **Inventaris bab:** 9 contoh kerja; 27 latihan dengan 27 entri kunci; 4 PG; 2 PGK; 4 soal transfer.
+- **Pemeriksaan:** nomor latihan dan kunci cocok 1–27; perhitungan contoh/latihan diperiksa dari data soal; opsi PG/PGK (jika ada) dan stimulus diperiksa; soal transfer ditinjau sesuai domain, asumsi, satuan, dan kriteria jawaban terbuka.
+- **Hasil:** tidak ditemukan mismatch aritmetika/kunci pada bab ini. **CONTENT DESK ACCEPTANCE: PASS.** Ini bukan klaim uji siswa, rendering, atau CI.
+- **Batas visual:** aset pendukung yang dinyatakan belum diproduksi tetap berstatus aset produksi; butir yang ada dapat dijawab dari data teks pada naskah.
