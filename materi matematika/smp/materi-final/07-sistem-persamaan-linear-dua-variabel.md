@@ -129,7 +129,7 @@ Respons siswa yang diharapkan: siswa menyebut pasangan (x,y) dengan satuan (bila
 2. **Kerjakan:** 2x=14, sehingga x=7. Substitusi ke x+y=10 memberi y=3.
 3. **Selesaikan:** (x,y)=(7,3). Cek: 7+3=10 dan 7−3=4.
 
-### Contoh 2 — Eliminasi dengan koefisien perlu disamakan
+### Contoh 2 — Eliminasi dengan koefisien y yang sama
 
 **DITANYAKAN:** tentukan solusi:
 - 3x+2y=16
@@ -452,3 +452,10 @@ Head-to-head eliminasi/substitusi tersedia pada sistem yang sama di §7. Laporan
 - **Tindakan/revisi:** tidak ada perubahan matematika; catatan ini ditambahkan untuk menjaga keterlacakan lintas bab.
 - **Verifikasi:** file diambil dari branch `main` dan dibandingkan dengan ACUAN-UTAMA §30.32.8–§30.32.9 dan §30.52–§30.55.
 - **Commit:** dicatat pada log commit cross-audit.
+
+
+### Audit ulang notasi dan konsistensi label — 31 Desember 2026
+- **Temuan nyata:** judul Contoh 2 sebelumnya menyatakan koefisien perlu disamakan, padahal koefisien (y) pada kedua persamaan sudah sama-sama (+2), dan justru dapat langsung dieliminasi dengan pengurangan. Isi perhitungan dan kunci ((4,2)) benar; yang keliru adalah label metode.
+- **Revisi:** judul diubah menjadi “Eliminasi dengan koefisien y yang sama”. Tidak ada perubahan pada persamaan, langkah, hasil, atau kunci.
+- **Verifikasi terarah:** substitusi ((4,2)) memberi (3(4)+2(2)=16) dan (4+2(2)=8). Contoh 1, 3, 4, 5, 6 dan butir latihan/PGK yang ditampilkan pada bagian yang dibaca diperiksa terhadap substitusi/eliminasi dasar; belum menjadi bukti hitung ulang menyeluruh seluruh butir pada bab.
+- **Status:** koreksi label diterapkan; audit ulang item-level menyeluruh tetap perlu ditutup dalam acceptance register.
