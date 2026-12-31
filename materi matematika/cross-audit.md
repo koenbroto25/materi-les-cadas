@@ -1,0 +1,229 @@
+# CROSS-AUDIT MATEMATIKA SMP 1.1–4.2
+
+> **Status dokumen:** rancangan kerja dan baseline screening; audit silang substantif belum dimulai/ belum dinyatakan selesai. Catatan P0 pada dokumen ini adalah **hipotesis risiko prioritas untuk diverifikasi**, bukan temuan kesalahan yang sudah terbukti. Setelah setiap pasangan/topik diaudit, hasil wajib dicatat pada dokumen materi yang dikomentari dan ditautkan kembali di log dokumen ini.
+
+- Repository: https://github.com/koenbroto25/materi-les-cadas
+- Branch kerja: `main` saja
+- Folder materi: `materi matematika/smp/materi-final/`
+- Acuan induk: [ACUAN-UTAMA](ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md), khususnya §30.67
+- Tanggal baseline: 31 Desember 2026
+- Batasan: tidak mengubah HTML sumber, tidak membuat branch lain, tidak deploy, tidak membuat H5P, dan tidak melakukan provisioning cloud.
+
+---
+
+## 1. Tujuan dan prinsip kerja
+
+Cross-audit memeriksa apakah 17 materi SMP bekerja sebagai satu kurikulum belajar dan paket persiapan TKA yang koheren. Fokus bukan mengulang audit satu bab secara terisolasi, melainkan menguji sambungan antarbab: konsep yang menjadi prasyarat, konsep yang dipakai ulang, istilah/notasi yang harus stabil, serta potensi kontradiksi atau lompatan pembelajaran.
+
+Prinsip:
+1. Satu temuan harus memiliki bukti lokasi pada sedikitnya satu dokumen; temuan lintas bab idealnya menunjuk dua atau lebih dokumen pembanding.
+2. Bedakan fakta dalam materi, interpretasi auditor, dan klaim yang membutuhkan verifikasi sumber resmi.
+3. Jangan menganggap urutan nomor bab otomatis sama dengan urutan prasyarat.
+4. Jangan menyimpulkan suatu topik adalah inti TKA hanya karena tercantum di CP atau bermanfaat secara pedagogis. Label inti TKA eksplisit/prasyarat-pendukung/pengayaan harus ditopang acuan yang relevan.
+5. Jangan menyatakan seluruh soal benar hanya karena beberapa sampel atau laporan skrip eksternal lulus.
+6. Perubahan dilakukan pada materi yang menjadi lokasi masalah; catatan audit ditempelkan pada bab tersebut agar jejak keputusan terlihat.
+7. Setiap perubahan di-fetch ulang dari `main`, diperiksa diff-nya, dan ditautkan dalam log.
+
+## 2. Daftar wajib materi yang diaudit silang
+
+**Daftar berikut adalah scope wajib. Seluruh 17 materi harus masuk inventaris dan tidak boleh ada yang dilewati.** Link langsung menuju file di branch `main`.
+
+1. [SMP 1.1 — Sifat Bilangan](smp/materi-final/01-sifat-bilangan.md)
+2. [SMP 1.2 — Estimasi](smp/materi-final/02-estimasi.md)
+3. [SMP 1.3 — Rasio](smp/materi-final/03-rasio.md)
+4. [SMP 2.1 — Bentuk Aljabar](smp/materi-final/04-bentuk-aljabar.md)
+5. [SMP 2.2 — Persamaan Linear Satu Variabel](smp/materi-final/05-persamaan-linear-satu-variabel.md)
+6. [SMP 2.3 — Pertidaksamaan Linear Satu Variabel](smp/materi-final/06-pertidaksamaan-linear-satu-variabel.md)
+7. [SMP 2.4 — Sistem Persamaan Linear Dua Variabel](smp/materi-final/07-sistem-persamaan-linear-dua-variabel.md)
+8. [SMP 2.5 — Fungsi](smp/materi-final/08-fungsi.md)
+9. [SMP 2.6 — Barisan dan Deret](smp/materi-final/09-barisan-dan-deret.md)
+10. [SMP 3.1 — Sudut](smp/materi-final/10-sudut.md)
+11. [SMP 3.2 — Teorema Pythagoras](smp/materi-final/11-teorema-pythagoras.md)
+12. [SMP 3.3 — Kekongruenan dan Kesebangunan](smp/materi-final/12-kekongruenan-dan-kesebangunan.md)
+13. [SMP 3.4 — Jaring-Jaring Bangun Ruang](smp/materi-final/13-jaring-jaring-bangun-ruang.md)
+14. [SMP 3.5 — Transformasi Geometri](smp/materi-final/14-transformasi-geometri.md)
+15. [SMP 3.6 — Luas dan Volume Bangun Ruang](smp/materi-final/15-luas-dan-volume-bangun-ruang.md)
+16. [SMP 4.1 — Statistika/Pengolahan Data](smp/materi-final/16-statistika-pengolahan-data.md)
+17. [SMP 4.2 — Peluang](smp/materi-final/17-peluang.md)
+
+Daftar di atas merupakan daftar kerja wajib, bukan penilaian bahwa seluruh materi telah selesai diperiksa silang.
+
+## 3. Peta prasyarat awal (hipotesis untuk diuji)
+
+Peta ini menggambarkan relasi konseptual yang diperkirakan perlu diperiksa. Panah berarti “umumnya menjadi bekal/prasyarat bagi”, bukan selalu prasyarat formal mutlak untuk setiap butir.
+
+### 3.1 Fondasi bilangan dan pemodelan
+- **1.1 Sifat Bilangan → 1.2 Estimasi:** operasi bilangan, nilai tempat, sifat operasi, pecahan/desimal, pangkat/akar dan besaran menjadi fondasi untuk menaksir dan menilai kewajaran.
+- **1.1 + 1.2 → 1.3 Rasio:** perhitungan pecahan/desimal/persen, perkiraan besaran, dan pemeriksaan kewajaran mendukung rasio, proporsi, skala, serta laju.
+- **1.1 → 2.1 Bentuk Aljabar:** operasi bilangan dan sifat komutatif/asosiatif/distributif menjadi dasar operasi pada suku dan bentuk aljabar.
+- **1.2 ↔ 2.2/2.3/2.4/2.5/2.6:** estimasi dapat menjadi strategi pemeriksaan kewajaran hasil model aljabar, tetapi bukan pengganti penyelesaian eksak.
+
+### 3.2 Jalur aljabar
+- **2.1 Bentuk Aljabar → 2.2 Persamaan Linear Satu Variabel:** menyederhanakan ekspresi, sifat kesetaraan, substitusi, dan operasi invers.
+- **2.1 → 2.3 Pertidaksamaan Linear Satu Variabel:** manipulasi ekspresi dan operasi pada kedua ruas; perlu perhatian khusus pada pembalikan tanda ketika dikali/dibagi bilangan negatif dan domain konteks.
+- **2.1 + 2.2 → 2.4 SPLDV:** variabel, ekspresi linear, persamaan, substitusi, eliminasi, dan interpretasi pasangan solusi.
+- **2.1 + 2.2 → 2.5 Fungsi:** notasi aljabar, substitusi input, ekspresi keluaran, persamaan sederhana; audit perlu memastikan relasi/fungsi tidak direduksi hanya menjadi rumus linear.
+- **1.3 + 2.1 → 2.4/2.5:** rasio, laju, proporsi dan model kontekstual dapat muncul dalam SPLDV dan fungsi. Periksa batas makna “rasio”, “laju”, “variabel bebas/terikat”, domain, kodomain, dan range.
+- **2.1 + 2.2 + 2.5 → 2.6 Barisan dan Deret:** pola suku, aturan eksplisit/rekursif, variabel posisi, suku ke-n, dan jumlah suku. Fungsi dapat membantu memodelkan suku sebagai fungsi posisi, tetapi jangan memaksakan formalisme fungsi jika tidak diajarkan sebagai prasyarat eksplisit.
+
+### 3.3 Jalur geometri
+- **1.1 + 1.3 → 3.1–3.6:** operasi bilangan, pecahan, rasio, skala, satuan, dan proporsi menjadi bekal perhitungan geometri.
+- **3.1 Sudut → 3.2 Pythagoras:** pengenalan segitiga dan sudut siku-siku menjadi prasyarat identifikasi kondisi penggunaan teorema Pythagoras.
+- **3.1 + 1.3 → 3.3 Kekongruenan dan Kesebangunan:** relasi sudut, korespondensi titik/sisi, rasio sisi, dan faktor skala.
+- **3.2 + 3.3 → 3.4 Jaring-Jaring Bangun Ruang:** Pythagoras dapat dibutuhkan untuk panjang pada bidang/bangun tertentu; kesebangunan/ukuran dan korespondensi mendukung interpretasi ukuran bidang, tetapi audit harus memastikan materi jaring-jaring tidak mengandaikan teknik yang belum diperkenalkan.
+- **3.1 + 3.2 + 3.3 → 3.5 Transformasi Geometri:** sudut, jarak, kesebangunan, faktor skala, koordinat, dan invariant. Periksa pemisahan transformasi isometri (translasi, refleksi, rotasi) dari dilatasi.
+- **3.2 + 3.3 + 3.4 → 3.6 Luas dan Volume:** luas alas, tinggi tegak, tinggi sisi/rusuk, jaring-jaring, skala, dan Pythagoras untuk panjang yang diperlukan. Audit harus memastikan rumus luas/volume tidak menggunakan “tinggi” yang berbeda tanpa penamaan tegas.
+
+### 3.4 Jalur data dan peluang
+- **1.1 + 1.2 → 4.1 Statistika:** operasi pecahan/desimal, pembulatan, perbandingan besaran, dan pemeriksaan kewajaran hasil.
+- **4.1 → 4.2 Peluang:** tabel frekuensi, pencatatan hasil, frekuensi relatif, dan interpretasi data percobaan menjadi bekal peluang empiris.
+- **1.1 + 1.3 → 4.2:** pecahan, rasio, persen, dan proporsi diperlukan untuk menyatakan peluang teoretis/empiris dan frekuensi harapan.
+- **4.2 → 4.1 (umpan balik interpretasi):** hasil percobaan peluang dapat diringkas sebagai data; hubungan ini bersifat aplikasi lintas topik, bukan prasyarat satu arah.
+
+### 3.5 Catatan terhadap urutan bab
+Nomor bab dipertahankan sebagai struktur repo. Peta prasyarat tidak mengusulkan pemindahan urutan materi sebelum pemeriksaan isi. Audit akan membedakan:
+- prasyarat keras: konsep harus dikuasai agar prosedur/argumen berikutnya bermakna;
+- prasyarat lunak: membantu tetapi dapat diajarkan ulang dalam konteks;
+- koneksi/penerapan: konsep dipakai kembali, bukan syarat untuk memulai bab;
+- pengayaan: memperluas pemahaman namun bukan fondasi wajib.
+
+## 4. Catatan awal P0 — prioritas pemeriksaan, belum temuan terkonfirmasi
+
+> **Penting:** semua butir di bagian ini berstatus `SCREENING / BELUM TERVERIFIKASI`. Label P0 berarti prioritas pemeriksaan tertinggi, bukan pernyataan bahwa kesalahan sudah ditemukan. Setelah dibandingkan langsung dengan isi bab, setiap butir harus ditutup sebagai konsisten, perlu klarifikasi, konflik, atau temuan P0 terkonfirmasi.
+
+| ID awal | Jalur yang diperiksa | Risiko yang perlu diuji | Kriteria keputusan |
+|---|---|---|---|
+| P0-SCR-01 | 1.1 → 1.2 → 1.3 | Apakah estimasi memakai pemahaman nilai tempat/operasi yang sudah diajarkan; apakah rasio mengasumsikan operasi pecahan, desimal, persen dan proporsi tanpa pengantar? | Tidak ada prosedur yang bergantung pada konsep belum dikenalkan; istilah dan contoh konsisten. |
+| P0-SCR-02 | 1.3 → 2.4/2.5 | Apakah rasio/laju pada bab rasio berubah makna ketika dipakai sebagai gradien/laju perubahan atau aturan fungsi? | Bedakan rasio dua besaran, laju satuan, laju perubahan, dan aturan fungsi; satuan serta variabel dinyatakan. |
+| P0-SCR-03 | 2.1 → 2.2/2.3/2.4/2.5/2.6 | Apakah manipulasi bentuk aljabar, tanda negatif, substitusi, dan sifat kesetaraan diterapkan konsisten pada semua bab? | Tidak ada aturan operasi yang bertentangan; pembalikan tanda pertidaksamaan diberi syarat tepat. |
+| P0-SCR-04 | 2.2/2.3 → 2.4 | Apakah transisi dari satu variabel ke dua variabel jelas; apakah solusi SPLDV diuji pada kedua persamaan dan ditafsirkan dalam konteks? | Notasi variabel konsisten, eliminasi/substitusi sahih, solusi memenuhi sistem dan domain konteks. |
+| P0-SCR-05 | 2.5 → 2.6 | Apakah suku ke-n diposisikan sebagai pola/aturan terhadap posisi dengan istilah dan domain yang benar; apakah deret dibedakan dari barisan? | Barisan = daftar suku; deret = penjumlahan suku; indeks/posisi dan domain dinyatakan. |
+| P0-SCR-06 | 3.1 → 3.2 → 3.3 | Apakah sudut siku-siku, korespondensi sudut/sisi, rasio dan faktor skala digunakan tanpa perubahan definisi? | Syarat segitiga siku-siku, korespondensi, kriteria kongruensi/kesebangunan dan rasio dinyatakan benar. |
+| P0-SCR-07 | 3.2/3.3/3.4 → 3.6 | Apakah tinggi tegak, tinggi sisi tegak, apotema, rusuk, garis pelukis, luas permukaan dan volume dibedakan konsisten? | Setiap simbol/tinggi mengacu pada ruas yang tepat; rumus cocok dengan geometri yang digambar. |
+| P0-SCR-08 | 3.3 ↔ 3.5 → 3.6 | Apakah faktor skala panjang dan faktor skala luas/volume tidak tertukar; apakah dilatasi dibedakan dari isometri? | Panjang, luas, dan volume memakai faktor yang sesuai; invariant transformasi dinyatakan tepat. |
+| P0-SCR-09 | 4.1 → 4.2 | Apakah frekuensi, frekuensi relatif, peluang empiris, peluang teoretis, dan frekuensi harapan dibedakan? | Tidak menyamakan proporsi sampel dengan peluang teoretis; asumsi hasil sama mungkin dan ukuran sampel dinyatakan. |
+| P0-SCR-10 | Semua 17 bab | Apakah label inti TKA, pendukung/prasyarat, dan pengayaan konsisten dengan sumber resmi; apakah klaim level/format soal tidak melampaui sumber? | Setiap klaim TKA dapat ditelusuri ke acuan resmi; CP/pedagogi diberi label terpisah. |
+| P0-SCR-11 | Semua bab | Apakah definisi, simbol, satuan, konvensi pembulatan, format jawaban, serta notasi setara berubah tanpa penjelasan? | Kamus istilah/notasi bersama tidak mengandung konflik atau pengecualian tanpa alasan. |
+
+**Aturan:** jangan mengubah materi hanya berdasarkan tabel screening ini. Auditor harus membuka bagian terkait, mengutip lokasi, memeriksa konteks dan soal, lalu menetapkan status berdasarkan bukti.
+
+## 5. Matriks audit lintas bab yang wajib diisi
+
+Gunakan satu baris per isu (bukan satu baris per bab). Kolom wajib:
+- ID final (contoh `CA-001`);
+- pasangan/jalur materi;
+- file dan heading/nomor contoh/latihan pada setiap sisi;
+- aspek (konsep, prasyarat, istilah, notasi, prosedur, cakupan, soal/kunci, representasi);
+- bukti ringkas dari kedua sisi;
+- status: `KONSISTEN`, `PERLU KLARIFIKASI`, `KONFLIK`, `BELUM DAPAT DIVERIFIKASI`;
+- risiko: `P0`, `P1`, `P2`;
+- keputusan dan alasan;
+- tindakan (tidak perlu perubahan / klarifikasi / revisi);
+- verifikasi pascarevisi;
+- commit yang memuat perbaikan.
+
+| ID | Jalur | Lokasi dan bukti | Status | Risiko | Keputusan/tindakan | Verifikasi/commit |
+|---|---|---|---|---|---|---|
+| CA-TEMPLATE | Belum diisi | Belum diaudit | BELUM DAPAT DIVERIFIKASI | — | Template | — |
+
+## 6. Protokol review per pasangan dan per bab
+
+Untuk setiap pasangan:
+1. Ambil kedua dokumen dari `main` dan catat SHA/commit baseline.
+2. Identifikasi konsep yang sama atau konsep yang menjadi input/output antarbab.
+3. Bandingkan definisi, notasi, contoh, prosedur, satuan, dan syarat penggunaan.
+4. Telusuri minimal satu contoh kerja dan satu butir latihan/kunci yang memakai konsep lintas bab, bila tersedia.
+5. Hitung ulang butir terdampak secara independen; untuk gambar, periksa apakah diagram benar-benar mendukung teks dan data.
+6. Tentukan status dan risiko; jangan menaikkan ke P0 tanpa dampak kritis yang jelas.
+7. Jika ada catatan yang terkait satu bab, tambahkan catatan di bab itu (lihat §7); jika dua bab terdampak, catat pada keduanya dengan ID temuan yang sama dan rujuk silang.
+8. Sinkronkan prompt audit hanya jika mandat atau target catatan berubah.
+9. Fetch ulang file yang diubah dari `main`, cek diff dan pastikan catatan audit tidak mengubah substansi tanpa sengaja.
+
+## 7. Standar pencatatan langsung di bab yang dikomentari
+
+Setiap bab yang mendapat temuan/komentar harus memiliki blok jejak audit pada bagian akhir dokumen (atau bagian audit yang sudah tersedia). Jangan membuat laporan audit bab terpisah. Gunakan format berikut dan pertahankan catatan lama; tambahkan entri baru, jangan menimpa riwayat:
+
+```markdown
+### Cross-audit CA-XXX — [judul isu] (31 Desember 2026)
+- **Status:** KONSISTEN / PERLU KLARIFIKASI / KONFLIK / BELUM DAPAT DIVERIFIKASI
+- **Risiko:** P0 / P1 / P2
+- **Materi pembanding:** [nomor dan nama bab + link]
+- **Lokasi yang diperiksa:** [heading, contoh/latihan, nomor butir]
+- **Bukti dan analisis:** [perbandingan ringkas; kutip seperlunya]
+- **Keputusan:** [dipertahankan / diperjelas / direvisi / menunggu bukti]
+- **Tindakan/revisi:** [perubahan persis atau alasan tidak ada perubahan]
+- **Verifikasi:** [hitung ulang, fetch ulang, diff, sumber]
+- **Commit:** [SHA setelah perubahan; isi setelah commit tersedia]
+```
+
+Bila satu isu menyentuh dua bab, blok yang sama dimasukkan pada kedua bab dengan ID CA yang sama, tetapi analisis dan tindakan spesifik per bab. Di dokumen ini, log temuan memuat satu rekaman induk dan link ke catatan di kedua bab.
+
+## 8. Klasifikasi risiko
+
+- **P0 — kritis:** kesalahan konsep/matematika/kunci yang dapat mengajarkan hal salah; prasyarat penting hilang sehingga prosedur inti tidak dapat dipahami; kontradiksi antarbab yang memengaruhi jawaban; klaim cakupan/format resmi yang secara material menyesatkan.
+- **P1 — tinggi:** istilah atau notasi tidak konsisten, representasi/prosedur tidak tersambung, prasyarat lunak tidak dijelaskan, atau butir ambigu yang mengganggu pemahaman/asesmen tetapi tidak menyebabkan kesalahan inti sistematis.
+- **P2 — moderat/editorial:** konsistensi gaya, contoh tambahan, pengulangan, tata letak, atau penyempurnaan tanpa dampak substansi langsung.
+
+Status screening bukan status final. Risiko final harus disertai justifikasi.
+
+## 9. Urutan eksekusi yang disarankan
+
+### Paket A — Fondasi dan aljabar
+1. 1.1 ↔ 1.2 ↔ 1.3
+2. 1.1/1.3 ↔ 2.1
+3. 2.1 ↔ 2.2 ↔ 2.3
+4. 2.1/2.2/1.3 ↔ 2.4
+5. 2.1/2.2 ↔ 2.5
+6. 2.1/2.5 ↔ 2.6
+
+### Paket B — Geometri
+1. 1.1/1.3 ↔ 3.1
+2. 3.1 ↔ 3.2
+3. 3.1/1.3 ↔ 3.3
+4. 3.2/3.3 ↔ 3.4
+5. 3.1/3.2/3.3 ↔ 3.5
+6. 3.2/3.3/3.4/1.3 ↔ 3.6
+
+### Paket C — Data dan peluang
+1. 1.1/1.2 ↔ 4.1
+2. 1.1/1.3/4.1 ↔ 4.2
+
+### Paket D — Audit paket menyeluruh
+- Konsistensi label cakupan TKA/CP/pengayaan.
+- Konsistensi notasi, satuan, istilah, simbol dan konvensi.
+- Keseimbangan tingkat kognitif dan format soal.
+- Kualitas stimulus visual, tabel, grafik dan diagram.
+- Keselarasan contoh, latihan, kunci, pembahasan, kisi-kisi dan strategi.
+
+Paket A–D boleh dikerjakan paralel hanya jika tidak ada dua proses yang menulis file sama bersamaan. Untuk file yang sama, perubahan harus berurutan dan memakai SHA terbaru.
+
+## 10. Sumber dan batas otoritas
+
+1. ACUAN-UTAMA dan keputusan eksplisit pemilik materi: standar internal proyek.
+2. Kerangka TKA/Peraturan BSKAP dan halaman resmi Pusmendik: otoritas untuk klaim cakupan/format TKA.
+3. CP dan dokumen kurikulum resmi: konteks capaian pembelajaran, bukan pengganti kerangka TKA.
+4. Referensi pedagogi/riset: dukungan metode mengajar, bukan penentu cakupan resmi.
+5. Materi final dan prompt audit: objek yang diperiksa, bukan sumber untuk membenarkan dirinya sendiri.
+
+Jika sumber bertentangan, catat sumber, tanggal/versi, dan ruang lingkup klaim; jangan diam-diam memilih salah satu.
+
+## 11. Log pelaksanaan dan perubahan
+
+| Tanggal | Paket/aktivitas | Materi terlibat | Hasil | Temuan CA | File bab yang diberi catatan | Commit |
+|---|---|---|---|---|---|---|
+| 31 Des 2026 | Baseline dan rancangan protokol | SMP 1.1–4.2 | Rancangan disiapkan; audit substantif belum dimulai | P0-SCR-01–11 masih screening | Belum ada | Akan diisi setelah commit |
+
+## 12. Gerbang selesai
+
+Audit silang hanya dapat dinyatakan selesai jika:
+- seluruh 17 materi tercatat telah diperiksa;
+- semua jalur prasyarat lintas bab yang relevan telah dinilai;
+- tidak ada P0 terkonfirmasi yang masih terbuka;
+- setiap P1 memiliki keputusan/tindak lanjut eksplisit;
+- semua catatan yang relevan ditempel pada bab yang dikomentari;
+- setiap revisi telah diperiksa ulang dan di-fetch dari `main`;
+- daftar temuan, status, bukti, dan commit terlacak;
+- klaim TKA dapat ditelusuri ke sumber resmi;
+- batas audit (skrip yang tidak dijalankan, gambar yang tidak tersedia, sumber yang belum dapat diverifikasi) dinyatakan jelas.
+
+**Tidak boleh menyebut “selesai” atau “lulus cross-audit” sebelum seluruh gerbang ini dipenuhi.**
