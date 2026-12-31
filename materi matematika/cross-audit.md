@@ -55,16 +55,16 @@ Peta ini menggambarkan relasi konseptual yang diperkirakan perlu diperiksa. Pana
 ### 3.1 Fondasi bilangan dan pemodelan
 - **1.1 Sifat Bilangan → 1.2 Estimasi:** operasi bilangan, nilai tempat, sifat operasi, pecahan/desimal, pangkat/akar dan besaran menjadi fondasi untuk menaksir dan menilai kewajaran.
 - **1.1 + 1.2 → 1.3 Rasio:** perhitungan pecahan/desimal/persen, perkiraan besaran, dan pemeriksaan kewajaran mendukung rasio, proporsi, skala, serta laju.
-- **1.1 → 2.1 Bentuk Aljabar:** operasi bilangan dan sifat komutatif/asosiatif/distributif menjadi dasar operasi pada suku dan bentuk aljabar.
+- **1.1 → 2.4 Bentuk Aljabar:** operasi bilangan dan sifat komutatif/asosiatif/distributif menjadi dasar operasi pada suku dan bentuk aljabar.
 - **1.2 ↔ 2.2/2.3/2.4/2.5/2.6:** estimasi dapat menjadi strategi pemeriksaan kewajaran hasil model aljabar, tetapi bukan pengganti penyelesaian eksak.
 
 ### 3.2 Jalur aljabar
-- **2.1 Bentuk Aljabar → 2.2 Persamaan Linear Satu Variabel:** menyederhanakan ekspresi, sifat kesetaraan, substitusi, dan operasi invers.
-- **2.1 → 2.3 Pertidaksamaan Linear Satu Variabel:** manipulasi ekspresi dan operasi pada kedua ruas; perlu perhatian khusus pada pembalikan tanda ketika dikali/dibagi bilangan negatif dan domain konteks.
-- **2.1 + 2.2 → 2.4 SPLDV:** variabel, ekspresi linear, persamaan, substitusi, eliminasi, dan interpretasi pasangan solusi.
-- **2.1 + 2.2 → 2.5 Fungsi:** notasi aljabar, substitusi input, ekspresi keluaran, persamaan sederhana; audit perlu memastikan relasi/fungsi tidak direduksi hanya menjadi rumus linear.
+- **2.4 Bentuk Aljabar → 2.1 Persamaan Linear Satu Variabel:** menyederhanakan ekspresi, sifat kesetaraan, substitusi, dan operasi invers.
+- **2.1 → 2.2 Pertidaksamaan Linear Satu Variabel:** manipulasi ekspresi dan operasi pada kedua ruas; perlu perhatian khusus pada pembalikan tanda ketika dikali/dibagi bilangan negatif dan domain konteks.
+- **2.4 + 2.1 → 2.3 SPLDV:** variabel, ekspresi linear, persamaan, substitusi, eliminasi, dan interpretasi pasangan solusi.
+- **2.4 + 2.1 → 2.5 Fungsi:** notasi aljabar, substitusi input, ekspresi keluaran, persamaan sederhana; audit perlu memastikan relasi/fungsi tidak direduksi hanya menjadi rumus linear.
 - **1.3 + 2.1 → 2.4/2.5:** rasio, laju, proporsi dan model kontekstual dapat muncul dalam SPLDV dan fungsi. Periksa batas makna “rasio”, “laju”, “variabel bebas/terikat”, domain, kodomain, dan range.
-- **2.1 + 2.2 + 2.5 → 2.6 Barisan dan Deret:** pola suku, aturan eksplisit/rekursif, variabel posisi, suku ke-n, dan jumlah suku. Fungsi dapat membantu memodelkan suku sebagai fungsi posisi, tetapi jangan memaksakan formalisme fungsi jika tidak diajarkan sebagai prasyarat eksplisit.
+- **2.4 + 2.1 + 2.5 → 2.6 Barisan dan Deret:** pola suku, aturan eksplisit/rekursif, variabel posisi, suku ke-n, dan jumlah suku. Fungsi dapat membantu memodelkan suku sebagai fungsi posisi, tetapi jangan memaksakan formalisme fungsi jika tidak diajarkan sebagai prasyarat eksplisit.
 
 ### 3.3 Jalur geometri
 - **1.1 + 1.3 → 3.1–3.6:** operasi bilangan, pecahan, rasio, skala, satuan, dan proporsi menjadi bekal perhitungan geometri.
@@ -94,7 +94,7 @@ Nomor bab dipertahankan sebagai struktur repo. Peta prasyarat tidak mengusulkan 
 | ID awal | Jalur yang diperiksa | Risiko yang perlu diuji | Kriteria keputusan |
 |---|---|---|---|
 | P0-SCR-01 | 1.1 → 1.2 → 1.3 | Apakah estimasi memakai pemahaman nilai tempat/operasi yang sudah diajarkan; apakah rasio mengasumsikan operasi pecahan, desimal, persen dan proporsi tanpa pengantar? | Tidak ada prosedur yang bergantung pada konsep belum dikenalkan; istilah dan contoh konsisten. |
-| P0-SCR-02 | 1.3 → 2.4/2.5 | Apakah rasio/laju pada bab rasio berubah makna ketika dipakai sebagai gradien/laju perubahan atau aturan fungsi? | Bedakan rasio dua besaran, laju satuan, laju perubahan, dan aturan fungsi; satuan serta variabel dinyatakan. |
+| P0-SCR-02 | 1.3 → 2.3/2.5 | Apakah rasio/laju pada bab rasio berubah makna ketika dipakai sebagai gradien/laju perubahan atau aturan fungsi? | Bedakan rasio dua besaran, laju satuan, laju perubahan, dan aturan fungsi; satuan serta variabel dinyatakan. |
 | P0-SCR-03 | 2.1 → 2.2/2.3/2.4/2.5/2.6 | Apakah manipulasi bentuk aljabar, tanda negatif, substitusi, dan sifat kesetaraan diterapkan konsisten pada semua bab? | Tidak ada aturan operasi yang bertentangan; pembalikan tanda pertidaksamaan diberi syarat tepat. |
 | P0-SCR-04 | 2.2/2.3 → 2.4 | Apakah transisi dari satu variabel ke dua variabel jelas; apakah solusi SPLDV diuji pada kedua persamaan dan ditafsirkan dalam konteks? | Notasi variabel konsisten, eliminasi/substitusi sahih, solusi memenuhi sistem dan domain konteks. |
 | P0-SCR-05 | 2.5 → 2.6 | Apakah suku ke-n diposisikan sebagai pola/aturan terhadap posisi dengan istilah dan domain yang benar; apakah deret dibedakan dari barisan? | Barisan = daftar suku; deret = penjumlahan suku; indeks/posisi dan domain dinyatakan. |
@@ -227,3 +227,31 @@ Audit silang hanya dapat dinyatakan selesai jika:
 - batas audit (skrip yang tidak dijalankan, gambar yang tidak tersedia, sumber yang belum dapat diverifikasi) dinyatakan jelas.
 
 **Tidak boleh menyebut “selesai” atau “lulus cross-audit” sebelum seluruh gerbang ini dipenuhi.**
+
+
+## 13. Hasil audit substantif — CA-001: penomoran dan peta dependensi aljabar
+
+**Tanggal pemeriksaan:** 31 Desember 2026  
+**Status:** KONSISTEN setelah koreksi register  
+**Risiko:** P1 (risiko navigasi dan salah rujuk pada dokumen cross-audit; tidak ditemukan salah nomor pada judul materi final setelah dibandingkan dengan ACUAN-UTAMA).
+
+### Bukti dan keputusan
+
+Acuan kanonik pada ACUAN-UTAMA §30.32.8, §30.32.9, dan §30.52–§30.55 menetapkan nomor materi sebagai berikut:
+
+| Nomor kanonik | Materi final | File |
+|---|---|---|
+| SMP 2.4 | Bentuk Aljabar | [04-bentuk-aljabar.md](smp/materi-final/04-bentuk-aljabar.md) |
+| SMP 2.1 | Persamaan Linear Satu Variabel | [05-persamaan-linear-satu-variabel.md](smp/materi-final/05-persamaan-linear-satu-variabel.md) |
+| SMP 2.2 | Pertidaksamaan Linear Satu Variabel | [06-pertidaksamaan-linear-satu-variabel.md](smp/materi-final/06-pertidaksamaan-linear-satu-variabel.md) |
+| SMP 2.3 | Sistem Persamaan Linear Dua Variabel | [07-sistem-persamaan-linear-dua-variabel.md](smp/materi-final/07-sistem-persamaan-linear-dua-variabel.md) |
+| SMP 2.5 | Fungsi | [08-fungsi.md](smp/materi-final/08-fungsi.md) |
+| SMP 2.6 | Barisan dan Deret | [09-barisan-dan-deret.md](smp/materi-final/09-barisan-dan-deret.md) |
+
+Nomor 2.4 Bentuk Aljabar adalah penempatan pedagogis yang disengaja sebagai fondasi sebelum 2.1–2.3, bukan salah urut file. HTML awal memang memakai 2.1 Persamaan, 2.2 Pertidaksamaan, 2.3 SPLDV, dan 2.4 Operasi Aljabar; nomor sumber HTML dan nomor pedagogis materi final tidak boleh dipertukarkan.
+
+**Temuan:** peta prasyarat awal `cross-audit.md` sebelumnya keliru menamai Bentuk Aljabar sebagai 2.1, Persamaan Linear sebagai 2.2, Pertidaksamaan sebagai 2.3, dan SPLDV sebagai 2.4. Kesalahan ada pada register cross-audit, bukan pada judul materi final maupun ACUAN-UTAMA.
+
+**Keputusan:** koreksi label dan jalur dependensi di dokumen cross-audit agar mengikuti nomor kanonik di atas. Tidak mengubah substansi maupun nomor judul pada materi final. Jalur pedagogis yang dipertahankan: **2.4 Bentuk Aljabar → 2.1 Persamaan Linear → 2.2 Pertidaksamaan Linear**, dengan **2.3 SPLDV** menggunakan fondasi aljabar dan persamaan. Fungsi 2.5 dan Barisan/Deret 2.6 tetap bernomor sesuai acuan.
+
+**Verifikasi:** judul, rujukan silang, diagnostik/prasyarat dan riwayat revisi pada kelima bab terkait diperiksa langsung dari `main`; ACUAN-UTAMA dibandingkan pada baris §30.32.8–§30.32.9 dan §30.52–§30.55. Tidak ada perubahan isi matematika bab.
