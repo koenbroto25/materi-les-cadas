@@ -404,3 +404,9 @@ IES/REL Appalachia menyediakan alat representasi untuk pemecahan masalah rasio, 
 - **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
 - **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
 - **Commit:** dicatat pada log pusat `cross-audit.md`.
+
+
+### Pemeriksaan siklus lanjutan — 31 Desember 2026
+- **Status:** PEMERIKSAAN TERARAH / PARTIAL — catatan ini tidak menggantikan audit ulang seluruh butir.
+- Pemeriksaan representatif: Contoh 1 (8:12=2:3; 8:20=2:5), Contoh 3–5 (40 m²; 5 hari; 1,8 km), Contoh 7–9 (4,0 L; 40 hari; adaptasi 2,25 kg = Rp157.500), latihan 10–13 dan 18–22. Hasil yang diperiksa konsisten; stimulus berat pada contoh portal No. 5 tetap secara jujur diberi label adaptasi, bukan rekonstruksi.
+- **Batas:** contoh, latihan, transfer, opsi, dan kunci yang tidak disebut eksplisit belum boleh dianggap sudah dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
