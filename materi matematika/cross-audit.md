@@ -515,13 +515,13 @@ Tidak ditemukan mismatch hitung/kunci lain pada cross-check ini.
 
 ### 22.3 Status per bab
 
-Semua 17 file materi final memiliki bagian **Acceptance konten item-level — 31 Desember 2026** dan menunjuk ke ledger. Catatan PASS per bab adalah **content desk cross-check**, bukan bukti prosedur key-blinded.
+Semua 17 file materi final memiliki bagian **Acceptance konten item-level — 31 Desember 2026** dan menunjuk ke ledger. Catatan PASS per bab adalah **content desk cross-check**, bukan bukti bahwa hasil hitung independen telah dicatat per item atau prosedur key-blinded telah dilakukan.
 
 ### 22.4 Batas dan keputusan acceptance
 
-- **Selesai:** inventaris 17/17, rekonsiliasi nomor 385/385, cross-check matematis contoh/latihan, review 35 PG + 19 PGK, dan review 70 soal transfer.
-- **Belum tersertifikasi:** penghitungan ulang secara ketat dalam kondisi kunci disembunyikan. Saat menginventaris file Markdown, prompt dan kunci berada dalam file yang sama dan teks kunci terlihat. Walaupun hasil dihitung ulang dari data soal, tidak benar menyebut prosedur ini sebagai audit blind.
-- Karena pengguna secara eksplisit meminta hitung ulang tanpa melihat kunci, **acceptance akhir ditahan** sampai worksheet key-hidden disusun dan diperiksa dalam pass terpisah.
+- **Selesai:** inventaris 17/17, rekonsiliasi nomor 385/385, inventaris 116 contoh, review 35 PG + 19 PGK, dan inventaris 70 soal transfer. Pemeriksaan matematis terarah telah dilakukan pada naskah dan kunci.
+- **Belum tersertifikasi:** ledger saat ini merekam kunci terbitan untuk rekonsiliasi, bukan kolom hasil hitung independen yang terpisah bagi setiap butir. Prompt dan kunci berada dalam file Markdown yang sama dan teks kunci terlihat saat inventaris.
+- Karena pengguna secara eksplisit meminta hitung ulang tanpa melihat kunci, **acceptance akhir ditahan** sampai worksheet key-hidden dibuat, setiap butir dihitung dan hasil independennya dicatat tanpa membuka kunci, lalu hasil tersebut baru dibandingkan dengan kunci.
 - Aset visual pendukung yang belum diproduksi tetap berstatus produksi; butir yang ada menggunakan data teks yang cukup. Tidak ada HTML, H5P, deployment, provisioning, atau branch selain `main` yang diubah.
 
 ### 22.5 HEAD untuk kelanjutan
