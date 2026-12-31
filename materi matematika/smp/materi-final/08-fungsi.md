@@ -466,3 +466,15 @@ Head-to-head pada relasi yang sama ada di §7. Skor menilai desain; waktu, akura
 - 1.0 (30 Desember 2026): dibuat sebagai unit mandiri dari cakupan resmi TKA/CP; diagnostik, contoh, latihan, strategi, transfer, riset, dan audit ditambahkan.
 - 2.0 (31 Desember 2026): audit substantif mandiri. Peta sumber memuat status pemeriksaan (portal SMP diperiksa langsung; struktur contoh resmi No. 15 dicerminkan pada D19; deskripsi IES/REL dikoreksi ke isi terverifikasi — tiga rekomendasi WWC); alur enam tahap §30.21 eksplisit; diagnostik diperkaya deteksi miskonsepsi dan retest paralel; contoh 5 didesain ulang dengan kodomain alami (range bagian sejati dari kodomain, lima nominal tak terpakai); contoh 1 dan 6 kini dirender (diagram panah dua kolom; plot koordinat); latihan 14/17 dipresisikan menjadi kumpulan titik; latihan 2 dikaitkan eksplisit ke relasi nomor 1; ditambah strategi konversi representasi dan kasus batas y=x²; ditambah bagian D simulasi format TKA (5 butir PG/PGK dengan analisis pengecoh); kisi-kisi memuat bentuk respons dan butir; laporan audit eksternal menyatakan 75 pemeriksaan independen lulus; pemeriksaan sesi repositori ini bersifat terarah. Status: **LULUS AUDIT DESAIN**.
 - 2.1 (31 Desember 2026): koreksi catatan sumber HTML setelah pemeriksaan ulang terhadap bagian 2.5 yang ternyata memuat definisi dan tiga contoh kerja; klaim lama “hanya judul” dihapus dari peta sumber dan kartu audit. Pemetaan uji garis vertikal dilengkapi dua butir rutin, dan jumlah strategi pada pertanyaan audit diselaraskan menjadi empat sesuai tabel §16.1. Klaim 75 pemeriksaan diatribusikan kepada laporan audit eksternal, bukan diklaim dijalankan ulang penuh pada sesi repositori ini.
+
+
+### Cross-audit CA-008 — Fungsi dan barisan/deret (31 Desember 2026)
+- **Status:** KONSISTEN
+- **Risiko:** P2 (tidak ditemukan konflik pada sambungan konsep yang diperiksa).
+- **Materi pembanding:** SMP 2.6 Barisan dan Deret; SMP 2.4 Bentuk Aljabar.
+- **Lokasi yang diperiksa:** §4.1–4.6; domain, input-output, aturan fungsi, suku dan posisi barisan.
+- **Bukti dan analisis:** Fungsi dipahami sebagai relasi dengan tepat satu output untuk setiap input, dengan domain/kodomain/range dibedakan. Barisan dipahami sebagai daftar suku menurut posisi n, sedangkan deret adalah penjumlahan suku-suku; notasi suku aₙ tidak disamakan dengan jumlah Sₙ. Aljabar 2.4 mendukung substitusi dan aturan suku ke-n.
+- **Keputusan:** pertahankan pembedaan fungsi, barisan, suku, dan deret; tidak memaksakan fungsi formal sebagai prasyarat yang harus dikuasai sebelum pola konkret.
+- **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan.
+- **Verifikasi:** pembacaan silang definisi, domain posisi, notasi, dan contoh representatif di branch `main`; tidak mengklaim menjalankan ulang semua skrip.
+- **Commit:** dicatat pada log pusat `cross-audit.md`.
