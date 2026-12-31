@@ -1,6 +1,6 @@
 # SMP 3.6 — Luas dan Volume Bangun Ruang
 
-> **Status: LULUS AUDIT DESAIN — revisi 2.0, 31 Desember 2026.** Materi simulasi Les Cadas, bukan soal resmi TKA. Status ini adalah hasil desk audit desain dan hitung ulang independen, bukan klaim uji pada siswa.
+> **Status: LULUS AUDIT DESAIN — revisi 2.1, 31 Desember 2026.** Materi simulasi Les Cadas, bukan soal resmi TKA. Status ini adalah hasil desk audit desain dan hitung ulang independen, bukan klaim uji pada siswa.
 
 ## 1. Batas kompetensi dan peta sumber
 
@@ -241,7 +241,7 @@ Semua butir adalah **simulasi Les Cadas**, bukan soal resmi TKA. Tier D meniru f
 | Luas dan volume dianggap sama | Dimensi berbeda: luas panjang², volume panjang³ | Bandingkan satuan persegi dan kubik pada kubus satuan |
 | Rusuk/tinggi sisi tegak limas dianggap sebagai tinggi limas | Ukuran sisi tegak umumnya miring; tinggi limas harus tegak lurus bidang alas | Gambar tinggi limas sebagai garis putus-putus tegak lurus bidang alas dan bedakan dari rusuk sisi tegak/apotema sisi |
 | Diameter dipakai sebagai r | r³ membesar 8 kali bila r diganti d | Tandai r = d/2 sebelum menghitung |
-| Lupa 1/3 pada limas | Limas sepertiga prisma sepadan | Model tiga limas mengisi satu prisma |
+| Lupa 1/3 pada limas | Volume limas adalah sepertiga volume prisma sepadan | Bandingkan rumus/volume dengan luas alas dan tinggi tegak sama; jangan menganggap susunan fisik selalu dapat dibuat |
 | Skala volume = k² atau k | Tiga dimensi berubah bersama k | Kubus kecil: sisi ×k → volume ×k³ |
 | Luas alas prisma dihitung sebagai keliling | Luas bidang alas bukan keliling pembatas | Kembali ke luas bidang alas sesuai bentuk |
 | cm² untuk volume | Satuan tidak sesuai dimensi hasil | Cek dimensi: volume selalu kubik |
@@ -321,7 +321,7 @@ Head-to-head pada Latihan 7 tersedia di §7 (dua cara sah, keputusan berdasarkan
 |---|---|---|
 | 1. Cakupan TKA/CP terpisah | PASS | Matriks Perka 047 diperiksa verbatim: volume prisma/limas/bola inti; luas permukaan dan tabung/kerucut dinyatakan pendukung CP, tidak diklaim inti; pengayaan dipisah |
 | 2. Rumus volume/luas tepat | PASS | V_prisma = L_alas×t; V_limas = 1/3×L_alas×t; V_bola = 4/3πr³; rumus pendukung §4.4 benar; satuan kubik/persegi dibedakan |
-| 3. Tinggi tegak, luas alas, jari-jari benar | PASS | Tinggi tegak didefinisikan dan dibedakan dari garis pelukis/rusuk miring; r = d/2 ditegaskan sebelum r³ |
+| 3. Tinggi tegak, luas alas, jari-jari benar | PASS | Tinggi limas dibedakan dari rusuk/tinggi sisi tegak; garis pelukis dibahas untuk kerucut; r = d/2 ditegaskan sebelum r³ |
 | 4. Semua hitungan, kunci, transfer, satuan benar | PASS | 6 contoh, 24 latihan/kunci (termasuk 6 tier D), 4 transfer dihitung ulang independen — 46 pemeriksaan lulus; tidak ada kesalahan hitung pada 1.0; nilai π, bentuk eksak, dan ≈ dinyatakan |
 | 5. Prasyarat adaptif relevan | PASS | Lima prasyarat (luas datar, segitiga, pangkat, lingkaran, satuan) + retest paralel + jalur SIAP/HAMPIR SIAP/PERLU PEMATANGAN |
 | 6. Batas inti/pendukung/pengayaan jelas | PASS | §1 dan §11 memisahkan empat lapis; tidak ada batas resmi yang dikarang |
