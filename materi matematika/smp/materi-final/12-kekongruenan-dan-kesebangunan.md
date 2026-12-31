@@ -300,3 +300,9 @@ Pemetaan butir per §27.6 (rutin/variasi/kontra/transfer): korespondensi — rut
 - **Tindakan/revisi:** tidak ada perubahan substansi; catatan audit ditambahkan agar sambungan konsep dan batas cakupan dapat ditelusuri.
 - **Verifikasi:** pembacaan silang definisi, syarat, notasi, dan contoh representatif pada dokumen materi final di branch `main`; tidak mengklaim menjalankan ulang seluruh skrip hitung eksternal.
 - **Commit:** dicatat pada log pusat `cross-audit.md`.
+
+
+### Pemeriksaan siklus lanjutan — 31 Desember 2026
+- **Status:** PEMERIKSAAN TERARAH / PARTIAL — bukan acceptance final.
+- Contoh 1–6 diperiksa terarah: kriteria SSS/SAS/AA, faktor skala 1,5 dan 3, rasio luas 4:9 serta 20×9/4=45 cm²; latihan 7–18 mencakup sisi bersesuaian, k², dan SSA. Hasil yang diperiksa konsisten; belum merupakan penghitungan ulang menyeluruh setiap butir.
+- **Batas:** butir yang tidak disebut eksplisit belum boleh dianggap dihitung ulang pada siklus ini. Acceptance akhir bab tetap terbuka sampai daftar item-level lengkap direkonsiliasi.
