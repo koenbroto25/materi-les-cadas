@@ -4054,3 +4054,64 @@ Pemilik materi menjalankan ulang prompt audit substantif bab 1.6 atas naskah ver
 - Catatan patch yang menduga cacat editorial serupa pada materi 04/05 tidak dimasukkan sebagai temuan: hal tersebut di luar target batch ini dan tidak menjadi dasar perubahan file tersebut.
 - HTML sumber tidak diubah; tidak dibuat branch tambahan; tidak ada H5P, deployment, cloud provisioning, atau uji siswa/pilot.
 - Status akhir: **LULUS AUDIT DESAIN**, dengan aset visual terpisah belum diproduksi dan unduhan ulang PDF Perka 047 belum berhasil sebagai gap nonkritis.
+
+## 30.55 Audit substantif SMP 2.3 — Sistem Persamaan Linear Dua Variabel (31 Desember 2026)
+
+### 30.55.1 Hasil audit dan keputusan
+- Materi final: `materi matematika/smp/materi-final/07-sistem-persamaan-linear-dua-variabel.md`, revisi 2.1; diterapkan langsung pada `main`.
+- Status: **LULUS AUDIT DESAIN** setelah desk review, pemeriksaan sumber, dan verifikasi matematis terarah. Materi memuat 6 contoh kerja, 24 latihan berkunci (termasuk 5 simulasi PG/PGK), 4 transfer berkunci, metode eliminasi/substitusi/grafik, kasus satu/tidak ada/tak hingga solusi, diagnostik adaptif, strategi, kisi-kisi, dan kartu audit.
+- **Koreksi sumber resmi:** contoh SPLDV pada portal Pusmendik yang diperiksa adalah **No. 14**, bukan No. 3. Bentuknya PGK Kategori, dengan solusi pasangan diketahui dan pernyataan tentang parameter dinilai Benar/Salah. Materi menghapus label level kognitif spesifik per butir yang tidak ditampilkan terpisah pada halaman yang diperiksa.
+- Bagian 2.3 HTML sumber diperiksa ulang: berisi definisi SPLDV, eliminasi/substitusi, analogi harga barang, dan tiga contoh kerja. Materi mengambil pola eliminasi dan pemodelan harga sebagai pembanding, lalu memperluas ke grafik, tiga kemungkinan jumlah solusi, dan pemilihan strategi. HTML tidak diubah.
+- Pemeriksaan sesi repositori: **21 pemeriksaan aritmetika terarah lulus**, mencakup solusi contoh dan latihan numerik, model tiket/harga, pemeriksaan kedua persamaan asal, dan pernyataan parameter. Laporan audit eksternal pada materi yang diserahkan menyatakan 57 pemeriksaan independen lulus; skrip eksternal tidak dijalankan ulang penuh dalam sesi ini.
+- Prompt `materi matematika/smp/prompt-audit/07-prompt-audit-sistem-persamaan-linear-dua-variabel.md` diperiksa dan tetap tidak berubah karena selaras.
+
+### 30.55.2 Sumber dan batas verifikasi
+- **Pusmendik, Kerangka TKA Matematika SMP:** matriks Aljabar mencantumkan SPLDV dalam sub-elemen Persamaan dan Pertidaksamaan Linier. Contoh publik No. 14 menggunakan PGK Kategori; portal yang diperiksa menampilkan kunci A Benar, B Benar, C Salah. https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+- **IES/WWC, Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students** (2015; revisi 2019): tiga rekomendasi, dua pertama berating bukti minimal dan rekomendasi ketiga moderat. Sumber pedagogi, bukan standar TKA Indonesia. https://ies.ed.gov/ncee/wwc/practiceguide/20
+- CP Fase D dan Panduan Matematika Fase A–F digunakan sebagai konteks berdasarkan rekonsiliasi terdokumentasi pada ACUAN; PDF tidak diambil ulang pada sesi ini.
+
+### 30.55.3 Verifikasi repositori dan batas pekerjaan
+- Materi revisi 2.1 dan catatan ini diterapkan serta di-fetch ulang dari `main`; prompt tetap.
+- Tidak ada perubahan HTML, branch tambahan, H5P, deployment, cloud provisioning, atau uji siswa/pilot.
+- Klaim 57 pemeriksaan berasal dari laporan audit eksternal; pemeriksaan repositori sesi ini terbatas pada 21 pemeriksaan terarah.
+
+## 30.56 Audit substantif SMP 2.5 — Fungsi (31 Desember 2026)
+
+### 30.56.1 Hasil audit dan keputusan
+- Materi final: `materi matematika/smp/materi-final/08-fungsi.md`, revisi 2.1; diterapkan langsung pada `main`.
+- Status: **LULUS AUDIT DESAIN** berdasarkan desk review, koreksi sumber, dan verifikasi matematis terarah. Materi memuat 6 contoh kerja, 23 latihan berkunci (18 bertingkat + 5 simulasi format TKA), 4 transfer, lima representasi, domain/kodomain/range, uji garis vertikal, diagnostik, strategi, dan audit delapan pertanyaan.
+- **Koreksi sumber HTML:** bagian 2.5 ternyata berisi definisi fungsi, notasi f(x)/g(x), pengantar domain/range, dan tiga contoh (f(4) dari f(x)=3x−5; mencari a jika f(a)=9 pada f(x)=2x+1; serta h(−3) untuk h(x)=x²+2). Klaim lama bahwa HTML hanya memuat judul dihapus. Materi revisi memperluas konsep dan representasi; contoh kuadrat sumber tidak diposisikan sebagai kompetensi inti. HTML tidak diubah.
+- Contoh resmi Fungsi pada portal Pusmendik adalah No. 15, bentuk PG, dengan konteks berat total batang logam sebagai fungsi banyak batang; D19 pada materi mensimulasikan substitusi input pada fungsi kontekstual. Formula dalam stimulus resmi tidak terbaca pada ekstraksi teks, sehingga tidak direkonstruksi.
+- Pemeriksaan sesi repositori: **9 pemeriksaan matematis terarah lulus**, meliputi substitusi, range untuk domain terbatas, dan biaya kontekstual. Laporan audit eksternal menyatakan 75 pemeriksaan lulus; skrip eksternal tidak dijalankan ulang penuh.
+- Pemetaan strategi uji garis vertikal dilengkapi dua butir rutin; jumlah strategi pada pertanyaan audit diselaraskan menjadi empat, sama dengan tabel §16.1.
+- Prompt `materi matematika/smp/prompt-audit/08-prompt-audit-fungsi.md` diperiksa dan tetap tidak berubah karena selaras. Patch yang diserahkan memakai catatan ACUAN §30.36.9 yang sudah usang; keputusan dan hasil batch ini dicatat pada §30.56 tanpa menerapkan nomor lama tersebut.
+
+### 30.56.2 Sumber dan batas verifikasi
+- **Pusmendik, Kerangka TKA Matematika SMP:** sub-elemen Fungsi secara eksplisit mencantumkan relasi/fungsi (domain, kodomain, range) dan penyajiannya; contoh publik No. 15 berbentuk PG. https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+- **IES/WWC, Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students** (2015; revisi 2019): tiga rekomendasi pedagogi aljabar dan tingkat bukti yang berbeda; bukan standar TKA Indonesia. https://ies.ed.gov/ncee/wwc/practiceguide/20
+- CP Fase D digunakan sebagai konteks representasi sesuai rekonsiliasi terdokumentasi pada ACUAN; PDF tidak diambil ulang pada sesi ini.
+
+### 30.56.3 Verifikasi repositori dan batas pekerjaan
+- Materi revisi 2.1 dan catatan ini diterapkan serta di-fetch ulang dari `main`; prompt tetap.
+- Tidak ada perubahan HTML, branch tambahan, H5P, deployment, cloud provisioning, atau uji siswa/pilot.
+- Klaim 75 pemeriksaan berasal dari laporan audit eksternal; pemeriksaan repositori sesi ini terbatas pada 9 pemeriksaan terarah.
+
+## 30.57 Audit substantif SMP 2.6 — Barisan dan Deret (31 Desember 2026)
+
+### 30.57.1 Hasil audit dan keputusan
+- Materi final: `materi matematika/smp/materi-final/09-barisan-dan-deret.md`, revisi 2.1; diterapkan langsung pada `main`.
+- Status: **LULUS AUDIT DESAIN** berdasarkan desk review dan verifikasi matematis terarah. Materi memuat 8 contoh, 28 latihan berkunci, 4 transfer, pola konkret, tabel posisi-suku, barisan aritmetika, masalah balik, deret berhingga, pola beda berubah, diagnostik, strategi, kisi-kisi, dan kartu audit.
+- Contoh resmi portal yang relevan: No. 16 adalah pola titik segitiga dan menanyakan pola ke-6 (PG, kunci 21); No. 17 adalah potongan papan 240 cm yang berkurang 12 cm per potongan untuk 9 potongan (PGK Kategori, kunci Salah–Benar–Benar). Latihan 13 diberi label adaptasi Les Cadas atas pola titik No. 16.
+- Pemetaan strategi §27.6 diperbaiki: selisih berurutan menggunakan transfer T3; rumus suku ke-n menggunakan transfer T1–T2; pasangan suku ujung tetap menggunakan T1–T2. Dengan demikian contoh/latihan masalah balik tidak menggantikan butir transfer dalam pemetaan.
+- Pemeriksaan sesi repositori: **26 pemeriksaan matematis terarah lulus**, mencakup suku ke-n, beda negatif, jumlah deret, masalah balik, pola beda berubah, pilihan PG/PGK, dan empat transfer. Laporan audit eksternal pada materi yang diserahkan menyatakan 65 pemeriksaan independen lulus; skrip eksternal tidak dijalankan ulang penuh.
+- Prompt `materi matematika/smp/prompt-audit/09-prompt-audit-barisan-dan-deret.md` diperiksa dan tetap tidak berubah karena selaras.
+
+### 30.57.2 Sumber dan batas verifikasi
+- **Pusmendik, Kerangka TKA Matematika SMP:** matriks Aljabar mencantumkan barisan berhingga bilangan dan deret berhingga bilangan. Contoh No. 16 (pola titik, PG) dan No. 17 (potongan papan, PGK Kategori) diperiksa pada portal. https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+- **IES/WWC, Teaching Strategies for Improving Algebra Knowledge in Middle and High School Students** (2015; revisi 2019): digunakan sebagai dukungan pedagogi aljabar umum, bukan bukti khusus untuk metode pengajaran barisan Les Cadas. https://ies.ed.gov/ncee/wwc/practiceguide/20
+- Minnesota STEM Teacher Center dan Carnegie Learning dicatat sebagai dukungan pedagogi berdasarkan status pemeriksaan dalam materi; halaman penuh tidak diambil ulang pada sesi ini. IES/REL juga tidak diklaim sebagai sumber khusus barisan.
+
+### 30.57.3 Verifikasi repositori dan batas pekerjaan
+- Materi revisi 2.1 dan catatan ini diterapkan serta di-fetch ulang dari `main`; prompt tetap.
+- Tidak ada perubahan HTML, branch tambahan, H5P, deployment, cloud provisioning, atau uji siswa/pilot.
+- Klaim 65 pemeriksaan berasal dari laporan audit eksternal; pemeriksaan repositori sesi ini terbatas pada 26 pemeriksaan terarah.
