@@ -1,0 +1,514 @@
+# Blueprint Khusus — 1.1 Pecahan Senilai
+
+- **Status:** Draf desain instruksional khusus bab; belum menjadi HTML/video/H5P.
+- **Versi:** 0.1
+- **Tanggal:** 31 Desember 2026
+- **Jenjang:** SD/MI — persiapan TKA Matematika.
+- **Material ID:** SD-01
+- **Judul sumber:** 1.1 Pecahan Senilai.
+- **Sumber materi final:** `materi matematika/sd/materi-final/01-pecahan-senilai.md`
+- **Status sumber:** LULUS AUDIT DESAIN — 30 Desember 2026 (sesuai identitas dokumen sumber).
+- **Master guide:** `/master-blueprint.md`
+- **Batas:** blueprint ini merinci rancangan belajar bab 1.1; seluruh produksi media dan coding menunggu review blueprint.
+
+---
+
+## 1. Ringkasan dan tujuan pengalaman digital
+
+Materi mengajarkan bahwa dua pecahan senilai menyatakan nilai yang sama walaupun pembilang dan penyebut berbeda. Siswa harus memahami makna pecahan, kesamaan nilai, representasi gambar dan garis bilangan, cara membentuk pecahan senilai, penyederhanaan, serta alasan pasangan pecahan senilai atau tidak.
+
+Pengalaman digital harus menuntun murid dari pemahaman satu keseluruhan dan bagian sama besar, menuju representasi konkret/visual, simbol, prosedur pembilang-penyebut, lalu penerapan dan penalaran.
+
+### Hasil belajar yang diharapkan
+
+Murid dapat:
+1. Menjelaskan bahwa pecahan menunjukkan bagian dari satu keseluruhan yang dibagi menjadi bagian sama besar.
+2. Menjelaskan mengapa 1/2, 2/4, dan 4/8 memiliki nilai sama.
+3. Mengenali pecahan senilai dari gambar, garis bilangan, dan simbol.
+4. Membuat pecahan senilai dengan mengalikan atau membagi pembilang dan penyebut menggunakan faktor yang sama (dengan syarat pembagian menghasilkan bilangan bulat).
+5. Menyederhanakan pecahan.
+6. Menentukan apakah pasangan pecahan senilai dan menjelaskan alasannya.
+7. Menyelesaikan soal konteks sederhana yang membutuhkan pecahan senilai bila sesuai sumber.
+
+### Standar Three-Step untuk bab ini
+
+Gunakan istilah dan makna yang konsisten dengan materi final:
+- **SIAPKAN:** periksa keseluruhan/unit, kenali pecahan, tentukan faktor yang sama atau hubungan pembilang-penyebut.
+- **KERJAKAN:** kalikan atau bagi pembilang dan penyebut dengan bilangan/faktor yang sama.
+- **SELESAIKAN:** tulis pecahan, sederhanakan bila diperlukan, lalu buktikan nilai tetap sama melalui representasi, garis bilangan, atau operasi balik yang sesuai.
+
+**TKA Problem Understanding:** pada soal konteks, sebelum tiga langkah murid mengidentifikasi DITANYAKAN, DIKETAHUI, data relevan, dan hubungan/model. Untuk soal simbolik langsung, jangan memaksakan semua isian cerita; cukup kenali target dan data dari ekspresi.
+
+---
+
+## 2. Batas konten dan sumber kebenaran
+
+Gunakan materi final sebagai sumber isi dan sumber resmi yang dirujuk dokumen final untuk memeriksa cakupan. Jangan menambahkan prosedur baru hanya karena mudah dianimasikan.
+
+Materi sumber secara eksplisit memuat:
+- arti pecahan dan bagian sama besar;
+- dua pecahan senilai menyatakan nilai sama;
+- analogi dua pita yang panjang keseluruhannya sama;
+- contoh 1/2 = 2/4 = 4/8 dan 2/3 = 4/6;
+- pembuatan pecahan senilai;
+- penyederhanaan;
+- representasi gambar, garis bilangan, dan angka;
+- alasan pasangan pecahan senilai/tidak senilai.
+
+Sebelum bank soal final dikunci, tim wajib memetakan seluruh bagian, contoh, latihan, kunci, dan batas yang ada di sumber lengkap. Blueprint ini belum mengklaim telah memetakan seluruh latihan sumber secara butir demi butir.
+
+### Larangan/gap yang harus dijaga
+- Ukuran keseluruhan wajib sama ketika membandingkan gambar pecahan.
+- Bagian pada satu keseluruhan wajib sama besar.
+- Jangan menyederhanakan dengan membagi pembilang dan penyebut menggunakan faktor berbeda.
+- Jangan mengalikan hanya pembilang atau hanya penyebut.
+- Jangan menggunakan pembagian yang menghasilkan nilai non-bulat pada prosedur “membagi pembilang dan penyebut” tanpa menjelaskan kesetaraan yang tepat.
+- Jangan menyatakan pecahan dengan pembilang/penyebut berbeda pasti berbeda nilai.
+- Jangan menjadikan perkalian silang sebagai satu-satunya pemahaman; metode tersebut dapat menjadi pemeriksaan tambahan bila sesuai, bukan pengganti visual dan makna.
+- Jangan menyelipkan operasi pecahan yang menjadi cakupan bab lain.
+
+---
+
+## 3. Peta kompetensi
+
+| Skill ID | Kompetensi | Jenis | Indikator terukur | Bukti |
+|---|---|---|---|---|
+| SD01-FRAC-MEANING | Memahami makna pecahan | Prasyarat/konsep | Mengidentifikasi keseluruhan, pembilang, penyebut, dan bagian sama besar | Diagnostik dan visual |
+| SD01-EQUAL-WHOLE | Memastikan keseluruhan pembanding sama | Konsep kritis | Menolak perbandingan model bila keseluruhan berbeda ukuran tanpa normalisasi | Checkpoint visual |
+| SD01-EQUIV-VISUAL | Mengenali pecahan senilai melalui gambar | Konsep | Memilih arsiran dengan nilai sama pada keseluruhan setara | Manipulasi pita |
+| SD01-EQUIV-NUMBERLINE | Mengenali nilai sama pada garis bilangan | Representasi | Menempatkan pecahan senilai pada titik yang sama | Garis bilangan |
+| SD01-EQUIV-RULE | Membuat pecahan senilai | Prosedur | Mengalikan pembilang dan penyebut dengan faktor sama | Isian langkah |
+| SD01-SIMPLIFY | Menyederhanakan pecahan | Prosedur | Membagi pembilang dan penyebut dengan faktor persekutuan yang sama | Latihan mandiri |
+| SD01-EQUIV-JUSTIFY | Menjelaskan kesetaraan | Penalaran | Memberi alasan gambar/garis bilangan/operasi yang benar | Short essay |
+| SD01-TKA-MODEL | Memahami konteks pecahan senilai | Pemodelan | Mengidentifikasi pertanyaan, data, hubungan dan model yang relevan | TKA Question Detective |
+
+### Bukti mastery per skill
+Mastery tidak ditentukan oleh satu skor total saja. Minimal setiap skill kritis memiliki lebih dari satu bukti atau variasi yang setara. Kriteria numerik final harus ditetapkan setelah soal dan uji coba pilot dibuat.
+
+---
+
+## 4. Peta prasyarat dan diagnostik
+
+| Prerequisite ID | Prasyarat | Status | Alasan | Contoh diagnostik | Jawaban/indikator |
+|---|---|---|---|---|---|
+| PRE-FRAC-01 | Makna keseluruhan dan bagian sama besar | Kritis | Pecahan senilai membandingkan nilai dari keseluruhan yang setara | Pilih gambar yang menunjukkan 3/5 dari keseluruhan yang dibagi lima bagian sama | Tiga dari lima bagian sama besar |
+| PRE-FRAC-02 | Pembilang dan penyebut | Kritis | Memahami notasi a/b | Pada 3/5, mana penyebut dan apa artinya? | 5; jumlah bagian sama besar dalam satu keseluruhan |
+| PRE-NUM-01 | Perkalian bilangan asli sederhana | Kritis untuk prosedur | Membuat pecahan senilai dengan faktor | 2×3 dan 5×3 | 6 dan 15 |
+| PRE-NUM-02 | Pembagian bilangan asli sederhana | Kritis untuk penyederhanaan | Membagi pembilang dan penyebut dengan faktor sama | 12÷4 dan 20÷4 | 3 dan 5 |
+| PRE-NUM-03 | Faktor persekutuan sederhana | Penguat/kritis sesuai soal | Menemukan faktor yang dapat membagi pembilang dan penyebut | Sebutkan faktor persekutuan 12 dan 18 | 1, 2, 3, 6 |
+
+### Jalur keputusan
+
+- Jika PRE-FRAC-01 atau PRE-FRAC-02 belum dikuasai, siswa masuk sesi prasyarat makna pecahan.
+- Jika konsep pecahan siap tetapi perkalian/pembagian dasar lemah, siswa hanya mendapat micro-lesson operasi bilangan yang diperlukan.
+- Jika semua prasyarat kritis lulus, langsung ke sesi konsep inti.
+- Prasyarat penguat boleh dipelajari saat dibutuhkan dan tidak otomatis menjadi penghalang seluruh bab.
+
+### Retest
+
+Retest memakai gambar/angka yang berbeda dari diagnostik awal. Siswa harus menunjukkan keterampilan, bukan mengingat jawaban sebelumnya.
+
+---
+
+## 5. Routing experience siswa
+
+```text
+S00 WELCOME + MISI
+  |
+S01 DIAGNOSTIK PRASYARAT
+  |
+  +-- Lulus semua prasyarat kritis --> S03 KONSEP PECAHAN SENILAI
+  |
+  +-- Gagal makna pecahan ---------> S02A VIDEO PRASYARAT MAKNA
+  |                                  + PRAKTIK + RETEST
+  |
+  +-- Gagal operasi dasar ----------> S02B VIDEO PRASYARAT OPERASI
+                                     + PRAKTIK + RETEST
+  |
+S03 KONSEP: NILAI SAMA, BENTUK BERBEDA
+  |
+S04 VISUAL LAB: PITA DAN KESELURUHAN SAMA
+  |
+S05 VIDEO + PRAKTIK: MEMBUAT PECAHAN SENILAI
+  |
+S06 VIDEO + PRAKTIK: GARIS BILANGAN
+  |
+S07 VIDEO + PRAKTIK: PENYEDERHANAAN
+  |
+S08 TKA QUESTION DETECTIVE (KONTEKS YANG SESUAI)
+  |
+S09 LATIHAN TERBIMBING TERPADU
+  |
+S10 LATIHAN MANDIRI / H5P VARIATIF
+  |
+S11 FINAL TEST BAB
+  |
+  +-- PASS --> S12 TRANSFER / LAPORAN SELESAI
+  |
+  +-- BELUM PASS --> PETA GAP --> REMEDIASI TERARAH --> RETEST
+```
+
+Setiap sesi S03–S09 harus memadukan penjelasan dengan praktik terbimbing dalam satu pengalaman HTML. S10 dan sesi sesudahnya boleh menjadi rangkaian aktivitas H5P/HTML yang terpisah.
+
+---
+
+## 6. Peta sesi dan spesifikasi HTML
+
+Durasi adalah estimasi desain. Uji bersama murid diperlukan untuk menyesuaikan beban dan waktu.
+
+| Session ID | Judul | Tujuan | Durasi target | Gate keluar |
+|---|---|---|---:|---|
+| S00 | Misi Pecahan Senilai | Memahami tujuan dan tantangan | 1 menit | Mulai diagnostik |
+| S01 | Cek Kesiapan | Menguji prasyarat | 3–5 menit | Jalur siap/remediasi |
+| S02A | Ingat Makna Pecahan | Memperbaiki konsep pecahan | 2–4 menit | Retest lulus |
+| S02B | Operasi Dasar yang Dibutuhkan | Memperbaiki perkalian/pembagian dasar | 2–3 menit | Retest lulus |
+| S03 | Nilainya Sama, Bentuknya Berbeda | Memahami definisi pecahan senilai | 4–5 menit | Menjelaskan nilai sama |
+| S04 | Laboratorium Pita Pecahan | Menemukan kesetaraan dengan visual | 4–6 menit | Menyamakan keseluruhan dan arsiran |
+| S05 | Membuat Pecahan Senilai | Menguasai faktor yang sama | 5–7 menit | Membuat pecahan senilai |
+| S06 | Pecahan pada Garis Bilangan | Melihat pecahan senilai sebagai titik sama | 4–6 menit | Menempatkan nilai dengan benar |
+| S07 | Menyederhanakan Pecahan | Mengurangi pembilang/penyebut dengan faktor sama | 5–7 menit | Menyederhanakan dan memeriksa |
+| S08 | TKA Question Detective | Memahami soal konteks dan memilih data | 4–6 menit | Model masalah benar |
+| S09 | Praktik Terpadu | Menggabungkan pemahaman/model dan tiga langkah | 6–8 menit | Praktik terbimbing lulus |
+| S10 | Latihan Mandiri dan H5P | Variasi penerapan | 10–15 menit | Kriteria latihan mandiri |
+| S11 | Final Test Bab | Menguji semua kompetensi bab | 10–15 menit | PASS/perlu remediasi |
+| S12 | Transfer dan Laporan | Membuktikan penerapan dan merangkum | 3–5 menit | Mastery/report |
+
+### S00 — Misi Pecahan Senilai
+- Pembuka: “Bisakah dua pecahan yang angkanya berbeda menunjukkan nilai yang sama?”
+- Visual: dua pita sama panjang, satu dibagi dua dan satu dibagi empat.
+- Tantangan: pilih apakah 1/2 dan 2/4 menunjukkan panjang yang sama.
+- Jangan membuka aturan formal sebelum siswa memberi prediksi.
+- Data Cadas: started, challenge_response, completion.
+
+### S01 — Cek Kesiapan
+- Tampilkan 4–6 butir ringkas yang mewakili prasyarat kritis.
+- Campur respons gambar dan numerik.
+- Jangan gunakan nilai total saja; petakan setiap butir ke skill.
+- Jika siswa salah, simpan error code yang tepat.
+- Data Cadas: skill-level correctness, attempt, elapsed time (bila diperlukan).
+
+### S02A — Ingat Makna Pecahan
+- Video mikro: bagian sama besar, keseluruhan, pembilang, penyebut.
+- Praktik: siswa memilih representasi 3/5 yang benar.
+- Feedback: bagian harus sama besar; keseluruhan adalah satu unit.
+- Retest: gambar baru, posisi arsir berbeda.
+
+### S02B — Operasi Bilangan yang Dibutuhkan
+- Fokus pada perkalian/pembagian bilangan asli untuk faktor.
+- Jangan mengajarkan ulang bab operasi yang lebih luas.
+- Video 1–2 menit per konsep.
+- Praktik singkat dan retest.
+
+### S03 — Nilainya Sama, Bentuknya Berbeda
+- Narasi: dua pita memiliki panjang keseluruhan sama; pembagian berbeda dapat menghasilkan bagian yang diarsir sama panjang.
+- Contoh utama: 1/2 = 2/4.
+- Video menjelaskan “nilai” bukan sekadar angka pembilang/penyebut.
+- Checkpoint: mengapa gambar harus memakai keseluruhan yang sama?
+- Praktik: pilih gambar yang mewakili nilai setara.
+
+### S04 — Laboratorium Pita Pecahan
+- Siswa dapat mengubah jumlah pembagian pita.
+- Pita keseluruhan harus tetap sama panjang.
+- Siswa memilih bagian yang diarsir dan membandingkan panjang arsiran.
+- Pasangan contoh: 1/2, 2/4, 4/8; dan pasangan tidak senilai.
+- Checkpoint: temukan pasangan dengan panjang arsiran sama.
+- Jangan gunakan gambar AI untuk ukuran/segmen. Bangun SVG interaktif.
+
+### S05 — Membuat Pecahan Senilai
+- Narasi menjelaskan mengalikan pembilang dan penyebut dengan faktor sama.
+- Contoh: 2/5 dikalikan 3 pada pembilang dan penyebut menjadi 6/15.
+- Checkpoint 1: faktor apa yang digunakan pada pembilang?
+- Checkpoint 2: faktor apa yang harus digunakan pada penyebut?
+- Praktik: isi langkah dan jelaskan mengapa nilai tidak berubah.
+- Feedback khusus jika hanya satu komponen dikalikan.
+
+### S06 — Pecahan pada Garis Bilangan
+- Video menjelaskan bahwa pecahan senilai menempati titik yang sama.
+- Visual garis bilangan memakai skala akurat.
+- Checkpoint: letakkan 1/2 dan 2/4.
+- Praktik: pilih titik yang sama untuk pasangan lain.
+- Hindari label yang terlalu padat.
+
+### S07 — Menyederhanakan Pecahan
+- Narasi: menyederhanakan berarti menulis nilai sama dengan bilangan yang lebih kecil.
+- Contoh angka diturunkan dari sumber final dan diverifikasi.
+- Tunjukkan pembagian pembilang dan penyebut dengan faktor yang sama.
+- Checkpoint: apakah pembilang dan penyebut boleh dibagi dengan faktor berbeda? Jelaskan.
+- Praktik: sederhanakan beberapa pecahan dan buktikan kesetaraan.
+- Feedback untuk pembagian yang tidak habis atau faktor yang berbeda.
+
+### S08 — TKA Question Detective
+- Gunakan satu atau lebih soal cerita yang memang relevan dengan pecahan senilai dari materi final.
+- Murid mengisi DITANYAKAN, DIKETAHUI, data relevan, hubungan, dan model.
+- Sisipkan satu informasi tambahan hanya jika cerita tetap alami dan tidak ambigu.
+- Latih pemodelan tanpa menghitung terlebih dahulu.
+- Kunci model dan alasan harus diverifikasi dari soal final.
+
+### S09 — Praktik Terpadu
+- Mulai dari soal konteks.
+- Murid mengidentifikasi pertanyaan dan data.
+- Murid membuat model.
+- Lalu terapkan SIAPKAN → KERJAKAN → SELESAIKAN.
+- Video/narasi berhenti pada keputusan penting.
+- Rubrik memisahkan model, proses, pemeriksaan, dan final answer.
+
+### S10 — Latihan Mandiri/H5P
+- Kumpulan soal bervariasi: gambar, simbol, garis bilangan, membuat pecahan senilai, penyederhanaan, analisis kesalahan, dan konteks.
+- Gunakan H5P jika content type tersedia dan dapat mengirim hasil yang dibutuhkan.
+- Gunakan HTML native untuk short essay multi-langkah bila rubrik khusus diperlukan.
+- Bantuan dikurangi; tidak ada solusi lengkap sebelum respons dicatat.
+
+### S11 — Final Test
+- Tidak menyalin soal checkpoint atau contoh video.
+- Ambil sampel dari setiap skill kritis.
+- Uji representasi visual, simbol, prosedur, alasan, dan penerapan.
+- Rancangan jumlah butir dan bobot final ditetapkan setelah bank soal lengkap.
+- Lulus mensyaratkan skill kritis tidak gagal, bukan hanya skor agregat.
+
+### S12 — Transfer dan Laporan
+- Siswa menerima soal baru atau bentuk representasi baru.
+- Cadas menyimpan status per skill.
+- Laporan menunjukkan keterampilan yang dikuasai dan bagian yang perlu dilatih.
+- Status Mastered hanya setelah aturan final test dan transfer terpenuhi.
+
+---
+
+## 7. Storyboard dan naskah video
+
+Storyboard berikut adalah arahan awal untuk produksi. Naskah akhir per kata harus ditulis di folder `video/scripts/` sebelum rekaman/generasi.
+
+### VID-S03-01 — Nilainya Sama, Bentuk Berbeda
+- Tujuan: memahami bahwa dua pecahan dapat menyatakan nilai sama.
+- Durasi target: 60–90 detik.
+- Adegan 1: dua pita sama panjang; narasi bertanya apakah satu dari dua bagian sama dengan dua dari empat bagian.
+- Adegan 2: pita pertama dibagi dua, satu bagian diarsir.
+- Adegan 3: pita kedua dibagi empat, dua bagian diarsir.
+- Adegan 4: keduanya ditumpuk/sejajar untuk menunjukkan panjang arsiran sama.
+- Adegan 5: tampilkan 1/2 = 2/4.
+- Checkpoint: “Apa yang membuat dua gambar ini bisa dibandingkan dengan adil?”
+- Jawaban: keseluruhan/panjang pita sama.
+- Transisi: praktik memilih pasangan gambar.
+
+Naskah dasar:
+“Perhatikan dua pita ini. Panjang seluruh pita sama. Pita pertama dibagi menjadi dua bagian sama besar, lalu satu bagian diarsir. Pita kedua dibagi menjadi empat bagian sama besar, lalu dua bagian diarsir. Walaupun angka pecahannya berbeda, panjang bagian yang diarsir sama. Jadi, satu per dua senilai dengan dua per empat. Ingat, saat membandingkan gambar pecahan, keseluruhan yang dibandingkan harus sama.”
+
+### VID-S05-01 — Membuat Pecahan Senilai
+- Tujuan: memahami faktor yang sama pada pembilang dan penyebut.
+- Durasi target: 90–120 detik.
+- Adegan 1: tampilkan 2/5 pada pita.
+- Adegan 2: setiap bagian dibagi menjadi tiga bagian lebih kecil; seluruh jumlah bagian berubah proporsional.
+- Adegan 3: 2/5 menjadi 6/15.
+- Adegan 4: sorot ×3 pada pembilang dan penyebut.
+- Checkpoint: “Jika pembilang dikali 3, penyebut harus dikali berapa?”
+- Jawaban: 3.
+- Checkpoint alasan: “Mengapa nilainya tetap?”
+- Jawaban: karena setiap bagian kecil dan jumlah bagian berubah dengan faktor yang sama sehingga bagian dari keseluruhan tetap sama.
+- Transisi: latihan membuat pecahan senilai dengan faktor lain.
+
+### VID-S07-01 — Menyederhanakan Pecahan
+- Tujuan: menunjukkan bahwa pecahan dapat ditulis dalam bentuk lebih sederhana tanpa mengubah nilai.
+- Durasi target: 90–120 detik.
+- Adegan 1: tampilkan contoh yang telah diverifikasi dari materi sumber.
+- Adegan 2: tunjukkan kelompok arsiran dalam kelompok yang lebih besar.
+- Adegan 3: bagi pembilang dan penyebut dengan faktor yang sama.
+- Adegan 4: bandingkan posisi pada garis bilangan.
+- Checkpoint: “Mengapa pembilang dan penyebut harus dibagi dengan faktor yang sama?”
+- Jawaban: agar nilai pecahan tidak berubah.
+- Transisi: siswa menyederhanakan contoh baru.
+
+Catatan: ketiga naskah dasar ini harus diperiksa terhadap seluruh notasi dan urutan materi sumber ketika diproduksi menjadi script final.
+
+---
+
+## 8. Rencana visual presisi
+
+| Visual ID | Tujuan | Komposisi/aturan presisi | Metode |
+|---|---|---|---|
+| SD01-V01 | Bagian sama besar | Satu keseluruhan dibagi 5 bagian identik; 3 diarsir | SVG |
+| SD01-V02 | 1/2 = 2/4 | Dua pita panjang sama; satu dari dua dan dua dari empat bagian diarsir | SVG |
+| SD01-V03 | 1/2 = 2/4 = 4/8 | Tiga pita panjang sama; luas/panjang arsiran identik | SVG |
+| SD01-V04 | Tidak senilai | Dua pita panjang sama dengan arsiran berbeda secara jelas | SVG |
+| SD01-V05 | Membuat pecahan senilai | 2/5 menjadi 6/15 melalui pembagian tiap unit menjadi 3 | SVG/HTML |
+| SD01-V06 | Garis bilangan | 1/2 dan 2/4 berada tepat di koordinat yang sama; skala konsisten | SVG |
+| SD01-V07 | Penyederhanaan | Representasi sebelum/sesudah dengan nilai sama | SVG |
+| SD01-V08 | Konteks pembuka | Kue/pita/benda sehari-hari tanpa angka yang tertanam | ImageGen/Canva |
+
+### Standar warna/label
+- Jangan bergantung pada warna saja.
+- Gunakan label pecahan dan pola arsir.
+- Selalu tandai satu keseluruhan.
+- Pita yang dibandingkan harus memiliki panjang sama.
+- Jumlah bagian harus sama dengan penyebut.
+- Jumlah bagian diarsir harus sama dengan pembilang.
+- Garis bilangan harus mempunyai skala akurat dan label pecahan.
+
+### Prompt ilustrasi konteks (bukan diagram matematis)
+“Ilustrasi edukasi ramah anak SD, dua pita kertas atau dua kue utuh dengan tampilan sederhana, latar bersih, komposisi lapang, tanpa angka, tanpa simbol pecahan, tanpa teks, tanpa pembagian matematis yang harus presisi; ruang kosong disediakan untuk label HTML/SVG.”
+
+---
+
+## 9. Peta latihan, H5P, dan final test
+
+### 9.1 Activity map
+
+| Activity ID | Tujuan | Bentuk | Engine kandidat | Data yang diperlukan |
+|---|---|---|---|---|
+| SD01-ACT-PRE-01 | Makna pecahan | Pilih gambar | HTML/H5P | Skill correctness |
+| SD01-ACT-VIS-01 | Pecahan senilai visual | Pencocokan gambar | HTML/SVG | Pair response |
+| SD01-ACT-RULE-01 | Faktor sama | Isian numerik | HTML/H5P | Input pembilang/penyebut |
+| SD01-ACT-NL-01 | Garis bilangan | Drag marker | HTML/SVG | Koordinat/choice |
+| SD01-ACT-SIMP-01 | Penyederhanaan | Isian bertahap | HTML | Langkah dan jawaban |
+| SD01-ACT-ERR-01 | Analisis kesalahan | Short essay | HTML | Error identification + reasoning |
+| SD01-ACT-TKA-01 | Model soal | Short essay terstruktur | HTML | Question/data/model |
+| SD01-ACT-SET-01 | Variasi latihan | Question Set | H5P bila didukung | Score/response yang tersedia |
+
+Content type dan xAPI final harus diverifikasi pada runtime H5P Cadas sebelum keputusan engine dikunci.
+
+### 9.2 Blueprint final test
+
+Final test harus memiliki butir baru, tidak menyalin contoh video. Rancangan komposisi awal:
+
+- Makna pecahan dan keseluruhan sama.
+- Pengakuan pecahan senilai dari visual.
+- Representasi garis bilangan.
+- Membuat pecahan senilai.
+- Penyederhanaan.
+- Menjelaskan alasan pasangan senilai/tidak senilai.
+- Aplikasi konteks yang sesuai materi.
+
+Bobot dan jumlah soal belum dikunci. Tetapkan setelah semua butir final tersedia dan ditinjau.
+
+### 9.3 Remediasi final test
+
+| Error code | Diagnosis | Remediasi |
+|---|---|---|
+| ERR-WHOLE-MISMATCH | Membandingkan keseluruhan berbeda | S02A/S03 dan S04 |
+| ERR-UNEQUAL-PARTS | Bagian tidak sama besar | S02A dan visual pita |
+| ERR-NUMERATOR-ONLY | Hanya mengubah pembilang | S05 |
+| ERR-DENOMINATOR-ONLY | Hanya mengubah penyebut | S05 |
+| ERR-FACTOR-MISMATCH | Faktor pembilang dan penyebut berbeda | S05 |
+| ERR-SIMPLIFY-NONCOMMON | Membagi dengan faktor berbeda | S07 |
+| ERR-NUMBERLINE | Salah menempatkan titik nilai | S06 |
+| ERR-MODEL | Salah memahami pertanyaan/hubungan | S08 |
+| ERR-ANSWER-INCOMPLETE | Tidak menulis kesimpulan/satuan bila diperlukan | S09 |
+
+Retest harus memakai butir paralel, bukan salinan dari soal yang gagal.
+
+---
+
+## 10. Traceability sumber ke produksi
+
+Bagian ini harus dilengkapi sampai nomor subbagian/latihan setelah seluruh isi sumber dibaca dan dipetakan. Pemetaan awal:
+
+| Materi sumber | Output | Target |
+|---|---|---|
+| Definisi pecahan dan bagian sama besar | Video prasyarat + visual V01 | S02A |
+| Definisi pecahan senilai | Video VID-S03-01 | S03 |
+| Contoh pita dengan keseluruhan sama | SVG V02/V03 | S04 |
+| Cara membuat pecahan senilai | Video VID-S05-01 + latihan | S05 |
+| Representasi garis bilangan | Video/visual V06 | S06 |
+| Penyederhanaan | Video VID-S07-01 + latihan | S07 |
+| Contoh/latihan konteks | Question Detective + short essay | S08/S09 |
+| Kunci dan pembahasan sumber | Answer key/rubric digital | S10/S11 |
+
+**TODO sebelum blueprint dinyatakan FINAL:** buat peta lengkap seluruh bagian dan semua nomor latihan dari dokumen sumber, termasuk jawaban dan status validasi. Jangan mengklaim traceability 100% sebelum tabel ini lengkap.
+
+---
+
+## 11. Kontrak data dan integrasi Cadas
+
+Setiap aktivitas harus memetakan:
+- material_id = SD-01;
+- skill_id;
+- prerequisite_id jika terkait;
+- session_id;
+- activity_id;
+- attempt_id/number;
+- response;
+- correctness/score bila dapat ditentukan;
+- hint/video support yang digunakan;
+- step status bila aktivitas menilai tiga langkah;
+- final answer status;
+- feedback/error code;
+- package version;
+- answer rubric version.
+
+Cadas memutuskan status penguasaan. HTML/H5P tidak boleh mengirim status Mastered yang langsung dipercaya.
+
+Untuk H5P:
+- verifikasi content type;
+- verifikasi xAPI/event dan struktur hasil;
+- verifikasi retry/attempt;
+- jangan berasumsi seluruh jawaban terbuka tersedia dalam hasil;
+- uji pola origin/runtime Cadas sebelum mengunci integrasi.
+
+---
+
+## 12. QA dan acceptance
+
+### Konten/matematika
+- [ ] Semua rumus dan contoh sesuai sumber.
+- [ ] Semua pasangan pecahan senilai benar.
+- [ ] Visual menunjukkan keseluruhan sama dan bagian sama besar.
+- [ ] Semua variasi soal dan kunci dihitung ulang.
+- [ ] Bentuk jawaban ekuivalen ditetapkan.
+- [ ] Batas cakupan tidak diperluas diam-diam.
+
+### Pedagogi
+- [ ] Diagnostik terhubung ke prasyarat.
+- [ ] Jalur remediasi terarah.
+- [ ] Video punya checkpoint bermakna.
+- [ ] Praktik terbimbing berada dalam sesi HTML yang sama.
+- [ ] Konsep visual mengarah ke simbol.
+- [ ] Siswa dapat menerangkan faktor yang sama.
+- [ ] TKA modelling tidak sekadar kata kunci.
+- [ ] Final test berbeda dari contoh.
+- [ ] Transfer menguji penerapan baru.
+
+### Visual
+- [ ] Pita identik panjang keseluruhan.
+- [ ] Segmen sama besar.
+- [ ] Arsir sesuai pembilang.
+- [ ] Garis bilangan berskala benar.
+- [ ] Semua label benar dan terbaca.
+- [ ] Tampilan mobile lolos.
+
+### Teknis
+- [ ] Routing semua cabang diuji.
+- [ ] Progress tersimpan dan dapat dipulihkan.
+- [ ] H5P event terbukti diterima.
+- [ ] Attempt tidak terduplikasi.
+- [ ] Feedback sesuai error code.
+- [ ] Data tercatat di Cadas dengan package version.
+
+### Status saat blueprint dibuat
+- Materi sumber dibaca pada sesi penyusunan.
+- Blueprint ini masih draf desain.
+- Naskah video final belum lengkap untuk seluruh sesi.
+- Aset visual belum diproduksi.
+- Paket H5P belum dibuat.
+- HTML belum dibuat.
+- Integrasi runtime belum diuji.
+- Uji murid belum dilakukan.
+- Pemetaan seluruh latihan sumber masih perlu diselesaikan.
+
+---
+
+## 13. Keputusan terbuka sebelum produksi
+
+1. Selesaikan traceability lengkap ke seluruh bagian/latihan materi sumber.
+2. Verifikasi semua prasyarat dan jumlah diagnostik.
+3. Finalisasi jumlah butir dan kriteria PASS.
+4. Tulis naskah lengkap seluruh video, bukan hanya naskah dasar tiga video.
+5. Finalisasi storyboard dan caption.
+6. Produksi SVG V01–V07 dan review matematika.
+7. Pilih content type H5P berdasarkan runtime Cadas yang benar-benar tersedia.
+8. Tetapkan struktur final bank soal dan rubrik.
+9. Lengkapi final test dan remediasi paralel.
+10. Uji alur dari diagnosis hingga data hasil di Cadas sebelum menyatakan siap.
+
+---
+
+## Riwayat revisi
+
+- **0.1 — 31 Desember 2026:** draf blueprint khusus berdasarkan materi final SD 1.1 Pecahan Senilai; mencakup kompetensi, prasyarat, routing, sesi HTML, storyboard dasar, checkpoint, visual, latihan, H5P, final test, remediasi, integrasi, dan QA. Traceability penuh dan naskah video per adegan masih menjadi gap.
