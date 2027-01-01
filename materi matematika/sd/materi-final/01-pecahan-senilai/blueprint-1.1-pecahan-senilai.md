@@ -350,16 +350,16 @@ Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strate
 
 | Asset ID | Spesifikasi visual | Item pemakai | Alternatif nonvisual |
 |---|---|---|---|
-| SD01-V01 | Satu whole, 5 partisi sama, 3 diarsir | PRE-01A, FT-01 | Teks “3 dari 5 bagian sama besar” |
+| SD01-V01 | Varian per item: PRE-01A satu whole 5 partisi, 3 diarsir; FT-01 satu whole 7 partisi, 4 diarsir | PRE-01A, FT-01 | Teks “3 dari 5 bagian sama besar” |
 | SD01-V02 | Dua pita whole sama panjang; 2/6 dan 1/3 | EX-W01, CP-02 | Deskripsi partisi dan panjang arsiran |
 | SD01-V03 | Dua model whole sama, satu pasangan senilai dan satu tidak | CP-01, latihan | Tabel jumlah total/dipilih |
-| SD01-V04 | Dua whole berbeda ukuran; varian 1/2 dan varian 1/3 sesuai item | PRE-02B, EX-W04, FT-11 | Tabel ukuran whole dan hasil bagian absolut sesuai item |
+| SD01-V04 | Varian per item: PRE-02B dua whole berbeda masing-masing 1/2; EX-W04 whole 12/20 cm masing-masing 1/2; FT-11 whole 18/30 cm masing-masing 1/3 | PRE-02B, EX-W04, FT-11 | Tabel ukuran whole dan hasil bagian absolut sesuai item |
 | SD01-V05 | Model 2/5 → 8/20 dengan empat subdivisi | EX-W02 | Tabel transformasi atas/bawah |
 | SD01-V06 | Garis 0–1 dengan pecahan senilai pada titik sama | CP-05, FT-04 | Tabel posisi pecahan dan koordinat |
 | SD01-V07 | 12/18 → 2/3; faktor persekutuan | EX-W03, latihan | Langkah hitung teks |
 | SD01-V08 | Representasi grid/kartu untuk transfer | FT-14 | Daftar kartu dan relasi nilai |
 | SD01-V09 | Dua whole berbeda ukuran dengan proporsi sama | CTX-01, CTX-02 | Data ukuran/proporsi dalam tabel |
-| SD01-V10 | Tiga opsi nilai berbeda 1/2, 2/5, 2/3 | GATE-01A, FT-03 | Pilihan teks dengan nilai pecahan |
+| SD01-V10 | Varian GATE-01A: 1/2, 2/5, 2/3; varian FT-03: 2/3, 3/4, 4/5 | GATE-01A, FT-03 | Pilihan teks dengan nilai pecahan |
 
 Setiap visual wajib memiliki alt text netral, deskripsi panjang, label semantik, alternatif nonvisual setara, dan urutan fokus. Drag bukan satu-satunya input; keyboard, tap, pembaca layar, kontras, caption/transkrip, reduced motion, dan status fokus diuji. Semua aset masih spesifikasi desain; aksesibilitas runtime NOT VERIFIED.
 
