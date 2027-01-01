@@ -684,6 +684,8 @@ flowchart TD
 
 ### 15.6 Microcopy, feedback, dan kepuasan
 
+**Kebijakan retry untuk seluruh interactive activity di §15:** setiap checkpoint boleh dicoba maksimal dua kali pada bentuk/item yang sama. Jika dua percobaan belum memenuhi kriteria, tampilkan satu representasi/hint alternatif dan satu item paralel baru. Jika evidence alternatif tetap tidak memadai, hentikan loop otomatis, simpan insufficient_evidence/needs_review, dan serahkan tindak lanjut ke LMS/guru. Resume akibat gangguan teknis tidak dihitung sebagai retry pedagogis. Kebijakan ini berlaku untuk seluruh loop feedback pada diagram §15.1–§15.5.
+
 | Kondisi | Microcopy yang disarankan | Perilaku UI |
 |---|---|---|
 | Pembuka | “Bisakah dua pecahan yang berbeda ternyata menunjukkan nilai yang sama?” | Tantangan singkat, tombol “Coba buktikan” |
@@ -709,7 +711,7 @@ flowchart TD
 
 ## 16. Status approval dan keputusan review
 
-- **Approval status:** REVISED AFTER AI AUDIT — v0.4 contains substantive corrections and awaits owner reapproval; production remains locked.
+- **Approval status:** REVISED AFTER INTERNAL AUDIT — v0.7 contains substantive corrections and awaits owner reapproval; production remains locked.
 - Balasan eksplisit pemilik materi **“approved”** berarti blueprint ini disetujui dan status berubah menjadi `APPROVED`.
 - Tidak diperlukan formulir atau rincian administratif tambahan untuk persetujuan manusia.
 - Audit khusus AI dilakukan sebagai tahap pemeriksaan terpisah setelah persetujuan manusia.
@@ -1096,12 +1098,17 @@ H5P tidak otomatis dipilih. Content type dan xAPI harus diverifikasi pada runtim
 ~~~mermaid
 flowchart TD
  A["LMS launch aktivitas S02"] --> B["Muat aktivitas dan versi rubrik"]
- B --> C["Murid mencoba"]
+ B --> C["Murid mencoba; simpan attempt"]
  C --> D["Validasi respons"]
  D --> E{"Kriteria aktivitas terpenuhi?"}
- E -->|"Tidak"| F["Feedback dan hint bertahap"]
- F --> C
  E -->|"Ya"| G["Simpan evidence dan attempt"]
+ E -->|"Tidak; attempt < 2"| F["Feedback dan hint bertahap"]
+ F --> C
+ E -->|"Tidak setelah 2 attempt"| J["Satu representasi alternatif + item paralel baru"]
+ J --> K{"Evidence alternatif memadai?"}
+ K -->|"Ya"| G
+ K -->|"Tidak"| L["needs_review; stop retry otomatis"]
+ L --> M["Kirim terminal state ke LMS/guru"]
  G --> H["Kirim completion/evidence ke LMS"]
  H --> I["LMS tentukan aktivitas berikut"]
 ~~~
