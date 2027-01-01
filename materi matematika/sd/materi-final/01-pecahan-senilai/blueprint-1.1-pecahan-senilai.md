@@ -442,7 +442,7 @@ Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedb
 | Item ID | Prompt/stimulus | Kunci |
 |---|---|---|
 | CP-01 | Pilih model 4/7 dari tiga gambar; satu memiliki bagian tidak sama besar | 4 dari 7 bagian sama besar |
-| CP-02 | Sebuah model pita dibagi menjadi delapan bagian, tetapi satu bagian jauh lebih besar dari bagian lain. Seorang murid menyebut empat bagian terpilih sebagai 4/8. Identifikasi cacat model dan jelaskan mengapa penyebut 8 belum cukup untuk menyebutnya delapan bagian yang sama besar. | Model tidak memenuhi partisi sama besar; pecahan 4/8 tidak sah untuk representasi tersebut sampai whole dipartisi menjadi delapan bagian sama besar. |
+| CP-02 | Sebuah model pita dibagi menjadi delapan bagian, tetapi satu bagian jauh lebih besar dari bagian lain. Seorang murid menyebut empat bagian terpilih sebagai 4/8. (1) Identifikasi cacat model dan jelaskan mengapa penyebut 8 belum sah. (2) Pada dua pita baru dengan whole sama, tunjukkan secara visual bahwa 2/6 dan 1/3 memiliki arsiran sama; jelaskan pengelompokan bagian keenam menjadi bagian ketiga. | Bagian pertama: partisi tidak sama besar sehingga 4/8 tidak sah. Bagian kedua: dua dari enam bagian keenam menutupi luas yang sama dengan satu dari tiga bagian ketiga; 2/6=1/3. Bukti CP-02 dicatat untuk FRAC-MEANING dan EQUIV-VISUAL dengan rubrik komponen terpisah. |
 | CP-03 | Bandingkan 3/7 dengan 9/21 | Senilai; faktor ×3 |
 | CP-04 | Lengkapi 5/12 = ?/36 | 15; faktor ×3 |
 | CP-05 | Pada garis 0–1 yang dibagi menjadi 14 interval sama besar, tempatkan 5/14. Tambahkan label 10/28 pada titik yang sama dan jelaskan mengapa setara. | 5/14=10/28; keduanya pada titik kelima dari 14 interval. |
@@ -516,7 +516,18 @@ Gerbang ditempatkan pada S01 segmen 8. Seluruh item di bawah adalah item baru da
 | GATE-01G | EQUIV-JUSTIFY | Pilih diagram partisi dengan whole sama yang membuktikan 5/12 dan 10/24 menunjukkan luas sama; berikan alasan dengan mengelompokkan bagian. | Model 10/24: dua bagian dari 24 setara dengan satu bagian dari 12; luas total yang ditandai sama. |
 | GATE-01H | TKA-MODEL | Seorang murid menyimpulkan bahwa dua tangki yang sama-sama 3/5 penuh pasti berisi volume air yang sama. Nilai kesimpulan itu dan jelaskan bukti apa yang harus dibandingkan. | Kesimpulan tidak sah dari informasi yang tersedia. Bandingkan kapasitas total atau volume aktual; proporsi sama tidak menjamin volume sama. |
 
-PASS pada gerbang konten hanya jika semua Skill ID wajib memiliki bukti sesuai rubrik; tidak ada kompensasi lintas skill. Jawaban benar tanpa alasan tidak lulus pada item yang mensyaratkan alasan. Respons kosong, tidak terbaca, atau bukti belum lengkap tidak boleh disalahartikan sebagai miskonsepsi. Penanganan operasional respons tersebut berada di LMS.
+PASS pada gerbang konten hanya jika setiap Skill ID wajib memiliki **dua bukti positif pada dua item berbeda**: satu bukti formatif mandiri sebelum gate dan satu item gate baru. Untuk CP-02, komponen diagnosis partisi mendukung FRAC-MEANING dan komponen konstruksi visual mendukung EQUIV-VISUAL; keduanya dinilai terpisah. Worked example, respons berbantuan hint, dan S00 tidak dihitung sebagai bukti positif mandiri. Jika bukti formatif belum benar/tidak mandiri, item gate tidak boleh sendirian membuka segmen 9; diperlukan probe paralel baru atau NEEDS_REVIEW. Tidak ada kompensasi lintas skill. Jawaban benar tanpa alasan tidak lulus pada item yang mensyaratkan alasan. Respons kosong, tidak terbaca, atau bukti belum lengkap tidak boleh disalahartikan sebagai miskonsepsi. Penanganan operasional respons tersebut berada di LMS.
+
+| Skill ID | Bukti formatif mandiri sebelum gate | Item gate kedua | Kriteria dua bukti |
+|---|---|---|---|
+| FRAC-MEANING | CP-01 | GATE-01D | Model whole/partisi dan interpretasi pembilang-penyebut benar pada dua stimulus. |
+| EQUAL-WHOLE | CTX-02 | GATE-01E | Membedakan proporsi dan kuantitas absolut pada dua konteks. |
+| EQUIV-VISUAL | CP-02 bagian B | GATE-01A | Membuktikan kesetaraan melalui model visual pada dua pasangan pecahan berbeda. |
+| EQUIV-NUMBERLINE | CP-05 | GATE-01F | Menempatkan pecahan senilai pada titik yang sama dan memberi alasan. |
+| EQUIV-RULE | CP-03 atau CP-04 | GATE-01B | Transformasi faktor sama benar pada dua item berbeda; bila dua checkpoint dikerjakan, catat satu sebagai bukti tambahan. |
+| SIMPLIFY | CP-06 | GATE-01C | Melanjutkan penyederhanaan sampai FPB hasil 1 pada dua item. |
+| EQUIV-JUSTIFY | CP-07 atau CP-09 | GATE-01G | Memeriksa klaim dan menyampaikan bukti yang sah pada dua representasi. |
+| TKA-MODEL | CP-08 | GATE-01H | Menetapkan whole/part dan mengevaluasi kecukupan data pada dua konteks. |
 
 ### 9.2 Tiga Langkah Cepat
 
@@ -767,7 +778,7 @@ Seluruh 84 baris memiliki `item_version = 1.2`; status review `DRAFT — MENUNGG
 | EX-W03 | 1.2 | S01 §8.1 | SIMPLIFY / N/A—core | V07 | worked example; proses + kunci; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 12/18=2/3 dan FPB(2,3)=1 | ACCURACY_FIRST |
 | EX-W04 | 1.2 | S01 §8.1 | EQUAL-WHOLE / N/A—core | V04 | worked example; kunci + feedback; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | 7 cm vs 11 cm; pasti berbeda | ACCURACY_FIRST |
 | CP-01 | 1.2 | S01 §8.2 | FRAC-MEANING / N/A—core | V03 | pilih model; kunci; AUTO_KEY | KNOWING | ERR-PARTITION | 4/7 dan semua partisi sama besar | ACCURACY_FIRST |
-| CP-02 | 1.2 | S01 §8.2 | FRAC-MEANING / N/A—core | V02 | diagnosis cacat model + alasan; RUBRIC_REVIEW | APPLYING | ERR-PARTITION | Model memiliki delapan bagian tidak sama besar; 4/8 tidak sah karena syarat partisi sama besar tidak terpenuhi | ACCURACY_FIRST |
+| CP-02 | 1.2 | S01 §8.2 | FRAC-MEANING (primary); EQUIV-VISUAL (secondary) / N/A—core | V02 | dua bagian: diagnosis model + konstruksi kesetaraan; RUBRIC_REVIEW | APPLYING | ERR-PARTITION; ERR-EQUIVALENCE | Bagian A: identifikasi partisi tidak sama. Bagian B: model whole sama menunjukkan 2/6=1/3. Kedua komponen dinilai terpisah. | ACCURACY_FIRST |
 | CP-03 | 1.2 | S01 §8.2 | EQUIV-RULE / N/A—core | none | banding + faktor; kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 3/7=9/21; faktor ×3 | ACCURACY_FIRST |
 | CP-04 | 1.2 | S01 §8.2 | EQUIV-RULE / N/A—core | none | isian; kunci/proses; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 5/12=15/36; faktor ×3 | ACCURACY_FIRST |
 | CP-05 | 1.2 | S01 §8.2 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 5/14 dan 10/28 di titik sama | ACCURACY_FIRST |
