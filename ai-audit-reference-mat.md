@@ -1,10 +1,10 @@
 # AI AUDIT REFERENCE — BLUEPRINT MATEMATIKA LES CADAS
 
 - **Status:** DRAFT — standar audit teknis khusus blueprint Matematika.
-- **Versi:** 1.0
+- **Versi:** 1.1
 - **Tanggal:** 1 Januari 2027
 - **Cakupan:** audit terhadap `master-blueprint-mat.md` dan seluruh blueprint bab Matematika Les Cadas.
-- **Dokumen pendamping wajib:** `master-blueprint.md`, `ai-audit-reference.md`, materi final bab, dan sumber resmi Matematika yang relevan.
+- **Dokumen pendamping wajib:** `master-blueprint.md`, `master-blueprint-mat.md`, `acuan-tka-mat.md`, `ai-audit-reference.md`, materi final bab, dan sumber resmi Matematika yang relevan.
 - **Batas:** audit ini tidak berlaku untuk Bahasa Indonesia, IPA, IPS, PAI, atau mata pelajaran lain. Tidak menggantikan approval manusia, review guru/ahli Matematika, validasi kurikulum, uji runtime, accessibility testing, atau uji murid.
 
 ---
@@ -31,6 +31,7 @@ Untuk setiap audit bab, catat:
 |---|---|
 | `master-blueprint.md` | Universal governance, approval, UX, accessibility, evidence |
 | `master-blueprint-mat.md` | Standar domain Matematika dan teknik wajib |
+| `acuan-tka-mat.md` | Protokol TKA, materi, level kognitif, bentuk item, dan parameter simulasi |
 | `ai-audit-reference.md` | Protokol audit universal |
 | Dokumen materi final | Isi, contoh, latihan, kunci, batas |
 | CP/TKA/sumber resmi | Validitas cakupan, fase, istilah, status berlaku |
@@ -327,3 +328,23 @@ Audit ulang diperlukan setelah perubahan substantif pada kompetensi, prasyarat, 
 ## 16. Batas domain
 
 Dokumen ini khusus Matematika. Jangan menyalin teknik Three-Step, Question Detective, empat status kesiapan Matematika, atau rubrik operasi ke blueprint mata pelajaran lain. Mata pelajaran lain menggunakan metode domain masing-masing dan tetap tunduk pada standar universal Les Cadas.
+
+
+## 17. Gate K — TKA, klasifikasi item, dan timing
+
+Gunakan `acuan-tka-mat.md`. Auditor wajib memeriksa tahun/jenjang profil dan sumber resmi yang dipakai.
+
+- [ ] Elemen/sub-elemen sesuai jenjang dan profil tahun.
+- [ ] `cognitive_level` menggunakan konstruk resmi Knowing, Applying, Reasoning.
+- [ ] `item_difficulty` Easy/Medium/Hard dinilai terpisah dari level kognitif.
+- [ ] Alasan difficulty berbasis tuntutan matematis, bukan panjang teks/jumlah angka/level kognitif saja.
+- [ ] Bentuk respons sesuai profil dan item memiliki kunci/rubrik.
+- [ ] `target_time_sec` sesuai protokol internal; jangan otomatis ditetapkan untuk item `not_calibrated`.
+- [ ] Target editorial tidak diklaim sebagai ketentuan resmi TKA.
+- [ ] Jumlah soal dan durasi simulasi cocok dengan profil jenjang/tahun.
+- [ ] Sumber, regulasi, tanggal verifikasi, dan status berlaku tercatat.
+- [ ] Waktu aktual siswa dipakai sebagai evidence diagnostik, bukan untuk mengubah difficulty item.
+- [ ] Akurasi, waktu, strategi/proses, dan konsistensi dianalisis terpisah.
+- [ ] Idle, pause, timeout, revisi, dan gangguan jaringan ditandai.
+
+BLOCKER bila jumlah soal/durasi diklaim resmi tanpa sumber dan tahun yang cocok. MAJOR bila cognitive level dan difficulty dicampur atau waktu aktual menjadi satu-satunya penentu mastery.
