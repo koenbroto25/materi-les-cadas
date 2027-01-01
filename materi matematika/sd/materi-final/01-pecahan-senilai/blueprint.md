@@ -1,6 +1,7 @@
 # Blueprint Khusus — 1.1 Pecahan Senilai
 
 - **Status approval:** REVISED AFTER AI AUDIT — v0.4 memuat koreksi desain; menunggu review/persetujuan pemilik terhadap versi baru. Produksi tetap terkunci.
+- **Catatan otoritas:** §19 adalah spesifikasi kanonis dan menggantikan seluruh ID/routing lama yang bertentangan pada §5, §6, §14, dan §17.
 - **Status produksi:** TERKUNCI. Developer dilarang membuat dokumen turunan, naskah/storyboard terpisah, bank soal terpisah, visual brief terpisah, H5P, HTML, manifest, atau artefak produksi sebelum pemilik memberikan approval eksplisit terhadap versi blueprint ini.
 - **Status:** Blueprint desain v0.4 hasil koreksi audit AI; belum disetujui ulang untuk produksi dan belum menjadi HTML/video/H5P.
 - **Versi:** 0.4
@@ -946,7 +947,7 @@ Semua murid wajib menyelesaikan S01. Segmen berikut adalah scene internal, bukan
 8. Praktik terbimbing terpadu dengan bantuan berkurang.
 9. Ringkasan, refleksi, dan pengiriman evidence.
 
-Three-Step untuk bab ini: SIAPKAN (keseluruhan, notasi, faktor), KERJAKAN (operasi sama pada pembilang dan penyebut), SELESAIKAN (tulis hasil dan periksa kesetaraan). Aktivitas visual tidak dipaksa memakai format soal cerita.
+Three-Step untuk bab ini: SIAPKAN (keseluruhan, notasi, faktor), KERJAKAN (operasi sama pada pembilang dan penyebut), SELESAIKAN (tulis hasil dan periksa kesetaraan). Aktivitas visual tidak dipaksa memakai format soal cerita. Pada checkpoint S01, setelah dua percobaan identik tanpa kemajuan, tampilkan representasi alternatif atau bantuan guru; jangan membuat retry identik tanpa batas.
 
 ~~~mermaid
 flowchart TD
@@ -1159,7 +1160,12 @@ Setelah dua siklus remediasi tanpa bukti kemajuan pada skill sama, hentikan peng
 | §5 contoh 2 | Mencari pecahan senilai | EQUIV-RULE | S01 | Praktik terpandu |
 | §5 contoh 3 | Memeriksa dua pecahan | EQUIV-JUSTIFY | S01, ACT-ERR-01 | Rubrik alasan, FT-09 |
 | §5 contoh 4 | Angka hilang | EQUIV-RULE | S01 | Checkpoint, FT-06 |
-| §6 latihan 1–6 | Isian, pembuktian, simplifikasi, model, analisis kesalahan | Skill per item | S02 | Latihan; tidak disalin persis ke final |
+| §6 latihan 1 | Lengkapi 1/3 = □/9 | EQUIV-RULE | S02 / ACT-RULE-01 | EX-01; faktor sama ×3 |
+| §6 latihan 2 | Periksa 4/6 = 2/3 dan jelaskan | EQUIV-JUSTIFY | S02 / ACT-ERR-01 | EX-02; penyederhanaan dan alasan |
+| §6 latihan 3 | Sederhanakan 15/25 | SIMPLIFY | S02 / ACT-SIMP-01 | EX-03; hasil 3/5 |
+| §6 latihan 4 | Model 5/10 dan pecahan senilai penyebut 2 | EQUIV-VISUAL, EQUIV-RULE | S02 / ACT-VIS-01 | EX-04; model 1/2 |
+| §6 latihan 5 | Koreksi klaim 2/7 = 2/14 | EQUIV-RULE, EQUIV-JUSTIFY | S02 / ACT-ERR-01 | EX-05; bentuk benar 4/14 |
+| §6 latihan 6 | Periksa 6/8 = 3/4 dan tunjukkan cara | EQUIV-JUSTIFY, SIMPLIFY | S02 / ACT-SIMP-01 | EX-06; bagi keduanya dengan 2 |
 | §7 | Remediasi prasyarat/prosedur | Skill terkait | SP1, SP2, S-REMED | Retest paralel |
 | §8 | Gerbang PASS | Skill inti | S01/S-FINAL | Rule per skill |
 | §9 | Three-Step, FPB, hasil kali silang sebagai pemeriksaan | EQUIV-RULE, SIMPLIFY | S01 | Checkpoint prosedur/alasan |
