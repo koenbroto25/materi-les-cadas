@@ -482,7 +482,7 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | Item ID | Skill | Cognitive level (provisional) | Stimulus/prompt | Format | Kunci/rubrik ringkas |
 |---|---|---|---|---|---|
 | FT-01 | S-FINAL §10 | FRAC-MEANING / N/A—core | V01 | respons terstruktur; AUTO_KEY | KNOWING | ERR-NOTATION | 5/8; makna penyebut tepat | TKA_TIMED |
-| FT-02 | S-FINAL §10 | EQUIV-VISUAL / N/A—core | V10 | PG; AUTO_KEY | KNOWING | ERR-EQUIVALENCE | 10/16 untuk 5/8 | TKA_TIMED |
+| FT-02 | EQUIV-VISUAL | KNOWING | Pilih pecahan senilai dengan 2/7: 4/14, 4/12, 6/14 | PG | 4/14 |
 | FT-03 | S-FINAL §10 | EQUIV-VISUAL / N/A—core | V10 | pilihan + alasan; RUBRIC_REVIEW | KNOWING | ERR-EQUIVALENCE | 4/9=8/18 | TKA_TIMED |
 | FT-04 | EQUIV-NUMBERLINE | APPLYING | Pada garis 0–1, tandai 5/10 dan 1/2; jelaskan relasinya | Interaktif + alasan | Titik sama pada 0,5 |
 | FT-05 | EQUIV-RULE | APPLYING | Lengkapi 7/10 = ?/50 dan tunjukkan transformasi | Isian + proses | 35; ×5 atas dan bawah |
@@ -730,7 +730,7 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | GATE-01D | S01 §9.1 | FRAC-MEANING / N/A—core | V01 | uraian; rubrik alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | 5 dipilih dari 9 bagian sama besar | ACCURACY_FIRST |
 | GATE-01E | S01 §9.1 | EQUAL-WHOLE / N/A—core | V04 | perbandingan + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | whole berbeda dan proporsi sama → bagian absolut berbeda | ACCURACY_FIRST |
 | GATE-01F | S01 §9.1 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 4/10=2/5 pada 0,4 | ACCURACY_FIRST |
-| GATE-01G | S01 §9.1 | EQUIV-JUSTIFY / N/A—core | none | evaluasi + bukti; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 4/6=6/9=2/3; bukti sah | ACCURACY_FIRST |
+| GATE-01G | S01 §9.1 | EQUIV-JUSTIFY / N/A—core | none | evaluasi + bukti; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 5/12=10/24; faktor sama ×2 | ACCURACY_FIRST |
 | GATE-01H | S01 §9.1 | TKA-MODEL / N/A—core | V09 | evaluasi kecukupan data; rubrik; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | tanpa kapasitas total, volume tidak dapat ditentukan | ACCURACY_FIRST |
 | FT-01 | S-FINAL §10 | FRAC-MEANING / N/A—core | V01 | respons terstruktur; AUTO_KEY | KNOWING | ERR-NOTATION | 5/8; makna penyebut tepat | TKA_TIMED |
 | FT-02 | S-FINAL §10 | EQUIV-VISUAL / N/A—core | V10 | PG; AUTO_KEY | KNOWING | ERR-EQUIVALENCE | 4/14 untuk 2/7 | TKA_TIMED |
