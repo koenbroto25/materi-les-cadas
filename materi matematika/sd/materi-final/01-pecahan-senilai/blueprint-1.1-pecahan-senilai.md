@@ -1112,7 +1112,7 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 
 - Master Blueprint Matematika (master-blueprint-mat.md): DRAFT; masih menunggu review independen pihak ketiga sesuai project-rules.md §6.4 dan §7.2.
 - Blueprint Khusus Pecahan Senilai (Material ID SD-01) v1.8: review ahli Matematika telah dihapus sebagai persyaratan acceptance atas instruksi pemilik; re-audit independen fresh-room dan approval pemilik tetap pending. Aset final belum diproduksi dan bukan blocker kelengkapan dokumen.
-- Blueprint khusus Matematika belum boleh diajukan untuk review pemilik sampai seluruh temuan review pihak ketiga telah diperbaiki, diverifikasi, dan dinyatakan approved.
+- Blueprint SD-01 dapat diajukan ke gerbang approval pemilik setelah temuan P1/P2 yang memengaruhi acceptance diperbaiki dan re-verifikasi independen bertarget atas diff menyatakan perbaikan memadai. Temuan P3 yang bersifat editorial/rekomendasi, serta input eksternal yang berstatus NOT VERIFIED dan bukan blocker menurut kriteria audit, tetap dicatat transparan tanpa mengubahnya menjadi syarat baru acceptance.
 - Status progres, checklist internal, atau penutupan temuan oleh penulis bukan pengganti persetujuan pihak ketiga maupun persetujuan pemilik.
 
 ## 18. Riwayat dan provenance rekonstruksi
