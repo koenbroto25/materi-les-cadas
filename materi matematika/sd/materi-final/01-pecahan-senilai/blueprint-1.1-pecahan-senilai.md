@@ -524,7 +524,7 @@ PASS pada gerbang konten hanya jika setiap Skill ID wajib memiliki **dua bukti p
 |---|---|---|---|
 | FRAC-MEANING | CP-01 | GATE-01D | Model whole/partisi dan interpretasi pembilang-penyebut benar pada dua stimulus. |
 | EQUAL-WHOLE | CTX-02 | GATE-01E | Membedakan proporsi dan kuantitas absolut pada dua konteks. |
-| EQUIV-VISUAL | CP-02 bagian B | GATE-01A | CP-02B: model 6/18 dan 1/3; GATE-01A: model 6/15 dan 2/5. Keduanya memakai whole identik dalam masing-masing pasangan, menuntut pemetaan partisi/arsiran yang sama, dan menggunakan pasangan pecahan berbeda. |
+| EQUIV-VISUAL | CP-02 bagian B | GATE-01A | CP-02B: model 3/12 dan 1/4; GATE-01A: model 6/15 dan 2/5. Keduanya memakai whole identik dalam masing-masing pasangan, menuntut pemetaan partisi/arsiran yang sama, dan menggunakan pasangan pecahan berbeda. |
 | EQUIV-NUMBERLINE | CP-05 | GATE-01F | Menempatkan pecahan senilai pada titik yang sama dan memberi alasan. |
 | EQUIV-RULE | CP-03 atau CP-04 | GATE-01B | Transformasi faktor sama benar pada dua item berbeda; bila dua checkpoint dikerjakan, catat satu sebagai bukti tambahan. |
 | SIMPLIFY | CP-06 | GATE-01C | Melanjutkan penyederhanaan sampai FPB hasil 1 pada dua item. |
@@ -973,7 +973,7 @@ Pemeriksaan historis dilakukan terhadap isi blueprint, materi final bab, standar
 
 **Hasil hitung ulang internal:** nilai operasi/pecahan numerik yang tercantum pada 84 baris matriks §15.3 diperiksa terhadap prompt dan kunci; seluruh hasil hitung yang dapat ditentukan konsisten, termasuk 32÷4=8; 45÷5=9; 7×4=28; 6×5=30; 5×4=20; 3×5=15; 4×3=12; 40÷5=8; 24÷4=6; 35÷5=7; 2/9=8/36; 25/35=5/7; 5/14=10/28; 14 cm/2=7 cm; 26 cm/2=13 cm; 18×1/3=6; 20×2/5=8; 30×2/5=12; 35/45=7/9; 21/28=3/4; 20/32=5/8; 7/12=21/36; 6/10=9/15; dan 5/16=15/48. Pemeriksaan ini tidak memverifikasi aset visual baru yang belum diproduksi, novelty, kualitas rubrik, atau independensi bukti; bukan bukti audit blind.
 
-**Verdict internal:** REVISED — MENUNGGU RE-AUDIT INDEPENDEN. Review ahli Matematika bukan gerbang acceptance. Temuan RAR-08–RAR-11 memerlukan re-audit independen atas bukti/konstruk, novelty, rubrik, dan kebutuhan aset; pilot/kalibrasi empiris serta runtime adalah tahap downstream, bukan blocker repository materi. Approval pemilik tetap diperlukan. Produksi aset/HTML/H5P tetap terkunci sampai diizinkan.
+**Verdict internal historis v1.6:** REVISED — MENUNGGU RE-AUDIT INDEPENDEN. Review ahli Matematika bukan gerbang acceptance. Re-audit independen tetap perlu memeriksa bukti/konstruk, novelty, dan penerapan rubrik; kebutuhan aset final berada pada tahap produksi terpisah dan bukan blocker kelengkapan dokumen. Pilot/kalibrasi empiris serta runtime adalah tahap downstream. Approval pemilik tetap diperlukan. Produksi aset/HTML/H5P tetap terkunci sampai diizinkan.
 
 
 ### 15.4D Re-audit statis internal v1.7 — 2 Januari 2027
