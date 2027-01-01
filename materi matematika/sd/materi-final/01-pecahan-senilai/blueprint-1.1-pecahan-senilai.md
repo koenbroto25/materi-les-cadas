@@ -203,9 +203,9 @@ flowchart TD
   C4 --> C5{"Respons baru tersedia dan dapat ditafsirkan?"}
   C5 -- "Ya" --> C1
   C5 -- "Tidak / tetap kosong" --> K["Catat NEEDS_REVIEW; tindak lanjut LMS"]
-  C2 --> C3{"Bukti memenuhi rubrik?"}
-  C3 -- "Ya" --> D
-  C3 -- "Tidak" --> E
+  C2 --> C3{"Hasil retest: CORRECT / PARTIAL / INCORRECT / BLANK / INVALID?"}
+  C3 -- "CORRECT dan rubrik terpenuhi" --> D
+  C3 -- "PARTIAL / INCORRECT" --> E
   C3 -- "BLANK / INVALID" --> K
   E --> F["Latihan terbimbing dengan stimulus"]
   F --> G["Retest paralel: item baru"]
@@ -939,7 +939,7 @@ Pemeriksaan dilakukan terhadap isi aktual blueprint pada branch `main`, blob awa
 
 | ID | Lokasi spesifik | Bukti yang ditemukan | Dampak | Tindakan/status |
 |---|---|---|---|---|
-| RAR-01 | §4.3, flowchart SP1, node C1/C4/C5 | Node C1 sebelumnya hanya menyebut CORRECT/PARTIAL/INCORRECT, tetapi memiliki cabang BLANK/INVALID; cabang respons valid kembali ke node C yang tidak didefinisikan sebagai keputusan probe. | Diagram tidak deterministik dan cabang respons kosong/invalid tidak jelas. | Diperbaiki: C1 kini mencakup lima status; respons valid kembali ke C1, tidak valid berakhir NEEDS_REVIEW. Perlu review diagram independen. |
+| RAR-01 | §4.3, flowchart SP1, node C1/C3/C4/C5 | Node C1 sebelumnya tidak mencantumkan BLANK/INVALID dan cabang respons valid kembali ke node C yang tidak didefinisikan; node C3 sebelumnya hanya menyebut lulus rubrik tetapi memiliki cabang BLANK/INVALID. | Diagram tidak deterministik dan cabang respons kosong/invalid tidak jelas. | AUTHOR-ADDRESSED: C1 dan C3 kini menyatakan seluruh status respons; respons valid dinilai, respons kosong/invalid berakhir NEEDS_REVIEW. Closure menunggu reviewer independen. |
 | RAR-02 | §4.4, flowchart SP2, node E/K | BLANK/INVALID sebelumnya kembali langsung ke E sehingga berpotensi loop tanpa batas. | Respons tidak dapat dinilai dapat menyebabkan pengulangan tanpa akhir. AUTHOR-ADDRESSED: cabang sekarang menuju pemeriksaan respons baru; respons valid kembali ke penilaian, sedangkan respons tetap kosong/tidak valid berakhir NEEDS_REVIEW. Closure menunggu reviewer independen. |
 | RAR-03 | §5.1 dan §15.3, PROBE-NUM-02A/B | Pasangan awal menggunakan 42÷6 dan 48÷6, padahal profil numerik §1.2 memprioritaskan faktor/pembagi 2–5 dan mensyaratkan bukti pembelajaran untuk 6/7. | Diagnostik dapat mengukur prasyarat yang belum diverifikasi. | Diperbaiki menjadi 32÷4=8 dan 45÷5=9; cek kunci aritmetika. |
 | RAR-04 | §6.2 SP2-RT-M01 dan §15.3 | Prompt meminta membagi 15 titik menjadi 3 kelompok (pembagian), tetapi ID, Skill ID, error code, dan evidence memetakannya sebagai perkalian. | Ketidaksesuaian konstruk dan rubrik. | Diperbaiki prompt menjadi 3 kelompok × 5 titik, hasil 15; pemetaan perkalian kini konsisten. |
