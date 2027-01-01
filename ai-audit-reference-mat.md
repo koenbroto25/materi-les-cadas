@@ -36,7 +36,7 @@ Untuk setiap audit bab, catat:
 | Dokumen materi final | Isi, contoh, latihan, kunci, batas |
 | CP/TKA/sumber resmi | Validitas cakupan, fase, istilah, status berlaku |
 | Blueprint bab | Spesifikasi pengalaman belajar |
-| `lms-recommendation.md` | Konsistensi routing, event, mastery, manifest bila relevan |
+| `MATHEMATICS_CONTENT_SCOPE.md` | Batas konten TKA, pedagogi, timing, dan approval |
 | Blueprint/artefak yang sudah ada | Duplikasi, versi, konflik, provenance |
 
 Jika satu sumber penting tidak tersedia, tandai NOT VERIFIED atau NOT AUDITABLE sesuai dampaknya. Jangan mengisi gap dengan asumsi.
@@ -47,7 +47,7 @@ Jika satu sumber penting tidak tersedia, tandai NOT VERIFIED atau NOT AUDITABLE 
 
 Pisahkan secara eksplisit dua jenis pemeriksaan:
 
-- **Audit internal/konsistensi dokumen:** memeriksa keselarasan antar dokumen, identitas sesi, routing, item, rubrik, flowchart, event, dan implementability berdasarkan artefak yang benar-benar disertakan.
+- **Audit internal/konsistensi konten:** memeriksa keselarasan antar dokumen, identitas sesi, urutan pedagogis, item, rubrik, visual, timing pedagogy, dan implementability konten berdasarkan artefak yang benar-benar disertakan.
 
 - **Verifikasi eksternal/provenance:** memeriksa klaim terhadap materi final, CP/kurikulum, regulasi, kerangka TKA, pedoman scoring, serta sumber resmi lain. Setiap klaim harus menyebut sumber, versi/tahun, halaman/bagian atau URL, tanggal akses, dan bagian yang benar-benar diverifikasi.
 
@@ -244,10 +244,10 @@ Periksa:
 - [ ] Rubrik memisahkan proses, alasan, representasi, cek, dan jawaban akhir sesuai konstruk.
 - [ ] Error code mengarah ke remediasi tertentu.
 - [ ] Retest menggunakan item paralel.
-- [ ] Retry memiliki batas/fallback.
-- [ ] Evidence per skill disimpan dengan versi artefak/rubrik.
-- [ ] LMS, bukan HTML/H5P, menetapkan mastery lintas sesi.
-- [ ] Completion, evidence, mastery, dan chapter completion tidak dicampur.
+- [ ] Latihan ulang memiliki batas pedagogis dan alternatif item yang tidak mengulang stimulus.
+- [ ] Evidence per skill dapat ditelusuri ke item dan rubrik yang berlaku.
+- [ ] Kriteria mastery konten dibedakan dari sekadar penyelesaian latihan.
+- [ ] Completion latihan, evidence, dan mastery konten tidak dicampur.
 
 Jangan menyimpulkan efektivitas pembelajaran dari kelengkapan blueprint atau skor simulasi AI.
 
@@ -255,25 +255,16 @@ Jangan menyimpulkan efektivitas pembelajaran dari kelengkapan blueprint atau sko
 
 Cocokkan seluruh diagram dengan tabel, manifest, dan ID.
 
-- [ ] Master journey menampilkan S00, routing LMS, SP1/SP2 kondisional, S01 wajib, dan sesi setelahnya.
-- [ ] S00 menunjukkan jumlah item dasar dan probe sesuai blueprint bab, lengkap dengan ID/trigger/batas, evidence, submit, dan routing LMS.
-- [ ] SP1/SP2 terpisah; masing-masing menunjukkan input gap, HTML mandiri, checkpoint, evidence, batas siklus, exit, fallback, dan kembali ke LMS.
+- [ ] Urutan belajar menampilkan S00, SP1/SP2 kondisional, S01 wajib, dan sesi setelahnya sebagai kebutuhan pedagogis.
+- [ ] S00 menunjukkan item dasar dan probe sesuai blueprint bab, lengkap dengan ID, kompetensi yang diukur, dan evidence.
+- [ ] SP1/SP2 terpisah; masing-masing menunjukkan gap kompetensi yang dituju, HTML mandiri, checkpoint, evidence, batas siklus pedagogis, dan kondisi selesai.
 - [ ] S01 memiliki tepat satu flowchart kanonis, jumlah segmen sesuai blueprint bab, satu Session ID, dan bentuk artefak sesuai kontrak bab.
 - [ ] Diagram ringkasan S01 ditandai overview/non-canonical dan tidak menduplikasi instruksi implementasi.
-- [ ] Semua cabang benar/salah/kosong/tidak lengkap/tidak valid/insufficient evidence ditangani.
-- [ ] Semua loop menyebut retry/cycle limit dan terminal state.
-- [ ] Semua transisi, kondisi exit, fallback, dan pemilik keputusan jelas.
-- [ ] Session/Skill/Prerequisite/Activity/Item/Error IDs konsisten.
+- [ ] Jawaban benar, salah, parsial, kosong, dan bukti belum cukup dibedakan pada level rubrik konten.
+- [ ] Setiap remediasi memiliki kondisi selesai dan item alternatif.
+- [ ] Semua ID sesi, skill, prerequisite, activity, dan item konsisten.
 
-Audit teknis:
-- payload event dan event matrix per sesi terdefinisi;
-- event_id/idempotency, attempt_id, artifact/rubric version tidak ambigu;
-- offline, network failure, resume, duplicate submit, dan stale launch ditangani;
-- progress event dibedakan dari mastery evidence;
-- ownership/authorization divalidasi server;
-- H5P content type/xAPI tidak diasumsikan;
-- aksesibilitas dan perangkat low-end direncanakan;
-- runtime test tidak diklaim dari dokumen.
+Implementasi event, offline, network retry, resume, duplicate submit, authorization, H5P/xAPI, dan runtime merupakan audit repository LMS. Auditor materi hanya boleh mencatat kebutuhan integrasi konten yang relevan, tanpa meminta spesifikasi teknis tersebut ditambahkan ke repository ini.
 
 ## 12. Gate J — 12 komponen blueprint Matematika
 
@@ -290,7 +281,7 @@ Berikan hasil PASS/FAIL/NOT VERIFIED untuk tiap komponen:
 9. PASS gate & quick strategy.
 10. Transfer & final assessment.
 11. Remediation & retest.
-12. Technical/QA contract.
+12. Content integration and QA requirements.
 
 Komponen Question Detective dapat dinyatakan NOT APPLICABLE untuk subbagian yang murni simbolik, dengan alasan; jangan menghapus pemodelan dari bab yang memang memiliki soal konteks.
 
@@ -441,14 +432,14 @@ Dokumen blueprint bab v0.9 adalah satu-satunya spesifikasi aktif. Jangan menggun
 1. Dua konstruk whole dipisahkan: ukuran whole diketahui berbeda → kuantitas bagian pasti berbeda; ukuran whole tidak diketahui → kuantitas absolut tidak dapat ditentukan.
 2. Setiap MCQ memiliki target eksplisit, opsi, satu kunci, dan alasan bila konstruk meminta justifikasi. Periksa GATE-01A dan FT-03.
 3. Tidak ada numerical stimulus yang didaur ulang antara worked examples, checkpoint, gate, final, dan retest sehingga evidence mastery tetap independen.
-4. S-FINAL memiliki item aktif FT-01–FT-16 dengan prompt, format, key/rubric, Skill ID, dan scorer. Tidak boleh mengandalkan FT-01–FT-10 historis.
+4. S-FINAL memiliki item aktif FT-01–FT-16 dengan prompt, format, key/rubric, Skill ID, dan evidence konten. Tidak boleh mengandalkan FT-01–FT-10 historis.
 5. Gerbang PASS mencakup FRAC-MEANING, EQUAL-WHOLE, EQUIV-VISUAL, EQUIV-NUMBERLINE, EQUIV-RULE, SIMPLIFY, EQUIV-JUSTIFY, dan TKA-MODEL.
 6. Segmen 9 Tiga Langkah Cepat hanya dapat dibuka setelah PASS; jalur belum PASS tidak boleh menerima SD01-FAST-01.
 7. Pairing Prerequisite ID ↔ Skill ID pada §3.1 konsisten dengan setiap item S00 dan routing.
 8. SP1 mempunyai probe konfirmasi terpisah untuk makna dan whole; SP2 mempunyai feedback aritmetika yang sesuai prompt 9 × 4 = 36.
 9. Dua gap yang masih ada harus dirutekan secara deterministik; SP pertama yang gagal tidak boleh menghilangkan SP kedua yang masih relevan.
-10. PENDING_REVIEW, BLANK, INVALID, failed_technical, abandoned, PASS, NOT_YET, dan NEEDS_REVIEW mempunyai transisi dan pemilik keputusan yang jelas.
-11. Client submission tidak mengirim status scoring authoritative; server menghasilkan response_status dan memvalidasi idempotency, ownership, assignment, versi, serta role.
-12. Traceability dan alternatif aksesibilitas diperiksa per item/aset. Status runtime/accessibility harus tetap NOT VERIFIED bila belum diuji.
+10. Rubrik membedakan respons benar, salah, parsial, kosong, dan bukti belum cukup pada level konten; jangan mendefinisikan workflow operasional status LMS.
+11. Setiap item dan aset memiliki traceability, kebutuhan evidence, serta alternatif aksesibilitas konten yang dapat diperiksa.
+12. Runtime, privacy, consent, role, server scoring, event transport, dan operational state machine ditandai di luar cakupan audit repository materi dan dirujuk ke repository LMS bila diperlukan.
 
 Temuan pada v0.9 tidak boleh dianggap CLOSED hanya karena tabel register atau riwayat revisi menyatakan telah ditangani. Setiap closure memerlukan bukti aktual dari konten dan/atau uji yang sesuai.
