@@ -3,8 +3,8 @@
 - **Status approval:** CHANGES_REQUESTED — persetujuan manusia telah diberikan; audit AI 1 Januari 2027 menemukan gap substantif yang perlu diputuskan/diperbaiki sebelum produksi.
 - **Status produksi:** TERKUNCI. Developer dilarang membuat dokumen turunan, naskah/storyboard terpisah, bank soal terpisah, visual brief terpisah, H5P, HTML, manifest, atau artefak produksi sebelum pemilik memberikan approval eksplisit terhadap versi blueprint ini.
 - **Status:** Draf desain instruksional khusus bab; belum menjadi HTML/video/H5P.
-- **Versi:** 0.3
-- **Tanggal:** 31 Desember 2026
+- **Versi:** 0.4
+- **Tanggal:** 1 Januari 2027
 - **Jenjang:** SD/MI — persiapan TKA Matematika.
 - **Material ID:** SD-01
 - **Judul sumber:** 1.1 Pecahan Senilai.
@@ -872,3 +872,271 @@ flowchart TD
 ## 18. Acuan audit AI
 
 Audit AI terhadap blueprint bab ini wajib menggunakan `ai-audit-reference.md` bersama `master-blueprint.md`. Audit harus menilai ketepatan materi, pedagogi, pretest dan routing, Full HTML inti, sesi latihan, asesmen, remediasi, transfer, UX, aksesibilitas, evidence, dan implementability LMS. Standar universal tidak boleh dipaksakan menjadi konten matematika yang tidak sesuai; penilaian domain harus tetap mengikuti materi final dan sumber kurikulum. Audit AI dilakukan setelah human approval dan tidak menggantikan review guru/ahli atau uji murid.
+
+
+
+## 19. Konsolidasi audit AI — spesifikasi kanonis dan pengganti bagian lama
+
+Bagian ini menjadi spesifikasi kanonis. Bila §5, §6, §14, §17, atau tabel/flowchart lama bertentangan dengan §19, gunakan §19. Bagian lama yang tidak bertentangan tetap menjadi detail aktivitas. Tidak ada artefak produksi dibuat melalui revisi ini.
+
+### 19.1 Struktur sesi final dan identitas kanonis
+
+| ID | Artefak | Bentuk | Status | Kompetensi/tujuan |
+|---|---|---|---|---|
+| S00 | Pretest prasyarat | HTML mandiri | Wajib semua murid | Profil kesiapan per Prerequisite ID |
+| SP1 | Penguatan makna pecahan | HTML mandiri | Kondisional | PRE-FRAC-01, PRE-FRAC-02 |
+| SP2 | Penguatan operasi dasar | HTML mandiri | Kondisional | PRE-NUM-01, PRE-NUM-02; PRE-NUM-03 bila diperlukan |
+| S01 | Full HTML inti | Satu HTML utuh | Wajib semua murid | SD01-EQUAL-WHOLE, SD01-EQUIV-VISUAL, SD01-EQUIV-NUMBERLINE, SD01-EQUIV-RULE, SD01-SIMPLIFY, SD01-EQUIV-JUSTIFY |
+| S02 | Latihan mandiri/penguatan | Satu sesi HTML atau H5P per artefak | Sesuai aturan latihan/assignment | Variasi seluruh skill inti |
+| S-FINAL | Final test bab | Sesi asesmen tersendiri | Wajib | Sampel semua skill target |
+| S-REMED | Remediasi spesifik | Sesi/aktivitas sesuai gap | Kondisional | Skill/error code yang belum lulus |
+| S-RETEST | Retest paralel | Sesi asesmen tersendiri atau bagian terkontrol S-REMED | Kondisional | Kompetensi yang diremediasi |
+| S-TRANSFER | Transfer dan refleksi | Sesi tersendiri atau segmen S02/S-FINAL yang ditandai | Wajib sebagai bukti transfer | Penerapan pada soal/representasi baru |
+
+**Pemetaan ID lama:** S00 Welcome menjadi orientasi internal S01; S01 Diagnostik lama digantikan S00 Pretest; S02A menjadi SP1; S02B menjadi SP2; S03–S09 menjadi segmen internal S01, bukan sesi HTML terpisah; S10 menjadi S02; S11 menjadi S-FINAL; S12 menjadi S-TRANSFER. ID lama tidak boleh dipakai sebagai Session ID baru.
+
+### 19.2 Peta pretest per kompetensi
+
+S00 diagnostik, bukan tes penguasaan materi inti. Enam butir berikut rancangan baru dan wajib ditelaah guru sebelum produksi.
+
+| Item ID | Prerequisite ID | Skill ID | Bentuk butir dan tugas | Kunci/indikator | Rute gap |
+|---|---|---|---|---|---|
+| PRE-01A | PRE-FRAC-01 | SD01-FRAC-MEANING | Pilih gambar 3/5 dengan lima bagian sama besar pada satu keseluruhan | Tiga dari lima bagian sama besar diarsir | SP1 |
+| PRE-01B | PRE-FRAC-01 | SD01-EQUAL-WHOLE | Bandingkan dua gambar; apakah arsiran dapat dibandingkan langsung bila keseluruhan berbeda ukuran? | Menyatakan perlu keseluruhan setara | SP1 |
+| PRE-02A | PRE-FRAC-02 | SD01-FRAC-MEANING | Pada 3/5, identifikasi pembilang/penyebut dan maknanya | 3 bagian diperhatikan; 5 jumlah bagian sama besar | SP1 |
+| PRE-02B | PRE-FRAC-02 | SD01-FRAC-MEANING | Cocokkan 2/4 dengan representasi empat bagian sama besar, dua dipilih | Representasi tepat | SP1 |
+| PRE-03 | PRE-NUM-01 | SD01-EQUIV-RULE | Hitung 2×3 dan 5×3 | 6 dan 15 | SP2 |
+| PRE-04 | PRE-NUM-02 | SD01-SIMPLIFY | Hitung 12÷4 dan 20÷4 | 3 dan 5 | SP2 |
+
+PRE-NUM-03 (faktor persekutuan) adalah prasyarat penguat, bukan gerbang otomatis; ukur melalui checkpoint S01/S02 bila diperlukan. Satu respons numerik PRE-03/PRE-04 hanya indikasi awal; jika salah, berikan dua latihan konfirmasi sebelum menetapkan gap stabil. Jangan gunakan waktu pengerjaan sebagai kriteria lulus utama.
+
+**Aturan diagnostik:**
+- PRE-01A/B dan PRE-02A/B dinilai per skill; satu kesalahan memicu probe konfirmasi, bukan label permanen.
+- PRE-03/PRE-04 yang salah memicu latihan konfirmasi SP2.
+- Gap konsep/notasi → SP1; gap operasi → SP2; dua gap → SP1 lalu SP2.
+- Evidence tidak cukup → insufficient_evidence dan probe/review, bukan auto-pass atau auto-fail.
+- Kriteria per skill berbasis respons dan probe, bukan persentase total universal.
+- Pretest tidak menetapkan mastery bab atau nilai akhir.
+
+### 19.3 Kontrak kompetensi, evidence, dan mastery
+
+| Skill ID | Evidence minimum | Kesalahan yang dibedakan | Aturan keputusan desain |
+|---|---|---|---|
+| SD01-FRAC-MEANING | Identifikasi bagian sama besar dan makna pembilang/penyebut pada dua representasi | Salah keseluruhan; tertukar pembilang/penyebut | Bukti pada representasi dan notasi |
+| SD01-EQUAL-WHOLE | Menjelaskan mengapa keseluruhan pembanding harus setara | Membandingkan jumlah potongan tanpa ukuran keseluruhan | Penjelasan kesetaraan unit |
+| SD01-EQUIV-VISUAL | Membuat/membandingkan dua model pita dengan panjang arsiran sama | Bagian tidak sama besar; arsiran tidak sesuai | Representasi tepat dan alasan |
+| SD01-EQUIV-NUMBERLINE | Menempatkan pasangan senilai pada koordinat sama | Skala interval salah; marker berbeda posisi | Dua pasangan berbeda |
+| SD01-EQUIV-RULE | Membuat pecahan senilai dengan faktor sama | Hanya satu komponen diubah; faktor berbeda | Dua variasi benar dan alasan |
+| SD01-SIMPLIFY | Menyederhanakan sampai paling sederhana dan memeriksa balik | Pembagi berbeda; pembagian salah; berhenti terlalu cepat | Dua variasi benar termasuk cek faktor |
+| SD01-EQUIV-JUSTIFY | Mengidentifikasi kesalahan, memberi alasan, memperbaiki | Hasil benar tanpa alasan | Rubrik identifikasi-alasan-perbaikan |
+| SD01-TKA-MODEL | Bila konteks digunakan: pertanyaan, data, relasi/model | Salah memahami pertanyaan/data | Hanya untuk butir konteks tervalidasi |
+
+Status evidence: not_assessed, insufficient_evidence, developing, demonstrated, needs_review. LMS menetapkan mastery lintas sesi. Satu checkpoint benar tidak otomatis menjadikan skill mastered. Kelulusan S01 berarti rangkaian inti selesai dan evidence checkpoint terpenuhi; mastery final menunggu S-FINAL/transfer.
+
+### 19.4 S01 Full HTML — satu sesi, beberapa segmen internal
+
+Semua murid wajib menyelesaikan S01. Segmen berikut adalah scene internal, bukan Session ID terpisah:
+1. Orientasi “Laboratorium Pecahan” dan tantangan 1/2 dibanding 2/4.
+2. Makna keseluruhan, bagian sama besar, pembilang, penyebut.
+3. Model pita dan alasan keseluruhan harus sama.
+4. Pecahan senilai pada garis bilangan.
+5. Membuat pecahan senilai dengan faktor sama.
+6. Menyederhanakan dan memeriksa balik.
+7. Analisis kesalahan dan konteks hanya bila butir konteks lolos telaah.
+8. Praktik terbimbing terpadu dengan bantuan berkurang.
+9. Ringkasan, refleksi, dan pengiriman evidence.
+
+Three-Step untuk bab ini: SIAPKAN (keseluruhan, notasi, faktor), KERJAKAN (operasi sama pada pembilang dan penyebut), SELESAIKAN (tulis hasil dan periksa kesetaraan). Aktivitas visual tidak dipaksa memakai format soal cerita.
+
+~~~mermaid
+flowchart TD
+ A["LMS launch S01"] --> B["Orientasi dan tantangan 1/2 vs 2/4"]
+ B --> C["Konsep: keseluruhan dan bagian sama besar"]
+ C --> D["Checkpoint makna pecahan"]
+ D --> E{"Bukti cukup?"}
+ E -->|"Tidak"| F["Feedback + visual alternatif + probe"]
+ F --> D
+ E -->|"Ya"| G["Lab pita: bandingkan arsiran"]
+ G --> H["Checkpoint representasi visual"]
+ H --> I{"Model dan alasan tepat?"}
+ I -->|"Tidak"| J["Hint keseluruhan/bagian + representasi alternatif"]
+ J --> G
+ I -->|"Ya"| K["Garis bilangan"]
+ K --> L["Membuat pecahan senilai: faktor sama"]
+ L --> M["Menyederhanakan dan memeriksa balik"]
+ M --> N["Analisis kesalahan/konteks bila relevan"]
+ N --> O["Praktik terpadu dengan bantuan berkurang"]
+ O --> P{"Rubrik sesi terpenuhi?"}
+ P -->|"Tidak"| Q["Feedback sesuai error code + ulang segmen"]
+ Q --> O
+ P -->|"Ya"| R["Ringkasan dan refleksi"]
+ R --> S["Kirim evidence per Skill ID ke LMS"]
+~~~
+
+### 19.5 Flowchart S00 dan sesi prasyarat
+
+**S00 Pretest**
+~~~mermaid
+flowchart TD
+ A["LMS launch S00"] --> B["Muat enam butir diagnostik"]
+ B --> C["Murid menjawab"]
+ C --> D["Validasi respons dan simpan attempt"]
+ D --> E{"Masih ada butir?"}
+ E -->|"Ya"| C
+ E -->|"Tidak"| F["Kirim evidence per Prerequisite ID/Skill ID"]
+ F --> G["LMS evaluasi evidence/probe"]
+ G --> H{"Evidence cukup?"}
+ H -->|"Tidak"| I["Probe konfirmasi/review guru"]
+ H -->|"Ya"| J{"Kelompok prasyarat siap?"}
+ I --> G
+ J -->|"Semua siap"| K["Unlock S01"]
+ J -->|"Gap konsep"| L["Unlock SP1"]
+ J -->|"Gap operasi"| M["Unlock SP2"]
+ J -->|"Gap konsep + operasi"| L
+ L --> N["SP1 selesai; kirim evidence"]
+ N --> O{"Gap operasi tersisa?"}
+ O -->|"Ya"| M
+ O -->|"Tidak"| K
+ M --> P["SP2 selesai; kirim evidence"]
+ P --> Q{"Evidence cukup?"}
+ Q -->|"Tidak"| I
+ Q -->|"Ya"| K
+~~~
+
+SP1 mengajarkan keseluruhan, bagian sama besar, pembilang/penyebut dan membandingkan representasi; lulus setelah probe pada representasi berbeda. SP2 melatih perkalian/pembagian yang dibutuhkan saja; gunakan dua item konfirmasi untuk operasi yang gagal. PRE-NUM-03 dapat ditambahkan sebagai latihan faktor persekutuan. Jangan mengulang prasyarat yang telah terbukti siap.
+
+### 19.6 S02 latihan mandiri/H5P
+
+S02 adalah unit sesi untuk satu set latihan; setiap paket H5P mandiri memiliki Activity ID dan flowchart sendiri. Aktivitas yang tersedia:
+- ACT-VIS-01 manipulasi pita (HTML native, visual presisi);
+- ACT-NL-01 garis bilangan (HTML native, skala deterministik);
+- ACT-RULE-01 membuat pecahan senilai;
+- ACT-SIMP-01 penyederhanaan;
+- ACT-ERR-01 detektif kesalahan dengan rubrik identifikasi-alasan-perbaikan.
+
+H5P tidak otomatis dipilih. Content type dan xAPI harus diverifikasi pada runtime Cadas. Bila reasoning/multi-step tidak tersedia, gunakan HTML native.
+
+~~~mermaid
+flowchart TD
+ A["LMS launch aktivitas S02"] --> B["Muat aktivitas dan versi rubrik"]
+ B --> C["Murid mencoba"]
+ C --> D["Validasi respons"]
+ D --> E{"Kriteria aktivitas terpenuhi?"}
+ E -->|"Tidak"| F["Feedback dan hint bertahap"]
+ F --> C
+ E -->|"Ya"| G["Simpan evidence dan attempt"]
+ G --> H["Kirim completion/evidence ke LMS"]
+ H --> I["LMS tentukan aktivitas berikut"]
+~~~
+
+Setiap Activity ID wajib memiliki variasi soal, kunci, alternatif jawaban, error code, hint, dan evidence. Flowchart rinci pada §15 adalah detail interaksi, bukan pengganti flowchart sesi mandiri.
+
+### 19.7 Final test, rubrik, dan aturan kelulusan
+
+S-FINAL berisi 10 butir baru, tidak menyalin contoh/checkpoint secara persis. Seluruh item perlu telaah guru dan verifikasi kunci sebelum digunakan.
+
+| Item | Target skill | Tugas baru | Kunci/indikator |
+|---|---|---|---|
+| FT-01 | FRAC-MEANING, EQUAL-WHOLE | Pilih representasi 2/3 dari tiga gambar dengan keseluruhan sama | 3 bagian sama besar, 2 diarsir |
+| FT-02 | EQUAL-WHOLE, EQUIV-VISUAL | Dua pita tidak sama panjang; jelaskan mengapa jumlah arsiran saja tidak cukup | Keseluruhan/unit pembanding harus setara |
+| FT-03 | EQUIV-VISUAL | Pasangkan 3/6 dengan representasi pita senilai | 3/6 = 1/2 |
+| FT-04 | EQUIV-NUMBERLINE | Tempatkan 2/5 dan 4/10 pada garis 0–1 | Kedua marker pada 0,4 |
+| FT-05 | EQUIV-RULE | Buat pecahan senilai 3/7 dengan penyebut 28 | 12/28; faktor 4 |
+| FT-06 | EQUIV-RULE | Lengkapi 4/9 = ?/27 dan jelaskan faktor | 12; faktor 3 |
+| FT-07 | SIMPLIFY | Sederhanakan 18/24 dan tunjukkan faktor | 3/4; bagi 6 |
+| FT-08 | SIMPLIFY | Sederhanakan 21/35 dan periksa balik | 3/5; bagi 7; 3/5 × 7/7 = 21/35 |
+| FT-09 | EQUIV-JUSTIFY | Koreksi “3/8 = 3/16 karena penyebut dikali 2” | Salah; hasil yang benar 6/16 |
+| FT-10 | EQUIV-JUSTIFY/transfer | Uji klaim tambah 2 pada pembilang dan penyebut dengan 1/2 | 3/4 tidak senilai dengan 1/2 |
+
+**Rubrik proses 0–2:** representasi/model; strategi/prosedur; alasan/pemeriksaan; final answer. Nilai 0 = salah/tidak ada, 1 = sebagian tepat, 2 = tepat dan lengkap. Komponen yang tidak relevan diberi N/A dengan alasan. Rubrik per item dapat menghilangkan komponen yang memang tidak diukur.
+
+Tidak ada persentase total universal. Skill kritis memerlukan evidence memadai pada sekurangnya dua kesempatan/representasi di S01, S02, dan S-FINAL. S-FINAL menguji setiap skill target; satu item benar tidak menjadi satu-satunya bukti mastery. Bila evidence hanya satu, status insufficient_evidence dan LMS meminta butir paralel/review. Skor agregat tidak mengompensasi kegagalan skill kritis. Mastery ditetapkan LMS dan dapat ditinjau guru.
+
+### 19.8 Remediasi dan retest
+
+| Error code | Diagnosis | Remediasi | Retest paralel |
+|---|---|---|---|
+| ERR-WHOLE | Keseluruhan tidak setara | Visual pita dengan unit sama | Model baru dengan unit setara |
+| ERR-EQUAL-PARTS | Bagian tidak sama besar | Partisi ulang satu keseluruhan | Gambar baru |
+| ERR-NOTATION | Pembilang/penyebut tertukar | Label total bagian dan bagian dipilih | Cocokkan notasi baru |
+| ERR-FACTOR | Faktor berbeda | Transformasi sinkron | Pecahan baru |
+| ERR-MULTIPLY | Perkalian salah | Latihan fakta terkait | Pasangan perkalian baru |
+| ERR-DIVIDE | Pembagian salah | Kelompok sama dan cek balik | Pembagian baru |
+| ERR-SIMPLIFY | Belum paling sederhana | Faktor persekutuan/FPB | Pecahan baru |
+| ERR-NUMBERLINE | Posisi interval salah | Titik acuan dan interval | Pasangan baru |
+| ERR-JUSTIFY | Alasan tidak memadai | Sentence frame dan model pita | Jelaskan pasangan baru |
+| ERR-MODEL | Salah memahami konteks | Pertanyaan-data-hubungan | Butir konteks tervalidasi baru |
+
+~~~mermaid
+flowchart TD
+ A["LMS menerima gap Skill ID/Error Code"] --> B["Pilih remediasi spesifik"]
+ B --> C["Representasi/penjelasan alternatif"]
+ C --> D["Latihan dengan hint bertahap"]
+ D --> E["Retest paralel"]
+ E --> F{"Evidence memenuhi rule?"}
+ F -->|"Ya"| G["Kirim evidence; LMS perbarui status"]
+ F -->|"Tidak"| H["needs_review + dukungan guru"]
+ H --> I["Pilih dukungan berikut"]
+ I --> B
+~~~
+
+Setelah dua siklus remediasi tanpa bukti kemajuan pada skill sama, hentikan pengulangan identik, tandai needs_review dan tawarkan dukungan guru/representasi alternatif. Angka dua adalah batas dukungan awal pilot, bukan ambang mastery.
+
+### 19.9 Traceability sumber → kompetensi → sesi → evidence
+
+| Sumber materi final | Unsur sumber | Skill ID | Sesi/aktivitas | Evidence |
+|---|---|---|---|---|
+| §1 | Makna pecahan, keseluruhan, bagian sama besar, pembilang/penyebut | FRAC-MEANING, EQUAL-WHOLE | S00, SP1, S01 | PRE-01A/B, PRE-02A/B, FT-01/02 |
+| §2 | Definisi senilai, pita 1/2 = 2/4 | EQUIV-VISUAL, EQUIV-JUSTIFY | S01, ACT-VIS-01 | Checkpoint visual, FT-03 |
+| §3 | Membuat pecahan senilai, faktor sama | EQUIV-RULE | S01, ACT-RULE-01 | Checkpoint, FT-05/06 |
+| §4 | Menyederhanakan | SIMPLIFY | S01, ACT-SIMP-01 | Checkpoint, FT-07/08 |
+| §5 contoh 1 | Membaca dua model | EQUIV-VISUAL, EQUIV-JUSTIFY | S01 | Praktik terpandu |
+| §5 contoh 2 | Mencari pecahan senilai | EQUIV-RULE | S01 | Praktik terpandu |
+| §5 contoh 3 | Memeriksa dua pecahan | EQUIV-JUSTIFY | S01, ACT-ERR-01 | Rubrik alasan, FT-09 |
+| §5 contoh 4 | Angka hilang | EQUIV-RULE | S01 | Checkpoint, FT-06 |
+| §6 latihan 1–6 | Isian, pembuktian, simplifikasi, model, analisis kesalahan | Skill per item | S02 | Latihan; tidak disalin persis ke final |
+| §7 | Remediasi prasyarat/prosedur | Skill terkait | SP1, SP2, S-REMED | Retest paralel |
+| §8 | Gerbang PASS | Skill inti | S01/S-FINAL | Rule per skill |
+| §9 | Three-Step, FPB, hasil kali silang sebagai pemeriksaan | EQUIV-RULE, SIMPLIFY | S01 | Checkpoint prosedur/alasan |
+| §10 | Tantangan transfer | EQUIV-RULE, EQUIV-JUSTIFY | S-TRANSFER | FT-10 dan variasi transfer |
+
+Nomor bagian merujuk materi final 01-pecahan-senilai.md. Latihan 1–6 dipetakan per jenis kompetensi; sebelum produksi setiap butir memperoleh Item ID, kunci, dan rubrik di dalam blueprint. Butir final di atas adalah rancangan baru, bukan kutipan materi sumber.
+
+### 19.10 Kontrak event, keamanan, dan aksesibilitas
+
+Event minimum: event_id, learner_session_ref, chapter_id/version, session_id, attempt_id, activity_id, skill_id, artifact_version, rubric_version, response/response_ref, correctness/score bila relevan, error_code, hint_count, step_status, started_at, submitted_at, completion_state.
+
+Aturan:
+- server memverifikasi ownership dan launch token berumur pendek; jangan percaya learner_id/role dari payload client;
+- event_id/idempotency key mencegah submit ganda;
+- retry membuat attempt baru dan tidak menimpa histori;
+- payload divalidasi skema/ukuran dan teks bebas disanitasi;
+- evidence terikat ke versi artefak/rubrik;
+- data murid diminimalkan, akses dibatasi, retensi/penghapusan ditetapkan, dan data sensitif anak tidak dikirim ke AI yang belum disetujui;
+- keputusan mastery dapat ditinjau guru; AI bukan penentu tunggal.
+
+**Accessibility acceptance — NOT VERIFIED sampai diuji runtime:**
+- keyboard operable dan fokus terlihat;
+- heading, label, instruksi, dan error terhubung secara programatik;
+- kontras sesuai target WCAG yang ditetapkan tim;
+- visual bermakna memiliki teks alternatif/deskripsi;
+- video memiliki caption dan transkrip;
+- informasi tidak bergantung pada warna;
+- animasi menghormati reduced motion dan dapat dihentikan;
+- drag mempunyai alternatif tap/tombol;
+- layout mendukung layar kecil dan zoom;
+- state loading, error, offline, retry, dan sinkronisasi jelas.
+
+### 19.11 Keputusan domain dan batas klaim
+- Materi sumber tidak menyediakan soal konteks eksplisit yang cukup untuk mengunci modul Question Detective. SD01-TKA-MODEL kondisional; soal konteks baru harus diberi label pengembangan dan ditelaah guru/ahli.
+- S01 dirancang sebagai satu Full HTML pada level blueprint; belum dibuat dan belum diuji.
+- H5P content type dan xAPI belum diverifikasi terhadap runtime Cadas.
+- Caption/transkrip, keyboard, screen reader, kontras, reduced motion adalah acceptance criteria desain, belum bukti accessibility PASS.
+- Final test 10 butir memerlukan telaah guru/ahli dan pemeriksaan item-level.
+- Uji murid, efektivitas belajar, dan runtime belum dilakukan.
+
+### 19.12 Status dan tindak lanjut
+- Human approval untuk blueprint v0.3 telah diberikan.
+- Revisi substantif ini adalah blueprint v0.4 dan tetap CHANGES_REQUESTED sampai pemilik meninjau dan menyatakan approved.
+- Produksi turunan tetap terkunci.
+- Setelah approval baru, audit AI ulang pada SHA yang disetujui; review guru/ahli dan uji runtime tetap terpisah.
