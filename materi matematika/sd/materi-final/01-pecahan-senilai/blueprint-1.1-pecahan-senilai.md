@@ -213,7 +213,7 @@ flowchart TD
 
 | ID | Prompt dan jawaban benar | Respons salah yang diprediksi | Feedback/hint |
 |---|---|---|---|
-| EX-W01 | Bandingkan 1/2 dan 2/4 pada pita whole sama; arsiran sama panjang, jadi senilai | Menganggap jumlah partisi berbeda berarti nilai berbeda | Overlay pita; tunjukkan pembagian ulang whole yang sama |
+| EX-W01 | Bandingkan 2/6 dan 1/3 pada pita whole sama; arsiran sama panjang, jadi senilai | Menganggap jumlah partisi berbeda berarti nilai berbeda | Overlay pita; tunjukkan pembagian ulang whole yang sama |
 | EX-W02 | Buat pecahan senilai dengan 2/5 memakai faktor 4: 2×4=8 dan 5×4=20; hasil 8/20 | 8/15 | “Pembilang memakai ×4 tetapi penyebut ×3. Faktor harus sama. Hitung 5×4.” |
 | EX-W03 | Sederhanakan 12/18: bagi keduanya dengan 6 → 2/3; FPB(2,3)=1 | Berhenti pada 6/9 | “6/9 masih dapat dibagi 3. Kesetaraan belum membuktikan paling sederhana.” |
 | EX-W04 | Dua pita berbeda panjang 12 cm dan 20 cm masing-masing 1/2 diarsir: 6 cm vs 10 cm | “Sama karena keduanya 1/2” | “Proporsi sama; ukuran whole berbeda. Hitung bagian absolut.” |
@@ -230,7 +230,7 @@ Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedb
 | CP-04 | Lengkapi 5/12 = ?/36 | 15; faktor ×3 |
 | CP-05 | Tempatkan 3/8 dan 6/16 pada garis 0–1 | Titik sama |
 | CP-06 | Sederhanakan 15/25 sampai paling sederhana | 3/5; bagi dengan 5; FPB(3,5)=1 |
-| CP-07 | Koreksi klaim 3/8 = 9/20 | Tidak senilai; faktor tidak sama; benar 20/44 |
+| CP-07 | Koreksi klaim 3/8 = 9/20 | Tidak senilai; faktor tidak sama; benar 9/24 |
 | CP-08 | Konteks: 2/3 dari pita 9 m; tentukan panjang bagian | 6 m |
 | CP-09 | Pilih metode untuk memeriksa 5/6 = 15/18 dan jelaskan | Kalikan atas/bawah dengan 3 atau model ekuivalen |
 
@@ -269,16 +269,16 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 |---|---|---|---|---|
 | FT-01 | FRAC-MEANING | Model baru: 7 bagian sama besar, 4 diarsir. Tulis pecahan dan makna penyebut | Terstruktur | 4/7; penyebut 7 adalah jumlah bagian sama besar |
 | FT-02 | EQUIV-VISUAL | Pilih pecahan senilai dengan 3/4: 6/8, 6/10, 9/16 | PG | 6/8 |
-| FT-03 | EQUIV-VISUAL | “Pecahan mana yang senilai dengan 4/8?” Opsi: 1/2, 2/3, 3/5 | PG + alasan singkat | 1/2 |
+| FT-03 | EQUIV-VISUAL | “Pecahan mana yang senilai dengan 6/9?” Opsi: 2/3, 3/4, 4/5 | PG + alasan singkat | 2/3 |
 | FT-04 | EQUIV-NUMBERLINE | Pada garis 0–1, tandai 5/10 dan 1/2; jelaskan relasinya | Interaktif + alasan | Titik sama pada 0,5 |
 | FT-05 | EQUIV-RULE | Lengkapi 7/10 = ?/50 dan tunjukkan transformasi | Isian + proses | 35; ×5 atas dan bawah |
-| FT-06 | EQUIV-RULE | Bentuk pecahan senilai dengan 5/11 menggunakan faktor 4 | Isian + proses | 9/24 |
+| FT-06 | EQUIV-RULE | Bentuk pecahan senilai dengan 5/11 menggunakan faktor 4 | Isian + proses | 20/44 |
 | FT-07 | SIMPLIFY | Sederhanakan 21/28 sampai paling sederhana; jelaskan faktor | Isian + alasan | 3/4; bagi 7; FPB(3,4)=1 |
 | FT-08 | SIMPLIFY | Apakah 16/24 sudah paling sederhana? Jika tidak, sederhanakan | Isian + alasan | Tidak; 2/3 setelah dibagi 8; FPB(2,3)=1 |
 | FT-09 | EQUIV-JUSTIFY | Murid menyatakan 4/10 = 8/20 karena atas dan bawah dikali 2. Nilai klaim | Uraian singkat | Klaim benar; transformasi faktor sama |
 | FT-10 | EQUIV-JUSTIFY | Apakah 5/14 dan 10/21 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 5×21 ≠ 14×10 |
 | FT-11 | EQUAL-WHOLE | Dua papan panjang 18 cm dan 30 cm. Masing-masing 1/3 ditandai. Apakah panjang tanda pasti sama? | PG + alasan | Pasti berbeda: 6 cm dan 10 cm |
-| FT-12 | EQUAL-WHOLE | Dua tangki berbeda kapasitas, masing-masing terisi 2/3. Kapasitas tidak dicantumkan. Apakah volume air sama? | PG + alasan | Tidak dapat ditentukan; perlu kapasitas total |
+| FT-12 | EQUAL-WHOLE | Dua tangki berbeda kapasitas, masing-masing terisi 5/11. Kapasitas tidak dicantumkan. Apakah volume air sama? | PG + alasan | Tidak dapat ditentukan; perlu kapasitas total |
 | FT-13 | TKA-MODEL | Pita 45 m dipakai 7/9. Tentukan panjang yang dipakai dan tunjukkan model | Konteks terstruktur | 35 m; 7/9 × 45 |
 | FT-14 | EQUIV-TRANSFER | Tiga kartu pecahan 7/13, 14/26, 21/39 dalam pola titik pada grid baru; pilih kartu bernilai sama dan jelaskan faktor | Klasifikasi + alasan | Ketiganya senilai; 14/26 = 7/13 ×2; 21/39 = 7/13 ×3 |
 | FT-15 | EQUIV-TRANSFER | Diberi 5/13 dan 15/39 pada papan skor; pilih strategi efisien untuk membuktikan kesetaraan dan tunjukkan | Strategi + proses | Kalikan pembilang/penyebut 5/13 dengan 3 atau sederhanakan 15/39 dengan 3 |
