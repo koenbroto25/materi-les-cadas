@@ -224,3 +224,109 @@ Acceptance mencakup keyboard/focus, label dan heading semantik, kontras, teks al
 
 ### 13.6 Batas klaim
 Ini tetap rekomendasi desain. Belum ada implementasi routing, manifest schema, API, database, H5P runtime, atau accessibility yang diuji/diubah. Tidak ada migration, provisioning, atau deployment yang diizinkan.
+
+
+## 14. Mathematical Performance Analytics (MPA) — rekomendasi LMS
+
+**Status:** DESIGN INPUT. Belum diimplementasikan, belum diuji pada runtime LMS, dan bukan izin migration/deployment.
+
+MPA adalah analitik diagnostik Matematika untuk membantu guru memetakan kemampuan dari evidence pengerjaan item. MPA bukan stopwatch kompetisi, bukan nilai kemampuan tunggal, dan bukan pengganti keputusan pedagogis guru.
+
+### 14.1 Pemisahan otoritas
+
+| Field | Sumber otoritatif | Dapat diubah siswa |
+|---|---|---|
+| item_difficulty | Item bank/blueprint disetujui | Tidak |
+| cognitive_level | Pemetaan item ke kerangka TKA | Tidak |
+| target_time_sec | Profil item oleh penyusun sesuai acuan-tka-mat.md | Tidak |
+| actual_time_ms | Event runtime tervalidasi LMS | Tidak |
+| is_correct/score | Evaluator/rubrik berversi | Tidak |
+| process/strategy evidence | Respons/aktivitas yang dinilai dengan rubrik | Evidence berasal dari siswa; penilaiannya terotorisasi |
+| teacher_interpretation | Guru | Guru berizin, dengan audit trail |
+
+### 14.2 Metadata item Matematika
+
+Setiap item yang dianalisis minimal memuat:
+- item_id, item_version, chapter_id, chapter_version;
+- skill_ids[], prerequisite_ids[];
+- tka_applicability, tka_element, tka_sub_element;
+- cognitive_level: knowing / applying / reasoning / not_mapped;
+- item_difficulty: easy / medium / hard / not_calibrated;
+- difficulty_rationale, review_status;
+- target_time_sec atau null;
+- response_format, scoring_rubric_version;
+- timing_policy_id, source_ref, source_verified_at.
+
+Difficulty tidak boleh diprediksi dari cognitive_level saja. Item not_calibrated belum boleh diberi target waktu otomatis.
+
+### 14.3 Event waktu dan respons
+
+Event minimal:
+- event_id, attempt_id, learner_ref;
+- item_id, item_version, session_id, artifact_version;
+- presented_at, first_interaction_at, submitted_at;
+- active_time_ms dan elapsed_time_ms bila dapat dibedakan;
+- pause_duration_ms, idle_duration_ms, visibility_change_count bila tersedia;
+- answer_revision_count;
+- response_status: answered / skipped / timeout / abandoned;
+- is_correct, score, error_code;
+- hint_count, process_evidence_ref, strategy_evidence_ref;
+- timing_quality: valid / suspect_idle / interrupted / incomplete / not_available;
+- client_event_time, server_received_at, idempotency_key.
+
+Server memvalidasi ownership, urutan event, rentang waktu, duplikasi, versi item, dan konsistensi submit. Jangan menyamakan elapsed time dengan active thinking time ketika tab idle, siswa meninggalkan halaman, atau jaringan terputus. Jika active time tidak dapat diukur andal, simpan elapsed time dengan quality flag dan jangan jadikan dasar diagnosis tunggal.
+
+### 14.4 Indikator laporan guru
+
+Tampilkan terpisah:
+1. Accuracy per Skill ID dan kategori item.
+2. Waktu aktif/elapsed beserta quality flag.
+3. Median, mean, distribusi/persentil dan jumlah sampel.
+4. Persentase item selesai dalam target (target attainment).
+5. Error code/miskonsepsi dan bantuan/hint.
+6. Strategy/process evidence jika tersedia dan dapat dinilai.
+7. Konsistensi antar-attempt dan item paralel.
+8. Perbandingan pretest → latihan → final test pada Skill ID sama.
+9. Pola benar-cepat, benar-lambat, salah-cepat, salah-lambat.
+10. Rekomendasi tindak lanjut yang ditinjau guru, bukan diagnosis otomatis.
+
+Tampilkan sample_size. Jangan membuat median/persentil atau klaim pola jika sampel terlalu kecil. Jangan membuat ranking publik siswa.
+
+### 14.5 Matriks interpretasi diagnostik
+
+| Pola evidence | Saran untuk guru |
+|---|---|
+| Akurasi rendah, waktu singkat | Periksa tebakan, pemahaman stimulus, miskonsepsi atau strategi terlalu dini |
+| Akurasi rendah, waktu lama | Periksa prasyarat, konsep, representasi, dan pemodelan |
+| Akurasi tinggi, waktu lama | Periksa kelancaran prosedur, strategi, keraguan, atau pemeriksaan berulang |
+| Akurasi tinggi, waktu sesuai target | Evidence positif; cek konsistensi dan transfer |
+| Waktu ekstrem, correctness apa pun | Periksa skip, timestamp, idle, atau gangguan; jangan langsung simpulkan |
+| Timing quality tidak valid | Keluarkan dari analisis speed; evidence jawaban masih dapat dipakai bila valid |
+
+Kecepatan tidak menggantikan mastery. Mastery tetap mengikuti kriteria Skill ID dan rubrik blueprint. MPA menambah evidence diagnostik dan rekomendasi tindak lanjut untuk guru.
+
+### 14.6 Kontrak latihan akhir, ujian bab, dan simulasi TKA
+
+- Final exercise dan chapter examination Matematika harus memuat jumlah item, distribusi difficulty, distribusi cognitive level, elemen/sub-elemen, format respons, total target waktu item, alokasi waktu ujian, dan review reserve bila ditetapkan.
+- Simulasi TKA memilih profil tahun/jenjang dari acuan-tka-mat.md; jangan hardcode satu tahun untuk masa mendatang.
+- Target 60/90/120 detik adalah target internal per item Easy/Medium/Hard setelah item dikalibrasi, bukan batas resmi TKA dan bukan batas pemutusan siswa saat belajar.
+- Profil TKA SD/SMP 2026: 30 butir Matematika dan Numerasi dalam 75 menit; rata-rata alokasi 150 detik/butir. Ini berlaku hanya untuk profil 2026 yang dirujuk, bukan aturan permanen.
+- Actual student time dikumpulkan sebagai data laporan guru. LMS tidak mengganti kategori item berdasarkan waktu siswa.
+- Learning mode dapat tanpa tekanan waktu. Performance/simulation mode dapat mengaktifkan timer sesuai profil paket.
+- Siswa dapat meninjau/mengubah respons sebelum submit sesuai aturan mode. Review reserve ditentukan pada level paket, tidak dipaksakan sebagai pengurangan target tiap item.
+
+### 14.7 Acceptance criteria MPA
+
+- [ ] Metadata item tervalidasi dan berversi.
+- [ ] cognitive_level dan item_difficulty independen.
+- [ ] not_calibrated tidak mendapat target waktu otomatis.
+- [ ] Target vs actual dihitung dari policy dan event valid.
+- [ ] Active time tidak disamakan dengan elapsed time saat idle/interrupted.
+- [ ] Submit, pause, resume, revisi, timeout, abandoned ditangani.
+- [ ] Event idempotent dan server-validated.
+- [ ] Laporan menunjukkan sample size dan quality flag.
+- [ ] Akurasi, waktu, strategi, konsistensi terpisah.
+- [ ] Guru dapat melihat bukti per Skill ID.
+- [ ] Tidak ada auto-fail atau auto-mastery berdasarkan speed.
+- [ ] Akses, retensi, minimisasi data, dan audit trail ditetapkan.
+- [ ] Runtime, security, dan usability diuji sebelum klaim implemented.
