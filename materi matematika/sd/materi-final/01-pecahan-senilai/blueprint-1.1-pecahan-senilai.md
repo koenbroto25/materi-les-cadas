@@ -1255,7 +1255,7 @@ Aturan: server memverifikasi ownership dan launch token berumur pendek; event_id
 
 ---
 
-## 20. Kontrak TKA SD, coverage matrix, timing, dan traceability — FINAL DRAFT v0.6
+## 20. Kontrak TKA SD, coverage matrix, timing, dan traceability — FINAL DRAFT v0.7
 
 Bagian ini menerjemahkan §13 pada `master-blueprint-mat.md` menjadi rancangan operasional khusus Pecahan Senilai. Bagian ini wajib dibaca bersama §19. Tidak ada klaim bahwa blueprint atau item ini merupakan soal resmi TKA; seluruh item FT/PR yang ditulis Les Cadas adalah item orisinal untuk latihan/asesmen internal.
 
@@ -1398,7 +1398,7 @@ Blueprint tidak boleh diajukan sebagai FINAL/APPROVED sampai:
 
 ### 20.10 Status setelah revisi
 
-- Blueprint v0.6 adalah revisi desain dan belum memperoleh approval ulang.
+- Blueprint v0.7 adalah revisi desain dan belum memperoleh approval ulang.
 - Analisis cakupan TKA didukung kerangka resmi yang diperiksa; frekuensi kemunculan submateri tetap NOT VERIFIED.
 - Item FT dan PR adalah rancangan orisinal Les Cadas; belum diuji pada murid dan belum dikalibrasi.
 - Brief visual telah dipetakan; aset belum diproduksi atau diverifikasi.
