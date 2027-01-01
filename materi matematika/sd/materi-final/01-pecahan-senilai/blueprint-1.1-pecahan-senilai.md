@@ -366,12 +366,26 @@ LMS menggunakan empat status dari Master Blueprint Matematika: SIAP, HAMPIR SIAP
 
 | Item ID | Fungsi/prompt | Kunci/evidence | Feedback |
 |---|---|---|---|
+| SP1-CF-MEAN-01 | Probe konfirmasi: identifikasi 5/8 pada model baru. | Lima dari delapan bagian sama besar. | Salah → gap makna terkonfirmasi; benar → keluar untuk skill ini. |
+| SP1-CF-WHOLE-01 | Diberi tabel dua benda dengan ukuran whole 18 cm dan 30 cm, keduanya 1/3 ditandai. Pilih kolom whole, proporsi, dan panjang bagian; jelaskan hubungan antar kolom. | Whole 18/30 cm; proporsi 1/3; bagian 6/10 cm. Whole lebih besar menghasilkan bagian absolut lebih besar pada proporsi sama. | Salah mengidentifikasi kolom/relasi → gap whole terkonfirmasi. |
+| SP1-TEACH-MEAN-01 | Tandai whole dan identifikasi pembilang/penyebut pada model 6/11. | 6 dipilih, 11 bagian total sama besar. | ERR-NOTATION: penyebut menghitung semua bagian sama besar; pembilang menghitung bagian dipilih. |
+| SP1-TEACH-WHOLE-01 | Bandingkan dua pita berbeda panjang, keduanya 1/2; pita 12 cm dan 20 cm. | Bagian arsiran 6 cm dan 10 cm; pasti berbeda. | ERR-WHOLE-MISMATCH: proporsi sama tidak berarti panjang absolut sama. |
+| SP1-RT-MEAN-01 | Representasikan 3/8 pada pita baru dan jelaskan. | 3 dari 8 bagian sama besar. | Lulus jika model dan penjelasan benar. |
+| SP1-RT-WHOLE-01 | Dua wadah berkapasitas 25 L dan 45 L masing-masing terisi 1/5; bandingkan isi. | 5 L dan 9 L; pasti berbeda. | Lulus jika membedakan proporsi dan jumlah absolut. |
+
+Feedback ladder SP1: (1) tandai satu whole; (2) hitung seluruh bagian sama besar; (3) identifikasi bagian dipilih; (4) untuk perbandingan absolut, cari ukuran whole. Siklus kedua harus memakai stimulus/angka berbeda. Maksimum dua siklus instruksional per skill; sesudahnya NEEDS_REVIEW, bukan retry identik.
+
+### 6.2 SP2 — operasi dasar
+
+| Item ID | Fungsi/prompt | Kunci/evidence | Feedback |
+|---|---|---|---|
 | SP2-TEACH-M01 | Gunakan array 5 baris × 4 kolom. Hitung 5 × 4 dengan lima kelompok berisi empat; tulis hasil dan jelaskan array. | 20; lima kelompok berisi empat. | ERR-MULTIPLY: periksa jumlah kelompok dan isi tiap kelompok. |
 | SP2-TEACH-D01 | Ada 40 benda dibagi sama rata ke dalam 5 kelompok. Berapa benda tiap kelompok? Verifikasi dengan perkalian balik. | 40÷5=8; cek 8×5=40. | ERR-DIVIDE: gunakan kelompok sama banyak dan cek balik. |
 | SP2-RT-M01 | Susun 15 titik menjadi 3 kelompok sama banyak. Berapa titik tiap kelompok? Nyatakan perkalian yang sesuai. | 15÷3=5; 3×5=15. | ERR-MULTIPLY: periksa relasi kelompok dan hasil. |
 | SP2-RT-D01 | Hitung 24÷4 dengan membagi 24 benda menjadi 4 kelompok sama banyak; verifikasi dengan perkalian balik. | 24÷4=6; cek 6×4=24. | ERR-DIVIDE: periksa jumlah kelompok dan isi tiap kelompok. |
 
 Feedback ladder SP2: Cycle A memakai item pengajaran dan retest di atas. Cycle B memakai SP2-C2-M01 (4×3=12) dengan array berbeda dan SP2-C2-D01 (35÷5=7) dengan pengelompokan berbeda. Semua faktor/pembagi SP2 berada pada rentang 2–5. Cycle B hanya dipakai bila diperlukan; setelah dua siklus tanpa evidence memadai → NEEDS_REVIEW.
+
 
 ## 7. Urutan pedagogis dan prasyarat
 
@@ -566,7 +580,7 @@ Remediasi ditentukan berdasarkan Skill ID dan jenis kesalahan konseptual, bukan 
 | EQUIV-VISUAL | RT-VIS-A: 3/9 dan 1/3 pada grid baru | RT-VIS-B: 4/12 dan 1/3 pada susunan titik | Mengidentifikasi kesetaraan dan memberi alasan |
 | EQUIV-NUMBERLINE | RT-NL-A: bangun garis 0–1 dan letakkan 3/8 serta 6/16 pada titik sama | RT-NL-B: pada garis bertanda 0, 1/4, 1/2, 3/4, 1, tentukan interval tempat 5/12 berada dan jelaskan | Membangun representasi dan menginterpretasikan interval nilai pecahan |
 | EQUIV-RULE | RT-RULE-A: 7/15 dengan faktor 2 → 14/30 | RT-RULE-B: pecahan 21/45 diberikan sebagai hasil pembentukan pecahan senilai dari 7/15; temukan faktor pembentuknya dan verifikasi dengan menyederhanakan kembali | Menentukan faktor skala dan membuktikan relasi balik |
-| SIMPLIFY | RT-SIMP-A: 16/28 → 4/7 | RT-SIMP-B: model pita 21/28; cocokkan dengan bentuk paling sederhana dan jelaskan pembagian faktor sama → 3/4 | Faktor persekutuan dan FPB hasil = 1 |
+| SIMPLIFY | RT-SIMP-A: 16/28 → 4/7 | RT-SIMP-B: model pita 21/28; pilih bentuk paling sederhana: A) 3/4; B) 7/8; C) 4/7; jelaskan pembilang dan penyebut dibagi 7 → 3/4 | Faktor persekutuan dan FPB hasil = 1 |
 | EQUIV-JUSTIFY | RT-JUST-A: nilai 6/10 dan 9/15 | RT-JUST-B: nilai 5/16 dan 15/48 | Justifikasi benar dan relevan |
 | TKA-MODEL | RT-MODEL-A: pita 25 cm, bagian 15 cm ditandai; tuliskan 15/25 dan sederhanakan menjadi 3/5 | RT-MODEL-B: wadah 32 L, bagian 20 L terisi; tuliskan 20/32 dan sederhanakan menjadi 5/8 | Menetapkan whole/part, menuliskan pecahan bagian-keseluruhan, dan membuktikan kesetaraan; tidak menguji pecahan × bilangan asli |
 
@@ -874,6 +888,31 @@ Audit novelty dibedakan menurut fungsi pedagogis. Pengulangan pada pengajaran/la
 ### 15.5 Batas closure
 
 Matriks ini mencatat 84 item unik termasuk delapan item S02, versi item, rujukan, skill/prerequisite, aset, format/scoring, error code, evidence, accuracy criterion, dan timing mode. Kelengkapan serta novelty tetap menunggu re-audit independen. Item tidak boleh dinyatakan siap produksi hanya karena seluruh baris sudah terisi.
+
+### 15.4B Rekonsiliasi audit fresh-room 1 Januari 2027 — status revisi v1.2
+
+Temuan audit eksternal berstatus `CHANGES REQUIRED` pada baseline commit `4cd86ba9565e009ab6850b62f3ef302fc4fde7c1`. Tabel ini mencatat respons penulis pada v1.2; tidak satu pun temuan dinyatakan CLOSED sebelum re-audit independen.
+
+| Finding | Respons yang diterapkan di blueprint v1.2 | Status |
+|---|---|---|
+| AUD-01 | Pulihkan prompt dan struktur tabel SP2, CP-05–07, FT-01/03/12/15. | AUTHOR-ADDRESSED; re-audit pending |
+| AUD-02 | Sinkronkan nilai FT-01 (8/13), RT-MEAN-B (7/12), opsi FT-02/03, dan subvarian aset V01/V10. | AUTHOR-ADDRESSED; re-audit pending |
+| AUD-03 | Petakan S02-01/02/04/05/06 dan GATE-01G ke V01/V02/V07/V06/V04/V02. | AUTHOR-ADDRESSED; visual re-audit pending |
+| AUD-04 | Pisahkan nilai FT-01 menjadi 8/13 agar tidak bertabrakan dengan 5/8 pada S02-01. | AUTHOR-ADDRESSED; novelty re-audit pending |
+| AUD-05 | CP-01–04 dan CTX-03 memakai ACCURACY_FIRST; CTX-01 sudah ACCURACY_FIRST. | AUTHOR-ADDRESSED; re-audit pending |
+| AUD-06 | Tambahkan S02 ke master journey dan flowchart khusus S02. | AUTHOR-ADDRESSED; re-audit pending |
+| AUD-07 | Tetapkan probe alternatif operasi dan aturan STABLE/GAP_CONFIRMED/NEEDS_REVIEW; SP2 hanya menerima GAP_CONFIRMED. | AUTHOR-ADDRESSED; routing re-audit pending |
+| AUD-08 | Batasi faktor/pembagi operasi SP2 ke 2–5; ubah operasi pengajaran, retest, dan Cycle B. | AUTHOR-ADDRESSED; re-audit pending |
+| AUD-09 | Tulis SIAPKAN/KERJAKAN/SELESAIKAN secara eksplisit pada EX-W01–W04. | AUTHOR-ADDRESSED; re-audit pending |
+| AUD-10 | Tambahkan klasifikasi difficulty editorial untuk semua 84 ID; difficulty empiris tetap NOT_CALIBRATED. | AUTHOR-ADDRESSED; ahli/pilot pending |
+| AUD-11 | Tambahkan alasan cognitive level untuk semua ID secara kelompok yang eksplisit; level tetap provisional. | AUTHOR-ADDRESSED; review ahli pending |
+| AUD-12 | Tambahkan cabang BLANK/INVALID pada SP1/SP2 tanpa menyimpulkan gap otomatis. | AUTHOR-ADDRESSED; re-audit pending |
+| AUD-13 | Enumerasi opsi pada PRE-01A, S02-05/06/07, FT-03/07/16, dan RT-SIMP-B. | AUTHOR-ADDRESSED; re-audit pending |
+| AUD-14 | Catat draf SVG existing sebagai EXISTING_DRAFT — NOT REVIEWED; tidak diklaim final. | AUTHOR-ADDRESSED; visual review pending |
+| AUD-15 | Tambahkan pemetaan item ke segmen S01 pada §8.3A. | AUTHOR-ADDRESSED; re-audit pending |
+| AUD-16 | Tambahkan alasan dependency untuk setiap prerequisite pada §3.1. | AUTHOR-ADDRESSED; re-audit pending |
+
+**Batas klaim audit:** laporan eksternal menyatakan 84/84 nilai/operasi matematis yang dapat dihitung ulang benar; itu tidak membuktikan prompt-to-key untuk prompt yang sebelumnya hilang/rusak. Novelty hanya dapat dinilai pada prompt yang tersedia. Klaim tidak ada answer leakage hanya berlaku pada item yang opsi-opsinya benar-benar tersedia. Re-audit harus memeriksa ulang prompt, key, opsi, aset, novelty, dan mapping secara independen.
 
 ## 16. Timing, calibration, TKA, dan batas verifikasi
 
