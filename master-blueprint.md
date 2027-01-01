@@ -2,11 +2,12 @@
 ## Pedoman Universal Produksi Pembelajaran Digital Lintas Mata Pelajaran Les Cadas
 
 - **Status:** Standar induk wajib dibaca sebelum merancang, menulis, membuat, menguji, atau memperbarui paket pembelajaran digital untuk setiap bab.
-- **Status audit AI:** CHANGES_REQUESTED — audit 1 Januari 2027 menemukan gap substantif pada cakupan universal lintas mata pelajaran dan konsistensi struktur; lihat hasil audit dalam percakapan.
+- **Status audit AI:** REVISED AFTER AUDIT — koreksi cakupan universal dan tata nomor telah diterapkan pada v2.3; menunggu review/persetujuan pemilik untuk versi baru. Produksi tetap terkunci.
 - **Versi:** 2.3
 - **Tanggal:** 1 Januari 2027
 - **Bahasa:** Indonesia.
 - **Cakupan:** seluruh jenjang dan mata pelajaran Les Cadas yang diputuskan untuk dikembangkan menjadi pengalaman belajar digital. Bagian Matematika adalah contoh domain, bukan batas cakupan.
+- **Catatan penerapan:** bagian §3–§16 awalnya dirumuskan dengan contoh operasional Matematika; prinsip lintas domain wajib dibaca bersama §26, sedangkan metode/representasi Matematika tidak boleh dipaksakan ke domain lain.
 - **Berlaku untuk:** instructional designer, penulis materi, penulis naskah video, pembuat visual, pembuat HTML, penyusun H5P, integrator Cadas, auditor konten, dan QA.
 - **Sumber kebenaran konten:** dokumen materi final per bab dan sumber kurikulum/TKA resmi yang diverifikasi.
 - **Lokasi blueprint khusus:** disimpan di folder bab yang sama dengan dokumen materi sumber, sesuai standar §5.
@@ -1489,11 +1490,10 @@ Panduan adaptasi (bukan silabus atau standar kurikulum):
 CP/kurikulum dan sumber normatif resmi harus diverifikasi terpisah untuk setiap domain. Daftar profil ini tidak menggantikan CP, TP, atau standar asesmen resmi.
 
 ### 26.4 Diagnosis dan routing lintas domain
-S00 Pretest mandiri wajib bila bab memiliki prasyarat relevan yang dapat diuji valid. Jika tidak ada prasyarat bermakna atau pretest justru mengukur materi inti yang belum diajarkan, blueprint harus menjelaskan alasan tidak menggunakannya; jangan membuat pretest formalitas. Bila S00 digunakan, semua murid menyelesaikannya dan LMS merutekan berdasarkan evidence per kompetensi. Murid yang lulus prasyarat melewati sesi prasyarat, tetapi tetap wajib menyelesaikan S01 Full HTML inti.
+S00 Pretest mandiri wajib untuk semua murid pada setiap bab. Butir mengukur kesiapan/prasyarat yang relevan; jika tidak ada prasyarat bermakna, gunakan baseline readiness/diagnostic yang tidak menguji materi inti yang belum diajarkan. Jangan membuat pretest formalitas. LMS merutekan berdasarkan evidence per kompetensi. Murid yang lulus prasyarat melewati sesi prasyarat, tetapi tetap wajib menyelesaikan S01 Full HTML inti.
 
 ### 26.5 S01 Full HTML inti
-S01 wajib menjadi satu pengalaman HTML koheren bagi semua murid apabila materi membutuhkan pengalaman pembelajaran interaktif HTML. Sesi memadukan orientasi, penjelasan/narasi/media, checkpoint, aktivitas, praktik terbimbing, feedback, dan ringkasan. Urutan dan bentuknya ditentukan domain; tidak semua materi harus menggunakan video atau Three-Step. Jangan memecah rangkaian penjelasan-praktik yang saling bergantung hanya demi modularitas teknis.
-Jika format inti selain HTML lebih tepat, blueprint harus mengajukan alasan dan keputusan pemilik sebelum mengubah standar produk. Sesi lanjutan, H5P, asesmen, dan remediasi dapat menjadi unit terpisah.
+S01 Full HTML inti wajib untuk semua murid pada setiap bab. Sesi memadukan orientasi, penjelasan/narasi/media, checkpoint, aktivitas, praktik terbimbing, feedback, dan ringkasan. Urutan dan bentuknya ditentukan domain; tidak semua materi harus menggunakan video atau Three-Step. Jangan memecah rangkaian penjelasan-praktik yang saling bergantung hanya demi modularitas teknis. Sesi lanjutan, H5P, asesmen, dan remediasi dapat menjadi unit terpisah.
 
 ### 26.6 Assessment dan mastery
 Setiap learning outcome dipetakan ke aktivitas dan evidence yang benar-benar mengukur kemampuan. Bedakan completion, skor aktivitas, mastery kompetensi, dan penyelesaian bab. Menonton, klik, atau skor H5P tidak otomatis membuktikan mastery. Aturan mastery spesifik per kompetensi, transparan, dapat ditinjau guru, dan AI tidak menjadi satu-satunya pengambil keputusan berdampak tinggi.
