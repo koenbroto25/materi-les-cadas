@@ -443,3 +443,15 @@ Dokumen blueprint bab v0.9 adalah satu-satunya spesifikasi aktif. Jangan menggun
 12. Runtime, privacy, consent, role, server scoring, event transport, dan operational state machine ditandai di luar cakupan audit repository materi dan dirujuk ke repository LMS bila diperlukan.
 
 Temuan pada v0.9 tidak boleh dianggap CLOSED hanya karena tabel register atau riwayat revisi menyatakan telah ditangani. Setiap closure memerlukan bukti aktual dari konten dan/atau uji yang sesuai.
+
+
+## 20. Ketentuan TKA content scope dan presisi timing per item
+
+1. Materi dikembangkan untuk les persiapan TKA, bukan les reguler berdasarkan kelas. Jangan memaksakan kelas/jenjang reguler sebagai struktur urutan materi tanpa arahan pemilik.
+2. Penjelasan harus ringkas, jelas, sesuai bahasa siswa, dan langsung dapat diterapkan pada latihan soal.
+3. Video, worked example, feedback, dan latihan harus mengajarkan strategi serta langkah yang konsisten.
+4. **Setiap item latihan** harus memiliki spesifikasi presisi jawaban dan presisi timing. Wajib ada timing_mode, target_time_sec individual, aturan mulai/berhenti waktu, kriteria akurasi, dan status kalibrasi.
+5. Timing_mode minimal membedakan ACCURACY_FIRST, GUIDED_TIMING, dan TKA_TIMED. Target yang belum diuji ditandai PROVISIONAL/NOT_CALIBRATED; jangan mengarang benchmark empiris atau menghilangkan field timing.
+6. Jawaban cepat tetapi salah tidak menjadi mastery. Presisi timing harus dibangun setelah siswa memahami strategi dan dapat menerapkannya dengan benar.
+7. Ketersediaan guru/reviewer, privasi/consent murid, retention, roles, server scoring, event transport, state machine, infrastruktur, dan operasional LMS berada di luar audit repository materi. Catat kebutuhan integrasi konten saja; jangan meminta implementasi kebijakan LMS di repository materi.
+8. General/master blueprint telah owner-approved. Blueprint Matematika khusus belum diajukan kepada owner; tunggu semua temuan third-party review diperbaiki, diverifikasi, dan dinyatakan approved sebelum meminta owner review.
