@@ -369,16 +369,18 @@ Setiap komponen diberi deskriptor yang dapat diamati dan skor yang jelas. N/A ha
 Semua latihan harus berkontribusi pada ketepatan jawaban dan timing. Untuk setiap latihan, tentukan:
 - strategi/metode yang sedang dilatih;
 - indikator jawaban dan proses yang benar;
-- apakah timing diukur atau hanya diamati;
+- timing_mode: ACCURACY_FIRST, GUIDED_TIMING, atau TKA_TIMED;
+- target_time_sec untuk setiap item latihan; sebelum pilot nilainya harus ditandai PROVISIONAL/NOT_CALIBRATED, bukan diklaim sebagai benchmark empiris;
+- kondisi mulai/berhenti waktu dan apakah waktu membaca stimulus termasuk;
+- kriteria presisi jawaban dan kriteria presisi timing secara terpisah;
 - kapan siswa siap berpindah dari latihan tanpa tekanan waktu ke latihan bertiming;
-- target waktu hanya jika telah ditetapkan melalui alasan desain yang jelas atau hasil kalibrasi yang sah;
-- cara membaca trade-off antara akurasi dan kecepatan.
+- cara membaca trade-off akurasi dan kecepatan serta aturan bahwa jawaban salah tidak menjadi mastery meski cepat.
 
 Jangan memberi label mastery hanya berdasarkan waktu cepat. Jangan pula menganggap target waktu sebagai benchmark empiris sebelum pilot dan kalibrasi.
 
 ## 15. Traceability item — register wajib
 
-Setiap item harus memiliki satu baris traceability. Kolom wajib: item_id; session_id; source_reference; primary_skill_id; prerequisite_id atau N/A beralasan; asset_id atau none beralasan; format; cognitive_level; scorer; key/rubric_version; error_code; evidence_fields; provenance; review_status; novelty_check.
+Setiap item harus memiliki satu baris traceability. Kolom wajib: item_id; session_id; source_reference; primary_skill_id; prerequisite_id atau N/A beralasan; asset_id atau none beralasan; format; cognitive_level; scoring_spec; key/rubric_version; error_code; evidence_fields; accuracy_criterion; timing_mode; target_time_sec; timing_start_stop_rule; timing_calibration_status; provenance; review_status; novelty_check.
 
 | Item ID/rentang | Sesi | Primary Skill | Prerequisite ID | Asset | Scorer | Review status |
 |---|---|---|---|---|---|---|
@@ -408,7 +410,7 @@ Tabel ini registry minimum, bukan klaim seluruh field telah lolos review. Sebelu
 
 ## 16. Timing, calibration, TKA, dan batas verifikasi
 
-Semua item belum diuji pilot; item_difficulty=not_calibrated dan target_time_sec=not_calibrated. Hapus target 60/90/120 detik dan rentang durasi lama dari spesifikasi aktif. Timer tidak menjadi auto-fail. Cognitive level ditetapkan satu level utama per item setelah review; FT-03 saat ini Knowing and Understanding. Klasifikasi item lain menunggu review ahli.
+Semua item belum diuji pilot; item_difficulty=not_calibrated dan target_time_sec=not_calibrated untuk setiap item. Setiap latihan wajib memiliki timing_mode dan target waktu individual; target waktu awal berstatus PROVISIONAL/NOT_CALIBRATED sampai diuji dan dikalibrasi. Hapus target 60/90/120 detik dan rentang durasi lama yang tidak memiliki dasar dari spesifikasi aktif. Timer tidak menjadi auto-fail dan tidak menggantikan akurasi. Cognitive level ditetapkan satu level utama per item setelah review; FT-03 saat ini Knowing and Understanding. Klasifikasi item lain menunggu review ahli.
 
 Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi yang diperiksa. Klaim stimulus resmi contoh nomor 22 tetap NOT VERIFIED. Tidak ada klaim frekuensi kemunculan, profil 2027, atau distribusi resmi tanpa sumber langsung.
 
@@ -440,7 +442,7 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 2. Bahasa disesuaikan dengan siswa dan istilah matematika dijelaskan secara tepat.
 3. Setiap penjelasan bersifat implementatif: siswa dapat langsung menerapkan langkahnya pada latihan soal.
 4. Video bimbingan memperagakan cara berpikir, langkah, pemeriksaan, dan strategi yang benar-benar dapat dipakai saat mengerjakan soal.
-5. Semua latihan — bukan hanya latihan kecepatan — melatih presisi jawaban dan presisi timing. Timing dilatih bertahap setelah strategi dan ketepatan dipahami; tidak boleh mendorong tebakan atau mengorbankan akurasi.
+5. Semua latihan soal wajib melatih presisi jawaban dan presisi timing. Setiap item harus memiliki timing_mode dan target_time_sec individual; angka target yang belum dipilotkan harus ditandai PROVISIONAL/NOT_CALIBRATED. Timing dilatih bertahap setelah strategi dan ketepatan dipahami; tidak boleh mendorong tebakan atau mengorbankan akurasi.
 6. Strategi cepat harus memiliki syarat penggunaan, batas, contoh, kontra-contoh, dan cara memeriksa hasil.
 
 **Di luar cakupan repository materi:** ketersediaan guru/reviewer, antrean dan SLA penilaian manusia, identitas/akun murid, consent wali, privasi dan keamanan data, retensi/penghapusan, role permission, infrastruktur, serta operasional LMS. Hal-hal tersebut dimiliki dan dirancang di repository LMS. Blueprint materi hanya boleh mendefinisikan kebutuhan pedagogis/evidence yang perlu dipenuhi LMS; jangan mendesain atau mengimplementasikan kebijakan LMS di repository ini.
