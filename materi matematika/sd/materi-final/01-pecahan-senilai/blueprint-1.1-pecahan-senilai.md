@@ -431,7 +431,7 @@ S02 dikerjakan semua murid setelah S01. Delapan item wajib tersedia sebagai satu
 | S02-04 | SIMPLIFY | Sederhanakan 25/35. | 5/7; bagi 5; FPB hasil 1. |
 | S02-05 | EQUIV-NUMBERLINE | Tempatkan 3/10 dan 6/20 pada garis 0–1. | Titik sama. |
 | S02-06 | EQUAL-WHOLE | Whole 14 cm dan 26 cm masing-masing 1/2 diarsir. Bandingkan bagian. | 7 cm dan 13 cm; berbeda. |
-| S02-07 | TKA-MODEL | Wadah terisi 3/5, kapasitas tidak diketahui. Dapatkah volume ditentukan? | Tidak dapat ditentukan. |
+| S02-07 | TKA-MODEL | Dua botol sama-sama berlabel 3/5 penuh. Kapasitas botol A 10 L, sedangkan kapasitas botol B tidak dicantumkan. Apakah volume keduanya dapat dibandingkan? Sebutkan data yang masih diperlukan. | Volume A = 6 L; volume B belum dapat dihitung. Kapasitas total botol B diperlukan. |
 | S02-08 | EQUIV-JUSTIFY | Nilai klaim 3/14 = 6/28 dan beri bukti. | Benar; faktor ×2. |
 
 Kontrak paket: H5P.QuestionSet, delapan item dalam urutan tersebut, dengan ID stabil, kunci/rubrik, feedback benar/salah/parsial/kosong, dan evidence. Paket aktual wajib memuat h5p.json, content/content.json, serta dependensi library yang tersedia pada lingkungan Lumi/H5P. Versi library dan validitas ZIP belum diverifikasi; jangan menambah dependency atau mengklaim paket valid sebelum pemeriksaan nyata.
@@ -465,7 +465,7 @@ Gerbang ditempatkan pada S01 segmen 8. Seluruh item di bawah adalah item baru da
 | GATE-01E | EQUAL-WHOLE | Dua whole diketahui berbeda ukuran, masing-masing 2/3 diarsir; bandingkan bagian absolut | Pasti berbeda; whole lebih besar menghasilkan bagian lebih besar |
 | GATE-01F | EQUIV-NUMBERLINE | 4/10 dan 2/5 pada garis 0–1; apakah titiknya sama? | Ya; alasan pecahan 4/10=2/5 diterima tanpa desimal. 0,4 boleh sebagai alternatif. |
 | GATE-01G | EQUIV-JUSTIFY | Nilai apakah 5/12 = 10/24; beri bukti | Ya; pembilang dan penyebut dikalikan 2. |
-| GATE-01H | TKA-MODEL | Dua tangki sama-sama 3/5 penuh, kapasitas masing-masing tidak tersedia. Apakah volume air sama? | Tidak dapat ditentukan tanpa kapasitas total. |
+| GATE-01H | TKA-MODEL | Seorang murid menyimpulkan bahwa dua tangki yang sama-sama 3/5 penuh pasti berisi volume air yang sama. Nilai kesimpulan itu dan jelaskan bukti apa yang harus dibandingkan. | Kesimpulan tidak sah dari informasi yang tersedia. Bandingkan kapasitas total atau volume aktual; proporsi sama tidak menjamin volume sama. |
 
 PASS pada gerbang konten hanya jika semua Skill ID wajib memiliki bukti sesuai rubrik; tidak ada kompensasi lintas skill. Jawaban benar tanpa alasan tidak lulus pada item yang mensyaratkan alasan. Respons kosong, tidak terbaca, atau bukti belum lengkap tidak boleh disalahartikan sebagai miskonsepsi. Penanganan operasional respons tersebut berada di LMS.
 
@@ -492,7 +492,7 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | FT-09 | EQUIV-JUSTIFY | REASONING | Murid menyatakan 4/10 = 8/20 karena atas dan bawah dikali 2. Nilai klaim | Uraian singkat | Klaim benar; transformasi faktor sama |
 | FT-10 | EQUIV-JUSTIFY | REASONING | Apakah 2/3 dan 3/5 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 2×5=10 sedangkan 3×3=9, sehingga hasil kali silang tidak sama. Terima metode pembuktian sah lain yang menunjukkan kedua nilai berbeda. |
 | FT-11 | EQUAL-WHOLE | APPLYING | Dua papan panjang 18 cm dan 30 cm. Masing-masing 1/3 ditandai. Apakah panjang tanda pasti sama? | PG + alasan | Pasti berbeda: 6 cm dan 10 cm |
-| FT-12 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V09 | PG + alasan; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | dua wadah 2/5 penuh tanpa kapasitas → tidak dapat ditentukan | TKA_TIMED |
+| FT-12 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V09 | hitung + perbandingan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | wadah A: 2/5 × 20 L = 8 L; wadah B: 2/5 × 30 L = 12 L; bagian absolut berbeda | TKA_TIMED |
 | FT-13 | TKA-MODEL | APPLYING | Pita panjangnya 45 cm; bagian sepanjang 35 cm ditandai. Nyatakan bagian itu sebagai pecahan dari seluruh pita, sederhanakan, dan buktikan kesetaraannya dengan 7/9. | Konteks terstruktur + alasan | 35/45 = 7/9; bagi pembilang dan penyebut dengan 5. Konstruk utama pecahan senilai, bukan menghitung 7/9 × 45. |
 | FT-14 | EQUIV-RULE | APPLYING | Tiga kartu pecahan 7/13, 14/26, 21/39 dalam pola titik pada grid baru; pilih kartu bernilai sama dan jelaskan faktor | Klasifikasi + alasan | Ketiganya senilai; 14/26 = 7/13 ×2; 21/39 = 7/13 ×3 |
 | FT-15 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | strategi + proses; RUBRIC_REVIEW | APPLYING | ERR-JUSTIFICATION | 4/15=12/45; faktor ×3 | TKA_TIMED |
@@ -552,7 +552,7 @@ Dua cycle maksimum per skill merupakan batas rancangan konten awal dan harus dit
 
 | Item ID | Konteks/prompt | Kunci | Sesi |
 |---|---|---|---|
-| CTX-01 | S01 §12 | EQUAL-WHOLE / N/A—core | V09 | kecukupan data; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | whole tidak diketahui → panjang absolut tidak dapat ditentukan | ACCURACY_FIRST |
+| CTX-01 | S01 §12 | EQUAL-WHOLE / N/A—core | V09 | bangun contoh tandingan + alasan; RUBRIC_REVIEW | REASONING | ERR-WHOLE-MISMATCH | untuk proporsi 2/5, whole 10 cm dan 20 cm menghasilkan arsiran 4 cm dan 8 cm; pecahan sama tidak menjamin panjang absolut sama | ACCURACY_FIRST |
 | CTX-02 | S01 §12 | EQUAL-WHOLE / N/A—core | V04/V09 | banding kualitatif; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 15 vs 24 cm, proporsi 2/3; pita 24 cm lebih panjang | ACCURACY_FIRST |
 | CTX-03 | Dua pita memiliki panjang 3/10 m dan 9/30 m. Apakah panjangnya sama? | Ya; 9/30 = 3/10 | S01/latihan konteks |
 
@@ -580,12 +580,12 @@ Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strate
 | V01 | PRE-01A: 3/5; PRE-02A: 4/7; SP1-CF-MEAN-01: 5/8; SP1-TEACH-MEAN-01: 6/11; SP1-RT-MEAN-01: 3/8; GATE-01D: 5/9; FT-01: 4/7; RT-MEAN-A: 4/11; RT-MEAN-B: 7/12. Setiap varian menampilkan satu whole dan partisi sama besar yang sesuai. | SVG vector dengan viewBox minimum 960×540; ukuran tampilan akhir dan ketajaman belum diuji. Review varian: NOT REVIEWED. |
 | V02 | EX-W01: 2/6 vs 1/3; CP-02: 2/8 vs 1/4; kedua pasangan memakai whole sama. | SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
 | V03 | CP-01: tiga opsi—(a) 4 dari 7 partisi sama besar (benar), (b) 4 dari 7 bidang dengan partisi tidak sama besar (salah), (c) 3 dari 7 partisi sama besar (salah). RT-VIS-A: 3/9 vs 1/3; RT-VIS-B: 4/12 vs 1/3; grid baru dengan partisi sama besar. | SVG vector dengan viewBox minimum 960×540; subvarian harus dibedakan dalam sumber desain; NOT REVIEWED. |
-| V04 | PRE-01B: ukuran whole tidak diberikan; PRE-02B: whole berbeda, masing-masing 1/2; SP1-CF-WHOLE-01: whole berbeda, masing-masing 1/3; SP1-TEACH-WHOLE-01: 12/20 cm, masing-masing 1/2; SP1-RT-WHOLE-01: 25/45 L, masing-masing 1/5; EX-W04: 14/22 cm, masing-masing 1/2; FT-11: 18/30 cm, masing-masing 1/3; GATE-01E: whole berbeda, masing-masing 2/3; RT-WHOLE-A: 28/44 cm, masing-masing 1/4; RT-WHOLE-B: 21/36 L, masing-masing 2/3; CTX-02: 15/24 cm, masing-masing 2/3. | Label ukuran whole dan hasil bagian harus tepat per varian; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
-| V05 | EX-W02: 2/5 × 4/4 = 8/20; RT-RULE-A: 5/9 × 4/4 = 20/36; RT-RULE-B: 4/11 × 3/3 = 12/33. | SVG vector dengan viewBox minimum 960×540 atau tabel transformasi; NOT REVIEWED. |
-| V06 | CP-05: 3/8 dan 6/16; FT-04: 5/10 dan 1/2; GATE-01F: 4/10 dan 2/5; RT-NL-A: 7/20 dan 14/40 pada titik sama; RT-NL-B: 7/16 dan 14/32 pada titik sama. | Garis 0–1 dengan skala dan tick konsisten; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
-| V07 | EX-W03: 12/18 → 2/3; CP-06: 15/25 → 3/5; GATE-01C: 18/24 → 3/4; FT-07: 21/28 → 3/4; FT-08: 24/36 → 2/3; RT-SIMP-A: 18/30 → 3/5; RT-SIMP-B: 24/32 → 3/4. | SVG vector dengan viewBox minimum 960×540 atau tabel transformasi parametrik; setiap pecahan dan faktor harus sesuai item; NOT REVIEWED. |
+| V04 | PRE-01B: ukuran whole tidak diberikan; PRE-02B: whole berbeda, masing-masing 1/2; SP1-CF-WHOLE-01: whole berbeda, masing-masing 1/3; SP1-TEACH-WHOLE-01: 12/20 cm, masing-masing 1/2; SP1-RT-WHOLE-01: 25/45 L, masing-masing 1/5; EX-W04: 14/22 cm, masing-masing 1/2; FT-11: 18/30 cm, masing-masing 1/3; GATE-01E: whole berbeda, masing-masing 2/3; RT-WHOLE-A: 15/27 cm, masing-masing 1/3; RT-WHOLE-B: pita 18 cm pada 2/3 dan pita 24 cm pada 1/2, keduanya 12 cm; CTX-02: 15/24 cm, masing-masing 2/3. | Label ukuran whole dan hasil bagian harus tepat per varian; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
+| V05 | EX-W02: 2/5 × 4/4 = 8/20; RT-RULE-A: 7/15 × 2/2 = 14/30; RT-RULE-B: 4/13 × 3/3 = 12/39. | SVG vector dengan viewBox minimum 960×540 atau tabel transformasi; NOT REVIEWED. |
+| V06 | CP-05: 5/14 dan 10/28; FT-04: 5/10 dan 1/2; GATE-01F: 4/10 dan 2/5; RT-NL-A: 7/20 dan 14/40 pada titik sama; RT-NL-B: 7/16 dan 14/32 pada titik sama. | Garis 0–1 dengan skala dan tick konsisten; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
+| V07 | EX-W03: 12/18 → 2/3; CP-06: 16/20 → 4/5; GATE-01C: 18/24 → 3/4; FT-07: 12/16 → 3/4; FT-08: 24/36 → 2/3; RT-SIMP-A: 16/28 → 4/7; RT-SIMP-B: 24/32 → 3/4. | SVG vector dengan viewBox minimum 960×540 atau tabel transformasi parametrik; setiap pecahan dan faktor harus sesuai item; NOT REVIEWED. |
 | V08 | FT-14: tiga kartu 7/13, 14/26, 21/39; semua setara, faktor ×2 dan ×3. | SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
-| V09 | GATE-01H: kapasitas total tidak diberikan; FT-12: kapasitas berbeda dan proporsi 5/11 sehingga volume pasti berbeda; CTX-01: ukuran whole tidak diberikan; CTX-02: 15/24 cm dan 2/3. | Diagram/tabel harus membedakan kasus ukuran tidak diketahui dan ukuran diketahui berbeda; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
+| V09 | S02-07: kapasitas botol A 10 L, kapasitas B tidak diketahui, keduanya 3/5 penuh; GATE-01H: evaluasi klaim dua tangki 3/5 penuh; FT-12: kapasitas 20 L dan 30 L, masing-masing 2/5 penuh → 8 L dan 12 L; RT-WHOLE-B: pita 18 cm pada 2/3 dan pita 24 cm pada 1/2 → keduanya 12 cm; CTX-01: whole 10 cm dan 20 cm pada proporsi 2/5 → arsiran 4 cm dan 8 cm; CTX-02: 15/24 cm, masing-masing 2/3. | Diagram/tabel harus membedakan data tidak lengkap, evaluasi klaim, perbandingan volume terhitung, kuantitas absolut sama, dan contoh tandingan; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
 | V10 | GATE-01A: opsi 1/2, 2/5, 2/3 untuk 3/6; FT-02: opsi 6/8, 6/10, 9/16 untuk 3/4; FT-03: opsi 2/3, 3/4, 4/5 untuk 6/9. | SVG vector dengan viewBox minimum 960×540 atau opsi teks; jangan gunakan varian opsi yang salah untuk item lain; NOT REVIEWED. |
 
 Semua aset SVG memakai viewBox minimum 960×540, dipertahankan proporsinya, dan harus tetap terbaca pada lebar tampilan 320 CSS px serta zoom 200%; uji pada ukuran layar target sebelum produksi. Resolusi/tampilan final, kontras, alt text, fokus, dan kecocokan setiap subvarian masih NOT VERIFIED; tidak boleh dianggap lulus hanya karena spesifikasi varian sudah ditulis.
@@ -743,7 +743,7 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | FT-09 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian singkat; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | menilai klaim 4/10=8/20 dan faktor ×2 | TKA_TIMED |
 | FT-10 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian terstruktur; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | membuktikan 2/3≠3/5; hasil kali silang 10≠9 | TKA_TIMED |
 | FT-11 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V04 | pilihan + alasan; kunci/rubrik; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 18/3=6 cm; 30/3=10 cm; pasti berbeda | TKA_TIMED |
-| FT-12 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V09 | PG + alasan; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | dua wadah 2/5 penuh tanpa kapasitas → tidak dapat ditentukan | TKA_TIMED |
+| FT-12 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V09 | hitung + perbandingan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | wadah A: 2/5 × 20 L = 8 L; wadah B: 2/5 × 30 L = 12 L; bagian absolut berbeda | TKA_TIMED |
 | FT-13 | S-FINAL §10 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 35 cm dari 45 cm = 35/45 = 7/9; pembilang dan penyebut dibagi 5 | TKA_TIMED |
 | FT-14 | S-FINAL §10 | EQUIV-RULE / N/A—core | V08 | klasifikasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | ketiga kartu senilai; faktor 2 dan 3 konsisten | TKA_TIMED |
 | FT-15 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | strategi + proses; RUBRIC_REVIEW | APPLYING | ERR-JUSTIFICATION | 4/15=12/45; faktor ×3 | TKA_TIMED |
@@ -751,7 +751,7 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | RT-MEAN-A | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 4/11 dan interpretasi benar | ACCURACY_FIRST |
 | RT-MEAN-B | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 5/12 | ACCURACY_FIRST |
 | RT-WHOLE-A | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | banding kualitatif + alasan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | whole 15 vs 27 cm; bagian pada 27 cm lebih panjang | ACCURACY_FIRST |
-| RT-WHOLE-B | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | kecukupan data + alasan; RUBRIC_REVIEW | APPLYING | ERR-INSUFFICIENT-DATA | dua wadah 2/3 penuh tanpa kapasitas → data tidak cukup | ACCURACY_FIRST |
+| RT-WHOLE-B | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + bandingkan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | pita A: 2/3 × 18 cm = 12 cm; pita B: 1/2 × 24 cm = 12 cm; panjang arsiran sama walau proporsi dan whole berbeda | ACCURACY_FIRST |
 | RT-VIS-A | S-RETEST §11 | EQUIV-VISUAL / N/A—core | V03 | identifikasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 3/9=1/3 pada grid baru | ACCURACY_FIRST |
 | RT-VIS-B | S-RETEST §11 | EQUIV-VISUAL / N/A—core | V03 | identifikasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 4/12=1/3 pada susunan titik baru | ACCURACY_FIRST |
 | RT-NL-A | S-RETEST §11 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 7/20 dan 14/40 berada pada titik yang sama; tidak perlu mengubahnya menjadi desimal perseratusan | ACCURACY_FIRST |
@@ -764,7 +764,7 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | RT-JUST-B | S-RETEST §11 | EQUIV-JUSTIFY / N/A—core | none | uraian + bukti; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 5/16=15/48 dan alasan valid | ACCURACY_FIRST |
 | RT-MODEL-A | S-RETEST §11 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 15/25 = 3/5; tulis pecahan dari whole dan sederhanakan dengan ÷5 | ACCURACY_FIRST |
 | RT-MODEL-B | S-RETEST §11 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 20/32 = 5/8; tulis pecahan dari whole dan sederhanakan dengan ÷4 | ACCURACY_FIRST |
-| CTX-01 | S01 §12 | EQUAL-WHOLE / N/A—core | V09 | kecukupan data; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | whole tidak diketahui → panjang absolut tidak dapat ditentukan | ACCURACY_FIRST |
+| CTX-01 | S01 §12 | EQUAL-WHOLE / N/A—core | V09 | bangun contoh tandingan + alasan; RUBRIC_REVIEW | REASONING | ERR-WHOLE-MISMATCH | untuk proporsi 2/5, whole 10 cm dan 20 cm menghasilkan arsiran 4 cm dan 8 cm; pecahan sama tidak menjamin panjang absolut sama | ACCURACY_FIRST |
 | CTX-02 | S01 §12 | EQUAL-WHOLE / N/A—core | V04/V09 | banding kualitatif; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 15 vs 24 cm, proporsi 2/3; pita 24 cm lebih panjang | ACCURACY_FIRST |
 | CTX-03 | S01 §12 | EQUIV-JUSTIFY / N/A—core | none | banding + alasan; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 3/10 m=9/30 m; panjang sama | GUIDED_TIMING |
 
@@ -778,7 +778,7 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | AUD-04 | RT-WHOLE-A memakai whole 15/27 cm dan perbandingan kualitatif. | AUTHOR-REVISED — re-audit pending |
 | AUD-05 | CTX-01 menjadi satu whole tak diketahui; FT-03 memakai 4/9 vs 8/18; GATE-01G diganti. | AUTHOR-REVISED — re-audit pending |
 | AUD-06 | FT-07 menjadi 12/16→3/4, faktor 4. | AUTHOR-REVISED — re-audit pending |
-| AUD-07 | RT-WHOLE-B menguji data tidak cukup; CTX-02 membandingkan kualitatif. | AUTHOR-REVISED — re-audit pending |
+| AUD-07 | RT-WHOLE-B menguji kesamaan kuantitas absolut dari whole dan proporsi berbeda; CTX-01 meminta contoh tandingan untuk membuktikan proporsi sama tidak menjamin panjang absolut sama; CTX-02 membandingkan whole berbeda dengan proporsi sama. | AUTHOR-REVISED — re-audit pending |
 | AUD-08 | §8.4 menambahkan state feedback, microcopy, hint, retry, dan UX S01. | AUTHOR-REVISED — re-audit pending |
 | AUD-09 | S02 wajib, 8 item, H5P Question Set dan kontrak paket. Paket aktual belum dibuat/diuji. | AUTHOR-REVISED — runtime/package pending |
 | AUD-10 | Header/nama file/rubric-key version/riwayat diselaraskan ke v1.1. | AUTHOR-REVISED — provenance re-audit pending |
@@ -786,7 +786,7 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | AUD-12 | GATE-01F menerima justifikasi pecahan tanpa desimal. | AUTHOR-REVISED |
 | AUD-13 | SP2 Cycle B dispesifikasikan sebagai SP2-C2-M01 (8×3) dan SP2-C2-D01 (36÷4), dengan ID dan traceability. | AUTHOR-REVISED — re-audit pending |
 | AUD-14 | Checkpoint/konteks ACCURACY_FIRST; GUIDED_TIMING setelah kriteria per skill. | AUTHOR-REVISED |
-| AUD-15 | Beberapa pasangan numerik diubah; sapuan penuh novelty/nilai hasil masih perlu re-audit. | PARTIALLY ADDRESSED |
+| AUD-15 | Sapuan internal seluruh 84 item menemukan pengulangan struktur pada klaster whole tidak diketahui (S02-07, GATE-01H, FT-12, RT-WHOLE-B, CTX-01), pengulangan bentuk tugas perbandingan whole, dan inkonsistensi hitungan matriks 82 vs 84. Prompt direstrukturisasi: S02-07 meminta identifikasi data yang hilang; GATE-01H mengevaluasi klaim; FT-12 membandingkan dua volume yang dapat dihitung; RT-WHOLE-B membandingkan kuantitas absolut sama dari proporsi/whole berbeda; CTX-01 membangun contoh tandingan. Hitungan diperbaiki menjadi 84. | AUTHOR-REVISED AFTER INTERNAL NOVELTY SWEEP — EXTERNAL LLM RE-AUDIT REQUIRED |
 | AUD-16 | SP2 memakai faktor 2–5. | AUTHOR-REVISED |
 | AUD-17 | EX-W01/W04 memiliki DITANYAKAN/DIKETAHUI; EX-W02/W03 memiliki hint/fading. | AUTHOR-REVISED — re-audit pending |
 
@@ -794,7 +794,7 @@ Penulis tidak menutup temuan audit secara independen. Auditor harus memeriksa ul
 
 ### 15.5 Batas closure
 
-Matriks ini mencatat 82 item termasuk delapan item S02, versi item, rujukan, skill/prerequisite, aset, format/scoring, error code, evidence, accuracy criterion, dan timing mode. Kelengkapan serta novelty tetap menunggu re-audit independen. Item tidak boleh dinyatakan siap produksi hanya karena seluruh baris sudah terisi.
+Matriks ini mencatat 84 item unik termasuk delapan item S02, versi item, rujukan, skill/prerequisite, aset, format/scoring, error code, evidence, accuracy criterion, dan timing mode. Kelengkapan serta novelty tetap menunggu re-audit independen. Item tidak boleh dinyatakan siap produksi hanya karena seluruh baris sudah terisi.
 
 ## 16. Timing, calibration, TKA, dan batas verifikasi
 
