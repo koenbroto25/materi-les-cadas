@@ -1,169 +1,243 @@
-# PROMPT AUDIT INDEPENDEN LLM — LES CADAS MATEMATIKA / PECAHAN SENILAI v0.9
+# INDEPENDENT FRESH-ROOM AUDIT PROMPT
+## Les Cadas — Blueprint Matematika: Pecahan Senilai (SD-01)
 
-## Mandat
+### 1. Mandat
 
-Lakukan audit independen, skeptis, dan berbasis bukti terhadap tiga dokumen primer pada HEAD branch main:
+Anda bertindak sebagai auditor independen bidang pendidikan matematika, desain pembelajaran, asesmen, dan persiapan TKA.
 
-1. Master Blueprint Matematika: https://github.com/koenbroto25/materi-les-cadas/blob/main/master-blueprint-mat.md
-2. AI Audit Reference Matematika: https://github.com/koenbroto25/materi-les-cadas/blob/main/ai-audit-reference-mat.md
-3. Blueprint Bab 1.1 Pecahan Senilai v0.9: https://github.com/koenbroto25/materi-les-cadas/blob/main/materi%20matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md
+Lakukan audit baru dari nol terhadap blueprint Pecahan Senilai (SD-01). Dasarkan penilaian pada dokumen sumber yang disebutkan di bawah, pemeriksaan matematika Anda sendiri, dan kriteria dalam audit reference. Jangan menganggap isi blueprint benar atau salah sebelum memeriksa buktinya.
 
-Catat commit SHA HEAD, blob SHA, versi, line count, dan tanggal pemeriksaan sebelum audit. Gunakan satu SHA baseline selama audit. Jangan mengedit repository, membuat commit, PR, branch, atau deployment.
+Audit ini berfokus pada kualitas konten dan spesifikasi pedagogis. Tujuan utamanya adalah memastikan ketepatan matematika, kejelasan penjelasan, konsistensi metode, kualitas asesmen, transfer, presisi jawaban, dan desain timing.
 
-## Aturan independensi
+### 2. Repository dan sumber yang harus dibaca
 
-- Audit ketiga dokumen primer terlebih dahulu, sebelum membaca folder audit-pilot, revision register, atau laporan audit terdahulu.
-- Jika Anda pernah mengerjakan audit/revisi terdahulu, ungkapkan hal tersebut dan jangan menyebut audit ini independen penuh.
-- Jangan menganggap checklist, status, atau klaim closure sebagai bukti.
-- Jangan menyatakan runtime, HTML, H5P, aksesibilitas, efektivitas, atau kesiapan guru/murid telah PASS tanpa pengujian nyata.
-- Jangan mengarang sumber resmi, regulasi, profil TKA, statistik, atau kutipan.
-- Gunakan file + heading + nomor baris dan bukti yang dapat diverifikasi.
-- Bedakan factual error, kontradiksi, spesifikasi tidak lengkap, risiko implementasi, dan preferensi.
+Repository: https://github.com/koenbroto25/materi-les-cadas
 
-## Konteks keputusan desain yang harus dipertahankan
+Gunakan branch main dan fetch HEAD terbaru. Catat commit SHA, blob SHA, versi, dan line count setiap file yang benar-benar diperiksa.
 
-- Satu GitHub branch main; jangan membuat branch.
-- S00 adalah satu HTML diagnostik mandiri, wajib semua murid.
-- SP1 dan SP2 adalah HTML mandiri terpisah, hanya saat gap terkait terkonfirmasi.
-- S01 adalah satu Full HTML dengan sembilan segmen internal, wajib semua murid.
-- LMS/Cadas adalah otoritas routing, scoring, mastery, assignment, dan completion; HTML hanya mengirim response/evidence.
-- Gerbang PASS pada S01 segmen 8 harus mendahului Tiga Langkah Cepat pada segmen 9.
-- Segmen 9 tidak boleh tampil sebelum PASS.
-- S-FINAL adalah asesmen wajib; S-REMED/S-RETEST kondisional.
-- Tidak ada produksi/deployment sebelum approval eksplisit pemilik.
-- Evidence S00 untuk prerequisite tidak boleh dihitung sebagai core mastery.
+Baca dokumen berikut:
+1. project-rules.md
+2. MATHEMATICS_CONTENT_SCOPE.md
+3. master-blueprint.md
+4. master-blueprint-mat.md
+5. acuan-tka-mat.md
+6. ai-audit-reference.md
+7. ai-audit-reference-mat.md
+8. materi matematika/sd/materi-final/01-pecahan-senilai.md
+9. materi matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md
 
-## Batas cakupan audit yang wajib dipatuhi
+Jangan mengklaim telah membaca dokumen yang tidak benar-benar diakses. Jika ada dokumen tidak tersedia, catat keterbatasannya.
 
-Repository ini khusus konten les persiapan TKA, bukan kurikulum les reguler per kelas. Audit harus menilai kejelasan, keringkasan, bahasa yang sesuai siswa, implementasi penjelasan pada latihan/video, ketepatan matematika, strategi, transfer, serta presisi jawaban dan timing.
+### 3. Independensi dan perlakuan sumber
 
-Hal-hal berikut berada di luar cakupan repository materi dan tidak boleh dijadikan finding terhadap blueprint konten kecuali terdapat ketergantungan pedagogis langsung yang tidak dapat dipenuhi:
-- ketersediaan guru/reviewer, antrean, SLA penilaian manusia;
-- privasi/consent wali, identitas murid, retensi/penghapusan data, role permission;
-- implementasi LMS, server scoring, infrastruktur, deployment, dan runtime operations.
+Lakukan pemeriksaan fresh-room:
+- Jangan mencari, membaca, atau meminta laporan audit terdahulu, revision register, prompt audit lama, komentar reviewer, atau daftar temuan historis.
+- Jangan memakai kesimpulan dari audit/review lain.
+- Jangan menganggap status, checklist, atau klaim closure dalam dokumen sebagai bukti bahwa persyaratan telah dipenuhi.
+- Jangan mengubah repository, membuat branch, commit, pull request, atau deployment.
+- Jika Anda pernah terlibat dalam penyusunan blueprint ini, ungkapkan keterlibatan tersebut dan jelaskan dampaknya pada independensi.
 
-Auditor boleh menyebut kebutuhan evidence atau kontrak integrasi yang perlu disampaikan ke tim LMS, tetapi jangan meminta kebijakan atau implementasi tersebut ditambahkan ke repository materi. Jangan mengubah pertanyaan owner menjadi keputusan penulis. General/master blueprint sudah owner-approved; blueprint khusus Matematika belum diajukan ke owner dan baru boleh diajukan setelah semua temuan pihak ketiga diselesaikan dan disetujui.
+Selesaikan analisis mandiri sebelum menerima atau membandingkan laporan auditor lain.
 
-### Audit khusus presisi timing
+### 4. Batas cakupan
 
-- Nilai apakah timing menjadi bagian dari progres latihan secara bertahap, bukan angka detik arbitrer.
-- Pastikan SETIAP item latihan memiliki timing_mode dan target_time_sec individual, selain kriteria presisi jawaban.
-- Pastikan setiap jenis latihan menghubungkan strategi, ketepatan jawaban, dan efisiensi waktu secara tepat.
-- Bedakan target desain dari benchmark empiris yang sudah dikalibrasi; nilai yang belum dipilotkan harus PROVISIONAL/NOT_CALIBRATED, bukan dihilangkan dari spesifikasi item.
-- Jangan menyimpulkan mastery dari kecepatan saja; jawaban cepat tetapi salah bukan penguasaan.
-- Audit field per item: timing_mode (ACCURACY_FIRST/GUIDED_TIMING/TKA_TIMED), target_time_sec, timing start/stop rule, accuracy criterion, dan timing_calibration_status.
-- Periksa bahwa video, worked example, feedback, dan latihan mengajarkan metode yang sama dan dapat langsung diterapkan.
+Les Cadas dalam repository ini adalah materi persiapan TKA, bukan les reguler berdasarkan urutan kelas. Jangan menganggap ketiadaan target kelas reguler sebagai kekurangan jika tidak diwajibkan sumber atau keputusan pemilik.
 
-## Ruang lingkup audit
+Repository materi bertanggung jawab atas:
+- konsep, prasyarat pedagogis, penjelasan, contoh, latihan, video script/storyboard;
+- item, kunci, pengecoh, feedback, hint, rubrik konten;
+- transfer, presisi jawaban, timing pedagogy;
+- traceability, aset dan aksesibilitas konten;
+- flowchart pedagogis yang menjelaskan alur belajar dan evidence konten.
 
-### A. Governance dan konsistensi tiga dokumen
-Periksa hierarki standar universal → Master Blueprint Matematika → Audit Reference → blueprint bab. Cari aturan yang bertentangan, duplikasi, status/approval tidak konsisten, dan ketentuan audit tanpa dasar.
+Repository materi tidak bertanggung jawab atas:
+- state machine runtime dan assignment engine;
+- event/API, storage, transport, idempotency;
+- retry platform, timeout, resume, network failure;
+- akun, identitas, role/permission, consent, privasi, retensi;
+- reviewer availability, queue, SLA, override permission;
+- server scoring implementation, analytics runtime, infrastructure, deployment, dan operational acceptance.
 
-### B. Matematika — hitung ulang semua butir
-Periksa setiap operasi, faktor, pecahan, key, feedback, visual specification, contoh, retest, dan alasan. Perhatikan setidaknya:
-- 2/5 × 4/4 = 8/20; 2/5 × 3/3 = 6/15.
-- 12/18 = 2/3; FPB(2,3)=1.
-- 9 × 4 = 36; feedback harus menyebut sembilan kelompok, masing-masing empat.
-- Jika ukuran whole diketahui berbeda dan proporsi sama, kuantitas absolut pasti berbeda.
-- Jika ukuran whole tidak diketahui, kuantitas absolut tidak dapat ditentukan dari proporsi saja.
-- Kunci harus menjawab prompt yang benar-benar ditulis; jangan mengoreksi prompt secara diam-diam.
-Cari kesalahan lain, jangan terbatas pada contoh di atas.
+Flowchart dalam repository materi harus menjelaskan alur pedagogis, sesi/aktivitas, decision point pembelajaran, evidence konten, dan kriteria selesai dari sisi pembelajaran. Jangan meminta blueprint materi mendesain atau mengimplementasikan runtime LMS. Kebutuhan integrasi cukup dicatat sebagai output/evidence yang perlu didukung LMS.
 
-### C. Item novelty dan asesmen
-- Bandingkan worked examples, checkpoint, gate, final, transfer, dan retest.
-- Temukan stimulus numerik/kontekstual yang berulang sehingga evidence mastery tidak independen.
-- Verifikasi setiap MCQ punya target, opsi, satu key, dan alasan jika dibutuhkan.
-- Verifikasi S-FINAL FT-01 sampai FT-16 aktif dan memiliki prompt, format, key/rubric, Skill ID, scorer, dan evidence.
-- Uji coverage semua skill: FRAC-MEANING, EQUAL-WHOLE, EQUIV-VISUAL, EQUIV-NUMBERLINE, EQUIV-RULE, SIMPLIFY, EQUIV-JUSTIFY, TKA-MODEL.
-- Periksa apakah dua bukti positif per skill benar-benar independen dan cukup.
-- Uji novelty FT-14/FT-15 terhadap sumber materi, contoh, checkpoint, gate, dan item lainnya.
-- Periksa kasus “senilai” dan “tidak senilai”, termasuk jawaban alasan yang salah/parsial.
+### 5. Audit matematika
 
-### D. Prerequisite ID, Skill ID, dan urutan pedagogis
-- Periksa setiap item S00 dipetakan ke tepat satu primary Prerequisite ID dan Skill ID.
-- Periksa pairing diagnostik 2/2, 1/2, 0/2, respons kosong, dan respons yang tidak dapat ditafsirkan sebagai evidence konten.
-- Periksa PROVISIONAL_GAP, probe konfirmasi SP1, dan gap operasi independen.
-- Adversarial case wajib: SP1 gagal sementara SP2 masih diperlukan; keberhasilan SP2 tidak boleh menghapus gap konsep yang belum selesai.
-- Jika dua gap terkonfirmasi, kedua gap harus memperoleh penguatan yang relevan sebelum siswa dianggap siap mengikuti pembelajaran inti.
-- Pastikan urutan pedagogis dan tabel prasyarat konsisten. Implementasi routing teknis berada di LMS dan bukan objek audit ini.
+Periksa dan hitung ulang semua contoh, latihan, checkpoint, gate, final, transfer, retest, dan klaim matematika yang relevan.
 
-### E. Sesi, feedback, latihan, dan retest
-- Periksa tujuan belajar, input pengetahuan, output kompetensi, dan kondisi selesai secara pedagogis untuk S00, SP1, SP2, S01, S02, S-FINAL, S-REMED, dan S-RETEST.
-- Setiap worked example: prompt, respons benar/salah, feedback, hint alternatif, dan fading.
-- SP1 memiliki konfirmasi terpisah untuk makna dan whole.
-- SP2 feedback harus cocok dengan prompt dan operasi.
-- Dua set retest paralel per skill; jangan salin item awal.
-- Pastikan latihan mengembangkan presisi jawaban dan timing secara bertahap; kecepatan tidak menggantikan ketepatan.
-- Periksa konsistensi penjelasan video, contoh, feedback, dan latihan sehingga strategi yang diajarkan langsung dapat diterapkan siswa.
+Periksa:
+- definisi pecahan senilai;
+- pembilang, penyebut, dan satu keseluruhan;
+- perkalian/pembagian dengan faktor sama dan bukan nol;
+- penyederhanaan dan FPB;
+- model visual dan garis bilangan;
+- kesetaraan nilai versus kuantitas absolut;
+- seluruh operasi, kunci, alasan, distraktor, dan feedback.
 
-### F. Batas integrasi LMS
-- Pastikan blueprint menyatakan kebutuhan evidence belajar secara cukup jelas untuk diintegrasikan.
-- Jangan audit atau meminta perubahan terhadap privasi, consent wali, akun murid, role permission, server scoring, event transport, idempotency, antrean guru, SLA reviewer, infrastruktur, atau operasional LMS.
-- Jika ada ketergantungan konten yang belum dapat dipenuhi tanpa LMS, catat sebagai kebutuhan integrasi singkat dan tandai pemiliknya di repository LMS; jangan mengubahnya menjadi finding implementasi repository materi.
+Jangan membatasi audit pada contoh yang disebut dalam instruksi. Simpan bukti hitung ulang dan jelaskan item yang diperiksa.
 
-### G. Aksesibilitas, TKA, dan kalibrasi
-- Periksa alternatif nonvisual per asset/item, keyboard, screen reader, caption/transkrip, reduced motion, focus, kontras, dan non-drag input.
-- Semua item yang belum diuji harus not_calibrated; jangan mempertahankan target waktu numerik sebagai hasil empiris.
-- Verifikasi klaim TKA melalui sumber resmi jika tersedia. Stimulus resmi contoh nomor 22 tetap NOT VERIFIED jika sumber belum diperiksa.
-- Satu cognitive level utama per item; difficulty dan waktu belum dikalibrasi.
+### 6. Audit pedagogis dan konsistensi metode
 
-## Adversarial tests minimum
+Periksa apakah alur pembelajaran benar-benar membangun kemampuan:
 
-Uji setidaknya 20 skenario:
-1. Semua prerequisite STABLE.
-2. Gap makna saja.
-3. Gap whole saja.
-4. Gap operasi saja.
-5. Dua gap terkonfirmasi.
-6. SP1 gagal, SP2 tidak diperlukan.
-7. SP1 gagal, SP2 masih diperlukan dan kemudian lulus.
-8. SP1 lulus, SP2 gagal.
-9. SP1 gagal, SP2 lulus, gap konsep tetap terbuka.
-10. Probe 2/2.
-11. Probe 1/2.
-12. Probe 0/2.
-13. BLANK/INVALID.
-14. Benar tanpa alasan saat alasan diwajibkan.
-15. Proses benar, jawaban akhir salah.
-16. Whole diketahui berbeda.
-17. Whole tidak diketahui.
-18. Human scorer belum tersedia.
-19. Duplicate event_id.
-20. Network failure permanen.
-21. Murid mencoba mempelajari Tiga Langkah Cepat sebelum Gerbang PASS.
-22. Murid lulus satu skill tetapi masih gagal skill wajib lain.
-23. Murid menjawab cepat tetapi salah; timing tidak boleh dianggap mastery.
-24. Murid menjawab benar tetapi tidak dapat menunjukkan alasan yang diminta.
-25. Retest menggunakan stimulus yang benar-benar baru dan tidak mengulang contoh/checkpoint/gate.
+Pahami → Matangkan Prasyarat → Lulus Gerbang PASS → Terapkan Tiga Langkah Dasar → Kuasai Strategi Cepat → Transfer ke Soal Baru.
 
-Untuk setiap skenario: input, expected route/state, documented route/state, determinism, gap, severity.
+Periksa:
+- bahasa sesuai siswa dan cukup ringkas;
+- prasyarat benar-benar diperlukan dan diukur;
+- diagnosis tidak menghukum BLANK/INVALID sebagai miskonsepsi;
+- remediasi sesuai akar kesalahan;
+- worked example memiliki prompt, respons, feedback, hint dan fading;
+- SIAPKAN → KERJAKAN → SELESAIKAN diterapkan secara nyata;
+- strategi cepat diajarkan setelah PASS, dengan syarat, batas, kontra-contoh dan cek;
+- transfer menguji pemilihan strategi pada konteks/representasi baru;
+- video, contoh, feedback, dan latihan mengajarkan metode yang konsisten dan langsung dapat diterapkan.
 
-## Severity dan verdict
+### 7. Audit asesmen dan novelty
 
-Severity: BLOCKER, CRITICAL, MAJOR, MODERATE, MINOR, OBSERVATION. Beri confidence HIGH/MEDIUM/LOW.
+Periksa:
+- setiap item memiliki konstruk dan Skill ID yang tepat;
+- setiap Skill ID yang dipakai terdaftar pada registry kanonis;
+- setiap item memiliki satu primary Skill ID; secondary skill dicatat bila relevan;
+- transfer tidak otomatis membutuhkan Skill ID baru jika mengukur skill yang sama pada konteks/representasi baru;
+- semua MCQ memiliki prompt, opsi, satu kunci, dan alasan bila konstruk menuntutnya;
+- rubrik menilai proses/alasan bila memang menjadi target konstruk;
+- bukti mastery tidak dapat dikompensasi skor agregat pada skill kritis;
+- retest mengukur skill yang sama menggunakan item paralel yang belum pernah dilihat;
+- final/gate/retest menjaga independensi bukti.
 
-Verdict: PASS / PASS WITH CONDITIONS / CHANGES REQUIRED / NOT AUDITABLE. Satu temuan BLOCKER/CRITICAL/MAJOR terbuka tidak boleh ditutupi skor rata-rata.
+Audit novelty harus membedakan fungsi item. Worked example dapat mengulang pola atau stimulus untuk scaffolding. Pengulangan pada gate, final, atau retest harus diperiksa lebih ketat karena dapat merusak independensi evidence. Jangan mengklasifikasikan setiap pengulangan angka dalam pengajaran sebagai blocker tanpa menilai fungsi dan dampaknya.
 
-## Format laporan wajib
+### 8. Audit traceability per item
 
-1. Executive verdict.
-2. Provenance: commit SHA, blob SHA, versi, line count, file yang dibaca.
-3. Summary temuan per severity.
-4. Findings table: ID, severity/confidence, lokasi, bukti, dampak, rekomendasi, acceptance criteria.
-5. Matriks konsistensi tiga dokumen.
-6. Math re-check per item.
-7. Novelty/independence audit.
-8. Routing dan adversarial test matrix.
-9. Pedagogi, diagnostik, mastery, transfer.
-10. Pedagogi, implementasi materi, aksesibilitas konten, dan presisi timing.
-11. TKA dan sumber yang diverifikasi/tidak diverifikasi.
-12. Closure matrix R-01 sampai R-25 dan O-01, berdasarkan bukti dokumen aktual.
-13. Owner questions yang benar-benar tidak dapat diputuskan dari dokumen.
-14. Batas klaim: apa yang memerlukan guru, aset, runtime, atau sumber eksternal.
-15. Rekomendasi P0/P1/P2.
+Periksa apakah setiap item individual mempunyai satu record, bukan hanya rentang ID. Field minimum:
+- item_id dan versi;
+- session_id/activity_id;
+- source_reference/provenance;
+- primary_skill_id;
+- prerequisite_id atau N/A dengan alasan;
+- asset_id atau N/A dengan alasan;
+- format dan stimulus;
+- cognitive_level;
+- scoring_spec;
+- key/rubric_version;
+- error_code atau N/A dengan alasan;
+- evidence_fields;
+- accuracy_criterion;
+- timing_mode;
+- target_time_sec atau NOT_CALIBRATED dengan alasan;
+- timing_start_stop_rule;
+- timing_calibration_status;
+- review_status;
+- novelty_check.
 
-Jangan mengedit repo. Jangan mengaudit kebijakan atau implementasi LMS. Jangan menyatakan materi siap produksi atau disetujui pemilik. Jangan menganggap audit dokumen sebagai runtime test atau approval.
+Jangan mengarang data untuk menutup field. Bedakan field yang tidak relevan, belum diisi, dan belum dapat dikalibrasi. Register lengkap belum tentu berarti item valid; periksa substansi setiap field.
 
-## Instruksi akhir
+### 9. Audit presisi waktu
 
-Bersikap kritis dan adil. Prioritaskan kebenaran matematika, kejelasan dan keringkasan penjelasan, keterterapan pada soal, presisi jawaban dan timing, transfer, serta kejelasan evidence konten. Laporkan ketidakpastian secara eksplisit.
+Setiap latihan harus mempunyai profil timing dan kriteria akurasi yang terpisah.
+
+Periksa:
+- timing_mode: ACCURACY_FIRST, GUIDED_TIMING, atau TKA_TIMED;
+- target_time_sec individual atau status NOT_CALIBRATED;
+- aturan mulai/berhenti dan apakah waktu membaca stimulus dihitung;
+- kriteria akurasi;
+- timing_calibration_status;
+- hubungan strategi, akurasi, dan efisiensi waktu.
+
+Jangan mengarang target waktu numerik. Jangan menyebut benchmark empiris tanpa data pilot. Jawaban cepat tetapi salah bukan mastery. Bedakan target desain, target provisional, dan hasil kalibrasi empiris.
+
+### 10. Audit flowchart konten
+
+Periksa apakah blueprint memiliki flowchart pedagogis untuk sesi/artefak yang diwajibkan oleh master blueprint:
+- master journey;
+- S00;
+- setiap sesi prasyarat mandiri;
+- S01 dan Gerbang PASS;
+- S-FINAL;
+- remediasi dan retest.
+
+Cocokkan diagram dengan tabel sesi, Skill ID, Item ID, aktivitas, dan evidence. Periksa cabang keputusan yang relevan untuk pembelajaran. Jangan meminta diagram repository materi memuat state machine runtime, technical failure, API/event, storage, retry platform, reviewer workflow, atau terminal state LMS.
+
+### 11. Audit TKA dan sumber
+
+Periksa:
+- kecocokan elemen/sub-elemen dan batas materi dengan profil jenjang/tahun;
+- cognitive level KNOWING/APPLYING/REASONING;
+- pemisahan cognitive level dari Easy/Medium/Hard;
+- format respons dan stimulus yang relevan;
+- sumber normatif dan provenance;
+- klaim frekuensi kemunculan materi.
+
+Jika sumber resmi tidak dibuka langsung, tandai klaim terkait NOT VERIFIED. Jangan mengubah kutipan internal atau URL yang disebut dokumen menjadi bukti bahwa sumber resmi sudah diverifikasi.
+
+### 12. Adversarial checks
+
+Uji secara substantif, setidaknya:
+1. Prasyarat yang tidak benar-benar diperlukan.
+2. Diagnosis yang dapat dijawab dengan tebakan.
+3. Satu item salah tetapi tidak cukup untuk menyimpulkan gap.
+4. Respons benar tanpa alasan ketika alasan diwajibkan.
+5. Proses benar tetapi hasil akhir salah.
+6. Whole diketahui berbeda.
+7. Whole tidak diketahui.
+8. Satu gap konseptual saja.
+9. Satu gap operasi saja.
+10. Dua gap terkonfirmasi.
+11. Remediasi pertama tidak menutup gap lain yang masih relevan.
+12. Retest mengulang item identik.
+13. Shortcut dipakai di luar batas.
+14. Strategi benar pada contoh tetapi gagal pada representasi baru.
+15. Bukti mastery hanya dari satu item.
+16. Jawaban cepat tetapi salah.
+17. Target waktu belum dikalibrasi.
+18. Skill ID item tidak terdaftar.
+19. Item final memakai stimulus yang sudah membocorkan kunci dari contoh/gate.
+20. Flowchart konten bertentangan dengan tabel sesi atau aturan pedagogis.
+
+Jangan menjalankan atau mensimulasikan state machine, network failure, event transport, atau workflow reviewer LMS sebagai persyaratan repository materi.
+
+### 13. Severity dan disposition
+
+Gunakan severity BLOCKER, CRITICAL, MAJOR, MODERATE, MINOR, OBSERVATION sesuai standar audit universal.
+
+Setiap finding harus mempunyai:
+- ID;
+- severity dan confidence;
+- lokasi file/heading/baris;
+- bukti spesifik;
+- dampak;
+- rekomendasi;
+- acceptance criteria;
+- disposition: VALID — IN SCOPE, VALID — LMS BOUNDARY, PARTIAL, NOT VALID, OWNER DECISION, atau OPEN — EVIDENCE REQUIRED.
+
+Jangan menaikkan severity karena ketiadaan detail LMS yang memang di luar scope. Jangan menganggap temuan selesai hanya karena penulis mengubah dokumen. Closure independen memerlukan pemeriksaan ulang terhadap commit perbaikan.
+
+### 14. Format laporan
+
+1. Identitas auditor dan model/versi.
+2. Tanggal, commit SHA, blob SHA, versi, line count.
+3. Dokumen yang diperiksa dan tidak diperiksa.
+4. Keterbatasan dan status blind/non-blind.
+5. Executive verdict: PASS / PASS WITH CONDITIONS / CHANGES REQUIRED / NOT AUDITABLE.
+6. Skor per dimensi dengan alasan.
+7. Ringkasan temuan per severity.
+8. Tabel temuan lengkap dengan bukti dan acceptance criteria.
+9. Audit matematika per item.
+10. Audit prasyarat, pedagogi, Three-Step, quick strategy, dan transfer.
+11. Audit asesmen, novelty, rubrik, dan traceability.
+12. Audit flowchart konten.
+13. Audit timing per item.
+14. Audit TKA dan sumber yang benar-benar diverifikasi.
+15. Pemisahan repository materi versus LMS.
+16. Hal yang memerlukan ahli/pilot/pengujian eksternal.
+17. Prioritas perbaikan dan gerbang berikutnya.
+
+Jangan menggunakan skor rata-rata untuk menutupi BLOCKER/CRITICAL/MAJOR yang valid dan terbuka.
+
+### 15. Batas klaim dan penutup
+
+Jangan mengklaim telah menguji HTML, H5P, video, aksesibilitas runtime, efektivitas pembelajaran, atau hasil murid jika pengujian tidak dilakukan.
+
+Jangan menyatakan blueprint disetujui pemilik atau siap produksi. Audit dokumen tidak menggantikan review ahli Matematika, approval pemilik, uji guru/murid, runtime, atau kalibrasi empiris.
+
+Serahkan laporan berbasis bukti. Jangan mengedit repository atau melakukan deployment.
