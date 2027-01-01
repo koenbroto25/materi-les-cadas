@@ -4,7 +4,7 @@
 **Tanggal:** 1 Januari 2027
 **Repository:** https://github.com/koenbroto25/materi-les-cadas
 **Branch:** main
-**Commit baseline dokumen final:** `46c56b31c8effee6dffe9a93360b81806aa3e9c5`
+**Commit baseline dokumen final:** `40466e2e61d49323870d18f0c47c4a97c0e782ea`
 
 > Laporan ini mencatat penyelesaian temuan pre-audit internal. Ini bukan hasil audit LLM pihak ketiga, bukan review guru/ahli, bukan bukti runtime, bukan validasi aksesibilitas, dan bukan approval pemilik.
 
@@ -36,7 +36,7 @@ Semua perubahan diterapkan langsung pada `main`. Tidak ada branch baru, HTML/H5P
 - S01: satu Full HTML wajib untuk semua murid, sembilan segmen internal, satu flowchart implementasi kanonis di §17.6.
 - Readiness: status SIAP/HAMPIR SIAP/PERLU PEMATANGAN/NEEDS_REVIEW dipetakan ke gap; konflik status-evidence tidak boleh auto-pass.
 - Evidence: event/progress dipisahkan dari mastery; attempt dan versi artefak/rubrik dipertahankan.
-- S-FINAL/remediasi: flowchart dibatasi; setelah dua cycle tanpa evidence memadai, proses otomatis berhenti dan beralih ke needs_review.
+- S02, S-FINAL, dan remediasi: loop dibatasi; setelah dua attempt/cycle dan satu alternatif bila ditetapkan, proses otomatis berhenti dan beralih ke needs_review.
 
 ## 4. Batas audit yang masih berlaku
 
