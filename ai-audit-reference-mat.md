@@ -120,8 +120,8 @@ Pastikan S00 wajib untuk semua murid, berupa tepat satu HTML mandiri khusus diag
 | S00 | Satu HTML diagnostik; jumlah item dasar dan probe sesuai blueprint bab; evidence per skill; output LMS | Jumlah item/probe tidak terdefinisi dalam blueprint bab, pengajaran inti, atau routing diputuskan HTML |
 | SP1 | Satu HTML mandiri; gap konseptual/notasi; checkpoint, batas siklus, evidence, exit/fallback | Dipanggil tanpa gap, retry tak terbatas, atau exit tidak jelas |
 | SP2 | Satu HTML mandiri; gap operasi dasar; checkpoint, batas siklus, evidence, exit/fallback | Dipanggil tanpa gap, retry tak terbatas, atau exit tidak jelas |
-| S01 | Satu Full HTML wajib semua murid; sembilan segmen internal sesuai blueprint bab; Gerbang PASS pada segmen 8 dan Tiga Langkah Cepat pada segmen 9 hanya setelah PASS; satu flowchart kanonis | Dipecah tanpa approval, segmen 9 terbuka sebelum PASS, jumlah segmen tidak konsisten, atau murid tidak menjalankan sesi wajib |
-| S02+ | Tiap artefak memiliki ID, tujuan, skill, bentuk, flowchart, assignment/routing | Peta latihan dan Session ID bertentangan |
+| S01 | Satu video penjelasan dengan H5P Interactive Video; sembilan scene internal; latihan terbimbing dan feedback video; Gerbang PASS pada scene 8 dan Tiga Langkah Cepat pada scene 9 hanya setelah PASS | Tidak ada video/interaksi/bimbingan yang dispesifikasikan, scene 9 terbuka sebelum PASS, atau konstruk gate berubah |
+| S02 | Paket latihan mandiri wajib tersedia di repository dengan item, skill, prompt, kunci/rubrik, feedback, timing, dan aset; LMS menentukan apakah/kapan ditampilkan | Konten S02 tidak dibuat atau item tidak memiliki kontrak lengkap |
 | S-FINAL | Asesmen tersendiri, cakupan skill dan transfer terpetakan | Tidak ada aturan exit/transfer |
 | S-REMED/S-RETEST | Gap/error-to-skill, aktivitas spesifik, item paralel, histori attempt, batas retry/fallback | Remediasi generik, item retest identik, atau loop tak berujung |
 
@@ -425,9 +425,9 @@ Auditor harus memeriksa pemisahan prerequisite evidence dari core mastery eviden
 Audit AI dapat dilakukan sebelum approval sebagai quality gate. Audit AI bukan approval pemilik, review guru/ahli, verifikasi sumber yang belum diakses, uji runtime, uji aksesibilitas, atau uji murid. Semua status tersebut harus dilaporkan terpisah.
 
 
-## 19. Persyaratan audit khusus rekonstruksi Blueprint Pecahan Senilai v0.9
+## 19. Persyaratan audit khusus Blueprint Pecahan Senilai v1.0
 
-Dokumen blueprint bab v0.9 adalah satu-satunya spesifikasi aktif. Jangan menggunakan §§17–22 versi sebelumnya sebagai sumber aturan. Auditor wajib menguji hal berikut secara langsung terhadap dokumen v0.9:
+Dokumen blueprint bab v1.0 adalah satu-satunya spesifikasi aktif. Jangan menggunakan versi historis v0.9 atau bagian lama sebagai sumber aturan. Auditor wajib menguji hal berikut secara langsung terhadap dokumen v1.0:
 
 1. Dua konstruk whole dipisahkan: ukuran whole diketahui berbeda → kuantitas bagian pasti berbeda; ukuran whole tidak diketahui → kuantitas absolut tidak dapat ditentukan.
 2. Setiap MCQ memiliki target eksplisit, opsi, satu kunci, dan alasan bila konstruk meminta justifikasi. Periksa GATE-01A dan FT-03.
@@ -447,7 +447,7 @@ Temuan pada v0.9 tidak boleh dianggap CLOSED hanya karena tabel register atau ri
 
 ## 20. Ketentuan TKA content scope dan presisi timing per item
 
-1. Materi dikembangkan untuk les persiapan TKA, bukan les reguler berdasarkan kelas. Jangan memaksakan kelas/jenjang reguler sebagai struktur urutan materi tanpa arahan pemilik.
+1. Materi SD dikembangkan untuk persiapan TKA dengan target siswa kelas 6 SD. Struktur materi tetap berdasarkan kompetensi TKA, bukan urutan les reguler kelas 1–6.
 2. Penjelasan harus ringkas, jelas, sesuai bahasa siswa, dan langsung dapat diterapkan pada latihan soal.
 3. Video, worked example, feedback, dan latihan harus mengajarkan strategi serta langkah yang konsisten.
 4. **Setiap item latihan** harus memiliki spesifikasi presisi jawaban dan presisi timing. Wajib ada timing_mode, target_time_sec individual, aturan mulai/berhenti waktu, kriteria akurasi, dan status kalibrasi.
@@ -565,7 +565,7 @@ Auditor harus membedakan status berdasarkan objek yang dinilai:
 - Lulus audit blueprint tidak berarti aset/HTML/H5P/video telah dibuat atau diuji.
 - Audit AI bukan review ahli, approval pemilik, uji murid, runtime, aksesibilitas, atau kalibrasi empiris.
 
-Jangan menganggap ketiadaan target kelas reguler sebagai kekurangan jika mandat produk adalah persiapan TKA dan MATHEMATICS_CONTENT_SCOPE.md melarang asumsi kelas target. Catat keputusan target kelas hanya jika dibutuhkan oleh sumber/profil resmi atau keputusan pemilik yang relevan; jangan menciptakan blocker administratif tanpa dampak yang dapat dibuktikan.
+Untuk seluruh materi persiapan TKA SD Les Cadas, target peserta adalah kelas 6 SD. Jangan meminta pemilik menentukan target kelas berulang kali. Gunakan kelas 6 SD sebagai acuan bahasa, perkembangan, dan beban kognitif; jangan mengubah repository menjadi urutan les reguler kelas 1–6.
 
 ### 21.8 Severity, disposition, dan closure
 
