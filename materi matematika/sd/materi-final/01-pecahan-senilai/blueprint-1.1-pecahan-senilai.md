@@ -881,21 +881,16 @@ flowchart TD
  G --> H["7. Analisis kesalahan"]
  H --> I["8. Praktik terbimbing dan feedback"]
  I --> J{"Checkpoint skill memadai?"}
- J -->|"Ya"| L["Lanjut ke segmen berikutnya"]
+ J -->|"Ya"| R["9. Ringkasan dan refleksi"]
  J -->|"Tidak; attempt < 2"| K["Feedback spesifik dan latihan bentuk sama"]
  K --> I
  J -->|"Tidak setelah 2 attempt"| M["Satu representasi alternatif + item paralel baru"]
  M --> N{"Evidence alternatif memadai?"}
- N -->|"Ya"| L
+ N -->|"Ya"| R
  N -->|"Tidak"| O["Tandai insufficient_evidence / needs_review; catat follow-up LMS"]
- O --> L
- L --> P{"Masih ada segmen?"}
- P -->|"Ya"| Q["Lanjut segmen S01 berikutnya"]
- Q --> I
- P -->|"Tidak"| R["9. Ringkasan dan refleksi"]
+ O --> R
  R --> S["Kirim evidence, segmen terakhir, completion ke LMS"]
 ~~~
-
 ### 17.7 Batas tanggung jawab LMS dan HTML
 
 - LMS adalah pemilik manifest, urutan antar-sesi, akses wajib/kondisional, readiness routing, histori attempt, progress, dan mastery.
@@ -1054,6 +1049,39 @@ Flowchart implementasi SP1 hanya berada di §17.4. Flowchart implementasi SP2 ha
 
 Aturan batas yang berlaku untuk keduanya: maksimum dua instructional cycle per skill; cycle kedua menggunakan item/representasi berbeda; setelah dua cycle tanpa evidence memadai, terminal state adalah needs_review dan LMS menerima event serta histori attempt. Resume teknis bukan cycle baru.
 
+### 19.7A Flowchart S-FINAL — asesmen bab
+~~~mermaid
+flowchart TD
+ A["LMS launch S-FINAL; load item/rubric version"] --> B["Murid mengerjakan 10 butir baru"]
+ B --> C["Validasi respons dan simpan attempt"]
+ C --> D{"Semua item selesai?"}
+ D -->|"Tidak"| B
+ D -->|"Ya"| E["Kirim evidence per Skill ID"]
+ E --> F{"Semua skill kritis memenuhi rule?"}
+ F -->|"Ya"| G["Evaluasi evidence transfer"]
+ F -->|"Tidak"| H["Petakan gap Skill ID/Error Code"]
+ G --> I{"Evidence transfer memadai?"}
+ I -->|"Ya"| J["Tandai S-FINAL lulus; laporan bab"]
+ I -->|"Tidak"| H
+ H --> K{"Remediation cycle < 2?"}
+ K -->|"Ya"| L["S-REMED terarah lalu S-RETEST paralel"]
+ L --> M["LMS evaluasi evidence baru"]
+ M --> F
+ K -->|"Tidak"| N["needs_review; hentikan loop otomatis dan minta dukungan guru"]
+~~~
+
+### 19.7B Flowchart S-TRANSFER — penerapan baru
+~~~mermaid
+flowchart TD
+ A["S-FINAL membuka segmen transfer"] --> B["Tampilkan soal/representasi baru"]
+ B --> C["Murid memilih strategi dan menyelesaikan mandiri"]
+ C --> D["Murid memberi alasan/pemeriksaan sesuai skill"]
+ D --> E["Rubrik menilai penerapan dan transfer"]
+ E --> F{"Evidence transfer memadai?"}
+ F -->|"Tidak"| G["Catat gap; arahkan remediasi spesifik/review guru"]
+ F -->|"Ya"| H["Kirim evidence transfer ke LMS"]
+ H --> I["LMS perbarui mastery dan laporan bab"]
+~~~
 ### 19.6 S02 latihan mandiri/H5P
 
 S02 adalah unit sesi untuk satu set latihan; setiap paket H5P mandiri memiliki Activity ID dan flowchart sendiri. Aktivitas yang tersedia:
@@ -1119,14 +1147,17 @@ Tidak ada persentase total universal. Skill kritis memerlukan evidence memadai p
 ~~~mermaid
 flowchart TD
  A["LMS menerima gap Skill ID/Error Code"] --> B["Pilih remediasi spesifik"]
- B --> C["Representasi/penjelasan alternatif"]
- C --> D["Latihan dengan hint bertahap"]
- D --> E["Retest paralel"]
- E --> F{"Evidence memenuhi rule?"}
- F -->|"Ya"| G["Kirim evidence; LMS perbarui status"]
- F -->|"Tidak"| H["needs_review + dukungan guru"]
- H --> I["Pilih dukungan berikut"]
- I --> B
+ B --> C["Cycle 1: representasi/penjelasan alternatif + latihan"]
+ C --> D["Retest paralel 1"]
+ D --> E{"Evidence memenuhi rule?"}
+ E -->|"Ya"| F["LMS perbarui status; lanjut sesuai routing"]
+ E -->|"Tidak"| G{"Remediation cycle < 2?"}
+ G -->|"Ya"| H["Cycle 2: dukungan berbeda + retest paralel baru"]
+ H --> I{"Evidence memenuhi rule?"}
+ I -->|"Ya"| F
+ I -->|"Tidak"| J["needs_review; stop automatic retry"]
+ G -->|"Tidak"| J
+ J --> K["Kirim terminal state; dukungan guru"]
 ~~~
 
 Setelah dua siklus remediasi tanpa bukti kemajuan pada skill sama, hentikan pengulangan identik, tandai needs_review dan tawarkan dukungan guru/representasi alternatif. Angka dua adalah batas dukungan awal pilot, bukan ambang mastery. Pada checkpoint S01, maksimal dua percobaan identik sebelum menawarkan representasi alternatif; retry historis tidak dihapus.
