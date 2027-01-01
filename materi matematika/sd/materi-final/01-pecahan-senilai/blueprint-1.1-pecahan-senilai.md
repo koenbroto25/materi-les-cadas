@@ -739,7 +739,7 @@ Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi ya
 
 ### 17.2 Batas klaim
 
-Belum ada aset final, HTML, H5P, runtime, uji aksesibilitas, pilot siswa, kalibrasi, atau evaluasi efektivitas. Blueprint konten masih menunggu audit pihak ketiga dan approval sesuai §17.4. Audit LLM tidak menggantikan review ahli atau approval pemilik.
+Belum ada aset final, HTML, H5P, runtime, uji aksesibilitas, pilot siswa, kalibrasi, atau evaluasi efektivitas. Laporan audit 1 Januari 2027 diterima dengan status NOT AUDITABLE AS INDEPENDENT REVIEW karena independensi model tidak dapat diverifikasi. Revisi ini menunggu re-audit oleh LLM yang independensinya dapat dinyatakan secara memadai, review ahli Matematika, dan approval pemilik sesuai §17.4. Audit LLM tidak menggantikan review ahli atau approval pemilik.
 
 ### 17.3 Batas cakupan repository materi
 
@@ -758,7 +758,7 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 ### 17.4 Status persetujuan
 
 - Master Blueprint Matematika (master-blueprint-mat.md): DRAFT; masih menunggu review independen pihak ketiga sesuai project-rules.md §6.4 dan §7.2.
-- Blueprint khusus Matematika: menunggu review LLM pihak ketiga.
+- Blueprint khusus Matematika: laporan 1 Januari 2027 diterima, tetapi berstatus NOT AUDITABLE AS INDEPENDENT REVIEW; revisi pada commit ini belum memperoleh re-audit independen yang dapat diverifikasi.
 - Blueprint khusus Matematika belum boleh diajukan untuk review pemilik sampai seluruh temuan review pihak ketiga telah diperbaiki, diverifikasi, dan dinyatakan approved.
 - Status progres, checklist internal, atau penutupan temuan oleh penulis bukan pengganti persetujuan pihak ketiga maupun persetujuan pemilik.
 
