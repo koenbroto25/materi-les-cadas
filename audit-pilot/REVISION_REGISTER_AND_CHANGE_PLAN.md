@@ -116,3 +116,53 @@ Dokumen primer direvisi pada branch main setelah laporan eksternal CHANGES REQUI
 - [ ] Review pemilik, review guru, dan uji runtime tetap terpisah.
 
 **Verdict:** revisi dokumen substantif telah diterapkan, tetapi tidak semua temuan dapat dinyatakan CLOSED. Status beberapa temuan PARTIAL dan O-01 OPEN; audit independen ulang diperlukan sebelum teacher review atau approval.
+
+
+## 7. Update setelah penajaman diagnostik — 1 Januari 2027
+
+Commit tambahan:
+- Blueprint Pecahan Senilai v0.8.1: 0b2e125114237e175584048ceb21f53252d14694.
+- Audit Reference lintas bab: 360008df05de5613592fd657f2a37743dbad6097.
+
+Penajaman:
+- Pairing diagnostik konseptual kini dipisahkan: PRE-01A + PRE-02A untuk makna pecahan; PRE-01B + PRE-02B untuk whole setara.
+- Hasil 2/2, 1/2, 0/2, BLANK dan INVALID diberi keputusan yang berbeda.
+- Probe operasi memiliki angka dan kunci eksplisit.
+- SP1/SP2 memiliki item konfirmasi, pengajaran, retest, dan feedback ladder minimum.
+- FT-12 diberi angka eksplisit 400 g, 600 g, 800 g sehingga jumlah 3/4 adalah 300 g, 450 g, 600 g.
+- Legacy flowchart §19.5 ditandai superseded dan cabang SP1 diperbaiki; naskah VID-S01-02 diselaraskan ke faktor ×4; flowchart dan tabel final test lama ditandai superseded oleh §21.
+
+### 7.1 Status realistis setelah penajaman
+
+| Finding | Status internal terbaru | Catatan |
+|---|---|---|
+| F-01 | PATCHED | Konsistensi aktif ×4; bagian lama ditandai historis |
+| F-02 | PATCHED | Routing kanonis §21.2; legacy flowchart ditandai superseded dan cabang dibetulkan |
+| F-03 | PARTIAL | Pemetaan aset benar; file aset belum dibuat |
+| F-04 | PARTIAL | Gate didefinisikan; review ahli/validasi item belum dilakukan |
+| F-05 | PARTIAL | Contoh dan feedback ditambah; belum seluruh item memiliki respons salah/hint lengkap |
+| F-06 | PARTIAL | Keputusan kombinasi utama ditulis; perlu adversarial check seluruh kombinasi |
+| F-07 | PATCHED | Prerequisite Skill ID dipisah dari mastery inti |
+| F-08 | PARTIAL | Scorer/rubrik ditetapkan; uji konsistensi antaritem belum dilakukan |
+| F-09 | PATCHED | FT-11 menguji whole berbeda ukuran |
+| F-10 | PARTIAL | FT-12 orisinal dalam dokumen; novelty terhadap seluruh sumber perlu diperiksa |
+| F-11 | PARTIAL | SP1/SP2 item minimum tersedia; paket sesi lengkap masih perlu dirinci |
+| F-12 | PATCHED | Pairing diagnostik dan provisional gap diperjelas |
+| F-13 | PATCHED | Status dan routing diperjelas; perlu audit adversarial |
+| F-14 | PARTIAL | Terminal state ada; seluruh transisi lintas sesi masih perlu pemeriksaan |
+| F-15 | PARTIAL | Transfer retest disebut; bank lengkap dan scorer belum selesai |
+| F-16 | PARTIAL | Konflik utama ditandai superseded; scan menyeluruh bagian historis masih diperlukan |
+| F-17 | PARTIAL | CTX-01–03 ditulis; review kewajaran konteks belum dilakukan |
+| F-18 | PARTIAL | Event schema ada; kebijakan consent/retensi/otorisasi perlu keputusan pemilik |
+| F-19 | PATCHED | Jumlah item/segmen dibuat spesifik per bab |
+| F-20 | PARTIAL | Traceability schema ada; nilai per item belum lengkap |
+| F-21 | PARTIAL | Kriteria aksesibilitas tertulis; belum ada artefak/uji |
+| F-22 | PATCHED | not_calibrated ditegaskan |
+| F-23 | PATCHED | Alasan FPB(2,3)=1 ditambahkan |
+| F-24 | PARTIAL | Format dan kasus tidak senilai diperjelas; distribusi perlu review |
+| F-25 | PATCHED | Status REVISED dan urutan audit/approval jelas |
+| F-26 | PATCHED | Faktor persekutuan bukan trigger SP2 otomatis |
+| F-27 | PATCHED | Editorial utama diperbaiki |
+| O-01 | OPEN | Stimulus resmi No. 22 belum diverifikasi langsung |
+
+**Status paket:** dokumen telah direvisi dan prompt re-audit telah diperbarui. Belum ada hasil audit LLM independen kedua. Tidak boleh menyatakan semua temuan CLOSED atau teacher-ready.
