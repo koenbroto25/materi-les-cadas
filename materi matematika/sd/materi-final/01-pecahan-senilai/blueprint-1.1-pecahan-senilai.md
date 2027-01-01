@@ -790,6 +790,13 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | AUD-16 | SP2 memakai faktor 2–5. | AUTHOR-REVISED |
 | AUD-17 | EX-W01/W04 memiliki DITANYAKAN/DIKETAHUI; EX-W02/W03 memiliki hint/fading. | AUTHOR-REVISED — re-audit pending |
 
+**Ringkasan sapuan novelty internal (bukan closure independen):**
+- 84 ID item unik terdaftar; tidak ada ID ganda. Seluruh item tetap berstatus `NOT_VERIFIED` sampai pemeriksaan independen.
+- Klaster whole tidak diketahui direstrukturisasi menjadi tugas yang berbeda: identifikasi data hilang (S02-07), evaluasi klaim (GATE-01H), perhitungan pada whole diketahui (FT-12), kesamaan kuantitas absolut dengan proporsi berbeda (RT-WHOLE-B), dan konstruksi contoh tandingan (CTX-01).
+- Tumpang tindih angka CP-07 dengan S02-02 dihilangkan; FT-16 tidak lagi memakai pasangan angka FT-03 dan kini memakai bukti langsung `5/8 = 10/16` pada whole yang sama; CTX-03 memakai pasangan panjang baru `7/12 m = 21/36 m`.
+- Ketidaksesuaian stimulus dan angka pada V04–V09 dengan baris item diperiksa dan diselaraskan; RT-RULE-A pada ringkasan retest disamakan dengan traceability `7/15 = 14/30`.
+- Pengulangan skill yang masih ada dipertahankan hanya sebagai latihan paralel/distributed practice dengan stimulus, angka, representasi, atau operasi respons yang berbeda; auditor eksternal tetap harus menilai apakah perbedaannya substantif, bukan sekadar kosmetik.
+
 Penulis tidak menutup temuan audit secara independen. Auditor harus memeriksa ulang seluruh item, nilai hasil, stimulus, struktur penalaran, aset, serta traceability pada commit revisi.
 
 ### 15.5 Batas closure
