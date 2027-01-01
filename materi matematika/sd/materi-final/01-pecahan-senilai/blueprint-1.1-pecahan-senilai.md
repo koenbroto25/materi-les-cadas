@@ -2,10 +2,10 @@
 
 - **Versi:** 1.0 — revisi batas pembelajaran sebelumnya dan profil numerik SD-01.
 - **Tanggal:** 1 Januari 2027.
-- **Status desain:** RECONSTRUCTED — MENUNGGU AUDIT AI INDEPENDEN, REVIEW AHLI MATEMATIKA, DAN APPROVAL PEMILIK.
-- **Status produksi:** TERKUNCI. Dokumen ini bukan izin membuat HTML, H5P, video, aset final, atau melakukan deployment.
+- **Status desain:** REVISI PENULIS BERDASARKAN AUDIT INDEPENDEN 1 JANUARI 2027 — MENUNGGU RE-AUDIT INDEPENDEN, REVIEW AHLI MATEMATIKA, DAN APPROVAL PEMILIK.
+- **Status produksi:** SPESIFIKASI VIDEO/H5P, S02, DAN MATERI PRASYARAT TELAH DITETAPKAN. Aset video final dan paket H5P belum dinyatakan selesai sampai artefak aktual tersedia dan diperiksa. Tidak ada izin deployment.
 - **Material ID:** SD-01.
-- **Jenjang:** SD/MI; persiapan TKA Matematika. Target kelas spesifik masih menunggu konfirmasi pemilik.
+- **Jenjang/target:** SD/MI — seluruh materi persiapan TKA SD Les Cadas ditujukan untuk siswa kelas 6 SD.
 - **Sumber materi:** materi matematika/sd/materi-final/01-pecahan-senilai.md.
 - **Standar pengendali:** master-blueprint-mat.md, master-blueprint.md, ai-audit-reference-mat.md, dan ai-audit-reference.md.
 - **Otoritas:** materi sumber dan kebenaran matematika mengatur isi; Master Blueprint Matematika mengatur desain pedagogis; LMS/Cadas menghitung status, mastery, assignment, dan routing. HTML bukan otoritas keputusan.
@@ -134,7 +134,7 @@ Satuan/konversi diberi N/A bila tidak relevan. Jangan memberi nilai penuh hanya 
 | S-REMED | Dukungan terarah per skill/error | Artefak yang ditetapkan LMS dari assignment terversi | Kondisional | Skill ID dan error code yang belum dikuasai | Bukti latihan dan perbaikan miskonsepsi | Kriteria konten remediasi dipenuhi atau batas dua siklus tercapai | Bukti cukup → S-RETEST; belum cukup → tindak lanjut LMS |
 | S-RETEST | Asesmen paralel setelah remediasi | Item baru/paralel | Kondisional | Skill/error target dan item set yang belum pernah dilihat | Respons item baru, alasan, model, dan rubrik | Bukti baru memenuhi kriteria skill atau tetap belum memadai | Kirim evidence untuk penilaian bab; routing berikutnya milik LMS |
 
-S00, SP1, SP2, dan S01 tidak digabung. Welcome/orientasi adalah segmen internal S01, bukan file/session terpisah. SP1 dan SP2 adalah HTML terpisah. S01 memiliki sembilan segmen internal:
+S00, SP1, SP2, dan S01 tidak digabung. Welcome/orientasi adalah segmen internal S01, bukan file/session terpisah. SP1 dan SP2 adalah HTML terpisah dan keduanya wajib tersedia lengkap di repository, terlepas dari keputusan LMS untuk menampilkannya kepada murid. S01 adalah satu pengalaman video pembelajaran inti yang dibungkus H5P Interactive Video, dengan sembilan scene/segmen internal:
 1. Orientasi dan tujuan.
 2. Mengingat makna pecahan.
 3. Nilai sama, bentuk berbeda.
@@ -376,7 +376,7 @@ Urutan konten:
 - Setiap remediasi harus diikuti item retest baru yang tidak mengulang stimulus.
 - Keputusan teknis tentang status, assignment, antrean review, retry, dan override tidak ditetapkan di repository materi.
 
-## 8. S01 — kontrak sembilan segmen
+## 8. S01 — video penjelasan dan latihan terbimbing dengan H5P Interactive Video
 
 | Segmen | Isi | Evidence |
 |---|---|---|
@@ -399,7 +399,7 @@ Urutan konten:
 | EX-W03 | Sederhanakan 12/18: bagi keduanya dengan 6 → 2/3; FPB(2,3)=1 | Berhenti pada 6/9 | “6/9 masih dapat dibagi 3. Kesetaraan belum membuktikan paling sederhana.” |
 | EX-W04 | Dua pita berbeda panjang 14 cm dan 22 cm masing-masing 1/2 diarsir: 7 cm vs 11 cm | “Sama karena keduanya 1/2” | “Proporsi sama; ukuran whole berbeda. Hitung bagian absolut.” |
 
-Pengajaran pendukung/bridge pada segmen 5 — gunakan konteks pecahan dari kuantitas hanya jika pembagian whole menjadi bagian sama besar dan pengambilan beberapa bagian telah diajarkan sebelumnya. Contoh: 3/4 dari pita 28 cm = 21 cm (28÷4=7; 3×7=21). Hubungkan hasilnya kembali ke konstruk bab: 21 cm dari 28 cm adalah 21/28 dari keseluruhan, dan 21/28 = 3/4. Contoh ini hanya jembatan representasi dari konteks bagian-keseluruhan ke pecahan senilai; bukan tujuan baru atau bukti mastery operasi pecahan dari kuantitas. Jika riwayat pembelajaran operasi yang diperlukan tidak dapat diverifikasi, jangan menuntut perhitungan 28÷4 dan 3×7; gunakan model yang sudah diketahui atau hilangkan contoh kuantitatif tersebut. Three-Step: SIAPKAN (whole 28 cm, 4 bagian sama besar, 3 bagian dipilih) → KERJAKAN (28÷4=7; 3×7=21) → SELESAIKAN (21/28=3/4; cek 4×7=28).
+**Bridge lama 3/4 dari 28 cm dihapus.** Ganti dengan pembuktian langsung pecahan senilai: satu whole dibagi 8 bagian sama besar dengan 5 bagian diarsir (5/8); whole yang sama kemudian dibagi menjadi 16 bagian dengan membelah setiap bagian menjadi dua, sehingga 10 bagian diarsir (10/16). Luas arsiran tetap sama. Secara simbolik: 5/8 × 2/2 = 10/16 karena 2/2 = 1. Three-Step: SIAPKAN (pastikan whole sama dan partisi sama besar) → KERJAKAN (belah setiap bagian menjadi dua; pembilang dan penyebut dikali 2) → SELESAIKAN (5/8 = 10/16; periksa luas arsiran tetap). Tidak ada operasi pecahan dari kuantitas.
 
 Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedback, hint alternatif, dan titik fading. Tabel ini spesifikasi naskah, bukan bukti media telah dibuat.
 
