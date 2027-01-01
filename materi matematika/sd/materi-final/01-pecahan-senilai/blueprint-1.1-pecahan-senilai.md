@@ -413,7 +413,7 @@ Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedb
 | CP-04 | Lengkapi 5/12 = ?/36 | 15; faktor ×3 |
 | CP-05 | S01 §8.2 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 5/14 dan 10/28 di titik sama | ACCURACY_FIRST |
 | CP-06 | S01 §8.2 | SIMPLIFY / N/A—core | V07 | isian + proses; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 16/20=4/5; FPB 1 | ACCURACY_FIRST |
-| CP-07 | S01 §8.2 | EQUIV-JUSTIFY / N/A—core | none | koreksi klaim + alasan; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 3/11≠6/20; koreksi 6/22 | ACCURACY_FIRST |
+| CP-07 | S01 §8.2 | EQUIV-JUSTIFY / N/A—core | none | koreksi klaim + alasan; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 5/13≠10/25; koreksi 10/26 | ACCURACY_FIRST |
 | CP-08 | Pita 9 cm; bagian sepanjang 6 cm ditandai. Tuliskan bagian sebagai pecahan dari seluruh pita, sederhanakan, dan jelaskan kesetaraannya dengan 2/3. | 6/9 = 2/3; konstruk utama pecahan senilai dalam konteks, bukan menghitung 2/3 × 9 cm. |
 | CP-09 | Pilih metode untuk memeriksa 5/6 = 15/18 dan jelaskan | Kalikan atas/bawah dengan 3 atau model ekuivalen |
 
@@ -496,7 +496,7 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | FT-13 | TKA-MODEL | APPLYING | Pita panjangnya 45 cm; bagian sepanjang 35 cm ditandai. Nyatakan bagian itu sebagai pecahan dari seluruh pita, sederhanakan, dan buktikan kesetaraannya dengan 7/9. | Konteks terstruktur + alasan | 35/45 = 7/9; bagi pembilang dan penyebut dengan 5. Konstruk utama pecahan senilai, bukan menghitung 7/9 × 45. |
 | FT-14 | EQUIV-RULE | APPLYING | Tiga kartu pecahan 7/13, 14/26, 21/39 dalam pola titik pada grid baru; pilih kartu bernilai sama dan jelaskan faktor | Klasifikasi + alasan | Ketiganya senilai; 14/26 = 7/13 ×2; 21/39 = 7/13 ×3 |
 | FT-15 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | strategi + proses; RUBRIC_REVIEW | APPLYING | ERR-JUSTIFICATION | 4/15=12/45; faktor ×3 | TKA_TIMED |
-| FT-16 | EQUIV-JUSTIFY | REASONING | Nilai pernyataan “Jika pembilang dan penyebut berbeda, pecahan pasti tidak senilai.” Beri contoh bantahan | PG + alasan | Salah; contoh 4/9 = 8/18 |
+| FT-16 | EQUIV-JUSTIFY | REASONING | Nilai pernyataan “Jika pembilang dan penyebut berbeda, pecahan pasti tidak senilai.” Beri contoh bantahan | PG + alasan | Salah; contoh 5/8 = 10/16 pada whole yang sama |
 
 **Catatan klasifikasi:** cognitive_level pada tabel adalah pemetaan awal terhadap definisi KNOWING/APPLYING/REASONING di `acuan-tka-mat.md` §5, bukan klaim klasifikasi resmi yang telah disahkan reviewer. Penetapan akhir harus diverifikasi ahli Matematika berdasarkan tuntutan kognitif item, bukan berdasarkan tingkat kesulitan atau panjang stimulus.
 
@@ -532,7 +532,7 @@ Remediasi ditentukan berdasarkan Skill ID dan jenis kesalahan konseptual, bukan 
 | EQUAL-WHOLE | RT-WHOLE-A: whole 15 cm vs 27 cm, masing-masing 1/3; bandingkan secara kualitatif | RT-WHOLE-B: pita 18 cm dengan 2/3 diarsir dibandingkan pita 24 cm dengan 1/2 diarsir | Menentukan panjang absolut; RT-WHOLE-B membuktikan proporsi berbeda dapat menghasilkan panjang arsiran sama |
 | EQUIV-VISUAL | RT-VIS-A: 3/9 dan 1/3 pada grid baru | RT-VIS-B: 4/12 dan 1/3 pada susunan titik | Mengidentifikasi kesetaraan dan memberi alasan |
 | EQUIV-NUMBERLINE | RT-NL-A: 7/20 dan 14/40 | RT-NL-B: 7/16 dan 14/32 | Menempatkan nilai pada titik sama |
-| EQUIV-RULE | RT-RULE-A: 5/9 dengan faktor 4 → 20/36 | RT-RULE-B: 4/13 dengan faktor 3 → 12/39 | Faktor sama pada pembilang dan penyebut |
+| EQUIV-RULE | RT-RULE-A: 7/15 dengan faktor 2 → 14/30 | RT-RULE-B: 4/13 dengan faktor 3 → 12/39 | Faktor sama pada pembilang dan penyebut |
 | SIMPLIFY | RT-SIMP-A: 16/28 → 4/7 | RT-SIMP-B: 24/32 → 3/4 | Faktor persekutuan dan FPB hasil = 1 |
 | EQUIV-JUSTIFY | RT-JUST-A: nilai 6/10 dan 9/15 | RT-JUST-B: nilai 5/16 dan 15/48 | Justifikasi benar dan relevan |
 | TKA-MODEL | RT-MODEL-A: pita 25 cm, bagian 15 cm ditandai; tuliskan 15/25 dan sederhanakan menjadi 3/5 | RT-MODEL-B: wadah 32 L, bagian 20 L terisi; tuliskan 20/32 dan sederhanakan menjadi 5/8 | Menetapkan whole/part, menuliskan pecahan bagian-keseluruhan, dan membuktikan kesetaraan; tidak menguji pecahan × bilangan asli |
@@ -554,7 +554,7 @@ Dua cycle maksimum per skill merupakan batas rancangan konten awal dan harus dit
 |---|---|---|---|
 | CTX-01 | Dua pita masing-masing diarsir 2/5. Buat contoh ukuran kedua pita yang menunjukkan panjang arsiran tidak sama, lalu jelaskan. | Contoh: whole 10 cm dan 20 cm menghasilkan arsiran 4 cm dan 8 cm. Proporsi sama tidak menjamin panjang absolut sama. | S01/Question Detective |
 | CTX-02 | Dua pita panjangnya 15 cm dan 24 cm. Keduanya memiliki 2/3 bagian yang diarsir. Pita mana yang memiliki arsiran lebih panjang? | Pita 24 cm; proporsi sama pada whole lebih besar menghasilkan bagian absolut lebih panjang. | S01/Question Detective |
-| CTX-03 | Dua pita memiliki panjang 3/10 m dan 9/30 m. Apakah panjangnya sama? | Ya; 9/30 = 3/10. | S01/Question Detective |
+| CTX-03 | Dua pita memiliki panjang 7/12 m dan 21/36 m. Apakah panjangnya sama? | Ya; 21/36 = 7/12. | S01/Question Detective |
 
 Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strategi, dan pemeriksaan. CTX-01 menuntut pembuatan contoh tandingan; CTX-02 menuntut perbandingan kuantitas absolut ketika ukuran whole dinyatakan; CTX-03 menguji kesetaraan dua ukuran panjang yang ditulis sebagai pecahan berbeda.
 
@@ -721,7 +721,7 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | CP-04 | S01 §8.2 | EQUIV-RULE / N/A—core | none | isian; kunci/proses; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 5/12=15/36; faktor ×3 | GUIDED_TIMING |
 | CP-05 | S01 §8.2 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 5/14 dan 10/28 di titik sama | ACCURACY_FIRST |
 | CP-06 | S01 §8.2 | SIMPLIFY / N/A—core | V07 | isian + proses; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 16/20=4/5; FPB 1 | ACCURACY_FIRST |
-| CP-07 | S01 §8.2 | EQUIV-JUSTIFY / N/A—core | none | koreksi klaim + alasan; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 3/11≠6/20; koreksi 6/22 | ACCURACY_FIRST |
+| CP-07 | S01 §8.2 | EQUIV-JUSTIFY / N/A—core | none | koreksi klaim + alasan; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 5/13≠10/25; koreksi 10/26 | ACCURACY_FIRST |
 | CP-08 | S01 §8.2 | TKA-MODEL / N/A—core | none | konteks + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 6/9=2/3; bagi pembilang dan penyebut dengan 3 | ACCURACY_FIRST |
 | CP-09 | S01 §8.2 | EQUIV-JUSTIFY / N/A—core | none | strategi + alasan; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 5/6=15/18; faktor ×3 | ACCURACY_FIRST |
 | GATE-01A | S01 §9.1 | EQUIV-VISUAL / N/A—core | V10 | pilihan + alasan; kunci/rubrik; RUBRIC_REVIEW | KNOWING | ERR-EQUIVALENCE | 3/6=1/2 dan alasan nilai/whole | ACCURACY_FIRST |
@@ -747,7 +747,7 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | FT-13 | S-FINAL §10 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 35 cm dari 45 cm = 35/45 = 7/9; pembilang dan penyebut dibagi 5 | TKA_TIMED |
 | FT-14 | S-FINAL §10 | EQUIV-RULE / N/A—core | V08 | klasifikasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | ketiga kartu senilai; faktor 2 dan 3 konsisten | TKA_TIMED |
 | FT-15 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | strategi + proses; RUBRIC_REVIEW | APPLYING | ERR-JUSTIFICATION | 4/15=12/45; faktor ×3 | TKA_TIMED |
-| FT-16 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PG + alasan; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | bantahan sah 4/9=8/18 | TKA_TIMED |
+| FT-16 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PG + alasan; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | bantahan sah 5/8=10/16 pada whole yang sama | TKA_TIMED |
 | RT-MEAN-A | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 4/11 dan interpretasi benar | ACCURACY_FIRST |
 | RT-MEAN-B | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 5/12 | ACCURACY_FIRST |
 | RT-WHOLE-A | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | banding kualitatif + alasan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | whole 15 vs 27 cm; bagian pada 27 cm lebih panjang | ACCURACY_FIRST |
@@ -766,7 +766,7 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | RT-MODEL-B | S-RETEST §11 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 20/32 = 5/8; tulis pecahan dari whole dan sederhanakan dengan ÷4 | ACCURACY_FIRST |
 | CTX-01 | S01 §12 | EQUAL-WHOLE / N/A—core | V09 | bangun contoh tandingan + alasan; RUBRIC_REVIEW | REASONING | ERR-WHOLE-MISMATCH | untuk proporsi 2/5, whole 10 cm dan 20 cm menghasilkan arsiran 4 cm dan 8 cm; pecahan sama tidak menjamin panjang absolut sama | ACCURACY_FIRST |
 | CTX-02 | S01 §12 | EQUAL-WHOLE / N/A—core | V04/V09 | banding kualitatif; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 15 vs 24 cm, proporsi 2/3; pita 24 cm lebih panjang | ACCURACY_FIRST |
-| CTX-03 | S01 §12 | EQUIV-JUSTIFY / N/A—core | none | banding + alasan; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 3/10 m=9/30 m; panjang sama | GUIDED_TIMING |
+| CTX-03 | S01 §12 | EQUIV-JUSTIFY / N/A—core | none | banding + alasan; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 7/12 m=21/36 m; panjang sama | GUIDED_TIMING |
 
 *Level kognitif adalah pemetaan awal, bukan klasifikasi resmi atau hasil review independen. `NOT_MAPPED` digunakan untuk probe prasyarat S00 yang tidak dimaksudkan sebagai item TKA.*
 
