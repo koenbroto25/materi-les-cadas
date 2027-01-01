@@ -260,19 +260,39 @@ Setiap butir wajib punya Item ID, Skill ID, kunci, solusi, rubrik, error code, d
 
 ## 10. Sesi dan flowchart
 
-### 10.1 Kontrak sesi minimal
+### 10.1 Kontrak sesi kanonis
 
-| Session ID | Fungsi | Wajib |
-|---|---|---|
-| S00 | Pretest prasyarat/kesiapan | Semua murid |
-| SP1/SP2 | Pematangan prasyarat terarah; jumlah dapat bertambah bila perlu | Kondisional |
-| S01 | Full HTML core: penjelasan, representasi, checkpoint, worked example, praktik terbimbing, feedback, ringkasan | Semua murid |
-| S02+ | Latihan mandiri/aktivitas lanjutan | Sesuai blueprint bab |
-| S-FINAL | Asesmen akhir bab dan transfer yang ditetapkan | Semua murid |
-| S-REMED | Remediasi spesifik per gap | Kondisional |
-| S-RETEST | Retest paralel | Kondisional |
+Peta sesi setiap bab wajib ditulis sebagai kontrak implementasi, bukan hanya daftar judul. Setiap baris sesi sekurang-kurangnya menyebut: Session ID, tujuan, status wajib/kondisional, bentuk artefak dan jumlah file, cakupan internal, input/launch context, output/evidence, pemilik keputusan, kondisi selesai, dan transisi/routing berikutnya.
 
-Nama sesi tambahan dapat digunakan, tetapi manifest harus menjaga identitas dan fungsi yang jelas. Jangan mengandalkan nomor sesi lama jika sudah ada manifest kanonis.
+| Session ID | Fungsi dan batas artefak | Bentuk artefak | Status |
+|---|---|---|---|
+| S00 | Pretest prasyarat saja; tidak memuat orientasi atau pengajaran materi inti | Tepat 1 HTML mandiri | Wajib semua murid |
+| SP1 | Penguatan prasyarat konseptual/notasi yang dipilih dari gap S00 | 1 HTML mandiri untuk sesi SP1 | Kondisional |
+| SP2 | Penguatan prasyarat prosedural/operasi dasar yang dipilih dari gap S00 | 1 HTML mandiri untuk sesi SP2 | Kondisional |
+| S01 | Full HTML pembelajaran inti; orientasi sampai praktik dan refleksi berada dalam satu pengalaman utuh | Tepat 1 HTML utuh | Wajib semua murid |
+| S02+ | Latihan/penguatan setelah atau di sekitar S01 sesuai aturan assignment bab | Satu HTML atau H5P per artefak/sesi | Sesuai blueprint bab |
+| S-FINAL | Asesmen akhir bab termasuk segmen transfer yang ditetapkan | Sesi asesmen tersendiri | Wajib semua murid |
+| S-REMED | Dukungan terarah untuk skill/error code yang belum terpenuhi | Artefak/aktivitas sesuai gap | Kondisional |
+| S-RETEST | Asesmen paralel atas skill yang diremediasi | Sesi asesmen tersendiri atau bagian terkontrol S-REMED | Kondisional |
+
+**Pemisahan yang tidak boleh dilanggar**
+1. S00 bukan welcome, bukan pengantar materi, dan bukan bagian awal S01. S00 harus menjadi HTML diagnostik mandiri.
+2. S00 mengirim respons/evidence; LMS menghitung profil kesiapan dan memilih routing. HTML S00 tidak memutuskan jalur bab.
+3. SP1 dan SP2 masing-masing merupakan HTML mandiri yang hanya dimuat jika gap terkait terdeteksi. Keduanya tidak boleh digabung otomatis menjadi satu prasyarat universal.
+4. S01 adalah satu HTML utuh yang wajib untuk semua murid. Welcome/orientasi adalah segmen internal S01, bukan artefak/session terpisah.
+5. Segmen internal S01 tidak diberi Session ID baru dan tidak menjadi file HTML terpisah kecuali perubahan blueprint disetujui secara eksplisit.
+6. Setelah sesi prasyarat, LMS mengevaluasi evidence baru. S01 dibuka setelah prasyarat kritis terpenuhi atau setelah NEEDS_REVIEW ditangani sesuai kebijakan bab; tidak ada retry identik tanpa batas.
+7. Semua sesi mandiri harus memiliki flowchart sendiri dan kontrak input/output yang eksplisit.
+
+**Routing minimum yang harus dinyatakan per bab**
+- Semua prasyarat kritis siap → S00 → S01; SP1 dan SP2 dilewati.
+- Gap makna/notasi → S00 → SP1 → evaluasi evidence LMS → S01 bila terpenuhi.
+- Gap operasi dasar → S00 → SP2 → evaluasi evidence LMS → S01 bila terpenuhi.
+- Gap konseptual dan operasi → S00 → SP1 → SP2 → evaluasi evidence LMS → S01.
+- Evidence tidak cukup/bertentangan → NEEDS_REVIEW/probe atau pemeriksaan guru; bukan auto-pass/auto-fail.
+- Semua jalur tetap menuju S01; lulus S00 tidak pernah membebaskan murid dari S01.
+
+Setiap blueprint bab boleh menambah SP atau sesi latihan jika ada dependency yang tervalidasi, tetapi wajib mempertahankan pemisahan S00 dan S01 serta menyatakan urutan, syarat pemicu, kondisi exit, dan transisi LMS secara eksplisit.
 
 ### 10.2 Flowchart wajib
 
