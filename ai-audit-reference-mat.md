@@ -93,23 +93,35 @@ Prasyarat yang tidak memiliki hubungan dependency yang jelas harus dihapus, ditu
 
 ## 5. Gate C — S00, empat status kesiapan, dan routing
 
-Pastikan S00 wajib untuk semua murid, dan memetakan setiap butir ke Prerequisite ID/Skill ID.
+Pastikan S00 wajib untuk semua murid, berupa tepat satu HTML mandiri khusus diagnostik prasyarat. S00 tidak boleh berisi welcome/orientasi pembelajaran inti atau mengajarkan materi bab. Setiap butir dipetakan ke Prerequisite ID, Skill ID, kunci/indikator, rubrik, error code, dan rute gap.
 
-| Status | Auditor harus menemukan | Kesalahan BLOCKER/CRITICAL |
+### Audit kontrak sesi dan artefak
+
+| Session ID | Auditor wajib menemukan | BLOCKER/CRITICAL bila |
 |---|---|---|
-| SIAP | Evidence memadai untuk semua prasyarat kritis | Langsung skip S01 atau dianggap selesai bab |
-| HAMPIR SIAP | Satu gap/skill belum stabil; remediasi terarah | Dipaksa mengulang semua prasyarat |
-| PERLU PEMATANGAN | Dua atau lebih gap kritis/ketergantungan terkait | Hanya diberi satu feedback generik atau diarahkan ke inti tanpa dukungan |
-| NEEDS_REVIEW | Evidence tidak cukup/kontradiktif atau gagal berulang | Auto-pass/auto-fail berdasarkan tebakan/total skor |
+| S00 | 1 HTML mandiri; diagnostik prasyarat saja; semua murid; item/evidence per skill; output dikirim ke LMS | Digabung dengan S01, berisi pengajaran inti, atau routing diputuskan di HTML |
+| SP1 | 1 HTML mandiri; target gap konseptual/notasi yang terpetakan; checkpoint dan evidence keluar | Dipanggil tanpa gap terkait atau hanya disebut tanpa isi/exit criteria |
+| SP2 | 1 HTML mandiri; target gap operasi dasar yang terpetakan; checkpoint dan evidence keluar | Dipanggil tanpa gap terkait atau hanya disebut tanpa isi/exit criteria |
+| S01 | 1 Full HTML utuh, wajib semua murid; orientasi dan semua segmen inti berada di dalam file/pengalaman yang sama | Dipecah menjadi beberapa Session ID/file tanpa keputusan blueprint, atau murid SIAP melewatinya |
+| S02+ | Tiap artefak latihan memiliki ID, tujuan, skill, bentuk, flowchart, dan assignment/routing | Peta latihan dan Session ID saling bertentangan |
+| S-FINAL | Asesmen tersendiri, cakupan skill dan transfer terpetakan | Digabung diam-diam dengan latihan atau tidak ada aturan exit |
+| S-REMED/S-RETEST | Gap/error-to-skill, aktivitas spesifik, item paralel, histori attempt, exit/fallback | Remediasi generik, retest item identik, atau retry tanpa batas |
 
-Audit routing:
-- [ ] Murid SIAP langsung menuju S01.
-- [ ] Semua murid, termasuk SIAP, wajib menyelesaikan S01 Full HTML core.
-- [ ] Murid lain menerima remediasi yang relevan saja.
+### Audit routing minimum
+
+- [ ] Semua murid memulai dari S00.
+- [ ] Jika seluruh prasyarat kritis siap: S00 → S01; SP1/SP2 dilewati.
+- [ ] Jika gap makna/notasi: S00 → SP1 → evaluasi evidence oleh LMS → S01 setelah syarat terpenuhi.
+- [ ] Jika gap operasi dasar: S00 → SP2 → evaluasi evidence oleh LMS → S01 setelah syarat terpenuhi.
+- [ ] Jika dua jenis gap: S00 → SP1 → SP2 → evaluasi evidence oleh LMS → S01.
+- [ ] Gap yang tidak terdeteksi tidak boleh menyebabkan sesi prasyarat dipaksakan.
+- [ ] Evidence tidak cukup/bertentangan menghasilkan NEEDS_REVIEW/probe/review guru, bukan auto-pass/auto-fail.
+- [ ] HTML mengirim evidence; LMS yang menentukan routing lintas sesi dan mastery.
+- [ ] Semua murid, termasuk SIAP, wajib menyelesaikan S01.
+- [ ] S01 berisi orientasi/tantangan pembuka dan keseluruhan segmen pembelajaran inti dalam satu HTML utuh.
 - [ ] Retest memakai item paralel dan mempertahankan histori attempt.
 - [ ] Tidak ada loop retry identik tanpa batas.
-- [ ] Kriteria per skill dinyatakan; tidak ada ambang persentase universal.
-- [ ] Evidence tidak cukup menghasilkan NEEDS_REVIEW, bukan keputusan paksa.
+- [ ] Kriteria keputusan ditetapkan per skill; tidak ada ambang persentase universal.
 
 ## 6. Gate D — konsep, representasi, dan prosedur
 
@@ -226,17 +238,17 @@ Jangan menyimpulkan efektivitas pembelajaran dari kelengkapan blueprint atau sko
 
 Cocokkan seluruh diagram dengan tabel dan ID:
 
-- [ ] Master journey flowchart.
-- [ ] S00 flowchart.
-- [ ] Flowchart setiap sesi prasyarat.
-- [ ] S01 Full HTML flowchart.
-- [ ] Flowchart setiap HTML mandiri.
-- [ ] Flowchart setiap H5P/native activity mandiri.
-- [ ] S-FINAL flowchart.
-- [ ] Remediasi/retest flowchart.
-- [ ] Semua cabang benar/salah/tidak lengkap/tidak valid.
-- [ ] Semua transisi dan kondisi exit jelas.
-- [ ] Session/Skill/Activity/Item/Error IDs konsisten.
+- [ ] Master journey flowchart menampilkan S00, routing LMS, SP1/SP2 kondisional, S01 wajib, dan sesi setelahnya.
+- [ ] S00 flowchart menunjukkan launch context, butir diagnostik, validasi, evidence per skill, submit, dan keputusan routing oleh LMS.
+- [ ] Flowchart SP1 dan SP2 terpisah, masing-masing menunjukkan input gap, konten HTML mandiri, checkpoint, evidence, exit, dan kembali ke LMS.
+- [ ] S01 flowchart menunjukkan sembilan segmen internal dalam satu Full HTML, bukan sembilan sesi/file.
+- [ ] Flowchart setiap HTML mandiri lain tersedia.
+- [ ] Flowchart setiap H5P/native activity mandiri tersedia.
+- [ ] S-FINAL flowchart tersedia.
+- [ ] Remediasi/retest flowchart tersedia.
+- [ ] Semua cabang benar/salah/kosong/tidak lengkap/tidak valid dan insufficient evidence ditangani.
+- [ ] Semua transisi, kondisi exit, fallback, dan pemilik keputusan jelas.
+- [ ] Session/Skill/Prerequisite/Activity/Item/Error IDs konsisten pada tabel, flowchart, manifest, dan kontrak event.
 
 Audit teknis:
 - payload event terdefinisi;
