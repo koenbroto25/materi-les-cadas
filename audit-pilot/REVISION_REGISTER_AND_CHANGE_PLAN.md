@@ -472,7 +472,7 @@ Perubahan ini adalah tindakan penulis berdasarkan instruksi pemilik, bukan closu
 | AUD-12 | Rubrik GATE-01F dan FT-04 menerima alasan pecahan tanpa konversi desimal | IMPLEMENTED |
 | AUD-13 | SP2 Cycle B ditetapkan sebagai SP2-RT-M02 dan SP2-RT-D02 | IMPLEMENTED |
 | AUD-14 | Checkpoint/CTX/S02 default ACCURACY_FIRST; GUIDED_TIMING hanya setelah dua respons akurat per skill | IMPLEMENTED — re-audit timing pending |
-| AUD-15 | Stimulus utama yang terkontaminasi diganti; remaining cross-item repeats must be reviewed in re-audit | PARTIALLY ADDRESSED — re-audit novelty required |
+| AUD-15 | Seluruh pasangan duplikasi numerik yang disorot auditor diperbarui; stimulus, struktur, dan hasil ditelusuri pada item utama dan matriks aset | IMPLEMENTED BY AUTHOR — independent novelty re-audit pending |
 | AUD-16 | SP2 facts diubah ke 4×5, 6×4, 30÷5, 3×5, dan 24÷4 | IMPLEMENTED |
 | AUD-17 | Worked example diperjelas dengan DITANYAKAN/DIKETAHUI, hint bertingkat, feedback, dan fading | IMPLEMENTED |
 | AUD-18 | Medium S01 diputuskan: video penjelasan dan latihan terbimbing melalui H5P Interactive Video | OWNER DECISION — IMPLEMENTED |
