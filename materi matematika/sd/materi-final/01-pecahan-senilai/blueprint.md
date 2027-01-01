@@ -157,7 +157,9 @@ Setiap sesi S03–S09 harus memadukan penjelasan dengan praktik terbimbing dalam
 
 ## 6. Peta sesi dan spesifikasi HTML
 
-Durasi adalah estimasi desain. Uji bersama murid diperlukan untuk menyesuaikan beban dan waktu.
+**CATATAN STATUS:** Tabel dan ID sesi pada bagian ini adalah rancangan historis v0.1 dan bukan kontrak routing aktif. Gunakan hanya identitas sesi kanonis pada §19.1: S00 pretest, SP1/SP2 kondisional, S01 Full HTML inti, S02 latihan, S-FINAL, S-REMED, S-RETEST, dan S-TRANSFER sebagai segmen final. Tabel lama dipertahankan sebagai jejak desain, bukan instruksi implementasi.
+
+Durasi pada tabel lama adalah estimasi historis; target waktu per item untuk latihan mengikuti §20.5–§20.7. Uji murid tetap diperlukan untuk kalibrasi.
 
 | Session ID | Judul | Tujuan | Durasi target | Gate keluar |
 |---|---|---|---:|---|
@@ -872,7 +874,7 @@ flowchart TD
 
 ## 18. Acuan audit AI
 
-Audit AI terhadap blueprint bab ini wajib menggunakan `ai-audit-reference-mat.md`, `master-blueprint-mat.md`, dan `master-blueprint.md`. Audit harus menilai ketepatan materi, pedagogi, pretest dan routing, Full HTML inti, sesi latihan, asesmen, remediasi, transfer, UX, aksesibilitas, evidence, dan implementability LMS. Standar universal tidak boleh dipaksakan menjadi konten matematika yang tidak sesuai; penilaian domain harus tetap mengikuti materi final dan sumber kurikulum. Audit AI dilakukan setelah human approval dan tidak menggantikan review guru/ahli atau uji murid.
+Audit AI terhadap blueprint bab ini wajib menggunakan `ai-audit-reference-mat.md`, `master-blueprint-mat.md`, dan `master-blueprint.md`. Audit harus menilai ketepatan materi, pedagogi, pretest dan routing, Full HTML inti, sesi latihan, asesmen, remediasi, transfer, UX, aksesibilitas, evidence, dan implementability LMS. Standar universal tidak boleh dipaksakan menjadi konten matematika yang tidak sesuai; penilaian domain harus tetap mengikuti materi final dan sumber kurikulum. Audit kesiapan AI dapat dilakukan sebelum review pemilik untuk menemukan gap; audit acceptance ulang dilakukan pada versi yang telah disetujui. Audit AI tidak menggantikan review guru/ahli atau uji murid.
 
 
 
@@ -1271,7 +1273,7 @@ Aturan:
 
 ## 20. Kontrak TKA SD, coverage matrix, timing, dan traceability — FINAL DRAFT v0.5
 
-Bagian ini menerjemahkan §13 pada `master-blueprint-mat.md) menjadi rancangan operasional khusus Pecahan Senilai. Bagian ini wajib dibaca bersama §19. Tidak ada klaim bahwa blueprint atau item ini merupakan soal resmi TKA; seluruh item FT/PR yang ditulis Les Cadas adalah item orisinal untuk latihan/asesmen internal.
+Bagian ini menerjemahkan §13 pada `master-blueprint-mat.md` menjadi rancangan operasional khusus Pecahan Senilai. Bagian ini wajib dibaca bersama §19. Tidak ada klaim bahwa blueprint atau item ini merupakan soal resmi TKA; seluruh item FT/PR yang ditulis Les Cadas adalah item orisinal untuk latihan/asesmen internal.
 
 ### 20.1 Profil, sumber, dan batas verifikasi TKA
 
