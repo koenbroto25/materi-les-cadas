@@ -47,9 +47,11 @@ Auditor boleh menyebut kebutuhan evidence atau kontrak integrasi yang perlu disa
 ### Audit khusus presisi timing
 
 - Nilai apakah timing menjadi bagian dari progres latihan secara bertahap, bukan angka detik arbitrer.
+- Pastikan SETIAP item latihan memiliki timing_mode dan target_time_sec individual, selain kriteria presisi jawaban.
 - Pastikan setiap jenis latihan menghubungkan strategi, ketepatan jawaban, dan efisiensi waktu secara tepat.
-- Bedakan target desain dari benchmark empiris yang sudah dikalibrasi.
+- Bedakan target desain dari benchmark empiris yang sudah dikalibrasi; nilai yang belum dipilotkan harus PROVISIONAL/NOT_CALIBRATED, bukan dihilangkan dari spesifikasi item.
 - Jangan menyimpulkan mastery dari kecepatan saja; jawaban cepat tetapi salah bukan penguasaan.
+- Audit field per item: timing_mode (ACCURACY_FIRST/GUIDED_TIMING/TKA_TIMED), target_time_sec, timing start/stop rule, accuracy criterion, dan timing_calibration_status.
 - Periksa bahwa video, worked example, feedback, dan latihan mengajarkan metode yang sama dan dapat langsung diterapkan.
 
 ## Ruang lingkup audit
