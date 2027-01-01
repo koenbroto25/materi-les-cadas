@@ -1048,39 +1048,11 @@ flowchart TD
  Y -->|"Tidak"| Z["Tetap blocked; rencana dukungan"]
 ~~~
 
-### 19.5A Flowchart SP1 — penguatan makna pecahan
-~~~mermaid
-flowchart TD
- A["LMS launch SP1 untuk gap konseptual"] --> B["Cycle 1: penguatan dan latihan"]
- B --> C["Item konfirmasi baru"]
- C --> D{"Evidence memadai?"}
- D -->|"Ya"| E["Kirim evidence; LMS evaluasi gap"]
- D -->|"Tidak"| F{"Cycle count < 2?"}
- F -->|"Ya"| G["Cycle 2 dengan representasi berbeda"]
- G --> H["Item konfirmasi baru"]
- H --> I{"Evidence memadai?"}
- I -->|"Ya"| E
- I -->|"Tidak"| J["needs_review; stop SP1"]
- F -->|"Tidak"| J
- J --> K["Kirim terminal state ke LMS; dukungan guru"]
-~~~
+### 19.5A/19.5B — Referensi flowchart sesi prasyarat (NON-CANONICAL OVERVIEW)
 
-### 19.5B Flowchart SP2 — penguatan operasi dasar
-~~~mermaid
-flowchart TD
- A["LMS launch SP2 untuk gap operasi"] --> B["Cycle 1: contoh dan latihan skill terpilih"]
- B --> C["Item konfirmasi baru"]
- C --> D{"Evidence memadai?"}
- D -->|"Ya"| E["Kirim evidence; LMS evaluasi gap"]
- D -->|"Tidak"| F{"Cycle count < 2?"}
- F -->|"Ya"| G["Cycle 2 dengan angka/model berbeda"]
- G --> H["Item konfirmasi baru"]
- H --> I{"Evidence memadai?"}
- I -->|"Ya"| E
- I -->|"Tidak"| J["needs_review; stop SP2"]
- F -->|"Tidak"| J
- J --> K["Kirim terminal state ke LMS; dukungan guru"]
-~~~
+Flowchart implementasi SP1 hanya berada di §17.4. Flowchart implementasi SP2 hanya berada di §17.5. Bagian ini tidak mengulang diagram agar tidak menciptakan dua sumber instruksi. Bila ada perbedaan antara ringkasan lain dan §17.4/§17.5, bagian §17.4/§17.5 yang berlaku.
+
+Aturan batas yang berlaku untuk keduanya: maksimum dua instructional cycle per skill; cycle kedua menggunakan item/representasi berbeda; setelah dua cycle tanpa evidence memadai, terminal state adalah needs_review dan LMS menerima event serta histori attempt. Resume teknis bukan cycle baru.
 
 ### 19.6 S02 latihan mandiri/H5P
 
