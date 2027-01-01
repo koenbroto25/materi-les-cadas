@@ -1,7 +1,7 @@
 # MASTER BLUEPRINT MATEMATIKA — LES CADAS
 
 - **Status:** DRAFT — standar teknis khusus produksi pembelajaran Matematika; belum menggantikan atau mengubah standar universal.
-- **Versi:** 1.2
+- **Versi:** 1.3
 - **Tanggal:** 1 Januari 2027
 - **Cakupan:** seluruh jenjang, fase, bab, dan paket Matematika Les Cadas.
 - **Dokumen induk universal:** `master-blueprint.md`.
@@ -101,22 +101,33 @@ Persyaratan:
 
 ### 3.3 Empat status kesiapan dan routing
 
-Gunakan empat status operasional berikut pada profil kesiapan. Status adalah ringkasan routing; keputusan tetap harus dapat ditelusuri ke evidence per skill.
+Gunakan empat status operasional berikut pada profil kesiapan. Status adalah ringkasan, bukan input tunggal untuk routing. LMS wajib membaca evidence dan gap per Prerequisite ID/Skill ID.
 
-| Status | Kondisi operasional | Routing |
+| Status | Kondisi operasional | Makna keputusan |
 |---|---|---|
-| **SIAP** | Semua prasyarat kritis yang relevan memiliki evidence memadai dan stabil | Langsung ke S01 |
-| **HAMPIR SIAP** | Satu skill kritis belum stabil / hanya satu evidence yang memadai / kesalahan terlokalisasi | Micro-lesson atau SP yang menargetkan skill tersebut, lalu retest |
-| **PERLU PEMATANGAN** | Dua atau lebih prasyarat kritis belum dikuasai atau terdapat gap konseptual/prosedural yang saling terkait | Jalur prasyarat terarah (SP1/SP2 atau sesi lebih spesifik), praktik, lalu retest |
-| **NEEDS_REVIEW** | Evidence tidak cukup/bertentangan, respons tidak dapat dinilai, atau kegagalan berulang setelah dukungan yang dirancang | Jangan auto-pass/auto-fail; minta pemeriksaan guru atau diagnostik alternatif |
+| **SIAP** | Semua prasyarat kritis relevan memiliki evidence memadai dan stabil | Boleh langsung ke S01 hanya jika tidak ada gap/evidence conflict |
+| **HAMPIR SIAP** | Satu skill kritis belum stabil, evidence tunggal, atau kesalahan terlokalisasi | Berikan SP/micro-lesson hanya untuk skill yang teridentifikasi |
+| **PERLU PEMATANGAN** | Dua atau lebih prasyarat kritis belum dikuasai atau gap saling terkait | Jalur SP terarah sesuai seluruh gap terverifikasi |
+| **NEEDS_REVIEW** | Evidence tidak cukup/bertentangan, respons tidak dapat dinilai, atau kegagalan setelah batas dukungan | Tahan auto-routing; probe alternatif atau pemeriksaan guru |
 
-Aturan:
-- Jangan menetapkan ambang angka universal untuk semua bab.
-- Tetapkan kriteria per skill setelah item/rubrik diperiksa.
-- Status SIAP tidak membebaskan murid dari S01.
-- Murid yang belum siap hanya mengerjakan prasyarat yang relevan, bukan mengulang seluruh materi.
-- Setelah remediasi, retest harus mengukur skill yang sama dengan item baru.
-- Bila dua siklus remediasi tidak menghasilkan evidence kemajuan, hentikan retry identik dan arahkan ke NEEDS_REVIEW/dukungan guru. Jumlah siklus dapat disesuaikan jika blueprint memberi alasan dan aturan yang jelas.
+**Matriks keputusan LMS wajib**
+
+| Status | Tidak ada gap terkonfirmasi | Gap konseptual/notasi saja | Gap operasi saja | Kedua gap terkonfirmasi | Gap tidak jelas / evidence konflik |
+|---|---|---|---|---|---|
+| SIAP | Buka S01 | Konflik status-evidence → NEEDS_REVIEW | Konflik status-evidence → NEEDS_REVIEW | Konflik status-evidence → NEEDS_REVIEW | NEEDS_REVIEW |
+| HAMPIR SIAP | Probe alternatif; jika tetap tak jelas → NEEDS_REVIEW | SP1 → evaluasi LMS → S01 bila siap | SP2 → evaluasi LMS → S01 bila siap | SP1 → SP2 → evaluasi LMS → S01 bila siap | Probe alternatif; lalu NEEDS_REVIEW bila belum jelas |
+| PERLU PEMATANGAN | Jangan auto-pass; diagnostik tambahan/review | SP1 → evaluasi LMS → S01 bila siap | SP2 → evaluasi LMS → S01 bila siap | SP1 → SP2 → evaluasi LMS → S01 bila siap | NEEDS_REVIEW / diagnostik alternatif |
+| NEEDS_REVIEW | Review/probe alternatif; status hanya berubah setelah evidence baru ditelaah | Review gap; SP1 hanya jika gap tetap terbukti | Review gap; SP2 hanya jika gap tetap terbukti | Review gap; SP1 lalu SP2 jika keduanya tetap terbukti | Tetap NEEDS_REVIEW sampai ada keputusan terdokumentasi |
+
+**Invariant routing**
+1. Status readiness tidak boleh menghapus gap per skill; gap/evidence yang bertentangan dengan status SIAP selalu memicu NEEDS_REVIEW.
+2. HAMPIR SIAP dan PERLU PEMATANGAN tidak otomatis berarti SP1 dan SP2 sekaligus. Jalur ditentukan oleh gap yang benar-benar terbukti.
+3. Status tanpa gap yang dapat diidentifikasi tidak boleh membuka sesi remediasi secara spekulatif; gunakan probe alternatif atau NEEDS_REVIEW.
+4. NEEDS_REVIEW bukan status lulus dan bukan kegagalan murid. S01 tetap wajib, tetapi LMS menahan unlock sampai prasyarat kritis terselesaikan atau ada keputusan guru yang terdokumentasi.
+5. Setelah setiap SP, LMS menghitung ulang status dan gap; hanya sesi yang masih relevan yang dibuka.
+6. Bila dua siklus remediasi pada skill yang sama tidak menghasilkan evidence kemajuan, hentikan retry identik dan arahkan ke NEEDS_REVIEW/dukungan guru.
+
+Jangan menetapkan ambang angka universal untuk semua bab. Kriteria evidence dan jumlah bukti ditetapkan per skill. Status SIAP tidak membebaskan murid dari S01.
 
 ## 4. Urutan pengajaran Matematika
 
@@ -296,16 +307,15 @@ Setiap blueprint bab boleh menambah SP atau sesi latihan jika ada dependency yan
 
 ### 10.2 Flowchart wajib
 
-Setiap blueprint bab Matematika harus memuat:
-1. **Master journey flowchart** yang menghubungkan seluruh sesi, menunjukkan wajib/kondisional, jenis artefak, dan routing.
-2. **Flowchart S00** untuk diagnostik dan klasifikasi readiness.
-3. Flowchart setiap sesi prasyarat.
-4. **Flowchart S01** untuk penjelasan, checkpoint, Three-Step, feedback, dan praktik terbimbing.
-5. Flowchart setiap sesi HTML mandiri.
-6. Flowchart setiap aktivitas H5P/native interaktif yang berdiri sendiri.
-7. Flowchart S-FINAL, remediasi, dan retest.
+Setiap blueprint bab Matematika harus memuat master journey, S00, flowchart terpisah untuk setiap sesi prasyarat, satu flowchart S01 kanonis, flowchart artefak HTML/H5P mandiri, S-FINAL, remediasi, dan retest.
 
-Flowchart harus menyebut kondisi keputusan, bukan hanya panah “lanjut”. ID pada diagram harus cocok dengan Session ID, Skill ID, Activity ID, Error Code, dan Item ID.
+**Kontrol determinisme flowchart**
+- Setiap decision node memiliki cabang lengkap, termasuk blank, invalid, insufficient evidence, konflik evidence, dan gangguan teknis jika relevan.
+- Setiap loop menyebut batas attempt/cycle, perbedaan retry item dengan sesi baru, serta terminal state.
+- Terminal state minimum: completed/eligible, needs_review, blocked_by_prerequisite, interrupted/resumable, atau failed_technical sesuai konteks.
+- Setiap terminal state menyebut pemilik keputusan dan event/evidence yang disimpan.
+- Diagram ringkasan harus diberi label NON-CANONICAL/OVERVIEW dan menunjuk diagram implementasi kanonis. Dua diagram aktif tidak boleh memberi instruksi berbeda.
+- ID pada diagram harus cocok dengan Session ID, Skill ID, Activity ID, Error Code, dan Item ID.
 
 ## 11. Rubrik, evidence, dan mastery
 
