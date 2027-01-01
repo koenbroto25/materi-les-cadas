@@ -398,7 +398,7 @@ Gerbang ditempatkan pada S01 segmen 8. Seluruh item di bawah adalah item baru da
 | GATE-01D | FRAC-MEANING | Pada 5/9, jelaskan arti 5 dan 9 dalam satu whole | 5 bagian dipilih dari 9 bagian sama besar |
 | GATE-01E | EQUAL-WHOLE | Dua whole diketahui berbeda ukuran, masing-masing 2/3 diarsir; bandingkan bagian absolut | Pasti berbeda; whole lebih besar menghasilkan bagian lebih besar |
 | GATE-01F | EQUIV-NUMBERLINE | 4/10 dan 2/5 pada garis 0–1; apakah titiknya sama? | Ya, 0,4 |
-| GATE-01G | EQUIV-JUSTIFY | Nilai apakah 4/6 = 6/9; beri bukti | Ya; keduanya 2/3 atau 4×9 = 6×6 |
+| GATE-01G | EQUIV-JUSTIFY | Nilai apakah 4/6 = 6/9; beri bukti | Ya; keduanya 2/3. Bukti dapat memakai penyederhanaan, faktor sama, atau perkalian silang. |
 | GATE-01H | TKA-MODEL | Total dua wadah tidak diberikan; keduanya terisi 3/5. Apakah isi absolut sama? | Tidak dapat ditentukan; perlu kapasitas total |
 
 PASS pada gerbang konten hanya jika semua Skill ID wajib memiliki bukti sesuai rubrik; tidak ada kompensasi lintas skill. Jawaban benar tanpa alasan tidak lulus pada item yang mensyaratkan alasan. Respons kosong, tidak terbaca, atau bukti belum lengkap tidak boleh disalahartikan sebagai miskonsepsi. Penanganan operasional respons tersebut berada di LMS.
@@ -424,7 +424,7 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | FT-07 | SIMPLIFY | APPLYING | Sederhanakan 21/28 sampai paling sederhana; jelaskan faktor | Isian + alasan | 3/4; bagi 7; FPB(3,4)=1 |
 | FT-08 | SIMPLIFY | APPLYING | Apakah 16/24 sudah paling sederhana? Jika tidak, sederhanakan | Isian numerik + alasan | Tidak; 2/3 setelah dibagi 8; FPB(2,3)=1 |
 | FT-09 | EQUIV-JUSTIFY | REASONING | Murid menyatakan 4/10 = 8/20 karena atas dan bawah dikali 2. Nilai klaim | Uraian singkat | Klaim benar; transformasi faktor sama |
-| FT-10 | EQUIV-JUSTIFY | REASONING | Apakah 5/14 dan 10/21 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 5×21 ≠ 14×10 |
+| FT-10 | EQUIV-JUSTIFY | REASONING | Apakah 5/14 dan 10/21 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 5×21 ≠ 14×10. Terima metode pembuktian sah lain yang menunjukkan kedua nilai berbeda. |
 | FT-11 | EQUAL-WHOLE | APPLYING | Dua papan panjang 18 cm dan 30 cm. Masing-masing 1/3 ditandai. Apakah panjang tanda pasti sama? | PG + alasan | Pasti berbeda: 6 cm dan 10 cm |
 | FT-12 | EQUAL-WHOLE | REASONING | Dua tangki berbeda kapasitas, masing-masing terisi 5/11. Kapasitas tidak dicantumkan. Apakah volume air sama? | PG + alasan | Tidak; volume pasti berbeda karena proporsi sama pada kapasitas berbeda. Kapasitas total diperlukan untuk menghitung volume eksak |
 | FT-13 | TKA-MODEL | APPLYING | Pita 45 m dipakai 7/9. Tentukan panjang yang dipakai dan tunjukkan model | Konteks terstruktur | 35 m; 7/9 × 45 |
@@ -488,7 +488,7 @@ Dua cycle maksimum per skill merupakan batas rancangan konten awal dan harus dit
 |---|---|---|---|
 | CTX-01 | Dua pita berbeda panjang masing-masing 2/3 diarsir; panjang total tidak diberikan. Apakah panjang arsiran sama? | Tidak dapat ditentukan; butuh panjang total | S01/latihan konteks |
 | CTX-02 | Dua pita berukuran 15 cm dan 24 cm masing-masing 2/3 diarsir. Bandingkan panjang arsiran | 10 cm dan 16 cm; pasti berbeda | S01/latihan konteks |
-| CTX-03 | Dua pita memiliki panjang 2/5 m dan 8/20 m. Apakah panjangnya sama? | Ya; 8/20 = 2/5 | S01/latihan konteks |
+| CTX-03 | Dua pita memiliki panjang 3/10 m dan 9/30 m. Apakah panjangnya sama? | Ya; 9/30 = 3/10 | S01/latihan konteks |
 
 Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strategi, dan pemeriksaan. CTX-01 dan CTX-02 sengaja berbeda: ukuran whole tidak diketahui versus dinyatakan berbeda.
 
@@ -691,7 +691,21 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 
 *Level kognitif adalah pemetaan awal, bukan klasifikasi resmi atau hasil review independen. `NOT_MAPPED` digunakan untuk probe prasyarat S00 yang tidak dimaksudkan sebagai item TKA.*
 
-### 15.4 Batas closure
+### 15.4 Rekonsiliasi temuan novelty yang telah diperbaiki
+
+| Temuan auditor | Revisi stimulus pada blueprint | Pemeriksaan ulang yang wajib |
+|---|---|---|
+| CP-05 dan RT-NL-A memakai pasangan 3/8 dan 6/16 yang sama | RT-NL-A menjadi 7/20 dan 14/40 | Pastikan item baru belum pernah ditampilkan pada siswa yang menerima retest. |
+| SP1-RT-WHOLE-01 dan FT-11 memakai 18/30 serta 1/3 | SP1-RT-WHOLE-01 menjadi 25/45 L serta 1/5 | Periksa novelty numerik dan tuntutan kognitif. |
+| GATE-01D dan RT-MEAN-A sama-sama memakai 5/9 | RT-MEAN-A menjadi 4/11 | Pastikan representasi retest berbeda dari materi dan gate. |
+| CTX-02 dan RT-WHOLE-A berbagi whole 15/24 | RT-WHOLE-A menjadi 28/44 cm serta 1/4 | Periksa semua whole/pecahan terhadap 74 item. |
+| SP1-RT-MEAN-01 dan RT-MEAN-B sama-sama memakai 3/8 | RT-MEAN-B menjadi 7/12 | Pastikan variasi tidak hanya mengganti angka. |
+| CP-08 dan RT-MODEL-B memakai pecahan 2/3 | RT-MODEL-B menjadi 5/8 dari 32 L | Periksa apakah model dan strategi telah diajarkan sebelum asesmen. |
+| EX-W02 dan CTX-03 memakai pasangan 2/5 dan 8/20 | CTX-03 menjadi 3/10 m dan 9/30 m | Periksa apakah konteks meter benar-benar menambah transfer, bukan sekadar mengganti angka. |
+
+Perbedaan angka saja tidak membuktikan novelty kognitif. Auditor berikutnya wajib membandingkan prompt, stimulus, representasi, struktur penalaran, keputusan strategi, dan sumber materi. Status novelty keseluruhan tetap NOT_VERIFIED sampai review independen menilai seluruh item dan keluarga paralelnya.
+
+### 15.5 Batas closure
 
 Matriks ini menutup gap dokumentasi berupa pencatatan individual ID, rujukan, skill/prerequisite, aset, format/scoring, error code, evidence, accuracy criterion, dan timing mode untuk seluruh item yang tercantum. Matriks **tidak** menutup review independen, verifikasi novelty, review ahli atas level kognitif, penetapan target waktu numerik, pilot/kalibrasi, atau approval pemilik. Item tidak boleh dinyatakan siap produksi hanya karena seluruh baris sudah terisi.
 
