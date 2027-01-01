@@ -116,7 +116,7 @@ Pembelajaran HTML Les Cadas tidak boleh hanya menjadi halaman teks yang ditambah
 
 ---
 
-## 3. Model kompetensi universal
+## 3. Model kompetensi — kerangka umum dengan contoh operasional Matematika
 
 Blueprint khusus wajib memetakan kompetensi materi ke lapisan berikut. Tidak semua bab harus memiliki bobot atau jumlah sesi sama; gunakan hanya lapisan yang relevan, tetapi jelaskan alasan bila suatu lapisan tidak berlaku.
 
