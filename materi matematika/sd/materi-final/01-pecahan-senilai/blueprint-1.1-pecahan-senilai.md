@@ -1032,7 +1032,7 @@ Pemeriksaan historis dilakukan terhadap isi blueprint, materi final bab, standar
 
 ### 15.4E Tindak lanjut temuan fresh-room SD-01 v1.7 — revisi penulis v1.8
 
-Baseline audit independen: commit `80882b77a9a5dc637fdf24c8c773db478` (laporan 2 Januari 2027; blob blueprint `2971f0fc2a63aab2b542caee1bec6e40e628d2f9`). Tabel ini merekam tindakan penulis setelah laporan diterima. Status AUTHOR-FIXED berarti perubahan diterapkan dan diperiksa secara internal; **bukan closure independen atau approval pemilik**.
+Baseline audit independen: commit `80882b77a9a5dc637fdf24c8c5186400d90158b9` (laporan 2 Januari 2027; blob blueprint `2971f0fc2a63aab2b542caee1bec6e40e628d2f9`). Tabel ini merekam tindakan penulis setelah laporan diterima. Status AUTHOR-FIXED berarti perubahan diterapkan dan diperiksa secara internal; **bukan closure independen atau approval pemilik**.
 
 | Finding | Tindakan v1.8 | Status setelah tindakan penulis |
 |---|---|---|
