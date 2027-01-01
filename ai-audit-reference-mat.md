@@ -118,8 +118,8 @@ Pastikan S00 wajib untuk semua murid, berupa tepat satu HTML mandiri khusus diag
 | Session ID | Auditor wajib menemukan | BLOCKER/CRITICAL bila |
 |---|---|---|
 | S00 | Satu HTML diagnostik; jumlah item dasar dan probe sesuai blueprint bab; evidence per skill; output LMS | Jumlah item/probe tidak terdefinisi dalam blueprint bab, pengajaran inti, atau routing diputuskan HTML |
-| SP1 | Satu HTML mandiri; gap konseptual/notasi; checkpoint, batas siklus, evidence, exit/fallback | Dipanggil tanpa gap, retry tak terbatas, atau exit tidak jelas |
-| SP2 | Satu HTML mandiri; gap operasi dasar; checkpoint, batas siklus, evidence, exit/fallback | Dipanggil tanpa gap, retry tak terbatas, atau exit tidak jelas |
+| SP1 | Materi prasyarat lengkap dalam HTML mandiri: penjelasan makna/whole/notasi, worked examples, latihan terbimbing, feedback, retest, dan seluruh varian stimulus; wajib tersedia di repository | Materi atau latihan prasyarat tidak lengkap/tidak tersedia, atau hanya mengandalkan routing LMS |
+| SP2 | Materi prasyarat lengkap dalam HTML mandiri: perkalian/pembagian dasar, kelompok/array, operasi invers, worked examples, latihan terbimbing, feedback, dua set retest; wajib tersedia di repository | Materi atau latihan prasyarat tidak lengkap/tidak tersedia, atau operasi baru dituntut tanpa diajarkan |
 | S01 | Satu video penjelasan dengan H5P Interactive Video; sembilan scene internal; latihan terbimbing dan feedback video; Gerbang PASS pada scene 8 dan Tiga Langkah Cepat pada scene 9 hanya setelah PASS | Tidak ada video/interaksi/bimbingan yang dispesifikasikan, scene 9 terbuka sebelum PASS, atau konstruk gate berubah |
 | S02 | Paket latihan mandiri wajib tersedia di repository dengan item, skill, prompt, kunci/rubrik, feedback, timing, dan aset; LMS menentukan apakah/kapan ditampilkan | Konten S02 tidak dibuat atau item tidak memiliki kontrak lengkap |
 | S-FINAL | Asesmen tersendiri, cakupan skill dan transfer terpetakan | Tidak ada aturan exit/transfer |
@@ -431,8 +431,8 @@ Dokumen blueprint bab v1.0 adalah satu-satunya spesifikasi aktif. Jangan menggun
 
 1. Dua konstruk whole dipisahkan: ukuran whole diketahui berbeda → kuantitas bagian pasti berbeda; ukuran whole tidak diketahui → kuantitas absolut tidak dapat ditentukan.
 2. Setiap MCQ memiliki target eksplisit, opsi, satu kunci, dan alasan bila konstruk meminta justifikasi. Periksa GATE-01A dan FT-03.
-3. Tidak ada numerical stimulus yang didaur ulang antara worked examples, checkpoint, gate, final, dan retest sehingga evidence mastery tetap independen.
-4. S-FINAL memiliki item aktif FT-01–FT-16 dengan prompt, format, key/rubric, Skill ID, dan evidence konten. Tidak boleh mengandalkan FT-01–FT-10 historis.
+3. Periksa novelty antara worked examples, checkpoint, gate, final, retest, S02, dan seluruh latihan prasyarat. Pengulangan yang sengaja untuk scaffolding harus diberi alasan; pengulangan yang memungkinkan jawaban mastery dihafal harus diperbaiki. Bandingkan stimulus, struktur, dan nilai hasil, bukan hanya ID atau angka.
+4. S-FINAL memiliki item aktif FT-01–FT-16 dengan prompt, format, key/rubric, Skill ID, dan evidence konten. S02 memiliki paket latihan mandiri yang lengkap dan traceable. Tidak boleh mengandalkan FT-01–FT-10 historis.
 5. Gerbang PASS mencakup FRAC-MEANING, EQUAL-WHOLE, EQUIV-VISUAL, EQUIV-NUMBERLINE, EQUIV-RULE, SIMPLIFY, EQUIV-JUSTIFY, dan TKA-MODEL.
 6. Segmen 9 Tiga Langkah Cepat hanya dapat dibuka setelah PASS; jalur belum PASS tidak boleh menerima SD01-FAST-01.
 7. Pairing Prerequisite ID ↔ Skill ID pada §3.1 konsisten dengan setiap item S00 dan routing.
