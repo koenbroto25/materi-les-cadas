@@ -1,7 +1,7 @@
 # Register Revisi — Finalisasi Internal Pilot Blueprint Matematika
 
 **Status:** INTERNAL PATCHES APPLIED — READY FOR EXTERNAL SECOND OPINION
-**Baseline final dokumen primer:** `46c56b31c8effee6dffe9a93360b81806aa3e9c5`
+**Baseline final dokumen primer:** `40466e2e61d49323870d18f0c47c4a97c0e782ea`
 **Repository:** https://github.com/koenbroto25/materi-les-cadas
 **Branch:** main
 
