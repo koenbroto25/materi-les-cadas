@@ -708,7 +708,7 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | S02-03 | S02 §8.3 | EQUIV-RULE / N/A—core | none | isian + proses; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 2/9=8/36; ×4 | ACCURACY_FIRST |
 | S02-04 | S02 §8.3 | SIMPLIFY / N/A—core | V07 | isian + proses; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 25/35=5/7; FPB 1 | ACCURACY_FIRST |
 | S02-05 | S02 §8.3 | EQUIV-NUMBERLINE / N/A—core | V06 | interaktif + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 3/10 dan 6/20 di titik sama | ACCURACY_FIRST |
-| S02-06 | S02 §8.3 | EQUAL-WHOLE / N/A—core | V04 | pilihan + alasan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 14/26 cm, 1/2; 7 vs 13 cm | ACCURACY_FIRST |
+| S02-06 | S02 §8.3 | EQUAL-WHOLE / N/A—core | V04 | pilihan + alasan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | whole 14 cm dan 26 cm, masing-masing 1/2; bagian 7 cm dan 13 cm, pasti berbeda | ACCURACY_FIRST |
 | S02-07 | S02 §8.3 | TKA-MODEL / N/A—core | V09 | pilihan + alasan; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | 3/5 dari whole tak diketahui → tidak dapat ditentukan | ACCURACY_FIRST |
 | S02-08 | S02 §8.3 | EQUIV-JUSTIFY / N/A—core | none | pilihan + alasan; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 3/14=6/28; ×2 | ACCURACY_FIRST |
 | EX-W01 | S01 §8.1 | EQUIV-VISUAL / N/A—core | V02 | worked example; kunci + feedback; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | arsiran 2/6 dan 1/3 sama pada whole sama | ACCURACY_FIRST |
@@ -786,18 +786,45 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | AUD-12 | GATE-01F menerima justifikasi pecahan tanpa desimal. | AUTHOR-REVISED |
 | AUD-13 | SP2 Cycle B dispesifikasikan sebagai SP2-C2-M01 (8×3) dan SP2-C2-D01 (36÷4), dengan ID dan traceability. | AUTHOR-REVISED — re-audit pending |
 | AUD-14 | Checkpoint/konteks ACCURACY_FIRST; GUIDED_TIMING setelah kriteria per skill. | AUTHOR-REVISED |
-| AUD-15 | Sapuan internal seluruh 84 item menemukan pengulangan struktur pada klaster whole tidak diketahui (S02-07, GATE-01H, FT-12, RT-WHOLE-B, CTX-01), pengulangan bentuk tugas perbandingan whole, dan inkonsistensi hitungan matriks 82 vs 84. Prompt direstrukturisasi: S02-07 meminta identifikasi data yang hilang; GATE-01H mengevaluasi klaim; FT-12 membandingkan dua volume yang dapat dihitung; RT-WHOLE-B membandingkan kuantitas absolut sama dari proporsi/whole berbeda; CTX-01 membangun contoh tandingan. Hitungan diperbaiki menjadi 84. | AUTHOR-REVISED AFTER INTERNAL NOVELTY SWEEP — EXTERNAL LLM RE-AUDIT REQUIRED |
+| AUD-15 | Sapuan internal atas 84 ID dilanjutkan dengan perbandingan fungsi pedagogis lintas sumber, worked examples, checkpoint, S02, gate, final, retest, dan konteks. §15.4A mencatat pasangan/klaster yang perlu dibedakan secara substantif, pola diversifikasi format, dan batas pengulangan untuk mastery. Baris S02-06 pada matriks diperbaiki agar whole dan hasil bagian tidak tercampur. | AUTHOR-ADDRESSED — EXTERNAL LLM RE-AUDIT REQUIRED; NOT CLOSED |
 | AUD-16 | SP2 memakai faktor 2–5. | AUTHOR-REVISED |
 | AUD-17 | EX-W01/W04 memiliki DITANYAKAN/DIKETAHUI; EX-W02/W03 memiliki hint/fading. | AUTHOR-REVISED — re-audit pending |
 
 **Ringkasan sapuan novelty internal (bukan closure independen):**
 - 84 ID item unik terdaftar; tidak ada ID ganda. Seluruh item tetap berstatus `NOT_VERIFIED` sampai pemeriksaan independen.
-- Klaster whole tidak diketahui direstrukturisasi menjadi tugas yang berbeda: identifikasi data hilang (S02-07), evaluasi klaim (GATE-01H), perhitungan pada whole diketahui (FT-12), kesamaan kuantitas absolut dengan proporsi berbeda (RT-WHOLE-B), dan konstruksi contoh tandingan (CTX-01).
+- Klaster whole tidak diketahui direstrukturisasi menjadi tugas berbeda; §15.4A memperluas disposisi pairwise pada whole-known/unknown, equivalence, simplification, number line, visual, dan retest.
 - Tumpang tindih angka CP-07 dengan S02-02 dihilangkan; FT-16 tidak lagi memakai pasangan angka FT-03 dan kini memakai bukti langsung `5/8 = 10/16` pada whole yang sama; CTX-03 memakai pasangan panjang baru `7/12 m = 21/36 m`.
 - Ketidaksesuaian stimulus dan angka pada V04–V09 dengan baris item diperiksa dan diselaraskan; RT-RULE-A pada ringkasan retest disamakan dengan traceability `7/15 = 14/30`.
-- Pengulangan skill yang masih ada dipertahankan hanya sebagai latihan paralel/distributed practice dengan stimulus, angka, representasi, atau operasi respons yang berbeda; auditor eksternal tetap harus menilai apakah perbedaannya substantif, bukan sekadar kosmetik.
+- Pengulangan skill yang masih ada dibedakan menurut fungsi pedagogis. Variasi format tidak dengan sendirinya membuktikan novelty; auditor eksternal tetap harus menilai prompt, stimulus, angka, struktur penalaran, operasi respons, representasi, dan independensi evidence. Retest harus item baru dengan tingkat tuntutan sebanding.
 
 Penulis tidak menutup temuan audit secara independen. Auditor harus memeriksa ulang seluruh item, nilai hasil, stimulus, struktur penalaran, aset, serta traceability pada commit revisi.
+
+### 15.4A Rekonsiliasi novelty dan keputusan pasangan item
+
+Audit novelty dibedakan menurut fungsi pedagogis. Pengulangan pada pengajaran/latihan boleh dipertahankan bila mendukung scaffolding atau distributed practice; pengulangan tidak boleh dihitung sebagai bukti mastery independen. Retest harus baru, mengukur Skill ID yang sama, dan memiliki tuntutan yang sebanding.
+
+| Pasangan/klaster | Perbandingan substantif | Keputusan desain |
+|---|---|---|
+| EX-W01 ↔ CP-02 | Keduanya membandingkan dua representasi area/pita dengan whole sama dan pecahan senilai. | Pertahankan EX-W01 sebagai worked example dengan overlay dan fading; ubah CP-02 menjadi tugas menemukan serta memperbaiki model yang salah partisi, bukan pertanyaan senilai yang sama. |
+| S00 PRE-01B ↔ PRE-02B ↔ SP1-CF-WHOLE-01 | PRE-01B menguji kecukupan data whole yang tidak dicantumkan; PRE-02B menguji konsekuensi whole berbeda; probe SP1 mengonfirmasi konsekuensi whole berbeda. | Pertahankan dua konstruk S00 sebagai pasangan diagnosis yang memang berbeda. Ganti probe SP1 menjadi interpretasi representasi tabel/diagram dengan siswa harus mengidentifikasi satuan dan membedakan rasio dari jumlah absolut; jangan mengulang kalimat/perbandingan dua whole. |
+| S02-08 ↔ GATE-01G ↔ CP-09 | Kesemuanya memeriksa klaim atau bukti kesetaraan melalui faktor pengali yang sama. | S02-08 menjadi pemeriksaan kesalahan pada pekerjaan siswa dengan faktor tidak konsisten; GATE-01G tetap evaluasi klaim yang benar tetapi meminta bukti alternatif berupa model/partisi; CP-09 tetap pemilihan strategi dan alasan, tidak meminta pembuktian klaim numerik yang sama. |
+| CP-06 ↔ GATE-01C ↔ FT-07 | Ketiganya menguji penyederhanaan pecahan ke bentuk paling sederhana. | CP-06 menjadi diagnosis kesalahan berhenti pada bentuk yang belum sederhana; GATE-01C tetap respons langsung dengan justifikasi faktor persekutuan; FT-07 menjadi pemilihan bentuk paling sederhana dari beberapa kandidat disertai alasan mengapa kandidat lain belum sederhana. |
+| FT-07 ↔ RT-SIMP-B | Sebelumnya sama-sama menghasilkan 3/4 dari penyederhanaan, sehingga retest berisiko menjadi ingatan item. | Retest Cycle B diganti menjadi respons representasional: cocokkan model pita 21/28 dengan bentuk paling sederhana dan jelaskan pembagian faktor sama; kunci 21/28=3/4. Format model baru, bukan hitungan angka saja. |
+| FT-04 ↔ RT-NL-A/B ↔ S02-05 | Semuanya meminta dua pecahan senilai ditempatkan/diakui pada titik yang sama. | S02-05 menjadi pembacaan pernyataan posisi dan memilih penjelasan yang salah; FT-04 tetap plotting dua label; RT-NL-A membangun garis dari titik pecahan yang diberikan; RT-NL-B mendiagnosis garis dengan label/tick keliru. |
+| FT-11 ↔ FT-12 ↔ S02-06 ↔ CTX-02 | Klaster whole-known dengan proporsi sama dan bagian absolut berbeda, tetapi beberapa soal hanya mengganti konteks/angka. | S02-06 latihan memilih klaim benar dari tabel; FT-11 hitung panjang bagian satu-satuan per whole; FT-12 hitung dua volume dalam tabel lalu simpulkan perbedaan absolut; CTX-02 minta siswa menjelaskan urutan secara kualitatif tanpa mengulang hitungan FT. |
+| RT-VIS-A ↔ RT-VIS-B | Angka 3/9 dan 4/12 berbeda, tetapi keduanya pecahan ekuivalen 1/3 pada representasi visual grid. | Pertahankan hanya jika representasi benar-benar beda: A area grid berarsir; B susunan titik/array. Kunci dan rubrik harus memeriksa cara baca representasi, bukan sekadar hitung pecahan. |
+| RT-RULE-A ↔ RT-RULE-B | Keduanya membentuk pecahan senilai dengan faktor eksplisit. | A tetap melengkapi pecahan dari faktor yang diberi; B diubah menjadi mendeteksi baris transformasi yang salah dan memperbaikinya. |
+| RT-MODEL-A ↔ RT-MODEL-B | Keduanya memodelkan bagian/whole lalu menyederhanakan. | A tetap konteks pita dengan bagian bertanda; B menjadi konteks wadah dengan diagram bar bertumpuk dan pemilihan label whole/part sebelum menulis pecahan. |
+
+**Variasi format yang ditetapkan (format adalah cara mengeluarkan bukti, bukan novelty dengan sendirinya):**
+- Pilihan tunggal hanya dipakai untuk identifikasi/pemilihan dengan distraktor yang memetakan miskonsepsi tertentu; tidak dijadikan format dominan untuk semua kelompok.
+- Analisis kesalahan harus menyertakan artefak kerja siswa yang perlu dikoreksi, bukan hanya pernyataan "benar/salah".
+- Representasi visual: siswa membangun/melengkapi atau membaca model; aset berbeda harus mengubah relasi yang harus dibaca, bukan warna atau tata letak dekoratif.
+- Garis bilangan: pisahkan membangun, membaca, dan mendiagnosis representasi yang salah.
+- Respons terstruktur/uraian: minta bukti proses, alasan, atau konstruksi contoh tandingan bila konstruk menuntutnya.
+- Konteks cerita hanya dipakai saat pemodelan bagian-keseluruhan relevan; tidak memaksa DITANYAKAN/DIKETAHUI pada item simbolik.
+
+**Catatan konflik spesifikasi yang wajib ditutup dalam re-audit:** matriks §15.3 sebelumnya menyebut S02-06 sebagai "14/26 cm, 1/2; 7 vs 13 cm"; angka pertama adalah ukuran whole, bukan pecahan. Baris dikoreksi agar dua whole diketahui dan hasil 7 cm vs 13 cm jelas. Auditor tetap harus mencocokkan prompt, kunci, rubrik, dan aset visual pada seluruh item.
 
 ### 15.5 Batas closure
 
@@ -854,5 +881,5 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 - v0.1–v0.8.1: versi historis dan addenda yang telah digantikan. Isi lama tidak menjadi spesifikasi aktif.
 - v0.9 — 1 Januari 2027: rekonstruksi satu dokumen kanonis; aturan aktif dipindahkan ke §§1–18; konflik whole-size, final assessment, PASS gate, prerequisite mapping, routing, scoring, traceability, dan event schema ditangani secara eksplisit.
 - v1.0 — 1 Januari 2027: prinsip prior-learning ditegaskan; profil numerik SD-01 dibatasi secara editorial; CP-08, FT-13, dan RT-MODEL-A/B diselaraskan dengan konstruk pecahan bagian-keseluruhan.
-- v1.1 — 1 Januari 2027: revisi stimulus, whole tidak diketahui, prasyarat numerik, SP2 Cycle B, S02 wajib, UX, traceability, dan konsistensi versi sesuai temuan audit independen.
+- v1.1 — 1 Januari 2027: revisi stimulus, whole tidak diketahui, prasyarat numerik, SP2 Cycle B, S02 wajib, UX, traceability, dan konsistensi versi sesuai temuan audit independen. Revisi lanjutan AUD-15 pada §15.4A menambahkan disposisi perbandingan lintas item dan klarifikasi matriks S02-06; tetap menunggu re-audit LLM eksternal.
 - Revisi penulis belum merupakan closure audit independen, review ahli, kalibrasi, atau approval pemilik.
