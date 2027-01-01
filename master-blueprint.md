@@ -1402,38 +1402,38 @@ Blueprint khusus setiap kandidat harus dibuat dalam folder babnya masing-masing.
 
 Ketentuan ini menjadi standar otoritatif arsitektur perjalanan belajar dan menggantikan pola diagnostik yang menempatkan pretest di dalam Full HTML.
 
-### 17.1 Pretest mandiri
+### 24.1 Pretest mandiri
 - Setiap bab dimulai dengan Sesi 0 — Pretest, satu artefak HTML mandiri dan wajib untuk semua murid.
 - Pretest mengukur kompetensi prasyarat yang relevan, bukan menggantikan pengajaran materi inti.
 - Hasil dikirim sebagai evidence per Skill ID kepada LMS.
 - Pretest tidak memuat seluruh materi, remediasi panjang, atau logika orkestrasi bab.
 
-### 17.2 Routing berbasis kompetensi
+### 24.2 Routing berbasis kompetensi
 - Jangan menggunakan nilai total sebagai satu-satunya dasar routing.
 - Jika seluruh prasyarat kritis terpenuhi, murid melewati seluruh sesi prasyarat dan langsung masuk Sesi 1 — Full HTML inti.
 - Jika ada kesenjangan, LMS memilih satu atau dua sesi HTML prasyarat yang relevan.
 - Prasyarat yang telah dikuasai tidak perlu diulang.
 - Semua murid, termasuk yang langsung lulus pretest, wajib menyelesaikan Full HTML sesi inti.
 
-### 17.3 Pemisahan tanggung jawab
+### 24.3 Pemisahan tanggung jawab
 - HTML/H5P menjalankan satu sesi dengan tujuan, interaksi, feedback, dan kondisi penyelesaian yang jelas.
 - LMS mengatur perjalanan antarsesi: routing, unlock, progress, attempts, resume, mastery, remediasi, dan pelaporan.
 - Artefak hanya mengirim evidence; LMS memutuskan status penguasaan dan sesi berikutnya.
 
-### 17.4 Session Manifest
+### 24.4 Session Manifest
 Setiap bab harus memiliki definisi sesi terstruktur berisi Session ID, jenis artefak, tujuan/Skill ID, status wajib atau kondisional, prasyarat, aturan unlock, versi, dan tujuan routing. Manifest dibaca LMS dan harus konsisten dengan blueprint.
 
-### 17.5 Kinerja dan modularitas
+### 24.5 Kinerja dan modularitas
 - Gunakan lazy loading: muat hanya sesi yang dibutuhkan.
 - Jangan mengunduh semua HTML/H5P dan aset bab saat murid membuka bab.
 - Hindari satu HTML raksasa yang mengatur seluruh cabang.
 - Hindari pemecahan berlebihan; Full HTML inti tetap satu pengalaman utuh yang menghubungkan video, checkpoint, metode tiga langkah, dan praktik terbimbing.
 - Simpan progress dan evidence di LMS agar sesi dapat dilanjutkan.
 
-### 17.6 Flowchart wajib
+### 24.6 Flowchart wajib
 Setiap blueprint bab wajib memuat master flowchart bab dan flowchart setiap sesi HTML/H5P. Master flowchart harus memberi label eksplisit: Sesi 0 — Pretest (HTML), Sesi P1/P2 — Prasyarat (HTML, kondisional), Sesi 1 — Full HTML (Inti, wajib), sesi latihan HTML/H5P, Final Test, remediasi, dan retest.
 
-### 17.7 Dokumen pendamping LMS
+### 24.7 Dokumen pendamping LMS
 lms-recommendation.md menerjemahkan blueprint menjadi kebutuhan implementasi LMS: orkestrasi sesi, manifest, routing, evidence, mastery, resume, lazy loading, integrasi H5P, keamanan, analitik, dan acceptance criteria. Dokumen ini bukan pengganti blueprint dan bukan izin implementasi atau deployment.
 
 
