@@ -309,13 +309,15 @@ Setiap blueprint bab boleh menambah SP atau sesi latihan jika ada dependency yan
 
 Setiap blueprint bab Matematika harus memuat master journey, S00, flowchart terpisah untuk setiap sesi prasyarat, satu flowchart S01 kanonis, flowchart artefak HTML/H5P mandiri, S-FINAL, remediasi, dan retest.
 
-**Kontrol determinisme flowchart**
-- Setiap decision node memiliki cabang lengkap, termasuk blank, invalid, insufficient evidence, konflik evidence, dan gangguan teknis jika relevan.
-- Setiap loop menyebut batas attempt/cycle, perbedaan retry item dengan sesi baru, serta terminal state.
-- Terminal state minimum: completed/eligible, needs_review, blocked_by_prerequisite, interrupted/resumable, atau failed_technical sesuai konteks.
-- Setiap terminal state menyebut pemilik keputusan dan event/evidence yang disimpan.
-- Diagram ringkasan harus diberi label NON-CANONICAL/OVERVIEW dan menunjuk diagram implementasi kanonis. Dua diagram aktif tidak boleh memberi instruksi berbeda.
-- ID pada diagram harus cocok dengan Session ID, Skill ID, Activity ID, Error Code, dan Item ID.
+**Kontrol determinisme flowchart — batas repository materi/LMS**
+- Flowchart pada repository materi adalah **flowchart pedagogis/konten**. Flowchart harus menunjukkan urutan belajar, tujuan aktivitas, decision point yang memang memengaruhi pengajaran, evidence konten yang dihasilkan, kriteria selesai dari sisi pembelajaran, dan transisi pedagogis berikutnya.
+- Setiap decision node konten memiliki cabang yang relevan dengan konstruk, misalnya benar, parsial, salah, atau bukti belum cukup. Respons kosong/tidak dapat ditafsirkan tidak boleh dipaksa menjadi bukti benar atau salah; nyatakan bahwa tidak ada kesimpulan mastery dari respons tersebut.
+- Setiap loop pedagogis menyebut batas siklus dukungan dan memastikan stimulus/item baru, bukan pengulangan identik. Batas siklus konten tidak boleh diubah menjadi spesifikasi retry platform.
+- Terminal flowchart konten menyebut hasil pembelajaran/evidence yang tersedia dan langkah belajar berikutnya. Jangan mensyaratkan atau merancang terminal state runtime seperti interrupted/resumable/failed_technical di repository materi.
+- Flowchart repository materi **tidak** mendefinisikan event/API, penyimpanan, idempotency, retry teknis, timeout, antrean reviewer/SLA, override permission, assignment engine, atau state machine LMS. Kebutuhan integrasi boleh disebut sebagai output/evidence yang harus disediakan; desain dan implementasi operasionalnya berada di repository LMS.
+- Jika kebutuhan teknis LMS perlu divisualisasikan, buat rujukan/rekomendasi terpisah untuk repository LMS, bukan diagram operasional di blueprint materi.
+- Diagram ringkasan harus diberi label NON-CANONICAL/OVERVIEW bila ada diagram detail lain; dua diagram aktif tidak boleh memberi instruksi pedagogis yang bertentangan.
+- ID pada diagram konten harus cocok dengan Session ID, Skill ID, Activity ID, Error Code, dan Item ID yang didefinisikan dalam blueprint.
 
 ## 11. Rubrik, evidence, dan mastery
 
