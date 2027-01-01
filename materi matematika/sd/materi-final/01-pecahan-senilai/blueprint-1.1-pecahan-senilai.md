@@ -42,8 +42,8 @@ Keduanya wajib menjadi item yang berbeda. Jangan menggunakan kunci “tidak dapa
 | SD/MI; Kerangka Asesmen TKA Perka BSKAP No. 047/H/AN/2025; CP Matematika Fase C mengacu Keputusan Kepala BSKAP No. 046/H/KR/2025 | Pecahan senilai, makna pecahan, representasi, pembentukan dan penyederhanaan pecahan senilai | Bilangan — bilangan rasional | Directly in scope: pecahan senilai menggunakan gambar dan simbol. Konteks dapat digunakan untuk mengukur konstruk tersebut bila konsep/operasi prasyarat telah diajarkan. | NOT VERIFIED — tidak ada klaim frekuensi/proporsi kemunculan | Matriks resmi TKA 047/H/AN/2025; portal resmi TKA SD; CP Fase C 046/H/KR/2025. Tautan sumber dicatat di bawah tabel. | Gambar/pita, garis bilangan, simbol, konteks bagian-keseluruhan; knowing, applying, reasoning ditetapkan per item dan tetap provisional sampai review ahli. | Kerangka TKA menunjukkan relevansi asesmen; bukan daftar urutan pengajaran. Soal terdahulu hanya contoh bentuk stimulus/tuntutan, bukan dasar tunggal pemilihan materi atau klaim frekuensi. |
 
 **Rujukan normatif yang dibedakan fungsinya:**
-- Perka BSKAP No. 047/H/AN/2025, Kerangka Asesmen TKA SD/MI dan SMP/MTs: pecahan senilai melalui gambar dan simbol berada dalam cakupan Bilangan Rasional.
-- Keputusan Kepala BSKAP No. 046/H/KR/2025, CP Matematika Fase C: mencakup operasi perkalian/pembagian pecahan dengan bilangan asli. Siaran pers resmi Kemendikdasmen 23 Juni 2026 menyatakan perubahan CP melalui Keputusan Kepala BKPDM No. 020/2026 hanya menyentuh Agama dan Budi Pekerti; CP Matematika tetap mengacu pada 046/H/KR/2025. CP menunjukkan kompetensi yang dapat menjadi bagian pengalaman belajar Fase C, bukan bukti otomatis bahwa setiap siswa telah mempelajarinya atau alasan menjadikannya tujuan inti bab Pecahan Senilai.
+- Perka BSKAP No. 047/H/AN/2025, Kerangka Asesmen TKA SD/MI dan SMP/MTs: secara eksplisit memasukkan pecahan senilai menggunakan gambar dan simbol matematika dalam sub-elemen Bilangan Rasional. Ini adalah dasar langsung relevansi topik pada TKA.
+- Keputusan Kepala BSKAP No. 046/H/KR/2025, CP Matematika Fase C (umumnya kelas V–VI): memuat kompetensi membandingkan/mengurutkan berbagai pecahan serta operasi pecahan dengan bilangan asli. CP ini menjadi konteks kompetensi fase/prior learning; jangan mengklaim bahwa rumusan CP Fase C secara eksplisit menyebut frasa “pecahan senilai” sebagai tujuan tersendiri. Siaran pers resmi Kemendikdasmen 23 Juni 2026 menyatakan perubahan CP melalui Keputusan Kepala BKPDM No. 020/2026 hanya menyentuh Agama dan Budi Pekerti; CP Matematika tetap mengacu pada 046/H/KR/2025. CP menunjukkan kompetensi yang dapat menjadi bagian pengalaman belajar Fase C, bukan bukti otomatis bahwa setiap siswa telah mempelajarinya atau alasan menjadikannya tujuan inti bab Pecahan Senilai.
 - Siaran pers resmi status perubahan CP 2026: https://www.kemendikdasmen.go.id/siaran-pers/15636-capaian-pembelajaran-baru-telah-terbit-yang-berubah-hanya-mata-pelajaran-agama-dan-budi-pekerti
 - Portal resmi TKA SD: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
 - Perka BSKAP 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
@@ -195,14 +195,14 @@ flowchart TD
   A["Masuk SP1: GAP_CONFIRMED atau PROVISIONAL_GAP"] --> B{"Status awal?"}
   B -- "PROVISIONAL_GAP" --> C["Probe konfirmasi baru sebelum pengajaran"]
   B -- "GAP_CONFIRMED" --> E["Ajarkan makna, notasi, atau hubungan whole"]
-  C --> C1{"Probe CORRECT / PARTIAL / INCORRECT?"}
+  C --> C1{"Probe CORRECT / PARTIAL / INCORRECT / BLANK / INVALID?"}
   C1 -- "CORRECT" --> D["Catat STABLE; selesai SP1 untuk skill ini"]
   C1 -- "PARTIAL" --> C2["Probe kedua dengan representasi berbeda"]
   C1 -- "INCORRECT" --> E
-  C1 -- "BLANK / INVALID" --> C4["Jangan simpulkan gap; minta respons yang dapat dinilai"]
-  C4 --> C5{"Bukti baru dapat ditafsirkan?"}
-  C5 -- "Ya" --> C
-  C5 -- "Tidak" --> K["Catat NEEDS_REVIEW; tindak lanjut LMS"]
+  C1 -- "BLANK / INVALID" --> C4["Jangan simpulkan gap; minta respons baru yang dapat dinilai"]
+  C4 --> C5{"Respons baru tersedia dan dapat ditafsirkan?"}
+  C5 -- "Ya" --> C1
+  C5 -- "Tidak / tetap kosong" --> K["Catat NEEDS_REVIEW; tindak lanjut LMS"]
   C2 --> C3{"Bukti memenuhi rubrik?"}
   C3 -- "Ya" --> D
   C3 -- "Tidak" --> E
@@ -308,8 +308,8 @@ flowchart TD
 | PRE-02B | SD01-PRE-EQUAL-WHOLE | SD01-EQUAL-WHOLE | Dua whole secara eksplisit berbeda ukuran; masing-masing 1/2 diarsir. Apakah panjang arsiran pasti sama? | Pasti berbeda; whole yang lebih besar memiliki setengah yang lebih panjang |
 | PROBE-NUM-01A | SD01-PRE-MULT | SD01-EQUIV-RULE | Hitung 7 × 4 | 28 |
 | PROBE-NUM-01B | SD01-PRE-MULT | SD01-EQUIV-RULE | Hitung 6 × 5 | 30 |
-| PROBE-NUM-02A | SD01-PRE-DIV | SD01-SIMPLIFY | Hitung 42 ÷ 6 | 7 |
-| PROBE-NUM-02B | SD01-PRE-DIV | SD01-SIMPLIFY | Hitung 48 ÷ 6 | 8 |
+| PROBE-NUM-02A | SD01-PRE-DIV | SD01-SIMPLIFY | Hitung 32 ÷ 4 | 8 |
+| PROBE-NUM-02B | SD01-PRE-DIV | SD01-SIMPLIFY | Hitung 45 ÷ 5 | 9 |
 
 Untuk pasangan konseptual: 2/2 benar = STABLE; 0/2 = GAP_CONFIRMED; 1/2 = PROVISIONAL_GAP dan wajib probe konfirmasi baru sebelum pengajaran. BLANK/INVALID tidak dihitung sebagai salah konsep. Untuk pasangan operasi: 2/2 = STABLE; 0/2 = GAP_CONFIRMED; 1/2 = NEEDS_REVIEW/probe alternatif, bukan SP2 otomatis. BLANK/INVALID masuk pemulihan teknis atau NEEDS_REVIEW.
 
@@ -381,10 +381,12 @@ Feedback ladder SP1: (1) tandai satu whole; (2) hitung seluruh bagian sama besar
 |---|---|---|---|
 | SP2-TEACH-M01 | Gunakan array 5 baris × 4 kolom. Hitung 5 × 4 dengan lima kelompok berisi empat; tulis hasil dan jelaskan array. | 20; lima kelompok berisi empat. | ERR-MULTIPLY: periksa jumlah kelompok dan isi tiap kelompok. |
 | SP2-TEACH-D01 | Ada 40 benda dibagi sama rata ke dalam 5 kelompok. Berapa benda tiap kelompok? Verifikasi dengan perkalian balik. | 40÷5=8; cek 8×5=40. | ERR-DIVIDE: gunakan kelompok sama banyak dan cek balik. |
-| SP2-RT-M01 | Susun 15 titik menjadi 3 kelompok sama banyak. Berapa titik tiap kelompok? Nyatakan perkalian yang sesuai. | 15÷3=5; 3×5=15. | ERR-MULTIPLY: periksa relasi kelompok dan hasil. |
+| SP2-RT-M01 | Susun 3 kelompok, masing-masing berisi 5 titik. Berapa seluruh titik? Nyatakan perkalian yang sesuai dan tunjukkan array/kelompoknya. | 3×5=15; tiga kelompok berisi lima titik. | ERR-MULTIPLY: periksa jumlah kelompok dan isi tiap kelompok. |
 | SP2-RT-D01 | Hitung 24÷4 dengan membagi 24 benda menjadi 4 kelompok sama banyak; verifikasi dengan perkalian balik. | 24÷4=6; cek 6×4=24. | ERR-DIVIDE: periksa jumlah kelompok dan isi tiap kelompok. |
+| SP2-C2-M01 | Gunakan array baru berisi 4 kelompok, masing-masing 3 titik. Hitung seluruh titik dan tulis perkalian yang sesuai. | 4×3=12; empat kelompok berisi tiga titik. | ERR-MULTIPLY: periksa jumlah kelompok dan isi tiap kelompok. |
+| SP2-C2-D01 | Ada 35 benda yang dibagi sama rata ke dalam 5 kelompok. Berapa benda tiap kelompok? Verifikasi dengan perkalian balik. | 35÷5=7; cek 7×5=35. | ERR-DIVIDE: gunakan kelompok sama banyak dan cek balik. |
 
-Feedback ladder SP2: Cycle A memakai item pengajaran dan retest di atas. Cycle B memakai SP2-C2-M01 (4×3=12) dengan array berbeda dan SP2-C2-D01 (35÷5=7) dengan pengelompokan berbeda. Semua faktor/pembagi SP2 berada pada rentang 2–5. Cycle B hanya dipakai bila diperlukan; setelah dua siklus tanpa evidence memadai → NEEDS_REVIEW.
+Feedback ladder SP2: Cycle A memakai item pengajaran dan retest di atas. Cycle B memakai SP2-C2-M01 (4×3=12) dan SP2-C2-D01 (35÷5=7), dengan representasi berbeda. Semua faktor/pembagi SP2 berada pada rentang 2–5. Cycle B hanya dipakai bila diperlukan; setelah dua siklus tanpa evidence memadai → NEEDS_REVIEW.
 
 
 ## 7. Urutan pedagogis dan prasyarat
@@ -635,7 +637,7 @@ Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strate
 | V09 | S02-07: kapasitas A 10 L, B tidak diketahui; GATE-01H: evaluasi klaim dua tangki 3/5 penuh; FT-12: kapasitas 20/30 L, masing-masing 2/5 → 8/12 L; CTX-01: whole 10/20 cm pada 2/5 → arsiran 4/8 cm; CTX-02: whole 15/24 cm pada 2/3. |
 | V10 | GATE-01A: 1/2, 2/5, 2/3 untuk 3/6; FT-02: 4/14, 4/12, 6/14 untuk 2/7; FT-03: 8/18, 8/16, 6/18 untuk 4/9. | Opsi teks dengan satu jawaban benar; distraktor dipetakan ke miskonsepsi faktor/penyebut. |
 
-**Inventaris aset existing:** audit independen melaporkan `materi matematika/sd/aset-visual/01-pecahan-senilai.svg` sebagai draf batang 3/4 = 6/8 dan garis bilangan. Status `EXISTING_DRAFT — NOT REVIEWED`; bukan aset final dan tidak boleh dipakai otomatis. Reviewer wajib memeriksa visual, nilai/label, skala, provenance, dan aksesibilitas. Jika sesuai, petakan subvarian ke V02/V06; jika tidak, ganti dan catat alasan. Jangan membuat duplikat sebelum draf existing ditinjau.
+**Hasil inspeksi file existing (bukan persetujuan aset):** satu-satunya file visual yang ditemukan adalah `materi matematika/sd/aset-visual/01-pecahan-senilai.svg`. File menggambar batang 3/4 = 6/8 dan garis bilangan 0–1 dengan titik 3/4; perhitungan visualnya konsisten. Namun `viewBox="0 0 960 520"` tidak memenuhi spesifikasi minimum 960×540 pada §13, dan stimulusnya tidak sama dengan varian V01–V10 yang dirinci pada tabel. Karena itu file ini **tidak dapat dipetakan sebagai aset final V01–V10** tanpa revisi dan review visual. Status tetap `EXISTING_DRAFT — NOT APPROVED`. V01–V10 saat ini adalah spesifikasi desain, bukan sepuluh aset yang telah tersedia. Jangan membuat duplikat sebelum keputusan review atas file existing.
 
 Semua aset SVG memakai viewBox minimum 960×540, dipertahankan proporsinya, dan harus tetap terbaca pada lebar tampilan 320 CSS px serta zoom 200%; uji pada ukuran layar target sebelum produksi. Resolusi/tampilan final, kontras, alt text, fokus, dan kecocokan setiap subvarian masih NOT VERIFIED; tidak boleh dianggap lulus hanya karena spesifikasi varian sudah ditulis.
 
@@ -748,10 +750,10 @@ Seluruh 84 baris memiliki `item_version = 1.2`; status review `DRAFT — MENUNGG
 | SP1-RT-WHOLE-01 | 1.2 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | konteks + hitung; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 5 L dan 9 L; kesimpulan pasti berbeda | ACCURACY_FIRST |
 | SP2-TEACH-M01 | 1.2 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | hitung/representasi; RUBRIC_REVIEW | KNOWING | ERR-MULTIPLY | 5×4=20 | ACCURACY_FIRST |
 | SP2-TEACH-D01 | 1.2 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | hitung/representasi; RUBRIC_REVIEW | KNOWING | ERR-DIVIDE | 40÷5=8; cek 8×5=40 | ACCURACY_FIRST |
-| SP2-RT-M01 | 1.2 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | array + hitung; AUTO_KEY | KNOWING | ERR-MULTIPLY | 3×5=15 | ACCURACY_FIRST |
+| SP2-RT-M01 | 1.2 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | array + hitung; AUTO_KEY | KNOWING | ERR-MULTIPLY | 3×5=15; tiga kelompok berisi lima | ACCURACY_FIRST |
 | SP2-RT-D01 | 1.2 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | hitung + cek; AUTO_KEY | KNOWING | ERR-DIVIDE | 24÷4=6; cek balik tepat | ACCURACY_FIRST |
 | SP2-C2-M01 | 1.2 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | array + hitung; AUTO_KEY | KNOWING | ERR-MULTIPLY | 4×3=12 pada array baru | ACCURACY_FIRST |
-| SP2-C2-D01 | 1.2 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | pengelompokan + cek; AUTO_KEY | KNOWING | ERR-DIVIDE | 36÷4=9; cek 9×4=36 | ACCURACY_FIRST |
+| SP2-C2-D01 | 1.2 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | pengelompokan + cek; AUTO_KEY | KNOWING | ERR-DIVIDE | 35÷5=7; cek 7×5=35 | ACCURACY_FIRST |
 | S02-01 | 1.2 | S02 §8.3 | FRAC-MEANING / N/A—core | V01 | model + interpretasi; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | 5/8; penyebut 8 | ACCURACY_FIRST |
 | S02-02 | 1.2 | S02 §8.3 | EQUIV-VISUAL / N/A—core | V02 | pilihan + alasan; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 3/11=6/22 | ACCURACY_FIRST |
 | S02-03 | 1.2 | S02 §8.3 | EQUIV-RULE / N/A—core | none | isian + proses; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 2/9=8/36; ×4 | ACCURACY_FIRST |
@@ -829,6 +831,10 @@ Difficulty berikut merupakan klasifikasi editorial awal Mudah/Sedang, bukan hasi
 | PRE-01B, SP1-CF-WHOLE-01, S02-05, S02-06, S02-07, S02-08, CP-02, CP-05, CP-06, CP-07, GATE-01G, GATE-01H, FT-04, FT-07, FT-08, FT-10, FT-11, FT-12, FT-13, FT-14, FT-16, RT-WHOLE-B, RT-VIS-B, RT-NL-A, RT-NL-B, RT-RULE-B, RT-SIMP-B, RT-JUST-A, RT-JUST-B, CTX-01 | Sedang | Menggabungkan representasi/langkah, membaca data visual/konteks, atau memberi justifikasi; Reasoning memerlukan evaluasi klaim, bukti, atau contoh tandingan. |
 
 S00 tetap `NOT_MAPPED` karena merupakan probe prasyarat, bukan item TKA. Klasifikasi editorial wajib ditinjau ahli sebelum kalibrasi.
+### Catatan status register historis
+
+§15.4 di bawah merupakan register historis revisi v1.1 dan bukan daftar temuan kanonis untuk re-audit v1.2. Daftar respons penulis terkini adalah §15.4B (AUD-01–AUD-16). Perbedaan nomor/isi pada register historis tidak boleh dipakai untuk menyatakan temuan v1.2 telah ditutup; semua closure memerlukan bukti re-audit pada versi yang diperbaiki.
+
 ### 15.4 Disposisi temuan audit independen — revisi penulis, re-audit pending
 
 | Temuan | Revisi v1.1 | Status |
@@ -914,9 +920,44 @@ Temuan audit eksternal berstatus `CHANGES REQUIRED` pada baseline commit `4cd86b
 
 **Batas klaim audit:** laporan eksternal menyatakan 84/84 nilai/operasi matematis yang dapat dihitung ulang benar; itu tidak membuktikan prompt-to-key untuk prompt yang sebelumnya hilang/rusak. Novelty hanya dapat dinilai pada prompt yang tersedia. Klaim tidak ada answer leakage hanya berlaku pada item yang opsi-opsinya benar-benar tersedia. Re-audit harus memeriksa ulang prompt, key, opsi, aset, novelty, dan mapping secara independen.
 
+### 15.4C Hasil pemeriksaan ulang konten v1.2 — 1 Januari 2027
+
+Pemeriksaan dilakukan terhadap isi aktual blueprint pada branch `main`, blob awal `7267644e0ab00651d1080f20395705ccd6e314a5`, materi final bab, standar universal/Matematika, protokol TKA, dan file SVG existing. Pemeriksaan ini adalah **review internal model, NON-BLIND** (kunci terlihat dan konteks audit terdahulu tersedia); bukan audit fresh-room pihak ketiga dan bukan review ahli manusia. Karena itu hasil ini tidak dapat menutup kewajiban independent review pada `project-rules.md` §7 atau checklist §17.
+
+| ID | Lokasi spesifik | Bukti yang ditemukan | Dampak | Tindakan/status |
+|---|---|---|---|---|
+| RAR-01 | §4.3, flowchart SP1, node C1/C4/C5 | Node C1 sebelumnya hanya menyebut CORRECT/PARTIAL/INCORRECT, tetapi memiliki cabang BLANK/INVALID; cabang respons valid kembali ke node C yang tidak didefinisikan sebagai keputusan probe. | Diagram tidak deterministik dan cabang respons kosong/invalid tidak jelas. | Diperbaiki: C1 kini mencakup lima status; respons valid kembali ke C1, tidak valid berakhir NEEDS_REVIEW. Perlu review diagram independen. |
+| RAR-02 | §4.4, flowchart SP2, node E/K | BLANK/INVALID kembali langsung ke E sehingga berpotensi loop tanpa batas dan tidak memiliki terminal NEEDS_REVIEW. | Respons tidak dapat dinilai dapat menyebabkan pengulangan tanpa akhir. | Diperbaiki: cabang menuju pemeriksaan respons baru dan terminal NEEDS_REVIEW. Implementasi tetap ranah LMS. |
+| RAR-03 | §5.1 dan §15.3, PROBE-NUM-02A/B | Pasangan awal menggunakan 42÷6 dan 48÷6, padahal profil numerik §1.2 memprioritaskan faktor/pembagi 2–5 dan mensyaratkan bukti pembelajaran untuk 6/7. | Diagnostik dapat mengukur prasyarat yang belum diverifikasi. | Diperbaiki menjadi 32÷4=8 dan 45÷5=9; cek kunci aritmetika. |
+| RAR-04 | §6.2 SP2-RT-M01 dan §15.3 | Prompt meminta membagi 15 titik menjadi 3 kelompok (pembagian), tetapi ID, Skill ID, error code, dan evidence memetakannya sebagai perkalian. | Ketidaksesuaian konstruk dan rubrik. | Diperbaiki prompt menjadi 3 kelompok × 5 titik, hasil 15; pemetaan perkalian kini konsisten. |
+| RAR-05 | §6.2 Cycle B dan §15.3 SP2-C2-D01 | Uraian Cycle B menyebut 35÷5=7, tetapi matriks sebelumnya menyebut 36÷4=9; item Cycle B juga belum memiliki prompt lengkap pada tabel SP2. | Kunci dan spesifikasi retest bertentangan/tidak lengkap. | Diperbaiki: prompt eksplisit 35 benda ÷ 5 kelompok = 7 dan cek balik 7×5=35; matriks disinkronkan. |
+| RAR-06 | §13, inventaris aset existing; file `01-pecahan-senilai.svg` | SVG aktual hanya menggambar 3/4=6/8 dan garis bilangan 0–1; viewBox 960×520, sedangkan §13 mensyaratkan minimum 960×540. Tidak ada file aktual V01–V10 yang ditemukan di path aset yang diperiksa. | Aset tidak memenuhi ukuran minimum dan tidak merepresentasikan seluruh varian yang dispesifikasikan. | Inventaris diperjelas; aset ditandai NOT APPROVED dan tidak dipetakan ke V01–V10. Revisi aset masih terbuka. |
+| RAR-07 | §1.1, fungsi sumber CP dan TKA | Perka 047/H/AN/2025 secara langsung menyebut pecahan senilai dengan gambar/simbol; CP 046/H/KR/2025 Fase C mendukung kompetensi pecahan lebih luas, tetapi tidak boleh dinyatakan sebagai rumusan eksplisit “pecahan senilai” di Fase C. | Risiko klaim sumber berlebihan. | Diperjelas: TKA adalah dasar langsung relevansi topik; CP menjadi konteks fase/prior learning. Verifikasi eksternal tetap perlu dipantau untuk perubahan regulasi. |
+| RAR-08 | §10.1 dan §9.1 Gerbang PASS | §10.1 mensyaratkan minimal dua bukti positif dari dua item berbeda per skill untuk core mastery; Gate §9.1 menyediakan satu item per skill dan tidak menjelaskan bagaimana bukti kedua dikumpulkan sebelum shortcut dibuka. | Gerbang PASS berisiko membuka strategi cepat dengan bukti satu item untuk skill tertentu. | **OPEN — MAJOR**. Perlu desain bukti kedua per skill sebelum PASS, tanpa menghitung worked example sebagai respons mandiri. Belum ditutup. |
+| RAR-09 | §13, V01–V10; §15.3 Asset mapping | Sepuluh ID aset memiliki spesifikasi/varian, tetapi tidak ada sepuluh berkas aset yang dapat diverifikasi; sebagian hanya berupa deskripsi. | Kecocokan stimulus aktual, label, skala, alt text, dan aksesibilitas belum dapat diperiksa. | **OPEN — MAJOR**. Semua V01–V10 menunggu aset aktual dan review visual/aksesibilitas. |
+| RAR-10 | §15.3, 84 item; §15.3A; §10–11 | Prompt/key/item matrix konsisten untuk pemeriksaan aritmetika yang dijalankan, tetapi novelty dan independensi bukti tidak dapat dibuktikan hanya dari ID atau variasi angka; semua item menyatakan NOT_VERIFIED. | Risiko item berulang atau retest yang tidak cukup independen. | **OPEN — MAJOR**. Perlu audit pairwise lengkap oleh reviewer yang tidak melihat register temuan sebelumnya. |
+| RAR-11 | §15.3, §10.1, §11 | Retest per skill disediakan, tetapi sejumlah item hanya memiliki ringkasan kunci/accuracy criterion; rubrik komponen lengkap dan acceptance criteria per respons belum tersedia untuk semua item. | Scoring respons parsial/alternatif dapat bervariasi antarpenilai. | **OPEN — MAJOR**. Lengkapi rubrik operasional per item sebelum produksi/pilot. |
+| RAR-12 | §16 dan §17 | Blueprint secara jujur menyatakan NOT_PILOTED/NOT_CALIBRATED; tidak ada data siswa, review ahli, runtime, atau approval pemilik. | Final acceptance belum dapat diberikan. | **OPEN — BLOCKED BY EXTERNAL EVIDENCE**. Protokol pilot ditambahkan; pelaksanaan dan persetujuan tidak dapat disimulasikan. |
+
+**Hasil aritmetika terhitung ulang pada pemeriksaan ini:** 32÷4=8; 45÷5=9; 5×4=20; 3×5=15; 4×3=12; 40÷5=8; 24÷4=6; 35÷5=7; 2/9=8/36; 25/35=5/7; 5/14=10/28; 14 cm/2=7 cm; 26 cm/2=13 cm; 18×1/3=6; 20×2/5=8; 30×2/5=12; 35/45=7/9; 21/28=3/4; 20/32=5/8; 7/12=21/36. Ini adalah pemeriksaan ulang internal, bukan bukti audit blind atau ahli.
+
+**Verdict internal:** CHANGES REQUIRED. Temuan RAR-08–RAR-12 tetap terbuka; Tahap 3 memerlukan ahli Matematika manusia, Tahap 4 memerlukan aset V01–V10 aktual, Tahap 5 memerlukan murid dan data pilot, dan Tahap 6 memerlukan review pihak ketiga serta approval pemilik. Jangan mengubah status blueprint menjadi PASS atau mengaktifkan produksi.
+
 ## 16. Timing, calibration, TKA, dan batas verifikasi
 
 Semua item belum diuji pilot; difficulty empiris tetap `NOT_CALIBRATED` dan `target_time_sec=NOT_CALIBRATED`. §15.3A memberi klasifikasi editorial provisional Mudah/Sedang; bukan hasil pilot atau dasar target waktu. Semua checkpoint/konteks dimulai `ACCURACY_FIRST`.
+
+**Protokol pilot dan kalibrasi (rencana; belum dilaksanakan):**
+1. **Cognitive walkthrough:** guru/peneliti mengamati murid kelas V–VI saat membaca instruksi, menafsirkan visual, memilih strategi, dan menjelaskan alasan. Catat salah paham instruksi, beban baca, strategi tak terduga, dan titik feedback tidak dipahami.
+2. **Pilot pembelajaran:** jalankan urutan S00 → SP1/SP2 bila diperlukan → S01 → Gerbang PASS → S02 → S-FINAL pada kelompok murid yang benar-benar telah menerima prasyarat yang relevan. Catat kelas/fase, materi yang telah diajarkan, kondisi pelaksanaan, bantuan/hint, dan item yang tidak selesai. Jangan gabungkan murid dengan riwayat belajar berbeda tanpa segmentasi.
+3. **Metrik per item:** proporsi benar, partial, salah, blank/invalid; distribusi komponen rubrik; pola distraktor/error code; waktu median dan rentang (bukan hanya rata-rata); tingkat penggunaan hint; item non-completion; dan perbedaan akurasi sebelum/sesudah feedback.
+4. **Metrik per skill:** dua bukti positif pada item berbeda; konsistensi antarreprentasi; perubahan error sebelum/sesudah remediasi; hasil retest paralel; serta transfer ke konteks/representasi baru. Jangan menyimpulkan efektivitas kausal dari pilot kecil tanpa desain pembanding yang sesuai.
+5. **Kalibrasi difficulty/time:** setelah review ahli dan cognitive walkthrough, estimasikan waktu target per item dari distribusi aktual, lalu uji kembali pada kelompok yang lebih luas. Pisahkan waktu membaca, waktu menjawab, dan waktu menggunakan interaksi. Revisi label difficulty bila tuntutan/hasil pilot tidak mendukung klasifikasi editorial.
+6. **Feedback effectiveness:** periksa apakah siswa dapat menjelaskan kesalahan dan memperbaiki jawaban pada item paralel tanpa hint. Klik/penayangan feedback bukan bukti feedback efektif.
+7. **Dokumentasi:** simpan hasil agregat, instrumen, kondisi, versi item, dan keputusan revisi di repositori/arsip yang disetujui pemilik; blueprint ini hanya mencatat ringkasan keputusan. Data identitas, consent wali, privasi, retensi, dan akses data adalah tanggung jawab LMS/tata kelola sekolah, bukan spesifikasi di repository materi.
+8. **Kriteria keputusan:** item yang ambigu, terlalu mudah/sulit, memiliki distraktor tidak berfungsi, atau menimbulkan error yang tidak ditargetkan harus direvisi dan diuji ulang. Jangan menetapkan ambang numerik universal sebelum reviewer ahli menyetujui protokol analisis.
+
+**Status pilot:** NOT RUN. Tidak ada data siswa, hasil kalibrasi, atau bukti efektivitas yang dapat diklaim pada versi ini.
 
 Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi yang diperiksa. Klaim stimulus resmi contoh nomor 22 tetap NOT VERIFIED. Tidak ada klaim frekuensi kemunculan, profil 2027, atau distribusi resmi tanpa sumber langsung.
 
