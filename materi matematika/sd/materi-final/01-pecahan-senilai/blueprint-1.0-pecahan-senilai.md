@@ -426,7 +426,7 @@ Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedb
 | CP-03 | Bandingkan 3/7 dengan 9/21 | Senilai; faktor ×3 |
 | CP-04 | Lengkapi 5/12 = ?/36 | 15; faktor ×3 |
 | CP-05 | Tempatkan 3/8 dan 6/16 pada garis 0–1 | Titik sama |
-| CP-06 | Sederhanakan 20/35 sampai paling sederhana | 4/7; bagi dengan 5; FPB(3,5)=1 |
+| CP-06 | Sederhanakan 25/35 sampai paling sederhana | 5/7; bagi dengan 5; FPB(3,5)=1 |
 | CP-07 | Koreksi klaim 3/8 = 9/20 | Tidak senilai; faktor tidak sama; benar 9/24 |
 | CP-08 | Pita 9 cm; bagian sepanjang 6 cm ditandai. Tuliskan bagian sebagai pecahan dari seluruh pita, sederhanakan, dan jelaskan kesetaraannya dengan 2/3. | 6/9 = 2/3; konstruk utama pecahan senilai dalam konteks, bukan menghitung 2/3 × 9 cm. |
 | CP-09 | Pilih metode untuk memeriksa 5/6 = 15/18 dan jelaskan | Kalikan atas/bawah dengan 3 atau model ekuivalen |
@@ -487,12 +487,12 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | Item ID | Skill | Cognitive level (provisional) | Stimulus/prompt | Format | Kunci/rubrik ringkas |
 |---|---|---|---|---|---|
 | FT-01 | FRAC-MEANING | KNOWING | Model baru: 13 bagian sama besar, 4 diarsir. Tulis pecahan dan makna penyebut | Terstruktur | 4/13; penyebut 13 adalah jumlah bagian sama besar |
-| FT-02 | EQUIV-VISUAL | KNOWING | Pilih pecahan senilai dengan 2/5: 4/10, 4/15, 6/10 | PG | 4/10 |
-| FT-03 | EQUIV-VISUAL | KNOWING | “Pecahan mana yang senilai dengan 5/8?” Opsi: 10/16, 10/12, 15/16 | PG + alasan singkat | 10/16 |
+| FT-02 | EQUIV-VISUAL | KNOWING | Pilih pecahan senilai dengan 5/14: 10/28, 10/14, 15/28 | PG | 10/28 |
+| FT-03 | EQUIV-VISUAL | KNOWING | “Pecahan mana yang senilai dengan 4/15?” Opsi: 8/30, 8/15, 12/30 | PG + alasan singkat | 8/30 |
 | FT-04 | EQUIV-NUMBERLINE | APPLYING | Pada garis 0–1, tandai 5/10 dan 1/2; jelaskan relasinya | Interaktif + alasan | Titik sama; terima justifikasi pecahan 5/10 = 1/2 tanpa konversi desimal. |
 | FT-05 | EQUIV-RULE | APPLYING | Lengkapi 7/10 = ?/50 dan tunjukkan transformasi | Isian + proses | 35; ×5 atas dan bawah |
 | FT-06 | EQUIV-RULE | APPLYING | Bentuk pecahan senilai dengan 5/11 menggunakan faktor 4 | Isian + proses | 20/44 |
-| FT-07 | SIMPLIFY | APPLYING | Sederhanakan 15/20 sampai paling sederhana; jelaskan faktor | Isian + alasan | 3/4; bagi 5; FPB(3,4)=1 |
+| FT-07 | SIMPLIFY | APPLYING | Sederhanakan 18/42 sampai paling sederhana; jelaskan faktor | Isian + alasan | 3/7; bagi 6 (atau ÷2 lalu ÷3); FPB(3,4)=1 |
 | FT-08 | SIMPLIFY | APPLYING | Apakah 24/36 sudah paling sederhana? Jika tidak, sederhanakan dan tunjukkan satu rute bertahap | Isian numerik + alasan | Tidak; contoh rute 24/36 → 12/18 → 6/9 → 2/3; bagi berturut-turut dengan 2, 2, lalu 3. FPB(2,3)=1. Terima cara ringkas lain hanya jika faktor tersebut telah diajarkan dan dijelaskan. |
 | FT-09 | EQUIV-JUSTIFY | REASONING | Murid menyatakan 4/10 = 8/20 karena atas dan bawah dikali 2. Nilai klaim | Uraian singkat | Klaim benar; transformasi faktor sama |
 | FT-10 | EQUIV-JUSTIFY | REASONING | Apakah 2/3 dan 3/5 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 2×5=10 sedangkan 3×3=9, sehingga hasil kali silang tidak sama. Terima metode pembuktian sah lain yang menunjukkan kedua nilai berbeda. |
@@ -616,7 +616,7 @@ Untuk H5P Interactive Video, paket konten yang diproduksi harus menyertakan meta
 | SD01-V07 | Penyederhanaan per item: 12/18→2/3, 20/35→4/7, 18/24→3/4, 15/20→3/4, 24/36→2/3, 18/30→3/5, 24/32→3/4 | EX-W03, CP-06, GATE-01C, FT-07, FT-08, RT-SIMP-A, RT-SIMP-B | Langkah hitung teks dan faktor persekutuan |
 | SD01-V08 | Tiga kartu 7/13, 14/26, 21/39; semua senilai dengan faktor ×2 dan ×3 | FT-14 | Daftar kartu dan relasi nilai |
 | SD01-V09 | Varian whole tidak diketahui dan whole diketahui berbeda; termasuk GATE-01H, FT-12, CTX-01, dan CTX-02 | GATE-01H, FT-12, CTX-01, CTX-02 | Data ukuran/proporsi dalam tabel |
-| SD01-V10 | Varian GATE-01A: opsi 1/2, 2/5, 2/3 untuk 3/6; FT-02: 4/10, 4/15, 6/10 untuk 2/5; FT-03: 10/16, 10/12, 15/16 untuk 5/8 | GATE-01A, FT-02, FT-03 | Pilihan teks dengan nilai pecahan |
+| SD01-V10 | Varian GATE-01A: opsi 1/2, 2/5, 2/3 untuk 3/6; FT-02: 10/28, 10/14, 15/28 untuk 5/14; FT-03: 8/30, 8/15, 12/30 untuk 4/15 | GATE-01A, FT-02, FT-03 | Pilihan teks dengan nilai pecahan |
 
 **Spesifikasi varian per item dan status review:**
 
@@ -628,10 +628,10 @@ Untuk H5P Interactive Video, paket konten yang diproduksi harus menyertakan meta
 | V04 | PRE-01B: ukuran whole tidak diberikan; PRE-02B: whole berbeda, masing-masing 1/2; SP1-CF-WHOLE-01: whole berbeda, masing-masing 1/3; SP1-TEACH-WHOLE-01: 12/20 cm, masing-masing 1/2; SP1-RT-WHOLE-01: 25/45 L, masing-masing 1/5; EX-W04: 14/22 cm, masing-masing 1/2; FT-11: 18/30 cm, masing-masing 1/3; GATE-01E: whole berbeda, masing-masing 2/3; RT-WHOLE-A: 24/40 cm, masing-masing 1/4; CTX-02: 15/24 cm, masing-masing 2/3. | Label ukuran whole dan hasil bagian harus tepat per varian; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
 | V05 | EX-W02: 2/5 × 4/4 = 8/20; RT-RULE-A: 5/9 × 4/4 = 20/36; RT-RULE-B: 4/11 × 3/3 = 12/33. | SVG vector dengan viewBox minimum 960×540 atau tabel transformasi; NOT REVIEWED. |
 | V06 | CP-05: 3/8 dan 6/16; FT-04: 5/10 dan 1/2; GATE-01F: 4/10 dan 2/5; RT-NL-A: 7/20 dan 14/40 pada titik sama; RT-NL-B: 7/16 dan 14/32 pada titik sama. | Garis 0–1 dengan skala dan tick konsisten; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
-| V07 | EX-W03: 12/18 → 2/3; CP-06: 20/35 → 4/7; GATE-01C: 18/24 → 3/4; FT-07: 15/20 → 3/4; FT-08: 24/36 → 2/3; RT-SIMP-A: 18/30 → 3/5; RT-SIMP-B: 24/32 → 3/4. | SVG vector dengan viewBox minimum 960×540 atau tabel transformasi parametrik; setiap pecahan dan faktor harus sesuai item; NOT REVIEWED. |
+| V07 | EX-W03: 12/18 → 2/3; CP-06: 25/35 → 5/7; GATE-01C: 18/24 → 3/4; FT-07: 18/42 → 3/7; FT-08: 24/36 → 2/3; RT-SIMP-A: 18/30 → 3/5; RT-SIMP-B: 24/32 → 3/4. | SVG vector dengan viewBox minimum 960×540 atau tabel transformasi parametrik; setiap pecahan dan faktor harus sesuai item; NOT REVIEWED. |
 | V08 | FT-14: tiga kartu 7/13, 14/26, 21/39; semua setara, faktor ×2 dan ×3. | SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
 | V09 | GATE-01H: jumlah bagian diarsir pada pita kedua tidak tersedia; FT-12: ukuran whole dan hubungan kedua whole tidak diketahui; CTX-01: ukuran whole tidak diberikan; RT-WHOLE-B: kapasitas tidak diketahui. | Diagram/tabel harus membedakan kasus ukuran tidak diketahui dan ukuran diketahui berbeda; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
-| V10 | GATE-01A: opsi 1/2, 2/5, 2/3 untuk 3/6; FT-02: opsi 4/10, 4/15, 6/10 untuk 2/5; FT-03: opsi 10/16, 10/12, 15/16 untuk 5/8. | SVG vector dengan viewBox minimum 960×540 atau opsi teks; jangan gunakan varian opsi yang salah untuk item lain; NOT REVIEWED. |
+| V10 | GATE-01A: opsi 1/2, 2/5, 2/3 untuk 3/6; FT-02: opsi 10/28, 10/14, 15/28 untuk 5/14; FT-03: opsi 8/30, 8/15, 12/30 untuk 4/15. | SVG vector dengan viewBox minimum 960×540 atau opsi teks; jangan gunakan varian opsi yang salah untuk item lain; NOT REVIEWED. |
 
 Semua aset SVG memakai viewBox minimum 960×540, dipertahankan proporsinya, dan harus tetap terbaca pada lebar tampilan 320 CSS px serta zoom 200%; uji pada ukuran layar target sebelum produksi. Resolusi/tampilan final, kontras, alt text, fokus, dan kecocokan setiap subvarian masih NOT VERIFIED; tidak boleh dianggap lulus hanya karena spesifikasi varian sudah ditulis.
 
@@ -755,7 +755,7 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | CP-03 | S01 §8.2 | EQUIV-RULE / N/A—core | none | banding + faktor; kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 3/7=9/21; faktor ×3 | GUIDED_TIMING |
 | CP-04 | S01 §8.2 | EQUIV-RULE / N/A—core | none | isian; kunci/proses; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 5/12=15/36; faktor ×3 | GUIDED_TIMING |
 | CP-05 | S01 §8.2 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 3/8 dan 6/16 di titik sama | GUIDED_TIMING |
-| CP-06 | S01 §8.2 | SIMPLIFY / N/A—core | V07 | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 20/35=4/7; FPB hasil 1 | GUIDED_TIMING |
+| CP-06 | S01 §8.2 | SIMPLIFY / N/A—core | V07 | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 25/35=5/7; FPB hasil 1 | GUIDED_TIMING |
 | CP-07 | S01 §8.2 | EQUIV-JUSTIFY / N/A—core | none | koreksi klaim + alasan; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 3/8≠9/20; koreksi 9/24 dan alasan faktor | GUIDED_TIMING |
 | CP-08 | S01 §8.2 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 6 cm dari 9 cm = 6/9 = 2/3; kesetaraan dibuktikan dengan membagi pembilang dan penyebut dengan 3 | GUIDED_TIMING |
 | CP-09 | S01 §8.2 | EQUIV-JUSTIFY / N/A—core | none | pilih strategi + alasan; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | bukti 5/6=15/18 melalui faktor ×3/model ekuivalen | GUIDED_TIMING |
@@ -768,12 +768,12 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | GATE-01G | S01 §9.1 | EQUIV-JUSTIFY / N/A—core | none | evaluasi + bukti; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 4/6=6/9=2/3; bukti sah | ACCURACY_FIRST |
 | GATE-01H | S01 §9.1 | TKA-MODEL / N/A—core | V09 | evaluasi kecukupan data; rubrik; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | jumlah bagian diarsir pada pita kedua tidak tersedia; kesetaraan tidak dapat dipastikan | ACCURACY_FIRST |
 | FT-01 | S-FINAL §10 | FRAC-MEANING / N/A—core | V01 | respons terstruktur; kunci; AUTO_KEY | KNOWING | ERR-NOTATION | 4/13; makna penyebut tepat | TKA_TIMED |
-| FT-02 | S-FINAL §10 | EQUIV-VISUAL / N/A—core | V10 | pilihan ganda; kunci; AUTO_KEY | KNOWING | ERR-EQUIVALENCE | memilih 4/10 | TKA_TIMED |
-| FT-03 | S-FINAL §10 | EQUIV-VISUAL / N/A—core | V10 | pilihan + alasan; kunci/rubrik; RUBRIC_REVIEW | KNOWING | ERR-EQUIVALENCE | memilih 10/16 untuk 5/8 dan alasan faktor ×2 | TKA_TIMED |
+| FT-02 | S-FINAL §10 | EQUIV-VISUAL / N/A—core | V10 | pilihan ganda; kunci; AUTO_KEY | KNOWING | ERR-EQUIVALENCE | memilih 10/28 | TKA_TIMED |
+| FT-03 | S-FINAL §10 | EQUIV-VISUAL / N/A—core | V10 | pilihan + alasan; kunci/rubrik; RUBRIC_REVIEW | KNOWING | ERR-EQUIVALENCE | memilih 8/30 untuk 4/15 dan alasan faktor ×2 | TKA_TIMED |
 | FT-04 | S-FINAL §10 | EQUIV-NUMBERLINE / N/A—core | V06 | interaktif + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 5/10 dan 1/2 pada titik sama; tanpa wajib menyebut 0,5 | TKA_TIMED |
 | FT-05 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 7/10=35/50; faktor ×5 | TKA_TIMED |
 | FT-06 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 5/11=20/44; faktor ×4 | TKA_TIMED |
-| FT-07 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian + alasan; kunci; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 15/20=3/4; bagi 5 dan FPB 1 | TKA_TIMED |
+| FT-07 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian + alasan; kunci; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 18/42=3/7; bagi 6 (atau ÷2 lalu ÷3) dan FPB 1 | TKA_TIMED |
 | FT-08 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian numerik + alasan; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 24/36=2/3; rute bertahap 12/18 → 6/9 → 2/3 dengan pembagi 2, 2, lalu 3; FPB hasil 1 | TKA_TIMED |
 | FT-09 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian singkat; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | menilai klaim 4/10=8/20 dan faktor ×2 | TKA_TIMED |
 | FT-10 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian terstruktur; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | membuktikan 2/3≠3/5; hasil kali silang 10≠9 | TKA_TIMED |
