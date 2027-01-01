@@ -371,17 +371,9 @@ Content type dan xAPI final harus diverifikasi pada runtime H5P Cadas sebelum ke
 
 ### 9.2 Blueprint final test
 
-Final test harus memiliki butir baru, tidak menyalin contoh video. Rancangan komposisi awal:
+Final test dirancang menjadi 10 butir baru dan tidak menyalin contoh/checkpoint secara persis. Daftar item, kunci/indikator, rubrik, format respons, stimulus, cognitive level, difficulty, target waktu, dan evidence kanonis ada pada §19.7 dan §20.6.
 
-- Makna pecahan dan keseluruhan sama.
-- Pengakuan pecahan senilai dari visual.
-- Representasi garis bilangan.
-- Membuat pecahan senilai.
-- Penyederhanaan.
-- Menjelaskan alasan pasangan senilai/tidak senilai.
-- Aplikasi konteks yang sesuai materi.
-
-Bobot dan jumlah soal belum dikunci. Tetapkan setelah semua butir final tersedia dan ditinjau.
+Cakupan meliputi makna pecahan, model gambar, garis bilangan, pembentukan pecahan senilai, penyederhanaan, justifikasi, dan transfer. Item orisinal TKA-like tambahan untuk PGK multi-select dan kategori ditempatkan pada latihan §20.7; tidak semua format harus dipaksakan ke final test jika tidak sesuai konstruk item. Jumlah 10 adalah keputusan desain bab, bukan jumlah resmi TKA. Validasi guru/reviewer dan kalibrasi pilot tetap terbuka.
 
 ### 9.3 Remediasi final test
 
@@ -501,15 +493,15 @@ Untuk H5P:
 
 ## 13. Keputusan terbuka sebelum produksi
 
-1. Selesaikan traceability lengkap ke seluruh bagian/latihan materi sumber.
-2. Verifikasi semua prasyarat dan jumlah diagnostik.
-3. Finalisasi jumlah butir dan kriteria PASS.
-4. Tulis naskah lengkap seluruh video, bukan hanya naskah dasar tiga video.
-5. Finalisasi storyboard dan caption.
-6. Produksi SVG V01–V07 dan review matematika.
-7. Pilih content type H5P berdasarkan runtime Cadas yang benar-benar tersedia.
-8. Tetapkan struktur final bank soal dan rubrik.
-9. Lengkapi final test dan remediasi paralel.
+1. Selesaikan traceability lengkap ke seluruh bagian/latihan materi sumber; pemetaan saat ini belum diklaim 100%.
+2. Minta reviewer Matematika memvalidasi enam butir S00, kompetensi, kunci, dan aturan PASS per Skill ID.
+3. Minta reviewer memvalidasi 10 butir S-FINAL, item PR-TKA-01 s.d. PR-TKA-03, klasifikasi cognitive level/difficulty, kunci, rubrik, dan aturan scoring.
+4. Verifikasi profil pelaksanaan TKA 2027 jika/ketika pedoman resmi 2027 tersedia; jangan mengasumsikan parameter 2026.
+5. Tulis naskah lengkap seluruh video, bukan hanya naskah dasar tiga video.
+6. Finalisasi storyboard dan caption.
+7. Produksi SVG V01–V07 dan review matematika.
+8. Pilih content type H5P berdasarkan runtime Cadas yang benar-benar tersedia.
+9. Kalibrasi target waktu melalui uji coba; target 60/90/120 detik saat ini masih target desain internal.
 10. Uji alur dari diagnosis hingga data hasil di Cadas sebelum menyatakan siap.
 
 ---
