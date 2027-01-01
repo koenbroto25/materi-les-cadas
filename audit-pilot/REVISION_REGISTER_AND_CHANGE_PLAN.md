@@ -245,3 +245,27 @@ Static verification confirmed: storyboard factor ×4, legacy S00 flowchart marke
 - [ ] Review ahli Matematika/guru.
 - [ ] Keputusan pemilik atas pertanyaan terbuka.
 - [ ] Approval desain sebelum produksi.
+
+
+### 8.4 Verifikasi statis dan koreksi lanjutan
+
+Commit lanjutan pada blueprint setelah rekonstruksi:
+- Flowchart multi-gap dan checkpoint diperbaiki: 7c9a429bf5f92312c71f237113222f72f9dd2593.
+- Independensi stimulus dan key: 1e46b9347ea1f87959ed8ee6f4e6e126483c5e24, d24a1617f02425cfec2dc5485e0ca7a3374c4737, c129a6f6acb02ad9c16c6aabc3a32d21aa250614.
+- Spesifikasi aset diselaraskan: 4b99ee48deda3f63b1230bf9620154fc95f934a2.
+- Prompt audit independen disegarkan untuk v0.9: [akan diisi SHA commit setelah update].
+- Blob blueprint terbaru pada pemeriksaan ini: bad5f1fbf383129d9a... (verifikasi ulang blob SHA penuh pada HEAD sebelum audit independen).
+
+Pemeriksaan statis yang dijalankan:
+- [x] Versi v0.9 dan satu dokumen kanonis §§1–18.
+- [x] Item FT-01–FT-16 hadir.
+- [x] Kunci CP-07 dan FT-06 diperiksa ulang setelah koreksi.
+- [x] GATE-01A dan FT-03 memiliki target/opsi/key.
+- [x] Feedback SP2-TEACH-M01 menyebut 9 kelompok × 4 = 36.
+- [x] Flowchart mengevaluasi semua gap kritis setelah SP2; SP2 lulus tidak menghapus gap konsep yang belum selesai.
+- [x] Target waktu/difficulty belum dikalibrasi ditulis not_calibrated.
+- [x] 15 kalkulasi matematika terpilih dihitung ulang dan lulus.
+- [ ] Audit novelty lengkap seluruh item terhadap sumber materi final dan artefak.
+- [ ] Uji runtime, aksesibilitas, guru, murid, dan kalibrasi.
+
+**Catatan:** pemeriksaan di atas adalah static/document review terbatas, bukan audit independen. Status finding yang belum ditutup tetap PARTIAL/OPEN sesuai §8.2.
