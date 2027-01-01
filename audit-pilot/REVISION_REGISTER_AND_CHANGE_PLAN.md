@@ -335,3 +335,19 @@ Teacher/reviewer availability, review queue/SLA, student identity, guardian cons
 - Scope note: `MATHEMATICS_CONTENT_SCOPE.md`.
 
 The independent reviewer must fetch the latest HEAD and latest file blobs before beginning. Do not use stale provenance values as the audit baseline.
+
+
+### 9.6 Latest provenance after content-scope and timing updates
+
+Verified HEAD main before this register update: ecb5ae3aab9061dfa16b7deba6b814b1275ad079.
+
+- `MATHEMATICS_CONTENT_SCOPE.md`: blob d6f663ba5b8261a9c868110c342d7639d2358504 (87 lines).
+- Blueprint Pecahan Senilai v0.9: blob cd37ad83dbcbcb24d466fd8c6f24e9e0ea6733be (462 lines).
+- AI Audit Reference Matematika: blob 6db106e1f48c44809520145ab6d32dcf8dbad833 (458 lines).
+- Third-party LLM audit prompt: blob ba307534782f685f0f7c3cc1745c8f1b5b88b311 (170 lines).
+
+The audit prompt is now scoped to TKA content quality, mathematical correctness, student-appropriate concise explanations, implementability in video/practice, answer precision, timing precision, transfer, and content evidence. LMS operations/privacy/security/reviewer availability are explicitly out of scope.
+
+The blueprint now requires per-item timing fields: `timing_mode`, individual `target_time_sec`, timing start/stop rule, accuracy criterion, and calibration status. Actual target values remain NOT_CALIBRATED until reviewed/piloted; this is an open content-design item for the third-party audit, not a reason to invent numbers.
+
+The latest main commit advances when this register update is committed. The independent reviewer must fetch current HEAD and all current blobs before starting.
