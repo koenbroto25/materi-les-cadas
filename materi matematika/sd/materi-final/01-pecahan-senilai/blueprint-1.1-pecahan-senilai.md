@@ -622,7 +622,7 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 |---|---|---|---|---|---|---|---|---|
 | PRE-01A | S00 §5.1 | FRAC-MEANING / SD01-PRE-MEANING | V01 | pilih model; kunci; AUTO_KEY | NOT_MAPPED | ERR-PARTITION | model whole tunggal; 3/5 benar | ACCURACY_FIRST |
 | PRE-02A | S00 §5.1 | FRAC-MEANING / SD01-PRE-MEANING | V01 | identifikasi + makna; kunci; AUTO_KEY | NOT_MAPPED | ERR-NOTATION | pembilang 4 dan penyebut 7 dimaknai benar | ACCURACY_FIRST |
-| PRE-01B | S00 §5.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04 | uraian singkat; RUBRIC_REVIEW; RUBRIC_REVIEW | NOT_MAPPED | ERR-INSUFFICIENT-DATA | ukuran whole tidak diberikan → panjang absolut tidak dapat ditentukan | ACCURACY_FIRST |
+| PRE-01B | S00 §5.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04 | uraian singkat; RUBRIC_REVIEW | NOT_MAPPED | ERR-INSUFFICIENT-DATA | ukuran whole tidak diberikan → panjang absolut tidak dapat ditentukan | ACCURACY_FIRST |
 | PRE-02B | S00 §5.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04 | pilihan + alasan; kunci/rubrik; RUBRIC_REVIEW | NOT_MAPPED | ERR-WHOLE-MISMATCH | menyimpulkan bagian absolut pasti berbeda | ACCURACY_FIRST |
 | PROBE-NUM-01A | S00 §5.1 | EQUIV-RULE / SD01-PRE-MULT | none | hitung; kunci 28; AUTO_KEY | NOT_MAPPED | ERR-MULTIPLY | 7×4=28 | ACCURACY_FIRST |
 | PROBE-NUM-01B | S00 §5.1 | EQUIV-RULE / SD01-PRE-MULT | none | hitung; kunci 30; AUTO_KEY | NOT_MAPPED | ERR-MULTIPLY | 6×5=30 | ACCURACY_FIRST |
@@ -633,7 +633,7 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | SP1-TEACH-MEAN-01 | SP1 §6.1 | FRAC-MEANING / SD01-PRE-MEANING | V01 | identifikasi; kunci; AUTO_KEY | KNOWING | ERR-NOTATION | 6 dipilih dari 11 bagian sama besar | ACCURACY_FIRST |
 | SP1-TEACH-WHOLE-01 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04 | hitung + banding; kunci/alasan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 6 cm dan 10 cm; tidak menyamakan proporsi dengan panjang | ACCURACY_FIRST |
 | SP1-RT-MEAN-01 | SP1 §6.1 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-NOTATION | model 3/8 dan interpretasi benar | ACCURACY_FIRST |
-| SP1-RT-WHOLE-01 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | konteks + hitung; kunci/alasan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 6 L dan 10 L; kesimpulan pasti berbeda | ACCURACY_FIRST |
+| SP1-RT-WHOLE-01 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | konteks + hitung; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 5 L dan 9 L; kesimpulan pasti berbeda | ACCURACY_FIRST |
 | SP2-TEACH-M01 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | hitung/representasi; kunci; RUBRIC_REVIEW | KNOWING | ERR-MULTIPLY | 9×4=36 dengan kelompok tepat | ACCURACY_FIRST |
 | SP2-TEACH-D01 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | hitung/representasi; kunci; RUBRIC_REVIEW | KNOWING | ERR-DIVIDE | 36÷6=6 dan cek 6×6=36 | ACCURACY_FIRST |
 | SP2-RT-M01 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | array + hitung; kunci; AUTO_KEY | KNOWING | ERR-MULTIPLY | 8×5=40 dan array merepresentasikan kelompok | ACCURACY_FIRST |
@@ -666,22 +666,22 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | FT-05 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 7/10=35/50; faktor ×5 | TKA_TIMED |
 | FT-06 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 5/11=20/44; faktor ×4 | TKA_TIMED |
 | FT-07 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian + alasan; kunci; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 21/28=3/4; bagi 7 dan FPB 1 | TKA_TIMED |
-| FT-08 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian numerik + alasan; RUBRIC_REVIEW; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 16/24=2/3; bagi 8 dan FPB 1 | TKA_TIMED |
+| FT-08 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian numerik + alasan; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 16/24=2/3; bagi 8 dan FPB 1 | TKA_TIMED |
 | FT-09 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian singkat; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | menilai klaim 4/10=8/20 dan faktor ×2 | TKA_TIMED |
 | FT-10 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian terstruktur; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | membuktikan 5/14≠10/21 dengan metode sah (misalnya kali silang atau penyebut sama) | TKA_TIMED |
 | FT-11 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V04 | pilihan + alasan; kunci/rubrik; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 18/3=6 cm; 30/3=10 cm; pasti berbeda | TKA_TIMED |
-| FT-12 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V09 | PG + alasan; RUBRIC_REVIEW; RUBRIC_REVIEW | REASONING | ERR-WHOLE-MISMATCH | kapasitas berbeda dan proporsi sama → volume pasti berbeda; nilai eksak perlu kapasitas | TKA_TIMED |
+| FT-12 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V09 | PG + alasan; RUBRIC_REVIEW | REASONING | ERR-WHOLE-MISMATCH | kapasitas berbeda dan proporsi sama → volume pasti berbeda; nilai eksak perlu kapasitas | TKA_TIMED |
 | FT-13 | S-FINAL §10 | TKA-MODEL / N/A—core | none | konteks terstruktur; kunci/proses; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 7/9×45=35 m; model tepat | TKA_TIMED |
 | FT-14 | S-FINAL §10 | EQUIV-RULE / N/A—core | V08 | klasifikasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | ketiga kartu senilai; faktor 2 dan 3 konsisten | TKA_TIMED |
 | FT-15 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | pilih strategi + proses; rubrik; RUBRIC_REVIEW | APPLYING | ERR-JUSTIFICATION | 5/13=15/39; strategi faktor 3 atau sederhanakan dengan 3 | TKA_TIMED |
-| FT-16 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PG + alasan; RUBRIC_REVIEW; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | bantahan sah 4/9=8/18 | TKA_TIMED |
-| RT-MEAN-A | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 4/11 dan interpretasi benar | ACCURACY_FIRST |
-| RT-MEAN-B | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 7/12 dan interpretasi benar | ACCURACY_FIRST |
-| RT-WHOLE-A | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + banding; RUBRIC_REVIEW; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 7 cm vs 11 cm; pasti berbeda | ACCURACY_FIRST |
+| FT-16 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PG + alasan; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | bantahan sah 4/9=8/18 | TKA_TIMED |
+| RT-MEAN-A | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 4/11 dan interpretasi benar | ACCURACY_FIRST |
+| RT-MEAN-B | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 7/12 dan interpretasi benar | ACCURACY_FIRST |
+| RT-WHOLE-A | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + banding; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 7 cm vs 11 cm; pasti berbeda | ACCURACY_FIRST |
 | RT-WHOLE-B | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + banding; rubrik; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 14 L vs 24 L; pasti berbeda | ACCURACY_FIRST |
 | RT-VIS-A | S-RETEST §11 | EQUIV-VISUAL / N/A—core | V03 | identifikasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 3/9=1/3 pada grid baru | ACCURACY_FIRST |
 | RT-VIS-B | S-RETEST §11 | EQUIV-VISUAL / N/A—core | V03 | identifikasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 4/12=1/3 pada susunan titik baru | ACCURACY_FIRST |
-| RT-NL-A | S-RETEST §11 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; RUBRIC_REVIEW; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 7/20 dan 14/40 di titik sama (0,35) | ACCURACY_FIRST |
+| RT-NL-A | S-RETEST §11 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 7/20 dan 14/40 di titik sama (0,35) | ACCURACY_FIRST |
 | RT-NL-B | S-RETEST §11 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 7/16 dan 14/32 di titik sama | ACCURACY_FIRST |
 | RT-RULE-A | S-RETEST §11 | EQUIV-RULE / N/A—core | V05 | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 5/9=20/36; faktor ×4 | ACCURACY_FIRST |
 | RT-RULE-B | S-RETEST §11 | EQUIV-RULE / N/A—core | V05 | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 4/11=12/33; faktor ×3 | ACCURACY_FIRST |
@@ -690,7 +690,7 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | RT-JUST-A | S-RETEST §11 | EQUIV-JUSTIFY / N/A—core | none | uraian + bukti; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 6/10=9/15 dan alasan valid | ACCURACY_FIRST |
 | RT-JUST-B | S-RETEST §11 | EQUIV-JUSTIFY / N/A—core | none | uraian + bukti; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 5/16=15/48 dan alasan valid | ACCURACY_FIRST |
 | RT-MODEL-A | S-RETEST §11 | TKA-MODEL / N/A—core | none | konteks terstruktur; kunci/rubrik; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 3/5×25 m=15 m; model tepat | ACCURACY_FIRST |
-| RT-MODEL-B | S-RETEST §11 | TKA-MODEL / N/A—core | none | konteks terstruktur; RUBRIC_REVIEW; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 5/8×32 L=20 L; model tepat | ACCURACY_FIRST |
+| RT-MODEL-B | S-RETEST §11 | TKA-MODEL / N/A—core | none | konteks terstruktur; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 5/8×32 L=20 L; model tepat | ACCURACY_FIRST |
 | CTX-01 | S01 §12 | EQUAL-WHOLE / N/A—core | V09 | evaluasi kecukupan data; rubrik; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | tanpa ukuran whole, panjang absolut tidak dapat ditentukan | GUIDED_TIMING |
 | CTX-02 | S01 §12 | EQUAL-WHOLE / N/A—core | V04/V09 | konteks + hitung; kunci/rubrik; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 10 cm dan 16 cm; pasti berbeda | GUIDED_TIMING |
 | CTX-03 | S01 §12 | EQUIV-JUSTIFY / N/A—core | none | banding + alasan; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 3/10 m=9/30 m; panjang sama | GUIDED_TIMING |
