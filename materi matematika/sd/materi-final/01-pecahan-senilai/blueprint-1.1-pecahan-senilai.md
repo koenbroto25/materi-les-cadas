@@ -949,7 +949,7 @@ S00 diagnostik, bukan tes penguasaan materi inti. Enam butir berikut adalah base
 
 PRE-NUM-03 (faktor persekutuan) adalah prasyarat penguat, bukan gerbang otomatis; ukur melalui checkpoint S01/S02 bila diperlukan.
 
-**Aturan diagnostik:** enam item dasar selalu ditampilkan; probe hanya ditampilkan sesuai trigger; maksimum 10 item total. Probe dikerjakan satu kali per item dan tidak diulang identik. Resume teknis melanjutkan attempt sama. Dua probe benar/konsisten memberi bukti awal memadai. Probe salah/kosong/tidak valid/bertentangan mempertahankan gap atau insufficient_evidence. Gap konsep/notasi → SP1; gap operasi → SP2; dua gap → SP1 lalu SP2. Evidence tidak cukup/bertentangan → NEEDS_REVIEW/probe alternatif yang telah disetujui, bukan auto-pass/auto-fail.
+**Aturan diagnostik:** enam item dasar selalu ditampilkan; probe tambahan hanya untuk PRE-03/PRE-04 sesuai trigger; maksimum 10 item total. Untuk item konseptual PRE-01A/B dan PRE-02A/B, jawaban salah yang valid menandai gap sementara dan mengarahkan ke SP1; SP1 checkpoint pada representasi berbeda mengonfirmasi apakah gap telah tertangani. Tidak ada probe konseptual tambahan di S00. Respons kosong/tidak valid atau konflik teknis menghasilkan insufficient_evidence/NEEDS_REVIEW, bukan dianggap salah secara konseptual. Probe operasi dikerjakan satu kali per item dan tidak diulang identik. Dua probe benar/konsisten memberi bukti awal memadai; kegagalan mempertahankan gap dan mengarahkan ke SP2. Gap konsep/notasi → SP1; gap operasi → SP2; dua gap → SP1 lalu SP2. Evidence tidak cukup/bertentangan → NEEDS_REVIEW, bukan auto-pass/auto-fail.
 
 ### 19.3 Kontrak kompetensi, evidence, dan mastery
 
