@@ -351,9 +351,9 @@ Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strate
 | Asset ID | Spesifikasi visual | Item pemakai | Alternatif nonvisual |
 |---|---|---|---|
 | SD01-V01 | Satu whole, 5 partisi sama, 3 diarsir | PRE-01A, FT-01 | Teks “3 dari 5 bagian sama besar” |
-| SD01-V02 | Dua pita whole sama panjang; 1/2 dan 2/4 | EX-W01, CP-02 | Deskripsi partisi dan panjang arsiran |
+| SD01-V02 | Dua pita whole sama panjang; 2/6 dan 1/3 | EX-W01, CP-02 | Deskripsi partisi dan panjang arsiran |
 | SD01-V03 | Dua model whole sama, satu pasangan senilai dan satu tidak | CP-01, latihan | Tabel jumlah total/dipilih |
-| SD01-V04 | Dua whole berbeda ukuran, masing-masing 1/2 | PRE-02B, EX-W04, FT-11 | Tabel ukuran 12 cm/20 cm dan nilai bagian |
+| SD01-V04 | Dua whole berbeda ukuran; varian 1/2 dan varian 1/3 sesuai item | PRE-02B, EX-W04, FT-11 | Tabel ukuran whole dan hasil bagian absolut sesuai item |
 | SD01-V05 | Model 2/5 → 8/20 dengan empat subdivisi | EX-W02 | Tabel transformasi atas/bawah |
 | SD01-V06 | Garis 0–1 dengan pecahan senilai pada titik sama | CP-05, FT-04 | Tabel posisi pecahan dan koordinat |
 | SD01-V07 | 12/18 → 2/3; faktor persekutuan | EX-W03, latihan | Langkah hitung teks |
