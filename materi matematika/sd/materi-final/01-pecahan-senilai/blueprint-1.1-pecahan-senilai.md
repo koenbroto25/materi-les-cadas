@@ -60,7 +60,7 @@ Keduanya wajib menjadi item yang berbeda. Jangan menggunakan kunci “tidak dapa
 | Constructed response / isian / uraian | Digunakan sebagai latihan pedagogis dan evidence proses | Tidak diklaim sebagai replika format resmi TKA; digunakan untuk memeriksa langkah dan alasan yang tidak terlihat dari jawaban pilihan. |
 | Interactive / garis bilangan | Digunakan sebagai latihan representasi | Bentuk interaksi pedagogis; tidak diklaim sebagai format resmi TKA tanpa sumber yang memverifikasi. |
 
-**Batas sumber:** pemetaan elemen di atas merujuk snapshot internal acuan-tka-mat.md §4.1. Dokumen normatif resmi, versi profil terkini, dan korpus frekuensi belum diverifikasi langsung untuk perubahan ini. Karena itu applicability dan frekuensi tidak boleh dipromosikan menjadi klaim resmi final sebelum verifikasi sumber langsung.
+**Batas verifikasi:** matriks TKA 047/H/AN/2025 dan CP Fase C 046/H/KR/2025 telah ditelaah sebagai sumber normatif untuk cakupan yang disebut di atas. Profil pelaksanaan TKA 2027, perubahan regulasi setelah sumber tersebut, dan korpus frekuensi soal belum diverifikasi; jangan membuat klaim tentang ketiganya.
 
 ### 1.2 Prinsip riwayat pembelajaran dan batas numerik SD-01
 
@@ -458,7 +458,7 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | FT-07 | SIMPLIFY | APPLYING | Sederhanakan 21/28 sampai paling sederhana; jelaskan faktor | Isian + alasan | 3/4; bagi 7; FPB(3,4)=1 |
 | FT-08 | SIMPLIFY | APPLYING | Apakah 24/36 sudah paling sederhana? Jika tidak, sederhanakan dan tunjukkan satu rute bertahap | Isian numerik + alasan | Tidak; contoh rute 24/36 → 12/18 → 6/9 → 2/3; bagi berturut-turut dengan 2, 2, lalu 3. FPB(2,3)=1. Terima cara ringkas lain hanya jika faktor tersebut telah diajarkan dan dijelaskan. |
 | FT-09 | EQUIV-JUSTIFY | REASONING | Murid menyatakan 4/10 = 8/20 karena atas dan bawah dikali 2. Nilai klaim | Uraian singkat | Klaim benar; transformasi faktor sama |
-| FT-10 | EQUIV-JUSTIFY | REASONING | Apakah 3/8 dan 5/12 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 3×12=36 sedangkan 8×5=40, sehingga hasil kali silang tidak sama. Terima metode pembuktian sah lain yang menunjukkan kedua nilai berbeda. |
+| FT-10 | EQUIV-JUSTIFY | REASONING | Apakah 2/3 dan 3/5 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 2×5=10 sedangkan 3×3=9, sehingga hasil kali silang tidak sama. Terima metode pembuktian sah lain yang menunjukkan kedua nilai berbeda. |
 | FT-11 | EQUAL-WHOLE | APPLYING | Dua papan panjang 18 cm dan 30 cm. Masing-masing 1/3 ditandai. Apakah panjang tanda pasti sama? | PG + alasan | Pasti berbeda: 6 cm dan 10 cm |
 | FT-12 | EQUAL-WHOLE | REASONING | Dua tangki berbeda kapasitas, masing-masing terisi 5/11. Kapasitas tidak dicantumkan. Apakah volume air sama? | PG + alasan | Tidak; volume pasti berbeda karena proporsi sama pada kapasitas berbeda. Kapasitas total diperlukan untuk menghitung volume eksak |
 | FT-13 | TKA-MODEL | APPLYING | Pita panjangnya 45 m; bagian sepanjang 35 m ditandai. Nyatakan bagian itu sebagai pecahan dari seluruh pita, sederhanakan, dan buktikan kesetaraannya dengan 7/9. | Konteks terstruktur + alasan | 35/45 = 7/9; bagi pembilang dan penyebut dengan 5. Konstruk utama pecahan senilai, bukan menghitung 7/9 × 45. |
@@ -696,7 +696,7 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | FT-07 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian + alasan; kunci; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 21/28=3/4; bagi 7 dan FPB 1 | TKA_TIMED |
 | FT-08 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian numerik + alasan; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 24/36=2/3; rute bertahap 12/18 → 6/9 → 2/3 dengan pembagi 2, 2, lalu 3; FPB hasil 1 | TKA_TIMED |
 | FT-09 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian singkat; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | menilai klaim 4/10=8/20 dan faktor ×2 | TKA_TIMED |
-| FT-10 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian terstruktur; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | membuktikan 3/8≠5/12; hasil kali silang 36≠40 | TKA_TIMED |
+| FT-10 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian terstruktur; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | membuktikan 2/3≠3/5; hasil kali silang 10≠9 | TKA_TIMED |
 | FT-11 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V04 | pilihan + alasan; kunci/rubrik; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 18/3=6 cm; 30/3=10 cm; pasti berbeda | TKA_TIMED |
 | FT-12 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V09 | PG + alasan; RUBRIC_REVIEW | REASONING | ERR-WHOLE-MISMATCH | kapasitas berbeda dan proporsi sama → volume pasti berbeda; nilai eksak perlu kapasitas | TKA_TIMED |
 | FT-13 | S-FINAL §10 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 35 m dari 45 m = 35/45 = 7/9; pembilang dan penyebut dibagi 5 | TKA_TIMED |
