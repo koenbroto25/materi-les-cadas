@@ -348,12 +348,14 @@ Feedback ladder SP1: (1) tandai satu whole; (2) hitung seluruh bagian sama besar
 
 | Item ID | Fungsi/prompt | Kunci/evidence | Feedback |
 |---|---|---|---|
-| SP2-TEACH-M01 | Hitung 9 × 4 melalui kelompok sama besar atau penjumlahan berulang | 36 | ERR-MULTIPLY: “Ada 9 kelompok, masing-masing berisi 4. Hitung seluruhnya: 4+4+4+4+4+4+4+4+4 = 36.” |
+| SP2-TEACH-M01 | Hitung 4 × 5 melalui 4 kelompok sama besar atau penjumlahan berulang | 20 | ERR-MULTIPLY: “Ada 4 kelompok, masing-masing berisi 5. Hitung seluruhnya: 5+5+5+5 = 20.” |
 | SP2-TEACH-D01 | Hitung 36 ÷ 6 melalui kelompok sama banyak | 6 | ERR-DIVIDE: bentuk kelompok berisi 6; cek 6 × 6 = 36 |
-| SP2-RT-M01 | Hitung 8 × 5 dengan representasi array | 40 | Lulus bila hasil dan jumlah kelompok tepat |
-| SP2-RT-D01 | Hitung 48 ÷ 8 dan cek dengan perkalian | 6 | Lulus bila hasil dan cek balik tepat |
+| SP2-RT-M01 | Hitung 6 × 4 dengan representasi array | 24 | Lulus bila hasil dan jumlah kelompok tepat |
+| SP2-RT-D01 | Hitung 30 ÷ 5 dan cek dengan perkalian | 6 | Lulus bila hasil dan cek balik tepat |
+| SP2-RT-M02 | Hitung 3 × 5 melalui kelompok sama besar/penjumlahan berulang | 15 | Lulus bila hasil dan representasi kelompok tepat |
+| SP2-RT-D02 | Hitung 24 ÷ 4 melalui kelompok sama banyak dan cek balik | 6 | Lulus bila hasil dan cek 6 × 4 = 24 tepat |
 
-Feedback ladder SP2: identifikasi kelompok/total → representasi array atau lompatan bilangan → operasi invers untuk pemeriksaan. Siklus kedua wajib memakai angka dan representasi berbeda. Setiap skill punya dua set retest paralel (Cycle A dan Cycle B); hanya satu set dipakai per attempt. Setelah dua siklus tanpa evidence memadai → NEEDS_REVIEW.
+Feedback ladder SP2: identifikasi kelompok/total → representasi array atau lompatan bilangan → operasi invers untuk pemeriksaan. Siklus kedua wajib memakai angka dan representasi berbeda. Setiap skill punya dua set retest paralel (Cycle A dan Cycle B); Cycle B ditetapkan sebagai SP2-RT-M02 (3×5=15) dan SP2-RT-D02 (24÷4=6). Hanya satu set dipakai per attempt. Setelah dua siklus tanpa evidence memadai → NEEDS_REVIEW.
 
 ## 7. Urutan pedagogis dan prasyarat
 
@@ -384,7 +386,7 @@ Urutan konten:
 | 2 | Makna pecahan, whole, pembilang/penyebut | checkpoint konsep |
 | 3 | Nilai sama, bentuk berbeda; pita dengan whole sama | model dan alasan |
 | 4 | Laboratorium pita: senilai/tidak senilai | visual state dan penjelasan |
-| 5 | Membentuk pecahan senilai dengan faktor sama dan memodelkan pecahan dari kuantitas melalui pembagian menjadi bagian sama besar | prosedur, faktor, dan model partitif |
+| 5 | Membentuk pecahan senilai dengan faktor sama melalui model dan simbol; membuktikan 5/8 = 10/16 | prosedur, faktor sama, dan bukti nilai tetap |
 | 6 | Garis bilangan: nilai pecahan pada titik sama | koordinat/posisi dan alasan |
 | 7 | Penyederhanaan; kesetaraan vs bentuk paling sederhana | faktor persekutuan, FPB |
 | 8 | Gerbang PASS | status per skill |
@@ -454,9 +456,9 @@ Gerbang ditempatkan pada S01 segmen 8. Seluruh item di bawah adalah item baru da
 | GATE-01C | SIMPLIFY | Sederhanakan 18/24 sampai paling sederhana | 3/4; bagi 6; FPB(3,4)=1 |
 | GATE-01D | FRAC-MEANING | Pada 5/9, jelaskan arti 5 dan 9 dalam satu whole | 5 bagian dipilih dari 9 bagian sama besar |
 | GATE-01E | EQUAL-WHOLE | Dua whole diketahui berbeda ukuran, masing-masing 2/3 diarsir; bandingkan bagian absolut | Pasti berbeda; whole lebih besar menghasilkan bagian lebih besar |
-| GATE-01F | EQUIV-NUMBERLINE | 4/10 dan 2/5 pada garis 0–1; apakah titiknya sama? | Ya, 0,4 |
+| GATE-01F | EQUIV-NUMBERLINE | 4/10 dan 2/5 pada garis 0–1; apakah titiknya sama? | Ya; 4/10 = 2/5. Desimal 0,4 boleh disebut, tetapi tidak wajib. |
 | GATE-01G | EQUIV-JUSTIFY | Nilai apakah 4/6 = 6/9; beri bukti | Ya; keduanya 2/3. Bukti dapat memakai penyederhanaan, faktor sama, atau perkalian silang. |
-| GATE-01H | TKA-MODEL | Total dua wadah tidak diberikan; keduanya terisi 3/5. Apakah isi absolut sama? | Tidak dapat ditentukan; perlu kapasitas total |
+| GATE-01H | TKA-MODEL | Satu pita menunjukkan 3/5 diarsir. Pada pita kedua, whole dibagi 10 bagian sama besar, tetapi banyak bagian yang diarsir tertutup. Dapatkah dipastikan kedua arsiran senilai? | Tidak dapat ditentukan; jumlah bagian diarsir pada pita kedua tidak tersedia |
 
 PASS pada gerbang konten hanya jika semua Skill ID wajib memiliki bukti sesuai rubrik; tidak ada kompensasi lintas skill. Jawaban benar tanpa alasan tidak lulus pada item yang mensyaratkan alasan. Respons kosong, tidak terbaca, atau bukti belum lengkap tidak boleh disalahartikan sebagai miskonsepsi. Penanganan operasional respons tersebut berada di LMS.
 
@@ -475,7 +477,7 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | FT-01 | FRAC-MEANING | KNOWING | Model baru: 13 bagian sama besar, 4 diarsir. Tulis pecahan dan makna penyebut | Terstruktur | 4/13; penyebut 7 adalah jumlah bagian sama besar |
 | FT-02 | EQUIV-VISUAL | KNOWING | Pilih pecahan senilai dengan 2/5: 4/10, 4/15, 6/10 | PG | 4/10 |
 | FT-03 | EQUIV-VISUAL | KNOWING | “Pecahan mana yang senilai dengan 5/8?” Opsi: 10/16, 10/12, 15/16 | PG + alasan singkat | 10/16 |
-| FT-04 | EQUIV-NUMBERLINE | APPLYING | Pada garis 0–1, tandai 5/10 dan 1/2; jelaskan relasinya | Interaktif + alasan | Titik sama pada 0,5 |
+| FT-04 | EQUIV-NUMBERLINE | APPLYING | Pada garis 0–1, tandai 5/10 dan 1/2; jelaskan relasinya | Interaktif + alasan | Titik sama; terima justifikasi pecahan 5/10 = 1/2 tanpa konversi desimal. |
 | FT-05 | EQUIV-RULE | APPLYING | Lengkapi 7/10 = ?/50 dan tunjukkan transformasi | Isian + proses | 35; ×5 atas dan bawah |
 | FT-06 | EQUIV-RULE | APPLYING | Bentuk pecahan senilai dengan 5/11 menggunakan faktor 4 | Isian + proses | 20/44 |
 | FT-07 | SIMPLIFY | APPLYING | Sederhanakan 15/20 sampai paling sederhana; jelaskan faktor | Isian + alasan | 3/4; bagi 5; FPB(3,4)=1 |
@@ -651,13 +653,13 @@ Jangan memberi label mastery hanya berdasarkan waktu cepat. Jangan pula mengangg
 
 ## 15. Traceability item — matriks terintegrasi per item
 
-Matriks ini berada di blueprint yang sama agar spesifikasi item, evidence, dan timing tidak terpisah dari keputusan pedagogis. Setiap item aktif dicatat satu per satu; rentang ID tidak dipakai sebagai pengganti baris individual. Matriks mencakup **82 item**: 74 item sebelumnya ditambah S02-01–S02-08 pada §12.1.
+Matriks ini berada di blueprint yang sama agar spesifikasi item, evidence, dan timing tidak terpisah dari keputusan pedagogis. Setiap item aktif dicatat satu per satu; rentang ID tidak dipakai sebagai pengganti baris individual. Matriks mencakup **84 item**: 74 item sebelumnya ditambah delapan item S02 dan dua item retest SP2 Cycle B.
 
 ### 15.1 Aturan pengisian field yang berlaku untuk setiap baris
 
-- **Item version:** seluruh 82 item aktif pada §15.3 memakai `item_version=1.0`; nilai ini berlaku untuk setiap record individual dan berubah hanya jika isi item direvisi secara substantif.
+- **Item version:** seluruh 84 item aktif pada §15.3 memakai `item_version=1.0`; nilai ini berlaku untuk setiap record individual dan berubah hanya jika isi item direvisi secara substantif.
 - **Source reference:** rujukan sesi dan subbagian pada kolom kedua adalah lokasi spesifikasi item/prompt/kunci dalam blueprint ini. Dokumen materi final `materi matematika/sd/materi-final/01-pecahan-senilai.md` menjadi sumber pendukung konsep dan contoh; item yang mengubah stimulus/angka tetap harus dinilai sebagai adaptasi blueprint, bukan diklaim kutipan langsung dari sumber.
-- **Provenance:** seluruh 82 item adalah rancangan konten internal SD-01 pada blueprint v1.0. Tidak ada klaim bahwa item berasal dari bank soal resmi TKA. Status provenance per item: `INTERNAL_BLUEPRINT_DESIGN`.
+- **Provenance:** seluruh 84 item adalah rancangan konten internal SD-01 pada blueprint v1.0. Tidak ada klaim bahwa item berasal dari bank soal resmi TKA. Status provenance per item: `INTERNAL_BLUEPRINT_DESIGN`.
 - **Review status:** seluruh item `DRAFT — NOT INDEPENDENTLY REVIEWED`. Label level kognitif di bawah bersifat pemetaan editorial awal; `NOT_MAPPED` berarti item diagnostik prasyarat dan bukan klaim level kognitif TKA.
 - **Novelty check:** `NOT_VERIFIED` untuk seluruh item sampai auditor membandingkan prompt, stimulus, angka, struktur penalaran, dan representasi terhadap materi sumber lengkap serta seluruh item lain dalam paket. ID berbeda saja tidak membuktikan novelty.
 - **Rubric/key version:** versi dokumen yang diaudit adalah `0.9`; `SD01-BP-1.1` adalah ID paket/materi, bukan nomor versi dokumen. Kunci objektif mengacu pada kunci di bagian sumber; respons terbuka memakai rubrik konten §§10.2 dan 14.1. Rubrik belum mempunyai versi artefak terpisah; jangan mengarang versi rubrik independen.
