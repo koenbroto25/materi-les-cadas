@@ -1,7 +1,7 @@
 # AI AUDIT REFERENCE — BLUEPRINT MATEMATIKA LES CADAS
 
 - **Status:** DRAFT — standar audit teknis khusus blueprint Matematika.
-- **Versi:** 1.1
+- **Versi:** 1.2
 - **Tanggal:** 1 Januari 2027
 - **Cakupan:** audit terhadap `master-blueprint-mat.md` dan seluruh blueprint bab Matematika Les Cadas.
 - **Dokumen pendamping wajib:** `master-blueprint.md`, `master-blueprint-mat.md`, `acuan-tka-mat.md`, `ai-audit-reference.md`, materi final bab, dan sumber resmi Matematika yang relevan.
@@ -348,3 +348,30 @@ Gunakan `acuan-tka-mat.md`. Auditor wajib memeriksa tahun/jenjang profil dan sum
 - [ ] Idle, pause, timeout, revisi, dan gangguan jaringan ditandai.
 
 BLOCKER bila jumlah soal/durasi diklaim resmi tanpa sumber dan tahun yang cocok. MAJOR bila cognitive level dan difficulty dicampur atau waktu aktual menjadi satu-satunya penentu mastery.
+
+
+## 18. Gate L — pemeriksaan kemunculan TKA, bentuk soal, stimulus, dan aset
+
+Auditor wajib menjawab pertanyaan substantif berikut untuk setiap bab, bukan sekadar memeriksa keberadaan kolom:
+
+1. Materi/submateri apa yang tercakup dalam kerangka TKA untuk jenjang dan profil tahun ini?
+2. Materi/submateri apa yang paling sering atau berulang kali tampak pada sumber soal/contoh TKA yang dapat diverifikasi? Tunjukkan item, tahun, sumber, jumlah sampel, dan batas inferensi. Jika tidak tersedia korpus yang cukup, nyatakan NOT VERIFIED; jangan menebak frekuensi.
+3. Bagaimana bentuk soal yang ditemukan: pilihan ganda satu jawaban, pilihan ganda kompleks, kategori, atau bentuk lain yang memang disebut profil resmi?
+4. Bagaimana stimulus disajikan: narasi, gambar, diagram, tabel, grafik, garis bilangan, geometri, simbol, atau kombinasi?
+5. Apakah blueprint mengajarkan siswa membaca dan menggunakan bentuk stimulus tersebut, bukan hanya mengerjakan soal cerita?
+6. Apakah latihan dan ujian akhir bab memiliki sampel item TKA-like yang representatif terhadap materi, format, level kognitif, difficulty, dan ragam stimulus yang relevan?
+7. Apakah semua aset visual yang diperlukan sudah ada/direncanakan, akurat, terbaca, diberi label, accessible, dan ditautkan ke item serta Skill ID?
+8. Apakah item dan aset sudah ditelusuri ke sumber resmi/soal contoh, atau jelas dilabeli sebagai item orisinal Les Cadas?
+
+Checklist:
+- [ ] TKA Topic & Evidence Analysis tersedia dengan sumber, tahun, item/page, tanggal akses, dan sample size.
+- [ ] Klaim frekuensi didukung korpus yang memadai; klaim terbatas ditulis sebagai observasi terbatas.
+- [ ] Format respons TKA yang relevan dipetakan ke latihan dan ujian akhir bab.
+- [ ] Stimulus visual/nonvisual relevan dipetakan; tidak semua soal diseragamkan menjadi soal cerita.
+- [ ] Item yang membutuhkan gambar/diagram/tabel/grafik/garis bilangan memiliki aset yang tepat.
+- [ ] Aset diperiksa akurasi, label, skala, keterbacaan, alt text, provenance, dan lisensi.
+- [ ] Latihan bertahap, latihan campuran, timed practice, dan ujian akhir bab memuat cakupan TKA-like yang sesuai.
+- [ ] Ujian akhir bab tidak diklaim sebagai simulasi penuh TKA jika profil jumlah/durasi tidak terpenuhi.
+- [ ] Tidak ada kuota/komposisi buatan yang diklaim sebagai aturan resmi.
+
+BLOCKER bila blueprint mengabaikan stimulus penting yang menjadi bagian konstruk materi (misalnya geometri/data) atau salah merepresentasikan stimulus visual. MAJOR bila latihan/ujian akhir hanya berisi satu bentuk soal padahal sumber relevan menunjukkan variasi format/stimulus yang diperlukan. MAJOR bila klaim “sering muncul” tidak memiliki bukti.
