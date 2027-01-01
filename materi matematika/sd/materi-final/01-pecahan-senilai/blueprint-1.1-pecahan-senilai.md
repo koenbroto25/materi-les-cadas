@@ -35,6 +35,24 @@ Cakupan yang didukung materi sumber: makna pecahan dan bagian sama besar; pecaha
 
 Keduanya wajib menjadi item yang berbeda. Jangan menggunakan kunci “tidak dapat ditentukan” ketika stimulus secara eksplisit menyatakan ukuran keseluruhan berbeda.
 
+### 1.1 TKA Topic & Evidence Analysis — SD-01
+
+| Jenjang/profil | Materi | Elemen/sub-elemen | TKA applicability | Pola/frekuensi kemunculan | Bukti kemunculan | Bentuk stimulus dan tuntutan kognitif | Catatan desain |
+|---|---|---|---|---|---|---|---|
+| SD/MI; profil yang dirujuk dalam acuan-tka-mat.md §2 (snapshot 2026; verifikasi normatif terbaru belum dilakukan) | Pecahan senilai, makna pecahan, penyederhanaan, representasi, dan konteks bagian dari kuantitas | Bilangan — bilangan rasional; submateri pecahan | in_scope untuk topik pecahan dalam acuan internal §4.1; status final menunggu pencocokan langsung dengan sumber normatif resmi | NOT VERIFIED — tidak ada klaim frekuensi/proporsi kemunculan | Rujukan internal: acuan-tka-mat.md §4.1; sumber resmi belum dibuka ulang untuk audit ini | Gambar/pita, garis bilangan, simbol, konteks kuantitas; knowing, applying, reasoning dipetakan per item secara provisional | Tabel menetapkan batas topik dan desain, bukan klaim statistik soal TKA atau jaminan bahwa setiap format muncul pada profil tahun tertentu. |
+
+**Format respons dan alasan penggunaan:**
+
+| Format | Status pada blueprint SD-01 | Alasan |
+|---|---|---|
+| Single choice / PG | Digunakan | Cocok untuk identifikasi nilai, pemilihan model, dan evaluasi klaim dengan distraktor terencana. |
+| Multiple select / PGK | N/A pada paket SD-01 saat ini | Tidak ada item yang menuntut pemilihan beberapa jawaban benar secara simultan; ini keputusan desain paket, bukan klaim format tersebut tidak ada dalam TKA. |
+| Complex category | N/A pada paket SD-01 saat ini | Belum ada item klasifikasi multi-kategori yang diperlukan untuk mengukur konstruk bab; tidak menyatakan format ini tidak resmi. |
+| Constructed response / isian / uraian | Digunakan sebagai latihan pedagogis dan evidence proses | Tidak diklaim sebagai replika format resmi TKA; digunakan untuk memeriksa langkah dan alasan yang tidak terlihat dari jawaban pilihan. |
+| Interactive / garis bilangan | Digunakan sebagai latihan representasi | Bentuk interaksi pedagogis; tidak diklaim sebagai format resmi TKA tanpa sumber yang memverifikasi. |
+
+**Batas sumber:** pemetaan elemen di atas merujuk snapshot internal acuan-tka-mat.md §4.1. Dokumen normatif resmi, versi profil terkini, dan korpus frekuensi belum diverifikasi langsung untuk perubahan ini. Karena itu applicability dan frekuensi tidak boleh dipromosikan menjadi klaim resmi final sebelum verifikasi sumber langsung.
+
 ## 2. Standar pengajaran dan Three-Step
 
 Urutan pembelajaran: pahami makna dan prasyarat → representasi → prosedur → latihan terbimbing → Gerbang PASS → Tiga Langkah Cepat → transfer.
@@ -230,6 +248,34 @@ flowchart TD
 
 Untuk pasangan konseptual: 2/2 benar = STABLE; 0/2 = GAP_CONFIRMED; 1/2 = PROVISIONAL_GAP dan wajib probe konfirmasi baru sebelum pengajaran. BLANK/INVALID tidak dihitung sebagai salah konsep. Untuk pasangan operasi: 2/2 = STABLE; 0/2 = GAP_CONFIRMED; 1/2 = NEEDS_REVIEW/probe alternatif, bukan SP2 otomatis. BLANK/INVALID masuk pemulihan teknis atau NEEDS_REVIEW.
 
+### 5.1A Rubrik status respons diagnostik
+
+Status berikut adalah hasil penilaian konten, bukan status runtime LMS.
+
+| Item/kelompok | CORRECT | PARTIAL | INCORRECT | BLANK / INVALID |
+|---|---|---|---|---|
+| PRE-01A | Memilih model 3/5 dengan satu whole dan lima partisi sama besar | PARTIAL tidak berlaku untuk pilihan tunggal; jika alasan diminta pada probe, model benar tanpa alasan menjadi PARTIAL | Model atau jumlah/partisi salah | Belum ada bukti yang dapat ditafsirkan |
+| PRE-02A | Pembilang 4 dan penyebut 7 serta maknanya tepat | Hanya satu dari dua komponen benar | Kedua komponen salah atau tertukar | Belum ada bukti yang dapat ditafsirkan |
+| PRE-01B | Menyatakan ukuran whole diperlukan karena tidak dicantumkan | Menyebut ukuran belum tersedia tetapi tidak menjelaskan dampaknya pada panjang absolut | Menyimpulkan panjang absolut dapat diketahui dari proporsi saja | Belum ada bukti yang dapat ditafsirkan |
+| PRE-02B | Menyimpulkan panjang bagian pasti berbeda karena ukuran whole berbeda dan proporsinya sama | Kesimpulan benar tanpa alasan hubungan whole | Menyatakan panjang bagian sama | Belum ada bukti yang dapat ditafsirkan |
+| PROBE-NUM-01A/B | Hasil perkalian tepat | Strategi/representasi benar tetapi ada kesalahan hitung atau hasil tidak lengkap | Operasi/hasil salah tanpa strategi yang dapat diterima | Belum ada bukti yang dapat ditafsirkan |
+| PROBE-NUM-02A/B | Hasil pembagian tepat | Strategi pembagian benar tetapi ada kesalahan hitung atau hasil tidak lengkap | Operasi/hasil salah tanpa strategi yang dapat diterima | Belum ada bukti yang dapat ditafsirkan |
+| SP1-CF-MEAN-01 | Model 5/8 dan interpretasi pembilang/penyebut tepat | Model benar tetapi penjelasan notasi tidak lengkap | Model atau interpretasi salah | Belum ada bukti yang dapat ditafsirkan |
+| SP1-CF-WHOLE-01 | Menyimpulkan bagian absolut pasti berbeda dan mengaitkannya dengan ukuran whole | Kesimpulan benar tanpa alasan hubungan whole | Menyimpulkan bagian absolut sama | Belum ada bukti yang dapat ditafsirkan |
+| SP1-TEACH-MEAN-01 / SP1-RT-MEAN-01 | Model dan interpretasi sesuai jumlah bagian/yang dipilih | Hanya model atau interpretasi benar | Model dan interpretasi salah | Belum ada bukti yang dapat ditafsirkan |
+| SP1-TEACH-WHOLE-01 / SP1-RT-WHOLE-01 | Hitungan bagian absolut dan kesimpulan tepat | Kesimpulan benar tetapi hitungan/unit tidak lengkap | Menyamakan bagian absolut atau hitung salah | Belum ada bukti yang dapat ditafsirkan |
+| SP2-TEACH-M01 / SP2-RT-M01 | Hasil perkalian dan representasi kelompok tepat | Representasi tepat tetapi ada kesalahan hitung | Representasi dan hasil salah | Belum ada bukti yang dapat ditafsirkan |
+| SP2-TEACH-D01 / SP2-RT-D01 | Hasil pembagian dan cek balik tepat | Hasil benar tanpa cek balik yang diminta, atau cek benar dengan satu kesalahan notasi | Operasi/hasil salah | Belum ada bukti yang dapat ditafsirkan |
+
+**Aturan agregasi pasangan S00:**
+
+- Konseptual: CORRECT+CORRECT → STABLE; INCORRECT+INCORRECT → GAP_CONFIRMED; pasangan yang mengandung PARTIAL atau satu CORRECT dan satu INCORRECT → PROVISIONAL_GAP dan wajib probe baru.
+- Operasi: CORRECT+CORRECT → STABLE; INCORRECT+INCORRECT → GAP_CONFIRMED; PARTIAL atau satu benar/satu salah → NEEDS_REVIEW dan probe alternatif, bukan SP2 otomatis.
+- BLANK/INVALID pada salah satu item membuat pasangan belum lengkap; jangan mengubahnya menjadi INCORRECT. Minta respons yang dapat dinilai atau tandai NEEDS_REVIEW sesuai proses LMS.
+- Probe konfirmasi SP1: CORRECT → STABLE untuk prerequisite yang diprobe; INCORRECT → GAP_CONFIRMED dan pengajaran terarah; PARTIAL → probe kedua dengan representasi berbeda, tidak langsung dianggap lulus/gagal.
+- Probe SP2: CORRECT → bukti operasi memadai untuk probe tersebut; PARTIAL → probe operasi alternatif; INCORRECT → gap operasi terkonfirmasi setelah pola kesalahan konsisten. BLANK/INVALID tidak membuktikan gap.
+- Item pengajaran SP1/SP2 bukan otomatis item mastery; item retest paralel harus memberi bukti baru sesuai kriteria §11.
+
 ### 5.2 Aturan readiness
 
 LMS menggunakan empat status dari Master Blueprint Matematika: SIAP, HAMPIR SIAP, PERLU PEMATANGAN, NEEDS_REVIEW. Status ringkasan tidak boleh menghapus bukti gap per prerequisite. Routing memakai gap terkonfirmasi per Prerequisite ID.
@@ -295,7 +341,7 @@ Urutan konten:
 | 2 | Makna pecahan, whole, pembilang/penyebut | checkpoint konsep |
 | 3 | Nilai sama, bentuk berbeda; pita dengan whole sama | model dan alasan |
 | 4 | Laboratorium pita: senilai/tidak senilai | visual state dan penjelasan |
-| 5 | Membentuk pecahan senilai dengan faktor sama | prosedur dan faktor |
+| 5 | Membentuk pecahan senilai dengan faktor sama dan memodelkan pecahan dari kuantitas melalui pembagian menjadi bagian sama besar | prosedur, faktor, dan model partitif |
 | 6 | Garis bilangan: nilai pecahan pada titik sama | koordinat/posisi dan alasan |
 | 7 | Penyederhanaan; kesetaraan vs bentuk paling sederhana | faktor persekutuan, FPB |
 | 8 | Gerbang PASS | status per skill |
@@ -309,6 +355,8 @@ Urutan konten:
 | EX-W02 | Buat pecahan senilai dengan 2/5 memakai faktor 4: 2×4=8 dan 5×4=20; hasil 8/20 | 8/15 | “Pembilang memakai ×4 tetapi penyebut ×3. Faktor harus sama. Hitung 5×4.” |
 | EX-W03 | Sederhanakan 12/18: bagi keduanya dengan 6 → 2/3; FPB(2,3)=1 | Berhenti pada 6/9 | “6/9 masih dapat dibagi 3. Kesetaraan belum membuktikan paling sederhana.” |
 | EX-W04 | Dua pita berbeda panjang 14 cm dan 22 cm masing-masing 1/2 diarsir: 7 cm vs 11 cm | “Sama karena keduanya 1/2” | “Proporsi sama; ukuran whole berbeda. Hitung bagian absolut.” |
+
+Pengajaran pendukung dalam segmen 5 — pecahan dari kuantitas (bukan operasi pecahan baru): untuk menentukan 3/4 dari pita 28 m, bagi keseluruhan menjadi 4 bagian sama besar: 28 ÷ 4 = 7 m per bagian; ambil 3 bagian: 3 × 7 = 21 m. Model ini mengajarkan makna penyebut sebagai jumlah bagian sama besar dan pembilang sebagai banyak bagian yang diambil. Siswa menyebutkan whole, ukuran satu bagian, jumlah bagian yang diambil, dan satuan. Model ini mendahului CP-08, FT-13, dan RT-MODEL-A/B; angka dan konteksnya berbeda dari item asesmen tersebut. Three-Step: SIAPKAN (whole 28 m, 4 bagian, ambil 3) → KERJAKAN (28÷4=7; 3×7=21) → SELESAIKAN (21 m; periksa 4×7=28).
 
 Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedback, hint alternatif, dan titik fading. Tabel ini spesifikasi naskah, bukan bukti media telah dibuat.
 
@@ -450,6 +498,23 @@ Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strate
 | SD01-V08 | Representasi grid/kartu untuk transfer | FT-14 | Daftar kartu dan relasi nilai |
 | SD01-V09 | Dua whole berbeda ukuran dengan proporsi sama | CTX-01, CTX-02 | Data ukuran/proporsi dalam tabel |
 | SD01-V10 | Varian GATE-01A: 1/2, 2/5, 2/3; varian FT-03: 2/3, 3/4, 4/5 | GATE-01A, FT-03 | Pilihan teks dengan nilai pecahan |
+
+**Spesifikasi varian per item dan status review:**
+
+| Asset | Varian yang wajib disediakan sesuai item pemakai | Ukuran/resolusi dan status |
+|---|---|---|
+| V01 | PRE-01A: 3/5; PRE-02A: 4/7; SP1-CF-MEAN-01: 5/8; SP1-TEACH-MEAN-01: 6/11; SP1-RT-MEAN-01: 3/8; GATE-01D: 5/9; FT-01: 4/7; RT-MEAN-A: 4/11; RT-MEAN-B: 7/12. Setiap varian menampilkan satu whole dan partisi sama besar yang sesuai. | SVG responsif dengan viewBox scalable; ukuran tampilan akhir dan ketajaman belum diuji. Review varian: NOT REVIEWED. |
+| V02 | EX-W01: 2/6 vs 1/3; CP-02: 2/8 vs 1/4; kedua pasangan memakai whole sama. | SVG responsif; NOT REVIEWED. |
+| V03 | CP-01: tiga opsi—(a) 4 dari 7 partisi sama besar (benar), (b) 4 dari 7 bidang dengan partisi tidak sama besar (salah), (c) 3 dari 7 partisi sama besar (salah). RT-VIS-A: 3/9 vs 1/3; RT-VIS-B: 4/12 vs 1/3; grid baru dengan partisi sama besar. | SVG responsif; subvarian harus dibedakan dalam sumber desain; NOT REVIEWED. |
+| V04 | PRE-01B: ukuran whole tidak diberikan; PRE-02B: whole berbeda, masing-masing 1/2; SP1-CF-WHOLE-01: whole berbeda, masing-masing 1/3; SP1-TEACH-WHOLE-01: 12/20 cm, masing-masing 1/2; SP1-RT-WHOLE-01: 25/45 L, masing-masing 1/5; EX-W04: 14/22 cm, masing-masing 1/2; FT-11: 18/30 cm, masing-masing 1/3; GATE-01E: whole berbeda, masing-masing 2/3; RT-WHOLE-A: 28/44 cm, masing-masing 1/4; RT-WHOLE-B: 21/36 L, masing-masing 2/3; CTX-02: 15/24 cm, masing-masing 2/3. | Label ukuran whole dan hasil bagian harus tepat per varian; SVG responsif; NOT REVIEWED. |
+| V05 | EX-W02: 2/5 × 4/4 = 8/20; RT-RULE-A: 5/9 × 4/4 = 20/36; RT-RULE-B: 4/11 × 3/3 = 12/33. | SVG responsif atau tabel transformasi; NOT REVIEWED. |
+| V06 | CP-05: 3/8 dan 6/16; FT-04: 5/10 dan 1/2; GATE-01F: 4/10 dan 2/5; RT-NL-A: 7/20 dan 14/40 pada 0,35; RT-NL-B: 7/16 dan 14/32 pada 0,4375. | Garis 0–1 dengan skala dan tick konsisten; SVG responsif; NOT REVIEWED. |
+| V07 | EX-W03: 12/18 → 2/3; CP-06: 15/25 → 3/5; GATE-01C: 18/24 → 3/4; FT-07: 21/28 → 3/4; FT-08: 16/24 → 2/3; RT-SIMP-A: 18/30 → 3/5; RT-SIMP-B: 24/32 → 3/4. | SVG/tabel transformasi parametrik; setiap pecahan dan faktor harus sesuai item; NOT REVIEWED. |
+| V08 | FT-14: tiga kartu 7/13, 14/26, 21/39; semua setara, faktor ×2 dan ×3. | SVG responsif; NOT REVIEWED. |
+| V09 | GATE-01H: kapasitas total tidak diberikan; FT-12: kapasitas berbeda dan proporsi 5/11 sehingga volume pasti berbeda; CTX-01: ukuran whole tidak diberikan; CTX-02: 15/24 cm dan 2/3. | Diagram/tabel harus membedakan kasus ukuran tidak diketahui dan ukuran diketahui berbeda; SVG responsif; NOT REVIEWED. |
+| V10 | GATE-01A: opsi 1/2, 2/5, 2/3 untuk 3/6; FT-02: opsi 6/8, 6/10, 9/16 untuk 3/4; FT-03: opsi 2/3, 3/4, 4/5 untuk 6/9. | SVG/opsi teks; jangan gunakan varian opsi yang salah untuk item lain; NOT REVIEWED. |
+
+Semua aset harus memiliki viewBox scalable dan diuji pada ukuran layar target sebelum produksi. Resolusi/tampilan final, kontras, alt text, fokus, dan kecocokan setiap subvarian masih NOT VERIFIED; tidak boleh dianggap lulus hanya karena spesifikasi varian sudah ditulis.
 
 Setiap visual wajib memiliki alt text netral, deskripsi panjang, label semantik, alternatif nonvisual setara, dan urutan fokus. Drag bukan satu-satunya input; keyboard, tap, pembaca layar, kontras, caption/transkrip, reduced motion, dan status fokus diuji. Semua aset masih spesifikasi desain; aksesibilitas runtime NOT VERIFIED.
 
