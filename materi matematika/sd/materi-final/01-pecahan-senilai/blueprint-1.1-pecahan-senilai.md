@@ -280,7 +280,10 @@ Durasi pada tabel lama adalah estimasi historis; target waktu per item untuk lat
 
 ---
 
-## 7. Storyboard dan naskah video
+## 7. Storyboard dan naskah video — HISTORIS / SUPERSEDED
+Bagian ini tidak aktif dan tidak boleh dipakai untuk produksi. Spesifikasi aktif tunggal berada pada §21. Instruksi membuat file turunan di folder video/scripts dicabut.
+
+<!-- Historical content retained below for provenance; do not implement. -->
 
 Storyboard berikut adalah arahan awal untuk produksi. Naskah akhir per kata harus ditulis di folder `video/scripts/` sebelum rekaman/generasi.
 
@@ -307,7 +310,7 @@ Naskah dasar:
 - Adegan 3: 2/5 menjadi 8/20.
 - Adegan 4: sorot ×3 pada pembilang dan penyebut.
 - Checkpoint: “Jika pembilang dikali 4, penyebut harus dikali berapa?”
-- Jawaban: 3.
+- Jawaban: 4.
 - Checkpoint alasan: “Mengapa nilainya tetap?”
 - Jawaban: karena setiap bagian kecil dan jumlah bagian berubah dengan faktor yang sama sehingga bagian dari keseluruhan tetap sama.
 - Transisi: latihan membuat pecahan senilai dengan faktor lain.
@@ -327,7 +330,7 @@ Catatan: ketiga naskah dasar ini harus diperiksa terhadap seluruh notasi dan uru
 
 ---
 
-## 8. Rencana visual presisi
+## 8. Rencana visual presisi — spesifikasi aktif per butir berada pada §21.3
 
 | Visual ID | Tujuan | Komposisi/aturan presisi | Metode |
 |---|---|---|---|
@@ -629,7 +632,7 @@ flowchart TD
 
 **Spesifikasi UX**
 - Tampilkan pembilang dan penyebut sebagai dua field besar yang jelas.
-- Sorot transformasi ×3 secara sinkron pada kedua field.
+- Sorot transformasi ×4 secara sinkron pada kedua field.
 - Jangan memberi nilai benar hanya karena hasil akhir kebetulan ekuivalen; nilai juga konsistensi prosedur yang diminta.
 - Jawaban ekuivalen dapat diterima bila memang memenuhi instruksi dan nilai.
 - Tombol “Coba lagi” mempertahankan soal dan mengosongkan respons, sedangkan “Lihat petunjuk” menampilkan satu hint bertahap.
@@ -1411,3 +1414,224 @@ Blueprint tidak boleh diajukan sebagai FINAL/APPROVED sampai:
 - Brief visual telah dipetakan; aset belum diproduksi atau diverifikasi.
 - Profil pelaksanaan TKA 2027 belum diverifikasi; jangan mengunci parameter simulasi 2027.
 - Produksi turunan tetap TERKUNCI sampai pemilik menyatakan approved.
+
+
+---
+
+## 21. Addendum kanonis pasca-audit independen — versi 0.8
+
+- Tanggal: 1 Januari 2027.
+- Status: REVISED — menunggu audit AI independen ulang dan approval pemilik; belum APPROVED.
+- Bagian ini menggantikan ketentuan lama yang bertentangan pada §7–§20.
+- Arsitektur S00 → SP1/SP2 kondisional → S01 satu Full HTML sembilan segmen → S02/S-FINAL dipertahankan.
+- Revisi ini hanya spesifikasi dokumen. HTML, SVG, video, H5P, runtime, aksesibilitas, review guru, dan uji murid belum dilakukan.
+
+### 21.1 Koreksi storyboard matematika (F-01, F-16)
+
+Storyboard VID-S05-01 lama pada §7 berstatus HISTORIS/SUPERSEDED. Spesifikasi aktif tunggal:
+
+| Field | Spesifikasi |
+|---|---|
+| Contoh | 2/5 × 4/4 = 8/20 |
+| Visual | Masing-masing dari 5 bagian besar dibagi menjadi 4 subbagian sama besar; total 20 subbagian, 8 diarsir |
+| Operasi | Pembilang 2 × 4 = 8; penyebut 5 × 4 = 20 |
+| Sorotan | ×4 pada pembilang DAN ×4 pada penyebut secara sinkron |
+| Checkpoint | “Jika pembilang dikali 4, penyebut harus dikali berapa?” |
+| Kunci | 4; kedua komponen dikalikan faktor yang sama |
+| Error code | ERR-FACTOR-MISMATCH, ERR-NUMERATOR-ONLY, ERR-DENOMINATOR-ONLY |
+
+Contoh alternatif 2/5 = 6/15 (×3/×3) boleh digunakan terpisah. Jangan mencampur pembagian menjadi tiga dengan hasil 8/20. Setiap narasi, visual, checkpoint, kunci dan feedback harus menggunakan faktor yang sama.
+
+### 21.2 Skill ID prasyarat dan routing S00 (F-02, F-06, F-07, F-11, F-12, F-13, F-26)
+
+| Prerequisite ID | Skill ID prasyarat | Konstruk | Batas evidence |
+|---|---|---|---|
+| PRE-FRAC-01 | SD01-PRE-FRAC-MEANING | Makna pembilang/penyebut | Tidak menambah mastery inti |
+| PRE-FRAC-02 | SD01-PRE-EQUAL-WHOLE | Kesadaran whole setara | Tidak menambah mastery inti |
+| PRE-NUM-01 | SD01-PRE-MULT | Perkalian cacah dasar | Tidak menambah SD01-EQUIV-RULE |
+| PRE-NUM-02 | SD01-PRE-DIV | Pembagian cacah dasar | Tidak menambah SD01-SIMPLIFY |
+| PRE-NUM-03 | SD01-PRE-COMMON-FACTOR | Mengenali faktor persekutuan | Penguat; bukan pemicu SP2 otomatis |
+
+PRE-03 dan PRE-04 mengukur hanya SD01-PRE-MULT dan SD01-PRE-DIV. Evidence hitung dasar tidak boleh dicatat sebagai evidence penguasaan pecahan inti.
+
+Status respons item: CORRECT, PARTIAL, INCORRECT, BLANK, INVALID. PARTIAL hanya digunakan bila komponen rubrik item memang terpisah. BLANK adalah tidak ada respons sampai batas sesi; INVALID adalah payload tidak dapat diparse/divalidasi.
+
+Keputusan probe operasi:
+- Dua probe paralel, masing-masing dua subitem, benar penuh: STABLE.
+- Kedua probe masing-masing 0/2 atau 1/2: GAP_CONFIRMED.
+- Hasil campuran antarprobe, evidence tidak lengkap, atau kontradiktif: NEEDS_REVIEW.
+- PRE-03/PRE-04 salah atau sebagian memicu dua probe paralel; hasil 1/2 tidak boleh dibiarkan tanpa keputusan.
+- BLANK memicu satu prompt netral untuk membedakan kendala respons; bila tetap kosong, NEEDS_REVIEW, bukan otomatis gap.
+- INVALID memicu pemulihan teknis satu kali; bila gagal, failed_technical dan NEEDS_REVIEW, bukan skor salah.
+
+Untuk PRE-01A/B dan PRE-02A/B, gap konsep terkonfirmasi hanya bila dua bukti independen pada skill sama menunjukkan kesalahan searah. Satu salah menghasilkan PROVISIONAL_GAP dan probe konsep paralel dengan angka/representasi berbeda. PRE-01B meminta alasan singkat, bukan jawaban ya/tidak saja. Evidence konflik atau tidak lengkap menghasilkan NEEDS_REVIEW.
+
+Routing kanonis:
+
+~~~text
+S00 → LMS evaluasi evidence per Prerequisite ID
+  ├─ semua prasyarat kritis STABLE tanpa konflik → unlock S01
+  ├─ gap konsep terkonfirmasi → SP1 → retest paralel → evaluasi LMS
+  ├─ gap operasi terkonfirmasi → SP2 → retest paralel → evaluasi LMS
+  ├─ dua gap terkonfirmasi → SP1 → evaluasi → SP2 hanya bila gap operasi masih ada
+  └─ evidence kosong/invalid/konflik → NEEDS_REVIEW atau pemulihan teknis
+
+Setelah setiap SP:
+  ├─ semua prasyarat kritis terpenuhi → unlock S01
+  └─ ada gap kritis / siklus habis → NEEDS_REVIEW; S01 tetap BLOCKED
+~~~
+
+SP2 boleh berjalan setelah SP1 gagal hanya bila gap operasi merupakan gap terpisah yang telah dikonfirmasi. Kegagalan SP1 tidak boleh diabaikan dan tidak boleh membuka S01. Setelah maksimum dua siklus instruksional per skill, terminal state adalah NEEDS_REVIEW. Override hanya oleh guru berwenang dan wajib menyimpan actor, reason, note, timestamp, prior_state, new_state, dan evidence_ref.
+
+### 21.3 Pemetaan aset visual per item (F-03, F-21)
+
+| Item ID | Asset ID | Data visual | Acceptance |
+|---|---|---|---|
+| PRE-01A, FT-01 | SD01-V01 | Satu whole, 5 bagian sama, 3 diarsir untuk 3/5 | Tidak dipakai sebagai opsi pecahan lain tanpa varian |
+| PRE-01B | SD01-V09 | Dua whole berbeda ukuran dengan arsiran proporsional | Deskripsi netral tidak membocorkan jawaban |
+| FT-02 | SD01-V02 | Dua pita sama panjang; 1/2 dan 2/4 | Whole identik |
+| FT-03 | SD01-V10 | Tiga opsi berbeda nilai: 1/2, 2/5, 2/3 | Tidak memakai V03 yang seluruh modelnya 1/2 |
+| FT-04 | SD01-V06 | Garis 0–1; 2/5 dan 4/10 di koordinat 0,4 | Skala presisi |
+| S01 ACT-VIS-01 | SD01-V03 + SD01-V04 | Model senilai dan tidak senilai | V03 tidak dipetakan ke FT-03 |
+| S01 ACT-RULE-01 | SD01-V05 | 2/5 → 8/20 dengan pembagian setiap bagian menjadi 4 | Faktor ×4 pada keduanya |
+| S01 ACT-SIMP-01 | SD01-V07 | Bentuk sebelum/sesudah, nilai tetap | Pembilang dan penyebut dibagi faktor sama |
+
+Setiap asset_id harus memiliki brief ukuran whole, jumlah partisi, bagian diarsir, label, skala, versi, dan daftar item pemakai. Alt text harus netral, tidak membocorkan kunci; sediakan deskripsi panjang dan alternatif nonvisual setara. V09/V10 masih brief desain, bukan aset yang telah diproduksi.
+
+### 21.4 Gerbang PASS dan Tiga Langkah Cepat (F-04, F-05)
+
+Gerbang PASS berada di S01 segmen 8; Tiga Langkah Cepat berada di segmen 9. Urutan: konsep → Three-Step → latihan terbimbing → Gerbang PASS → strategi cepat → transfer. Bukan sesi tambahan.
+
+**SD01-GATE-01**
+- Skill: SD01-EQUIV-VISUAL, SD01-EQUIV-RULE, SD01-SIMPLIFY.
+- GATE-01A: pilih model senilai dari opsi 1/2, 2/5, 2/3.
+- GATE-01B: lengkapi 3/7 = ?/28; kunci 12, faktor ×4.
+- GATE-01C: sederhanakan 12/18 dan jelaskan faktor persekutuan; kunci 2/3, FPB 6.
+- Lulus bila setiap skill memenuhi seluruh komponen wajib; skor skill lain tidak mengompensasi kegagalan skill kritis.
+- Belum lulus: kembali ke contoh/latihan spesifik skill yang gagal.
+- Evidence kosong, invalid, atau kontradiktif: NEEDS_REVIEW.
+- Maksimum dua siklus dukungan per skill; setelah itu NEEDS_REVIEW.
+
+Ambang desain awal:
+- GATE-01A: model benar dan alasan menyebut whole serta nilai arsiran setara.
+- GATE-01B: pembilang dan penyebut memakai faktor sama; jawaban ekuivalen diterima bila instruksi tidak mengunci faktor.
+- GATE-01C: pembagian tepat dengan faktor persekutuan sama dan alasan FPB hasil adalah 1.
+Ambang ini belum dikalibrasi empiris dan harus ditelaah reviewer Matematika.
+
+**SD01-FAST-01 — strategi cepat**
+1. Tentukan faktor k.
+2. Kalikan atau bagi pembilang DAN penyebut dengan k yang sama.
+3. Periksa kesetaraan melalui model atau perkalian silang.
+- Sahih karena mengalikan/membagi dengan k/k = 1, dengan k bukan nol.
+- Batas penyederhanaan: k harus menjadi faktor persekutuan; bentuk paling sederhana mensyaratkan FPB pembilang dan penyebut = 1.
+- Kontra-contoh: 2/5 → 8/15 salah karena faktor atas 4 dan bawah 3 berbeda; 2/5 → 8/20 benar.
+- Transfer: 3/7 → ?/28; murid memilih faktor dan menjelaskan mengapa faktor sama wajib dipakai.
+
+### 21.5 Three-Step dan worked examples (F-05)
+
+| Example ID | Skill | SIAPKAN | KERJAKAN | SELESAIKAN | Error/feedback |
+|---|---|---|---|---|---|
+| EX-W01 | EQUIV-VISUAL | Identifikasi whole dan nilai arsiran | Baca 1/2 dan 2/4 pada pita sama panjang | Overlay; jelaskan arsiran sama panjang | Whole berbeda → ERR-WHOLE-MISMATCH; kembali ke model whole |
+| EX-W02 | EQUIV-RULE | Target 2/5 dengan faktor 4 | 2×4=8; 5×4=20 | 8/20; cek 8×5=20×2 | Faktor beda → ERR-FACTOR-MISMATCH; tunjukkan k/k |
+| EX-W03 | SIMPLIFY | Sederhanakan 12/18; cari faktor persekutuan | Bagi keduanya dengan 6 → 2/3 | Cek setara; FPB(2,3)=1 | Kesetaraan saja belum membuktikan paling sederhana |
+| EX-W04 | EQUAL-WHOLE | Catat ukuran kedua whole | Identifikasi whole tidak sama | Jangan simpulkan jumlah absolut sama dari arsiran saja | ERR-WHOLE-MISMATCH |
+
+Setiap worked example wajib memuat prompt, respons benar, respons salah yang realistis, feedback spesifik, hint alternatif, dan titik pengurangan bantuan. Three-Step dicatat hanya pada item yang memang menilai proses; satuan diberi N/A bila tidak relevan.
+
+### 21.6 Bank item S01 dan kontrak S02 (F-05, F-14, F-20)
+
+| Item ID | Skill | Prompt/stimulus | Kunci/indikator |
+|---|---|---|---|
+| S01-CP-01 | FRAC-MEANING | Pilih representasi 3/5 | 3 dari 5 bagian sama besar pada satu whole |
+| S01-CP-02 | EQUAL-WHOLE | Bandingkan dua pita berbeda panjang | Tidak menyimpulkan nilai hanya dari arsiran tanpa whole setara |
+| S01-CP-03 | EQUIV-VISUAL | Pilih model senilai dengan 1/2 dari 2/4, 2/5, 2/3 | 2/4 |
+| S01-CP-04 | EQUIV-RULE | Lengkapi 3/7 = ?/28 | 12; faktor ×4 atas dan bawah |
+| S01-CP-05 | EQUIV-NUMBERLINE | Tempatkan 2/5 dan 4/10 pada 0–1 | Keduanya 0,4 |
+| S01-CP-06 | SIMPLIFY | Sederhanakan 12/18 | 2/3; FPB 6; cek paling sederhana |
+| S01-CP-07 | EQUIV-JUSTIFY | Koreksi klaim 2/5 = 8/15 | Salah; faktor tidak sama; benar 8/20 atau 6/15 |
+| S01-CP-08 | TKA-MODEL | Pilih model untuk situasi berbagi pita | Data relevan, model, dan alasan konsisten |
+| S01-CP-09 | EQUIV-TRANSFER | Soal baru dengan representasi/konteks | Nilai sama dibuktikan dengan model atau faktor sah |
+
+S02 harus memiliki sekurang-kurangnya dua item paralel per skill yang ditugaskan. Assignment dan exit condition harus nyata serta didefinisikan LMS. S02 tidak menjadi syarat mastery kecuali rule per skill menyatakannya. Tidak boleh ada rule mastery yang bergantung pada S02 tanpa assignment.
+
+### 21.7 Scoring dan mastery (F-08, F-24)
+
+- PG/isian numerik terstruktur: mesin berdasarkan exact key atau daftar jawaban ekuivalen terversi.
+- Visual interaktif: mesin memeriksa state, koordinat dan partisi terstruktur.
+- Uraian/alasan: guru/reviewer manusia. AI hanya memberi saran bila kebijakan dan validasi tersedia; bukan otoritas final pilot.
+- Bila scorer manusia belum tersedia: PENDING_REVIEW, tidak dihitung lulus/gagal.
+- Blank/invalid/technical failure dipisah dari jawaban salah.
+
+Rubrik uraian memakai komponen 0/1: (1) representasi/model benar; (2) prosedur benar; (3) alasan relevan; (4) kesimpulan benar. N/A hanya bila tidak relevan dan ditetapkan sebelum item tampil. Item lulus bila semua komponen wajib bernilai 1; tidak ada kompensasi antarkomponen.
+
+Mastery skill inti memerlukan dua bukti positif dari dua item berbeda. Minimal satu bukti harus berupa item baru atau representasi berbeda bila konstruk menuntut. Evidence S00 tidak masuk mastery inti. Checkpoint formatif yang diulang bukan dua kesempatan independen. S02 dihitung hanya bila ditugaskan dan memiliki rule eksplisit. chapter_complete mensyaratkan seluruh skill wajib mastered dan seluruh sesi wajib selesai; completion tidak sama dengan mastery.
+
+### 21.8 S-FINAL, whole berbeda ukuran, transfer dan retest (F-09, F-10, F-14, F-15)
+
+FT-01 menguji representasi 3/5 pada satu whole dan bukan satu-satunya bukti EQUAL-WHOLE. FT-03 menggunakan SD01-V10 dengan opsi 1/2, 2/5, 2/3. Tambahkan:
+
+- **FT-11:** dua wadah dengan kapasitas berbeda, masing-masing terisi 1/2. Apakah volume isi pasti sama? Kunci: tidak dapat disimpulkan tanpa kapasitas total; proporsi sama bukan jumlah absolut sama. Skill SD01-EQUAL-WHOLE.
+- **FT-12 transfer:** tiga paket bahan memiliki berat total berbeda dan masing-masing menggunakan 3/4 dari paket. Murid menentukan apakah berat yang digunakan sama dan menjelaskan data yang dibutuhkan. Kunci: tidak dapat menyatakan jumlah absolut sama hanya dari proporsi; perlu berat total. Stimulus final wajib mencantumkan data paket yang konsisten.
+
+FT-10 lama dipensiunkan sebagai transfer; bila dipertahankan, hanya menjadi item justifikasi non-transfer. Transfer retest paralel:
+- TR-01: pita dengan tiga whole berbeda ukuran; tentukan data tambahan untuk membandingkan jumlah arsiran.
+- TR-02: wadah dengan proporsi sama dan kapasitas berbeda; bandingkan klaim jumlah absolut.
+
+S-FINAL maksimal dua siklus per skill. Setelah gagal, S-REMED spesifik lalu S-RETEST memakai item paralel baru. Transfer minimal dua item paralel. Setelah retest kedua gagal, NEEDS_REVIEW. Terminal state wajib: PASS, NOT_YET, PENDING_REVIEW, NEEDS_REVIEW, failed_technical, abandoned. S-TRANSFER adalah segmen S-FINAL, bukan artefak terpisah.
+
+### 21.9 Soal konteks Question Detective (F-17)
+
+- CTX-01: dua pita memiliki panjang keseluruhan berbeda; masing-masing diwarnai 2/3. Apakah panjang bagian berwarna pasti sama? Kunci: tidak dapat dipastikan tanpa panjang total. Minta DITANYAKAN, DIKETAHUI, hubungan proporsi-whole, dan data yang kurang.
+- CTX-02: dua resep memakai 3/4 dari wadah berkapasitas berbeda. Apakah jumlah bahan pasti sama? Kunci: tidak; proporsi sama tidak berarti jumlah absolut sama.
+- CTX-03: pita 2/5 meter dan 8/20 meter. Apakah panjang sama? Kunci: ya; 8/20 = 2/5 dengan faktor 4.
+Question Detective hanya untuk CTX-01 sampai CTX-03. Kewajaran konteks dan bahasa tetap perlu telaah guru.
+
+### 21.10 Kontrak event, keamanan dan privasi (F-18)
+
+Kunci jawaban dan aturan scoring authoritative berada di server/LMS. Client hanya menerima data yang diperlukan untuk menyajikan item dan feedback yang diizinkan. Otorisasi override dan akses laporan ditentukan server-side.
+
+Payload event minimum:
+
+~~~json
+{
+  "schema_version": "1.0",
+  "event_id": "uuid",
+  "event_type": "response_submitted",
+  "learner_ref": "pseudonymous-id",
+  "chapter_id": "SD-01",
+  "session_id": "S00|SP1|SP2|S01|S02|S-FINAL|S-REMED|S-RETEST",
+  "activity_id": "stable-id",
+  "item_id": "stable-id",
+  "attempt_id": "uuid-per-session-attempt",
+  "attempt_no": 1,
+  "cycle_no": 1,
+  "item_version": "semver",
+  "response": {},
+  "response_status": "CORRECT|PARTIAL|INCORRECT|BLANK|INVALID",
+  "client_timestamp": "ISO-8601",
+  "server_received_at": "ISO-8601"
+}
+~~~
+
+event_id adalah idempotency key. attempt_id mengidentifikasi satu pelaksanaan sesi. attempt_no bertambah pada restart/attempt baru; cycle_no bertambah pada siklus remediasi dalam attempt yang sama. Server memvalidasi schema, ownership, assignment, version, dan status. Duplicate event_id tidak menggandakan evidence. S-TRANSFER mengirim event dengan session_id S-FINAL dan activity_id khusus.
+
+Sebelum implementasi: pseudonimkan data anak; kumpulkan data minimum; tetapkan consent/notice wali dan dasar pemrosesan; tetapkan retention, deletion, audit log, akses laporan, dan role permission. Kegagalan submit disimpan sebagai draft lokal dan retry idempoten; setelah batas retry teknis, terminal failed_technical dan review, bukan skor salah. Jangan menyimpan PII dalam evidence kecuali diperlukan dan disetujui.
+
+### 21.11 Traceability master (F-20)
+
+Setiap item harus mengisi source_profile_id, source_reference, topic_id, prerequisite_id atau N/A beralasan, skill_id, cognitive_level, item_format, stimulus_type, asset_id atau none dengan alasan, item_difficulty, target_time_sec atau not_calibrated, session_id, answer_key_version, rubric_version, error_code, evidence_fields, scorer, provenance, review_status. Contoh rubric v0.5 lama tidak aktif. TODO traceability belum boleh ditandai selesai sampai seluruh baris item terisi.
+
+### 21.12 Aksesibilitas, difficulty, editorial dan approval (F-21–F-27)
+
+- Setiap item visual memiliki alt text netral, deskripsi panjang, label struktur dan alternatif nonvisual setara. Pita/numberline dapat dioperasikan keyboard dan tap; drag bukan satu-satunya input. Caption/transkrip, reduced motion, kontras dan fokus keyboard tetap wajib diuji. Status saat ini NOT VERIFIED.
+- Item belum dikalibrasi diberi not_calibrated; target waktu adalah target desain, bukan hasil empiris. Timer tidak menjadi auto-fail.
+- Untuk 12/18 = 2/3, kesetaraan dibuktikan dengan membagi atas dan bawah oleh 6. Untuk menyatakan paling sederhana, jelaskan FPB(2,3)=1; cek kesetaraan saja tidak cukup.
+- Distribusi final test mempertahankan PG/structured response untuk item deterministik; uraian dipakai untuk justifikasi/konteks yang memang menilai alasan. Sertakan kasus “tidak senilai”; jangan seluruh prompt mengarah ke “Ya”.
+- Status tunggal dokumen: REVISED — MENUNGGU AUDIT AI ULANG DAN APPROVAL PEMILIK. Audit AI boleh dilakukan sebelum approval; audit bukan approval.
+- Jumlah item dan segmen ditentukan blueprint masing-masing bab, bukan standar lintas bab.
+- Instruksi produksi ke folder video/scripts dicabut.
+- FT-03 memiliki satu cognitive level utama: Knowing and Understanding. PR-TKA-03 adalah klasifikasi; label Reasoning hanya bila alasan eksplisit diminta.
+
+### 21.13 Status dan batas acceptance
+
+Closure F-01 sampai F-27 dan O-01 harus dicatat pada revision register. Closure final hanya setelah audit internal ulang dan second opinion independen pada SHA baru. O-01 tetap NOT VERIFIED sampai stimulus contoh resmi No. 22 dapat diperiksa langsung. Tidak ada uji runtime, visual/video final, aksesibilitas, guru atau murid pada revisi ini. Produksi turunan tetap TERKUNCI sampai approval eksplisit.
