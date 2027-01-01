@@ -25,7 +25,7 @@ Untuk setiap bab Matematika, baca berurutan:
 
 Blueprint bab harus menjadi spesifikasi operasional tunggal untuk bab tersebut. Jangan membuat artefak turunan sebelum blueprint mendapat approval eksplisit sesuai gerbang pada master universal.
 
-**Wajib:** semua bab Matematika memiliki S00 pretest diagnostik, pemetaan prasyarat, S01 Full HTML core, penerapan Three-Step yang sesuai jenis soal, latihan bertingkat, Gerbang PASS, Tiga Langkah Cepat, dan transfer. Bentuk serta kedalaman setiap komponen harus disesuaikan dengan kompetensi bab; jangan menambahkan soal/teknik di luar cakupan sumber.
+**Wajib:** semua bab Matematika memiliki S00 pretest diagnostik, materi dan latihan prasyarat yang lengkap, S01 pengalaman belajar inti (HTML atau video pembelajaran dengan H5P Interactive Video sesuai keputusan blueprint bab), penerapan Three-Step yang sesuai jenis soal, S02 latihan mandiri, latihan bertingkat, Gerbang PASS, Tiga Langkah Cepat, dan transfer. Seluruh materi/latihan prasyarat dan S02 wajib tersedia di repository; LMS menentukan apakah/kapan ditampilkan. Bentuk serta kedalaman setiap komponen harus disesuaikan dengan kompetensi bab; jangan menambahkan soal/teknik di luar cakupan sumber.
 
 ## 2. Model kompetensi Matematika
 
@@ -280,8 +280,8 @@ Peta sesi setiap bab wajib ditulis sebagai kontrak implementasi, bukan hanya daf
 | S00 | Pretest prasyarat saja; tidak memuat orientasi atau pengajaran materi inti | Tepat 1 HTML mandiri | Wajib semua murid |
 | SP1 | Penguatan prasyarat konseptual/notasi yang dipilih dari gap S00 | 1 HTML mandiri untuk sesi SP1 | Kondisional |
 | SP2 | Penguatan prasyarat prosedural/operasi dasar yang dipilih dari gap S00 | 1 HTML mandiri untuk sesi SP2 | Kondisional |
-| S01 | Full HTML pembelajaran inti; orientasi sampai praktik dan refleksi berada dalam satu pengalaman utuh | Tepat 1 HTML utuh | Wajib semua murid |
-| S02+ | Latihan/penguatan setelah atau di sekitar S01 sesuai aturan assignment bab | Satu HTML atau H5P per artefak/sesi | Sesuai blueprint bab |
+| S01 | Pengalaman belajar inti setelah kesiapan dan materi prasyarat; dapat berupa HTML atau video dengan H5P Interactive Video sesuai blueprint bab | Artefak lengkap yang memuat penjelasan, contoh, latihan terbimbing, dan feedback | Wajib tersedia di repository; pemunculan/routing ditentukan LMS |
+| S02 | Latihan mandiri setelah pembelajaran inti | Paket latihan per Skill ID, HTML native dan/atau H5P | Wajib dibuat dan tersedia di repository; LMS menentukan apakah/kapan ditampilkan |
 | S-FINAL | Asesmen akhir bab termasuk segmen transfer yang ditetapkan | Sesi asesmen tersendiri | Wajib semua murid |
 | S-REMED | Dukungan terarah untuk skill/error code yang belum terpenuhi | Artefak/aktivitas sesuai gap | Kondisional |
 | S-RETEST | Asesmen paralel atas skill yang diremediasi | Sesi asesmen tersendiri atau bagian terkontrol S-REMED | Kondisional |
@@ -289,9 +289,9 @@ Peta sesi setiap bab wajib ditulis sebagai kontrak implementasi, bukan hanya daf
 **Pemisahan yang tidak boleh dilanggar**
 1. S00 bukan welcome, bukan pengantar materi, dan bukan bagian awal S01. S00 harus menjadi HTML diagnostik mandiri.
 2. S00 mengirim respons/evidence; LMS menghitung profil kesiapan dan memilih routing. HTML S00 tidak memutuskan jalur bab.
-3. SP1 dan SP2 masing-masing merupakan HTML mandiri yang hanya dimuat jika gap terkait terdeteksi. Keduanya tidak boleh digabung otomatis menjadi satu prasyarat universal.
-4. S01 adalah satu HTML utuh yang wajib untuk semua murid. Welcome/orientasi adalah segmen internal S01, bukan artefak/session terpisah.
-5. Segmen internal S01 tidak diberi Session ID baru dan tidak menjadi file HTML terpisah kecuali perubahan blueprint disetujui secara eksplisit.
+3. SP1 dan SP2 masing-masing merupakan materi prasyarat mandiri yang wajib lengkap dan tersedia di repository, termasuk penjelasan, worked examples, latihan, feedback, dan retest. LMS yang menentukan apakah/kapan gap terkait ditampilkan; keduanya tidak boleh digabung otomatis menjadi satu prasyarat universal.
+4. S01 adalah satu pengalaman belajar inti yang wajib untuk semua murid; dapat berupa satu HTML utuh atau video penjelasan dengan latihan terbimbing di H5P Interactive Video sesuai blueprint bab. Welcome/orientasi merupakan scene/segmen internal, bukan artefak/session terpisah.
+5. Scene/segmen internal S01 tidak diberi Session ID baru dan tidak menjadi file terpisah kecuali perubahan blueprint disetujui secara eksplisit. S02 latihan mandiri wajib tersedia sebagai paket konten lengkap di repository.
 6. Setelah sesi prasyarat, LMS mengevaluasi evidence baru. S01 dibuka setelah prasyarat kritis terpenuhi atau setelah NEEDS_REVIEW ditangani sesuai kebijakan bab; tidak ada retry identik tanpa batas.
 7. Semua sesi mandiri harus memiliki flowchart sendiri dan kontrak input/output yang eksplisit.
 
