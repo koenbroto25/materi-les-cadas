@@ -33,6 +33,25 @@ Catat commit SHA HEAD, blob SHA, versi, line count, dan tanggal pemeriksaan sebe
 - Tidak ada produksi/deployment sebelum approval eksplisit pemilik.
 - Evidence S00 untuk prerequisite tidak boleh dihitung sebagai core mastery.
 
+## Batas cakupan audit yang wajib dipatuhi
+
+Repository ini khusus konten les persiapan TKA, bukan kurikulum les reguler per kelas. Audit harus menilai kejelasan, keringkasan, bahasa yang sesuai siswa, implementasi penjelasan pada latihan/video, ketepatan matematika, strategi, transfer, serta presisi jawaban dan timing.
+
+Hal-hal berikut berada di luar cakupan repository materi dan tidak boleh dijadikan finding terhadap blueprint konten kecuali terdapat ketergantungan pedagogis langsung yang tidak dapat dipenuhi:
+- ketersediaan guru/reviewer, antrean, SLA penilaian manusia;
+- privasi/consent wali, identitas murid, retensi/penghapusan data, role permission;
+- implementasi LMS, server scoring, infrastruktur, deployment, dan runtime operations.
+
+Auditor boleh menyebut kebutuhan evidence atau kontrak integrasi yang perlu disampaikan ke tim LMS, tetapi jangan meminta kebijakan atau implementasi tersebut ditambahkan ke repository materi. Jangan mengubah pertanyaan owner menjadi keputusan penulis. General/master blueprint sudah owner-approved; blueprint khusus Matematika belum diajukan ke owner dan baru boleh diajukan setelah semua temuan pihak ketiga diselesaikan dan disetujui.
+
+### Audit khusus presisi timing
+
+- Nilai apakah timing menjadi bagian dari progres latihan secara bertahap, bukan angka detik arbitrer.
+- Pastikan setiap jenis latihan menghubungkan strategi, ketepatan jawaban, dan efisiensi waktu secara tepat.
+- Bedakan target desain dari benchmark empiris yang sudah dikalibrasi.
+- Jangan menyimpulkan mastery dari kecepatan saja; jawaban cepat tetapi salah bukan penguasaan.
+- Periksa bahwa video, worked example, feedback, dan latihan mengajarkan metode yang sama dan dapat langsung diterapkan.
+
 ## Ruang lingkup audit
 
 ### A. Governance dan konsistensi tiga dokumen
