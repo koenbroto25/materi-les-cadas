@@ -117,10 +117,10 @@ Pastikan S00 wajib untuk semua murid, berupa tepat satu HTML mandiri khusus diag
 
 | Session ID | Auditor wajib menemukan | BLOCKER/CRITICAL bila |
 |---|---|---|
-| S00 | Satu HTML diagnostik; enam item dasar; probe adaptif terpisah ID-nya bila ada; evidence per skill; output LMS | Jumlah item/probe tak terdefinisi, pengajaran inti, atau routing diputuskan HTML |
+| S00 | Satu HTML diagnostik; jumlah item dasar dan probe sesuai blueprint bab; evidence per skill; output LMS | Jumlah item/probe tidak terdefinisi dalam blueprint bab, pengajaran inti, atau routing diputuskan HTML |
 | SP1 | Satu HTML mandiri; gap konseptual/notasi; checkpoint, batas siklus, evidence, exit/fallback | Dipanggil tanpa gap, retry tak terbatas, atau exit tidak jelas |
 | SP2 | Satu HTML mandiri; gap operasi dasar; checkpoint, batas siklus, evidence, exit/fallback | Dipanggil tanpa gap, retry tak terbatas, atau exit tidak jelas |
-| S01 | Satu Full HTML wajib semua murid; sembilan segmen internal; satu flowchart kanonis | Dipecah tanpa approval atau murid SIAP melewatinya |
+| S01 | Satu Full HTML wajib semua murid bila ditetapkan blueprint; jumlah segmen sesuai blueprint; satu flowchart kanonis | Dipecah tanpa approval, jumlah segmen tidak konsisten, atau murid yang diwajibkan tidak menjalankannya |
 | S02+ | Tiap artefak memiliki ID, tujuan, skill, bentuk, flowchart, assignment/routing | Peta latihan dan Session ID bertentangan |
 | S-FINAL | Asesmen tersendiri, cakupan skill dan transfer terpetakan | Tidak ada aturan exit/transfer |
 | S-REMED/S-RETEST | Gap/error-to-skill, aktivitas spesifik, item paralel, histori attempt, batas retry/fallback | Remediasi generik, item retest identik, atau loop tak berujung |
@@ -403,3 +403,32 @@ Checklist:
 - [ ] Tidak ada kuota/komposisi buatan yang diklaim sebagai aturan resmi.
 
 BLOCKER bila blueprint mengabaikan stimulus penting yang menjadi bagian konstruk materi (misalnya geometri/data) atau salah merepresentasikan stimulus visual. MAJOR bila latihan/ujian akhir hanya berisi satu bentuk soal padahal sumber relevan menunjukkan variasi format/stimulus yang diperlukan. MAJOR bila klaim “sering muncul” tidak memiliki bukti.
+
+
+---
+
+## 15. Klarifikasi audit lintas bab pasca-audit independen — 1 Januari 2027
+
+### 15.1 Jumlah artefak dan item
+
+Angka jumlah item, probe, segmen, checkpoint, dan retest tidak boleh di-hardcode sebagai standar lintas bab. Nilainya harus mengikuti blueprint bab yang diaudit. Audit menilai apakah jumlah yang ditetapkan memadai untuk konstruk, validitas diagnostik, risiko menebak, dan implementability. Enam item dasar dan sembilan segmen adalah keputusan khusus pilot Pecahan Senilai, bukan persyaratan universal.
+
+### 15.2 Routing deterministik
+
+Untuk setiap item diagnostik, auditor harus menemukan aturan eksplisit bagi CORRECT, PARTIAL, INCORRECT, BLANK dan INVALID. Untuk probe, semua kombinasi hasil yang mungkin harus memiliki satu outcome. Evidence yang tidak lengkap atau bertentangan tidak boleh otomatis dianggap salah atau benar; gunakan NEEDS_REVIEW. Setelah setiap sesi remediasi, semua prasyarat kritis dievaluasi ulang dan S01 hanya terbuka setelah semuanya terpenuhi atau ada override manusia berwenang yang tercatat.
+
+### 15.3 Audit pada commit tertentu
+
+Auditor boleh menerima SHA yang dipatok sebagai objek audit, dengan syarat:
+1. SHA dan blob SHA tiap file dicatat.
+2. Auditor menyebut apakah SHA tersebut sama dengan HEAD main pada waktu audit.
+3. Bila berbeda dari HEAD main, hasil hanya berlaku untuk SHA yang diaudit dan tidak boleh diklaim sebagai audit HEAD main.
+4. Perubahan setelah SHA audit memerlukan audit ulang atas SHA baru.
+
+### 15.4 Scoring, evidence dan status
+
+Auditor harus memeriksa pemisahan prerequisite evidence dari core mastery evidence, scorer tiap format, pending human review, status blank/invalid/technical failure, ambang per komponen, bukti lintas item, dan definisi chapter completion. Tidak boleh menerima istilah “dua kesempatan” tanpa definisi item, sesi, scorer, versi, dan cara menggabungkan evidence.
+
+### 15.5 Status audit dan batas klaim
+
+Audit AI dapat dilakukan sebelum approval sebagai quality gate. Audit AI bukan approval pemilik, review guru/ahli, verifikasi sumber yang belum diakses, uji runtime, uji aksesibilitas, atau uji murid. Semua status tersebut harus dilaporkan terpisah.
