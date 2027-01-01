@@ -1,6 +1,6 @@
 # Laporan Finalisasi Audit Internal — Pilot Blueprint Matematika Les Cadas
 
-**Status:** INTERNAL DESIGN FINDINGS ADDRESSED — READY FOR INDEPENDENT SECOND OPINION; BUKAN APPROVAL PEMILIK
+**Status:** SUPERSEDED — audit independen eksternal menemukan temuan baru; revisi dokumen lanjutan tercatat pada revision register. Bukan approval pemilik.
 **Tanggal:** 1 Januari 2027
 **Repository:** https://github.com/koenbroto25/materi-les-cadas
 **Branch:** main
@@ -60,3 +60,16 @@ Semua perubahan diterapkan langsung pada `main`. Tidak ada branch baru, HTML/H5P
 2. Jangan berikan laporan ini atau revision register kepada reviewer sebelum mereka menyelesaikan laporan mandiri.
 3. Setelah laporan pihak ketiga diterima, rekonsiliasi temuan: valid, duplikat, false positive, baru, atau bertentangan.
 4. Jangan menerapkan revisi substantif tambahan atau memulai produksi sebelum hasil review dibahas dan pemilik memberi persetujuan.
+
+---
+
+## 7. Supersession note — 1 Januari 2027
+
+Laporan internal ini hanya merekam penutupan PILOT-001 sampai PILOT-006 dan tidak boleh digunakan sebagai bukti bahwa blueprint Pecahan Senilai lulus audit independen. Laporan eksternal pada 1 Januari 2027 memberi verdict CHANGES REQUIRED dengan temuan F-01 sampai F-27 dan O-01. Karena itu, kesimpulan “ready for second opinion” di atas telah digantikan oleh revision register terbaru.
+
+Tiga dokumen primer direvisi lagi di branch main:
+- Blueprint Pecahan Senilai: v0.8/v0.8.1; patch commit terakhir untuk dokumen 0b2e125114237e175584048ceb21f53252d14694.
+- Master Blueprint Matematika: klarifikasi §16; patch commit d93531c42a3ef4cf108d1b346f36f8d627eae35e.
+- AI Audit Reference Matematika: klarifikasi §15 dan checklist generik; patch commit terakhir 360008df05de5613592fd657f2a37743dbad6097.
+
+Audit kedua belum dilakukan. Gunakan prompt terbaru pada audit-pilot/LLM_SECOND_OPINION_PROMPT.md. Reviewer independen harus membaca HEAD main pada saat audit dan tidak membaca laporan ini atau revision register sebelum menyelesaikan penilaian mandiri.
