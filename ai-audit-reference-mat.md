@@ -258,7 +258,7 @@ Cocokkan seluruh diagram dengan tabel, manifest, dan ID.
 - [ ] Master journey menampilkan S00, routing LMS, SP1/SP2 kondisional, S01 wajib, dan sesi setelahnya.
 - [ ] S00 menunjukkan jumlah item dasar dan probe sesuai blueprint bab, lengkap dengan ID/trigger/batas, evidence, submit, dan routing LMS.
 - [ ] SP1/SP2 terpisah; masing-masing menunjukkan input gap, HTML mandiri, checkpoint, evidence, batas siklus, exit, fallback, dan kembali ke LMS.
-- [ ] S01 memiliki tepat satu flowchart kanonis dengan sembilan segmen internal, satu Session ID, dan satu Full HTML.
+- [ ] S01 memiliki tepat satu flowchart kanonis, jumlah segmen sesuai blueprint bab, satu Session ID, dan bentuk artefak sesuai kontrak bab.
 - [ ] Diagram ringkasan S01 ditandai overview/non-canonical dan tidak menduplikasi instruksi implementasi.
 - [ ] Semua cabang benar/salah/kosong/tidak lengkap/tidak valid/insufficient evidence ditangani.
 - [ ] Semua loop menyebut retry/cycle limit dan terminal state.
