@@ -4,7 +4,7 @@
 **Tanggal:** 1 Januari 2027
 **Repository:** https://github.com/koenbroto25/materi-les-cadas
 **Branch:** main
-**Commit baseline dokumen final:** `6074712372b3de71bbe6c7ef358393872fe58baf`
+**Commit baseline dokumen final:** `46c56b31c8effee6dffe9a93360b81806aa3e9c5`
 
 > Laporan ini mencatat penyelesaian temuan pre-audit internal. Ini bukan hasil audit LLM pihak ketiga, bukan review guru/ahli, bukan bukti runtime, bukan validasi aksesibilitas, dan bukan approval pemilik.
 
