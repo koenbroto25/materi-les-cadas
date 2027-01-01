@@ -57,7 +57,7 @@ Jika auditor hanya menerima tiga dokumen utama, hasilnya tidak boleh diklaim seb
 
 
 
-Untuk second opinion independen, reviewer menerima tiga dokumen primer dan prompt audit saja. Laporan internal/daftar temuan terdahulu tidak diberikan sebelum reviewer menyelesaikan penilaian mandiri agar tidak membiasakan reviewer pada temuan awal.
+Untuk audit independen fresh-room, reviewer menerima hanya paket dokumen sumber yang secara eksplisit disebut dalam brief audit aktif: aturan proyek/scope, standar universal dan Matematika, protokol TKA, materi sumber yang relevan, serta blueprint yang menjadi objek audit. Jangan memberikan laporan audit, prompt lama, revision register, komentar reviewer, atau daftar temuan terdahulu. Auditor harus menyelesaikan penilaian mandiri sebelum menerima hasil dari auditor lain.
 
 ## 3. Gate A — integritas sumber dan matematika
 
