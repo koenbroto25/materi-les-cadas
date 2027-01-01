@@ -458,6 +458,11 @@ Blueprint belum siap diajukan approval bila:
 - flowchart wajib hilang atau bertentangan dengan tabel sesi;
 - answer key/rubrik belum diverifikasi;
 - traceability sumber → skill → prerequisite → item → session → activity → evidence → LMS terputus.
+- TKA Topic & Evidence Analysis tidak ada atau klaim kemunculan materi tidak memiliki sumber/sampel;
+- bentuk item TKA-like yang relevan tidak dipetakan ke latihan dan ujian akhir bab;
+- ragam stimulus (gambar, diagram, tabel, grafik, garis bilangan, geometri, simbol) yang relevan tidak dianalisis atau tidak memiliki aset yang diperlukan;
+- target waktu per item tidak ditetapkan untuk timed practice atau dipakai sebagai auto-fail saat pembelajaran;
+- final test bab tidak memiliki coverage matrix untuk skill, cognitive level, format, stimulus, difficulty, waktu, dan evidence.
 
 ## 16. Status dan perubahan
 
