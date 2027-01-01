@@ -366,7 +366,7 @@ Setiap komponen diberi deskriptor yang dapat diamati dan skor yang jelas. N/A ha
 
 ### 14.2 Ketepatan dan timing
 
-Semua latihan harus berkontribusi pada ketepatan jawaban dan timing. Untuk setiap latihan, tentukan:
+Setiap latihan soal wajib memiliki spesifikasi presisi jawaban DAN presisi timing. Tidak boleh ada latihan soal tanpa profil timing. Untuk setiap latihan, tentukan:
 - strategi/metode yang sedang dilatih;
 - indikator jawaban dan proses yang benar;
 - timing_mode: ACCURACY_FIRST, GUIDED_TIMING, atau TKA_TIMED;
@@ -380,9 +380,9 @@ Jangan memberi label mastery hanya berdasarkan waktu cepat. Jangan pula mengangg
 
 ## 15. Traceability item — register wajib
 
-Setiap item harus memiliki satu baris traceability. Kolom wajib: item_id; session_id; source_reference; primary_skill_id; prerequisite_id atau N/A beralasan; asset_id atau none beralasan; format; cognitive_level; scoring_spec; key/rubric_version; error_code; evidence_fields; accuracy_criterion; timing_mode; target_time_sec; timing_start_stop_rule; timing_calibration_status; provenance; review_status; novelty_check.
+Setiap item harus memiliki satu baris traceability tersendiri; rentang ID tidak menggantikan pencatatan per item. Kolom wajib: item_id; session_id; source_reference; primary_skill_id; prerequisite_id atau N/A beralasan; asset_id atau none beralasan; format; cognitive_level; scoring_spec; key/rubric_version; error_code; evidence_fields; accuracy_criterion; timing_mode; target_time_sec; timing_start_stop_rule; timing_calibration_status; provenance; review_status; novelty_check.
 
-| Item ID/rentang | Sesi | Primary Skill | Prerequisite ID | Asset | Scorer | Review status |
+| Item ID/rentang | Sesi | Primary Skill | Prerequisite ID | Asset | Scoring spec | Review status |
 |---|---|---|---|---|---|---|
 | PRE-01A, PRE-02A | S00 | FRAC-MEANING | SD01-PRE-MEANING | V01/none | Kunci terstruktur | Draft |
 | PRE-01B, PRE-02B | S00 | EQUAL-WHOLE | SD01-PRE-EQUAL-WHOLE | V04 | Kunci/rubrik konten | Draft |
