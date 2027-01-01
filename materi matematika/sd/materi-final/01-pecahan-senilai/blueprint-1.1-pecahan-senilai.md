@@ -570,29 +570,50 @@ S02 wajib dibuat sebagai latihan mandiri setelah pengajaran inti. Seluruh item b
 
 **Format produksi S02:** item visual/garis bilangan dapat dibuat sebagai H5P atau HTML native sesuai kebutuhan interaksi; item isian/justifikasi dapat memakai HTML native atau H5P yang mendukung rubrik. H5P bukan kewajiban untuk semua item S02. Semua prompt, kunci, feedback, aset, dan alternatif aksesibilitas tetap menjadi sumber konten repository.
 
+### 13.1 Manifest konten dan struktur paket
+
+Setiap paket konten SD-01 wajib membawa manifest konten yang dapat ditelusuri. Manifest mendeskripsikan artefak pedagogis; tidak menentukan storage, deployment, runtime, assignment engine, atau API LMS.
+
+| Field manifest | Isi wajib |
+|---|---|
+| material_id | SD-01 |
+| blueprint_version | 1.0 |
+| artifact_id / session_id | ID stabil tiap video, H5P, HTML, dan latihan (S00, SP1, SP2, S01, S02, S-FINAL, S-REMED, S-RETEST) |
+| artifact_type | video_source, h5p_interactive_video, html_prerequisite, html_practice, h5p_practice, assessment_content |
+| title / locale | Judul artefak dan id-ID |
+| skill_ids / prerequisite_ids | Skill/prasyarat yang diajarkan atau diukur |
+| item_ids | Daftar ID item yang terdapat dalam artefak |
+| asset_refs | Gambar, SVG, audio, video, caption, transkrip, dan alternatif aksesibilitas |
+| source_refs | Materi sumber dan sumber normatif yang relevan |
+| content_version / review_status | Versi artefak dan status review aktual |
+| h5p_type / library_dependencies | Jenis H5P dan dependensi/library version yang benar-benar dipakai; jangan mengarang versi sebelum paket dibuat |
+| accessibility_assets | Caption, transkrip, alt text/deskripsi, dan alternatif interaksi |
+
+Untuk H5P Interactive Video, paket konten yang diproduksi harus menyertakan metadata H5P, konten interaksi, referensi media video, dan dependensi library yang sesuai versi aktual. Berkas h5p.json, content/content.json, dan aset media harus konsisten; checksum/versi artefak dicatat pada manifest. Repository materi menyimpan dan memelihara isi paket; LMS menangani pemuatan, penyimpanan runtime, assignment, dan eksekusi.
+
 ## 13. Aset visual dan aksesibilitas
 
 | Asset ID | Spesifikasi visual | Item pemakai | Alternatif nonvisual |
 |---|---|---|---|
-| SD01-V01 | Satu whole dengan partisi sama besar; varian 3/5, 4/7, 5/8, 6/11, 3/8, 5/9, 4/11, dan 7/12 sesuai item | PRE-01A, PRE-02A, SP1-CF-MEAN-01, SP1-TEACH-MEAN-01, SP1-RT-MEAN-01, GATE-01D, FT-01, RT-MEAN-A, RT-MEAN-B | Teks jumlah bagian total dan bagian dipilih sesuai varian |
+| SD01-V01 | Satu whole dengan partisi sama besar; varian 3/5, 4/7, 4/13, 5/8, 6/11, 3/8, 5/9, 4/11, dan 7/12 sesuai item | PRE-01A, PRE-02A, SP1-CF-MEAN-01, SP1-TEACH-MEAN-01, SP1-RT-MEAN-01, GATE-01D, FT-01, RT-MEAN-A, RT-MEAN-B | Teks jumlah bagian total dan bagian dipilih sesuai varian |
 | SD01-V02 | Dua pita whole sama panjang; 2/6 dan 1/3 | EX-W01, CP-02 | Deskripsi partisi dan panjang arsiran |
 | SD01-V03 | Tiga opsi model 4/7: partisi sama besar (benar), partisi tidak sama besar (salah), dan 3/7 pada partisi sama besar (salah); varian grid untuk retest visual | CP-01, RT-VIS-A, RT-VIS-B | Tabel jumlah total/dipilih dan keterangan kesamaan partisi |
-| SD01-V04 | Whole diketahui berbeda, whole tidak diketahui, dan varian perhitungan 12/20 cm (1/2), 25/45 L (1/5), 14/22 cm (1/2), 18/30 cm (1/3), 28/44 cm (1/4), 21/36 L (2/3), dan 15/24 cm (2/3) | PRE-01B, PRE-02B, SP1-CF-WHOLE-01, SP1-TEACH-WHOLE-01, SP1-RT-WHOLE-01, EX-W04, FT-11, GATE-01E, RT-WHOLE-A, RT-WHOLE-B, CTX-02 | Tabel ukuran whole, proporsi, dan hasil bagian absolut sesuai item |
+| SD01-V04 | Whole diketahui berbeda dan whole tidak diketahui; varian 12/20 cm (1/2), 25/45 L (1/5), 14/22 cm (1/2), 18/30 cm (1/3), 24/40 cm (1/4), dan 15/24 cm (2/3) | PRE-01B, PRE-02B, SP1-CF-WHOLE-01, SP1-TEACH-WHOLE-01, SP1-RT-WHOLE-01, EX-W04, FT-11, GATE-01E, RT-WHOLE-A, RT-WHOLE-B, CTX-02 | Tabel ukuran whole, proporsi, dan hasil bagian absolut sesuai item |
 | SD01-V05 | Transformasi dengan faktor sama; varian 2/5→8/20, 5/9→20/36, dan 4/11→12/33 | EX-W02, RT-RULE-A, RT-RULE-B | Tabel transformasi atas/bawah |
 | SD01-V06 | Garis 0–1; varian 3/8 dan 6/16, 5/10 dan 1/2, 4/10 dan 2/5, 7/20 dan 14/40, 7/16 dan 14/32 | CP-05, FT-04, GATE-01F, RT-NL-A, RT-NL-B | Tabel posisi pecahan dan koordinat |
-| SD01-V07 | Penyederhanaan per item: 12/18→2/3, 15/25→3/5, 18/24→3/4, 21/28→3/4, 24/36→2/3, 18/30→3/5, 24/32→3/4 | EX-W03, CP-06, GATE-01C, FT-07, FT-08, RT-SIMP-A, RT-SIMP-B | Langkah hitung teks dan faktor persekutuan |
+| SD01-V07 | Penyederhanaan per item: 12/18→2/3, 20/35→4/7, 18/24→3/4, 15/20→3/4, 24/36→2/3, 18/30→3/5, 24/32→3/4 | EX-W03, CP-06, GATE-01C, FT-07, FT-08, RT-SIMP-A, RT-SIMP-B | Langkah hitung teks dan faktor persekutuan |
 | SD01-V08 | Tiga kartu 7/13, 14/26, 21/39; semua senilai dengan faktor ×2 dan ×3 | FT-14 | Daftar kartu dan relasi nilai |
 | SD01-V09 | Varian whole tidak diketahui dan whole diketahui berbeda; termasuk GATE-01H, FT-12, CTX-01, dan CTX-02 | GATE-01H, FT-12, CTX-01, CTX-02 | Data ukuran/proporsi dalam tabel |
-| SD01-V10 | Varian GATE-01A: opsi 1/2, 2/5, 2/3 untuk 3/6; FT-02: 6/8, 6/10, 9/16 untuk 3/4; FT-03: 2/3, 3/4, 4/5 untuk 6/9 | GATE-01A, FT-02, FT-03 | Pilihan teks dengan nilai pecahan |
+| SD01-V10 | Varian GATE-01A: opsi 1/2, 2/5, 2/3 untuk 3/6; FT-02: 4/10, 4/15, 6/10 untuk 2/5; FT-03: 10/16, 10/12, 15/16 untuk 5/8 | GATE-01A, FT-02, FT-03 | Pilihan teks dengan nilai pecahan |
 
 **Spesifikasi varian per item dan status review:**
 
 | Asset | Varian yang wajib disediakan sesuai item pemakai | Ukuran/resolusi dan status |
 |---|---|---|
-| V01 | PRE-01A: 3/5; PRE-02A: 4/7; SP1-CF-MEAN-01: 5/8; SP1-TEACH-MEAN-01: 6/11; SP1-RT-MEAN-01: 3/8; GATE-01D: 5/9; FT-01: 4/7; RT-MEAN-A: 4/11; RT-MEAN-B: 7/12. Setiap varian menampilkan satu whole dan partisi sama besar yang sesuai. | SVG vector dengan viewBox minimum 960×540; ukuran tampilan akhir dan ketajaman belum diuji. Review varian: NOT REVIEWED. |
+| V01 | PRE-01A: 3/5; PRE-02A: 4/7; SP1-CF-MEAN-01: 5/8; SP1-TEACH-MEAN-01: 6/11; SP1-RT-MEAN-01: 3/8; GATE-01D: 5/9; FT-01: 4/13; RT-MEAN-A: 4/11; RT-MEAN-B: 7/12. Setiap varian menampilkan satu whole dan partisi sama besar yang sesuai. | SVG vector dengan viewBox minimum 960×540; ukuran tampilan akhir dan ketajaman belum diuji. Review varian: NOT REVIEWED. |
 | V02 | EX-W01: 2/6 vs 1/3; CP-02: 2/8 vs 1/4; kedua pasangan memakai whole sama. | SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
 | V03 | CP-01: tiga opsi—(a) 4 dari 7 partisi sama besar (benar), (b) 4 dari 7 bidang dengan partisi tidak sama besar (salah), (c) 3 dari 7 partisi sama besar (salah). RT-VIS-A: 3/9 vs 1/3; RT-VIS-B: 4/12 vs 1/3; grid baru dengan partisi sama besar. | SVG vector dengan viewBox minimum 960×540; subvarian harus dibedakan dalam sumber desain; NOT REVIEWED. |
-| V04 | PRE-01B: ukuran whole tidak diberikan; PRE-02B: whole berbeda, masing-masing 1/2; SP1-CF-WHOLE-01: whole berbeda, masing-masing 1/3; SP1-TEACH-WHOLE-01: 12/20 cm, masing-masing 1/2; SP1-RT-WHOLE-01: 25/45 L, masing-masing 1/5; EX-W04: 14/22 cm, masing-masing 1/2; FT-11: 18/30 cm, masing-masing 1/3; GATE-01E: whole berbeda, masing-masing 2/3; RT-WHOLE-A: 28/44 cm, masing-masing 1/4; RT-WHOLE-B: 21/36 L, masing-masing 2/3; CTX-02: 15/24 cm, masing-masing 2/3. | Label ukuran whole dan hasil bagian harus tepat per varian; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
+| V04 | PRE-01B: ukuran whole tidak diberikan; PRE-02B: whole berbeda, masing-masing 1/2; SP1-CF-WHOLE-01: whole berbeda, masing-masing 1/3; SP1-TEACH-WHOLE-01: 12/20 cm, masing-masing 1/2; SP1-RT-WHOLE-01: 25/45 L, masing-masing 1/5; EX-W04: 14/22 cm, masing-masing 1/2; FT-11: 18/30 cm, masing-masing 1/3; GATE-01E: whole berbeda, masing-masing 2/3; RT-WHOLE-A: 24/40 cm, masing-masing 1/4; CTX-02: 15/24 cm, masing-masing 2/3. | Label ukuran whole dan hasil bagian harus tepat per varian; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
 | V05 | EX-W02: 2/5 × 4/4 = 8/20; RT-RULE-A: 5/9 × 4/4 = 20/36; RT-RULE-B: 4/11 × 3/3 = 12/33. | SVG vector dengan viewBox minimum 960×540 atau tabel transformasi; NOT REVIEWED. |
 | V06 | CP-05: 3/8 dan 6/16; FT-04: 5/10 dan 1/2; GATE-01F: 4/10 dan 2/5; RT-NL-A: 7/20 dan 14/40 pada titik sama; RT-NL-B: 7/16 dan 14/32 pada titik sama. | Garis 0–1 dengan skala dan tick konsisten; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
 | V07 | EX-W03: 12/18 → 2/3; CP-06: 15/25 → 3/5; GATE-01C: 18/24 → 3/4; FT-07: 21/28 → 3/4; FT-08: 24/36 → 2/3; RT-SIMP-A: 18/30 → 3/5; RT-SIMP-B: 24/32 → 3/4. | SVG vector dengan viewBox minimum 960×540 atau tabel transformasi parametrik; setiap pecahan dan faktor harus sesuai item; NOT REVIEWED. |
@@ -710,7 +731,9 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | SP2-TEACH-M01 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | hitung/representasi; kunci; RUBRIC_REVIEW | KNOWING | ERR-MULTIPLY | 9×4=36 dengan kelompok tepat | ACCURACY_FIRST |
 | SP2-TEACH-D01 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | hitung/representasi; kunci; RUBRIC_REVIEW | KNOWING | ERR-DIVIDE | 36÷6=6 dan cek 6×6=36 | ACCURACY_FIRST |
 | SP2-RT-M01 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | array + hitung; kunci; AUTO_KEY | KNOWING | ERR-MULTIPLY | 8×5=40 dan array merepresentasikan kelompok | ACCURACY_FIRST |
-| SP2-RT-D01 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | hitung + cek; kunci; AUTO_KEY | KNOWING | ERR-DIVIDE | 48÷8=6 dan cek balik tepat | ACCURACY_FIRST |
+| SP2-RT-D01 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | hitung + cek; kunci; AUTO_KEY | KNOWING | ERR-DIVIDE | 30÷5=6 dan cek balik tepat | ACCURACY_FIRST |
+| SP2-RT-M02 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | kelompok + hitung; kunci; AUTO_KEY | KNOWING | ERR-MULTIPLY | 3×5=15 dan representasi kelompok tepat | ACCURACY_FIRST |
+| SP2-RT-D02 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | kelompok + cek; kunci; AUTO_KEY | KNOWING | ERR-DIVIDE | 24÷4=6 dan cek 6×4=24 tepat | ACCURACY_FIRST |
 | EX-W01 | S01 §8.1 | EQUIV-VISUAL / N/A—core | V02 | worked example; kunci + feedback; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | arsiran 2/6 dan 1/3 sama pada whole sama | ACCURACY_FIRST |
 | EX-W02 | S01 §8.1 | EQUIV-RULE / N/A—core | V05 | worked example; proses + kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 2/5×4/4=8/20; faktor sama | ACCURACY_FIRST |
 | EX-W03 | S01 §8.1 | SIMPLIFY / N/A—core | V07 | worked example; proses + kunci; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 12/18=2/3 dan FPB(2,3)=1 | ACCURACY_FIRST |
