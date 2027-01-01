@@ -974,6 +974,36 @@ flowchart TD
  R --> S["Kirim evidence per Skill ID ke LMS"]
 ~~~
 
+
+### 19.4A Peta video, naskah inti, dan checkpoint S01
+
+S01 menggunakan tiga video mikro inti. Segmen visual/garis bilangan lain dapat berupa interaksi HTML tanpa video tersendiri agar tidak menambah video hanya demi jumlah.
+
+| Video ID kanonis | Alias storyboard lama | Tujuan | Durasi target | Checkpoint |
+|---|---|---|---:|---|
+| VID-S01-01 | VID-S03-01 | Makna pecahan senilai dan keseluruhan setara | 60–90 detik | Mengapa dua pita harus memiliki keseluruhan sama? |
+| VID-S01-02 | VID-S05-01 | Membuat pecahan senilai dengan faktor sama | 90–120 detik | Jika pembilang dikali 3, apa yang dilakukan pada penyebut dan mengapa? |
+| VID-S01-03 | VID-S07-01 | Menyederhanakan dengan pembagi sama | 90–120 detik | Mengapa pembilang dan penyebut harus dibagi faktor yang sama? |
+
+**Naskah VID-S01-01**
+“Pecahan menunjukkan bagian dari satu keseluruhan yang dibagi menjadi bagian sama besar. Perhatikan dua pita ini. Panjang seluruh pita sama. Pita pertama dibagi menjadi dua bagian sama besar dan satu bagian diarsir. Pita kedua dibagi menjadi empat bagian sama besar dan dua bagian diarsir. Walaupun angka pecahannya berbeda, panjang yang diarsir sama. Karena itu, satu per dua senilai dengan dua per empat. Saat membandingkan model gambar, pastikan keseluruhan yang dibandingkan sama dan setiap bagiannya sama besar.”
+
+Checkpoint: “Apa yang membuat dua model pita ini dapat dibandingkan dengan adil?” Kunci: keseluruhan/panjang pita sama dan pembagian masing-masing sama besar.
+
+**Naskah VID-S01-02**
+“Sekarang kita buat pecahan senilai dari dua per lima. Kita ingin mengubah bentuk angkanya, tetapi nilainya harus tetap. Bayangkan setiap bagian pada pita dibagi lagi menjadi tiga bagian sama besar. Bagian yang kita ambil menjadi enam bagian kecil, sedangkan seluruhnya menjadi lima belas bagian kecil. Jadi dua per lima sama dengan enam per lima belas. Perhatikan, pembilang dan penyebut sama-sama dikalikan tiga. Jika hanya salah satunya yang dikalikan, nilai pecahan berubah. Faktor yang digunakan harus sama pada keduanya.”
+
+Checkpoint 1: “Jika pembilang dikali tiga, penyebut dikali berapa?” Kunci: tiga.
+Checkpoint 2: “Mengapa keduanya memakai faktor sama?” Kunci: jumlah bagian yang diambil dan jumlah seluruh bagian berubah sebanding sehingga nilai pecahan tetap.
+
+**Naskah VID-S01-03**
+“Menyederhanakan pecahan berarti menulis pecahan senilai dengan angka yang lebih kecil. Perhatikan dua belas per delapan belas. Pembilang dua belas dan penyebut delapan belas sama-sama dapat dibagi enam. Dua belas dibagi enam menjadi dua, dan delapan belas dibagi enam menjadi tiga. Hasilnya dua per tiga. Kita membagi pembilang dan penyebut dengan faktor yang sama, sehingga nilainya tidak berubah. Periksa kembali: dua per tiga dikalikan enam per enam menghasilkan dua belas per delapan belas. Jadi, dua per tiga adalah bentuk paling sederhana.”
+
+Checkpoint: “Mengapa pembilang dan penyebut dibagi enam, bukan angka yang berbeda?” Kunci: operasi yang sama mempertahankan nilai pecahan.
+
+**Kriteria naskah/video:** setiap angka yang tampil harus sama dengan narasi; checkpoint muncul setelah konsep yang diujinya dijelaskan; caption dan transkrip disediakan; visual matematis dibuat deterministik; durasi adalah target, bukan batas keras.
+
+
 ### 19.5 Flowchart S00 dan sesi prasyarat
 
 **S00 Pretest**
@@ -1148,6 +1178,22 @@ flowchart TD
 
 Setelah dua siklus remediasi tanpa bukti kemajuan pada skill sama, hentikan pengulangan identik, tandai needs_review dan tawarkan dukungan guru/representasi alternatif. Angka dua adalah batas dukungan awal pilot, bukan ambang mastery. Pada checkpoint S01, maksimal dua percobaan identik sebelum menawarkan representasi alternatif; retry historis tidak dihapus.
 
+
+### 19.8A Bank retest paralel awal
+
+Butir berikut merupakan alternatif retest yang berbeda dari butir pretest/final test. Guru tetap memeriksa kesetaraan kesulitan dan kunci sebelum digunakan.
+
+| Retest ID | Skill | Prompt | Kunci/indikator |
+|---|---|---|---|
+| RT-01 | FRAC-MEANING | “Pada gambar satu keseluruhan yang dibagi menjadi 6 bagian sama besar, 4 bagian diarsir. Tuliskan pecahannya dan jelaskan arti 6.” | 4/6; enam adalah jumlah bagian sama besar dalam keseluruhan |
+| RT-02 | EQUAL-WHOLE / EQUIV-VISUAL | “Dua pita sama panjang: pita A menunjukkan 2/8 dan pita B menunjukkan 1/4. Apakah arsiran sama panjang? Jelaskan.” | Ya; keduanya menunjukkan seperempat dari keseluruhan |
+| RT-03 | EQUIV-NUMBERLINE | “Tempatkan 3/5 dan 6/10 pada garis 0–1 yang dibagi 10 interval sama.” | Keduanya pada titik keenam dari sepuluh interval |
+| RT-04 | EQUIV-RULE | “Buat pecahan senilai dengan 2/3 yang penyebutnya 12.” | 8/12; pembilang dan penyebut dikali 4 |
+| RT-05 | SIMPLIFY | “Sederhanakan 24/36 dan periksa dengan operasi balik.” | 2/3; bagi keduanya dengan 12; 2/3 × 12/12 = 24/36 |
+| RT-06 | EQUIV-JUSTIFY | “Seseorang menulis 5/8 = 5/16 karena penyebut dikali 2. Temukan kesalahan dan perbaiki.” | Pembilang juga harus dikali 2; bentuk senilai 10/16 |
+
+Retest dipilih berdasarkan gap; murid tidak harus mengerjakan semua butir jika hanya satu skill yang diremediasi. Simpan item version dan attempt. Jangan mengulang butir yang sama dalam retest.
+
 ### 19.9 Traceability sumber → kompetensi → sesi → evidence
 
 | Sumber materi final | Unsur sumber | Skill ID | Sesi/aktivitas | Evidence |
@@ -1189,7 +1235,7 @@ Aturan:
 **Accessibility acceptance — NOT VERIFIED sampai diuji runtime:**
 - keyboard operable dan fokus terlihat;
 - heading, label, instruksi, dan error terhubung secara programatik;
-- kontras sesuai target WCAG yang ditetapkan tim;
+- kontras sesuai target WCAG 2.2 AA (target desain; belum diuji);
 - visual bermakna memiliki teks alternatif/deskripsi;
 - video memiliki caption dan transkrip;
 - informasi tidak bergantung pada warna;
