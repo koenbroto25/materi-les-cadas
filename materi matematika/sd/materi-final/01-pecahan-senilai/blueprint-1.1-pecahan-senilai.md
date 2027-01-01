@@ -412,7 +412,7 @@ Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedb
 | CP-03 | Bandingkan 3/7 dengan 9/21 | Senilai; faktor ×3 |
 | CP-04 | Lengkapi 5/12 = ?/36 | 15; faktor ×3 |
 | CP-05 | Tempatkan 3/8 dan 6/16 pada garis 0–1 | Titik sama |
-| CP-06 | Sederhanakan 15/25 sampai paling sederhana | 3/5; bagi dengan 5; FPB(3,5)=1 |
+| CP-06 | Sederhanakan 20/35 sampai paling sederhana | 4/7; bagi dengan 5; FPB(3,5)=1 |
 | CP-07 | Koreksi klaim 3/8 = 9/20 | Tidak senilai; faktor tidak sama; benar 9/24 |
 | CP-08 | Pita 9 cm; bagian sepanjang 6 cm ditandai. Tuliskan bagian sebagai pecahan dari seluruh pita, sederhanakan, dan jelaskan kesetaraannya dengan 2/3. | 6/9 = 2/3; konstruk utama pecahan senilai dalam konteks, bukan menghitung 2/3 × 9 cm. |
 | CP-09 | Pilih metode untuk memeriksa 5/6 = 15/18 dan jelaskan | Kalikan atas/bawah dengan 3 atau model ekuivalen |
@@ -472,18 +472,18 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 
 | Item ID | Skill | Cognitive level (provisional) | Stimulus/prompt | Format | Kunci/rubrik ringkas |
 |---|---|---|---|---|---|
-| FT-01 | FRAC-MEANING | KNOWING | Model baru: 7 bagian sama besar, 4 diarsir. Tulis pecahan dan makna penyebut | Terstruktur | 4/7; penyebut 7 adalah jumlah bagian sama besar |
-| FT-02 | EQUIV-VISUAL | KNOWING | Pilih pecahan senilai dengan 3/4: 6/8, 6/10, 9/16 | PG | 6/8 |
-| FT-03 | EQUIV-VISUAL | KNOWING | “Pecahan mana yang senilai dengan 6/9?” Opsi: 2/3, 3/4, 4/5 | PG + alasan singkat | 2/3 |
+| FT-01 | FRAC-MEANING | KNOWING | Model baru: 13 bagian sama besar, 4 diarsir. Tulis pecahan dan makna penyebut | Terstruktur | 4/13; penyebut 7 adalah jumlah bagian sama besar |
+| FT-02 | EQUIV-VISUAL | KNOWING | Pilih pecahan senilai dengan 2/5: 4/10, 4/15, 6/10 | PG | 4/10 |
+| FT-03 | EQUIV-VISUAL | KNOWING | “Pecahan mana yang senilai dengan 5/8?” Opsi: 10/16, 10/12, 15/16 | PG + alasan singkat | 10/16 |
 | FT-04 | EQUIV-NUMBERLINE | APPLYING | Pada garis 0–1, tandai 5/10 dan 1/2; jelaskan relasinya | Interaktif + alasan | Titik sama pada 0,5 |
 | FT-05 | EQUIV-RULE | APPLYING | Lengkapi 7/10 = ?/50 dan tunjukkan transformasi | Isian + proses | 35; ×5 atas dan bawah |
 | FT-06 | EQUIV-RULE | APPLYING | Bentuk pecahan senilai dengan 5/11 menggunakan faktor 4 | Isian + proses | 20/44 |
-| FT-07 | SIMPLIFY | APPLYING | Sederhanakan 21/28 sampai paling sederhana; jelaskan faktor | Isian + alasan | 3/4; bagi 7; FPB(3,4)=1 |
+| FT-07 | SIMPLIFY | APPLYING | Sederhanakan 15/20 sampai paling sederhana; jelaskan faktor | Isian + alasan | 3/4; bagi 5; FPB(3,4)=1 |
 | FT-08 | SIMPLIFY | APPLYING | Apakah 24/36 sudah paling sederhana? Jika tidak, sederhanakan dan tunjukkan satu rute bertahap | Isian numerik + alasan | Tidak; contoh rute 24/36 → 12/18 → 6/9 → 2/3; bagi berturut-turut dengan 2, 2, lalu 3. FPB(2,3)=1. Terima cara ringkas lain hanya jika faktor tersebut telah diajarkan dan dijelaskan. |
 | FT-09 | EQUIV-JUSTIFY | REASONING | Murid menyatakan 4/10 = 8/20 karena atas dan bawah dikali 2. Nilai klaim | Uraian singkat | Klaim benar; transformasi faktor sama |
 | FT-10 | EQUIV-JUSTIFY | REASONING | Apakah 2/3 dan 3/5 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 2×5=10 sedangkan 3×3=9, sehingga hasil kali silang tidak sama. Terima metode pembuktian sah lain yang menunjukkan kedua nilai berbeda. |
 | FT-11 | EQUAL-WHOLE | APPLYING | Dua papan panjang 18 cm dan 30 cm. Masing-masing 1/3 ditandai. Apakah panjang tanda pasti sama? | PG + alasan | Pasti berbeda: 6 cm dan 10 cm |
-| FT-12 | EQUAL-WHOLE | REASONING | Dua tangki berbeda kapasitas, masing-masing terisi 5/11. Kapasitas tidak dicantumkan. Apakah volume air sama? | PG + alasan | Tidak; volume pasti berbeda karena proporsi sama pada kapasitas berbeda. Kapasitas total diperlukan untuk menghitung volume eksak |
+| FT-12 | EQUAL-WHOLE | REASONING | Dua tangki berbeda kapasitas, masing-masing terisi 5/11. Kapasitas tidak dicantumkan. Apakah volume air sama? | PG + alasan | Tidak dapat ditentukan; tanpa ukuran whole atau hubungan ukuran kedua whole, volume absolut tidak dapat dibandingkan |
 | FT-13 | TKA-MODEL | APPLYING | Pita panjangnya 45 cm; bagian sepanjang 35 cm ditandai. Nyatakan bagian itu sebagai pecahan dari seluruh pita, sederhanakan, dan buktikan kesetaraannya dengan 7/9. | Konteks terstruktur + alasan | 35/45 = 7/9; bagi pembilang dan penyebut dengan 5. Konstruk utama pecahan senilai, bukan menghitung 7/9 × 45. |
 | FT-14 | EQUIV-RULE | APPLYING | Tiga kartu pecahan 7/13, 14/26, 21/39 dalam pola titik pada grid baru; pilih kartu bernilai sama dan jelaskan faktor | Klasifikasi + alasan | Ketiganya senilai; 14/26 = 7/13 ×2; 21/39 = 7/13 ×3 |
 | FT-15 | EQUIV-JUSTIFY | APPLYING | Diberi 5/13 dan 15/39 pada papan skor; pilih strategi efisien untuk membuktikan kesetaraan dan tunjukkan | Strategi + proses | Kalikan pembilang/penyebut 5/13 dengan 3 atau sederhanakan 15/39 dengan 3 |
@@ -544,10 +544,10 @@ Dua cycle maksimum per skill merupakan batas rancangan konten awal dan harus dit
 | Item ID | Konteks/prompt | Kunci | Sesi |
 |---|---|---|---|
 | CTX-01 | Dua pita berbeda panjang masing-masing 2/3 diarsir; panjang total tidak diberikan. Apakah panjang arsiran sama? | Tidak dapat ditentukan; butuh panjang total | S01/latihan konteks |
-| CTX-02 | Dua pita berukuran 15 cm dan 24 cm masing-masing 2/3 diarsir. Bandingkan panjang arsiran | 10 cm dan 16 cm; pasti berbeda | S01/latihan konteks |
+| CTX-02 | Dua pita berukuran 15 cm dan 24 cm masing-masing 2/3 diarsir. Bandingkan panjang arsiran | pita 24 cm; whole lebih besar dengan proporsi sama menghasilkan bagian absolut lebih besar; tidak perlu menghitung 2/3 dari kuantitas | S01/latihan konteks |
 | CTX-03 | Dua pita memiliki panjang 3/10 m dan 9/30 m. Apakah panjangnya sama? | Ya; 9/30 = 3/10 | S01/latihan konteks |
 
-Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strategi, dan pemeriksaan. CTX-01 dan CTX-02 sengaja berbeda: ukuran whole tidak diketahui versus dinyatakan berbeda.
+Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strategi, dan pemeriksaan. CTX-01 menguji data tidak cukup; CTX-02 menguji perbandingan kualitatif ketika whole diketahui berbeda tanpa menghitung pecahan dari kuantitas.
 
 ### 12.1 S02 — paket latihan mandiri wajib tersedia di repository
 
@@ -651,12 +651,13 @@ Jangan memberi label mastery hanya berdasarkan waktu cepat. Jangan pula mengangg
 
 ## 15. Traceability item — matriks terintegrasi per item
 
-Matriks ini berada di blueprint yang sama agar spesifikasi item, evidence, dan timing tidak terpisah dari keputusan pedagogis. Setiap item aktif dicatat satu per satu; rentang ID tidak dipakai sebagai pengganti baris individual. Matriks mencakup **74 item** yang terdaftar pada §§5–12.
+Matriks ini berada di blueprint yang sama agar spesifikasi item, evidence, dan timing tidak terpisah dari keputusan pedagogis. Setiap item aktif dicatat satu per satu; rentang ID tidak dipakai sebagai pengganti baris individual. Matriks mencakup **82 item**: 74 item sebelumnya ditambah S02-01–S02-08 pada §12.1.
 
 ### 15.1 Aturan pengisian field yang berlaku untuk setiap baris
 
+- **Item version:** seluruh 82 item aktif pada §15.3 memakai `item_version=1.0`; nilai ini berlaku untuk setiap record individual dan berubah hanya jika isi item direvisi secara substantif.
 - **Source reference:** rujukan sesi dan subbagian pada kolom kedua adalah lokasi spesifikasi item/prompt/kunci dalam blueprint ini. Dokumen materi final `materi matematika/sd/materi-final/01-pecahan-senilai.md` menjadi sumber pendukung konsep dan contoh; item yang mengubah stimulus/angka tetap harus dinilai sebagai adaptasi blueprint, bukan diklaim kutipan langsung dari sumber.
-- **Provenance:** seluruh 74 item adalah rancangan konten internal SD-01 pada blueprint v1.1. Tidak ada klaim bahwa item berasal dari bank soal resmi TKA. Status provenance per item: `INTERNAL_BLUEPRINT_DESIGN`.
+- **Provenance:** seluruh 82 item adalah rancangan konten internal SD-01 pada blueprint v1.0. Tidak ada klaim bahwa item berasal dari bank soal resmi TKA. Status provenance per item: `INTERNAL_BLUEPRINT_DESIGN`.
 - **Review status:** seluruh item `DRAFT — NOT INDEPENDENTLY REVIEWED`. Label level kognitif di bawah bersifat pemetaan editorial awal; `NOT_MAPPED` berarti item diagnostik prasyarat dan bukan klaim level kognitif TKA.
 - **Novelty check:** `NOT_VERIFIED` untuk seluruh item sampai auditor membandingkan prompt, stimulus, angka, struktur penalaran, dan representasi terhadap materi sumber lengkap serta seluruh item lain dalam paket. ID berbeda saja tidak membuktikan novelty.
 - **Rubric/key version:** versi dokumen yang diaudit adalah `0.9`; `SD01-BP-1.1` adalah ID paket/materi, bukan nomor versi dokumen. Kunci objektif mengacu pada kunci di bagian sumber; respons terbuka memakai rubrik konten §§10.2 dan 14.1. Rubrik belum mempunyai versi artefak terpisah; jangan mengarang versi rubrik independen.
@@ -747,8 +748,8 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | FT-16 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PG + alasan; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | bantahan sah 4/9=8/18 | TKA_TIMED |
 | RT-MEAN-A | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 4/11 dan interpretasi benar | ACCURACY_FIRST |
 | RT-MEAN-B | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 7/12 dan interpretasi benar | ACCURACY_FIRST |
-| RT-WHOLE-A | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + banding; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 7 cm vs 11 cm; pasti berbeda | ACCURACY_FIRST |
-| RT-WHOLE-B | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + banding; rubrik; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 14 L vs 24 L; pasti berbeda | ACCURACY_FIRST |
+| RT-WHOLE-A | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + banding; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 24 cm vs 40 cm, masing-masing 1/4; whole berbeda → bagian absolut berbeda | ACCURACY_FIRST |
+| RT-WHOLE-B | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + banding; rubrik; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | kapasitas tidak diketahui → volume absolut tidak dapat ditentukan | ACCURACY_FIRST |
 | RT-VIS-A | S-RETEST §11 | EQUIV-VISUAL / N/A—core | V03 | identifikasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 3/9=1/3 pada grid baru | ACCURACY_FIRST |
 | RT-VIS-B | S-RETEST §11 | EQUIV-VISUAL / N/A—core | V03 | identifikasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 4/12=1/3 pada susunan titik baru | ACCURACY_FIRST |
 | RT-NL-A | S-RETEST §11 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 7/20 dan 14/40 berada pada titik yang sama; tidak perlu mengubahnya menjadi desimal perseratusan | ACCURACY_FIRST |
@@ -764,6 +765,14 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | CTX-01 | S01 §12 | EQUAL-WHOLE / N/A—core | V09 | evaluasi kecukupan data; rubrik; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | tanpa ukuran whole, panjang absolut tidak dapat ditentukan | GUIDED_TIMING |
 | CTX-02 | S01 §12 | EQUAL-WHOLE / N/A—core | V04/V09 | konteks + hitung; kunci/rubrik; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 10 cm dan 16 cm; pasti berbeda | GUIDED_TIMING |
 | CTX-03 | S01 §12 | EQUIV-JUSTIFY / N/A—core | none | banding + alasan; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 3/10 m=9/30 m; panjang sama | GUIDED_TIMING |
+| S02-01 | S02 §12.1 | FRAC-MEANING / N/A—core | none | terstruktur; AUTO_KEY | KNOWING | ERR-NOTATION | 6/13; penyebut 13 seluruh bagian sama besar | ACCURACY_FIRST |
+| S02-02 | S02 §12.1 | EQUAL-WHOLE / N/A—core | none | perbandingan kualitatif; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | kertas 35 cm memiliki arsiran lebih panjang pada proporsi sama | ACCURACY_FIRST |
+| S02-03 | S02 §12.1 | EQUIV-VISUAL / N/A—core | none | model visual + alasan; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 5/12=10/24 pada whole sama | ACCURACY_FIRST |
+| S02-04 | S02 §12.1 | EQUIV-NUMBERLINE / N/A—core | none | penempatan + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 2/7 dan 4/14 pada titik sama | ACCURACY_FIRST |
+| S02-05 | S02 §12.1 | EQUIV-RULE / N/A—core | none | isian + proses; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 3/11→12/44; faktor ×4 | ACCURACY_FIRST |
+| S02-06 | S02 §12.1 | SIMPLIFY / N/A—core | none | isian + proses; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 16/24→2/3 melalui ÷2 tiga kali | ACCURACY_FIRST |
+| S02-07 | S02 §12.1 | EQUIV-JUSTIFY / N/A—core | none | uraian + bukti; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 4/9=12/27; faktor ×3 | ACCURACY_FIRST |
+| S02-08 | S02 §12.1 | TKA-MODEL / N/A—core | none | kecukupan data + alasan; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | whole tidak diketahui → volume absolut tidak dapat ditentukan | ACCURACY_FIRST |
 
 *Level kognitif adalah pemetaan awal, bukan klasifikasi resmi atau hasil review independen. `NOT_MAPPED` digunakan untuk probe prasyarat S00 yang tidak dimaksudkan sebagai item TKA.*
 
