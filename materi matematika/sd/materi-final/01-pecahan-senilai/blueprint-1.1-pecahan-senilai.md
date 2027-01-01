@@ -487,7 +487,7 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | FT-04 | EQUIV-NUMBERLINE | APPLYING | Pada garis 0–1, tandai 5/10 dan 1/2; jelaskan relasinya | Interaktif + alasan | Titik sama pada 0,5 |
 | FT-05 | EQUIV-RULE | APPLYING | Lengkapi 7/10 = ?/50 dan tunjukkan transformasi | Isian + proses | 35; ×5 atas dan bawah |
 | FT-06 | EQUIV-RULE | APPLYING | Bentuk pecahan senilai dengan 5/11 menggunakan faktor 4 | Isian + proses | 20/44 |
-| FT-07 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian + alasan; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 12/16=3/4; bagi 4 | TKA_TIMED |
+| FT-07 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | konstruksi bentuk paling sederhana + justifikasi; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | Dari tiga representasi yang menunjukkan 6/8, 9/12, dan 12/16, konstruksi bentuk paling sederhana 3/4 dan jelaskan bahwa 3 dan 4 tidak memiliki faktor persekutuan selain 1 | TKA_TIMED |
 | FT-08 | SIMPLIFY | APPLYING | Apakah 24/36 sudah paling sederhana? Jika tidak, sederhanakan dan tunjukkan satu rute bertahap | Isian numerik + alasan | Tidak; contoh rute 24/36 → 12/18 → 6/9 → 2/3; bagi berturut-turut dengan 2, 2, lalu 3. FPB(2,3)=1. Terima cara ringkas lain hanya jika faktor tersebut telah diajarkan dan dijelaskan. |
 | FT-09 | EQUIV-JUSTIFY | REASONING | Murid menyatakan 4/10 = 8/20 karena atas dan bawah dikali 2. Nilai klaim | Uraian singkat | Klaim benar; transformasi faktor sama |
 | FT-10 | EQUIV-JUSTIFY | REASONING | Apakah 2/3 dan 3/5 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 2×5=10 sedangkan 3×3=9, sehingga hasil kali silang tidak sama. Terima metode pembuktian sah lain yang menunjukkan kedua nilai berbeda. |
@@ -738,7 +738,7 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | FT-04 | S-FINAL §10 | EQUIV-NUMBERLINE / N/A—core | V06 | interaktif + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | Pada garis 0–1 berinterval persepuluhan, tempatkan 5/10 dan beri label pecahan lain yang tepat pada titik itu; titik tengah bernilai 1/2 | TKA_TIMED |
 | FT-05 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 7/10=35/50; faktor ×5 | TKA_TIMED |
 | FT-06 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 5/11=20/44; faktor ×4 | TKA_TIMED |
-| FT-07 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian + alasan; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 12/16=3/4; bagi 4 | TKA_TIMED |
+| FT-07 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | konstruksi bentuk paling sederhana + justifikasi; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | Konstruksi 3/4 sebagai bentuk paling sederhana yang setara dengan 6/8, 9/12, dan 12/16; jelaskan faktor persekutuan habis | TKA_TIMED |
 | FT-08 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian numerik + alasan; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 24/36=2/3; rute bertahap 12/18 → 6/9 → 2/3 dengan pembagi 2, 2, lalu 3; FPB hasil 1 | TKA_TIMED |
 | FT-09 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian singkat; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | menilai klaim 4/10=8/20 dan faktor ×2 | TKA_TIMED |
 | FT-10 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian terstruktur; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | membuktikan 2/3≠3/5; hasil kali silang 10≠9 | TKA_TIMED |
