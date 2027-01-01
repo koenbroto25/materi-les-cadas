@@ -712,7 +712,7 @@ flowchart TD
 
 ## 16. Status approval dan keputusan review
 
-- **Approval status:** CHANGES_REQUESTED — human approval received; AI audit found substantive design gaps.
+- **Approval status:** REVISED AFTER AI AUDIT — v0.4 contains substantive corrections and awaits owner reapproval; production remains locked.
 - Balasan eksplisit pemilik materi **“approved”** berarti blueprint ini disetujui dan status berubah menjadi `APPROVED`.
 - Tidak diperlukan formulir atau rincian administratif tambahan untuk persetujuan manusia.
 - Audit khusus AI dilakukan sebagai tahap pemeriksaan terpisah setelah persetujuan manusia.
@@ -886,7 +886,7 @@ Bagian ini menjadi spesifikasi kanonis. Bila §5, §6, §14, §17, atau tabel/fl
 | S00 | Pretest prasyarat | HTML mandiri | Wajib semua murid | Profil kesiapan per Prerequisite ID |
 | SP1 | Penguatan makna pecahan | HTML mandiri | Kondisional | PRE-FRAC-01, PRE-FRAC-02 |
 | SP2 | Penguatan operasi dasar | HTML mandiri | Kondisional | PRE-NUM-01, PRE-NUM-02; PRE-NUM-03 bila diperlukan |
-| S01 | Full HTML inti | Satu HTML utuh | Wajib semua murid | SD01-EQUAL-WHOLE, SD01-EQUIV-VISUAL, SD01-EQUIV-NUMBERLINE, SD01-EQUIV-RULE, SD01-SIMPLIFY, SD01-EQUIV-JUSTIFY |
+| S01 | Full HTML inti | Satu HTML utuh | Wajib semua murid | SD01-FRAC-MEANING, SD01-EQUAL-WHOLE, SD01-EQUIV-VISUAL, SD01-EQUIV-NUMBERLINE, SD01-EQUIV-RULE, SD01-SIMPLIFY, SD01-EQUIV-JUSTIFY |
 | S02 | Latihan mandiri/penguatan | Satu sesi HTML atau H5P per artefak | Sesuai aturan latihan/assignment | Variasi seluruh skill inti |
 | S-FINAL | Final test bab | Sesi asesmen tersendiri | Wajib | Sampel semua skill target |
 | S-REMED | Remediasi spesifik | Sesi/aktivitas sesuai gap | Kondisional | Skill/error code yang belum lulus |
