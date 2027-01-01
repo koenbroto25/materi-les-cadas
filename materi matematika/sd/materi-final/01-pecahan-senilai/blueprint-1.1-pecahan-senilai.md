@@ -1,10 +1,10 @@
 # Blueprint Khusus — 1.1 Pecahan Senilai
 
-- **Status approval:** REVISED AFTER AI AUDIT — v0.6; menunggu review/persetujuan ulang pemilik. Produksi tetap terkunci.
+- **Status approval:** REVISED AFTER INTERNAL AUDIT — v0.7; menunggu review/persetujuan ulang pemilik. Produksi tetap terkunci.
 - **Catatan otoritas:** §17 adalah kontrak operasional peta sesi dan routing; §19 mengunci identitas/evidence; §20 mengunci kontrak TKA, coverage matrix, timing, dan traceability. Ketiganya wajib konsisten.
 - **Status produksi:** TERKUNCI. Developer dilarang membuat dokumen turunan, naskah/storyboard terpisah, bank soal terpisah, visual brief terpisah, H5P, HTML, manifest, atau artefak produksi sebelum pemilik memberikan approval eksplisit terhadap versi blueprint ini.
-- **Status:** Blueprint desain v0.6 hasil audit dan revisi AI; belum disetujui ulang pemilik dan belum menjadi HTML/video/H5P.
-- **Versi:** 0.6
+- **Status:** Blueprint desain v0.7 hasil finalisasi temuan audit internal; belum disetujui ulang pemilik dan belum menjadi HTML/video/H5P.
+- **Versi:** 0.7
 - **Tanggal:** 1 Januari 2027
 - **Jenjang:** SD/MI — persiapan TKA Matematika.
 - **Material ID:** SD-01
@@ -736,123 +736,110 @@ Checklist review blueprint:
 
 ## 17. Peta sesi kanonis — artefak mandiri dan routing oleh LMS
 
-Bagian ini adalah kontrak implementasi sesi. Ia menggantikan seluruh peta/flowchart lama yang menempatkan S00 sebagai Welcome atau S01 sebagai diagnostik. Peta latihan pada bagian latihan tetap berlaku; bagian ini menetapkan hubungan antarsesi dan bentuk artefak.
+Bagian ini adalah kontrak implementasi sesi. Ia menggantikan seluruh peta/flowchart lama yang menempatkan S00 sebagai Welcome atau S01 sebagai diagnostik. §17.6 adalah satu-satunya flowchart S01 yang kanonis; §19.4 hanya ringkasan naratif.
 
 ### 17.1 Peta sesi dan kontrak artefak
 
 | Session ID | Fungsi | Bentuk artefak | Status | Input/launch context | Output/evidence | Pemilik keputusan |
 |---|---|---|---|---|---|---|
-| S00 | Pretest prasyarat saja | Tepat 1 HTML mandiri | Wajib semua murid | chapter_id, session_id, attempt_id, item set/version, learner context | Respons enam butir, item outcome, evidence per Prerequisite ID/Skill ID, error code, completion | HTML mengumpulkan; LMS menilai profil dan routing |
-| SP1 | Penguatan makna dan notasi pecahan | 1 HTML mandiri | Kondisional | Gap PRE-FRAC-01/PRE-FRAC-02 dan konteks learner | Checkpoint, respons, evidence prasyarat, error code, status sesi | HTML mengumpulkan; LMS mengevaluasi prasyarat tersisa |
-| SP2 | Penguatan perkalian dan pembagian dasar | 1 HTML mandiri | Kondisional | Gap PRE-NUM-01/PRE-NUM-02; PRE-NUM-03 hanya bila diputuskan relevan | Checkpoint, respons, evidence prasyarat, error code, status sesi | HTML mengumpulkan; LMS mengevaluasi prasyarat tersisa |
-| S01 | Full HTML pembelajaran inti | Tepat 1 HTML utuh | Wajib semua murid | Chapter/session context dan readiness status dari LMS | Checkpoint dan evidence per Skill ID, completion, error code | HTML mengumpulkan; LMS menyimpan progress/mastery lintas sesi |
+| S00 | Pretest prasyarat: enam item dasar + probe adaptif terpicu | Tepat 1 HTML mandiri | Wajib semua murid | chapter_id, session_id, attempt_id, item set/version, learner context | Respons enam item dasar; probe_id bila dipicu; evidence per Prerequisite/Skill ID; error code; completion | HTML mengumpulkan; LMS menilai profil dan routing |
+| SP1 | Penguatan makna dan notasi pecahan | 1 HTML mandiri | Kondisional | Gap PRE-FRAC-01/02 yang terkonfirmasi | Checkpoint, respons, evidence, error code, cycle count, terminal state | HTML mengumpulkan; LMS mengevaluasi |
+| SP2 | Penguatan perkalian dan pembagian dasar | 1 HTML mandiri | Kondisional | Gap PRE-NUM-01/02 yang terkonfirmasi; PRE-NUM-03 bukan gerbang otomatis | Checkpoint, respons, evidence, error code, cycle count, terminal state | HTML mengumpulkan; LMS mengevaluasi |
+| S01 | Full HTML pembelajaran inti | Tepat 1 HTML utuh | Wajib semua murid | Chapter/session context dan readiness status dari LMS | Checkpoint/evidence per Skill ID, completion, error code, segmen terakhir | HTML mengumpulkan; LMS menyimpan progress/mastery |
 | S02 | Latihan mandiri/penguatan | Satu HTML atau H5P per artefak sesi | Sesuai peta latihan/assignment | Skill target, assignment, attempt context | Respons, skor bila relevan, evidence, completion | LMS mengatur assignment dan menyimpan evidence |
-| S-FINAL | Final test bab | Sesi asesmen tersendiri | Wajib | Blueprint/item set version dan attempt context | Respons, skor/rubrik, evidence semua skill target dan transfer | LMS menghitung hasil sesuai rubrik |
-| S-REMED | Remediasi spesifik | Aktivitas/artefak sesuai gap | Kondisional | Skill ID + error code + evidence gap | Evidence perbaikan dan status aktivitas | LMS menentukan target; HTML/aktivitas mengumpulkan |
-| S-RETEST | Retest paralel | Sesi asesmen tersendiri atau bagian terkontrol S-REMED | Kondisional | Skill yang diremediasi dan item paralel | Evidence baru, histori attempt, hasil retest | LMS menentukan status berikutnya |
+| S-FINAL | Final test bab termasuk transfer | Sesi asesmen tersendiri | Wajib | Blueprint/item set version dan attempt context | Respons, skor/rubrik, evidence semua skill target dan transfer | LMS menghitung hasil sesuai rubrik |
+| S-REMED | Remediasi spesifik | Aktivitas/artefak sesuai gap | Kondisional | Skill ID + error code + evidence gap | Evidence perbaikan dan status aktivitas | LMS menentukan target |
+| S-RETEST | Retest paralel | Sesi asesmen tersendiri atau bagian terkontrol S-REMED | Kondisional | Skill diremediasi dan item paralel | Evidence baru dan histori attempt | LMS menentukan status berikutnya |
 
-**Batas artefak yang wajib dipatuhi**
-1. S00 adalah satu HTML mandiri yang hanya mengukur kesiapan prasyarat. Tidak ada materi ajar Pecahan Senilai di dalamnya dan tidak ada segmen Welcome/Misi.
-2. S00 tidak menentukan routing sendiri. S00 mengirim evidence; LMS mengklasifikasi kesiapan per prasyarat/skill dan memilih sesi berikutnya.
-3. SP1 dan SP2 adalah dua HTML mandiri yang berbeda. LMS hanya membuka sesi yang relevan dengan gap. Jika kedua gap muncul, urutan default adalah SP1 lalu SP2.
-4. S01 adalah satu Full HTML utuh dan wajib untuk semua murid. Segmen pembuka/Welcome berada di dalam S01. S01 bukan kumpulan HTML kecil dan bukan sembilan Session ID.
-5. Setiap artefak mandiri mempunyai manifest entry, versi, launch context, event/evidence contract, flowchart, dan kondisi selesai.
-6. Session completion tidak sama dengan mastery bab. LMS menggabungkan evidence lintas sesi; satu hasil S00 atau satu checkpoint tidak menetapkan mastery final.
+**Batas artefak**
+1. S00 adalah satu HTML diagnostik. Enam item dasar selalu tersedia; probe adaptif bukan bagian dari enam item dasar dan hanya muncul sesuai trigger.
+2. S00 tidak memutus routing. LMS mengklasifikasi evidence per skill dan memilih sesi.
+3. SP1/SP2 adalah dua HTML mandiri; hanya gap terkait yang memicu sesi. Jika keduanya terbukti, urutan default SP1 lalu SP2.
+4. S01 adalah satu Full HTML wajib semua murid. Welcome/orientasi adalah segmen internal, bukan file/session tersendiri.
+5. Setiap artefak mandiri mempunyai manifest entry, versi, launch context, event/evidence contract, flowchart, batas attempt/cycle, terminal state, dan kondisi selesai.
+6. Session completion tidak sama dengan mastery bab. LMS menggabungkan evidence lintas sesi.
 
 ### 17.2 S00 — Pretest prasyarat
 
-**Status:** wajib semua murid. **Artefak:** tepat satu HTML mandiri. **Fungsi:** diagnostik saja.
+**Status:** wajib semua murid. **Artefak:** tepat satu HTML mandiri. **Fungsi:** diagnostik prasyarat saja.
 
-S00 memuat enam butir diagnostik yang sudah dipetakan pada §19.2:
+**Enam item dasar (fixed baseline):**
 - PRE-01A dan PRE-01B: makna pecahan serta kebutuhan keseluruhan setara → SP1 bila gap terkonfirmasi.
 - PRE-02A dan PRE-02B: pembilang, penyebut, dan representasi → SP1 bila gap terkonfirmasi.
 - PRE-03: perkalian dasar → SP2 bila gap terkonfirmasi.
 - PRE-04: pembagian dasar → SP2 bila gap terkonfirmasi.
 
-**Urutan internal HTML S00**
-1. Memuat identitas sesi dan versi item dari launch context LMS.
-2. Menampilkan instruksi singkat bahwa ini pemeriksaan kesiapan, bukan pembelajaran/ujian penguasaan bab.
-3. Menampilkan enam butir diagnostik sesuai urutan atau urutan acak yang ditetapkan item set.
-4. Memvalidasi respons: benar, salah, kosong, tidak lengkap, atau tidak valid.
-5. Menyimpan respons dan attempt tanpa menghapus histori.
-6. Mengirim respons/evidence per Item ID, Prerequisite ID, dan Skill ID ke LMS.
-7. Menampilkan penutup netral bahwa hasil kesiapan sedang diproses; tidak menampilkan keputusan routing yang dibuat di sisi HTML.
+**Probe adaptif operasi (tambahan, bukan item dasar):**
+- PRE-03 salah/tidak meyakinkan → tampilkan PROBE-NUM-01A dan PROBE-NUM-01B, dua item baru yang menguji skill perkalian yang sama.
+- PRE-04 salah/tidak meyakinkan → tampilkan PROBE-NUM-02A dan PROBE-NUM-02B, dua item baru yang menguji skill pembagian yang sama.
+- Probe untuk PRE-03 dan PRE-04 independen; jika keduanya terpicu, keduanya dapat ditampilkan.
+- Maksimum S00 adalah 10 item yang ditampilkan: enam item dasar + maksimal empat probe. PRE-NUM-03 tidak memicu probe; faktor persekutuan tetap prasyarat penguat.
+- Satu probe hanya dikerjakan satu kali. Tidak ada retry item identik; gangguan teknis boleh resume attempt yang sama tanpa menggandakan evidence.
+- Dua probe benar dan konsisten memberi bukti awal skill memadai. Salah/kosong/tidak valid/bertentangan → gap atau insufficient_evidence sesuai rubrik; jangan auto-pass.
+- Jika probe tidak dapat mengklasifikasi skill, status NEEDS_REVIEW. Jangan menambah probe tanpa batas.
 
-**Output wajib:** attempt_id, item_id, response, outcome, prerequisite_id, skill_id, error_code bila ada, artifact_version, completion state. LMS menghitung status SIAP/HAMPIR SIAP/PERLU PEMATANGAN/NEEDS_REVIEW.
+**Urutan internal HTML S00:** memuat launch context; instruksi diagnostik; enam item dasar; validasi respons; probe sesuai trigger; simpan attempt; kirim evidence per Item/Probe ID, Prerequisite ID, dan Skill ID; tampilkan penutup netral. Routing lintas sesi tetap milik LMS.
+
+**Output wajib:** attempt_id, item_id/probe_id, response, outcome, prerequisite_id, skill_id, error_code bila ada, artifact_version, completion_state.
 
 ### 17.3 Routing LMS setelah S00
 
-| Hasil diagnosis | Routing | Ketentuan |
-|---|---|---|
-| Semua prasyarat kritis siap | S00 → S01 | SP1 dan SP2 dilewati |
-| Gap makna/notasi pecahan saja | S00 → SP1 → evaluasi LMS → S01 | SP2 tidak dibuka |
-| Gap operasi dasar saja | S00 → SP2 → evaluasi LMS → S01 | SP1 tidak dibuka |
-| Gap makna/notasi dan operasi | S00 → SP1 → SP2 → evaluasi LMS → S01 | Jalankan urutan SP1 kemudian SP2 |
-| Evidence tidak cukup/bertentangan | S00 → probe/review/NEEDS_REVIEW | Tidak auto-pass atau auto-fail; keputusan ditangani sesuai kebijakan guru/LMS |
+| Status readiness | Evidence/gap | Routing LMS | Fallback |
+|---|---|---|---|
+| SIAP | Tidak ada gap kritis; evidence memadai dan konsisten | S00 → S01 | Bila ada konflik evidence, ubah ke NEEDS_REVIEW |
+| SIAP | Gap/probe menunjukkan gap | NEEDS_REVIEW; jangan ikuti status SIAP | Rekonsiliasi evidence; SP hanya setelah gap terkonfirmasi |
+| HAMPIR SIAP | Gap konseptual/notasi saja | S00 → SP1 → evaluasi LMS → S01 bila terpenuhi | Siklus dukungan berakhir → NEEDS_REVIEW |
+| HAMPIR SIAP | Gap operasi saja | S00 → SP2 → evaluasi LMS → S01 bila terpenuhi | Siklus dukungan berakhir → NEEDS_REVIEW |
+| HAMPIR SIAP / PERLU PEMATANGAN | Kedua gap terkonfirmasi | S00 → SP1 → SP2 → evaluasi LMS → S01 bila terpenuhi | Setelah tiap SP, hitung ulang gap |
+| PERLU PEMATANGAN | Hanya satu gap terkonfirmasi | SP yang sesuai saja, lalu evaluasi LMS | Status tidak memaksa SP lain |
+| HAMPIR SIAP / PERLU PEMATANGAN | Tidak ada gap yang dapat diidentifikasi | Probe alternatif/review; jangan auto-pass | NEEDS_REVIEW bila tetap tidak jelas |
+| NEEDS_REVIEW | Evidence tidak cukup/bertentangan/tidak valid | Tahan unlock S01; review/probe alternatif | Hanya keputusan guru/LMS terdokumentasi yang dapat menyelesaikan status |
 
-Aturan:
-- Semua murid wajib menyelesaikan S01, termasuk murid dengan status SIAP.
-- SP1/SP2 hanya diberikan untuk gap terkait, bukan sebagai urutan wajib bagi semua murid.
-- Sesudah setiap SP, LMS mengevaluasi evidence baru dan menentukan apakah prasyarat terpenuhi atau masih perlu dukungan terarah.
-- Bila gap SP1 belum selesai, jangan otomatis melanjutkan ke SP2 kecuali gap operasi juga terdeteksi; keputusan tetap berdasarkan profil gap.
-- Tidak boleh ada retry identik tanpa batas. Setelah batas dukungan yang ditetapkan, gunakan probe alternatif atau NEEDS_REVIEW.
-- Setelah prasyarat kritis terpenuhi atau review diselesaikan, LMS membuka S01.
+**Invariant:** semua murid wajib menyelesaikan S01; SP1/SP2 hanya untuk gap yang terbukti; LMS menghitung ulang status/gap setelah setiap SP; tidak ada retry identik tanpa batas. S01 dibuka setelah prasyarat kritis terpenuhi atau keputusan guru atas NEEDS_REVIEW dicatat dan mengizinkan kelanjutan. Override wajib menyimpan reviewer, alasan, timestamp, dan policy/rule version.
 
 ### 17.4 SP1 — HTML penguatan makna dan notasi pecahan
 
 **Status:** kondisional. **Artefak:** satu HTML mandiri. **Pemicu:** gap terkonfirmasi pada PRE-FRAC-01 dan/atau PRE-FRAC-02.
 
-Cakupan minimum:
-1. Satu keseluruhan dan bagian yang sama besar.
-2. Makna pembilang dan penyebut.
-3. Membaca/mencocokkan notasi pecahan dengan model gambar.
-4. Mengapa keseluruhan pembanding harus setara.
-5. Praktik bertahap dengan representasi visual.
-6. Checkpoint konfirmasi untuk setiap gap yang dipicu.
-7. Ringkasan dan pengiriman evidence ke LMS.
+Cakupan: satu keseluruhan dan bagian sama besar; makna pembilang/penyebut; notasi dan model gambar; kebutuhan keseluruhan pembanding setara; praktik visual; checkpoint per gap; ringkasan dan evidence ke LMS.
 
-SP1 tidak mengajarkan prosedur membuat pecahan senilai sebagai materi inti. Materi inti tersebut berada di S01. SP1 berakhir ketika evidence prasyarat yang ditargetkan memadai atau status NEEDS_REVIEW/fallback ditetapkan LMS.
+**Batas/terminal state:** satu instructional cycle berisi pengajaran terarah, latihan, dan satu item konfirmasi baru per skill gap. Maksimum dua instructional cycle per skill dalam satu assignment SP1. Cycle kedua wajib memakai contoh/representasi berbeda. Setelah cycle kedua masih gagal atau evidence tidak dapat dinilai, kirim needs_review ke LMS dan hentikan loop. Gangguan teknis boleh resume attempt yang sama, bukan cycle baru.
 
-**Flowchart SP1**
+**Flowchart SP1 kanonis**
 ~~~mermaid
 flowchart TD
  A["LMS launch SP1 dengan gap PRE-FRAC"] --> B["HTML SP1 mandiri dimuat"]
- B --> C["Penguatan keseluruhan dan bagian sama besar"]
- C --> D["Penguatan pembilang/penyebut dan notasi"]
- D --> E["Latihan visual terarah"]
- E --> F["Checkpoint per Prerequisite ID"]
- F --> G["Kirim evidence dan error code ke LMS"]
- G --> H{"LMS: gap SP1 terpenuhi?"}
- H -->|"Ya"| I["LMS evaluasi gap lain dan buka S01 bila siap"]
- H -->|"Tidak"| J["LMS pilih probe/dukungan alternatif atau NEEDS_REVIEW"]
+ B --> C["Cycle: penguatan konsep/notasi + latihan"]
+ C --> D["Checkpoint baru per Prerequisite ID"]
+ D --> E["Kirim evidence dan cycle_count ke LMS"]
+ E --> F{"Gap SP1 terpenuhi?"}
+ F -->|"Ya"| G["LMS evaluasi gap lain; S01 bila siap"]
+ F -->|"Tidak dan cycle_count < 2"| H["Cycle berikutnya dengan representasi berbeda"]
+ H --> C
+ F -->|"Tidak setelah 2 cycle / evidence invalid"| I["needs_review; stop SP1 dan minta dukungan guru"]
 ~~~
 
 ### 17.5 SP2 — HTML penguatan operasi dasar
 
 **Status:** kondisional. **Artefak:** satu HTML mandiri. **Pemicu:** gap terkonfirmasi pada PRE-NUM-01 dan/atau PRE-NUM-02; PRE-NUM-03 hanya bila bukti menunjukkan faktor persekutuan diperlukan.
 
-Cakupan minimum:
-1. Makna dan fakta perkalian yang diperlukan.
-2. Makna dan fakta pembagian yang diperlukan.
-3. Hubungan perkalian-pembagian sebagai operasi terkait.
-4. Latihan hitung dengan angka yang sesuai kebutuhan bab.
-5. Checkpoint konfirmasi pada operasi yang gagal di S00.
-6. Ringkasan dan pengiriman evidence ke LMS.
+Cakupan: makna/fakta perkalian; makna/fakta pembagian; hubungan operasi; latihan hitung; checkpoint pada operasi yang gagal; ringkasan dan evidence ke LMS.
 
-SP2 tidak mengajarkan keseluruhan materi pecahan senilai atau menggantikan S01. SP2 berakhir ketika evidence prasyarat yang ditargetkan memadai atau status NEEDS_REVIEW/fallback ditetapkan LMS.
+**Batas/terminal state:** satu instructional cycle berisi pengajaran terarah, latihan, dan satu item konfirmasi baru per skill gap. Maksimum dua instructional cycle per skill dalam satu assignment SP2. Cycle kedua memakai angka/representasi berbeda. Setelah dua cycle masih gagal atau evidence tidak dapat dinilai, kirim needs_review ke LMS dan hentikan loop. Gangguan teknis boleh resume attempt yang sama, bukan cycle baru.
 
-**Flowchart SP2**
+**Flowchart SP2 kanonis**
 ~~~mermaid
 flowchart TD
  A["LMS launch SP2 dengan gap PRE-NUM"] --> B["HTML SP2 mandiri dimuat"]
- B --> C["Penguatan perkalian dasar"]
- C --> D["Penguatan pembagian dasar"]
- D --> E["Latihan operasi terarah"]
- E --> F["Checkpoint per Prerequisite ID"]
- F --> G["Kirim evidence dan error code ke LMS"]
- G --> H{"LMS: gap SP2 terpenuhi?"}
- H -->|"Ya"| I["LMS evaluasi gap lain dan buka S01 bila siap"]
- H -->|"Tidak"| J["LMS pilih probe/dukungan alternatif atau NEEDS_REVIEW"]
+ B --> C["Pilih skill operasi yang gagal"]
+ C --> D["Cycle: contoh + latihan terarah"]
+ D --> E["Checkpoint baru untuk skill tersebut"]
+ E --> F["Kirim evidence dan cycle_count ke LMS"]
+ F --> G{"Gap SP2 terpenuhi?"}
+ G -->|"Ya"| H["LMS evaluasi gap lain; S01 bila siap"]
+ G -->|"Tidak dan cycle_count < 2"| I["Cycle berikutnya dengan angka/model berbeda"]
+ I --> D
+ G -->|"Tidak setelah 2 cycle / evidence invalid"| J["needs_review; stop SP2 dan minta dukungan guru"]
 ~~~
 
 ### 17.6 S01 — Full HTML pembelajaran inti
@@ -863,7 +850,7 @@ Satu HTML S01 memuat sembilan segmen internal berikut. Segmen adalah scene/secti
 
 | Urutan | Segmen internal S01 | Cakupan dan evidence |
 |---:|---|---|
-| 1 | Orientasi dan tantangan pembuka | Misi Laboratorium Pecahan; prediksi apakah 1/2 dan 2/4 senilai; aktivasi pengetahuan awal |
+| 1 | Orientasi dan tantangan pembuka | Misi Laboratorium Pecahan; prediksi 1/2 dan 2/4; aktivasi pengetahuan awal |
 | 2 | Konsep pecahan senilai | Nilai sama walau bentuk/notasi berbeda; keseluruhan dan bagian sama besar |
 | 3 | Model visual/pita pecahan | Membandingkan arsiran pada keseluruhan setara; membangun pasangan senilai |
 | 4 | Garis bilangan | Menunjukkan pecahan senilai pada posisi yang sama |
@@ -873,14 +860,16 @@ Satu HTML S01 memuat sembilan segmen internal berikut. Segmen adalah scene/secti
 | 8 | Praktik terbimbing | Mengintegrasikan representasi, prosedur, Three-Step, hint, feedback, dan pengurangan bantuan |
 | 9 | Ringkasan dan refleksi | Menyimpulkan konsep/strategi, refleksi, dan mengirim evidence per Skill ID ke LMS |
 
-**Kontrak navigasi S01**
+**Kontrak navigasi dan checkpoint**
 - Semua sembilan segmen berada dalam satu HTML dan satu session attempt S01.
-- HTML boleh memakai navigasi internal, progress indicator, scene, modal, atau tab selama alur pedagogis tetap utuh dan progress/evidence tersimpan.
-- Checkpoint boleh muncul di beberapa segmen, tetapi setiap evidence diberi Item/Activity ID dan Skill ID.
-- S01 tidak boleh mengubah status readiness S00 atau memutus routing lintas sesi.
-- Setelah segmen 9, HTML mengirim evidence/completion ke LMS. LMS menentukan latihan berikutnya sesuai peta latihan dan assignment.
+- Navigasi internal diperbolehkan selama urutan pedagogis dan progress/evidence tetap terjaga.
+- Checkpoint memakai Item/Activity ID dan Skill ID. Satu respons benar tidak otomatis mengubah mastery lintas sesi.
+- Setiap checkpoint memiliki maksimal dua percobaan pada bentuk/item yang sama. Setelah dua kegagalan, tampilkan satu representasi alternatif dan satu checkpoint baru yang paralel.
+- Jika evidence tetap tidak memadai setelah checkpoint alternatif, tandai skill insufficient_evidence/needs_review, simpan terminal state, dan lanjutkan segmen S01 tanpa mengklaim mastery. LMS membuat follow-up guru/remediasi; jangan mengunci murid dalam loop.
+- Gangguan teknis mempertahankan attempt dan segmen terakhir; resume tidak dihitung sebagai retry pedagogis.
+- S01 tidak mengubah readiness S00 atau memutus routing lintas sesi. LMS menentukan mastery dan assignment berikutnya.
 
-**Flowchart S01**
+**Flowchart S01 kanonis — satu Full HTML, sembilan segmen internal**
 ~~~mermaid
 flowchart TD
  A["LMS launch satu HTML S01"] --> B["1. Orientasi dan tantangan pembuka"]
@@ -891,11 +880,20 @@ flowchart TD
  F --> G["6. Menyederhanakan pecahan"]
  G --> H["7. Analisis kesalahan"]
  H --> I["8. Praktik terbimbing dan feedback"]
- I --> J{"Evidence checkpoint memadai?"}
- J -->|"Belum"| K["Hint/representasi alternatif/praktik terarah"]
+ I --> J{"Checkpoint skill memadai?"}
+ J -->|"Ya"| L["Lanjut ke segmen berikutnya"]
+ J -->|"Tidak; attempt < 2"| K["Feedback spesifik dan latihan bentuk sama"]
  K --> I
- J -->|"Ya"| L["9. Ringkasan dan refleksi"]
- L --> M["Kirim evidence per Skill ID dan completion ke LMS"]
+ J -->|"Tidak setelah 2 attempt"| M["Satu representasi alternatif + item paralel baru"]
+ M --> N{"Evidence alternatif memadai?"}
+ N -->|"Ya"| L
+ N -->|"Tidak"| O["Tandai insufficient_evidence / needs_review; catat follow-up LMS"]
+ O --> L
+ L --> P{"Masih ada segmen?"}
+ P -->|"Ya"| Q["Lanjut segmen S01 berikutnya"]
+ Q --> I
+ P -->|"Tidak"| R["9. Ringkasan dan refleksi"]
+ R --> S["Kirim evidence, segmen terakhir, completion ke LMS"]
 ~~~
 
 ### 17.7 Batas tanggung jawab LMS dan HTML
@@ -905,26 +903,7 @@ flowchart TD
 - S00 tidak menentukan routing. SP1/SP2 tidak membuka sesi lain secara langsung. S01 tidak memutus mastery final.
 - S00, SP1, SP2, dan S01 adalah unit pemuatan terpisah; S01 sendiri tetap satu HTML yang berisi sembilan segmen internal.
 - Manifest harus mengikat Session ID ke artifact_id, artifact_version, format, required/conditional, prerequisites, launch contract, event/evidence schema, completion rule, dan next-session routing.
-- LMS memuat manifest ringan terlebih dahulu, kemudian hanya memuat artefak dan aset sesi yang diperlukan.
 - Event dan evidence harus idempotent atau memiliki attempt/event identifier agar retry jaringan tidak menggandakan attempt.
-- Guru dapat memberi aktivitas tambahan, tetapi aktivitas itu dicatat terpisah dan tidak mengubah identitas sesi kanonis.
-
-### 17.8 Checklist implementasi dan keputusan terbuka
-
-- [ ] S00 satu HTML diagnostik mandiri; enam butir; tidak ada welcome/pengajaran inti.
-- [ ] Routing empat status readiness dikerjakan LMS, bukan HTML.
-- [ ] SP1 satu HTML mandiri untuk gap makna/notasi.
-- [ ] SP2 satu HTML mandiri untuk gap operasi dasar.
-- [ ] Jalur SP1 saja, SP2 saja, SP1→SP2, dan langsung S01 dijelaskan dan diuji.
-- [ ] S01 satu HTML utuh yang berisi tepat sembilan kelompok segmen internal di atas.
-- [ ] Welcome/orientasi berada di segmen 1 S01, bukan S00.
-- [ ] Setiap sesi mempunyai manifest, flowchart, input, output/evidence, versi, dan exit condition.
-- [ ] Tidak ada konflik Session ID antara peta sesi, peta latihan, flowchart, dan manifest.
-- [ ] Ambang per skill, probe konfirmasi, dan aturan NEEDS_REVIEW divalidasi guru sebelum produksi.
-- [ ] Blueprint tetap menunggu review/approval pemilik; revisi arsitektur ini tidak mengizinkan produksi.
-
-
----
 
 ## 18. Acuan audit AI
 
@@ -954,7 +933,7 @@ Bagian ini menjadi spesifikasi kanonis untuk identitas Session ID, kompetensi, e
 
 ### 19.2 Peta pretest per kompetensi
 
-S00 diagnostik, bukan tes penguasaan materi inti. Enam butir berikut rancangan baru dan wajib ditelaah guru sebelum produksi.
+S00 diagnostik, bukan tes penguasaan materi inti. Enam butir berikut adalah baseline tetap; probe adaptif terpisah dan tidak mengubah jumlah item dasar.
 
 | Item ID | Prerequisite ID | Skill ID | Bentuk butir dan tugas | Kunci/indikator | Rute gap |
 |---|---|---|---|---|---|
@@ -962,18 +941,20 @@ S00 diagnostik, bukan tes penguasaan materi inti. Enam butir berikut rancangan b
 | PRE-01B | PRE-FRAC-01 | SD01-EQUAL-WHOLE | Bandingkan dua gambar; apakah arsiran dapat dibandingkan langsung bila keseluruhan berbeda ukuran? | Menyatakan perlu keseluruhan setara | SP1 |
 | PRE-02A | PRE-FRAC-02 | SD01-FRAC-MEANING | Pada 3/5, identifikasi pembilang/penyebut dan maknanya | 3 bagian diperhatikan; 5 jumlah bagian sama besar | SP1 |
 | PRE-02B | PRE-FRAC-02 | SD01-FRAC-MEANING | Cocokkan 2/4 dengan representasi empat bagian sama besar, dua dipilih | Representasi tepat | SP1 |
-| PRE-03 | PRE-NUM-01 | SD01-EQUIV-RULE | Hitung 2×3 dan 5×3 | 6 dan 15 | SP2 |
-| PRE-04 | PRE-NUM-02 | SD01-SIMPLIFY | Hitung 12÷4 dan 20÷4 | 3 dan 5 | SP2 |
+| PRE-03 | PRE-NUM-01 | SD01-EQUIV-RULE | Hitung 2×3 dan 5×3 | 6 dan 15 | SP2 bila gagal setelah probe |
+| PRE-04 | PRE-NUM-02 | SD01-SIMPLIFY | Hitung 12÷4 dan 20÷4 | 3 dan 5 | SP2 bila gagal setelah probe |
 
-PRE-NUM-03 (faktor persekutuan) adalah prasyarat penguat, bukan gerbang otomatis; ukur melalui checkpoint S01/S02 bila diperlukan. Satu respons numerik PRE-03/PRE-04 hanya indikasi awal; jika salah, berikan dua latihan konfirmasi sebelum menetapkan gap stabil. Jangan gunakan waktu pengerjaan sebagai kriteria lulus utama.
+**Probe adaptif operasi**
+| Probe ID | Trigger | Item/task | Aturan interpretasi |
+|---|---|---|---|
+| PROBE-NUM-01A | PRE-03 salah/tidak meyakinkan | Perkalian baru setara tuntutannya | Bukti pertama konfirmasi PRE-NUM-01 |
+| PROBE-NUM-01B | Setelah PROBE-NUM-01A | Perkalian baru dengan angka berbeda | Bukti kedua; dua bukti konsisten diperlukan untuk menyatakan stabil |
+| PROBE-NUM-02A | PRE-04 salah/tidak meyakinkan | Pembagian baru setara tuntutannya | Bukti pertama konfirmasi PRE-NUM-02 |
+| PROBE-NUM-02B | Setelah PROBE-NUM-02A | Pembagian baru dengan angka berbeda | Bukti kedua; dua bukti konsisten diperlukan untuk menyatakan stabil |
 
-**Aturan diagnostik:**
-- PRE-01A/B dan PRE-02A/B dinilai per skill; satu kesalahan memicu probe konfirmasi, bukan label permanen.
-- PRE-03/PRE-04 yang salah memicu latihan konfirmasi SP2.
-- Gap konsep/notasi → SP1; gap operasi → SP2; dua gap → SP1 lalu SP2.
-- Evidence tidak cukup → insufficient_evidence dan probe/review, bukan auto-pass atau auto-fail.
-- Kriteria per skill berbasis respons dan probe, bukan persentase total universal.
-- Pretest tidak menetapkan mastery bab atau nilai akhir.
+PRE-NUM-03 (faktor persekutuan) adalah prasyarat penguat, bukan gerbang otomatis; ukur melalui checkpoint S01/S02 bila diperlukan.
+
+**Aturan diagnostik:** enam item dasar selalu ditampilkan; probe hanya ditampilkan sesuai trigger; maksimum 10 item total. Probe dikerjakan satu kali per item dan tidak diulang identik. Resume teknis melanjutkan attempt sama. Dua probe benar/konsisten memberi bukti awal memadai. Probe salah/kosong/tidak valid/bertentangan mempertahankan gap atau insufficient_evidence. Gap konsep/notasi → SP1; gap operasi → SP2; dua gap → SP1 lalu SP2. Evidence tidak cukup/bertentangan → NEEDS_REVIEW/probe alternatif yang telah disetujui, bukan auto-pass/auto-fail.
 
 ### 19.3 Kontrak kompetensi, evidence, dan mastery
 
@@ -990,46 +971,13 @@ PRE-NUM-03 (faktor persekutuan) adalah prasyarat penguat, bukan gerbang otomatis
 
 Status evidence: not_assessed, insufficient_evidence, developing, demonstrated, needs_review. LMS menetapkan mastery lintas sesi. Satu checkpoint benar tidak otomatis menjadikan skill mastered. Kelulusan S01 berarti rangkaian inti selesai dan evidence checkpoint terpenuhi; mastery final menunggu S-FINAL/transfer.
 
-### 19.4 S01 Full HTML — satu sesi, beberapa segmen internal
+### 19.4 S01 Full HTML — ringkasan naratif (NON-CANONICAL OVERVIEW)
 
-Semua murid wajib menyelesaikan S01. Segmen berikut adalah scene internal, bukan Session ID terpisah:
-1. Orientasi “Laboratorium Pecahan” dan tantangan 1/2 dibanding 2/4.
-2. Makna keseluruhan, bagian sama besar, pembilang, penyebut.
-3. Model pita dan alasan keseluruhan harus sama.
-4. Pecahan senilai pada garis bilangan.
-5. Membuat pecahan senilai dengan faktor sama.
-6. Menyederhanakan dan memeriksa balik.
-7. Analisis kesalahan dan konteks hanya bila butir konteks lolos telaah.
-8. Praktik terbimbing terpadu dengan bantuan berkurang.
-9. Ringkasan, refleksi, dan pengiriman evidence.
+S01 adalah satu Full HTML wajib semua murid yang berisi sembilan segmen internal sebagaimana kontrak kanonis §17.6: orientasi/tantangan; konsep; model visual; garis bilangan; teknik pecahan senilai; penyederhanaan; analisis kesalahan; praktik terbimbing; ringkasan/refleksi.
 
-Three-Step untuk bab ini: SIAPKAN (keseluruhan, notasi, faktor), KERJAKAN (operasi sama pada pembilang dan penyebut), SELESAIKAN (tulis hasil dan periksa kesetaraan). Aktivitas visual tidak dipaksa memakai format soal cerita. Pada checkpoint S01, setelah dua percobaan identik tanpa kemajuan, tampilkan representasi alternatif atau bantuan guru; jangan membuat retry identik tanpa batas.
+Three-Step untuk bab ini: SIAPKAN (keseluruhan, notasi, faktor), KERJAKAN (operasi sama pada pembilang dan penyebut), SELESAIKAN (tulis hasil dan periksa kesetaraan). Aktivitas visual tidak dipaksa memakai format soal cerita.
 
-~~~mermaid
-flowchart TD
- A["LMS launch S01"] --> B["Orientasi dan tantangan 1/2 vs 2/4"]
- B --> C["Konsep: keseluruhan dan bagian sama besar"]
- C --> D["Checkpoint makna pecahan"]
- D --> E{"Bukti cukup?"}
- E -->|"Tidak"| F["Feedback + visual alternatif + probe"]
- F --> D
- E -->|"Ya"| G["Lab pita: bandingkan arsiran"]
- G --> H["Checkpoint representasi visual"]
- H --> I{"Model dan alasan tepat?"}
- I -->|"Tidak"| J["Hint keseluruhan/bagian + representasi alternatif"]
- J --> G
- I -->|"Ya"| K["Garis bilangan"]
- K --> L["Membuat pecahan senilai: faktor sama"]
- L --> M["Menyederhanakan dan memeriksa balik"]
- M --> N["Analisis kesalahan/konteks bila relevan"]
- N --> O["Praktik terpadu dengan bantuan berkurang"]
- O --> P{"Rubrik sesi terpenuhi?"}
- P -->|"Tidak"| Q["Feedback sesuai error code + ulang segmen"]
- Q --> O
- P -->|"Ya"| R["Ringkasan dan refleksi"]
- R --> S["Kirim evidence per Skill ID ke LMS"]
-~~~
-
+**Otoritas diagram:** bagian ini sengaja tidak memiliki flowchart. Satu-satunya flowchart implementasi S01 adalah §17.6. Jika ringkasan ini berbeda, §17.6 yang berlaku.
 
 ### 19.4A Peta video, naskah inti, dan checkpoint S01
 
@@ -1062,102 +1010,76 @@ Checkpoint: “Mengapa pembilang dan penyebut dibagi enam, bukan angka yang berb
 
 ### 19.5 Flowchart S00 dan sesi prasyarat
 
-**S00 Pretest**
+**S00 Pretest — enam item dasar dan probe adaptif**
 ~~~mermaid
 flowchart TD
- A["LMS launch S00"] --> B["Muat enam butir diagnostik"]
- B --> C["Murid menjawab"]
- C --> D["Validasi respons dan simpan attempt"]
- D --> E{"Masih ada butir?"}
- E -->|"Ya"| C
- E -->|"Tidak"| F["Kirim evidence per Prerequisite ID/Skill ID"]
- F --> G["LMS evaluasi evidence/probe"]
- G --> H{"Evidence cukup?"}
- H -->|"Tidak"| I["Probe konfirmasi/review guru"]
- H -->|"Ya"| J{"Kelompok prasyarat siap?"}
- I --> G
- J -->|"Semua siap"| K["Unlock S01"]
- J -->|"Gap konsep"| L["Unlock SP1"]
- J -->|"Gap operasi"| M["Unlock SP2"]
- J -->|"Gap konsep + operasi"| L
- L --> N["SP1 selesai; kirim evidence"]
- N --> O{"Gap operasi tersisa?"}
- O -->|"Ya"| M
- O -->|"Tidak"| K
- M --> P["SP2 selesai; kirim evidence"]
- P --> Q{"Evidence cukup?"}
- Q -->|"Tidak"| I
- Q -->|"Ya"| K
+ A["LMS launch S00; buat attempt"] --> B["Tampilkan enam item dasar"]
+ B --> C["Jawab dan validasi setiap item"]
+ C --> D{"Masih ada item dasar?"}
+ D -->|"Ya"| C
+ D -->|"Tidak"| E["Simpan evidence enam item; evaluasi PRE-03/PRE-04"]
+ E --> F{"PRE-03 gagal/tidak meyakinkan?"}
+ F -->|"Ya"| G["Jalankan PROBE-NUM-01A lalu 01B"]
+ F -->|"Tidak"| H["Lewati probe perkalian"]
+ G --> I{"PRE-04 gagal/tidak meyakinkan?"}
+ H --> I
+ I -->|"Ya"| J["Jalankan PROBE-NUM-02A lalu 02B"]
+ I -->|"Tidak"| K["Lewati probe pembagian"]
+ J --> L["Kirim seluruh evidence ke LMS"]
+ K --> L
+ L --> M{"Evidence konsisten dan cukup?"}
+ M -->|"Tidak"| N["NEEDS_REVIEW / probe alternatif yang disetujui"]
+ M -->|"Ya"| O{"Gap konseptual?"}
+ O -->|"Ya"| P["LMS unlock SP1"]
+ O -->|"Tidak"| Q{"Gap operasi?"}
+ P --> R["Setelah SP1, LMS hitung ulang gap"]
+ R --> S{"Gap operasi masih ada?"}
+ S -->|"Ya"| T["LMS unlock SP2"]
+ S -->|"Tidak"| U["LMS unlock S01"]
+ Q -->|"Ya"| T
+ Q -->|"Tidak"| U
+ T --> V["Setelah SP2, LMS hitung ulang evidence"]
+ V --> W{"Prasyarat kritis terpenuhi?"}
+ W -->|"Ya"| U
+ W -->|"Tidak setelah batas 2 cycle"| N
+ N --> X["Review guru/keputusan terdokumentasi"]
+ X --> Y{"Diizinkan lanjut?"}
+ Y -->|"Ya"| U
+ Y -->|"Tidak"| Z["Tetap blocked; rencana dukungan"]
 ~~~
-
-SP1 mengajarkan keseluruhan, bagian sama besar, pembilang/penyebut dan membandingkan representasi; lulus setelah probe pada representasi berbeda. SP2 melatih perkalian/pembagian yang dibutuhkan saja; gunakan dua item konfirmasi untuk operasi yang gagal. PRE-NUM-03 dapat ditambahkan sebagai latihan faktor persekutuan. Jangan mengulang prasyarat yang telah terbukti siap.
-
 
 ### 19.5A Flowchart SP1 — penguatan makna pecahan
 ~~~mermaid
 flowchart TD
- A["LMS launch SP1"] --> B["Tampilkan satu keseluruhan dan bagian sama besar"]
- B --> C["Murid identifikasi keseluruhan, pembilang, penyebut"]
- C --> D{"Representasi dan notasi tepat?"}
- D -->|"Tidak"| E["Feedback: keseluruhan / ukuran bagian / notasi"]
- E --> F["Contoh visual alternatif"]
- F --> C
- D -->|"Ya"| G["Probe konfirmasi dengan gambar berbeda"]
- G --> H{"Bukti konsisten?"}
- H -->|"Tidak"| E
- H -->|"Ya"| I["Kirim evidence PRE-FRAC-01/02 ke LMS"]
- I --> J["LMS evaluasi gap prasyarat tersisa"]
+ A["LMS launch SP1 untuk gap konseptual"] --> B["Cycle 1: penguatan dan latihan"]
+ B --> C["Item konfirmasi baru"]
+ C --> D{"Evidence memadai?"}
+ D -->|"Ya"| E["Kirim evidence; LMS evaluasi gap"]
+ D -->|"Tidak"| F{"Cycle count < 2?"}
+ F -->|"Ya"| G["Cycle 2 dengan representasi berbeda"]
+ G --> H["Item konfirmasi baru"]
+ H --> I{"Evidence memadai?"}
+ I -->|"Ya"| E
+ I -->|"Tidak"| J["needs_review; stop SP1"]
+ F -->|"Tidak"| J
+ J --> K["Kirim terminal state ke LMS; dukungan guru"]
 ~~~
 
 ### 19.5B Flowchart SP2 — penguatan operasi dasar
 ~~~mermaid
 flowchart TD
- A["LMS launch SP2"] --> B["Pilih skill operasi yang gagal"]
- B --> C["Contoh singkat perkalian atau pembagian"]
- C --> D["Murid menyelesaikan latihan pertama"]
- D --> E{"Hasil dan proses tepat?"}
- E -->|"Tidak"| F["Feedback pada fakta operasi yang salah"]
- F --> G["Model kelompok / array / cek balik"]
- G --> D
- E -->|"Ya"| H["Latihan konfirmasi dengan angka baru"]
- H --> I{"Dua bukti memadai?"}
- I -->|"Tidak"| F
- I -->|"Ya"| J["Kirim evidence PRE-NUM-01/02 ke LMS"]
- J --> K["LMS evaluasi kesiapan membuka S01"]
-~~~
-
-### 19.7A Flowchart S-FINAL — asesmen bab
-~~~mermaid
-flowchart TD
- A["LMS launch S-FINAL"] --> B["Muat blueprint, rubrik, dan item version"]
- B --> C["Murid mengerjakan 10 butir baru"]
- C --> D["Validasi respons dan simpan attempt"]
- D --> E{"Semua butir selesai?"}
- E -->|"Tidak"| C
- E -->|"Ya"| F["Kirim evidence per Skill ID"]
- F --> G["LMS evaluasi rule version dan bukti per skill"]
- G --> H{"Evidence cukup dan semua skill kritis memenuhi rule?"}
- H -->|"Ya"| I["Evaluasi segmen transfer FT-10"]
- I --> J{"Evidence transfer memadai?"}
- J -->|"Ya"| K["Tandai S-FINAL lulus; kirim laporan bab"]
- J -->|"Tidak"| M["Peta gap Skill ID/Error Code"]
- H -->|"Tidak"| M
- M --> N["Unlock S-REMED lalu S-RETEST paralel"]
- N --> O["LMS evaluasi evidence retest"]
- O --> H
-~~~
-
-### 19.7B Flowchart S-TRANSFER — penerapan baru
-~~~mermaid
-flowchart TD
- A["S-FINAL membuka segmen transfer S-TRANSFER"] --> B["Tampilkan soal/representasi baru yang belum pernah dipakai"]
- B --> C["Murid memilih strategi dan menyelesaikan secara mandiri"]
- C --> D["Murid memberi alasan atau pemeriksaan sesuai skill"]
- D --> E["Rubrik menilai penerapan dan transfer"]
- E --> F{"Evidence transfer memadai?"}
- F -->|"Tidak"| G["Catat gap; arahkan remediasi spesifik/review guru"]
- F -->|"Ya"| H["Kirim evidence transfer ke LMS"]
- H --> I["LMS perbarui mastery dan laporan bab"]
+ A["LMS launch SP2 untuk gap operasi"] --> B["Cycle 1: contoh dan latihan skill terpilih"]
+ B --> C["Item konfirmasi baru"]
+ C --> D{"Evidence memadai?"}
+ D -->|"Ya"| E["Kirim evidence; LMS evaluasi gap"]
+ D -->|"Tidak"| F{"Cycle count < 2?"}
+ F -->|"Ya"| G["Cycle 2 dengan angka/model berbeda"]
+ G --> H["Item konfirmasi baru"]
+ H --> I{"Evidence memadai?"}
+ I -->|"Ya"| E
+ I -->|"Tidak"| J["needs_review; stop SP2"]
+ F -->|"Tidak"| J
+ J --> K["Kirim terminal state ke LMS; dukungan guru"]
 ~~~
 
 ### 19.6 S02 latihan mandiri/H5P
@@ -1280,28 +1202,31 @@ Nomor bagian merujuk materi final 01-pecahan-senilai.md. Latihan 1–6 dipetakan
 
 ### 19.10 Kontrak event, keamanan, dan aksesibilitas
 
-Event minimum: event_id, learner_session_ref, chapter_id/version, session_id, attempt_id, activity_id, skill_id, artifact_version, rubric_version, response/response_ref, correctness/score bila relevan, error_code, hint_count, step_status, started_at, submitted_at, completion_state.
+Event minimum lintas sesi: event_id, learner_session_ref, chapter_id/version, session_id, attempt_id, activity_id/item_id/probe_id, skill_id, prerequisite_id bila relevan, artifact_version, rubric_version, response/response_ref, correctness/score bila relevan, error_code, hint_count, cycle_count/attempt_no, step_status, started_at, submitted_at, completion_state, terminal_state.
 
-Aturan:
-- server memverifikasi ownership dan launch token berumur pendek; jangan percaya learner_id/role dari payload client;
-- event_id/idempotency key mencegah submit ganda;
-- retry membuat attempt baru dan tidak menimpa histori;
-- payload divalidasi skema/ukuran dan teks bebas disanitasi;
-- evidence terikat ke versi artefak/rubrik;
-- data murid diminimalkan, akses dibatasi, retensi/penghapusan ditetapkan, dan data sensitif anak tidak dikirim ke AI yang belum disetujui;
-- keputusan mastery dapat ditinjau guru; AI bukan penentu tunggal.
+Aturan: server memverifikasi ownership dan launch token berumur pendek; event_id/idempotency key mencegah submit ganda; retry pedagogis membuat attempt baru hanya bila rule menyatakannya; payload divalidasi; evidence terikat ke versi artefak/rubrik; progress event dipisahkan dari evidence mastery; data murid diminimalkan; keputusan mastery dapat ditinjau guru.
 
-**Accessibility acceptance — NOT VERIFIED sampai diuji runtime:**
-- keyboard operable dan fokus terlihat;
-- heading, label, instruksi, dan error terhubung secara programatik;
-- kontras sesuai target WCAG 2.2 AA (target desain; belum diuji);
-- visual bermakna memiliki teks alternatif/deskripsi;
-- video memiliki caption dan transkrip;
-- informasi tidak bergantung pada warna;
-- animasi menghormati reduced motion dan dapat dihentikan;
-- drag mempunyai alternatif tap/tombol;
-- layout mendukung layar kecil dan zoom;
-- state loading, error, offline, retry, dan sinkronisasi jelas.
+**Event matrix minimum per sesi**
+| Sesi | Event minimum | Evidence yang dinilai | Resume/retry dan terminal state |
+|---|---|---|---|
+| S00 | session_started, item_presented, response_submitted, probe_triggered, session_submitted | Respons enam item dasar/probe, outcome, prerequisite/skill, error code, version | Resume attempt sama; probe tidak diulang identik. Terminal: completed, insufficient_evidence, needs_review, interrupted_resumable |
+| SP1 | session_started, cycle_started, checkpoint_submitted, session_submitted | Makna/notasi per prerequisite dan skill; cycle_count | Maksimum 2 cycle per skill; cycle kedua memakai representasi berbeda; needs_review setelah batas |
+| SP2 | session_started, cycle_started, checkpoint_submitted, session_submitted | Perkalian/pembagian per prerequisite dan skill; cycle_count | Maksimum 2 cycle per skill; cycle kedua memakai angka/model berbeda; needs_review setelah batas |
+| S01 | session_started, segment_started, checkpoint_submitted, alternative_representation_shown, session_submitted | Evidence per Skill ID, segmen terakhir, rubric version | Maksimum 2 attempt bentuk sama + 1 checkpoint alternatif; insufficient_evidence/needs_review bila gagal |
+| S02 | session_started, activity_started, response_submitted, activity_completed | Respons latihan, skor/rubrik, Skill ID, Activity ID | Resume attempt; limit mengikuti assignment yang disetujui |
+| S-FINAL | assessment_started, item_presented, response_submitted, assessment_submitted | Evidence per skill, rubrik, transfer, item version | Retest paralel sebagai attempt baru; histori tidak dihapus |
+| S-REMED | remediation_started, hint_used, activity_completed | Gap Skill ID/Error Code dan evidence perbaikan | Setelah 2 cycle tanpa kemajuan → needs_review |
+| S-RETEST | retest_started, response_submitted, retest_submitted | Item paralel, evidence skill, histori attempt | Tidak memakai item identik; terminal demonstrated/developing/needs_review |
+
+**Perilaku jaringan dan resume**
+1. session_started hanya sekali per attempt; reload/resume tidak membuat attempt baru kecuali LMS mengotorisasi restart.
+2. Server adalah sumber kebenaran untuk attempt/evidence yang diterima.
+3. Submit ulang akibat timeout memakai idempotency key sama; server mengembalikan hasil sebelumnya, bukan membuat duplikat.
+4. Jika koneksi putus sebelum server menerima jawaban, client mempertahankan draft dan mengirim ulang saat koneksi pulih.
+5. Jika artifact/rubric version berubah saat attempt aktif, jangan campur evidence lintas versi; selesaikan attempt pada versi lama atau tutup terdokumentasi lalu buat attempt baru.
+6. Semua event memvalidasi ownership/authorization di server; learner_id dari client tidak dipercaya.
+
+**Accessibility acceptance — NOT VERIFIED sampai diuji runtime:** keyboard operable; fokus terlihat; label/instruksi/error terhubung; kontras target WCAG 2.2 AA; alt text/deskripsi visual; caption/transkrip; tidak bergantung warna; reduced motion; alternatif drag; layar kecil/zoom; state loading/error/offline/retry/sinkronisasi jelas.
 
 ### 19.11 Keputusan domain dan batas klaim
 - Materi sumber tidak menyediakan soal konteks eksplisit yang cukup untuk mengunci modul Question Detective. SD01-TKA-MODEL kondisional; soal konteks baru harus diberi label pengembangan dan ditelaah guru/ahli.
@@ -1313,7 +1238,7 @@ Aturan:
 
 ### 19.12 Status dan tindak lanjut
 - Human approval terdahulu hanya berlaku untuk versi sebelumnya dan tidak otomatis berlaku untuk revisi substantif.
-- Revisi substantif ini adalah blueprint v0.6 dan tetap CHANGES_REQUESTED sampai pemilik meninjau dan menyatakan approved.
+- Revisi substantif ini adalah blueprint v0.7 hasil finalisasi temuan audit internal dan tetap CHANGES_REQUESTED sampai pemilik meninjau dan menyatakan approved.
 - Produksi turunan tetap terkunci.
 - Setelah approval baru, audit AI ulang pada SHA yang disetujui; review guru/ahli dan uji runtime tetap terpisah.
 
@@ -1322,6 +1247,7 @@ Aturan:
 - **0.4 — 1 Januari 2027:** flowchart terpisah SP1, SP2, S-FINAL, dan S-TRANSFER; koreksi item final test; batas retry dan dukungan alternatif. Status menunggu persetujuan ulang pemilik.
 - **0.5 — 1 Januari 2027:** audit terhadap Master Blueprint Matematika v1.2; penegasan otoritas; analisis TKA SD berbasis kerangka resmi; pemetaan format soal/stimulus; target waktu per item; coverage matrix final test dan latihan; traceability aset; konsolidasi QA. Status menunggu review pemilik.
 - **0.6 — 1 Januari 2027:** pemetaan sesi dijadikan kontrak implementasi eksplisit; S00 ditetapkan sebagai satu HTML pretest mandiri; SP1/SP2 sebagai HTML mandiri kondisional; S01 sebagai satu Full HTML berisi sembilan segmen internal; routing diputuskan LMS; audit checklist diperketat; diagram routing lama ditandai superseded. Status menunggu review/approval pemilik.
+- **0.7 — 1 Januari 2027:** finalisasi enam temuan pre-audit internal: matriks readiness-to-routing; pemisahan enam item dasar S00 dari probe adaptif (maksimum 10 item); batas retry/cycle dan terminal state; event matrix serta aturan offline/resume/idempotency; satu flowchart S01 kanonis; batas klaim audit dan provenance. Status menunggu review/approval pemilik.
 
 
 ---
