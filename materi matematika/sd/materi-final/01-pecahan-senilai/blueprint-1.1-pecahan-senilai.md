@@ -113,7 +113,9 @@ Retest memakai gambar/angka yang berbeda dari diagnostik awal. Siswa harus menun
 
 ---
 
-## 5. Routing experience siswa
+## 5. Routing experience siswa — HISTORIS / SUPERSEDED
+
+**STATUS:** Diagram berikut adalah jejak rancangan lama v0.1 dan tidak boleh dipakai sebagai acuan implementasi atau audit aktif. Diagram lama menempatkan S00 sebagai Welcome dan S01 sebagai diagnostik; keduanya sudah digantikan oleh kontrak sesi kanonis pada §17 dan identitas/evidence pada §19. Gunakan hanya peta sesi dan routing pada §17.
 
 ```text
 S00 WELCOME + MISI
@@ -513,9 +515,9 @@ Untuk H5P:
 
 ---
 
-## 14. Student journey flowchart — routing HTML lengkap
+## 14. Student journey flowchart — HISTORIS / SUPERSEDED
 
-Flowchart ini menjadi instruksi routing developer. ID node harus dipertahankan atau dipetakan secara eksplisit saat implementasi.
+**STATUS:** Flowchart di bawah adalah rancangan routing lama dan bukan instruksi developer aktif. Ia masih menempatkan S00 sebagai Welcome dan S01 sebagai diagnostik. Jangan mengimplementasikan atau mengauditnya sebagai alur aktif. Seluruh routing aktif, ID sesi, bentuk artefak, dan pemilik keputusan ditetapkan oleh §17 dan §19.
 
 ~~~mermaid
 flowchart TD
