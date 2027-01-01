@@ -227,10 +227,10 @@ Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedb
 | CP-01 | Pilih model 4/7 dari tiga gambar; satu memiliki bagian tidak sama besar | 4 dari 7 bagian sama besar |
 | CP-02 | Dua pita sama panjang: 2/8 dan 1/4; apakah arsiran sama? | Ya, nilai sama |
 | CP-03 | Bandingkan 3/7 dengan 9/21 | Senilai; faktor ×3 |
-| CP-04 | Lengkapi 4/9 = ?/27 | 12; faktor ×3 |
+| CP-04 | Lengkapi 5/12 = ?/36 | 15; faktor ×3 |
 | CP-05 | Tempatkan 3/8 dan 6/16 pada garis 0–1 | Titik sama |
 | CP-06 | Sederhanakan 15/25 sampai paling sederhana | 3/5; bagi dengan 5; FPB(3,5)=1 |
-| CP-07 | Koreksi klaim 3/8 = 9/20 | Tidak senilai; faktor tidak sama; benar 9/24 |
+| CP-07 | Koreksi klaim 3/8 = 9/20 | Tidak senilai; faktor tidak sama; benar 20/44 |
 | CP-08 | Konteks: 2/3 dari pita 9 m; tentukan panjang bagian | 6 m |
 | CP-09 | Pilih metode untuk memeriksa 5/6 = 15/18 dan jelaskan | Kalikan atas/bawah dengan 3 atau model ekuivalen |
 
@@ -245,7 +245,7 @@ Gerbang ditempatkan pada S01 segmen 8. Seluruh item di bawah adalah item baru da
 | Item ID | Skill | Prompt dan opsi | Kunci/aturan |
 |---|---|---|---|
 | GATE-01A | EQUIV-VISUAL | “Pecahan mana yang senilai dengan 3/6?” Opsi: 1/2; 2/5; 2/3 | 1/2; alasan menyebut nilai/whole |
-| GATE-01B | EQUIV-RULE | Lengkapi 5/8 = ?/40; jelaskan faktor | 25; ×5 pada atas dan bawah |
+| GATE-01B | EQUIV-RULE | Lengkapi 7/12 = ?/48; jelaskan faktor | 28; ×4 pada atas dan bawah |
 | GATE-01C | SIMPLIFY | Sederhanakan 18/24 sampai paling sederhana | 3/4; bagi 6; FPB(3,4)=1 |
 | GATE-01D | FRAC-MEANING | Pada 5/9, jelaskan arti 5 dan 9 dalam satu whole | 5 bagian dipilih dari 9 bagian sama besar |
 | GATE-01E | EQUAL-WHOLE | Dua whole diketahui berbeda ukuran, masing-masing 2/3 diarsir; bandingkan bagian absolut | Pasti berbeda; whole lebih besar menghasilkan bagian lebih besar |
@@ -271,18 +271,18 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | FT-02 | EQUIV-VISUAL | Pilih pecahan senilai dengan 3/4: 6/8, 6/10, 9/16 | PG | 6/8 |
 | FT-03 | EQUIV-VISUAL | “Pecahan mana yang senilai dengan 4/8?” Opsi: 1/2, 2/3, 3/5 | PG + alasan singkat | 1/2 |
 | FT-04 | EQUIV-NUMBERLINE | Pada garis 0–1, tandai 5/10 dan 1/2; jelaskan relasinya | Interaktif + alasan | Titik sama pada 0,5 |
-| FT-05 | EQUIV-RULE | Lengkapi 4/7 = ?/35 dan tunjukkan transformasi | Isian + proses | 20; ×5 atas dan bawah |
-| FT-06 | EQUIV-RULE | Bentuk pecahan senilai dengan 3/8 menggunakan faktor 3 | Isian + proses | 9/24 |
+| FT-05 | EQUIV-RULE | Lengkapi 7/10 = ?/50 dan tunjukkan transformasi | Isian + proses | 35; ×5 atas dan bawah |
+| FT-06 | EQUIV-RULE | Bentuk pecahan senilai dengan 5/11 menggunakan faktor 4 | Isian + proses | 9/24 |
 | FT-07 | SIMPLIFY | Sederhanakan 21/28 sampai paling sederhana; jelaskan faktor | Isian + alasan | 3/4; bagi 7; FPB(3,4)=1 |
 | FT-08 | SIMPLIFY | Apakah 16/24 sudah paling sederhana? Jika tidak, sederhanakan | Isian + alasan | Tidak; 2/3 setelah dibagi 8; FPB(2,3)=1 |
 | FT-09 | EQUIV-JUSTIFY | Murid menyatakan 4/10 = 8/20 karena atas dan bawah dikali 2. Nilai klaim | Uraian singkat | Klaim benar; transformasi faktor sama |
-| FT-10 | EQUIV-JUSTIFY | Apakah 5/8 dan 10/18 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 5/8 ≠ 5/9; atau 5×18 ≠ 8×10 |
+| FT-10 | EQUIV-JUSTIFY | Apakah 5/12 dan 10/21 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 5×21 ≠ 12×10 |
 | FT-11 | EQUAL-WHOLE | Dua papan panjang 18 cm dan 30 cm. Masing-masing 1/3 ditandai. Apakah panjang tanda pasti sama? | PG + alasan | Pasti berbeda: 6 cm dan 10 cm |
 | FT-12 | EQUAL-WHOLE | Dua tangki berbeda kapasitas, masing-masing terisi 2/3. Kapasitas tidak dicantumkan. Apakah volume air sama? | PG + alasan | Tidak dapat ditentukan; perlu kapasitas total |
-| FT-13 | TKA-MODEL | Pita 18 m dipakai 2/3. Tentukan panjang yang dipakai dan tunjukkan model | Konteks terstruktur | 12 m; 2/3 × 18 |
-| FT-14 | EQUIV-TRANSFER | Tiga kartu pecahan 3/5, 9/15, 12/20 dalam pola titik pada grid baru; pilih kartu bernilai sama dan jelaskan faktor | Klasifikasi + alasan | Ketiganya senilai; 9/15 = 3/5 ×3; 12/20 = 3/5 ×4 |
+| FT-13 | TKA-MODEL | Pita 28 m dipakai 4/7. Tentukan panjang yang dipakai dan tunjukkan model | Konteks terstruktur | 16 m; 4/7 × 28 |
+| FT-14 | EQUIV-TRANSFER | Tiga kartu pecahan 7/13, 14/26, 21/39 dalam pola titik pada grid baru; pilih kartu bernilai sama dan jelaskan faktor | Klasifikasi + alasan | Ketiganya senilai; 14/26 = 7/13 ×2; 21/39 = 7/13 ×3 |
 | FT-15 | EQUIV-TRANSFER | Diberi 7/12 dan 21/36 pada papan skor; pilih strategi efisien untuk membuktikan kesetaraan dan tunjukkan | Strategi + proses | Kalikan pembilang/penyebut 7/12 dengan 3 atau sederhanakan 21/36 dengan 3 |
-| FT-16 | EQUIV-JUSTIFY | Nilai pernyataan “Jika pembilang dan penyebut berbeda, pecahan pasti tidak senilai.” Beri contoh bantahan | PG + alasan | Salah; contoh 1/2 = 2/4 |
+| FT-16 | EQUIV-JUSTIFY | Nilai pernyataan “Jika pembilang dan penyebut berbeda, pecahan pasti tidak senilai.” Beri contoh bantahan | PG + alasan | Salah; contoh 3/7 = 6/14 |
 
 **Catatan transfer:** FT-14 dan FT-15 menguji pemilihan strategi pada representasi baru; bukan mengulang konteks whole berbeda. Kebaruan harus diperiksa lagi terhadap materi sumber lengkap dan seluruh artefak sebelum item dikalibrasi.
 
