@@ -1,12 +1,12 @@
 # MASTER BLUEPRINT
-## Pedoman Universal Produksi Pembelajaran Digital Matematika Les Cadas
+## Pedoman Universal Produksi Pembelajaran Digital Lintas Mata Pelajaran Les Cadas
 
 - **Status:** Standar induk wajib dibaca sebelum merancang, menulis, membuat, menguji, atau memperbarui paket pembelajaran digital untuk setiap bab.
 - **Status audit AI:** CHANGES_REQUESTED — audit 1 Januari 2027 menemukan gap substantif pada cakupan universal lintas mata pelajaran dan konsistensi struktur; lihat hasil audit dalam percakapan.
-- **Versi:** 2.2
-- **Tanggal:** 31 Desember 2026
+- **Versi:** 2.3
+- **Tanggal:** 1 Januari 2027
 - **Bahasa:** Indonesia.
-- **Cakupan:** seluruh jenjang dan materi matematika Les Cadas yang diputuskan untuk dikembangkan menjadi pengalaman belajar digital.
+- **Cakupan:** seluruh jenjang dan mata pelajaran Les Cadas yang diputuskan untuk dikembangkan menjadi pengalaman belajar digital. Bagian Matematika adalah contoh domain, bukan batas cakupan.
 - **Berlaku untuk:** instructional designer, penulis materi, penulis naskah video, pembuat visual, pembuat HTML, penyusun H5P, integrator Cadas, auditor konten, dan QA.
 - **Sumber kebenaran konten:** dokumen materi final per bab dan sumber kurikulum/TKA resmi yang diverifikasi.
 - **Lokasi blueprint khusus:** disimpan di folder bab yang sama dengan dokumen materi sumber, sesuai standar §5.
@@ -16,7 +16,7 @@
 
 ## 1. Tujuan dan cara menggunakan dokumen ini
 
-Dokumen ini menetapkan **cara standar Les Cadas mengubah setiap materi matematika menjadi rangkaian pengalaman belajar digital yang menarik, terarah, adaptif, dapat dinilai, dan mudah diintegrasikan ke aplikasi Cadas**.
+Dokumen ini menetapkan **cara universal Les Cadas mengubah materi lintas mata pelajaran menjadi pengalaman belajar digital yang menarik, terarah, adaptif, dapat dinilai, dan mudah diintegrasikan ke aplikasi Cadas**. Metode, representasi, aktivitas, dan asesmen disesuaikan dengan bidang studi dan sumber kurikulum.
 
 Dokumen ini bukan blueprint untuk satu materi tertentu. Ia tidak menetapkan bahwa semua materi harus menggunakan pecahan, estimasi, cerita belanja, atau contoh pilot tertentu. Setiap bab memiliki karakter konsep, prasyarat, representasi, prosedur, konteks, dan jenis soal yang berbeda. Karena itu, setiap bab wajib memiliki blueprint khusus yang menurunkan standar universal ini menjadi desain pembelajaran yang benar-benar sesuai dengan sumber materi bab tersebut.
 
@@ -295,7 +295,6 @@ Prinsip utama:
 - Setelah sesi penjelasan dan praktik terbimbing selesai, siswa boleh diarahkan ke latihan lanjutan yang memakai beberapa jenis H5P.
 - Satu materi dapat memiliki banyak sesi HTML. Tidak wajib seluruh bab dibuat sebagai satu HTML raksasa.
 
-### 4.5 Arsitektur sesi
 ### 4.5 Arsitektur sesi
 
 Contoh struktur sesi:
@@ -1398,7 +1397,7 @@ Blueprint khusus setiap kandidat harus dibuat dalam folder babnya masing-masing.
 
 ---
 
-## 17. Standar universal — pretest terpisah dan orkestrasi LMS
+## 24. Standar universal — pretest terpisah dan orkestrasi LMS
 
 Ketentuan ini menjadi standar otoritatif arsitektur perjalanan belajar dan menggantikan pola diagnostik yang menempatkan pretest di dalam Full HTML.
 
@@ -1440,8 +1439,71 @@ lms-recommendation.md menerjemahkan blueprint menjadi kebutuhan implementasi LMS
 
 ---
 
-## 18. Acuan audit AI lintas mata pelajaran
+## 25. Acuan audit AI lintas mata pelajaran
 
 Seluruh audit AI terhadap master blueprint maupun blueprint khusus mata pelajaran/bab wajib menggunakan dokumen **`ai-audit-reference.md`** sebagai pedoman audit bersama. Pedoman tersebut menguraikan prinsip pedagogi Les Cadas, pembedaan standar universal dan penyesuaian mata pelajaran, protokol audit, severity, traceability, format laporan, serta batas klaim AI.
 
 Dokumen acuan audit tidak menggantikan hierarki sumber kebenaran materi/kurikulum dan tidak menggantikan persetujuan manusia, review guru/ahli, atau pengujian runtime. Audit AI dilakukan setelah persetujuan manusia sesuai gerbang approval pada master blueprint.
+
+
+
+## 26. Standar universal lintas mata pelajaran — otoritas dan adaptasi domain
+
+Bagian ini menetapkan cakupan universal dokumen. Jika bagian lama yang berorientasi Matematika bertentangan dengan §26, gunakan §26. Bagian kompetensi prosedural, Three-Step, TKA Question Detective, representasi pecahan, dan contoh perhitungan adalah pola khusus Matematika, bukan kewajiban lintas mata pelajaran.
+
+### 26.1 Cakupan universal
+Master Blueprint berlaku untuk seluruh mata pelajaran, jenjang, dan fase Les Cadas yang dipilih untuk pembelajaran digital: Matematika, Bahasa Indonesia, IPA, IPS, PAI, dan mata pelajaran lain yang ditetapkan kemudian. Prinsip universal:
+- tujuan/kompetensi bersumber dan dapat ditelusuri;
+- prasyarat didiagnosis bila relevan dan dapat diuji secara valid;
+- perjalanan belajar terdiri dari sesi dengan tujuan, entry, exit, dan evidence yang jelas;
+- penjelasan diikuti aktivitas berpikir/bertindak;
+- feedback, latihan, asesmen, remediasi, dan transfer selaras dengan tujuan;
+- progress dan evidence disimpan serta dapat ditinjau;
+- aksesibilitas, kesesuaian usia, fairness, privasi, dan learner safety dirancang sejak awal;
+- LMS mengorkestrasi perjalanan lintas sesi;
+- klaim desain, runtime, dan hasil belajar dipisahkan.
+
+### 26.2 Universal versus subject-specific
+
+| Universal — berlaku lintas mata pelajaran | Khusus domain — dipilih bila relevan |
+|---|---|
+| Provenance sumber dan kompetensi | Representasi, istilah, metode, strategi berpikir khas bidang studi |
+| Learning outcome terukur | Three-Step Matematika, Question Detective, eksperimen IPA, analisis teks, interpretasi sumber IPS |
+| Peta sesi, routing, kondisi selesai | Jumlah sesi, durasi, media, urutan materi |
+| Aktivitas yang menguji tujuan | Manipulasi visual, diskusi, eksperimen, produksi teks, latihan hitung, simulasi |
+| Feedback dan dukungan spesifik | Error taxonomy dan rubrik khusus domain |
+| Asesmen, mastery, remediasi, retest, transfer | Jenis respons dan evidence yang sah untuk kompetensi domain |
+| Flowchart master dan flowchart tiap sesi | Bentuk diagram/aktivitas yang sesuai materi |
+| Evidence, attempt, versi, audit trail | Instrumen dan indikator evidence khusus domain |
+
+Jangan menyalin contoh Matematika menjadi kewajiban Bahasa Indonesia, IPA, IPS, atau PAI. Blueprint wajib menjelaskan alasan pemilihan/penghilangan metode.
+
+### 26.3 Profil domain minimum
+Panduan adaptasi (bukan silabus atau standar kurikulum):
+- **Matematika:** konsep, representasi konkret/visual/simbolik bila sesuai, prosedur, penalaran, pemodelan, pemeriksaan, transfer.
+- **Bahasa Indonesia:** pemahaman teks, kosakata, inferensi, struktur/genre, tujuan komunikasi, produksi teks, revisi.
+- **IPA:** observasi, pertanyaan, model/representasi, penalaran berbasis bukti, eksperimen aman bila relevan, penjelasan fenomena.
+- **IPS:** ruang/waktu, konteks sosial, sebab-akibat, perspektif, interpretasi sumber, penalaran sosial.
+- **PAI:** ketepatan sumber/konsep, pemahaman nilai, refleksi, penerapan sesuai usia, kehati-hatian terhadap perbedaan penafsiran.
+
+CP/kurikulum dan sumber normatif resmi harus diverifikasi terpisah untuk setiap domain. Daftar profil ini tidak menggantikan CP, TP, atau standar asesmen resmi.
+
+### 26.4 Diagnosis dan routing lintas domain
+S00 Pretest mandiri wajib bila bab memiliki prasyarat relevan yang dapat diuji valid. Jika tidak ada prasyarat bermakna atau pretest justru mengukur materi inti yang belum diajarkan, blueprint harus menjelaskan alasan tidak menggunakannya; jangan membuat pretest formalitas. Bila S00 digunakan, semua murid menyelesaikannya dan LMS merutekan berdasarkan evidence per kompetensi. Murid yang lulus prasyarat melewati sesi prasyarat, tetapi tetap wajib menyelesaikan S01 Full HTML inti.
+
+### 26.5 S01 Full HTML inti
+S01 wajib menjadi satu pengalaman HTML koheren bagi semua murid apabila materi membutuhkan pengalaman pembelajaran interaktif HTML. Sesi memadukan orientasi, penjelasan/narasi/media, checkpoint, aktivitas, praktik terbimbing, feedback, dan ringkasan. Urutan dan bentuknya ditentukan domain; tidak semua materi harus menggunakan video atau Three-Step. Jangan memecah rangkaian penjelasan-praktik yang saling bergantung hanya demi modularitas teknis.
+Jika format inti selain HTML lebih tepat, blueprint harus mengajukan alasan dan keputusan pemilik sebelum mengubah standar produk. Sesi lanjutan, H5P, asesmen, dan remediasi dapat menjadi unit terpisah.
+
+### 26.6 Assessment dan mastery
+Setiap learning outcome dipetakan ke aktivitas dan evidence yang benar-benar mengukur kemampuan. Bedakan completion, skor aktivitas, mastery kompetensi, dan penyelesaian bab. Menonton, klik, atau skor H5P tidak otomatis membuktikan mastery. Aturan mastery spesifik per kompetensi, transparan, dapat ditinjau guru, dan AI tidak menjadi satu-satunya pengambil keputusan berdampak tinggi.
+
+### 26.7 Kewajiban blueprint lintas domain
+Setiap blueprint bab wajib menyertakan: (1) sumber/versi dan peta kompetensi; (2) alasan prasyarat dan diagnostik bila relevan; (3) peta sesi dan master flowchart; (4) flowchart setiap sesi HTML/H5P/asesmen mandiri; (5) aktivitas, feedback, evidence; (6) kisi-kisi asesmen, rubrik, mastery, remediasi, retest, transfer; (7) traceability sumber → kompetensi → sesi → aktivitas → evidence → keputusan LMS; (8) aksesibilitas, usia, fairness, privasi, learner safety; (9) acceptance criteria desain dan daftar pengujian runtime yang belum dilakukan.
+
+### 26.8 Status pola domain Matematika
+Bagian Three-Step, TKA modelling, contoh rumus, dan contoh pecahan tetap berlaku sebagai panduan Matematika jika sesuai sumber. Bagian tersebut bukan kewajiban universal. Blueprint mata pelajaran lain wajib memakai profil dan metode yang sesuai sumber serta keputusan pemilik.
+
+
+### Riwayat revisi tambahan
+- **2.3 — 1 Januari 2027:** memperjelas cakupan universal lintas mata pelajaran, memisahkan pola khusus Matematika, memperbaiki penomoran bagian tambahan, serta menetapkan profil domain dan kewajiban adaptasi subject-specific.
