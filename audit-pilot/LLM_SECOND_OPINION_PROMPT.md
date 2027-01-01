@@ -14,17 +14,17 @@ Lakukan audit independen, skeptis, berbasis bukti. Jangan menganggap dokumen ben
 Audit tiga dokumen utama Les Cadas sebagai pilot project:
 
 1. **Master Blueprint Matematika**  
-   https://github.com/koenbroto25/materi-les-cadas/blob/6074712372b3de71bbe6c7ef358393872fe58baf/master-blueprint-mat.md
+   https://github.com/koenbroto25/materi-les-cadas/blob/46c56b31c8effee6dffe9a93360b81806aa3e9c5/master-blueprint-mat.md
 
 2. **AI Audit Reference Matematika**  
-   https://github.com/koenbroto25/materi-les-cadas/blob/6074712372b3de71bbe6c7ef358393872fe58baf/ai-audit-reference-mat.md
+   https://github.com/koenbroto25/materi-les-cadas/blob/46c56b31c8effee6dffe9a93360b81806aa3e9c5/ai-audit-reference-mat.md
 
 3. **Blueprint Bab 1.1 — Pecahan Senilai**  
-   https://github.com/koenbroto25/materi-les-cadas/blob/6074712372b3de71bbe6c7ef358393872fe58baf/materi%20matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md
+   https://github.com/koenbroto25/materi-les-cadas/blob/46c56b31c8effee6dffe9a93360b81806aa3e9c5/materi%20matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md
 
 Repository: https://github.com/koenbroto25/materi-les-cadas  
 Branch: main  
-Audit baseline commit: `6074712372b3de71bbe6c7ef358393872fe58baf`  
+Audit baseline commit: `46c56b31c8effee6dffe9a93360b81806aa3e9c5`  
 Versi dokumen pada baseline: Master Blueprint Matematika v1.3; AI Audit Reference Matematika v1.3; Blueprint Pecahan Senilai v0.7.
 
 Gunakan isi pada commit tersebut sebagai baseline audit. Jika tidak dapat membaca commit yang dipatok, nyatakan keterbatasan dan jangan diam-diam mengganti baseline dengan versi lain. Catat versi, blob SHA, dan jumlah baris setiap dokumen jika dapat diperoleh.
