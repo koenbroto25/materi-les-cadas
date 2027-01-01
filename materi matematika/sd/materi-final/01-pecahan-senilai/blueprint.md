@@ -1,8 +1,8 @@
 # Blueprint Khusus — 1.1 Pecahan Senilai
 
-- **Status approval:** CHANGES_REQUESTED — persetujuan manusia telah diberikan; audit AI 1 Januari 2027 menemukan gap substantif yang perlu diputuskan/diperbaiki sebelum produksi.
+- **Status approval:** REVISED AFTER AI AUDIT — v0.4 memuat koreksi desain; menunggu review/persetujuan pemilik terhadap versi baru. Produksi tetap terkunci.
 - **Status produksi:** TERKUNCI. Developer dilarang membuat dokumen turunan, naskah/storyboard terpisah, bank soal terpisah, visual brief terpisah, H5P, HTML, manifest, atau artefak produksi sebelum pemilik memberikan approval eksplisit terhadap versi blueprint ini.
-- **Status:** Draf desain instruksional khusus bab; belum menjadi HTML/video/H5P.
+- **Status:** Blueprint desain v0.4 hasil koreksi audit AI; belum disetujui ulang untuk produksi dan belum menjadi HTML/video/H5P.
 - **Versi:** 0.4
 - **Tanggal:** 1 Januari 2027
 - **Jenjang:** SD/MI — persiapan TKA Matematika.
@@ -1005,6 +1005,71 @@ flowchart TD
 
 SP1 mengajarkan keseluruhan, bagian sama besar, pembilang/penyebut dan membandingkan representasi; lulus setelah probe pada representasi berbeda. SP2 melatih perkalian/pembagian yang dibutuhkan saja; gunakan dua item konfirmasi untuk operasi yang gagal. PRE-NUM-03 dapat ditambahkan sebagai latihan faktor persekutuan. Jangan mengulang prasyarat yang telah terbukti siap.
 
+
+### 19.5A Flowchart SP1 — penguatan makna pecahan
+~~~mermaid
+flowchart TD
+ A["LMS launch SP1"] --> B["Tampilkan satu keseluruhan dan bagian sama besar"]
+ B --> C["Murid identifikasi keseluruhan, pembilang, penyebut"]
+ C --> D{"Representasi dan notasi tepat?"}
+ D -->|"Tidak"| E["Feedback: keseluruhan / ukuran bagian / notasi"]
+ E --> F["Contoh visual alternatif"]
+ F --> C
+ D -->|"Ya"| G["Probe konfirmasi dengan gambar berbeda"]
+ G --> H{"Bukti konsisten?"}
+ H -->|"Tidak"| E
+ H -->|"Ya"| I["Kirim evidence PRE-FRAC-01/02 ke LMS"]
+ I --> J["LMS evaluasi gap prasyarat tersisa"]
+~~~
+
+### 19.5B Flowchart SP2 — penguatan operasi dasar
+~~~mermaid
+flowchart TD
+ A["LMS launch SP2"] --> B["Pilih skill operasi yang gagal"]
+ B --> C["Contoh singkat perkalian atau pembagian"]
+ C --> D["Murid menyelesaikan latihan pertama"]
+ D --> E{"Hasil dan proses tepat?"}
+ E -->|"Tidak"| F["Feedback pada fakta operasi yang salah"]
+ F --> G["Model kelompok / array / cek balik"]
+ G --> D
+ E -->|"Ya"| H["Latihan konfirmasi dengan angka baru"]
+ H --> I{"Dua bukti memadai?"}
+ I -->|"Tidak"| F
+ I -->|"Ya"| J["Kirim evidence PRE-NUM-01/02 ke LMS"]
+ J --> K["LMS evaluasi kesiapan membuka S01"]
+~~~
+
+### 19.7A Flowchart S-FINAL — asesmen bab
+~~~mermaid
+flowchart TD
+ A["LMS launch S-FINAL"] --> B["Muat blueprint, rubrik, dan item version"]
+ B --> C["Murid mengerjakan 10 butir baru"]
+ C --> D["Validasi respons dan simpan attempt"]
+ D --> E{"Semua butir selesai?"}
+ E -->|"Tidak"| C
+ E -->|"Ya"| F["Kirim evidence per Skill ID"]
+ F --> G["LMS evaluasi rule version dan bukti per skill"]
+ G --> H{"Evidence cukup dan semua skill kritis memenuhi rule?"}
+ H -->|"Ya"| I["Unlock S-TRANSFER / tandai final test lulus"]
+ H -->|"Tidak"| J["Peta gap per Skill ID dan Error Code"]
+ J --> K["Unlock S-REMED lalu S-RETEST paralel"]
+ K --> L["LMS evaluasi evidence retest"]
+ L --> H
+~~~
+
+### 19.7B Flowchart S-TRANSFER — penerapan baru
+~~~mermaid
+flowchart TD
+ A["LMS launch S-TRANSFER"] --> B["Tampilkan soal/representasi baru yang belum pernah dipakai"]
+ B --> C["Murid memilih strategi dan menyelesaikan secara mandiri"]
+ C --> D["Murid memberi alasan atau pemeriksaan sesuai skill"]
+ D --> E["Rubrik menilai penerapan dan transfer"]
+ E --> F{"Evidence transfer memadai?"}
+ F -->|"Tidak"| G["Catat gap; arahkan remediasi spesifik/review guru"]
+ F -->|"Ya"| H["Kirim evidence transfer ke LMS"]
+ H --> I["LMS perbarui mastery dan laporan bab"]
+~~~
+
 ### 19.6 S02 latihan mandiri/H5P
 
 S02 adalah unit sesi untuk satu set latihan; setiap paket H5P mandiri memiliki Activity ID dan flowchart sendiri. Aktivitas yang tersedia:
@@ -1040,7 +1105,7 @@ S-FINAL berisi 10 butir baru, tidak menyalin contoh/checkpoint secara persis. Se
 | FT-01 | FRAC-MEANING, EQUAL-WHOLE | Pilih representasi 2/3 dari tiga gambar dengan keseluruhan sama | 3 bagian sama besar, 2 diarsir |
 | FT-02 | EQUAL-WHOLE, EQUIV-VISUAL | Dua pita tidak sama panjang; jelaskan mengapa jumlah arsiran saja tidak cukup | Keseluruhan/unit pembanding harus setara |
 | FT-03 | EQUIV-VISUAL | Pasangkan 3/6 dengan representasi pita senilai | 3/6 = 1/2 |
-| FT-04 | EQUIV-NUMBERLINE | Tempatkan 2/5 dan 4/10 pada garis 0–1 | Kedua marker pada 0,4 |
+| FT-04 | EQUIV-NUMBERLINE | Tempatkan 2/5 dan 4/10 pada garis 0–1 | Kedua marker pada titik yang sama (2/5 = 4/10); tidak perlu memperkenalkan notasi desimal |
 | FT-05 | EQUIV-RULE | Buat pecahan senilai 3/7 dengan penyebut 28 | 12/28; faktor 4 |
 | FT-06 | EQUIV-RULE | Lengkapi 4/9 = ?/27 dan jelaskan faktor | 12; faktor 3 |
 | FT-07 | SIMPLIFY | Sederhanakan 18/24 dan tunjukkan faktor | 3/4; bagi 6 |
@@ -1080,7 +1145,7 @@ flowchart TD
  I --> B
 ~~~
 
-Setelah dua siklus remediasi tanpa bukti kemajuan pada skill sama, hentikan pengulangan identik, tandai needs_review dan tawarkan dukungan guru/representasi alternatif. Angka dua adalah batas dukungan awal pilot, bukan ambang mastery.
+Setelah dua siklus remediasi tanpa bukti kemajuan pada skill sama, hentikan pengulangan identik, tandai needs_review dan tawarkan dukungan guru/representasi alternatif. Angka dua adalah batas dukungan awal pilot, bukan ambang mastery. Pada checkpoint S01, maksimal dua percobaan identik sebelum menawarkan representasi alternatif; retry historis tidak dihapus.
 
 ### 19.9 Traceability sumber → kompetensi → sesi → evidence
 
@@ -1140,3 +1205,7 @@ Aturan:
 - Revisi substantif ini adalah blueprint v0.4 dan tetap CHANGES_REQUESTED sampai pemilik meninjau dan menyatakan approved.
 - Produksi turunan tetap terkunci.
 - Setelah approval baru, audit AI ulang pada SHA yang disetujui; review guru/ahli dan uji runtime tetap terpisah.
+
+
+### Riwayat revisi tambahan
+- **0.4 — 1 Januari 2027:** flowchart terpisah SP1, SP2, S-FINAL, dan S-TRANSFER; koreksi item final test; batas retry dan dukungan alternatif. Status menunggu persetujuan ulang pemilik.
