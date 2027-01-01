@@ -408,7 +408,7 @@ Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedb
 | Item ID | Prompt/stimulus | Kunci |
 |---|---|---|
 | CP-01 | Pilih model 4/7 dari tiga gambar; satu memiliki bagian tidak sama besar | 4 dari 7 bagian sama besar |
-| CP-02 | Dua pita sama panjang: 2/8 dan 1/4; apakah arsiran sama? | Ya, nilai sama |
+| CP-02 | Sebuah model pita dibagi menjadi delapan bagian, tetapi satu bagian jauh lebih besar dari bagian lain. Seorang murid menyebut empat bagian terpilih sebagai 4/8. Identifikasi cacat model dan jelaskan mengapa penyebut 8 belum cukup untuk menyebutnya delapan bagian yang sama besar. | Model tidak memenuhi partisi sama besar; pecahan 4/8 tidak sah untuk representasi tersebut sampai whole dipartisi menjadi delapan bagian sama besar. |
 | CP-03 | Bandingkan 3/7 dengan 9/21 | Senilai; faktor ×3 |
 | CP-04 | Lengkapi 5/12 = ?/36 | 15; faktor ×3 |
 | CP-05 | S01 §8.2 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 5/14 dan 10/28 di titik sama | ACCURACY_FIRST |
