@@ -25,17 +25,23 @@ Baca dokumen berikut:
 7. ai-audit-reference-mat.md
 8. materi matematika/sd/materi-final/01-pecahan-senilai.md
 9. materi matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md
+10. audit-pilot/SD01_ITEM_TRACEABILITY_REGISTER.md
 
 Jangan mengklaim telah membaca dokumen yang tidak benar-benar diakses. Jika ada dokumen tidak tersedia, catat keterbatasannya.
 
 ### 3. Independensi dan perlakuan sumber
 
 Lakukan pemeriksaan fresh-room:
-- Jangan mencari, membaca, atau meminta laporan audit terdahulu, revision register, prompt audit lama, komentar reviewer, atau daftar temuan historis.
+- Jangan mencari, membaca, atau meminta laporan audit terdahulu, revision register, rekonsiliasi, komentar reviewer, atau daftar temuan historis. Jangan membaca `audit-pilot/REVISION_REGISTER_AND_CHANGE_PLAN.md` atau `audit-pilot/INDEPENDENT_AUDIT_RECONCILIATION_2027-01-01.md` sebelum menyelesaikan audit mandiri.
 - Jangan memakai kesimpulan dari audit/review lain.
 - Jangan menganggap status, checklist, atau klaim closure dalam dokumen sebagai bukti bahwa persyaratan telah dipenuhi.
 - Jangan mengubah repository, membuat branch, commit, pull request, atau deployment.
-- Jika Anda pernah terlibat dalam penyusunan blueprint ini, ungkapkan keterlibatan tersebut dan jelaskan dampaknya pada independensi.
+- **Syarat auditor berbeda:** gunakan model/LLM berbeda dari model yang melakukan review terdahulu dan tidak pernah melakukan review, penyusunan, revisi, atau rekonsiliasi blueprint SD-01. Nyatakan provider, nama model lengkap, versi/build, tanggal, dan apakah pernah terlibat sebelumnya. Jika tidak dapat memastikan identitas atau non-involvement, verdict wajib `NOT AUDITABLE AS INDEPENDENT REVIEW`.
+- Jangan memakai model yang sama dengan auditor awal yang menghasilkan PASS WITH CONDITIONS (versi persisnya tidak tercatat).
+- Utamakan provider berbeda; bila pilihan lintas-provider tersedia, pilih provider berbeda dari auditor sebelumnya.
+- Jangan memakai memory/konteks percakapan atau ringkasan audit lama sebagai bahan awal.
+
+Jika Anda pernah terlibat dalam penyusunan blueprint ini, ungkapkan keterlibatan tersebut. Keterlibatan sebelumnya menggugurkan status auditor independen.
 
 Selesaikan analisis mandiri sebelum menerima atau membandingkan laporan auditor lain.
 
@@ -108,6 +114,8 @@ Periksa:
 Audit novelty harus membedakan fungsi item. Worked example dapat mengulang pola atau stimulus untuk scaffolding. Pengulangan pada gate, final, atau retest harus diperiksa lebih ketat karena dapat merusak independensi evidence. Jangan mengklasifikasikan setiap pengulangan angka dalam pengajaran sebagai blocker tanpa menilai fungsi dan dampaknya.
 
 ### 8. Audit traceability per item
+
+Periksa `audit-pilot/SD01_ITEM_TRACEABILITY_REGISTER.md` terhadap seluruh item bernama di blueprint. Rekonsiliasi jumlah 74 record, cari ID hilang/ganda/orphan, lalu validasi substansi tiap field. Jangan menerima kelengkapan tabel sebagai bukti validitas.
 
 Periksa apakah setiap item individual mempunyai satu record, bukan hanya rentang ID. Field minimum:
 - item_id dan versi;
@@ -241,3 +249,8 @@ Jangan mengklaim telah menguji HTML, H5P, video, aksesibilitas runtime, efektivi
 Jangan menyatakan blueprint disetujui pemilik atau siap produksi. Audit dokumen tidak menggantikan review ahli Matematika, approval pemilik, uji guru/murid, runtime, atau kalibrasi empiris.
 
 Serahkan laporan berbasis bukti. Jangan mengedit repository atau melakukan deployment.
+
+
+### 16. Gerbang independensi final
+
+Audit final hanya independen jika auditor menyatakan model/provider berbeda, tidak pernah terlibat dalam review/authoring/revision SD-01, fetch sendiri HEAD dan file aktif pada main, tidak membaca laporan/revision register/reconciliation historis sebelum menyelesaikan audit mandiri, dan mengaudit seluruh item bernama. Jika salah satu syarat gagal, hasil hanya boleh disebut second opinion teknis, bukan audit independen final. Jangan mengedit repository, membuat branch/commit/PR, atau deploy.

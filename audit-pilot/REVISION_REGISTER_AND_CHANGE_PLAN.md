@@ -404,3 +404,12 @@ Laporan rekonsiliasi lengkap disimpan pada:
 Baseline yang dinyatakan auditor eksternal: `038f544e97147491535e05afac69a3ca79cd5d48`.
 
 Dokumen hasil rekonsiliasi dan perbaikan dibuat di branch `main` saja. Gunakan HEAD dan blob SHA aktual terbaru sebelum audit independen berikutnya; jangan memakai provenance lama dari register ini sebagai baseline audit baru.
+
+
+## 11. MAJ-03 — author compilation of item-level traceability register (1 January 2027)
+
+Created `audit-pilot/SD01_ITEM_TRACEABILITY_REGISTER.md` with 74 individual records from blueprint §§5–12: S00 8, SP1 6, SP2 4, worked examples 4, checkpoints 9, Gerbang PASS 8, S-FINAL 16, S-RETEST 16, and CTX 3. Blueprint §15 now points to the register. Audit Reference §21.10 defines the required inspection protocol. The independent audit prompt now requires this register and a different model with no prior involvement.
+
+The register deliberately does not invent numerical timing targets, expert-approved cognitive levels where absent, item-specific error codes not defined in source, separate key/rubric version identifiers, or independent novelty approval. These remain visible review gaps.
+
+Status: **AUTHOR-ADDRESSED — INDEPENDENT AUDIT REQUIRED**. MAJ-03 is not independently closed. The auditor must verify complete coverage, every mapping and field, novelty, timing modes, and acceptance criteria against the current source.

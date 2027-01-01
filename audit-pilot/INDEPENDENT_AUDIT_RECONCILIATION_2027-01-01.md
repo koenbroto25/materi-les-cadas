@@ -27,7 +27,7 @@ Perubahan penulis tidak otomatis menutup temuan eksternal. Status INDEPENDENTLY-
 | BLK-01 | VALID — IN SCOPE, dengan batas LMS | AUTHOR-ADDRESSED; independent recheck pending | Blueprint §7 sebelumnya hanya berisi urutan prosa tetapi menyebut dirinya flowchart kanonis. Ditambahkan tujuh flowchart Mermaid untuk master journey, S00, SP1, SP2, S01, S-FINAL, serta S-REMED/S-RETEST. Diagram hanya menjelaskan alur pedagogis, evidence konten, dan transisi pembelajaran. State machine, retry platform, event/API, technical failure, reviewer queue, dan runtime routing tetap menjadi tanggung jawab LMS. |
 | MAJ-01 | VALID — IN SCOPE | AUTHOR-ADDRESSED; independent recheck pending | Duplikasi heading §16 di master-blueprint-mat.md diperbaiki dengan mengubah heading klarifikasi kedua menjadi §17. Penomoran heading kini unik. |
 | MAJ-02 | VALID — IN SCOPE | AUTHOR-ADDRESSED; independent recheck pending | FT-14 dipetakan ke EQUIV-RULE karena bukti utama adalah penggunaan faktor sama. FT-15 dipetakan ke EQUIV-JUSTIFY karena bukti utama adalah pemilihan dan pembuktian strategi. Transfer merupakan tuntutan aplikasi M6, bukan otomatis Skill ID baru. Tidak dibuat Skill ID generik/duplikat. |
-| MAJ-03 | VALID — IN SCOPE | OPEN — EVIDENCE REQUIRED | Register §15 masih berupa ringkasan cakupan dengan rentang ID, belum satu record lengkap per item. Field source_reference, cognitive_level, error_code, rubric_version, evidence_fields, provenance, novelty_check, dan profil timing individual belum lengkap untuk semua item. Ini tetap menghalangi klaim siap produksi/approval. |
+| MAJ-03 | VALID — IN SCOPE | AUTHOR-ADDRESSED — INDEPENDENT AUDIT REQUIRED | Register `audit-pilot/SD01_ITEM_TRACEABILITY_REGISTER.md` dibuat dengan 74 record; §15 blueprint menunjuk register. Field tanpa dasar ditandai NOT_DEFINED/NOT_VERSIONED/PENDING/NOT_CALIBRATED, bukan direka. Auditor harus memverifikasi coverage, mapping, substansi field, novelty, dan acceptance; belum independently closed. |
 | MOD-01 | VALID — IN SCOPE | AUTHOR-ADDRESSED; independent recheck pending | Stimulus EX-W04 diubah dari pita 12 cm/20 cm menjadi 14 cm/22 cm; hasil bagian 7 cm/11 cm. SP1-TEACH-WHOLE-01 tetap memakai 12 cm/20 cm. Asset SD01-V04 diperbarui. |
 | MOD-02 | VALID — IN SCOPE | AUTHOR-ADDRESSED; independent recheck pending | Kunci retest ditulis eksplisit: RT-WHOLE-A menghasilkan 5 cm dan 8 cm; RT-WHOLE-B menghasilkan 14 L dan 24 L. |
 | MOD-03 | VALID — IN SCOPE | AUTHOR-ADDRESSED; independent recheck pending | Status pada materi sumber diperjelas menjadi LULUS AUDIT DESAIN NASKAH MATERI dan diberi penjelasan bahwa status itu tidak menyetujui blueprint, produksi, atau keseluruhan paket bab. |
@@ -66,15 +66,9 @@ Hasil di atas adalah hitung ulang aritmetika atas perubahan yang dilakukan, buka
 
 ### MAJ-03 — register traceability per item
 
-Ini adalah temuan utama yang belum selesai. Register saat ini tidak memenuhi ketentuan satu baris per item dengan seluruh field wajib. Ringkasan ID/rentang tidak cukup.
+**Author action completed:** `audit-pilot/SD01_ITEM_TRACEABILITY_REGISTER.md` dibuat dengan 74 record individual untuk item bernama di §§5–12. Blueprint §15 menunjuk register kanonis; `ai-audit-reference-mat.md` §21.10 menetapkan pemeriksaan register untuk blueprint berikutnya.
 
-Pekerjaan berikutnya:
-1. Buat record individual untuk setiap item diagnostik, remedial, worked example, checkpoint, gate, final, retest, dan konteks.
-2. Isi source_reference/provenance, primary Skill ID, prerequisite, asset, format, cognitive level, scoring, key/rubric version, error code, evidence, dan novelty.
-3. Tentukan timing_mode dan timing_start_stop_rule per item berdasarkan tujuan latihan.
-4. Jika target waktu belum memiliki dasar, tulis NOT_CALIBRATED secara eksplisit; jangan membuat angka buatan.
-5. Pisahkan status field belum diisi dari status item sudah direview.
-6. Verifikasi register terhadap seluruh item di blueprint, bukan hanya daftar FT.
+**Belum independently closed:** auditor harus memverifikasi bahwa 74 mencakup seluruh item respons, tidak ada duplikasi/orphan, mapping Skill/Prerequisite akurat, field memiliki substansi, novelty lintas artefak benar, dan format memenuhi standar. Target waktu, cognitive level non-FT, error code yang belum didefinisikan, dan rubric version yang belum ada ditandai jujur sebagai gap; tidak direka.
 
 ### Validasi ahli dan empiris
 
