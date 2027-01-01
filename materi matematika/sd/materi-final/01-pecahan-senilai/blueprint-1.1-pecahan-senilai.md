@@ -1,8 +1,8 @@
 # Blueprint Khusus — 1.1 Pecahan Senilai
 
-- **Versi:** 1.8 — perbaikan temuan fresh-room FR-01–FR-12 dan FR-14d; penyelarasan register evidence, prompt, pemetaan segmen, spesifikasi aset, remediasi, dan metadata.
+- **Versi:** 1.9 — penutupan NF-01–NF-03; pemetaan tematis GATE-01H, penyelarasan retest SIMPLIFY dengan prasyarat pembagian faktor 2–5, dan pembaruan referensi prompt audit.
 - **Tanggal:** 2 Januari 2027.
-- **Status desain:** REVISED v1.8 — temuan fresh-room FR-01–FR-07 dan FR-08–FR-12/FR-14d telah ditindaklanjuti oleh penulis; pemeriksaan internal atas diff dan sweep silang register dicatat di §15.4E. Closure independen atas perubahan tetap pending; blueprint belum berstatus PASS/approved. Review ahli Matematika bukan persyaratan acceptance. Aset final belum diproduksi dan bukan blocker kelengkapan dokumen blueprint; produksi tetap terkunci.
+- **Status desain:** REVISED v1.9 — re-audit independen fresh-room atas v1.8 menghasilkan PASS WITH CONDITIONS; NF-01–NF-03 telah ditindaklanjuti pada v1.9 dan diverifikasi secara terarah oleh penulis sebagaimana dicatat di §15.4F. Approval pemilik tetap pending; blueprint belum berstatus APPROVED. Review ahli Matematika bukan persyaratan acceptance. Aset final belum diproduksi dan bukan blocker kelengkapan dokumen blueprint; produksi tetap terkunci.
 - **Status produksi:** TERKUNCI. Dokumen ini bukan izin membuat HTML, H5P, video, aset final, atau melakukan deployment.
 - **Material ID:** SD-01.
 - **Jenjang:** SD/MI kelas 6; persiapan TKA Matematika.
@@ -497,12 +497,14 @@ Kontrak paket: H5P.QuestionSet, delapan item dalam urutan tersebut, dengan ID st
 |---|---|---|
 | 2 | CP-01, CP-02 bagian A, GATE-01D | Makna whole, partisi sama besar, pembilang/penyebut, dan diagnosis partisi tidak sah. |
 | 3 | EX-W01, CP-02 bagian B, GATE-01A | Kesetaraan visual pada whole sama; CP-02B menjadi bukti formatif EQUIV-VISUAL. |
-| 4 | EX-W04, GATE-01E, CTX-01, CTX-02 | Whole, proporsi, dan kuantitas absolut. |
+| 4 | EX-W04, GATE-01E, GATE-01H, CTX-01, CTX-02 | Whole, proporsi, kuantitas absolut, serta kecukupan data kapasitas/volume pada konteks tangki. |
 | 5 | EX-W02, CP-03, CP-04, CP-07, CP-08, CP-09, CTX-03, GATE-01B, GATE-01G | Faktor sama, pembentukan pecahan senilai, koreksi faktor, kesetaraan ukuran, model bagian-keseluruhan, dan justifikasi. |
 | 6 | CP-05, GATE-01F | Posisi dan kesetaraan pada garis bilangan. |
 | 7 | EX-W03, CP-06, GATE-01C | Penyederhanaan dan bentuk paling sederhana. |
-| 8 | GATE-01A–GATE-01H | Gerbang mengumpulkan bukti delapan Skill ID. |
+| 8 | GATE-01A–GATE-01H | Lokasi pelaksanaan seluruh item gerbang; pemetaan segmen 2–7 di atas hanya menunjukkan jangkar tematis. |
 | 9 | Tidak ada checkpoint tambahan | Strategi cepat dan transfer diajarkan setelah PASS. |
+
+Pemetaan item gate pada segmen 2–7 menunjukkan jangkar tematis, bukan lokasi administrasi/pelaksanaan. Seluruh GATE-01A–GATE-01H tetap dikerjakan pada segmen 8. GATE-01H dipetakan secara tematis ke segmen 4 karena menguji whole, proporsi, dan kecukupan data kapasitas/volume.
 
 S02-01–S02-08 merupakan Question Set pasca-S01; SP1/SP2 adalah sesi prasyarat kondisional. Item S-FINAL/RETEST tetap dilaksanakan pada sesi masing-masing.
 
@@ -633,7 +635,7 @@ Remediasi ditentukan berdasarkan Skill ID dan jenis kesalahan konseptual, bukan 
 | EQUIV-VISUAL | RT-VIS-A: 3/9 dan 1/3 pada grid baru | RT-VIS-B: 4/12 dan 1/3 pada susunan titik | Mengidentifikasi kesetaraan dan memberi alasan |
 | EQUIV-NUMBERLINE | RT-NL-A: bangun garis 0–1 dan letakkan 3/8 serta 6/16 pada titik sama | RT-NL-B: pada garis bertanda 0, 1/4, 1/2, 3/4, 1, tentukan interval tempat 5/12 berada dan jelaskan | Membangun representasi dan menginterpretasikan interval nilai pecahan |
 | EQUIV-RULE | RT-RULE-A: 7/15 dengan faktor 2 → 14/30 | RT-RULE-B: pecahan 21/45 diberikan sebagai hasil pembentukan pecahan senilai dari 7/15; temukan faktor pembentuknya dan verifikasi dengan menyederhanakan kembali | Menentukan faktor skala dan membuktikan relasi balik |
-| SIMPLIFY | RT-SIMP-A: 16/28 → 4/7 | RT-SIMP-B: model pita 21/28; pilih bentuk paling sederhana: A) 3/4; B) 7/8; C) 4/7; jelaskan pembilang dan penyebut dibagi 7 → 3/4 | Faktor persekutuan dan FPB hasil = 1 |
+| SIMPLIFY | RT-SIMP-A: 16/28 → 4/7 | RT-SIMP-B: model pita 28/40; pilih bentuk paling sederhana: A) 7/10; B) 7/8; C) 4/5; jelaskan pembilang dan penyebut dibagi 4 → 7/10 | Faktor persekutuan dan FPB hasil = 1 |
 | EQUIV-JUSTIFY | RT-JUST-A: tentukan apakah 6/10 dan 9/15 senilai; buktikan dengan faktor yang sama atau representasi lain yang sah. | RT-JUST-B: tentukan apakah 5/16 dan 15/48 senilai; buktikan dengan faktor yang sama atau representasi lain yang sah. | Justifikasi benar dan relevan |
 | TKA-MODEL | RT-MODEL-A: pita 25 cm, bagian 15 cm ditandai; tuliskan 15/25 dan sederhanakan menjadi 3/5 | RT-MODEL-B: wadah 32 L, bagian 20 L terisi; tuliskan 20/32 dan sederhanakan menjadi 5/8 | Menetapkan whole/part, menuliskan pecahan bagian-keseluruhan, dan membuktikan kesetaraan; tidak menguji pecahan × bilangan asli |
 
@@ -668,7 +670,7 @@ Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strate
 | SD01-V04 | Whole diketahui berbeda/tidak diketahui; S02-06 14/26 cm masing-masing 1/2 (7/13 cm), RT-WHOLE-B 18 cm pada 2/3 dan 24 cm pada 1/2 (keduanya 12 cm), serta varian lain sesuai prompt pemakai | PRE-01B, PRE-02B, SP1-CF-WHOLE-01, SP1-TEACH-WHOLE-01, SP1-RT-WHOLE-01, EX-W04, S02-06, FT-11, GATE-01E, RT-WHOLE-A, RT-WHOLE-B, CTX-02 | Tabel ukuran whole, proporsi, dan hasil bagian absolut sesuai item |
 | SD01-V05 | Transformasi dengan faktor sama; varian EX-W02 2/5→8/20, RT-RULE-A 7/15→14/30, dan RT-RULE-B 7/15→21/45 | EX-W02, RT-RULE-A, RT-RULE-B | Tabel transformasi atas/bawah |
 | SD01-V06 | Garis 0–1; 5/14=10/28; 3/10 keliru di titik tengah; 5/10=1/2; 4/10=2/5; 3/8=6/16; 5/12 di interval 1/4–1/2 | CP-05, S02-05, FT-04, GATE-01F, RT-NL-A, RT-NL-B | Tabel posisi pecahan dan koordinat |
-| SD01-V07 | Penyederhanaan: 12/18→2/3; 16/20→8/10→4/5; 25/35→5/7; 18/24→3/4; 6/8, 9/12, 12/16→3/4; 24/36→2/3; 16/28→4/7; 21/28→3/4 | EX-W03, CP-06, S02-04, GATE-01C, FT-07, FT-08, RT-SIMP-A, RT-SIMP-B | Langkah hitung teks dan faktor persekutuan |
+| SD01-V07 | Penyederhanaan: 12/18→2/3; 16/20→8/10→4/5; 25/35→5/7; 18/24→3/4; 6/8, 9/12, 12/16→3/4; 24/36→2/3; 16/28→4/7; 28/40→7/10 | EX-W03, CP-06, S02-04, GATE-01C, FT-07, FT-08, RT-SIMP-A, RT-SIMP-B | Langkah hitung teks dan faktor persekutuan |
 | SD01-V08 | Tiga kartu 7/13, 14/26, 21/39; semua senilai dengan faktor ×2 dan ×3 | FT-14 | Daftar kartu dan relasi nilai |
 | SD01-V09 | Whole tidak diketahui dan whole diketahui berbeda; termasuk S02-07, GATE-01H, FT-12, CTX-01, CTX-02 | S02-07, GATE-01H, FT-12, CTX-01, CTX-02 | Data ukuran/proporsi dalam tabel |
 | SD01-V10 | FT-02: 4/14, 4/12, 6/14 untuk 2/7; FT-03: 8/18, 8/16, 6/18 untuk 4/9 | FT-02, FT-03 | Pilihan teks dengan nilai pecahan. GATE-01A dipindahkan ke model visual SD01-V02 karena konstruknya EQUIV-VISUAL. |
@@ -683,7 +685,7 @@ Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strate
 | V04 | PRE-01B: ukuran whole tidak diberikan; PRE-02B: whole berbeda, masing-masing 1/2; SP1-CF-WHOLE-01: whole 18/30 cm, proporsi 1/3, bagian 6/10 cm; SP1-TEACH-WHOLE-01: 12/20 cm, masing-masing 1/2; SP1-RT-WHOLE-01: 25/45 L, masing-masing 1/5; EX-W04: 14/22 cm, masing-masing 1/2; S02-06: 14/26 cm, masing-masing 1/2, bagian 7/13 cm; FT-11: 18 cm pada 1/3; GATE-01E: whole berbeda, masing-masing 2/3; RT-WHOLE-A: 15/27 cm, masing-masing 1/3; RT-WHOLE-B: 18 cm pada 2/3 dan 24 cm pada 1/2, keduanya 12 cm; CTX-02: 15/24 cm, masing-masing 2/3. | Label ukuran whole dan hasil bagian harus tepat per varian; SVG vector 960×540; NOT REVIEWED. |
 | V05 | EX-W02: 2/5 × 4/4 = 8/20; RT-RULE-A: 7/15 × 2/2 = 14/30; RT-RULE-B: 7/15 × 3/3 = 21/45; verifikasi balik dengan ÷3/÷3. | SVG vector dengan viewBox minimum 960×540 atau tabel transformasi; NOT REVIEWED. |
 | V06 | CP-05: 5/14 dan 10/28; S02-05: 3/10 keliru di titik tengah; FT-04: 5/10 dan 1/2; GATE-01F: 4/10 dan 2/5; RT-NL-A: 3/8 dan 6/16; RT-NL-B: 5/12 pada interval 1/4–1/2. |
-| V07 | EX-W03: 12/18→2/3; CP-06: 16/20→8/10→4/5; S02-04: 25/35→5/7; GATE-01C: 18/24→3/4; FT-07: 6/8, 9/12, 12/16→3/4; FT-08: 24/36→2/3; RT-SIMP-A: 16/28→4/7; RT-SIMP-B: 21/28→3/4. |
+| V07 | EX-W03: 12/18→2/3; CP-06: 16/20→8/10→4/5; S02-04: 25/35→5/7; GATE-01C: 18/24→3/4; FT-07: 6/8, 9/12, 12/16→3/4; FT-08: 24/36→2/3; RT-SIMP-A: 16/28→4/7; RT-SIMP-B: 28/40→7/10. |
 | V08 | FT-14: tiga kartu 7/13, 14/26, 21/39; semua setara, faktor ×2 dan ×3. | SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
 | V09 | S02-07: kapasitas A 10 L, B tidak diketahui; GATE-01H: evaluasi klaim dua tangki 3/5 penuh; FT-12: kapasitas 20/30 L, masing-masing 2/5 → 8/12 L; CTX-01: whole 10/20 cm pada 2/5 → arsiran 4/8 cm; CTX-02: whole 15/24 cm pada 2/3. |
 | V10 | FT-02: 4/14, 4/12, 6/14 untuk 2/7; FT-03: 8/18, 8/16, 6/18 untuk 4/9. | Opsi teks dengan satu jawaban benar; distraktor dipetakan ke miskonsepsi faktor/penyebut. |
@@ -748,7 +750,7 @@ Matriks ini berada di blueprint yang sama agar spesifikasi item, evidence, dan t
 ### 15.1 Aturan pengisian field yang berlaku untuk setiap baris
 
 - **Source reference:** rujukan sesi dan subbagian pada kolom kedua adalah lokasi spesifikasi item/prompt/kunci dalam blueprint ini. Dokumen materi final `materi matematika/sd/materi-final/01-pecahan-senilai.md` menjadi sumber pendukung konsep dan contoh; item yang mengubah stimulus/angka tetap harus dinilai sebagai adaptasi blueprint, bukan diklaim kutipan langsung dari sumber.
-- **Item version:** 82 item yang tidak berubah memiliki `item_version = 1.5`; PRE-02B dan CP-02 yang prompt/opsinya direvisi pada v1.8 memiliki `item_version = 1.6`.
+- **Item version:** 81 item yang tidak berubah memiliki `item_version = 1.5`; PRE-02B, CP-02, dan RT-SIMP-B yang prompt/opsi atau angka targetnya direvisi memiliki `item_version = 1.6`.
 - **Provenance:** seluruh 84 item adalah rancangan konten internal SD-01 pada blueprint v1.1. Tidak ada klaim bahwa item berasal dari bank soal resmi TKA. Status provenance per item: `INTERNAL_BLUEPRINT_DESIGN`.
 - **Review status:** seluruh item `DRAFT — MENUNGGU RE-AUDIT INDEPENDEN`. Label level kognitif di bawah bersifat pemetaan editorial awal; `NOT_MAPPED` berarti item diagnostik prasyarat dan bukan klaim level kognitif TKA.
 - **Novelty check:** `NOT_VERIFIED` untuk seluruh item sampai auditor membandingkan prompt, stimulus, angka, struktur penalaran, dan representasi terhadap materi sumber lengkap serta seluruh item lain dalam paket. ID berbeda saja tidak membuktikan novelty.
@@ -781,7 +783,7 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 
 ### 15.3 Matriks traceability individual
 
-Terdapat 84 item dengan ID unik: 82 item `item_version = 1.5` dan dua item yang prompt/opsinya direvisi (PRE-02B, CP-02) `item_version = 1.6`. Setiap baris mencantumkan `target_time_sec = NOT_CALIBRATED` secara eksplisit (tidak ada angka waktu yang dikarang), klasifikasi `core_enrichment` (`PREREQUISITE` atau `CORE`), dan `rubric_profile` yang merujuk §10.3. Status review tetap `DRAFT — MENUNGGU RE-AUDIT INDEPENDEN`; pencatatan metadata bukan bukti novelty atau approval.
+Terdapat 84 item dengan ID unik: 81 item `item_version = 1.5` dan tiga item yang prompt/opsi atau angka targetnya direvisi (PRE-02B, CP-02, RT-SIMP-B) `item_version = 1.6`. Setiap baris mencantumkan `target_time_sec = NOT_CALIBRATED` secara eksplisit (tidak ada angka waktu yang dikarang), klasifikasi `core_enrichment` (`PREREQUISITE` atau `CORE`), dan `rubric_profile` yang merujuk §10.3. Status review tetap `DRAFT — MENUNGGU RE-AUDIT INDEPENDEN`; pencatatan metadata bukan bukti novelty atau approval.
 
 | Item ID | item_version | Sesi / source reference | Skill / prerequisite | Asset | Format / scoring_basis | Cognitive level* | Error code | Evidence / accuracy criterion | Timing mode | target_time_sec | core_enrichment | rubric_profile |
 |---|---|---|---|---|---|---|---|---|---|
@@ -861,7 +863,7 @@ Terdapat 84 item dengan ID unik: 82 item `item_version = 1.5` dan dua item yang 
 | RT-RULE-A | 1.5 | S-RETEST §11 | EQUIV-RULE / N/A—core | SD01-V05 | isian + proses; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 7/15=14/30; ×2 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
 | RT-RULE-B | 1.5 | S-RETEST §11 | EQUIV-RULE / N/A—core | SD01-V05 | identifikasi faktor skala + verifikasi balik; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 7/15 menjadi 21/45 dengan faktor ×3; verifikasi dengan membagi pembilang dan penyebut 21/45 dengan 3 hingga kembali ke 7/15 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
 | RT-SIMP-A | 1.5 | S-RETEST §11 | SIMPLIFY / N/A—core | SD01-V07 | isian + proses; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 16/28=4/7; FPB 1 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
-| RT-SIMP-B | 1.5 | S-RETEST §11 | SIMPLIFY / N/A—core | SD01-V07 | cocokkan model + pilihan + alasan; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | Model pita 21/28. Pilih bentuk paling sederhana: A) 3/4; B) 7/8; C) 4/7. Kunci A; pembilang dan penyebut dibagi 7. | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
+| RT-SIMP-B | 1.6 | S-RETEST §11 | SIMPLIFY / N/A—core | SD01-V07 | cocokkan model + pilihan + alasan; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | Model pita 28/40. Pilih bentuk paling sederhana: A) 7/10; B) 7/8; C) 4/5. Kunci A; pembilang dan penyebut dibagi 4. | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
 | RT-JUST-A | 1.5 | S-RETEST §11 | EQUIV-JUSTIFY / N/A—core | none | uraian + bukti; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 6/10=9/15 dan alasan valid | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
 | RT-JUST-B | 1.5 | S-RETEST §11 | EQUIV-JUSTIFY / N/A—core | none | uraian + bukti; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 5/16=15/48 dan alasan valid | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
 | RT-MODEL-A | 1.5 | S-RETEST §11 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 15/25 = 3/5; tulis pecahan dari whole dan sederhanakan dengan ÷5 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL |
@@ -925,7 +927,7 @@ Audit novelty dibedakan menurut fungsi pedagogis. Pengulangan pada pengajaran/la
 | S00 PRE-01B ↔ PRE-02B ↔ SP1-CF-WHOLE-01 | PRE-01B menguji kecukupan data whole yang tidak dicantumkan; PRE-02B menguji konsekuensi whole berbeda; probe SP1 mengonfirmasi konsekuensi whole berbeda. | Pertahankan dua konstruk S00 sebagai pasangan diagnosis yang memang berbeda. Ganti probe SP1 menjadi interpretasi representasi tabel/diagram dengan siswa harus mengidentifikasi satuan dan membedakan rasio dari jumlah absolut; jangan mengulang kalimat/perbandingan dua whole. |
 | S02-08 ↔ GATE-01G ↔ CP-09 | Kesemuanya memeriksa klaim atau bukti kesetaraan melalui faktor pengali yang sama. | S02-08 menjadi pemeriksaan kesalahan pada pekerjaan siswa dengan faktor tidak konsisten; GATE-01G tetap evaluasi klaim yang benar tetapi meminta bukti alternatif berupa model/partisi; CP-09 tetap pemilihan strategi dan alasan, tidak meminta pembuktian klaim numerik yang sama. |
 | CP-06 ↔ GATE-01C ↔ FT-07 | Ketiganya menguji penyederhanaan pecahan ke bentuk paling sederhana. | CP-06 menjadi diagnosis kesalahan berhenti pada bentuk yang belum sederhana; GATE-01C tetap respons langsung dengan justifikasi faktor persekutuan; FT-07 menjadi pemilihan bentuk paling sederhana dari beberapa kandidat disertai alasan mengapa kandidat lain belum sederhana. |
-| FT-07 ↔ RT-SIMP-B | Sebelumnya sama-sama menghasilkan 3/4 dari penyederhanaan, sehingga retest berisiko menjadi ingatan item. | Retest Cycle B diganti menjadi respons representasional: cocokkan model pita 21/28 dengan bentuk paling sederhana dan jelaskan pembagian faktor sama; kunci 21/28=3/4. Format model baru, bukan hitungan angka saja. |
+| FT-07 ↔ RT-SIMP-B | Sebelumnya sama-sama menghasilkan 3/4 dari penyederhanaan, sehingga retest berisiko menjadi ingatan item. | Retest Cycle B memakai model pita 28/40 dan meminta siswa memilih 7/10 sebagai bentuk paling sederhana dengan membagi pembilang dan penyebut dengan 4. Bukti visual dan pilihan tetap berbeda fungsi dari RT-SIMP-A (16/28→4/7), sementara kebutuhan aritmetika tetap berada pada faktor 2–5. |
 | S02-05 ↔ RT-NL-B | S02-05 mendiagnosis label 3/10 yang keliru ditempatkan di titik tengah; RT-NL-B menginterpretasikan interval 1/4–1/2 untuk 5/12 pada garis yang sudah bertanda. Struktur respons berbeda: diagnosis kesalahan versus pembacaan interval. |
 | FT-11 ↔ FT-12 ↔ S02-06 ↔ CTX-02 | Klaster whole-known dengan proporsi sama dan bagian absolut berbeda, tetapi beberapa soal hanya mengganti konteks/angka. | S02-06 latihan memilih klaim benar dari tabel; FT-11 hitung panjang bagian satu-satuan per whole; FT-12 hitung dua volume dalam tabel lalu simpulkan perbedaan absolut; CTX-02 minta siswa menjelaskan urutan secara kualitatif tanpa mengulang hitungan FT. |
 | RT-VIS-A ↔ RT-VIS-B | Keduanya ekuivalen 1/3, dengan risiko variasi kosmetik bila hanya angka yang berubah. | A harus menggunakan area grid berarsir; B array/titik yang mewajibkan siswa menyusun kelompok ekuivalen. Jika relasi visualnya tidak berubah, buang salah satu bukti dan sediakan item paralel baru. |
@@ -1002,7 +1004,7 @@ Pemeriksaan historis dilakukan terhadap isi blueprint, materi final bab, standar
 | RAR-11 | §15.3, §10.1, §11 | Rubric profile operasional per Skill ID tersedia pada §10.3 dan seluruh 84 item dipetakan ke profile; aturan gabungan R-MEANING + R-VISUAL kini dinyatakan eksplisit. Pemeriksaan independen atas kecocokan setiap prompt dengan komponen profile belum dilakukan. | Struktur rubrik dan mapping telah dilengkapi; validitas penerapan per item masih menunggu pemeriksaan independen. | **AUTHOR-ADDRESSED; INTERNAL STRUCTURAL CHECK PASS; INDEPENDENT CLOSURE PENDING**. Tidak lagi menjadi pekerjaan penulis terbuka yang belum dispesifikasikan. |
 | RAR-12 | §16 dan §17 | Blueprint menyatakan NOT_PILOTED/NOT_CALIBRATED; tidak ada data siswa, runtime, atau approval pemilik. | Klaim pilot/kalibrasi dan approval tidak boleh dibuat tanpa bukti. | Pilot dan kalibrasi empiris adalah validasi downstream, bukan blocker kelengkapan repository materi. Re-audit independen dan approval pemilik tetap mengikuti project-rules.md. Review ahli Matematika tidak diwajibkan. |
 
-**Hasil hitung ulang internal:** nilai operasi/pecahan numerik yang tercantum pada 84 baris matriks §15.3 diperiksa terhadap prompt dan kunci; seluruh hasil hitung yang dapat ditentukan konsisten, termasuk 32÷4=8; 45÷5=9; 7×4=28; 6×5=30; 5×4=20; 3×5=15; 4×3=12; 40÷5=8; 24÷4=6; 35÷5=7; 2/9=8/36; 25/35=5/7; 5/14=10/28; 14 cm/2=7 cm; 26 cm/2=13 cm; 18×1/3=6; 20×2/5=8; 30×2/5=12; 35/45=7/9; 21/28=3/4; 20/32=5/8; 7/12=21/36; 6/10=9/15; dan 5/16=15/48. Pemeriksaan ini tidak memverifikasi aset visual baru yang belum diproduksi, novelty, kualitas rubrik, atau independensi bukti; bukan bukti audit blind.
+**Hasil hitung ulang internal:** nilai operasi/pecahan numerik yang tercantum pada 84 baris matriks §15.3 diperiksa terhadap prompt dan kunci; seluruh hasil hitung yang dapat ditentukan konsisten, termasuk 32÷4=8; 45÷5=9; 7×4=28; 6×5=30; 5×4=20; 3×5=15; 4×3=12; 40÷5=8; 24÷4=6; 35÷5=7; 2/9=8/36; 25/35=5/7; 5/14=10/28; 14 cm/2=7 cm; 26 cm/2=13 cm; 18×1/3=6; 20×2/5=8; 30×2/5=12; 35/45=7/9; 28/40=7/10; 20/32=5/8; 7/12=21/36; 6/10=9/15; dan 5/16=15/48. Pemeriksaan ini tidak memverifikasi aset visual baru yang belum diproduksi, novelty, kualitas rubrik, atau independensi bukti; bukan bukti audit blind.
 
 **Verdict internal historis v1.6:** REVISED — MENUNGGU RE-AUDIT INDEPENDEN. Review ahli Matematika bukan gerbang acceptance. Re-audit independen tetap perlu memeriksa bukti/konstruk, novelty, dan penerapan rubrik; kebutuhan aset final berada pada tahap produksi terpisah dan bukan blocker kelengkapan dokumen. Pilot/kalibrasi empiris serta runtime adalah tahap downstream. Approval pemilik tetap diperlukan. Produksi aset/HTML/H5P tetap terkunci sampai diizinkan.
 
@@ -1058,6 +1060,17 @@ Baseline audit independen: commit `80882b77a9a5dc637fdf24c8c5186400d90158b9` (la
 
 **Batas status:** pemeriksaan internal penulis tidak mengubah verdict fresh-room CHANGES REQUIRED menjadi PASS. Diperlukan re-verifikasi independen bertarget atas diff FR-01–FR-14d yang dapat diperbaiki, lalu approval pemilik. Review ahli Matematika, produksi aset, runtime LMS, H5P/HTML, pilot, dan kalibrasi tidak ditambahkan sebagai blocker kelengkapan dokumen.
 
+
+### 15.4F Disposisi NF-01–NF-03 setelah re-audit independen v1.8
+
+| Finding | Evaluasi dan tindakan v1.9 | Status |
+|---|---|---|
+| NF-01 P3 | GATE-01H dipetakan sebagai jangkar tematis ke segmen 4 karena menguji whole, proporsi, dan kecukupan data kapasitas/volume. Catatan §8.3A menegaskan bahwa seluruh GATE-01A–H tetap dilaksanakan pada segmen 8. | AUTHOR-FIXED; pemetaan dan batas lokasi diverifikasi konsisten |
+| NF-02 P3 | RT-SIMP-B diubah dari 21/28→3/4 (pembagi 7) menjadi 28/40→7/10 (pembagi 4). Bukti prasyarat pembagian dengan 4 tersedia pada S00 (32÷4 dan 24÷4); item tetap mengukur SIMPLIFY, memakai model pita, meminta bentuk paling sederhana, dan memiliki kunci A. Versi item dinaikkan ke 1.6. V07, §11, §15.3, novelty, dan catatan verifikasi numerik diselaraskan. | AUTHOR-FIXED; aritmetika, prasyarat faktor, dan konsistensi lintas register diverifikasi |
+| NF-03 P3 | Dua rujukan pada prompt audit naskah materi diperbarui dari `ai-audit-reference-mat.md` v1.5 menjadi v1.6; versi prompt dinaikkan ke 1.2 dan change log diperbarui. | AUTHOR-FIXED; kedua rujukan diverifikasi |
+
+**Batas verifikasi v1.9:** pemeriksaan di atas adalah verifikasi terarah oleh penulis atas tiga perubahan P3, bukan klaim bahwa commit v1.9 telah menjalani fresh-room re-audit independen baru. Verdict independen PASS WITH CONDITIONS tetap merujuk commit v1.8. Approval pemilik diminta atas v1.9 dengan riwayat tersebut dinyatakan transparan.
+
 ## 16. Timing, calibration, TKA, dan batas verifikasi
 
 Semua item belum diuji pilot; difficulty empiris tetap `NOT_CALIBRATED` dan `target_time_sec=NOT_CALIBRATED`. §15.3A memberi klasifikasi editorial provisional Mudah/Sedang; bukan hasil pilot atau dasar target waktu. Semua checkpoint/konteks dimulai `ACCURACY_FIRST`.
@@ -1111,7 +1124,7 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 ### 17.4 Status persetujuan
 
 - Master Blueprint Matematika (master-blueprint-mat.md): DRAFT; masih menunggu review independen pihak ketiga sesuai project-rules.md §6.4 dan §7.2.
-- Blueprint Khusus Pecahan Senilai (Material ID SD-01) v1.8: review ahli Matematika telah dihapus sebagai persyaratan acceptance atas instruksi pemilik; re-audit independen fresh-room dan approval pemilik tetap pending. Aset final belum diproduksi dan bukan blocker kelengkapan dokumen.
+- Blueprint Khusus Pecahan Senilai (Material ID SD-01) v1.9: re-audit independen fresh-room atas v1.8 menghasilkan PASS WITH CONDITIONS; NF-01–NF-03 telah ditindaklanjuti dan diverifikasi terarah oleh penulis pada v1.9. Review ahli Matematika bukan persyaratan acceptance. Approval pemilik tetap pending. Aset final belum diproduksi dan bukan blocker kelengkapan dokumen.
 - Blueprint SD-01 dapat diajukan ke gerbang approval pemilik setelah temuan P1/P2 yang memengaruhi acceptance diperbaiki dan re-verifikasi independen bertarget atas diff menyatakan perbaikan memadai. Temuan P3 yang bersifat editorial/rekomendasi, serta input eksternal yang berstatus NOT VERIFIED dan bukan blocker menurut kriteria audit, tetap dicatat transparan tanpa mengubahnya menjadi syarat baru acceptance.
 - Status progres, checklist internal, atau penutupan temuan oleh penulis bukan pengganti persetujuan pihak ketiga maupun persetujuan pemilik.
 
@@ -1127,4 +1140,5 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 - v1.5 — 2 Januari 2027: koreksi GATE-01A menjadi bukti visual EQUIV-VISUAL yang benar-benar menggunakan dua model whole identik; pisahkan subvarian aset CP-02A/CP-02B; buat rubric profile operasional per Skill ID dan hubungkan ke setiap item; tambahkan target_time_sec dan core_enrichment pada 84/84 baris; normalkan Asset ID pada matriks; inventaris tiga SVG existing. Re-audit independen dan approval tetap pending.
 - v1.6 — 2 Januari 2027: hapus review ahli Matematika sebagai persyaratan/blocker acceptance atas instruksi pemilik; hapus tiga SVG lama buatan AI dari direktori `materi matematika/sd/aset-visual/`; catat bahwa tidak ada aset SVG lama yang disetujui/aktif untuk blueprint SD-01. Aset final belum diproduksi dan bukan blocker kelengkapan dokumen; produksi tetap terkunci sampai persetujuan terpisah. Re-audit independen fresh-room dan approval pemilik tetap pending.
 - v1.7 — 2 Januari 2027: sinkronkan prompt dan standar audit; koreksi versi metadata §15.1, varian CP-02B, dan aturan rubric profile gabungan; rekonsiliasi status RAR-09–RAR-11; catat re-audit statis internal NON-BLIND beserta batas klaim. Fresh-room independen dan approval pemilik tetap pending.
-- v1.8 — 2 Januari 2027: perbaiki FR-01–FR-07 dan FR-08–FR-12/FR-14d dari laporan fresh-room 2 Januari 2027: koreksi evidence GATE-01A dan prompt CP-02; lengkapi pemetaan segmen S01; sinkronkan V05/V09; normalkan prasyarat retest; tambahkan peta aktivitas remediasi konten; selaraskan level kognitif, error code, referensi TKA, opsi diagnostik, redaksi probe, dan status approval. Re-verifikasi independen atas diff dan approval pemilik tetap pending.
+- v1.8 — 2 Januari 2027: perbaiki FR-01–FR-07 dan FR-08–FR-12/FR-14d dari laporan fresh-room 2 Januari 2027: koreksi evidence GATE-01A dan prompt CP-02; lengkapi pemetaan segmen S01; sinkronkan V05/V09; normalkan prasyarat retest; tambahkan peta aktivitas remediasi konten; selaraskan level kognitif, error code, referensi TKA, opsi diagnostik, redaksi probe, dan status approval. Re-audit independen menghasilkan PASS WITH CONDITIONS; approval pemilik tetap pending.
+- v1.9 — 2 Januari 2027: tutup NF-01 dengan pemetaan tematis GATE-01H ke segmen 4 dan penjelasan bahwa seluruh gate dilaksanakan pada segmen 8; tutup NF-02 dengan mengganti RT-SIMP-B dari 21/28 (pembagi 7) menjadi 28/40=7/10 (pembagi 4), menaikkan item_version ke 1.6, dan menyelaraskan V07, retest, traceability, serta novelty; tutup NF-03 dengan memperbarui referensi prompt audit ke ai-audit-reference-mat.md v1.6. Verifikasi terarah penulis atas v1.9 selesai; approval pemilik tetap pending.
