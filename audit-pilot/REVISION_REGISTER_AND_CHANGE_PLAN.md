@@ -351,3 +351,11 @@ The audit prompt is now scoped to TKA content quality, mathematical correctness,
 The blueprint now requires per-item timing fields: `timing_mode`, individual `target_time_sec`, timing start/stop rule, accuracy criterion, and calibration status. Actual target values remain NOT_CALIBRATED until reviewed/piloted; this is an open content-design item for the third-party audit, not a reason to invent numbers.
 
 The latest main commit advances when this register update is committed. The independent reviewer must fetch current HEAD and all current blobs before starting.
+
+
+### 9.7 Per-item timing/traceability status
+
+Blueprint v0.9 now explicitly requires every practice item to have individual timing and accuracy specifications. However, the current §15 table is expressly a coverage summary, not the final per-item traceability register. The full per-item rows and individual timing targets have **not yet been populated or audited**. This remains an open content-design task for the third-party review/remediation cycle. Do not report timing precision as fully implemented merely because the required fields are defined.
+
+Latest blueprint commit: 8613a3337471712cd3ae1335ec934930d655b074.  
+Latest blueprint blob: f91fc2189596a4632b33e8b96a3019ed737149cf.
