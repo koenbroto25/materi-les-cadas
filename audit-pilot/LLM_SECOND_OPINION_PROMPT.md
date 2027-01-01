@@ -77,30 +77,27 @@ Cari kesalahan lain, jangan terbatas pada contoh di atas.
 - Uji novelty FT-14/FT-15 terhadap sumber materi, contoh, checkpoint, gate, dan item lainnya.
 - Periksa kasus “senilai” dan “tidak senilai”, termasuk jawaban alasan yang salah/parsial.
 
-### D. Prerequisite ID, Skill ID, dan routing
+### D. Prerequisite ID, Skill ID, dan urutan pedagogis
 - Periksa setiap item S00 dipetakan ke tepat satu primary Prerequisite ID dan Skill ID.
-- Periksa pairing diagnostik 2/2, 1/2, 0/2, BLANK, INVALID.
+- Periksa pairing diagnostik 2/2, 1/2, 0/2, respons kosong, dan respons yang tidak dapat ditafsirkan sebagai evidence konten.
 - Periksa PROVISIONAL_GAP, probe konfirmasi SP1, dan gap operasi independen.
-- Adversarial case wajib: SP1 gagal sementara SP2 masih diperlukan; SP2 lulus tidak boleh menghapus gap konsep yang belum selesai.
-- Jika dua gap terkonfirmasi, jalankan SP1 lalu evaluasi, kemudian SP2 jika gap operasi masih ada.
-- Setelah setiap SP, evaluasi ulang seluruh gap kritis. S01 tidak boleh unlock jika ada gap kritis tersisa, kecuali override guru sah dan tercatat.
-- Pastikan flowchart dan tabel konsisten.
+- Adversarial case wajib: SP1 gagal sementara SP2 masih diperlukan; keberhasilan SP2 tidak boleh menghapus gap konsep yang belum selesai.
+- Jika dua gap terkonfirmasi, kedua gap harus memperoleh penguatan yang relevan sebelum siswa dianggap siap mengikuti pembelajaran inti.
+- Pastikan urutan pedagogis dan tabel prasyarat konsisten. Implementasi routing teknis berada di LMS dan bukan objek audit ini.
 
-### E. Sesi, feedback, retest, dan human review
-- S00, SP1, SP2, S01, S02, S-FINAL, S-REMED, S-RETEST: kontrak input, output, owner, assignment, exit, retry, terminal state.
-- Setiap worked example: prompt, respons benar/salah, feedback, hint alternatif, fading.
+### E. Sesi, feedback, latihan, dan retest
+- Periksa tujuan belajar, input pengetahuan, output kompetensi, dan kondisi selesai secara pedagogis untuk S00, SP1, SP2, S01, S02, S-FINAL, S-REMED, dan S-RETEST.
+- Setiap worked example: prompt, respons benar/salah, feedback, hint alternatif, dan fading.
 - SP1 memiliki konfirmasi terpisah untuk makna dan whole.
 - SP2 feedback harus cocok dengan prompt dan operasi.
 - Dua set retest paralel per skill; jangan salin item awal.
-- PENDING_REVIEW harus punya antrean, penilai, transisi, dan tindakan sementara. SLA yang belum diputuskan pemilik ditandai terbuka.
-- Periksa status PASS, NOT_YET, PENDING_REVIEW, NEEDS_REVIEW, BLANK, INVALID, failed_technical, abandoned.
+- Pastikan latihan mengembangkan presisi jawaban dan timing secara bertahap; kecepatan tidak menggantikan ketepatan.
+- Periksa konsistensi penjelasan video, contoh, feedback, dan latihan sehingga strategi yang diajarkan langsung dapat diterapkan siswa.
 
-### F. LMS, data, privasi, dan keamanan
-- Client submission tidak boleh mengirim status scoring authoritative.
-- Server memvalidasi item, assignment, ownership, version, scoring, role, idempotency, attempt/cycle, override.
-- Pastikan field skill_id, prerequisite_id, artifact_version, rubric_version, error_code, completion_state tersedia dan konsisten.
-- Periksa data anak, minimisasi, pseudonymization, notice/consent, retention/deletion, access control. Kebijakan yang belum diputuskan harus tetap terbuka.
-- Batas retry teknis dan kegagalan jaringan harus deterministik.
+### F. Batas integrasi LMS
+- Pastikan blueprint menyatakan kebutuhan evidence belajar secara cukup jelas untuk diintegrasikan.
+- Jangan audit atau meminta perubahan terhadap privasi, consent wali, akun murid, role permission, server scoring, event transport, idempotency, antrean guru, SLA reviewer, infrastruktur, atau operasional LMS.
+- Jika ada ketergantungan konten yang belum dapat dipenuhi tanpa LMS, catat sebagai kebutuhan integrasi singkat dan tandai pemiliknya di repository LMS; jangan mengubahnya menjadi finding implementasi repository materi.
 
 ### G. Aksesibilitas, TKA, dan kalibrasi
 - Periksa alternatif nonvisual per asset/item, keyboard, screen reader, caption/transkrip, reduced motion, focus, kontras, dan non-drag input.
@@ -131,11 +128,11 @@ Uji setidaknya 20 skenario:
 18. Human scorer belum tersedia.
 19. Duplicate event_id.
 20. Network failure permanen.
-21. NEEDS_REVIEW tanpa override.
-22. NEEDS_REVIEW dengan override sah.
-23. Murid mencoba membuka S01 dengan gap kritis.
-24. Transfer gagal dua kali.
-25. Semua terminal state S-FINAL/S-RETEST.
+21. Murid mencoba mempelajari Tiga Langkah Cepat sebelum Gerbang PASS.
+22. Murid lulus satu skill tetapi masih gagal skill wajib lain.
+23. Murid menjawab cepat tetapi salah; timing tidak boleh dianggap mastery.
+24. Murid menjawab benar tetapi tidak dapat menunjukkan alasan yang diminta.
+25. Retest menggunakan stimulus yang benar-benar baru dan tidak mengulang contoh/checkpoint/gate.
 
 Untuk setiap skenario: input, expected route/state, documented route/state, determinism, gap, severity.
 
@@ -156,15 +153,15 @@ Verdict: PASS / PASS WITH CONDITIONS / CHANGES REQUIRED / NOT AUDITABLE. Satu te
 7. Novelty/independence audit.
 8. Routing dan adversarial test matrix.
 9. Pedagogi, diagnostik, mastery, transfer.
-10. LMS/data/security/privacy/accessibility.
+10. Pedagogi, implementasi materi, aksesibilitas konten, dan presisi timing.
 11. TKA dan sumber yang diverifikasi/tidak diverifikasi.
 12. Closure matrix R-01 sampai R-25 dan O-01, berdasarkan bukti dokumen aktual.
 13. Owner questions yang benar-benar tidak dapat diputuskan dari dokumen.
 14. Batas klaim: apa yang memerlukan guru, aset, runtime, atau sumber eksternal.
 15. Rekomendasi P0/P1/P2.
 
-Jangan mengedit repo. Jangan menyatakan teacher-ready/production-ready. Jangan menganggap audit dokumen sebagai runtime test atau approval.
+Jangan mengedit repo. Jangan mengaudit kebijakan atau implementasi LMS. Jangan menyatakan materi siap produksi atau disetujui pemilik. Jangan menganggap audit dokumen sebagai runtime test atau approval.
 
 ## Instruksi akhir
 
-Bersikap kritis dan adil. Prioritaskan kebenaran matematika, keselamatan keputusan belajar murid, keterlaksanaan LMS, dan kejelasan evidence. Laporkan ketidakpastian secara eksplisit.
+Bersikap kritis dan adil. Prioritaskan kebenaran matematika, kejelasan dan keringkasan penjelasan, keterterapan pada soal, presisi jawaban dan timing, transfer, serta kejelasan evidence konten. Laporkan ketidakpastian secara eksplisit.
