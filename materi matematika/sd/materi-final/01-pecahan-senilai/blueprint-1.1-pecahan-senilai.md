@@ -1,4 +1,4 @@
-# Blueprint Khusus — 1.1 Pecahan Senilai
+# Blueprint Khusus — 1.0 Pecahan Senilai
 
 - **Versi:** 1.0 — revisi batas pembelajaran sebelumnya dan profil numerik SD-01.
 - **Tanggal:** 1 Januari 2027.
@@ -695,7 +695,7 @@ Matriks ini berada di blueprint yang sama agar spesifikasi item, evidence, dan t
 - **Provenance:** seluruh 84 item adalah rancangan konten internal SD-01 pada blueprint v1.0. Tidak ada klaim bahwa item berasal dari bank soal resmi TKA. Status provenance per item: `INTERNAL_BLUEPRINT_DESIGN`.
 - **Review status:** seluruh item `DRAFT — NOT INDEPENDENTLY REVIEWED`. Label level kognitif di bawah bersifat pemetaan editorial awal; `NOT_MAPPED` berarti item diagnostik prasyarat dan bukan klaim level kognitif TKA.
 - **Novelty check:** `NOT_VERIFIED` untuk seluruh item sampai auditor membandingkan prompt, stimulus, angka, struktur penalaran, dan representasi terhadap materi sumber lengkap serta seluruh item lain dalam paket. ID berbeda saja tidak membuktikan novelty.
-- **Rubric/key version:** versi dokumen yang diaudit adalah `0.9`; `SD01-BP-1.1` adalah ID paket/materi, bukan nomor versi dokumen. Kunci objektif mengacu pada kunci di bagian sumber; respons terbuka memakai rubrik konten §§10.2 dan 14.1. Rubrik belum mempunyai versi artefak terpisah; jangan mengarang versi rubrik independen.
+- **Rubric/key version:** versi dokumen yang diaudit adalah `1.0`; `SD01-BP-1.0` adalah ID paket/materi yang selaras dengan versi dokumen. Kunci objektif mengacu pada kunci di bagian sumber; respons terbuka memakai rubrik konten §§10.2 dan 14.1. Rubrik belum mempunyai versi artefak terpisah; jangan mengarang versi rubrik independen.
 - **Evidence fields:** untuk semua item minimal `item_id, item_version, response, correctness, scoring_basis`; tambahkan `model_or_working, rationale, representation` jika prompt meminta proses/alasan/visual. Ini adalah spesifikasi bukti konten, bukan skema event atau API LMS.
 - **Timing start/stop:** untuk semua item, mulai ketika prompt dan stimulus lengkap sudah tampil dan item siap dikerjakan; waktu membaca termasuk. Berhenti ketika jawaban final dikirim atau manipulasi interaktif final dikonfirmasi. Tidak ada pause/resume atau aturan runtime yang ditetapkan di sini.
 - **Target time:** `target_time_sec = NOT_CALIBRATED` untuk setiap item. Tidak ditetapkan angka perkiraan tanpa klasifikasi kesulitan dan dasar kalibrasi item. Ini bukan berarti item bebas timing; artinya target numeriknya belum boleh diklaim.
@@ -882,5 +882,5 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 
 - v0.1–v0.8.1: versi historis dan addenda yang telah digantikan. Isi lama tidak menjadi spesifikasi aktif.
 - v0.9 — 1 Januari 2027: rekonstruksi satu dokumen kanonis; aturan aktif dipindahkan ke §§1–18; konflik whole-size, final assessment, PASS gate, prerequisite mapping, routing, scoring, traceability, dan event schema ditangani secara eksplisit.
-- v1.0 — 1 Januari 2027: prinsip prior-learning ditegaskan sebagai dasar materi TKA; profil numerik SD-01 dibatasi secara editorial dan dibedakan dari batas resmi; CP-08, FT-13, dan RT-MODEL-A/B diubah agar mengukur pecahan bagian-keseluruhan/pecahan senilai, bukan operasi pecahan × bilangan asli; contoh 3/4 dari 28 cm ditandai sebagai bridge bersyarat dan dihubungkan ke 21/28 = 3/4.
-- Rekonstruksi ini tidak menyatakan seluruh finding audit telah CLOSED. Closure harus ditetapkan oleh audit internal adversarial dan second opinion independen.
+- v1.0 — 1 Januari 2027: prinsip prior-learning ditegaskan; target seluruh materi SD ditetapkan kelas 6 SD; contoh 3/4 dari 28 cm dihapus dan diganti pembuktian 5/8 = 10/16; S01 ditetapkan sebagai video penjelasan dan latihan terbimbing H5P Interactive Video; S02 serta seluruh materi/latihan prasyarat wajib tersedia di repository; item asesmen, retest, novelty, timing, dan traceability direvisi; manifest konten ditetapkan; matriks mencakup 84 item.
+- Status: revisi penulis berdasarkan audit independen. Re-audit independen, review ahli, pilot/kalibrasi, dan approval pemilik tetap terpisah; tidak ada klaim bahwa tahapan tersebut sudah selesai.
