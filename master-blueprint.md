@@ -1427,7 +1427,7 @@ Setiap bab harus memiliki definisi sesi terstruktur berisi Session ID, jenis art
 - Gunakan lazy loading: muat hanya sesi yang dibutuhkan.
 - Jangan mengunduh semua HTML/H5P dan aset bab saat murid membuka bab.
 - Hindari satu HTML raksasa yang mengatur seluruh cabang.
-- Hindari pemecahan berlebihan; Full HTML inti tetap satu pengalaman utuh yang menghubungkan video, checkpoint, metode tiga langkah, dan praktik terbimbing.
+- Hindari pemecahan berlebihan; Full HTML inti tetap satu pengalaman utuh yang menghubungkan penjelasan/media, checkpoint, strategi inti yang sesuai bidang studi, dan praktik terbimbing.
 - Simpan progress dan evidence di LMS agar sesi dapat dilanjutkan.
 
 ### 24.6 Flowchart wajib
