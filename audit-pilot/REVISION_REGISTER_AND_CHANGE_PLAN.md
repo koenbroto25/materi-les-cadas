@@ -418,18 +418,18 @@ Batas numerik wajib mempertimbangkan usia/tahap belajar SD. Tidak boleh mengaran
 
 | Pertanyaan/isu | Disposisi setelah instruksi pemilik | Status |
 |---|---|---|
-| Target kelas reguler | Tidak diperlukan sebagai target administratif; SD-01 adalah materi persiapan TKA. Kesesuaian tahap belajar ditentukan dari CP/fase dan bukti materi yang telah diajarkan, bukan label kelas yang dipaksakan. | RESOLVED BY OWNER PRINCIPLE |
-| Cakupan pecahan dari kuantitas | Bukan tujuan inti SD-01. Dapat muncul sebagai bridge kontekstual hanya bila operasi yang dibutuhkan telah diajarkan; asesmen SD-01 harus tetap mengukur pecahan senilai/konteks bagian-keseluruhan. | RESOLVED FOR SD-01 |
+| Target kelas SD | Seluruh materi SD persiapan TKA Les Cadas ditujukan untuk kelas 6 SD; tidak perlu ditanyakan kembali per materi. | OWNER DECISION — IMPLEMENTED |
+| Cakupan pecahan dari kuantitas | Bukan tujuan inti SD-01. Contoh 3/4 dari 28 cm dihapus dan diganti bukti langsung 5/8 = 10/16 dengan whole sama. | IMPLEMENTED |
 | Batas numerik SD | Gunakan profil editorial konservatif pada blueprint; bedakan dari batas resmi. Item di luar profil perlu bukti prior learning dan alasan pedagogis. | AUTHOR-ADDRESSED; independent review pending |
 | Durasi total S01 | Tidak menetapkan angka total tanpa data durasi segmen/pilot; pertahankan target waktu item sebagai NOT_CALIBRATED sampai dasar tersedia. | OPEN — EVIDENCE REQUIRED |
 | Consent/privasi, reviewer availability/SLA | Di luar repository materi dan tetap menjadi keputusan/pekerjaan repository LMS. | LMS BOUNDARY |
 
 ### 11.3 Perubahan penulis yang diterapkan
 
-- Blueprint SD-01 dinaikkan dari v0.9 ke v1.0.
+- Blueprint SD-01 dinaikkan dari v0.9 ke v1.0 dan nama file diselaraskan menjadi blueprint-1.0-pecahan-senilai.md.
 - Ditambahkan prinsip prior-learning dan urutan otoritas: materi terdahulu → CP/fase → kerangka TKA → contoh soal terdahulu.
 - Ditambahkan profil numerik editorial SD-01: pembilang/penyebut dan hasil transformasi maksimal 50; faktor utama 2–5, faktor 6/7 hanya bila telah diajarkan; keseluruhan konteks maksimal 45 satuan; desimal satu angka di belakang koma bila memang diperlukan dan telah diajarkan.
-- Contoh 3/4 dari 28 cm dipertahankan sebagai bridge bersyarat dan dihubungkan ke 21/28 = 3/4.
+- Contoh 3/4 dari 28 cm dihapus; diganti demonstrasi visual/simbolik 5/8 = 10/16 pada whole sama.
 - CP-08, FT-13, RT-MODEL-A/B diubah menjadi konteks bagian-keseluruhan yang mengukur pecahan senilai, bukan operasi pecahan × bilangan asli.
 - RT-NL-A tidak lagi mengharuskan konversi 7/20 ke desimal perseratusan.
 - `ai-audit-reference-mat.md` ditambah §21.10 untuk audit prior learning dan batas numerik sesuai usia SD.
@@ -438,3 +438,48 @@ Batas numerik wajib mempertimbangkan usia/tahap belajar SD. Tidak boleh mengaran
 ### 11.4 Batas closure
 
 Perubahan ini adalah tindakan penulis berdasarkan instruksi pemilik, bukan closure independen. Seluruh perubahan harus diperiksa ulang oleh auditor fresh-room pada commit terbaru. MAJ-03, novelty penuh, review ahli atas level kognitif, kalibrasi waktu, dan approval pemilik tetap mengikuti gerbang sebelumnya. Tidak ada file baru, branch baru, artefak produksi, atau deployment yang dibuat.
+
+
+## 12. Implementasi pasca audit independen SD-01 — 1 Januari 2027
+
+**Baseline audit:** laporan independen fresh-room Z.ai GLM-5.3, commit baseline `1311c8e72065ea7f798606fabd49a045d3b83a3e`, verdict CHANGES REQUIRED. Temuan audit: 11 MAJOR, 6 MINOR, 4 observation; 115/115 klaim matematika benar.
+
+### 12.1 Keputusan pemilik yang diterapkan
+
+- Target semua materi SD: kelas 6 SD.
+- S01: video penjelasan dan latihan soal dengan bimbingan video; H5P Interactive Video sebagai wadah interaksi.
+- S02: wajib dibuat dan tersedia sebagai latihan mandiri.
+- Semua materi dan latihan prasyarat (SP1/SP2) wajib tersedia di repository; LMS menentukan apakah/kapan konten ditampilkan.
+- Contoh 3/4 dari 28 cm dihapus; diganti pembuktian 5/8 = 10/16 dengan whole sama.
+- Versi blueprint resmi v1.0; nama file diselaraskan.
+- S02 memiliki delapan item latihan mandiri; SP2 Cycle B memiliki dua item retest tambahan.
+
+### 12.2 Disposisi temuan audit
+
+| Temuan | Tindakan penulis | Status penulis |
+|---|---|---|
+| AUD-01 | FT-02 diganti ke 2/5 dengan opsi baru 4/10, 4/15, 6/10 | IMPLEMENTED — re-audit novelty pending |
+| AUD-02 | FT-01 diganti ke model 4/13 | IMPLEMENTED — re-audit novelty pending |
+| AUD-03 | CP-06 diganti ke 20/35 → 4/7 | IMPLEMENTED — re-audit novelty pending |
+| AUD-04 | RT-WHOLE-A diganti ke whole 24 cm dan 40 cm; hasil berbeda dari EX-W04 | IMPLEMENTED — re-audit novelty pending |
+| AUD-05 | GATE-01H kini menguji data pembilang arsiran yang tertutup; FT-03 memakai 5/8 dan opsi baru | IMPLEMENTED — re-audit novelty pending |
+| AUD-06 | FT-07 diganti ke 15/20 → 3/4, faktor 5 | IMPLEMENTED |
+| AUD-07 | RT-WHOLE-B menjadi kasus whole tidak diketahui; CTX-02 menjadi perbandingan kualitatif tanpa hitung 2/3 dari kuantitas | IMPLEMENTED |
+| AUD-08 | Spesifikasi video, interaksi H5P, feedback, hint, fading, aksesibilitas dan QA ditambahkan | IMPLEMENTED — media/runtime QA pending |
+| AUD-09 | S02 diwajibkan dan diberi 8 item; manifest konten dan kontrak H5P ditambahkan | IMPLEMENTED — artefak H5P aktual pending |
+| AUD-10 | Header, nama file, provenance, dan riwayat diselaraskan ke v1.0 | IMPLEMENTED |
+| AUD-11 | FT-12 dan RT-WHOLE-B menguji whole tidak diketahui; retest EQUAL-WHOLE mencakup kasus diketahui berbeda dan tidak diketahui | IMPLEMENTED — re-audit coverage pending |
+| AUD-12 | Rubrik GATE-01F dan FT-04 menerima alasan pecahan tanpa konversi desimal | IMPLEMENTED |
+| AUD-13 | SP2 Cycle B ditetapkan sebagai SP2-RT-M02 dan SP2-RT-D02 | IMPLEMENTED |
+| AUD-14 | Checkpoint/CTX/S02 default ACCURACY_FIRST; GUIDED_TIMING hanya setelah dua respons akurat per skill | IMPLEMENTED — re-audit timing pending |
+| AUD-15 | Stimulus utama yang terkontaminasi diganti; remaining cross-item repeats must be reviewed in re-audit | PARTIALLY ADDRESSED — re-audit novelty required |
+| AUD-16 | SP2 facts diubah ke 4×5, 6×4, 30÷5, 3×5, dan 24÷4 | IMPLEMENTED |
+| AUD-17 | Worked example diperjelas dengan DITANYAKAN/DIKETAHUI, hint bertingkat, feedback, dan fading | IMPLEMENTED |
+| AUD-18 | Medium S01 diputuskan: video penjelasan dan latihan terbimbing melalui H5P Interactive Video | OWNER DECISION — IMPLEMENTED |
+| AUD-19 | Bridge 3/4 dari 28 cm dihapus | IMPLEMENTED |
+| AUD-20 | item_version=1.0 ditetapkan eksplisit untuk 84 item | IMPLEMENTED |
+| AUD-21 | Master Blueprint universal dinaikkan ke v2.4; penomoran §17 master-mat dikoreksi; audit reference dan scope diperbarui | IMPLEMENTED — re-audit document consistency pending |
+
+### 12.3 Batas yang belum dapat ditutup oleh penulis
+
+Re-audit independen terhadap commit revisi, review ahli Matematika/guru atas level kognitif dan rubrik, pilot/kalibrasi waktu/difficulty, uji aksesibilitas runtime, pembuatan dan pengujian paket H5P aktual, serta approval pemilik tetap belum dinyatakan selesai. Tidak ada deployment.
