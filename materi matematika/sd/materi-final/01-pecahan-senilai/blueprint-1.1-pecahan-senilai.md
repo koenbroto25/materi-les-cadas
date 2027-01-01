@@ -338,11 +338,17 @@ LMS menggunakan empat status dari Master Blueprint Matematika: SIAP, HAMPIR SIAP
 | SP1-CF-MEAN-01 | Probe konfirmasi: identifikasi 5/8 pada model baru | Lima dari delapan bagian sama besar | Salah → gap makna terkonfirmasi; benar → keluar untuk skill ini |
 | SP1-CF-WHOLE-01 | Probe konfirmasi: dua whole diketahui berbeda ukuran, masing-masing 1/3 diarsir; bandingkan panjang absolut | Pasti berbeda; whole lebih besar memiliki arsiran lebih panjang | Salah → gap whole terkonfirmasi |
 | SP1-TEACH-MEAN-01 | Tandai whole dan identifikasi pembilang/penyebut pada model 6/11 | 6 dipilih, 11 bagian total sama besar | ERR-NOTATION: penyebut menghitung semua bagian sama besar; pembilang menghitung bagian dipilih |
-| SP1-TEACH-WHOLE-01 | Bandingkan dua pita berbeda panjang, keduanya 1/2; pita 12 cm dan 20 cm | Bagian arsiran 6 cm dan 10 cm; pasti berbeda | ERR-WHOLE-MISMATCH: proporsi sama tidak berarti panjang absolut sama |
+| SP1-TEACH-WHOLE-01 | Bandingkan dua pita berbeda panjang, keduanya 1/2; pita 12 cm dan 20 cm. Tanpa menghitung panjang arsiran, pita mana yang memiliki arsiran lebih panjang? | Pita 20 cm; whole lebih besar dengan proporsi sama menghasilkan bagian absolut lebih panjang | ERR-WHOLE-MISMATCH: proporsi sama tidak berarti panjang absolut sama |
 | SP1-RT-MEAN-01 | Representasikan 3/8 pada pita baru dan jelaskan | 3 dari 8 bagian sama besar | Lulus jika model dan penjelasan benar |
-| SP1-RT-WHOLE-01 | Dua wadah berkapasitas 25 L dan 45 L masing-masing terisi 1/5; bandingkan isi | 5 L dan 9 L; pasti berbeda | Lulus jika membedakan proporsi dan jumlah absolut |
+| SP1-RT-WHOLE-01 | Dua wadah berkapasitas 25 L dan 45 L masing-masing terisi 1/5; tanpa menghitung volume, wadah mana memiliki isi lebih banyak? | Wadah 45 L; whole lebih besar dengan proporsi sama menghasilkan jumlah absolut lebih besar | Lulus jika membedakan proporsi dan jumlah absolut tanpa menghitung pecahan dari kuantitas |
 
 Feedback ladder SP1: (1) tandai satu whole; (2) hitung seluruh bagian sama besar; (3) identifikasi bagian dipilih; (4) untuk perbandingan absolut, cari ukuran whole. Siklus kedua harus memakai stimulus/angka berbeda. Maksimum dua siklus instruksional per skill; sesudahnya NEEDS_REVIEW, bukan retry identik.
+
+**Materi prasyarat SP1 yang wajib tersedia:** (a) arti satu keseluruhan/whole; (b) partisi menjadi bagian sama besar; (c) pembilang sebagai bagian yang dipilih dan penyebut sebagai seluruh bagian sama besar; (d) membedakan proporsi dengan ukuran absolut; (e) membandingkan bagian pada whole yang diketahui berbeda dan mengenali ketika ukuran whole tidak diketahui. Pengajaran memakai pita, kisi, dan representasi verbal sebelum simbol.
+
+**Naskah ringkas SP1:** “Satu keseluruhan disebut whole. Agar dapat disebut pecahan dari model ini, seluruh bagian harus sama besar. Penyebut memberi tahu berapa bagian sama besar yang membentuk satu whole. Pembilang memberi tahu berapa bagian yang dipilih. Jika dua whole berbeda ukuran tetapi bagian yang dipilih memiliki proporsi sama, ukuran bagian absolutnya tidak harus sama. Jika ukuran whole tidak diketahui, kita tidak dapat memastikan ukuran bagian absolut.”
+
+**Latihan terbimbing SP1:** siswa (1) menunjuk whole; (2) menghitung partisi; (3) menyebut pembilang/penyebut; (4) membandingkan dua whole yang ukurannya diketahui berbeda; (5) mengidentifikasi informasi yang hilang saat ukuran whole tidak diberikan. Feedback selalu menunjuk konsep yang salah dan meminta siswa mengamati ulang whole/partisi. Seluruh materi, contoh, latihan, dan dua varian retest SP1 wajib tersedia dalam repository; LMS menentukan apakah/kapan konten ditampilkan.
 
 ### 6.2 SP2 — operasi dasar
 
@@ -356,6 +362,12 @@ Feedback ladder SP1: (1) tandai satu whole; (2) hitung seluruh bagian sama besar
 | SP2-RT-D02 | Hitung 24 ÷ 4 melalui kelompok sama banyak dan cek balik | 6 | Lulus bila hasil dan cek 6 × 4 = 24 tepat |
 
 Feedback ladder SP2: identifikasi kelompok/total → representasi array atau lompatan bilangan → operasi invers untuk pemeriksaan. Siklus kedua wajib memakai angka dan representasi berbeda. Setiap skill punya dua set retest paralel (Cycle A dan Cycle B); Cycle B ditetapkan sebagai SP2-RT-M02 (3×5=15) dan SP2-RT-D02 (24÷4=6). Hanya satu set dipakai per attempt. Setelah dua siklus tanpa evidence memadai → NEEDS_REVIEW.
+
+**Materi prasyarat SP2 yang wajib tersedia:** (a) perkalian sebagai kelompok sama banyak; (b) array/baris-kolom sebagai representasi; (c) pembagian sebagai membagi sama banyak atau membentuk kelompok; (d) hubungan perkalian-pembagian sebagai operasi invers; (e) cek balik hasil. Materi tidak mengajarkan operasi pecahan × bilangan asli.
+
+**Naskah ringkas SP2:** “Perkalian dapat dibaca sebagai beberapa kelompok yang masing-masing berisi jumlah sama. Empat kelompok yang masing-masing berisi lima berarti 5+5+5+5=20. Pembagian membagi total menjadi kelompok sama banyak. Tiga puluh dibagi lima berarti ada enam kelompok berisi lima. Kita dapat memeriksa 30÷5=6 dengan 6×5=30.”
+
+**Latihan terbimbing SP2:** siswa menggambar kelompok/array, menuliskan penjumlahan berulang atau pembagian, menghitung hasil, lalu memeriksa dengan operasi invers. Feedback membedakan kesalahan jumlah kelompok, ukuran tiap kelompok, operasi, dan cek balik. Seluruh materi, contoh, latihan, dan dua varian retest SP2 wajib tersedia dalam repository; LMS menentukan apakah/kapan konten ditampilkan.
 
 ## 7. Urutan pedagogis dan prasyarat
 
