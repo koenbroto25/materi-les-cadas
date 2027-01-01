@@ -513,7 +513,7 @@ Blueprint belum siap diajukan approval bila:
 
 Bagian ini mengklarifikasi aturan lintas bab dan mengesampingkan interpretasi yang bertentangan pada versi sebelumnya.
 
-### 16.1 Definisi readiness dan bukti routing
+### 17.1 Definisi readiness dan bukti routing
 
 - HAMPIR SIAP berarti satu prasyarat kritis belum stabil atau hanya memiliki satu bukti; status ini tidak otomatis membuktikan gap dan tidak otomatis membuka SP. LMS meminta probe alternatif atau bukti kedua.
 - PERLU PEMATANGAN berarti dua atau lebih prasyarat kritis belum dikuasai berdasarkan bukti yang cukup; SP dibuka hanya untuk gap yang teridentifikasi.
@@ -522,14 +522,14 @@ Bagian ini mengklarifikasi aturan lintas bab dan mengesampingkan interpretasi ya
 - Setelah setiap SP, LMS memeriksa ulang setiap prasyarat kritis. S01 hanya dibuka bila seluruh gap kritis selesai atau ada override manusia yang berwenang, tercatat dan dapat diaudit.
 - Evidence prasyarat tidak boleh digunakan sebagai mastery skill inti kecuali konstruknya memang sama dan pemetaan itu dijustifikasi secara eksplisit.
 
-### 16.2 Parameter per bab, bukan angka lintas bab
+### 17.2 Parameter per bab, bukan angka lintas bab
 
 Jumlah item S00, jumlah probe adaptif, jumlah segmen S01, jumlah item final, dan jumlah retest ditetapkan oleh blueprint bab berdasarkan kompetensi dan risiko salah klasifikasi. Standar ini tidak mewajibkan enam item S00 atau sembilan segmen S01 untuk semua bab. Auditor harus menilai kelengkapan dan determinisme sesuai rancangan bab, bukan membandingkan dengan angka pilot Pecahan Senilai.
 
-### 16.3 Target waktu
+### 17.3 Target waktu
 
 Difficulty, cognitive level dan target waktu adalah field terpisah. Item yang belum dikalibrasi diberi not_calibrated; jangan mengarang target hanya untuk melengkapi tabel. Target internal bukan syarat lulus dan tidak menjadi auto-fail.
 
-### 16.4 Approval dan audit AI
+### 17.4 Approval dan audit AI
 
 Audit AI boleh dilakukan sebelum approval sebagai quality gate. Audit AI tidak menggantikan approval pemilik, validasi guru/ahli, verifikasi sumber resmi, atau pengujian runtime. Status dokumen harus tunggal dan menyebut tahap aktual; jangan memakai FINAL/APPROVED bila approval belum diberikan.
