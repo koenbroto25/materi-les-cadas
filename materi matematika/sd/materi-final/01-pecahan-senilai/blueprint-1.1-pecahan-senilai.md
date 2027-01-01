@@ -251,7 +251,7 @@ LMS menggunakan empat status dari Master Blueprint Matematika: SIAP, HAMPIR SIAP
 | SP1-TEACH-MEAN-01 | Tandai whole dan identifikasi pembilang/penyebut pada model 6/11 | 6 dipilih, 11 bagian total sama besar | ERR-NOTATION: penyebut menghitung semua bagian sama besar; pembilang menghitung bagian dipilih |
 | SP1-TEACH-WHOLE-01 | Bandingkan dua pita berbeda panjang, keduanya 1/2; pita 12 cm dan 20 cm | Bagian arsiran 6 cm dan 10 cm; pasti berbeda | ERR-WHOLE-MISMATCH: proporsi sama tidak berarti panjang absolut sama |
 | SP1-RT-MEAN-01 | Representasikan 3/8 pada pita baru dan jelaskan | 3 dari 8 bagian sama besar | Lulus jika model dan penjelasan benar |
-| SP1-RT-WHOLE-01 | Dua wadah berkapasitas 18 L dan 30 L masing-masing terisi 1/3; bandingkan isi | 6 L dan 10 L; pasti berbeda | Lulus jika membedakan proporsi dan jumlah absolut |
+| SP1-RT-WHOLE-01 | Dua wadah berkapasitas 25 L dan 45 L masing-masing terisi 1/5; bandingkan isi | 5 L dan 9 L; pasti berbeda | Lulus jika membedakan proporsi dan jumlah absolut |
 
 Feedback ladder SP1: (1) tandai satu whole; (2) hitung seluruh bagian sama besar; (3) identifikasi bagian dipilih; (4) untuk perbandingan absolut, cari ukuran whole. Siklus kedua harus memakai stimulus/angka berbeda. Maksimum dua siklus instruksional per skill; sesudahnya NEEDS_REVIEW, bukan retry identik.
 
@@ -406,14 +406,14 @@ Remediasi ditentukan berdasarkan Skill ID dan jenis kesalahan konseptual, bukan 
 
 | Skill | Retest Cycle A | Retest Cycle B | Kriteria konten |
 |---|---|---|---|
-| FRAC-MEANING | RT-MEAN-A: model 5/9 baru | RT-MEAN-B: model 3/8 baru | Model dan interpretasi pembilang/penyebut benar |
-| EQUAL-WHOLE | RT-WHOLE-A: whole 15 cm vs 24 cm, masing-masing 1/3 → 5 cm vs 8 cm, pasti berbeda | RT-WHOLE-B: kapasitas 21 L vs 36 L, masing-masing 2/3 → 14 L vs 24 L, pasti berbeda | Membedakan whole diketahui berbeda dan whole tidak diketahui |
+| FRAC-MEANING | RT-MEAN-A: model 4/11 baru | RT-MEAN-B: model 7/12 baru | Model dan interpretasi pembilang/penyebut benar |
+| EQUAL-WHOLE | RT-WHOLE-A: whole 28 cm vs 44 cm, masing-masing 1/4 → 7 cm vs 11 cm, pasti berbeda | RT-WHOLE-B: kapasitas 21 L vs 36 L, masing-masing 2/3 → 14 L vs 24 L, pasti berbeda | Membedakan whole diketahui berbeda dan whole tidak diketahui |
 | EQUIV-VISUAL | RT-VIS-A: 3/9 dan 1/3 pada grid baru | RT-VIS-B: 4/12 dan 1/3 pada susunan titik | Mengidentifikasi kesetaraan dan memberi alasan |
-| EQUIV-NUMBERLINE | RT-NL-A: 3/8 dan 6/16 | RT-NL-B: 7/16 dan 14/32 | Menempatkan nilai pada titik sama |
+| EQUIV-NUMBERLINE | RT-NL-A: 7/20 dan 14/40 | RT-NL-B: 7/16 dan 14/32 | Menempatkan nilai pada titik sama |
 | EQUIV-RULE | RT-RULE-A: 5/9 dengan faktor 4 → 20/36 | RT-RULE-B: 4/11 dengan faktor 3 → 12/33 | Faktor sama pada pembilang dan penyebut |
 | SIMPLIFY | RT-SIMP-A: 18/30 → 3/5 | RT-SIMP-B: 24/32 → 3/4 | Faktor persekutuan dan FPB hasil = 1 |
 | EQUIV-JUSTIFY | RT-JUST-A: nilai 6/10 dan 9/15 | RT-JUST-B: nilai 5/16 dan 15/48 | Justifikasi benar dan relevan |
-| TKA-MODEL | RT-MODEL-A: konteks 3/5 dari 25 m | RT-MODEL-B: konteks 2/3 dari 27 L | Menetapkan target, data, hubungan, dan hasil |
+| TKA-MODEL | RT-MODEL-A: konteks 3/5 dari 25 m | RT-MODEL-B: konteks 5/8 dari 32 L | Menetapkan target, data, hubungan, dan hasil |
 
 Dua cycle maksimum per skill merupakan batas rancangan konten awal dan harus ditinjau berdasarkan hasil pilot. Jangan mengulang item identik untuk retest. Setelah dua cycle, blueprint hanya menyatakan bahwa siswa memerlukan tindak lanjut pembelajaran; mekanisme penugasan dan eskalasinya ditetapkan di LMS.
 
@@ -589,13 +589,13 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | FT-14 | S-FINAL §10 | EQUIV-RULE / N/A—core | V08 | klasifikasi + alasan; rubrik | APPLYING | ERR-FACTOR-MISMATCH | ketiga kartu senilai; faktor 2 dan 3 konsisten | TKA_TIMED |
 | FT-15 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | pilih strategi + proses; rubrik | APPLYING | ERR-JUSTIFICATION | 5/13=15/39; strategi faktor 3 atau sederhanakan dengan 3 | TKA_TIMED |
 | FT-16 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | evaluasi klaim + contoh; rubrik | REASONING | ERR-JUSTIFICATION | bantahan sah 4/9=8/18 | TKA_TIMED |
-| RT-MEAN-A | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; rubrik | KNOWING | ERR-NOTATION | model 5/9 dan interpretasi benar | ACCURACY_FIRST |
-| RT-MEAN-B | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; rubrik | KNOWING | ERR-NOTATION | model 3/8 dan interpretasi benar | ACCURACY_FIRST |
-| RT-WHOLE-A | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + banding; rubrik | APPLYING | ERR-WHOLE-MISMATCH | 5 cm vs 8 cm; pasti berbeda | ACCURACY_FIRST |
+| RT-MEAN-A | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 4/11 dan interpretasi benar | ACCURACY_FIRST |
+| RT-MEAN-B | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 7/12 dan interpretasi benar | ACCURACY_FIRST |
+| RT-WHOLE-A | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + banding; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 7 cm vs 11 cm; pasti berbeda | ACCURACY_FIRST |
 | RT-WHOLE-B | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + banding; rubrik | APPLYING | ERR-WHOLE-MISMATCH | 14 L vs 24 L; pasti berbeda | ACCURACY_FIRST |
 | RT-VIS-A | S-RETEST §11 | EQUIV-VISUAL / N/A—core | V03 | identifikasi + alasan; rubrik | APPLYING | ERR-EQUIVALENCE | 3/9=1/3 pada grid baru | ACCURACY_FIRST |
 | RT-VIS-B | S-RETEST §11 | EQUIV-VISUAL / N/A—core | V03 | identifikasi + alasan; rubrik | APPLYING | ERR-EQUIVALENCE | 4/12=1/3 pada susunan titik baru | ACCURACY_FIRST |
-| RT-NL-A | S-RETEST §11 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; rubrik | APPLYING | ERR-NUMBERLINE | 3/8 dan 6/16 di titik sama | ACCURACY_FIRST |
+| RT-NL-A | S-RETEST §11 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 7/20 dan 14/40 di titik sama (0,35) | ACCURACY_FIRST |
 | RT-NL-B | S-RETEST §11 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; rubrik | APPLYING | ERR-NUMBERLINE | 7/16 dan 14/32 di titik sama | ACCURACY_FIRST |
 | RT-RULE-A | S-RETEST §11 | EQUIV-RULE / N/A—core | V05 | isian + proses; kunci | APPLYING | ERR-FACTOR-MISMATCH | 5/9=20/36; faktor ×4 | ACCURACY_FIRST |
 | RT-RULE-B | S-RETEST §11 | EQUIV-RULE / N/A—core | V05 | isian + proses; kunci | APPLYING | ERR-FACTOR-MISMATCH | 4/11=12/33; faktor ×3 | ACCURACY_FIRST |
@@ -604,7 +604,7 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | RT-JUST-A | S-RETEST §11 | EQUIV-JUSTIFY / N/A—core | none | uraian + bukti; rubrik | REASONING | ERR-JUSTIFICATION | 6/10=9/15 dan alasan valid | ACCURACY_FIRST |
 | RT-JUST-B | S-RETEST §11 | EQUIV-JUSTIFY / N/A—core | none | uraian + bukti; rubrik | REASONING | ERR-JUSTIFICATION | 5/16=15/48 dan alasan valid | ACCURACY_FIRST |
 | RT-MODEL-A | S-RETEST §11 | TKA-MODEL / N/A—core | none | konteks terstruktur; kunci/rubrik | APPLYING | ERR-MODEL | 3/5×25 m=15 m; model tepat | ACCURACY_FIRST |
-| RT-MODEL-B | S-RETEST §11 | TKA-MODEL / N/A—core | none | konteks terstruktur; kunci/rubrik | APPLYING | ERR-MODEL | 2/3×27 L=18 L; model tepat | ACCURACY_FIRST |
+| RT-MODEL-B | S-RETEST §11 | TKA-MODEL / N/A—core | none | konteks terstruktur; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 5/8×32 L=20 L; model tepat | ACCURACY_FIRST |
 | CTX-01 | S01 §12 | EQUAL-WHOLE / N/A—core | V09 | evaluasi kecukupan data; rubrik | REASONING | ERR-INSUFFICIENT-DATA | tanpa ukuran whole, panjang absolut tidak dapat ditentukan | GUIDED_TIMING |
 | CTX-02 | S01 §12 | EQUAL-WHOLE / N/A—core | V04/V09 | konteks + hitung; kunci/rubrik | APPLYING | ERR-WHOLE-MISMATCH | 10 cm dan 16 cm; pasti berbeda | GUIDED_TIMING |
 | CTX-03 | S01 §12 | EQUIV-JUSTIFY / N/A—core | none | banding + alasan; rubrik | APPLYING | ERR-EQUIVALENCE | 2/5 m=8/20 m; panjang sama | GUIDED_TIMING |
