@@ -495,15 +495,36 @@ Jangan memberi label mastery hanya berdasarkan waktu cepat. Jangan pula mengangg
 
 ## 15. Traceability item — register wajib
 
-Setiap item harus memiliki satu record traceability tersendiri; rentang ID tidak menggantikan pencatatan per item. Field wajib meliputi item/version, session/activity, source_reference/provenance, primary Skill ID, prerequisite, asset, format/stimulus, cognitive_level, scoring, key/rubric version, error_code, evidence_fields, accuracy_criterion, timing_mode, target_time_sec atau NOT_CALIBRATED, timing_start_stop_rule, timing_calibration_status, review_status, dan novelty_check.
+Setiap item harus memiliki satu baris traceability tersendiri; rentang ID tidak menggantikan pencatatan per item. Kolom wajib: item_id; session_id; source_reference; primary_skill_id; prerequisite_id atau N/A beralasan; asset_id atau none beralasan; format; cognitive_level; scoring_spec; key/rubric_version; error_code; evidence_fields; accuracy_criterion; timing_mode; target_time_sec; timing_start_stop_rule; timing_calibration_status; provenance; review_status; novelty_check.
 
-**Register individual kanonis:** [audit-pilot/SD01_ITEM_TRACEABILITY_REGISTER.md](../../../../audit-pilot/SD01_ITEM_TRACEABILITY_REGISTER.md). Register mencatat 74 item bernama pada §§5–12, satu record per Item ID. Prompt, stimulus, kunci, dan rubrik lengkap tetap berada pada section sumber yang dirujuk; register tidak menggandakan naskah item.
+**Tabel di bawah hanya ringkasan cakupan item, bukan register traceability final per item.** Register per item yang mengisi seluruh kolom wajib — termasuk target timing individual — masih harus dilengkapi dan diaudit. Item tidak boleh dinyatakan siap sampai register per item lengkap.
 
-Status register: AUTHOR-COMPILED; NOT INDEPENDENTLY REVIEWED. Field yang belum memiliki dasar ditandai sebagai NOT_DEFINED_IN_BLUEPRINT, NOT_SEPARATELY_VERSIONED, PENDING_EXPERT_CLASSIFICATION, atau NOT_CALIBRATED. Penanda tersebut adalah gap yang harus dinilai auditor, bukan izin untuk mengarang data. Item belum siap produksi hanya karena sudah tercatat.
+| Item ID/rentang | Sesi | Primary Skill | Prerequisite ID | Asset | Scoring spec | Review status |
+|---|---|---|---|---|---|---|
+| PRE-01A, PRE-02A | S00 | FRAC-MEANING | SD01-PRE-MEANING | V01/none | Kunci terstruktur | Draft |
+| PRE-01B, PRE-02B | S00 | EQUAL-WHOLE | SD01-PRE-EQUAL-WHOLE | V04 | Kunci/rubrik konten | Draft |
+| PROBE-NUM-01A/B | S00 | EQUIV-RULE | SD01-PRE-MULT | none | Kunci terstruktur | Draft |
+| PROBE-NUM-02A/B | S00 | SIMPLIFY | SD01-PRE-DIV | none | Kunci terstruktur | Draft |
+| SP1-CF/TEACH/RT-MEAN | SP1 | FRAC-MEANING | SD01-PRE-MEANING | V01 | Kunci/rubrik konten | Draft |
+| SP1-CF/TEACH/RT-WHOLE | SP1 | EQUAL-WHOLE | SD01-PRE-EQUAL-WHOLE | V04/V09 | Kunci/rubrik konten | Draft |
+| SP2-TEACH/RT-M | SP2 | EQUIV-RULE | SD01-PRE-MULT | none | Kunci terstruktur | Draft |
+| SP2-TEACH/RT-D | SP2 | SIMPLIFY | SD01-PRE-DIV | none | Kunci terstruktur | Draft |
+| EX-W01–EX-W04 | S01 | VISUAL/RULE/SIMPLIFY/WHOLE | N/A | V02/V04/V05/V07 | Formative | Draft |
+| CP-01–CP-09 | S01 | Per §8.2 | N/A | Per §8.2 | Kunci/rubrik konten | Draft |
+| GATE-01A–H | S01 | Per §9.1 | N/A | V10/V04/V06 | Kunci/rubrik konten | Draft |
+| FT-01–FT-16 | S-FINAL | Per §10 | N/A | Per §10/§13 | Kunci/rubrik konten | Draft |
+| RT-MEAN-A/B | S-RETEST | FRAC-MEANING | SD01-PRE-MEANING | V01 | Kunci/rubrik konten | Draft |
+| RT-WHOLE-A/B | S-RETEST | EQUAL-WHOLE | SD01-PRE-EQUAL-WHOLE | V04/V09 | Kunci/rubrik konten | Draft |
+| RT-VIS-A/B | S-RETEST | EQUIV-VISUAL | N/A | V03 | Kunci/rubrik konten | Draft |
+| RT-NL-A/B | S-RETEST | EQUIV-NUMBERLINE | N/A | V06 | Kunci/rubrik konten | Draft |
+| RT-RULE-A/B | S-RETEST | EQUIV-RULE | N/A | V05 | Kunci/rubrik konten | Draft |
+| RT-SIMP-A/B | S-RETEST | SIMPLIFY | N/A | V07 | Kunci/rubrik konten | Draft |
+| RT-JUST-A/B | S-RETEST | EQUIV-JUSTIFY | N/A | none | Rubrik alasan | Draft |
+| RT-MODEL-A/B | S-RETEST | TKA-MODEL | N/A | none | Kunci/rubrik konten | Draft |
+| CTX-01–CTX-03 | S01/S02 | TKA-MODEL | N/A | V04/V09 | Kunci/rubrik konten | Draft |
 
-**Ringkasan cakupan:** S00 (8), SP1 (6), SP2 (4), worked examples (4), checkpoints (9), Gerbang PASS (8), S-FINAL (16), S-RETEST (16), dan CTX (3) = **74 item**. Segmen sesi tanpa prompt respons individual tidak dihitung sebagai item terpisah.
+Tabel ini registry minimum, bukan klaim seluruh field telah lolos review. Sebelum approval, setiap baris harus dilengkapi source_reference tepat ke dokumen sumber, cognitive_level, error_code, rubric_version, evidence_fields, provenance, dan novelty_check. Item tanpa field wajib tidak boleh masuk produksi.
 
-**Batas:** register ini adalah spesifikasi konten/traceability. Ia tidak mendesain implementasi LMS, event, API, storage, identity, privacy, reviewer workflow, atau runtime scoring.
 ## 16. Timing, calibration, TKA, dan batas verifikasi
 
 Semua item belum diuji pilot; item_difficulty=not_calibrated dan target_time_sec=not_calibrated untuk setiap item. Setiap latihan wajib memiliki timing_mode dan target waktu individual; target waktu awal berstatus PROVISIONAL/NOT_CALIBRATED sampai diuji dan dikalibrasi. Hapus target 60/90/120 detik dan rentang durasi lama yang tidak memiliki dasar dari spesifikasi aktif. Timer tidak menjadi auto-fail dan tidak menggantikan akurasi. Cognitive level ditetapkan satu level utama per item setelah review; FT-03 saat ini Knowing and Understanding. Klasifikasi item lain menunggu review ahli.

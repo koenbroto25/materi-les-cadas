@@ -25,7 +25,6 @@ Baca dokumen berikut:
 7. ai-audit-reference-mat.md
 8. materi matematika/sd/materi-final/01-pecahan-senilai.md
 9. materi matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md
-10. audit-pilot/SD01_ITEM_TRACEABILITY_REGISTER.md
 
 Jangan mengklaim telah membaca dokumen yang tidak benar-benar diakses. Jika ada dokumen tidak tersedia, catat keterbatasannya.
 
@@ -115,9 +114,7 @@ Audit novelty harus membedakan fungsi item. Worked example dapat mengulang pola 
 
 ### 8. Audit traceability per item
 
-Periksa `audit-pilot/SD01_ITEM_TRACEABILITY_REGISTER.md` terhadap seluruh item bernama di blueprint. Rekonsiliasi jumlah 74 record, cari ID hilang/ganda/orphan, lalu validasi substansi tiap field. Jangan menerima kelengkapan tabel sebagai bukti validitas.
-
-Periksa apakah setiap item individual mempunyai satu record, bukan hanya rentang ID. Field minimum:
+Periksa apakah blueprint menyediakan identitas dan spesifikasi item yang cukup untuk melacak item individual. Jangan mengasumsikan adanya register eksternal. Jika hanya ada ringkasan rentang ID, nilai sebagai gap traceability MAJ-03 dan jelaskan dampaknya. Field minimum:
 - item_id dan versi;
 - session_id/activity_id;
 - source_reference/provenance;
@@ -253,4 +250,4 @@ Serahkan laporan berbasis bukti. Jangan mengedit repository atau melakukan deplo
 
 ### 16. Gerbang independensi final
 
-Audit final hanya independen jika auditor menyatakan model/provider berbeda, tidak pernah terlibat dalam review/authoring/revision SD-01, fetch sendiri HEAD dan file aktif pada main, tidak membaca laporan/revision register/reconciliation historis sebelum menyelesaikan audit mandiri, dan mengaudit seluruh item bernama. Jika salah satu syarat gagal, hasil hanya boleh disebut second opinion teknis, bukan audit independen final. Jangan mengedit repository, membuat branch/commit/PR, atau deploy.
+Audit final hanya independen jika auditor menyatakan model/provider berbeda, tidak pernah terlibat dalam review/authoring/revision SD-01, fetch sendiri HEAD dan file aktif pada main, tidak membaca laporan/revision register/reconciliation historis sebelum menyelesaikan audit mandiri, dan memeriksa seluruh item yang dapat diidentifikasi pada blueprint serta menyatakan secara eksplisit keterbatasan traceability per item. Jika salah satu syarat gagal, hasil hanya boleh disebut second opinion teknis, bukan audit independen final. Jangan mengedit repository, membuat branch/commit/PR, atau deploy.
