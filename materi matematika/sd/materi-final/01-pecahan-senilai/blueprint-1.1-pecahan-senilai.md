@@ -382,6 +382,8 @@ Jangan memberi label mastery hanya berdasarkan waktu cepat. Jangan pula mengangg
 
 Setiap item harus memiliki satu baris traceability tersendiri; rentang ID tidak menggantikan pencatatan per item. Kolom wajib: item_id; session_id; source_reference; primary_skill_id; prerequisite_id atau N/A beralasan; asset_id atau none beralasan; format; cognitive_level; scoring_spec; key/rubric_version; error_code; evidence_fields; accuracy_criterion; timing_mode; target_time_sec; timing_start_stop_rule; timing_calibration_status; provenance; review_status; novelty_check.
 
+**Tabel di bawah hanya ringkasan cakupan item, bukan register traceability final per item.** Register per item yang mengisi seluruh kolom wajib — termasuk target timing individual — masih harus dilengkapi dan diaudit. Item tidak boleh dinyatakan siap sampai register per item lengkap.
+
 | Item ID/rentang | Sesi | Primary Skill | Prerequisite ID | Asset | Scoring spec | Review status |
 |---|---|---|---|---|---|---|
 | PRE-01A, PRE-02A | S00 | FRAC-MEANING | SD01-PRE-MEANING | V01/none | Kunci terstruktur | Draft |
