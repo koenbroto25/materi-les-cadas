@@ -1666,8 +1666,8 @@ Untuk PROVISIONAL_GAP, SP1 dibuka hanya sebagai sesi konfirmasi: tampilkan satu 
 |---|---|---:|---|
 | PROBE-NUM-01A | Hitung 7 × 4 | 28 | SD01-PRE-MULT |
 | PROBE-NUM-01B | Hitung 6 × 5 | 30 | SD01-PRE-MULT |
-| PROBE-NUM-02A | Hitung 36 ÷ 6 | 6 | SD01-PRE-DIV |
-| PROBE-NUM-02B | Hitung 42 ÷ 7 | 6 | SD01-PRE-DIV |
+| PROBE-NUM-02A | Hitung 42 ÷ 6 | 7 | SD01-PRE-DIV |
+| PROBE-NUM-02B | Hitung 56 ÷ 8 | 7 | SD01-PRE-DIV |
 
 Keputusan per pasangan: 2/2 benar = STABLE; 0/2 benar = GAP_CONFIRMED; 1/2 benar = NEEDS_REVIEW karena evidence campuran. BLANK/INVALID = NEEDS_REVIEW atau pemulihan teknis. Satu item salah tidak boleh secara otomatis mengubah mastery atau memicu SP2 tanpa pasangan probe.
 
@@ -1676,7 +1676,7 @@ Keputusan per pasangan: 2/2 benar = STABLE; 0/2 benar = GAP_CONFIRMED; 1/2 benar
 | Item ID | Prompt/aktivitas | Kunci/evidence | Error/feedback |
 |---|---|---|---|
 | SP1-CF-01 | Sebelum pengajaran, pilih model 4/6 dari tiga model dengan partisi berbeda | Empat dari enam bagian sama besar diarsir | Jika salah, gap terkonfirmasi; jika benar, keluar SP1 sebagai STABLE |
-| SP1-TEACH-01 | Tandai satu whole; identifikasi jumlah seluruh bagian dan jumlah bagian dipilih pada model 3/5 | Penyebut 5; pembilang 3 | ERR-NOTATION: “Penyebut menunjukkan jumlah seluruh bagian sama besar; pembilang menunjukkan bagian yang dipilih.” |
+| SP1-TEACH-01 | Tandai satu whole; identifikasi jumlah seluruh bagian dan jumlah bagian dipilih pada model 4/7 | Penyebut 7; pembilang 4 | ERR-NOTATION: “Penyebut menunjukkan jumlah seluruh bagian sama besar; pembilang menunjukkan bagian yang dipilih.” |
 | SP1-TEACH-02 | Bandingkan dua pita berbeda panjang yang masing-masing 1/2 diarsir | Proporsi sama, jumlah absolut tidak otomatis sama | ERR-WHOLE-MISMATCH: “Periksa ukuran seluruh pita sebelum membandingkan panjang arsiran.” |
 | SP1-RT-01 | Item paralel: representasikan 2/6 pada pita baru dan jelaskan whole | Dua dari enam bagian sama besar; satu whole eksplisit | Lulus bila representasi dan alasan benar |
 | SP1-RT-02 | Dua wadah berbeda kapasitas, masing-masing 1/3 penuh; apakah isi sama banyak? | Tidak dapat disimpulkan tanpa kapasitas | Lulus bila membedakan proporsi dan jumlah absolut |
@@ -1692,10 +1692,10 @@ Setelah maksimal dua cycle, gagal atau evidence tidak dapat dinilai → NEEDS_RE
 
 | Item ID | Prompt/aktivitas | Kunci/evidence | Error/feedback |
 |---|---|---|---|
-| SP2-TEACH-M01 | Hitung 7 × 4 dengan kelompok sama besar atau penjumlahan berulang | 28 | ERR-MULTIPLY: “Ada 7 kelompok, masing-masing berisi 4; hitung seluruhnya.” |
+| SP2-TEACH-M01 | Hitung 9 × 4 dengan kelompok sama besar atau penjumlahan berulang | 36 | ERR-MULTIPLY: “Ada 7 kelompok, masing-masing berisi 4; hitung seluruhnya.” |
 | SP2-TEACH-D01 | Hitung 36 ÷ 6 dengan membentuk kelompok sama banyak | 6 | ERR-DIVIDE: “Cari berapa kelompok berisi 6 yang membentuk 36; cek dengan 6 × 6.” |
 | SP2-RT-M01 | Hitung 8 × 5 menggunakan representasi berbeda | 40 | Lulus bila hasil dan hubungan kelompok tepat |
-| SP2-RT-D01 | Hitung 42 ÷ 7 lalu cek dengan perkalian | 6 | Lulus bila hasil dan cek balik tepat |
+| SP2-RT-D01 | Hitung 48 ÷ 8 lalu cek dengan perkalian | 6 | Lulus bila hasil dan cek balik tepat |
 
 Feedback ladder SP2:
 1. Hint 1: identifikasi banyak kelompok dan isi tiap kelompok (perkalian), atau total dan ukuran kelompok (pembagian).
