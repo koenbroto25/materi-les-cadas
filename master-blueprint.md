@@ -65,14 +65,18 @@ Setelah APPROVED, perubahan substantif pada kompetensi, routing, naskah, soal, r
 
 ### 1.3 Hierarki dokumen
 
-Urutan sumber kebenaran:
+Urutan sumber kebenaran dan otoritas dokumen:
 
 1. Sumber normatif resmi TKA/CP/kurikulum yang berlaku dan telah diverifikasi.
 2. Materi final Les Cadas yang disetujui/audit.
 3. Keputusan cakupan dan kebijakan pemilik materi yang terdokumentasi.
-4. Blueprint khusus bab.
-5. Dokumen produksi turunan: naskah video, storyboard visual, bank soal, paket H5P, spesifikasi HTML.
-6. Implementasi HTML/H5P dan hasil runtime.
+4. Master Blueprint domain sebagai standar teknis utama pembuatan blueprint bab. Untuk Matematika gunakan master-blueprint-mat.md; dokumen ini mengatur governance dan kontrak universal.
+5. acuan-tka-mat.md dan sumber acuan domain lain adalah dokumen pendukung untuk data, konteks, matriks, profil tahun, serta interpretasi; bukan pengganti atau otoritas yang mengesampingkan master blueprint domain.
+6. Blueprint khusus bab, yang wajib menerapkan ketentuan master blueprint domain dan universal.
+7. Dokumen produksi turunan: naskah video, storyboard visual, bank soal, paket H5P, spesifikasi HTML.
+8. Implementasi HTML/H5P dan hasil runtime.
+
+Jika acuan pendukung memberi data atau konteks yang belum tercermin dalam master blueprint domain, blueprint bab tetap wajib menerapkan aturan teknis yang ditetapkan master blueprint. Usulan perubahan standar harus diajukan ke master blueprint dan disetujui sebelum dipakai sebagai aturan baru.
 
 Blueprint khusus tidak boleh memperluas, mengubah, atau mengurangi kompetensi materi final secara diam-diam. Jika ditemukan pertentangan, hentikan bagian yang terdampak, tulis gap/keputusan, dan minta penetapan sumber kebenaran sebelum produksi.
 
@@ -1507,3 +1511,4 @@ Bagian Three-Step, TKA modelling, contoh rumus, dan contoh pecahan tetap berlaku
 
 ### Riwayat revisi tambahan
 - **2.3 — 1 Januari 2027:** memperjelas cakupan universal lintas mata pelajaran, memisahkan pola khusus Matematika, memperbaiki penomoran bagian tambahan, serta menetapkan profil domain dan kewajiban adaptasi subject-specific.
+- **2.4 — 1 Januari 2027:** memperjelas otoritas master blueprint domain sebagai acuan utama pembuatan blueprint bab; dokumen acuan TKA berfungsi sebagai sumber pendukung konteks dan data.
