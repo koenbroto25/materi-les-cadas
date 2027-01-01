@@ -1,0 +1,329 @@
+# AI AUDIT REFERENCE — BLUEPRINT MATEMATIKA LES CADAS
+
+- **Status:** DRAFT — standar audit teknis khusus blueprint Matematika.
+- **Versi:** 1.0
+- **Tanggal:** 1 Januari 2027
+- **Cakupan:** audit terhadap `master-blueprint-mat.md` dan seluruh blueprint bab Matematika Les Cadas.
+- **Dokumen pendamping wajib:** `master-blueprint.md`, `ai-audit-reference.md`, materi final bab, dan sumber resmi Matematika yang relevan.
+- **Batas:** audit ini tidak berlaku untuk Bahasa Indonesia, IPA, IPS, PAI, atau mata pelajaran lain. Tidak menggantikan approval manusia, review guru/ahli Matematika, validasi kurikulum, uji runtime, accessibility testing, atau uji murid.
+
+---
+
+## 1. Aturan audit
+
+Auditor wajib:
+1. Membaca dokumen aktual dari repository `main`, bukan ringkasan/ingatan.
+2. Mencatat commit SHA, blob SHA, versi, dan status approval.
+3. Membaca materi final lengkap dan sumber resmi yang relevan.
+4. Memeriksa setiap klaim matematika, contoh, soal, kunci, konversi, diagram, dan rubrik.
+5. Menguji alur murid dan routing, bukan sekadar mencari heading/checklist.
+6. Memisahkan fakta terverifikasi, keputusan pemilik, asumsi, dan rekomendasi.
+7. Tidak mengubah blueprint yang sudah disetujui secara diam-diam.
+8. Tidak menyatakan runtime, efektivitas, atau hasil murid PASS tanpa pengujian nyata.
+
+Gunakan severity dan keputusan audit pada `ai-audit-reference.md`. Dokumen ini menambah kriteria domain Matematika, bukan mengganti aturan severity universal.
+
+## 2. Paket yang wajib diperiksa
+
+Untuk setiap audit bab, catat:
+
+| Input | Pemeriksaan |
+|---|---|
+| `master-blueprint.md` | Universal governance, approval, UX, accessibility, evidence |
+| `master-blueprint-mat.md` | Standar domain Matematika dan teknik wajib |
+| `ai-audit-reference.md` | Protokol audit universal |
+| Dokumen materi final | Isi, contoh, latihan, kunci, batas |
+| CP/TKA/sumber resmi | Validitas cakupan, fase, istilah, status berlaku |
+| Blueprint bab | Spesifikasi pengalaman belajar |
+| `lms-recommendation.md` | Konsistensi routing, event, mastery, manifest bila relevan |
+| Blueprint/artefak yang sudah ada | Duplikasi, versi, konflik, provenance |
+
+Jika satu sumber penting tidak tersedia, tandai NOT VERIFIED atau NOT AUDITABLE sesuai dampaknya. Jangan mengisi gap dengan asumsi.
+
+## 3. Gate A — integritas sumber dan matematika
+
+Periksa:
+
+- [ ] Judul, Material ID, jenjang/fase, dan versi benar.
+- [ ] Semua tujuan dapat ditelusuri ke materi final/CP/TKA yang relevan.
+- [ ] CP dan kisi-kisi TKA tidak dicampur.
+- [ ] Batas inti, pendukung, pengayaan, dan transfer dinyatakan.
+- [ ] Semua definisi, rumus, operasi, notasi, contoh, dan satuan benar.
+- [ ] Semua answer key dihitung ulang secara independen.
+- [ ] Langkah antara sahih; pembulatan/estimasi dijelaskan.
+- [ ] Jawaban ekuivalen dan toleransi numerik ditetapkan bila relevan.
+- [ ] Diagram, tabel, grafik, garis bilangan, dan visual geometri akurat.
+- [ ] Tidak ada prosedur di luar cakupan yang disisipkan tanpa label.
+
+### 3.1 Blindness dan provenance audit kunci
+
+Catat apakah auditor melihat kunci sebelum menyelesaikan ulang item:
+- **BLIND:** item diselesaikan tanpa melihat kunci.
+- **NON-BLIND:** kunci terlihat sebelum pemeriksaan independen.
+- **PARTIAL-BLIND:** sebagian item blind dan sebagian non-blind; laporkan per item.
+
+Jangan menyebut audit blind bila kunci sudah terlihat. Simpan hasil hitung ulang dan alasan untuk item berisiko tinggi.
+
+## 4. Gate B — peta kompetensi dan prasyarat
+
+Setiap bab harus memiliki:
+
+- [ ] Skill ID unik untuk konsep, representasi, prosedur, pemodelan, dan justifikasi yang berbeda.
+- [ ] Indikator yang dapat diamati dan bukti yang sesuai.
+- [ ] Peta dependency prasyarat ke skill target.
+- [ ] Pembedaan prasyarat kritis dan penguat.
+- [ ] Alasan matematis mengapa setiap prasyarat diperlukan.
+- [ ] Diagnostik per skill, bukan hanya nilai total.
+- [ ] Kunci/rubrik dan error code.
+- [ ] Remediasi spesifik dan retest paralel.
+- [ ] Batas materi prasyarat agar tidak berubah menjadi pengajaran ulang seluruh bab sebelumnya.
+
+### 4.1 Uji validitas prasyarat
+
+Untuk setiap prerequisite, auditor menjawab:
+1. Skill target mana yang gagal dipelajari jika prasyarat ini belum dikuasai?
+2. Apakah butir diagnostik benar-benar mengukur prasyarat tersebut?
+3. Bisakah murid gagal karena bahasa, visual, atau beban baca yang tidak relevan?
+4. Apakah satu butir cukup, atau perlu bukti kedua?
+5. Apakah remediasi menargetkan akar kesalahan?
+6. Apakah retest menguji skill yang sama dengan item baru?
+
+Prasyarat yang tidak memiliki hubungan dependency yang jelas harus dihapus, diturunkan menjadi penguat, atau diberi justifikasi.
+
+## 5. Gate C — S00, empat status kesiapan, dan routing
+
+Pastikan S00 wajib untuk semua murid, dan memetakan setiap butir ke Prerequisite ID/Skill ID.
+
+| Status | Auditor harus menemukan | Kesalahan BLOCKER/CRITICAL |
+|---|---|---|
+| SIAP | Evidence memadai untuk semua prasyarat kritis | Langsung skip S01 atau dianggap selesai bab |
+| HAMPIR SIAP | Satu gap/skill belum stabil; remediasi terarah | Dipaksa mengulang semua prasyarat |
+| PERLU PEMATANGAN | Dua atau lebih gap kritis/ketergantungan terkait | Hanya diberi satu feedback generik atau diarahkan ke inti tanpa dukungan |
+| NEEDS_REVIEW | Evidence tidak cukup/kontradiktif atau gagal berulang | Auto-pass/auto-fail berdasarkan tebakan/total skor |
+
+Audit routing:
+- [ ] Murid SIAP langsung menuju S01.
+- [ ] Semua murid, termasuk SIAP, wajib menyelesaikan S01 Full HTML core.
+- [ ] Murid lain menerima remediasi yang relevan saja.
+- [ ] Retest memakai item paralel dan mempertahankan histori attempt.
+- [ ] Tidak ada loop retry identik tanpa batas.
+- [ ] Kriteria per skill dinyatakan; tidak ada ambang persentase universal.
+- [ ] Evidence tidak cukup menghasilkan NEEDS_REVIEW, bukan keputusan paksa.
+
+## 6. Gate D — konsep, representasi, dan prosedur
+
+Audit urutan pengajaran:
+1. Makna konsep sebelum shortcut.
+2. Representasi sesuai karakter materi.
+3. Translasi antarrepresentasi benar.
+4. Prosedur diajarkan dengan alasan, kondisi, dan batas.
+5. Contoh kerja menunjukkan langkah antara dan pemeriksaan.
+6. Latihan mengurangi bantuan secara bertahap.
+7. Kesalahan umum dipetakan ke feedback/remediasi.
+
+Adversarial checks:
+- Apakah murid bisa menghafal prosedur tanpa memahami makna?
+- Apakah diagram dapat dibaca dengan dua cara yang tidak dimaksud?
+- Apakah skala/ukuran visual konsisten?
+- Apakah ada contoh kontra yang membedakan aturan yang mirip?
+- Apakah urutan konsep menuntut skill yang belum diuji?
+- Apakah soal menguji matematika atau justru kemampuan membaca yang tidak relevan?
+
+## 7. Gate E — Three-Step Solutive Learning
+
+Three-Step wajib pada desain Matematika yang mengajarkan penyelesaian soal/prosedur. Auditor harus memeriksa tindakan nyata, bukan sekadar label.
+
+| Langkah | Bukti minimum yang dicari |
+|---|---|
+| SIAPKAN | Target/DITANYAKAN, data relevan/DIKETAHUI, model/operasi, persiapan atau penyamaan satuan bila diperlukan |
+| KERJAKAN | Proses/prosedur dan langkah antara yang sahih |
+| SELESAIKAN | Interpretasi, penyederhanaan/konversi bila perlu, cek kewajaran/operasi balik, satuan dan final answer bila relevan |
+
+Periksa juga:
+- [ ] Untuk soal konteks, Question Detective/pemodelan dilakukan sebelum Three-Step.
+- [ ] Untuk soal simbolik langsung, tidak dipaksakan format cerita.
+- [ ] Setiap langkah memiliki prompt pemandu dan respons yang diharapkan.
+- [ ] Ada minimal satu kesalahan umum dan feedback korektif yang sesuai.
+- [ ] Bukti proses dan jawaban akhir dinilai terpisah bila keduanya menjadi target.
+- [ ] Rubrik tidak menuntut komponen yang tidak relevan.
+
+BLOCKER bila teknik mengajarkan operasi yang salah atau menghasilkan jawaban salah. CRITICAL bila Three-Step hanya dekorasi, atau murid dapat lulus tanpa melakukan kompetensi proses yang menjadi tujuan.
+
+## 8. Gate F — TKA Question Detective
+
+Periksa lima operasi berpikir:
+
+1. Find the Question / DITANYAKAN.
+2. Find the Data / DIKETAHUI.
+3. Find the Relationship.
+4. Choose the Strategy.
+5. Check the Answer.
+
+Kriteria:
+- [ ] Digunakan pada soal cerita/pemodelan yang relevan.
+- [ ] Data relevan, pengalih, dan tidak cukup dibedakan bila ada.
+- [ ] Hubungan matematika dinyatakan, bukan hanya kata kunci.
+- [ ] Model/operasi dipilih dengan alasan.
+- [ ] Jawaban dikembalikan ke pertanyaan.
+- [ ] Tidak menjadi ritual untuk soal simbolik langsung.
+- [ ] Soal konteks tervalidasi dan tidak ambigu.
+
+Uji kontra:
+- Ganti kata kunci tetapi pertahankan relasi matematika; apakah strategi tetap benar?
+- Tambahkan data pengalih; apakah murid dapat mengabaikannya dengan alasan?
+- Kurangi data penting; apakah murid dapat menyatakan informasi belum cukup?
+- Ubah urutan kalimat; apakah model tetap berdasarkan relasi, bukan posisi kata?
+
+## 9. Gate G — Gerbang PASS, Tiga Langkah Cepat, dan transfer
+
+### 9.1 Gerbang PASS
+
+- [ ] Ditempatkan setelah pengajaran dan latihan dasar.
+- [ ] Item baru, tidak menyalin contoh/checkpoint.
+- [ ] Kriteria per skill kritis.
+- [ ] Evidence memadai pada lebih dari satu kesempatan/representasi bila konstruk memerlukannya.
+- [ ] Skor agregat tidak mengompensasi kegagalan skill kritis.
+- [ ] Jawaban, proses, alasan, dan cek dinilai sesuai tujuan.
+- [ ] Kondisi insufficient_evidence dinyatakan.
+
+### 9.2 Tiga Langkah Cepat
+
+- [ ] Baru diperkenalkan setelah Gerbang PASS.
+- [ ] Kondisi penggunaan jelas.
+- [ ] Alasan matematis sahih.
+- [ ] Batas penggunaan jelas.
+- [ ] Ada kontra-contoh.
+- [ ] Ada metode cek.
+- [ ] Murid tetap mampu kembali ke metode dasar.
+
+CRITICAL jika shortcut diajarkan sebelum kompetensi dasar atau dipresentasikan sebagai aturan universal padahal hanya berlaku pada kondisi tertentu.
+
+### 9.3 Transfer
+
+- [ ] Konteks/angka/representasi baru.
+- [ ] Tidak sekadar mengganti angka dari contoh.
+- [ ] Menguji pemilihan strategi dan alasan.
+- [ ] Masih dalam batas kompetensi yang dinyatakan.
+- [ ] Retest dan transfer dibedakan: retest menguji skill yang diremediasi; transfer menguji penerapan lebih luas.
+
+## 10. Gate H — asesmen, remediasi, retest, mastery
+
+Periksa:
+- [ ] Final test memetakan semua skill target.
+- [ ] Item ID unik, kunci dan solusi diverifikasi.
+- [ ] Rubrik memisahkan proses, alasan, representasi, cek, dan jawaban akhir sesuai konstruk.
+- [ ] Error code mengarah ke remediasi tertentu.
+- [ ] Retest menggunakan item paralel.
+- [ ] Retry memiliki batas/fallback.
+- [ ] Evidence per skill disimpan dengan versi artefak/rubrik.
+- [ ] LMS, bukan HTML/H5P, menetapkan mastery lintas sesi.
+- [ ] Completion, evidence, mastery, dan chapter completion tidak dicampur.
+
+Jangan menyimpulkan efektivitas pembelajaran dari kelengkapan blueprint atau skor simulasi AI.
+
+## 11. Gate I — flowchart dan implementability
+
+Cocokkan seluruh diagram dengan tabel dan ID:
+
+- [ ] Master journey flowchart.
+- [ ] S00 flowchart.
+- [ ] Flowchart setiap sesi prasyarat.
+- [ ] S01 Full HTML flowchart.
+- [ ] Flowchart setiap HTML mandiri.
+- [ ] Flowchart setiap H5P/native activity mandiri.
+- [ ] S-FINAL flowchart.
+- [ ] Remediasi/retest flowchart.
+- [ ] Semua cabang benar/salah/tidak lengkap/tidak valid.
+- [ ] Semua transisi dan kondisi exit jelas.
+- [ ] Session/Skill/Activity/Item/Error IDs konsisten.
+
+Audit teknis:
+- payload event terdefinisi;
+- attempt dan idempotency tidak ambigu;
+- resume/progress dan offline/error state ditangani;
+- ownership/authorization divalidasi server;
+- H5P content type/xAPI tidak diasumsikan;
+- aksesibilitas dan perangkat low-end direncanakan;
+- runtime test tidak diklaim dari dokumen.
+
+## 12. Gate J — 12 komponen blueprint Matematika
+
+Berikan hasil PASS/FAIL/NOT VERIFIED untuk tiap komponen:
+
+1. Identity & source.
+2. Outcome map.
+3. Prerequisite map.
+4. S00 diagnostic.
+5. Core learning map.
+6. Three-Step lesson design.
+7. Question Detective map.
+8. Worked examples & exercise ladder.
+9. PASS gate & quick strategy.
+10. Transfer & final assessment.
+11. Remediation & retest.
+12. Technical/QA contract.
+
+Komponen Question Detective dapat dinyatakan NOT APPLICABLE untuk subbagian yang murni simbolik, dengan alasan; jangan menghapus pemodelan dari bab yang memang memiliki soal konteks.
+
+## 13. Adversarial audit wajib
+
+Auditor harus membuat setidaknya satu uji kontra untuk setiap risiko yang relevan:
+
+- prasyarat yang tampak dekat topiknya tetapi sebenarnya tidak dibutuhkan;
+- pretest yang bisa dijawab dengan menebak;
+- murid lulus skor agregat tetapi gagal skill kritis;
+- jawaban akhir benar dengan proses salah;
+- proses benar tetapi jawaban tidak menjawab pertanyaan;
+- penggunaan operasi karena kata kunci, bukan relasi;
+- shortcut diterapkan di luar kondisi;
+- diagram visual tidak berskala;
+- retest mengulang item yang sama;
+- evidence tidak cukup tetapi sistem auto-pass;
+- murid siap melewati S01;
+- remediasi berputar tanpa batas.
+
+Catat stimulus uji, respons yang diharapkan, respons desain aktual, gap, severity, dan kriteria koreksi.
+
+## 14. Laporan audit
+
+Laporan wajib mencantumkan:
+
+1. Repository, branch, commit SHA, blob SHA tiap file.
+2. Versi/status blueprint dan sumber.
+3. Ruang lingkup yang diperiksa/tidak diperiksa.
+4. Status BLIND/NON-BLIND/PARTIAL-BLIND untuk audit item.
+5. Ringkasan keputusan.
+6. Temuan ber-ID, severity, lokasi, bukti, dampak, koreksi, dan verifikasi.
+7. Hasil 12 komponen.
+8. Hasil adversarial tests.
+9. Batas klaim: desain, static checks, runtime, aksesibilitas, dan uji murid dipisahkan.
+10. Status akhir: PASS / PASS WITH CONDITIONS / CHANGES REQUIRED / NOT AUDITABLE sesuai standar universal.
+
+Jangan menggunakan skor total untuk menutupi BLOCKER/CRITICAL. Temuan substantif mengembalikan blueprint ke CHANGES_REQUESTED; jangan mengubah blueprint approved secara diam-diam.
+
+## 15. Acceptance dan batas audit
+
+**Blueprint Matematika dapat dinyatakan PASS audit desain hanya jika:**
+- tidak ada BLOCKER, CRITICAL, atau MAJOR terbuka sesuai aturan universal;
+- semua kunci/operasi/representasi yang diperiksa benar;
+- prasyarat dan routing dapat dijalankan tanpa menebak;
+- Three-Step diterapkan substantif;
+- Gerbang PASS mendahului Tiga Langkah Cepat;
+- transfer, remediasi, retest, dan evidence dapat ditelusuri;
+- flowchart dan tabel konsisten;
+- batas sumber dan verifikasi dinyatakan.
+
+Status PASS audit desain tidak berarti:
+- blueprint telah disetujui pemilik;
+- materi telah disetujui guru/ahli;
+- HTML/video/H5P sudah dibuat;
+- H5P xAPI/runtime sudah berfungsi;
+- accessibility telah lulus;
+- murid telah belajar/berhasil;
+- produksi atau deployment diizinkan.
+
+Audit ulang diperlukan setelah perubahan substantif pada kompetensi, prasyarat, routing, Three-Step, soal/kunci, PASS gate, quick strategy, transfer, mastery, atau kontrak event.
+
+## 16. Batas domain
+
+Dokumen ini khusus Matematika. Jangan menyalin teknik Three-Step, Question Detective, empat status kesiapan Matematika, atau rubrik operasi ke blueprint mata pelajaran lain. Mata pelajaran lain menggunakan metode domain masing-masing dan tetap tunduk pada standar universal Les Cadas.
