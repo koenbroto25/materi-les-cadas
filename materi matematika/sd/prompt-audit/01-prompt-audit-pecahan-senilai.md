@@ -1,5 +1,7 @@
 # PROMPT AUDIT FINAL — SD 1.1 Pecahan Senilai
 
+- **Versi prompt:** 1.1 — 2 Januari 2027.
+
 **Target:** `materi matematika/sd/materi-final/01-pecahan-senilai.md`  
 **Acuan global:** `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`  
 **Branch:** `main` saja.  
@@ -7,6 +9,14 @@
 **Sumber HTML:** `materi matematika/rangkuman materi tka matematika SD.html` hanya sebagai sumber internal; jangan mengubahnya. Kesetaraan byte/provenance mentah bukan gerbang audit.
 
 ## Standar audit yang mengikat
+
+## Batas objek audit dan sinkronisasi blueprint
+
+Prompt ini khusus untuk audit **naskah materi siswa** pada `materi matematika/sd/materi-final/01-pecahan-senilai.md`. Prompt ini bukan instruksi audit blueprint teknis SD-01. Audit blueprint menggunakan `ai-audit-reference-mat.md` v1.5 dan objek `materi matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md` pada branch `main`.
+
+Review ahli Matematika bukan persyaratan acceptance dan bukan blocker. Jangan menambahkannya sebagai syarat penutupan temuan. Tetap bedakan audit internal penulis, re-audit independen fresh-room yang diwajibkan aturan proyek, dan approval pemilik. Produksi aset/HTML/H5P, runtime LMS, accessibility testing, pilot, dan kalibrasi empiris merupakan tahap terpisah; jangan menjadikannya blocker kelengkapan naskah kecuali ada klaim khusus yang memang memerlukan bukti tersebut.
+
+---
 
 Lakukan audit independen terhadap materi target dan revisi langsung file tersebut. Audit bukan pemeriksaan keberadaan heading. Periksa matematika, kurikulum, pedagogi, urutan belajar, contoh, seluruh latihan, opsi, kunci, representasi, dan konsistensi editorial.
 
@@ -110,3 +120,7 @@ Gunakan soal sama: “Buat pecahan senilai dengan 1/3 yang penyebutnya 6” atau
 8. Fetch ulang materi dan prompt setelah perubahan. Laporkan bukti verifikasi, status tiap komponen, gap yang tersisa, dan alasan jika belum LULUS.
 
 **Keluaran:** revisi substantif langsung pada materi target, dengan audit desain tertanam di dalam dokumen. Tidak ada laporan audit terpisah. Setelah seluruh butir dan kunci diverifikasi serta tidak ada gap desain kritis, tetapkan status `LULUS AUDIT DESAIN`; jangan mempertahankan `ON PROGRESS` hanya karena belum ada uji siswa atau produksi visual yang memang ditunda. Prompt ini telah diterapkan pada target dan tidak memerlukan pengulangan audit yang sama.
+
+### Riwayat sinkronisasi prompt
+
+- **v1.1 — 2 Januari 2027:** memperjelas bahwa prompt ini mengaudit naskah materi, bukan blueprint teknis; menetapkan rujukan audit blueprint ke `ai-audit-reference-mat.md` v1.5; menghapus kemungkinan penggunaan review ahli Matematika sebagai blocker; memisahkan re-audit independen, approval pemilik, dan tahap produksi/validasi downstream.
