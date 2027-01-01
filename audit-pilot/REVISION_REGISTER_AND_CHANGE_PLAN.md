@@ -289,3 +289,49 @@ Status: tiga dokumen primer telah tersedia di main dan prompt audit telah disela
 - The latest adjustments version asset variants by item and remove a repeated diagnostic stimulus from the SP1 teaching item.
 - The independent audit prompt blob remains aaa426173a6a55ed5fa031bf803ee9af3fdc4edb.
 - The latest main commit will advance again when this register update is committed; use the current HEAD and re-fetch all three primary docs before the external audit.
+
+
+## 9. Scope correction and owner instructions — 1 January 2027
+
+The owner clarified the product purpose and repository boundary. These instructions supersede earlier assumptions in this register or the v0.9 reconstruction notes where they conflict.
+
+### 9.1 Product purpose
+
+- Les Cadas Mathematics is **TKA preparation**, not regular grade-based tutoring. Do not impose a regular grade sequence or assume a target grade unless the owner explicitly asks.
+- Every lesson duration is determined by clarity and learning value: explanations must be concise, clear, and in student-appropriate language.
+- Explanations must be implementable immediately in practice questions. Video guidance, worked examples, feedback, and exercises must teach the same steps/strategy.
+- Every practice question must target both answer precision and timing precision. Each item requires an individual timing profile and target; targets not yet piloted are PROVISIONAL/NOT_CALIBRATED, not omitted and not claimed as empirical benchmarks. Accuracy remains mandatory; speed never compensates for an incorrect answer.
+
+### 9.2 Repository boundary
+
+This repository owns mathematics content: competency scope, explanations, methods, examples, video scripts, exercises, answer keys, distractors, feedback, rubrics as content, transfer, timing pedagogy, and content evidence/traceability.
+
+Teacher/reviewer availability, review queue/SLA, student identity, guardian consent, privacy/security, data retention/deletion, roles/permissions, server scoring implementation, event transport, LMS state machine, infrastructure, deployment, and runtime operations belong to the LMS repository. The content repository may state a pedagogical integration requirement, but must not design or implement LMS policy or workflows.
+
+### 9.3 Approval gates
+
+- General/master blueprint: owner-approved.
+- Mathematics-specific blueprint v0.9: awaiting third-party LLM review.
+- Do not submit the Mathematics-specific blueprint to the owner until third-party findings have been corrected, verified, and explicitly approved/closed by the third-party reviewer.
+- Internal checks and author-side status labels do not equal third-party approval.
+- Do not infer approval from progress, commits, or a request to continue.
+
+### 9.4 Corrective changes applied
+
+- Added `MATHEMATICS_CONTENT_SCOPE.md` as the repository working boundary.
+- Removed human-review workflow, LMS state machine, client/server event schema, privacy/consent and retention requirements from the mathematics blueprint. Kept only content evidence and pedagogical integration needs.
+- Refocused `ai-audit-reference-mat.md` and the third-party audit prompt on content quality and TKA preparation.
+- Required every practice item to specify `timing_mode`, individual `target_time_sec`, timing start/stop rule, accuracy criterion, and calibration status.
+- Updated approval status to distinguish owner-approved master blueprint from the Mathematics-specific blueprint awaiting third-party review.
+
+### 9.5 Current provenance after scope correction
+
+- Blueprint latest commit: 120f5fcc7388fc5624def97cb8e2defdf881f219.
+- Blueprint latest blob: 6e1205f0ab7aa4d7d3b81b6fdea9a4f4a79ea0e4.
+- AI Audit Reference latest commit: e62a993d074b6fb15bc41ac5be9450af18d539b9.
+- AI Audit Reference latest blob: 99c752316477fbffde80e045c4f22d51b6fe3dc6.
+- Third-party prompt latest commit: 694825ad049f70523e9008ad876d1d01f426b95c.
+- Third-party prompt latest blob: 00f28f6e80a9142bdb6a88de83ba2729c0fa7934.
+- Scope note: `MATHEMATICS_CONTENT_SCOPE.md`.
+
+The independent reviewer must fetch the latest HEAD and latest file blobs before beginning. Do not use stale provenance values as the audit baseline.
