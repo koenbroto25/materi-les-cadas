@@ -455,6 +455,16 @@ Durasi adalah estimasi editorial, bukan hasil kalibrasi. Setiap pertanyaan membe
 
 **Aksesibilitas dan QA:** caption/subtitle Bahasa Indonesia dan transkrip penuh; informasi visual penting juga dinarasikan; pecahan/teks terbaca pada layar ponsel; alternatif keyboard/tap untuk drag; animasi tidak berkedip/berlebihan; kontrol pause/replay; QA matematika, sinkronisasi caption, keyboard, kontras, dan responsif. Uji runtime H5P/integrasi LMS tetap milik repository LMS.
 
+**State interaksi dan microcopy yang wajib konsisten di seluruh interaksi S01:**
+- **Benar:** “Tepat! Kamu menggunakan informasi yang sesuai.” Tampilkan alasan matematis singkat, bukan hanya tanda centang.
+- **Salah:** “Belum tepat. Periksa kembali bagian yang diketahui dan langkahmu.” Tampilkan hint pertama; hint alternatif hanya jika siswa masih belum memahami.
+- **Parsial:** “Langkah awalmu sudah benar. Periksa bagian yang belum lengkap.” Tunjukkan komponen rubrik yang belum terpenuhi.
+- **Kosong/tidak valid:** “Jawaban belum terbaca. Isi atau pilih jawaban terlebih dahulu.” Blank/invalid tidak otomatis dihitung sebagai miskonsepsi.
+- **Hint:** tampilkan satu per satu, jangan menampilkan seluruh solusi sebelum kesempatan mencoba.
+- **Retry:** latihan terbimbing boleh diulang untuk belajar; respons pertama pada item gate tetap disimpan sebagai bukti pertama. Retry identik tidak boleh menggantikan bukti mastery; retest harus memakai item paralel yang berbeda.
+- **Reset/replay:** video boleh diputar ulang; interaksi yang diulang diberi status latihan ulang dan tidak menghapus histori respons pertama.
+
+
 ## 9. Gerbang PASS dan Tiga Langkah Cepat
 
 ### 9.1 Gerbang PASS
@@ -629,7 +639,7 @@ Untuk H5P Interactive Video, paket konten yang diproduksi harus menyertakan meta
 | V05 | EX-W02: 2/5 × 4/4 = 8/20; RT-RULE-A: 3/14 × 3/3 = 9/42; RT-RULE-B: 4/11 × 3/3 = 12/33. | SVG vector dengan viewBox minimum 960×540 atau tabel transformasi; NOT REVIEWED. |
 | V06 | CP-05: 5/16 dan 10/32; FT-04: 5/10 dan 1/2; GATE-01F: 4/10 dan 2/5; RT-NL-A: 7/20 dan 14/40 pada titik sama; RT-NL-B: 7/16 dan 14/32 pada titik sama. | Garis 0–1 dengan skala dan tick konsisten; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
 | V07 | EX-W03: 12/18 → 2/3; CP-06: 25/35 → 5/7; GATE-01C: 18/24 → 3/4; FT-07: 18/42 → 3/7; FT-08: 24/36 → 2/3; RT-SIMP-A: 15/25 → 3/5; RT-SIMP-B: 24/32 → 3/4. | SVG vector dengan viewBox minimum 960×540 atau tabel transformasi parametrik; setiap pecahan dan faktor harus sesuai item; NOT REVIEWED. |
-| V08 | FT-14: tiga kartu 7/13, 14/26, 21/39; FT-15: 3/16 dan 9/48; kedua keluarga menguji pembuktian faktor sama dengan stimulus berbeda. | SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
+| V08 | FT-14: tiga kartu 7/13, 14/26, 21/39; semua senilai dengan faktor ×2 dan ×3. | SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
 | V09 | GATE-01H: jumlah bagian diarsir pada pita kedua tidak tersedia; FT-12: ukuran whole dan hubungan kedua whole tidak diketahui; CTX-01: ukuran whole tidak diberikan; RT-WHOLE-B: kapasitas tidak diketahui. | Diagram/tabel harus membedakan kasus ukuran tidak diketahui dan ukuran diketahui berbeda; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
 | V10 | GATE-01A: opsi 1/2, 2/5, 2/3 untuk 3/6; FT-02: opsi 10/28, 10/14, 15/28 untuk 5/14; FT-03: opsi 8/30, 8/15, 12/30 untuk 4/15. | SVG vector dengan viewBox minimum 960×540 atau opsi teks; jangan gunakan varian opsi yang salah untuk item lain; NOT REVIEWED. |
 
@@ -781,7 +791,7 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | FT-12 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V09 | PG + alasan; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | kapasitas dan hubungan ukuran whole tidak diketahui → volume absolut tidak dapat dipastikan | TKA_TIMED |
 | FT-13 | S-FINAL §10 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 35 cm dari 45 cm = 35/45 = 7/9; pembilang dan penyebut dibagi 5 | TKA_TIMED |
 | FT-14 | S-FINAL §10 | EQUIV-RULE / N/A—core | V08 | klasifikasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | ketiga kartu senilai; faktor 2 dan 3 konsisten | TKA_TIMED |
-| FT-15 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | V08 | pilih strategi + proses; rubrik; RUBRIC_REVIEW | APPLYING | ERR-JUSTIFICATION | 4/17=12/48; strategi faktor 3 atau sederhanakan dengan 3 | TKA_TIMED |
+| FT-15 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | pilih strategi + proses; rubrik; RUBRIC_REVIEW | APPLYING | ERR-JUSTIFICATION | 4/17≠12/48; faktor pembilang ×3 tidak sama dengan faktor penyebut | TKA_TIMED |
 | FT-16 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PG + alasan; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | bantahan sah 4/9=8/18 | TKA_TIMED |
 | RT-MEAN-A | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 3/13 dan interpretasi benar | ACCURACY_FIRST |
 | RT-MEAN-B | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 5/18 dan interpretasi benar | ACCURACY_FIRST |
