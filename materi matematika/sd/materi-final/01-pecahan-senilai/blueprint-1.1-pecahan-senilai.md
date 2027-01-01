@@ -355,7 +355,7 @@ Kapan digunakan: ketika hubungan faktor pembilang/penyebut dapat diidentifikasi.
 
 ## 10. S-FINAL — spesifikasi lengkap asesmen akhir
 
-Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci atau rubrik, primary Skill ID, scorer, serta evidence. Tidak ada rujukan ke FT-01–FT-10 lama sebagai spesifikasi aktif. Set item ini berbeda dari worked examples, checkpoint, dan Gerbang PASS.
+Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci atau rubrik, primary Skill ID, scoring_basis (AUTO_KEY atau RUBRIC_REVIEW), serta evidence. Tidak ada rujukan ke FT-01–FT-10 lama sebagai spesifikasi aktif. Set item ini berbeda dari worked examples, checkpoint, dan Gerbang PASS.
 
 | Item ID | Skill | Cognitive level (provisional) | Stimulus/prompt | Format | Kunci/rubrik ringkas |
 |---|---|---|---|---|---|
@@ -366,7 +366,7 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | FT-05 | EQUIV-RULE | APPLYING | Lengkapi 7/10 = ?/50 dan tunjukkan transformasi | Isian + proses | 35; ×5 atas dan bawah |
 | FT-06 | EQUIV-RULE | APPLYING | Bentuk pecahan senilai dengan 5/11 menggunakan faktor 4 | Isian + proses | 20/44 |
 | FT-07 | SIMPLIFY | APPLYING | Sederhanakan 21/28 sampai paling sederhana; jelaskan faktor | Isian + alasan | 3/4; bagi 7; FPB(3,4)=1 |
-| FT-08 | SIMPLIFY | APPLYING | Apakah 16/24 sudah paling sederhana? Jika tidak, sederhanakan | Isian + alasan | Tidak; 2/3 setelah dibagi 8; FPB(2,3)=1 |
+| FT-08 | SIMPLIFY | APPLYING | Apakah 16/24 sudah paling sederhana? Jika tidak, sederhanakan | Isian numerik + alasan | Tidak; 2/3 setelah dibagi 8; FPB(2,3)=1 |
 | FT-09 | EQUIV-JUSTIFY | REASONING | Murid menyatakan 4/10 = 8/20 karena atas dan bawah dikali 2. Nilai klaim | Uraian singkat | Klaim benar; transformasi faktor sama |
 | FT-10 | EQUIV-JUSTIFY | REASONING | Apakah 5/14 dan 10/21 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 5×21 ≠ 14×10 |
 | FT-11 | EQUAL-WHOLE | APPLYING | Dua papan panjang 18 cm dan 30 cm. Masing-masing 1/3 ditandai. Apakah panjang tanda pasti sama? | PG + alasan | Pasti berbeda: 6 cm dan 10 cm |
@@ -503,7 +503,7 @@ Matriks ini berada di blueprint yang sama agar spesifikasi item, evidence, dan t
 - **Provenance:** seluruh 74 item adalah rancangan konten internal SD-01 pada blueprint v1.1. Tidak ada klaim bahwa item berasal dari bank soal resmi TKA. Status provenance per item: `INTERNAL_BLUEPRINT_DESIGN`.
 - **Review status:** seluruh item `DRAFT — NOT INDEPENDENTLY REVIEWED`. Label level kognitif di bawah bersifat pemetaan editorial awal; `NOT_MAPPED` berarti item diagnostik prasyarat dan bukan klaim level kognitif TKA.
 - **Novelty check:** `NOT_VERIFIED` untuk seluruh item sampai auditor membandingkan prompt, stimulus, angka, struktur penalaran, dan representasi terhadap materi sumber lengkap serta seluruh item lain dalam paket. ID berbeda saja tidak membuktikan novelty.
-- **Rubric/key version:** versi konten yang dirujuk adalah blueprint `SD01-BP-1.1`. Kunci objektif mengacu pada kunci di bagian sumber; respons terbuka memakai rubrik konten §§10.2 dan 14.1. Rubrik belum mempunyai versi artefak terpisah; jangan mengarang versi rubrik independen.
+- **Rubric/key version:** versi dokumen yang diaudit adalah `0.9`; `SD01-BP-1.1` adalah ID paket/materi, bukan nomor versi dokumen. Kunci objektif mengacu pada kunci di bagian sumber; respons terbuka memakai rubrik konten §§10.2 dan 14.1. Rubrik belum mempunyai versi artefak terpisah; jangan mengarang versi rubrik independen.
 - **Evidence fields:** untuk semua item minimal `item_id, item_version, response, correctness, scoring_basis`; tambahkan `model_or_working, rationale, representation` jika prompt meminta proses/alasan/visual. Ini adalah spesifikasi bukti konten, bukan skema event atau API LMS.
 - **Timing start/stop:** untuk semua item, mulai ketika prompt dan stimulus lengkap sudah tampil dan item siap dikerjakan; waktu membaca termasuk. Berhenti ketika jawaban final dikirim atau manipulasi interaktif final dikonfirmasi. Tidak ada pause/resume atau aturan runtime yang ditetapkan di sini.
 - **Target time:** `target_time_sec = NOT_CALIBRATED` untuk setiap item. Tidak ditetapkan angka perkiraan tanpa klasifikasi kesulitan dan dasar kalibrasi item. Ini bukan berarti item bebas timing; artinya target numeriknya belum boleh diklaim.
@@ -580,15 +580,15 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | FT-05 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian + proses; kunci | APPLYING | ERR-FACTOR-MISMATCH | 7/10=35/50; faktor ×5 | TKA_TIMED |
 | FT-06 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian + proses; kunci | APPLYING | ERR-FACTOR-MISMATCH | 5/11=20/44; faktor ×4 | TKA_TIMED |
 | FT-07 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian + alasan; kunci | APPLYING | ERR-REDUCTION-INCOMPLETE | 21/28=3/4; bagi 7 dan FPB 1 | TKA_TIMED |
-| FT-08 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | pilihan + alasan; kunci | APPLYING | ERR-REDUCTION-INCOMPLETE | 16/24=2/3; bagi 8 dan FPB 1 | TKA_TIMED |
+| FT-08 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian numerik + alasan; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 16/24=2/3; bagi 8 dan FPB 1 | TKA_TIMED |
 | FT-09 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian singkat; rubrik | REASONING | ERR-JUSTIFICATION | menilai klaim 4/10=8/20 dan faktor ×2 | TKA_TIMED |
-| FT-10 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian terstruktur; rubrik | REASONING | ERR-JUSTIFICATION | membuktikan 5/14≠10/21 dengan perkalian silang | TKA_TIMED |
+| FT-10 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian terstruktur; rubrik | REASONING | ERR-JUSTIFICATION | membuktikan 5/14≠10/21 dengan metode sah (misalnya kali silang atau penyebut sama) | TKA_TIMED |
 | FT-11 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V04 | pilihan + alasan; kunci/rubrik | APPLYING | ERR-WHOLE-MISMATCH | 18/3=6 cm; 30/3=10 cm; pasti berbeda | TKA_TIMED |
 | FT-12 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V09 | PG + alasan; RUBRIC_REVIEW | REASONING | ERR-WHOLE-MISMATCH | kapasitas berbeda dan proporsi sama → volume pasti berbeda; nilai eksak perlu kapasitas | TKA_TIMED |
 | FT-13 | S-FINAL §10 | TKA-MODEL / N/A—core | none | konteks terstruktur; kunci/proses | APPLYING | ERR-MODEL | 7/9×45=35 m; model tepat | TKA_TIMED |
 | FT-14 | S-FINAL §10 | EQUIV-RULE / N/A—core | V08 | klasifikasi + alasan; rubrik | APPLYING | ERR-FACTOR-MISMATCH | ketiga kartu senilai; faktor 2 dan 3 konsisten | TKA_TIMED |
 | FT-15 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | pilih strategi + proses; rubrik | APPLYING | ERR-JUSTIFICATION | 5/13=15/39; strategi faktor 3 atau sederhanakan dengan 3 | TKA_TIMED |
-| FT-16 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | evaluasi klaim + contoh; rubrik | REASONING | ERR-JUSTIFICATION | bantahan sah 4/9=8/18 | TKA_TIMED |
+| FT-16 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PG + alasan; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | bantahan sah 4/9=8/18 | TKA_TIMED |
 | RT-MEAN-A | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 4/11 dan interpretasi benar | ACCURACY_FIRST |
 | RT-MEAN-B | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 7/12 dan interpretasi benar | ACCURACY_FIRST |
 | RT-WHOLE-A | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + banding; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 7 cm vs 11 cm; pasti berbeda | ACCURACY_FIRST |
@@ -656,7 +656,7 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 
 ### 17.4 Status persetujuan
 
-- Master Blueprint Matematika: sudah disetujui pemilik.
+- Master Blueprint Matematika (master-blueprint-mat.md): DRAFT; masih menunggu review independen pihak ketiga sesuai project-rules.md §6.4 dan §7.2.
 - Blueprint khusus Matematika: menunggu review LLM pihak ketiga.
 - Blueprint khusus Matematika belum boleh diajukan untuk review pemilik sampai seluruh temuan review pihak ketiga telah diperbaiki, diverifikasi, dan dinyatakan approved.
 - Status progres, checklist internal, atau penutupan temuan oleh penulis bukan pengganti persetujuan pihak ketiga maupun persetujuan pemilik.
