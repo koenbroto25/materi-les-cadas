@@ -1,6 +1,6 @@
 # PROMPT AUDIT FINAL — SD 1.1 Pecahan Senilai
 
-- **Versi prompt:** 1.1 — 2 Januari 2027.
+- **Versi prompt:** 1.2 — 2 Januari 2027.
 
 **Target:** `materi matematika/sd/materi-final/01-pecahan-senilai.md`  
 **Acuan global:** `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`  
@@ -12,7 +12,7 @@
 
 ## Batas objek audit dan sinkronisasi blueprint
 
-Prompt ini khusus untuk audit **naskah materi siswa** pada `materi matematika/sd/materi-final/01-pecahan-senilai.md`. Prompt ini bukan instruksi audit blueprint teknis SD-01. Audit blueprint menggunakan `ai-audit-reference-mat.md` v1.5 dan objek `materi matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md` pada branch `main`.
+Prompt ini khusus untuk audit **naskah materi siswa** pada `materi matematika/sd/materi-final/01-pecahan-senilai.md`. Prompt ini bukan instruksi audit blueprint teknis SD-01. Audit blueprint menggunakan `ai-audit-reference-mat.md` v1.6 dan objek `materi matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md` pada branch `main`.
 
 Review ahli Matematika bukan persyaratan acceptance dan bukan blocker. Jangan menambahkannya sebagai syarat penutupan temuan. Tetap bedakan audit internal penulis, re-audit independen fresh-room yang diwajibkan aturan proyek, dan approval pemilik. Produksi aset/HTML/H5P, runtime LMS, accessibility testing, pilot, dan kalibrasi empiris merupakan tahap terpisah; jangan menjadikannya blocker kelengkapan naskah kecuali ada klaim khusus yang memang memerlukan bukti tersebut.
 
@@ -123,4 +123,5 @@ Gunakan soal sama: “Buat pecahan senilai dengan 1/3 yang penyebutnya 6” atau
 
 ### Riwayat sinkronisasi prompt
 
-- **v1.1 — 2 Januari 2027:** memperjelas bahwa prompt ini mengaudit naskah materi, bukan blueprint teknis; menetapkan rujukan audit blueprint ke `ai-audit-reference-mat.md` v1.5; menghapus kemungkinan penggunaan review ahli Matematika sebagai blocker; memisahkan re-audit independen, approval pemilik, dan tahap produksi/validasi downstream.
+- **v1.1 — 2 Januari 2027:** memperjelas bahwa prompt ini mengaudit naskah materi, bukan blueprint teknis; menetapkan rujukan audit blueprint ke `ai-audit-reference-mat.md` v1.6; menghapus kemungkinan penggunaan review ahli Matematika sebagai blocker; memisahkan re-audit independen, approval pemilik, dan tahap produksi/validasi downstream.
+- **v1.2 — 2 Januari 2027:** memperbarui dua rujukan ke `ai-audit-reference-mat.md` v1.6 setelah standar audit matematika dinaikkan ke versi tersebut (NF-03).
