@@ -254,7 +254,7 @@ Commit lanjutan pada blueprint setelah rekonstruksi:
 - Independensi stimulus dan key: 1e46b9347ea1f87959ed8ee6f4e6e126483c5e24, d24a1617f02425cfec2dc5485e0ca7a3374c4737, c129a6f6acb02ad9c16c6aabc3a32d21aa250614.
 - Spesifikasi aset diselaraskan: 4b99ee48deda3f63b1230bf9620154fc95f934a2.
 - Prompt audit independen disegarkan untuk v0.9: 9d6687cb383c06c3a7820d53270f84ddfcf79e2a.
-- Blob blueprint terbaru pada pemeriksaan ini: bad5f1fbf383129d01f54d5599184aca90369add.
+- Blob blueprint terbaru pada pemeriksaan ini: c9a9923ee90cda189e2a8673b74ec65f1a587258.
 
 Pemeriksaan statis yang dijalankan:
 - [x] Versi v0.9 dan satu dokumen kanonis §§1–18.
@@ -281,3 +281,11 @@ Blob SHA:
 - LLM second-opinion prompt v0.9: aaa426173a6a55ed5fa031bf803ee9af3fdc4edb (152 baris).
 
 Status: tiga dokumen primer telah tersedia di main dan prompt audit telah diselaraskan. Laporan audit eksternal berikutnya belum diterima.
+
+### 8.6 Final content verification before external review
+
+- Latest blueprint content commit: 9a6dfe49a134310a7360098ddf8b5f3089ee1552.
+- Latest blueprint blob SHA: c9a9923ee90cda189e2a8673b74ec65f1a587258.
+- The latest adjustments version asset variants by item and remove a repeated diagnostic stimulus from the SP1 teaching item.
+- The independent audit prompt blob remains aaa426173a6a55ed5fa031bf803ee9af3fdc4edb.
+- The latest main commit will advance again when this register update is committed; use the current HEAD and re-fetch all three primary docs before the external audit.
