@@ -1,7 +1,7 @@
 # AI AUDIT REFERENCE — BLUEPRINT MATEMATIKA LES CADAS
 
 - **Status:** DRAFT — protokol operasional audit teknis khusus blueprint Matematika; bukan approval atas blueprint yang diaudit.
-- **Versi:** 1.5
+- **Versi:** 1.6
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** audit terhadap `master-blueprint-mat.md` dan seluruh blueprint bab Matematika Les Cadas.
 - **Dokumen pendamping wajib:** `master-blueprint.md`, `master-blueprint-mat.md`, `acuan-tka-mat.md`, `ai-audit-reference.md`, materi final bab, dan sumber resmi Matematika yang relevan.
@@ -435,7 +435,7 @@ Dokumen blueprint bab v1.0 adalah satu-satunya spesifikasi aktif. Jangan menggun
 5. Gerbang PASS mencakup FRAC-MEANING, EQUAL-WHOLE, EQUIV-VISUAL, EQUIV-NUMBERLINE, EQUIV-RULE, SIMPLIFY, EQUIV-JUSTIFY, dan TKA-MODEL.
 6. Segmen 9 Tiga Langkah Cepat hanya dapat dibuka setelah PASS; jalur belum PASS tidak boleh menerima SD01-FAST-01.
 7. Pairing Prerequisite ID ↔ Skill ID pada §3.1 konsisten dengan setiap item S00 dan routing.
-8. SP1 mempunyai probe konfirmasi terpisah untuk makna dan whole; SP2 mempunyai feedback aritmetika yang sesuai prompt 9 × 4 = 36.
+8. SP1 mempunyai probe konfirmasi terpisah untuk makna dan whole; SP2 membatasi faktor/pembagi pada rentang 2–5 serta memiliki dua siklus item perkalian/pembagian yang prompt, kunci, feedback, dan traceability-nya harus konsisten.
 9. Dua gap yang masih ada harus dirutekan secara deterministik; SP pertama yang gagal tidak boleh menghilangkan SP kedua yang masih relevan.
 10. Rubrik membedakan respons benar, salah, parsial, kosong, dan bukti belum cukup pada level konten; jangan mendefinisikan workflow operasional status LMS.
 11. Setiap item dan aset memiliki traceability, kebutuhan evidence, serta alternatif aksesibilitas konten yang dapat diperiksa.
@@ -639,3 +639,4 @@ Temuan MAJOR/CRITICAL jika item wajib mengukur operasi atau konsep baru yang tid
 ## 22. Change log
 
 - **v1.5 — 2 Januari 2027:** menghapus review ahli Matematika sebagai persyaratan acceptance/closure; membedakan re-audit independen fresh-room dan approval pemilik dari review ahli; memperjelas bahwa pilot, kalibrasi, runtime, aksesibilitas, dan produksi aset merupakan pemeriksaan/tahap terpisah dan tidak otomatis menjadi blocker kelengkapan dokumen; mengganti status `PENDING_EXPERT_REVIEW` menjadi `NOT_INDEPENDENTLY_REVIEWED`.
+- **v1.6 — 2 Januari 2027:** menyelaraskan checklist audit SP2 dengan kontrak SD-01 terkini: faktor/pembagi 2–5, prompt dan evidence Cycle A/B, serta pengecekan silang prompt–kunci–rubrik–traceability; review ahli tetap bukan gerbang acceptance.
