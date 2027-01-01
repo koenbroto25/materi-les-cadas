@@ -446,8 +446,8 @@ Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedb
 | CP-01 | Pilih model 4/7 dari tiga gambar; satu memiliki bagian tidak sama besar | 4 dari 7 bagian sama besar |
 | CP-02 | Sebuah model pita dibagi menjadi delapan bagian, tetapi satu bagian jauh lebih besar dari bagian lain. Seorang murid menyebut empat bagian terpilih sebagai 4/8. (1) Identifikasi cacat model dan jelaskan mengapa penyebut 8 belum sah. (2) Pada dua pita baru dengan whole sama, tunjukkan secara visual bahwa 3/12 dan 1/4 memiliki arsiran sama; jelaskan pengelompokan enam bagian kedelapan belas menjadi satu bagian ketiga. | Bagian pertama: partisi tidak sama besar sehingga 4/8 tidak sah. Bagian kedua: tiga dari dua belas bagian kedua belas menutupi luas yang sama dengan satu dari empat bagian keempat; 3/12=1/4. Bukti CP-02 dicatat untuk FRAC-MEANING dan EQUIV-VISUAL dengan rubrik komponen terpisah. |
 | CP-03 | Bandingkan 3/7 dengan 9/21 | Senilai; faktor ×3 |
-| CP-04 | Lengkapi 5/12 = ?/36 | 15; faktor ×3 |
-| CP-05 | Pada garis 0–1 yang dibagi menjadi 14 interval sama besar, tempatkan 5/14. Tambahkan label 10/28 pada titik yang sama dan jelaskan mengapa setara. | 5/14=10/28; keduanya pada titik kelima dari 14 interval. |
+| CP-04 | Lengkapi 5/12 = ?/36 dan tuliskan faktor yang harus diterapkan pada pembilang serta penyebut. | 15; faktor ×3 |
+| CP-05 | Pada garis 0–1 yang dibagi menjadi 14 interval sama besar, tempatkan 5/14. Tambahkan label 10/28 pada titik yang sama dan jelaskan mengapa kedua label menunjukkan nilai yang sama. | 5/14=10/28; keduanya pada titik kelima dari 14 interval. |
 | CP-06 | Seorang murid menyederhanakan 16/20 menjadi 8/10 lalu berhenti. Apakah sudah paling sederhana? Tunjukkan satu langkah lanjutan. | Belum; 8/10 masih dapat dibagi 2 menjadi 4/5; FPB(4,5)=1. |
 | CP-07 | Seorang murid mengklaim 5/13=10/25 karena pembilang dan penyebut sama-sama dikali 2. Identifikasi kesalahan faktor dan tulis pecahan yang benar-benar senilai menggunakan faktor 2. | Klaim salah: 13×2=26, bukan 25; bentuk benar 10/26. |
 | CP-08 | Pita 9 cm; bagian sepanjang 6 cm ditandai. Tuliskan bagian sebagai pecahan dari seluruh pita, sederhanakan, dan jelaskan kesetaraannya dengan 2/3. | 6/9 = 2/3; konstruk utama pecahan senilai dalam konteks, bukan menghitung 2/3 × 9 cm. |
@@ -461,14 +461,14 @@ S02 dikerjakan semua murid setelah S01. Delapan item wajib tersedia sebagai satu
 
 | ID | Skill | Prompt | Kunci |
 |---|---|---|---|
-| S02-01 | FRAC-MEANING | Model 8 bagian sama besar, 5 diarsir. Tulis pecahan dan makna penyebut. | 5/8; penyebut 8. |
-| S02-02 | EQUIV-VISUAL | Dua model whole sama: 3/11 dan 6/22. Apakah senilai? | Ya; faktor ×2. |
-| S02-03 | EQUIV-RULE | Lengkapi 2/9 = ?/36. | 8; faktor ×4. |
-| S02-04 | SIMPLIFY | Sederhanakan 25/35. | 5/7; bagi 5; FPB hasil 1. |
-| S02-05 | EQUIV-NUMBERLINE | Pada garis 0–1, titik berlabel 3/10 diletakkan tepat di tengah. Titik harus tetap di tengah. Pilih: A) ubah label menjadi 1/2; B) 3/8; C) 2/5. | A; titik tengah bernilai 1/2, bukan 3/10. |
+| S02-01 | FRAC-MEANING | Model satu whole dibagi menjadi 8 bagian sama besar, 5 diarsir. Tulis pecahan; jelaskan arti pembilang dan penyebut serta mengapa partisi harus sama besar. | 5/8; penyebut 8. |
+| S02-02 | EQUIV-VISUAL | Dua model visual dengan whole sama menunjukkan 3/11 dan 6/22. Apakah arsiran sama luas? Tunjukkan pengelompokan bagian pada model dan jelaskan alasanmu. | Ya; faktor ×2. |
+| S02-03 | EQUIV-RULE | Lengkapi 2/9 = ?/36; tuliskan faktor yang digunakan pada pembilang dan penyebut. | 8; faktor ×4. |
+| S02-04 | SIMPLIFY | Sederhanakan 25/35; tunjukkan faktor persekutuan yang digunakan dan periksa bahwa hasilnya sudah paling sederhana. | 5/7; bagi 5; FPB hasil 1. |
+| S02-05 | EQUIV-NUMBERLINE | Pada garis 0–1, titik berlabel 3/10 diletakkan tepat di tengah. Titik harus tetap di tengah. Pilih label yang benar: A) 1/2; B) 3/8; C) 2/5. Jelaskan dengan menggunakan posisi titik tengah. | A; titik tengah bernilai 1/2, bukan 3/10. |
 | S02-06 | EQUAL-WHOLE | Papan A 14 cm dan B 26 cm; masing-masing diberi arsiran 1/2. Pilih: A) kedua arsiran 7 cm; B) A 7 cm dan B 13 cm; C) A 13 cm dan B 7 cm. Jelaskan. | B; 14÷2=7 cm dan 26÷2=13 cm. |
 | S02-07 | TKA-MODEL | Dua botol sama-sama 3/5 penuh. Kapasitas A 10 L; kapasitas B tidak dicantumkan. Pilih: A) volume A 6 L dan B belum dapat ditentukan; B) keduanya 6 L; C) volume B 3 L. Sebutkan data tambahan yang diperlukan. | A; kapasitas total botol B diperlukan. |
-| S02-08 | EQUIV-JUSTIFY | Pekerjaan siswa mengubah 3/8 menjadi 6/20. Temukan kesalahan faktor dan perbaiki dengan faktor yang sama pada pembilang dan penyebut. | Salah; penyebut seharusnya 16 sehingga 3/8=6/16. |
+| S02-08 | EQUIV-JUSTIFY | Pekerjaan siswa mengubah 3/8 menjadi 6/20. Temukan kesalahan faktor, perbaiki dengan faktor sama pada pembilang dan penyebut, lalu jelaskan mengapa hasil koreksi tetap senilai. | Salah; penyebut seharusnya 16 sehingga 3/8=6/16. |
 
 Kontrak paket: H5P.QuestionSet, delapan item dalam urutan tersebut, dengan ID stabil, kunci/rubrik, feedback benar/salah/parsial/kosong, dan evidence. Paket aktual wajib memuat h5p.json, content/content.json, serta dependensi library yang tersedia pada lingkungan Lumi/H5P. Versi library dan validitas ZIP belum diverifikasi; jangan menambah dependency atau mengklaim paket valid sebelum pemeriksaan nyata.
 
@@ -543,15 +543,15 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 
 | Item ID | Skill | Cognitive level (provisional) | Stimulus/prompt | Format | Kunci/rubrik ringkas |
 |---|---|---|---|---|---|
-| FT-01 | FRAC-MEANING | KNOWING | Pada pita yang dibagi menjadi 13 bagian sama besar, 8 bagian diarsir. Tuliskan pecahan dan jelaskan arti penyebutnya. | Respons terstruktur + alasan | 8/13; penyebut 13 menyatakan seluruh bagian sama besar. |
+| FT-01 | FRAC-MEANING | KNOWING | Pada pita yang dibagi menjadi 13 bagian sama besar, 8 bagian diarsir. Tuliskan pecahan dan jelaskan arti pembilang serta penyebutnya. | Respons terstruktur + alasan | 8/13; penyebut 13 menyatakan seluruh bagian sama besar. |
 | FT-02 | EQUIV-RULE | KNOWING | Pilih pecahan senilai dengan 2/7: 4/14, 4/12, 6/14 | PG | 4/14 |
 | FT-03 | EQUIV-RULE | APPLYING | Pilih pasangan pecahan yang senilai dengan 4/9: A) 8/18; B) 8/16; C) 6/18. Jelaskan faktor yang digunakan. | PG + alasan | A) 8/18; pembilang dan penyebut dikali 2. |
-| FT-04 | EQUIV-NUMBERLINE | APPLYING | Pada garis 0–1 berinterval persepuluhan, tempatkan 5/10 dan tambahkan label pecahan lain yang setara pada titik itu. | Interaktif + alasan | Titik tengah; label setara 1/2. |
+| FT-04 | EQUIV-NUMBERLINE | APPLYING | Pada garis 0–1 berinterval persepuluhan, tempatkan 5/10, tambahkan label pecahan lain yang setara pada titik itu, dan jelaskan mengapa keduanya berada pada posisi yang sama. | Interaktif + alasan | Titik tengah; label setara 1/2. |
 | FT-05 | EQUIV-RULE | APPLYING | Lengkapi 7/10 = ?/50 dan tunjukkan transformasi | Isian + proses | 35; ×5 atas dan bawah |
-| FT-06 | EQUIV-RULE | APPLYING | Bentuk pecahan senilai dengan 5/11 menggunakan faktor 4 | Isian + proses | 20/44 |
+| FT-06 | EQUIV-RULE | APPLYING | Bentuk pecahan senilai dengan 5/11 menggunakan faktor 4; tunjukkan perkalian pembilang dan penyebut dengan faktor yang sama. | Isian + proses | 20/44 |
 | FT-07 | SIMPLIFY | APPLYING | Pilih satu bentuk paling sederhana untuk 6/8, 9/12, dan 12/16: A) 3/4; B) 6/8; C) 9/12; D) 12/16. Jelaskan. | Respons terstruktur + alasan | A) 3/4; B, C, D belum paling sederhana. |
 | FT-08 | SIMPLIFY | APPLYING | Apakah 24/36 sudah paling sederhana? Jika tidak, sederhanakan dan tunjukkan satu rute bertahap | Isian numerik + alasan | Tidak; contoh rute 24/36 → 12/18 → 6/9 → 2/3; bagi berturut-turut dengan 2, 2, lalu 3. FPB(2,3)=1. Terima cara ringkas lain hanya jika faktor tersebut telah diajarkan dan dijelaskan. |
-| FT-09 | EQUIV-JUSTIFY | REASONING | Murid menyatakan 4/10 = 8/20 karena atas dan bawah dikali 2. Nilai klaim | Uraian singkat | Klaim benar; transformasi faktor sama |
+| FT-09 | EQUIV-JUSTIFY | REASONING | Murid menyatakan 4/10 = 8/20 karena pembilang dan penyebut dikali 2. Nilai klaim, tunjukkan faktor yang digunakan, dan jelaskan mengapa nilainya tetap. | Uraian singkat | Klaim benar; transformasi faktor sama |
 | FT-10 | EQUIV-JUSTIFY | REASONING | Apakah 2/3 dan 3/5 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 2×5=10 sedangkan 3×3=9, sehingga hasil kali silang tidak sama. Terima metode pembuktian sah lain yang menunjukkan kedua nilai berbeda. |
 | FT-11 | EQUAL-WHOLE | APPLYING | Pada papan 18 cm, siswa mengklaim 1/3 panjangnya adalah 9 cm. Audit klaim dengan menghitung bagian dan jelaskan kesalahan. | Respons terstruktur + alasan | 1/3×18=6 cm; 9 cm adalah 1/2 dari 18 cm. |
 | FT-12 | EQUAL-WHOLE | APPLYING | Wadah A berkapasitas 20 L dan B 30 L; masing-masing terisi 2/5. Hitung volume air dan simpulkan apakah volume absolut sama. | Respons terstruktur + alasan | A=8 L; B=12 L; volume berbeda karena whole berbeda. |
@@ -615,7 +615,7 @@ Remediasi ditentukan berdasarkan Skill ID dan jenis kesalahan konseptual, bukan 
 | EQUIV-NUMBERLINE | RT-NL-A: bangun garis 0–1 dan letakkan 3/8 serta 6/16 pada titik sama | RT-NL-B: pada garis bertanda 0, 1/4, 1/2, 3/4, 1, tentukan interval tempat 5/12 berada dan jelaskan | Membangun representasi dan menginterpretasikan interval nilai pecahan |
 | EQUIV-RULE | RT-RULE-A: 7/15 dengan faktor 2 → 14/30 | RT-RULE-B: pecahan 21/45 diberikan sebagai hasil pembentukan pecahan senilai dari 7/15; temukan faktor pembentuknya dan verifikasi dengan menyederhanakan kembali | Menentukan faktor skala dan membuktikan relasi balik |
 | SIMPLIFY | RT-SIMP-A: 16/28 → 4/7 | RT-SIMP-B: model pita 21/28; pilih bentuk paling sederhana: A) 3/4; B) 7/8; C) 4/7; jelaskan pembilang dan penyebut dibagi 7 → 3/4 | Faktor persekutuan dan FPB hasil = 1 |
-| EQUIV-JUSTIFY | RT-JUST-A: nilai 6/10 dan 9/15 | RT-JUST-B: nilai 5/16 dan 15/48 | Justifikasi benar dan relevan |
+| EQUIV-JUSTIFY | RT-JUST-A: tentukan apakah 6/10 dan 9/15 senilai; buktikan dengan faktor yang sama atau representasi lain yang sah. | RT-JUST-B: tentukan apakah 5/16 dan 15/48 senilai; buktikan dengan faktor yang sama atau representasi lain yang sah. | Justifikasi benar dan relevan |
 | TKA-MODEL | RT-MODEL-A: pita 25 cm, bagian 15 cm ditandai; tuliskan 15/25 dan sederhanakan menjadi 3/5 | RT-MODEL-B: wadah 32 L, bagian 20 L terisi; tuliskan 20/32 dan sederhanakan menjadi 5/8 | Menetapkan whole/part, menuliskan pecahan bagian-keseluruhan, dan membuktikan kesetaraan; tidak menguji pecahan × bilangan asli |
 
 Dua cycle maksimum per skill merupakan batas rancangan konten awal dan harus ditinjau berdasarkan hasil pilot. Jangan mengulang item identik untuk retest. Setelah dua cycle, blueprint hanya menyatakan bahwa siswa memerlukan tindak lanjut pembelajaran; mekanisme penugasan dan eskalasinya ditetapkan di LMS.
