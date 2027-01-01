@@ -166,3 +166,14 @@ Penajaman:
 | O-01 | OPEN | Stimulus resmi No. 22 belum diverifikasi langsung |
 
 **Status paket:** dokumen telah direvisi dan prompt re-audit telah diperbarui. Belum ada hasil audit LLM independen kedua. Tidak boleh menyatakan semua temuan CLOSED atau teacher-ready.
+
+
+### 7.2 Latest main verification
+
+- Latest verified main commit after non-duplicative SP1/SP2 retest item correction: d8ce53dac8085a7d50fbe78bbac63d4e68193476.
+- Latest Blueprint Pecahan Senilai blob SHA: d2cf3f3e1415ab2e8ceb4443928a0deac6bcb9df.
+- Latest AI Audit Reference blob SHA: 771b22771d7c77cd933b54681a9a9da29b02ffc9.
+- Master Blueprint Matematika blob SHA: 5d75358e33047c56932ba412a5fb1f31c65500e0.
+- LLM re-audit prompt blob SHA: 8b3a2e78271d692cad089e8660c8b1b26741a694.
+
+Static verification confirmed: storyboard factor ×4, legacy S00 flowchart marked superseded, diagnostic pairs, PASS gate, FT-11/FT-12, and SP1/SP2 item IDs are present. This is a repository content check, not an independent external audit or runtime test.
