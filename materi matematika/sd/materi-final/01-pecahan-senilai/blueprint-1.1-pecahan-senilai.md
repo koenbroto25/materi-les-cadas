@@ -276,13 +276,13 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | FT-07 | SIMPLIFY | Sederhanakan 21/28 sampai paling sederhana; jelaskan faktor | Isian + alasan | 3/4; bagi 7; FPB(3,4)=1 |
 | FT-08 | SIMPLIFY | Apakah 16/24 sudah paling sederhana? Jika tidak, sederhanakan | Isian + alasan | Tidak; 2/3 setelah dibagi 8; FPB(2,3)=1 |
 | FT-09 | EQUIV-JUSTIFY | Murid menyatakan 4/10 = 8/20 karena atas dan bawah dikali 2. Nilai klaim | Uraian singkat | Klaim benar; transformasi faktor sama |
-| FT-10 | EQUIV-JUSTIFY | Apakah 5/12 dan 10/21 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 5×21 ≠ 12×10 |
+| FT-10 | EQUIV-JUSTIFY | Apakah 5/14 dan 10/21 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 5×21 ≠ 14×10 |
 | FT-11 | EQUAL-WHOLE | Dua papan panjang 18 cm dan 30 cm. Masing-masing 1/3 ditandai. Apakah panjang tanda pasti sama? | PG + alasan | Pasti berbeda: 6 cm dan 10 cm |
 | FT-12 | EQUAL-WHOLE | Dua tangki berbeda kapasitas, masing-masing terisi 2/3. Kapasitas tidak dicantumkan. Apakah volume air sama? | PG + alasan | Tidak dapat ditentukan; perlu kapasitas total |
-| FT-13 | TKA-MODEL | Pita 28 m dipakai 4/7. Tentukan panjang yang dipakai dan tunjukkan model | Konteks terstruktur | 16 m; 4/7 × 28 |
+| FT-13 | TKA-MODEL | Pita 45 m dipakai 7/9. Tentukan panjang yang dipakai dan tunjukkan model | Konteks terstruktur | 35 m; 7/9 × 45 |
 | FT-14 | EQUIV-TRANSFER | Tiga kartu pecahan 7/13, 14/26, 21/39 dalam pola titik pada grid baru; pilih kartu bernilai sama dan jelaskan faktor | Klasifikasi + alasan | Ketiganya senilai; 14/26 = 7/13 ×2; 21/39 = 7/13 ×3 |
-| FT-15 | EQUIV-TRANSFER | Diberi 7/12 dan 21/36 pada papan skor; pilih strategi efisien untuk membuktikan kesetaraan dan tunjukkan | Strategi + proses | Kalikan pembilang/penyebut 7/12 dengan 3 atau sederhanakan 21/36 dengan 3 |
-| FT-16 | EQUIV-JUSTIFY | Nilai pernyataan “Jika pembilang dan penyebut berbeda, pecahan pasti tidak senilai.” Beri contoh bantahan | PG + alasan | Salah; contoh 3/7 = 6/14 |
+| FT-15 | EQUIV-TRANSFER | Diberi 5/13 dan 15/39 pada papan skor; pilih strategi efisien untuk membuktikan kesetaraan dan tunjukkan | Strategi + proses | Kalikan pembilang/penyebut 5/13 dengan 3 atau sederhanakan 15/39 dengan 3 |
+| FT-16 | EQUIV-JUSTIFY | Nilai pernyataan “Jika pembilang dan penyebut berbeda, pecahan pasti tidak senilai.” Beri contoh bantahan | PG + alasan | Salah; contoh 4/9 = 8/18 |
 
 **Catatan transfer:** FT-14 dan FT-15 menguji pemilihan strategi pada representasi baru; bukan mengulang konteks whole berbeda. Kebaruan harus diperiksa lagi terhadap materi sumber lengkap dan seluruh artefak sebelum item dikalibrasi.
 
