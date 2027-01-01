@@ -617,7 +617,7 @@ Matriks ini menutup gap dokumentasi berupa pencatatan individual ID, rujukan, sk
 
 ## 16. Timing, calibration, TKA, dan batas verifikasi
 
-Semua item belum diuji pilot; item_difficulty=not_calibrated dan target_time_sec=not_calibrated untuk setiap item. Setiap latihan wajib memiliki timing_mode dan target waktu individual; target waktu awal berstatus PROVISIONAL/NOT_CALIBRATED sampai diuji dan dikalibrasi. Hapus target 60/90/120 detik dan rentang durasi lama yang tidak memiliki dasar dari spesifikasi aktif. Timer tidak menjadi auto-fail dan tidak menggantikan akurasi. Cognitive level ditetapkan satu level utama per item setelah review; FT-03 saat ini Knowing and Understanding. Klasifikasi item lain menunggu review ahli.
+Semua item belum diuji pilot; `item_difficulty=not_calibrated` dan `target_time_sec=NOT_CALIBRATED` untuk setiap item. Setiap latihan sudah memiliki `timing_mode` per item melalui matriks §15.3, tetapi mode tersebut hanya mengatur urutan pedagogis (ACCURACY_FIRST → GUIDED_TIMING → TKA_TIMED), bukan bukti bahwa target numerik telah dikalibrasi. Tidak ada target detik yang boleh diklaim sebelum klasifikasi difficulty per item, review, dan pilot yang memadai. Benchmark 60/90/120 detik dalam `acuan-tka-mat.md` §6.2 tidak boleh diterapkan otomatis tanpa penetapan difficulty dan justifikasi item-level. Timer bukan auto-fail dan tidak menggantikan akurasi. Seluruh cognitive level pada §15.3 adalah pemetaan awal/provisional yang belum disahkan reviewer; item S00 berstatus NOT_MAPPED karena merupakan probe prasyarat, bukan item TKA.
 
 Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi yang diperiksa. Klaim stimulus resmi contoh nomor 22 tetap NOT VERIFIED. Tidak ada klaim frekuensi kemunculan, profil 2027, atau distribusi resmi tanpa sumber langsung.
 
@@ -630,7 +630,7 @@ Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi ya
 - [ ] Audit novelty: item final/retest dibandingkan sumber, contoh, checkpoint, gate, dan satu sama lain.
 - [ ] Audit flowchart: seluruh state dan kombinasi gap menghasilkan satu rute.
 - [ ] Verifikasi kebutuhan evidence konten yang akan diintegrasikan oleh LMS; implementasi teknisnya diuji dan dikelola di repository LMS.
-- [ ] Traceability lengkap untuk setiap item.
+- [ ] Matriks traceability individual tersedia untuk setiap item; verifikasi novelty, review level kognitif, rubrik, dan kalibrasi tetap harus diselesaikan sebelum approval.
 - [ ] Review aksesibilitas per aset.
 - [ ] Review guru/ahli Matematika.
 - [ ] Audit LLM independen pada commit terbaru, dalam konteks baru tanpa laporan audit lama.
