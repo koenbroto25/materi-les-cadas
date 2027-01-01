@@ -324,7 +324,7 @@ flowchart TD
 | PRE-01A | SD01-PRE-MEANING | SD01-FRAC-MEANING | Pilih model 3/5: A) satu whole dengan lima partisi sama besar dan tiga diarsir; B) lima bidang dengan partisi tidak sama dan tiga diarsir; C) satu whole dengan lima partisi sama besar dan empat diarsir. | A; 3 dari 5 bagian sama besar. |
 | PRE-02A | SD01-PRE-MEANING | SD01-FRAC-MEANING | Pada representasi baru 4/7, identifikasi pembilang dan penyebut beserta maknanya | Pembilang 4 = bagian dipilih; penyebut 7 = seluruh bagian sama besar |
 | PRE-01B | SD01-PRE-EQUAL-WHOLE | SD01-EQUAL-WHOLE | Dua gambar memiliki ukuran whole yang tidak dicantumkan; jelaskan apakah panjang arsiran dapat dibandingkan dari proporsi saja | Tidak dapat ditentukan; ukuran whole diperlukan untuk menghitung panjang absolut |
-| PRE-02B | SD01-PRE-EQUAL-WHOLE | SD01-EQUAL-WHOLE | Dua whole secara eksplisit berbeda ukuran; masing-masing 1/2 diarsir. Apakah panjang arsiran pasti sama? | Pasti berbeda; whole yang lebih besar memiliki setengah yang lebih panjang |
+| PRE-02B | SD01-PRE-EQUAL-WHOLE | SD01-EQUAL-WHOLE | Dua whole secara eksplisit berbeda ukuran; masing-masing 1/2 diarsir. Pilih: (A) arsiran sama panjang; (B) arsiran pada whole lebih besar lebih panjang; (C) arsiran pada whole lebih kecil lebih panjang. Jelaskan hubungan ukuran whole dan bagian absolut. | B; pasti berbeda karena whole yang lebih besar memiliki setengah yang lebih panjang. |
 | PROBE-NUM-01A | SD01-PRE-MULT | SD01-EQUIV-RULE | Hitung 7 × 4 | 28 |
 | PROBE-NUM-01B | SD01-PRE-MULT | SD01-EQUIV-RULE | Hitung 6 × 5 | 30 |
 | PROBE-NUM-02A | SD01-PRE-DIV | SD01-SIMPLIFY | Hitung 32 ÷ 4 | 8 |
@@ -359,6 +359,8 @@ Status berikut adalah hasil penilaian konten, bukan status runtime LMS.
 | SP1-TEACH-WHOLE-01 / SP1-RT-WHOLE-01 | Hitungan bagian absolut dan kesimpulan tepat | Kesimpulan benar tetapi hitungan/unit tidak lengkap | Menyamakan bagian absolut atau hitung salah | Belum ada bukti yang dapat ditafsirkan |
 | SP2-TEACH-M01 / SP2-RT-M01 | Hasil perkalian dan representasi kelompok tepat | Representasi tepat tetapi ada kesalahan hitung | Representasi dan hasil salah | Belum ada bukti yang dapat ditafsirkan |
 | SP2-TEACH-D01 / SP2-RT-D01 | Hasil pembagian dan cek balik tepat | Hasil benar tanpa cek balik yang diminta, atau cek benar dengan satu kesalahan notasi | Operasi/hasil salah | Belum ada bukti yang dapat ditafsirkan |
+| SP2-C2-M01 | 4×3=12 pada array baru; empat kelompok berisi tiga titik | Array benar tetapi hasil hitung salah/tidak lengkap | Kelompok/operasi tidak sesuai atau hasil salah | Belum ada bukti yang dapat ditafsirkan |
+| SP2-C2-D01 | 35÷5=7 dan cek 7×5=35 | Pembagian benar tetapi cek balik tidak lengkap | Operasi/hasil salah | Belum ada bukti yang dapat ditafsirkan |
 
 **Aturan agregasi pasangan S00:**
 
@@ -373,7 +375,7 @@ Status berikut adalah hasil penilaian konten, bukan status runtime LMS.
 
 LMS menggunakan empat status dari Master Blueprint Matematika: SIAP, HAMPIR SIAP, PERLU PEMATANGAN, NEEDS_REVIEW. Status ringkasan tidak boleh menghapus bukti gap per prerequisite. Routing memakai gap terkonfirmasi per Prerequisite ID.
 
-- PROVISIONAL_GAP pada konsep: SP1 hanya menampilkan satu probe konfirmasi baru sebelum pengajaran. Benar → STABLE dan keluar SP1; salah → GAP_CONFIRMED dan pengajaran dimulai.
+- PROVISIONAL_GAP pada konsep: SP1 menampilkan probe konfirmasi baru; CORRECT → STABLE dan keluar SP1; INCORRECT → GAP_CONFIRMED dan pengajaran dimulai; PARTIAL → berikan probe kedua dengan representasi berbeda sebelum klasifikasi. BLANK/INVALID tidak menjadi bukti gap.
 - Gap operasi harus dikonfirmasi oleh pasangan probe; satu jawaban salah tidak cukup.
 - Jika bukti belajar ambigu atau belum lengkap, jangan menyimpulkan mastery; spesifikasi konten harus menunjukkan bukti apa yang masih diperlukan. Penanganan status/antrean merupakan tanggung jawab LMS.
 - HAMPIR SIAP tidak otomatis membuka SP; harus ada gap skill yang dapat diidentifikasi.
@@ -748,7 +750,7 @@ Matriks ini berada di blueprint yang sama agar spesifikasi item, evidence, dan t
 - **Source reference:** rujukan sesi dan subbagian pada kolom kedua adalah lokasi spesifikasi item/prompt/kunci dalam blueprint ini. Dokumen materi final `materi matematika/sd/materi-final/01-pecahan-senilai.md` menjadi sumber pendukung konsep dan contoh; item yang mengubah stimulus/angka tetap harus dinilai sebagai adaptasi blueprint, bukan diklaim kutipan langsung dari sumber.
 - **Item version:** seluruh 84 item pada matriks §15.3 memiliki `item_version = 1.5`.
 - **Provenance:** seluruh 84 item adalah rancangan konten internal SD-01 pada blueprint v1.1. Tidak ada klaim bahwa item berasal dari bank soal resmi TKA. Status provenance per item: `INTERNAL_BLUEPRINT_DESIGN`.
-- **Review status:** seluruh item `DRAFT — NOT INDEPENDENTLY REVIEWED`. Label level kognitif di bawah bersifat pemetaan editorial awal; `NOT_MAPPED` berarti item diagnostik prasyarat dan bukan klaim level kognitif TKA.
+- **Review status:** seluruh item `DRAFT — MENUNGGU RE-AUDIT INDEPENDEN`. Label level kognitif di bawah bersifat pemetaan editorial awal; `NOT_MAPPED` berarti item diagnostik prasyarat dan bukan klaim level kognitif TKA.
 - **Novelty check:** `NOT_VERIFIED` untuk seluruh item sampai auditor membandingkan prompt, stimulus, angka, struktur penalaran, dan representasi terhadap materi sumber lengkap serta seluruh item lain dalam paket. ID berbeda saja tidak membuktikan novelty.
 - **Rubric/key version:** versi konten item dan rubrik adalah `1.5` (`SD01-BP-1.5`); versi dokumen blueprint dapat berubah tanpa mengubah versi item bila konstruk/prompt/kunci tidak berubah.
 - **Evidence fields:** untuk semua item minimal `item_id, item_version, response, correctness, scoring_basis`; tambahkan `model_or_working, rationale, representation` jika prompt meminta proses/alasan/visual. Ini adalah spesifikasi bukti konten, bukan skema event atau API LMS.
@@ -930,6 +932,18 @@ Audit novelty dibedakan menurut fungsi pedagogis. Pengulangan pada pengajaran/la
 | RT-RULE-A ↔ RT-RULE-B | Keduanya menguji faktor skala dengan arah bukti berbeda. | A membentuk pecahan baru dari faktor yang diberi; B menemukan faktor dari pecahan hasil dan memverifikasi dengan operasi balik. |
 | RT-MODEL-A ↔ RT-MODEL-B | Keduanya memodelkan bagian/whole lalu menyederhanakan. | A tetap konteks pita dengan bagian bertanda; B menjadi konteks wadah dengan diagram bar bertumpuk dan pemilihan label whole/part sebelum menulis pecahan. |
 
+**Pasangan lintas stream dan tumpang tindih nilai yang diterima (dokumentasi novelty FR-13):**
+
+| Pasangan/klaster | Fungsi berbeda yang dipertahankan | Batas penggunaan sebagai evidence |
+|---|---|---|
+| SP1-CF-MEAN-01 (5/8) ↔ S02-01 (5/8) | Probe prasyarat konfirmasi versus latihan mandiri core. | Tidak dipasangkan sebagai dua bukti mastery. |
+| PRE-02A (4/7) ↔ CP-01 (4/7) | Diagnosis prasyarat notasi versus pemilihan model formatif. | Tidak dipasangkan sebagai dua bukti mastery. |
+| S02-07 ↔ GATE-01H (konteks 3/5) | Latihan model dengan kapasitas B tidak diketahui versus evaluasi klaim dua tangki dan kecukupan data. | Bukan pasangan bukti mastery untuk satu Skill ID. |
+| EX-W01 ↔ RT-VIS-A ↔ RT-VIS-B (keluarga nilai 1/3) | Worked example, grid, dan konstruksi array/titik. | Retest B tetap menuntut konstruksi kelompok; jangan menganggap nilai baru hanya dari perubahan representasi. Diversifikasi nilai pada revisi retest berikutnya bila retest ulang diperlukan. |
+| CP-08 ↔ FT-13 | Keduanya memakai pita dan relasi bagian/whole; fungsi formatif versus final, dengan angka berbeda. | Struktur penalaran berdekatan; jangan menyatakan novelty hanya karena angka berbeda. |
+| S02-01 ↔ FT-01 | Menulis pecahan dari model dan menginterpretasikan pembilang/penyebut; nilai berbeda. | Fungsi latihan mandiri versus asesmen final; bukti mastery final tetap dinilai dalam konteks keseluruhan paket. |
+| FT-02, FT-04, FT-07, RT-MODEL-A ↔ contoh/latihan materi sumber | Nilai/representasi pernah muncul di materi sumber; tuntutan respons di blueprint berbeda. | Jangan gunakan kemunculan nilai yang sama sebagai klaim novelty; final/retest perlu menjaga perbedaan konstruk dan alasan. |
+
 **Variasi format yang ditetapkan (format adalah cara mengeluarkan bukti, bukan novelty dengan sendirinya):**
 - Pilihan tunggal hanya dipakai untuk identifikasi/pemilihan dengan distraktor yang memetakan miskonsepsi tertentu; tidak dijadikan format dominan untuk semua kelompok.
 - Analisis kesalahan harus menyertakan artefak kerja siswa yang perlu dikoreksi, bukan hanya pernyataan "benar/salah".
@@ -1032,7 +1046,7 @@ Semua item belum diuji pilot; difficulty empiris tetap `NOT_CALIBRATED` dan `tar
 
 **Status pilot:** NOT RUN. Tidak ada data siswa, hasil kalibrasi, atau bukti efektivitas yang dapat diklaim pada versi ini. Protokol di bagian ini adalah spesifikasi desain; pelaksanaan pilot, pengumpulan/analisis data siswa, dan keputusan implementasi merupakan validasi downstream di repository LMS/tata kelola sekolah. Repository materi tidak menyimpan data siswa dan tidak menjadikan pilot LMS sebagai syarat untuk menyatakan kelengkapan artefak konten.
 
-Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi yang diperiksa. Klaim stimulus resmi contoh soal No. 22 pada portal resmi Kerangka Asesmen TKA SD (diakses 2 Januari 2027): https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/ tetap NOT VERIFIED. Tidak ada klaim frekuensi kemunculan, profil 2027, atau distribusi resmi tanpa sumber langsung.
+Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi yang diperiksa. Portal resmi Kerangka Asesmen TKA SD (diakses 2 Januari 2027) memuat kompetensi pecahan senilai menggunakan gambar dan simbol matematika pada elemen Bilangan/sub-elemen Bilangan Rasional serta contoh soal No. 22 yang menyasar kompetensi tersebut: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/. Verifikasi ini mengonfirmasi keberadaan contoh dan relevansi cakupan; tidak membuktikan frekuensi kemunculan, profil 2027, atau distribusi resmi.
 
 ## 17. Acceptance, approval, dan batas klaim
 
