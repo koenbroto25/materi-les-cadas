@@ -98,6 +98,7 @@ Dokumen ai-audit-reference-mat.md diperbarui dengan §21 yang menetapkan:
 - checklist audit lintas blueprint.
 
 Master-blueprint-mat.md §10.2 juga diperjelas agar flowchart repository materi tidak mengambil alih desain state machine dan runtime LMS. Heading klarifikasi yang duplikat diperbaiki menjadi §17.
+- audit-pilot/LLM_SECOND_OPINION_PROMPT.md diganti dengan brief fresh-room yang berdiri sendiri, memakai paket sumber aktif, tidak membawa daftar temuan historis, dan tidak meminta uji runtime LMS.
 
 ## 6. Verdict dan gerbang berikutnya
 
