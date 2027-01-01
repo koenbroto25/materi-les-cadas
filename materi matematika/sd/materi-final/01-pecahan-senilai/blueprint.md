@@ -1,17 +1,17 @@
 # Blueprint Khusus — 1.1 Pecahan Senilai
 
-- **Status approval:** REVISED AFTER AI AUDIT — v0.4 memuat koreksi desain; menunggu review/persetujuan pemilik terhadap versi baru. Produksi tetap terkunci.
-- **Catatan otoritas:** §19 adalah spesifikasi kanonis dan menggantikan seluruh ID/routing lama yang bertentangan pada §5, §6, §14, dan §17.
+- **Status approval:** REVISED AFTER AI AUDIT — v0.5; menunggu review/persetujuan ulang pemilik. Produksi tetap terkunci.
+- **Catatan otoritas:** §19 dan §20 adalah spesifikasi kanonis. §20 menjadi kontrak TKA, coverage matrix, timing, dan traceability final; ketentuan lama yang bertentangan tidak berlaku.
 - **Status produksi:** TERKUNCI. Developer dilarang membuat dokumen turunan, naskah/storyboard terpisah, bank soal terpisah, visual brief terpisah, H5P, HTML, manifest, atau artefak produksi sebelum pemilik memberikan approval eksplisit terhadap versi blueprint ini.
-- **Status:** Blueprint desain v0.4 hasil koreksi audit AI; belum disetujui ulang untuk produksi dan belum menjadi HTML/video/H5P.
-- **Versi:** 0.4
+- **Status:** Blueprint desain v0.5 hasil audit dan revisi AI; belum disetujui ulang pemilik dan belum menjadi HTML/video/H5P.
+- **Versi:** 0.5
 - **Tanggal:** 1 Januari 2027
 - **Jenjang:** SD/MI — persiapan TKA Matematika.
 - **Material ID:** SD-01
 - **Judul sumber:** 1.1 Pecahan Senilai.
 - **Sumber materi final:** `materi matematika/sd/materi-final/01-pecahan-senilai.md`
 - **Status sumber:** LULUS AUDIT DESAIN — 30 Desember 2026 (sesuai identitas dokumen sumber).
-- **Master guide:** `/master-blueprint.md`
+- **Acuan utama:** `/master-blueprint-mat.md` (standar teknis Matematika); `/master-blueprint.md` (standar universal).
 - **Batas:** blueprint ini merinci rancangan belajar bab 1.1; seluruh produksi media dan coding menunggu review blueprint.
 
 ---
@@ -872,13 +872,13 @@ flowchart TD
 
 ## 18. Acuan audit AI
 
-Audit AI terhadap blueprint bab ini wajib menggunakan `ai-audit-reference.md` bersama `master-blueprint.md`. Audit harus menilai ketepatan materi, pedagogi, pretest dan routing, Full HTML inti, sesi latihan, asesmen, remediasi, transfer, UX, aksesibilitas, evidence, dan implementability LMS. Standar universal tidak boleh dipaksakan menjadi konten matematika yang tidak sesuai; penilaian domain harus tetap mengikuti materi final dan sumber kurikulum. Audit AI dilakukan setelah human approval dan tidak menggantikan review guru/ahli atau uji murid.
+Audit AI terhadap blueprint bab ini wajib menggunakan `ai-audit-reference-mat.md`, `master-blueprint-mat.md`, dan `master-blueprint.md`. Audit harus menilai ketepatan materi, pedagogi, pretest dan routing, Full HTML inti, sesi latihan, asesmen, remediasi, transfer, UX, aksesibilitas, evidence, dan implementability LMS. Standar universal tidak boleh dipaksakan menjadi konten matematika yang tidak sesuai; penilaian domain harus tetap mengikuti materi final dan sumber kurikulum. Audit AI dilakukan setelah human approval dan tidak menggantikan review guru/ahli atau uji murid.
 
 
 
 ## 19. Konsolidasi audit AI — spesifikasi kanonis dan pengganti bagian lama
 
-Bagian ini menjadi spesifikasi kanonis. Bila §5, §6, §14, §17, atau tabel/flowchart lama bertentangan dengan §19, gunakan §19. Bagian lama yang tidak bertentangan tetap menjadi detail aktivitas. Tidak ada artefak produksi dibuat melalui revisi ini.
+Bagian ini menjadi spesifikasi kanonis untuk identitas sesi, routing, kompetensi, evidence, dan asesmen. Bila §5, §6, §14, §17, atau tabel/flowchart lama bertentangan dengan §19, gunakan §19. Bagian lama yang tidak bertentangan hanya menjadi detail desain historis, bukan kontrak Session ID aktif. §20 melengkapi kontrak TKA dan coverage matrix. Tidak ada artefak produksi dibuat melalui revisi ini.
 
 ### 19.1 Struktur sesi final dan identitas kanonis
 
@@ -1256,11 +1256,165 @@ Aturan:
 - Uji murid, efektivitas belajar, dan runtime belum dilakukan.
 
 ### 19.12 Status dan tindak lanjut
-- Human approval untuk blueprint v0.3 telah diberikan.
-- Revisi substantif ini adalah blueprint v0.4 dan tetap CHANGES_REQUESTED sampai pemilik meninjau dan menyatakan approved.
+- Human approval terdahulu hanya berlaku untuk versi sebelumnya dan tidak otomatis berlaku untuk revisi substantif.
+- Revisi substantif ini adalah blueprint v0.5 dan tetap CHANGES_REQUESTED sampai pemilik meninjau dan menyatakan approved.
 - Produksi turunan tetap terkunci.
 - Setelah approval baru, audit AI ulang pada SHA yang disetujui; review guru/ahli dan uji runtime tetap terpisah.
 
 
 ### Riwayat revisi tambahan
 - **0.4 — 1 Januari 2027:** flowchart terpisah SP1, SP2, S-FINAL, dan S-TRANSFER; koreksi item final test; batas retry dan dukungan alternatif. Status menunggu persetujuan ulang pemilik.
+- **0.5 — 1 Januari 2027:** audit terhadap Master Blueprint Matematika v1.2; penegasan otoritas; analisis TKA SD berbasis kerangka resmi; pemetaan format soal/stimulus; target waktu per item; coverage matrix final test dan latihan; traceability aset; konsolidasi QA. Status menunggu review pemilik.
+
+
+---
+
+## 20. Kontrak TKA SD, coverage matrix, timing, dan traceability — FINAL DRAFT v0.5
+
+Bagian ini menerjemahkan §13 pada `master-blueprint-mat.md) menjadi rancangan operasional khusus Pecahan Senilai. Bagian ini wajib dibaca bersama §19. Tidak ada klaim bahwa blueprint atau item ini merupakan soal resmi TKA; seluruh item FT/PR yang ditulis Les Cadas adalah item orisinal untuk latihan/asesmen internal.
+
+### 20.1 Profil, sumber, dan batas verifikasi TKA
+
+| Field | Hasil untuk bab Pecahan Senilai |
+|---|---|
+| Jenjang | SD/MI/sederajat |
+| Elemen/materi | Bilangan — Bilangan Rasional |
+| Submateri resmi | Pecahan senilai menggunakan gambar dan simbol matematika |
+| Kompetensi matematis | Pengetahuan matematika, representasi matematis, penalaran, pemecahan masalah matematis, koneksi matematis |
+| Level kognitif | Knowing and Understanding, Applying, Reasoning |
+| Sumber normatif | Peraturan Kepala BSKAP No. 047/H/AN/2025, Kerangka Asesmen TKA SD/MI dan SMP/MTs, khususnya bagian kompetensi dan matriks Matematika SD |
+| Cek silang | Portal resmi Pusmendik, Kerangka TKA Matematika SD |
+| Tahun profil pelaksanaan | **2027: NOT VERIFIED** pada saat revisi ini. Jangan menyalin jumlah soal/durasi profil 2026 sebagai ketentuan 2027. |
+| Tanggal pemeriksaan sumber | 1 Januari 2027 |
+| Status klaim frekuensi | **NOT VERIFIED.** Kerangka resmi menetapkan cakupan, bukan frekuensi kemunculan submateri. Satu contoh resmi tidak cukup untuk menyimpulkan “sering muncul”. |
+
+Sumber yang diperiksa:
+- Perka BSKAP No. 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
+- Portal kerangka TKA SD: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
+- Contoh resmi pada portal TKA SD, termasuk contoh soal pecahan senilai (No. 22 pada tampilan yang diperiksa): https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/?jenis=mata-pelajaran-wajib&mapel=matematika
+
+**Batas inferensi:** contoh resmi yang dapat diperiksa menunjukkan bahwa pecahan senilai diuji dalam konteks dan representasi kuantitatif. Contoh tersebut adalah bukti keberadaan/ilustrasi bentuk, bukan korpus yang cukup untuk mengurutkan frekuensi topik. Jangan membuat ranking topik atau menyatakan pola dominan tanpa pengumpulan sampel multi-tahun yang terdokumentasi.
+
+### 20.2 TKA Topic & Evidence Analysis
+
+| Topik/subtopik | Status cakupan | Bukti | Stimulus/representasi | Implikasi desain |
+|---|---|---|---|---|
+| Pecahan senilai menggunakan gambar | IN-SCOPE — eksplisit | Perka 047/H/AN/2025; portal kerangka SD | Gambar model bagian/arsiran, pita/area dengan keseluruhan setara | Siswa harus membaca keseluruhan, jumlah bagian sama besar, dan bagian terpilih; visual wajib akurat |
+| Pecahan senilai menggunakan simbol matematika | IN-SCOPE — eksplisit | Perka 047/H/AN/2025; portal kerangka SD | Notasi a/b, persamaan pecahan, nilai yang belum diketahui | Latihan simbolik wajib; jangan seluruhnya berbentuk cerita |
+| Relasi gambar ↔ simbol | IN-SCOPE sebagai desain representasi dari dua cakupan eksplisit di atas | Matriks resmi menyebut gambar dan simbol; hubungan pembelajaran diturunkan untuk mengajarkan kompetensi | Gambar dan ekspresi simbolik berpasangan | Siswa menghubungkan model konkret/visual ke notasi |
+| Garis bilangan | SUPPORTING REPRESENTATION untuk bab ini; tidak disebut secara eksplisit pada frasa cakupan pecahan senilai | Materi final bab dan keputusan representasi pedagogis | Titik pada interval 0–1 | Dipakai untuk menguatkan makna nilai sama; jangan mengklaim sebagai bentuk stimulus wajib TKA pecahan senilai tanpa contoh/sumber khusus |
+| Narasi/konteks keseharian | SUPPORTING; kerangka menyebut konteks matematika dan keseharian | Definisi kompetensi pada portal resmi | Teks konteks dengan data pecahan | Dipakai bila konteks alami dan benar-benar menguji pecahan senilai |
+| Tabel/grafik/geometri kompleks | NOT REQUIRED untuk konstruk inti bab ini kecuali soal tertentu memang memerlukan | Tidak menjadi representasi eksplisit pada cakupan pecahan senilai yang dikutip | — | Jangan memaksakan stimulus yang tidak relevan; jangan mencampur cakupan bab lain |
+
+**Kesimpulan topik:** materi Pecahan Senilai secara eksplisit berada dalam cakupan TKA Matematika SD. Bukti resmi yang tersedia mendukung cakupan gambar dan simbol. Frekuensi kemunculan belum dapat dinilai. Bab ini wajib mengajarkan penggunaan gambar dan simbol; konteks dan garis bilangan menjadi representasi pendukung dengan alasan pedagogis yang dinyatakan.
+
+### 20.3 Format respons TKA dan keputusan pemakaian
+
+Bentuk respons harus dibedakan dari stimulus. Satu format respons dapat memakai stimulus gambar, simbol, atau konteks.
+
+| Format | Status pada acuan TKA | Keputusan bab | Lokasi |
+|---|---|---|---|
+| Pilihan ganda satu jawaban (PG) | FORMAT TKA | Wajib tersedia pada latihan dan sampel asesmen bab | PR-TKA-01; FT-01 dan FT-03 |
+| Pilihan ganda kompleks — lebih dari satu jawaban benar (PGK multi-select) | FORMAT TKA | Disediakan sebagai latihan; digunakan pada asesmen bila item dan scoring telah ditelaah | PR-TKA-02 |
+| Pilihan ganda kompleks kategori (mis. benar/salah atau sesuai/tidak sesuai) | FORMAT TKA | Disediakan sebagai latihan; dapat dipakai pada asesmen bab | PR-TKA-03 |
+| Isian/uraian/penjelasan | Latihan pedagogis internal; bukan otomatis format resmi TKA | Dipertahankan untuk menilai proses, alasan, dan evidence mastery | FT-02, FT-04 s.d. FT-10 |
+
+Aturan scoring untuk PGK, termasuk partial credit, harus mengikuti pedoman resmi yang berlaku dan belum dikunci pada blueprint ini. Jangan menebak aturan skor. Item internal yang meniru format TKA wajib diberi label “TKA-like — item orisinal Les Cadas”, bukan “soal resmi TKA”.
+
+### 20.4 Stimulus, aset, dan kriteria penerimaan
+
+| Stimulus/asset ID | Jenis | Skill | Item/aktivitas | Spesifikasi wajib | Status |
+|---|---|---|---|---|---|
+| SD01-V01 | Gambar satu keseluruhan dibagi sama besar | SD01-FRAC-MEANING | PRE-01A, FT-01 | Jumlah bagian tepat; ukuran bagian sama; arsiran sesuai pembilang; label/alt text | Brief ada; aset belum diproduksi |
+| SD01-V02 | Dua pita dengan keseluruhan sama | SD01-EQUAL-WHOLE, SD01-EQUIV-VISUAL | S01, FT-02 | Panjang total identik; partisi sama besar di masing-masing pita; arsiran menunjukkan nilai yang sama | Brief ada; aset belum diproduksi |
+| SD01-V03 | Tiga pita pecahan senilai | SD01-EQUIV-VISUAL | ACT-VIS-01, FT-03 | Panjang total identik; representasi 1/2, 2/4, 4/8; arsir sejajar | Brief ada; aset belum diproduksi |
+| SD01-V04 | Pita pembanding tidak senilai | SD01-EQUIV-VISUAL | ACT-VIS-01 | Perbedaan arsiran jelas; keseluruhan tetap sama | Brief ada; aset belum diproduksi |
+| SD01-V05 | Model pembentukan pecahan senilai | SD01-EQUIV-RULE | S01, ACT-RULE-01 | Ilustrasi 2/5 menjadi 6/15 melalui pembagian tiap unit menjadi tiga; jangan mengubah nilai total | Brief ada; aset belum diproduksi |
+| SD01-V06 | Garis bilangan 0–1 | SD01-EQUIV-NUMBERLINE | ACT-NL-01, FT-04 | Interval sama; posisi 2/5 dan 4/10 tepat pada koordinat 0,4; label terbaca | Brief ada; aset belum diproduksi |
+| SD01-V07 | Sebelum/sesudah penyederhanaan | SD01-SIMPLIFY | ACT-SIMP-01 | Representasi mempertahankan nilai; notasi sesuai contoh | Brief ada; aset belum diproduksi |
+| SD01-V08 | Ilustrasi konteks dekoratif | Pendukung konteks | Pembuka saja | Tanpa angka/partisi presisi; tidak menjadi sumber data matematis | Brief ada; aset belum diproduksi |
+
+Ketentuan aset:
+1. Setiap item yang membutuhkan stimulus visual harus memiliki `asset_id` eksplisit dan relasi ke Skill ID.
+2. Aset harus menyatakan data/relasi yang harus dibaca, bukan sekadar dekorasi.
+3. SVG/HTML deterministik dipakai untuk pembagian, ukuran, skala, dan posisi presisi. ImageGen hanya boleh untuk ilustrasi nonpresisi.
+4. Aset visual bermakna wajib memiliki alt text/deskripsi aksesibel, label, kontras, dan alternatif non-drag.
+5. Status “brief ada” bukan berarti aset sudah dibuat, diverifikasi, atau lulus QA.
+
+### 20.5 Target waktu latihan per item
+
+Target berikut adalah standar editorial internal Les Cadas, bukan ketentuan resmi TKA. Target hanya digunakan untuk fluency/performance practice setelah konsep diajarkan. Concept learning, worked example, remediasi, dan diskusi alasan tidak memakai timer paksa.
+
+| Difficulty internal | Target waktu |
+|---|---:|
+| Easy | 60 detik |
+| Medium | 90 detik |
+| Hard | 120 detik |
+| Not calibrated | Tidak ditetapkan |
+
+Untuk item yang belum diuji pilot, nilai pada tabel di bawah adalah **target desain awal**, bukan hasil kalibrasi empiris. Dalam latihan bertimer, waktu adalah benchmark, tidak memutus sesi dan tidak menjadi auto-fail. Catat active_time_sec dan elapsed_time_sec secara terpisah jika runtime mendukung; pause/idle/network interruption tidak boleh disamakan dengan waktu aktif mengerjakan.
+
+### 20.6 TKA-style item coverage matrix — S-FINAL
+
+| Item ID | Skill utama | Cognitive level | Format respons | Stimulus | Difficulty | Target | Evidence |
+|---|---|---|---|---|---|---:|---|
+| FT-01 | FRAC-MEANING, EQUAL-WHOLE | Knowing | PG satu jawaban | Gambar satu keseluruhan/partisi | Easy | 60 dtk | Pilihan dan alasan pemilihan |
+| FT-02 | EQUAL-WHOLE, EQUIV-VISUAL | Applying | Respons terbuka internal | Dua pita setara | Medium | 90 dtk | Kesetaraan model dan alasan |
+| FT-03 | EQUIV-VISUAL | Knowing/Applying | PG satu jawaban | Tiga pita pecahan | Easy | 60 dtk | Pilihan model yang benar |
+| FT-04 | EQUIV-NUMBERLINE | Applying | Respons interaktif/isian internal | Garis bilangan 0–1 | Medium | 90 dtk | Koordinat/titik dan justifikasi |
+| FT-05 | EQUIV-RULE | Applying | Isian numerik internal | Simbol/persamaan pecahan | Easy | 60 dtk | Hasil dan faktor |
+| FT-06 | EQUIV-RULE | Applying | Isian numerik + alasan internal | Simbol dengan nilai hilang | Medium | 90 dtk | Nilai hilang dan hubungan faktor |
+| FT-07 | SIMPLIFY | Applying | Respons terbuka internal | Simbol/prosedur | Medium | 90 dtk | Hasil paling sederhana dan faktor |
+| FT-08 | SIMPLIFY | Applying | Respons terbuka internal | Simbol + operasi balik | Medium | 90 dtk | Hasil dan verifikasi |
+| FT-09 | EQUIV-JUSTIFY | Reasoning | Respons terbuka internal | Klaim simbolik yang salah | Hard | 120 dtk | Identifikasi kesalahan, koreksi, alasan |
+| FT-10 | EQUIV-JUSTIFY, transfer | Reasoning | Respons terbuka internal | Klaim umum + contoh simbolik baru | Hard | 120 dtk | Uji klaim, kontra-contoh, kesimpulan |
+
+Level kognitif di atas adalah klasifikasi desain sementara yang perlu divalidasi reviewer Matematika. Difficulty adalah konstruk editorial terpisah. Jika reviewer belum dapat menetapkan difficulty dengan alasan yang memadai, ubah menjadi `not_calibrated` dan kosongkan target waktu; jangan mempertahankan angka hanya demi melengkapi tabel.
+
+**Koreksi konsistensi FT-01/FT-03:** pilihan jawaban dan gambar harus benar-benar dirender sebagai opsi yang dapat dibaca; teks deskriptif di blueprint adalah spesifikasi aset, bukan pengganti gambar final. FT-04 harus memakai skala 0–1 dengan sepuluh interval sama; titik 2/5 = 4/10 berada pada koordinat 0,4.
+
+### 20.7 Latihan TKA-like tambahan dan timed practice
+
+Item berikut adalah spesifikasi latihan orisinal Les Cadas untuk melengkapi format TKA. Item ini tidak menggantikan 10 butir final test dan tidak boleh diklaim sebagai item resmi.
+
+| Item ID | Format | Stimulus dan prompt | Kunci/evidence | Level | Difficulty/target |
+|---|---|---|---|---|---|
+| PR-TKA-01 | PG satu jawaban | Simbol: pilih pecahan yang senilai dengan 3/4. Opsi: 6/8; 6/7; 3/8; 4/6. | 6/8; faktor sama ×2 | Applying | Easy / 60 dtk |
+| PR-TKA-02 | PGK multi-select | Simbol: pilih semua pecahan yang senilai dengan 2/3 dari opsi 4/6, 6/9, 3/6, 4/9. | 4/6 dan 6/9 | Applying | Medium / 90 dtk |
+| PR-TKA-03 | PGK kategori | Tampilkan dua pita sama panjang: A = 1/2; B = 2/4. Tentukan Benar/Salah: (a) kedua arsiran sama panjang; (b) penyebut kedua model sama; (c) keduanya menyatakan nilai yang sama. | Benar; Salah; Benar | Reasoning | Medium / 90 dtk |
+
+**Timed practice S02:** paket latihan awal berisi 6–8 item baru yang mengambil variasi gambar, simbol, PG, PGK multi-select, dan PGK kategori. Distribusi final ditentukan setelah bank item dan pilot tersedia; tidak ada kuota resmi yang diasumsikan. Waktu paket adalah jumlah target per item yang telah dikalibrasi, bukan batas keras. Siswa dapat meninjau jawaban; waktu aktual dicatat sebagai evidence diagnostik terpisah dari akurasi dan mastery.
+
+### 20.8 Traceability wajib item → aset → LMS
+
+Setiap item harus memiliki field minimum berikut sebelum produksi:
+`source_profile_id`, `source_reference`, `topic_id`, `skill_id`, `cognitive_level`, `item_format`, `stimulus_type`, `asset_id` (atau `none` dengan alasan), `item_difficulty`, `target_time_sec`, `session_id`, `answer_key_version`, `rubric_version`, `error_code`, `evidence_fields`, `provenance`, `review_status`.
+
+Contoh traceability:
+- Perka 047/H/AN/2025 → Bilangan Rasional/Pecahan senilai gambar → SD01-EQUIV-VISUAL → FT-01 → PG + gambar SD01-V01 → Easy/60 → S-FINAL → pilihan + alasan → rubric v0.5.
+- Perka 047/H/AN/2025 → Bilangan Rasional/Pecahan senilai simbol → SD01-EQUIV-RULE → PR-TKA-02 → PGK multi-select + simbol → Medium/90 → S02 → pilihan benar + scoring rule tervalidasi → rubric v0.5.
+
+### 20.9 Gate review khusus bab dan Definition of Done
+
+Blueprint tidak boleh diajukan sebagai FINAL/APPROVED sampai:
+- [ ] Cakupan resmi pecahan senilai gambar dan simbol dicantumkan dengan sumber/tahun.
+- [ ] Tidak ada klaim “sering muncul” tanpa korpus dan ukuran sampel; status saat ini tetap NOT VERIFIED.
+- [ ] Format PG, PGK multi-select, dan PGK kategori sudah diwakili dalam latihan TKA-like.
+- [ ] Final test memiliki coverage matrix per item, bukan hanya daftar topik.
+- [ ] Setiap stimulus relevan memiliki contoh item, asset_id/brief, dan Skill ID.
+- [ ] Difficulty dipisahkan dari cognitive level.
+- [ ] Target waktu per item ditetapkan atau dinyatakan not_calibrated.
+- [ ] Timed practice tidak dipakai sebagai auto-fail atau penentu tunggal mastery.
+- [ ] Kunci, rubrik, scoring, dan semua representasi matematis telah diperiksa guru/reviewer.
+- [ ] Traceability item dan aset sampai evidence LMS lengkap.
+- [ ] Tidak ada konflik Session ID: S00 pretest, SP1/SP2 kondisional, S01 core, S02 practice, S-FINAL assessment, S-REMED/S-RETEST kondisional; S-TRANSFER adalah segmen final.
+- [ ] Aset, HTML, H5P, runtime, aksesibilitas, dan uji murid tetap berstatus belum diverifikasi sampai benar-benar diuji.
+
+### 20.10 Status setelah revisi
+
+- Blueprint v0.5 adalah revisi desain dan belum memperoleh approval ulang.
+- Analisis cakupan TKA didukung kerangka resmi yang diperiksa; frekuensi kemunculan submateri tetap NOT VERIFIED.
+- Item FT dan PR adalah rancangan orisinal Les Cadas; belum diuji pada murid dan belum dikalibrasi.
+- Brief visual telah dipetakan; aset belum diproduksi atau diverifikasi.
+- Profil pelaksanaan TKA 2027 belum diverifikasi; jangan mengunci parameter simulasi 2027.
+- Produksi turunan tetap TERKUNCI sampai pemilik menyatakan approved.
