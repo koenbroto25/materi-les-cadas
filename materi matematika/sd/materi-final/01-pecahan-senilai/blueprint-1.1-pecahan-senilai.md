@@ -529,7 +529,7 @@ Remediasi ditentukan berdasarkan Skill ID dan jenis kesalahan konseptual, bukan 
 | Skill | Retest Cycle A | Retest Cycle B | Kriteria konten |
 |---|---|---|---|
 | FRAC-MEANING | RT-MEAN-A: model 4/11 baru | RT-MEAN-B: model 7/12 baru | Model dan interpretasi pembilang/penyebut benar |
-| EQUAL-WHOLE | RT-WHOLE-A: whole 15 cm vs 27 cm, masing-masing 1/3; bandingkan secara kualitatif | RT-WHOLE-B: dua wadah masing-masing 2/3 penuh tetapi kapasitas tidak diberikan | Membedakan whole diketahui berbeda dan whole tidak diketahui; RT-WHOLE-B menguji data tidak cukup |
+| EQUAL-WHOLE | RT-WHOLE-A: whole 15 cm vs 27 cm, masing-masing 1/3; bandingkan secara kualitatif | RT-WHOLE-B: pita 18 cm dengan 2/3 diarsir dibandingkan pita 24 cm dengan 1/2 diarsir | Menentukan panjang absolut; RT-WHOLE-B membuktikan proporsi berbeda dapat menghasilkan panjang arsiran sama |
 | EQUIV-VISUAL | RT-VIS-A: 3/9 dan 1/3 pada grid baru | RT-VIS-B: 4/12 dan 1/3 pada susunan titik | Mengidentifikasi kesetaraan dan memberi alasan |
 | EQUIV-NUMBERLINE | RT-NL-A: 7/20 dan 14/40 | RT-NL-B: 7/16 dan 14/32 | Menempatkan nilai pada titik sama |
 | EQUIV-RULE | RT-RULE-A: 5/9 dengan faktor 4 → 20/36 | RT-RULE-B: 4/13 dengan faktor 3 → 12/39 | Faktor sama pada pembilang dan penyebut |
@@ -552,11 +552,11 @@ Dua cycle maksimum per skill merupakan batas rancangan konten awal dan harus dit
 
 | Item ID | Konteks/prompt | Kunci | Sesi |
 |---|---|---|---|
-| CTX-01 | S01 §12 | EQUAL-WHOLE / N/A—core | V09 | bangun contoh tandingan + alasan; RUBRIC_REVIEW | REASONING | ERR-WHOLE-MISMATCH | untuk proporsi 2/5, whole 10 cm dan 20 cm menghasilkan arsiran 4 cm dan 8 cm; pecahan sama tidak menjamin panjang absolut sama | ACCURACY_FIRST |
-| CTX-02 | S01 §12 | EQUAL-WHOLE / N/A—core | V04/V09 | banding kualitatif; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 15 vs 24 cm, proporsi 2/3; pita 24 cm lebih panjang | ACCURACY_FIRST |
-| CTX-03 | Dua pita memiliki panjang 3/10 m dan 9/30 m. Apakah panjangnya sama? | Ya; 9/30 = 3/10 | S01/latihan konteks |
+| CTX-01 | Dua pita masing-masing diarsir 2/5. Buat contoh ukuran kedua pita yang menunjukkan panjang arsiran tidak sama, lalu jelaskan. | Contoh: whole 10 cm dan 20 cm menghasilkan arsiran 4 cm dan 8 cm. Proporsi sama tidak menjamin panjang absolut sama. | S01/Question Detective |
+| CTX-02 | Dua pita panjangnya 15 cm dan 24 cm. Keduanya memiliki 2/3 bagian yang diarsir. Pita mana yang memiliki arsiran lebih panjang? | Pita 24 cm; proporsi sama pada whole lebih besar menghasilkan bagian absolut lebih panjang. | S01/Question Detective |
+| CTX-03 | Dua pita memiliki panjang 3/10 m dan 9/30 m. Apakah panjangnya sama? | Ya; 9/30 = 3/10. | S01/Question Detective |
 
-Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strategi, dan pemeriksaan. CTX-01 dan CTX-02 sengaja berbeda: ukuran whole tidak diketahui versus dinyatakan berbeda.
+Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strategi, dan pemeriksaan. CTX-01 menuntut pembuatan contoh tandingan; CTX-02 menuntut perbandingan kuantitas absolut ketika ukuran whole dinyatakan; CTX-03 menguji kesetaraan dua ukuran panjang yang ditulis sebagai pecahan berbeda.
 
 ## 13. Aset visual dan aksesibilitas
 
@@ -776,13 +776,13 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 |---|---|---|
 | AUD-01–03 | FT-01/02 dan CP-06 memakai stimulus baru. | AUTHOR-REVISED — re-audit novelty pending |
 | AUD-04 | RT-WHOLE-A memakai whole 15/27 cm dan perbandingan kualitatif. | AUTHOR-REVISED — re-audit pending |
-| AUD-05 | CTX-01 menjadi satu whole tak diketahui; FT-03 memakai 4/9 vs 8/18; GATE-01G diganti. | AUTHOR-REVISED — re-audit pending |
+| AUD-05 | CTX-01 diubah menjadi konstruksi contoh tandingan; FT-03 memakai 4/9 vs 8/18; GATE-01G menggunakan klaim 5/12 = 10/24 dengan pembuktian faktor sama. | AUTHOR-REVISED — re-audit pending |
 | AUD-06 | FT-07 menjadi 12/16→3/4, faktor 4. | AUTHOR-REVISED — re-audit pending |
 | AUD-07 | RT-WHOLE-B menguji kesamaan kuantitas absolut dari whole dan proporsi berbeda; CTX-01 meminta contoh tandingan untuk membuktikan proporsi sama tidak menjamin panjang absolut sama; CTX-02 membandingkan whole berbeda dengan proporsi sama. | AUTHOR-REVISED — re-audit pending |
 | AUD-08 | §8.4 menambahkan state feedback, microcopy, hint, retry, dan UX S01. | AUTHOR-REVISED — re-audit pending |
 | AUD-09 | S02 wajib, 8 item, H5P Question Set dan kontrak paket. Paket aktual belum dibuat/diuji. | AUTHOR-REVISED — runtime/package pending |
 | AUD-10 | Header/nama file/rubric-key version/riwayat diselaraskan ke v1.1. | AUTHOR-REVISED — provenance re-audit pending |
-| AUD-11 | FT-12 dan RT-WHOLE-B menguji whole tidak diketahui. | AUTHOR-REVISED — re-audit pending |
+| AUD-11 | FT-12 membandingkan volume dari dua whole diketahui berbeda; RT-WHOLE-B menguji kesamaan panjang absolut dari dua whole dan proporsi berbeda. | AUTHOR-REVISED — re-audit pending |
 | AUD-12 | GATE-01F menerima justifikasi pecahan tanpa desimal. | AUTHOR-REVISED |
 | AUD-13 | SP2 Cycle B dispesifikasikan sebagai SP2-C2-M01 (8×3) dan SP2-C2-D01 (36÷4), dengan ID dan traceability. | AUTHOR-REVISED — re-audit pending |
 | AUD-14 | Checkpoint/konteks ACCURACY_FIRST; GUIDED_TIMING setelah kriteria per skill. | AUTHOR-REVISED |
