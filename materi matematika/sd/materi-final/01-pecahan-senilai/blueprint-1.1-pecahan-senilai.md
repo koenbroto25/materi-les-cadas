@@ -123,7 +123,7 @@ LMS menggunakan empat status dari Master Blueprint Matematika: SIAP, HAMPIR SIAP
 
 - PROVISIONAL_GAP pada konsep: SP1 hanya menampilkan satu probe konfirmasi baru sebelum pengajaran. Benar → STABLE dan keluar SP1; salah → GAP_CONFIRMED dan pengajaran dimulai.
 - Gap operasi harus dikonfirmasi oleh pasangan probe; satu jawaban salah tidak cukup.
-- Gap yang tidak jelas, konflik evidence, blank/invalid yang belum pulih, atau uraian yang menunggu scorer → NEEDS_REVIEW/PENDING_REVIEW sesuai jenisnya.
+- Jika bukti belajar ambigu atau belum lengkap, jangan menyimpulkan mastery; spesifikasi konten harus menunjukkan bukti apa yang masih diperlukan. Penanganan status/antrean merupakan tanggung jawab LMS.
 - HAMPIR SIAP tidak otomatis membuka SP; harus ada gap skill yang dapat diidentifikasi.
 - Jika dua gap terkonfirmasi, SP dijalankan berurutan dan dievaluasi satu per satu. Gap kedua tetap wajib diselesaikan meski SP pertama gagal.
 
@@ -232,7 +232,7 @@ Gerbang ditempatkan pada S01 segmen 8. Seluruh item di bawah adalah item baru da
 | GATE-01G | EQUIV-JUSTIFY | Nilai apakah 4/6 = 6/9; beri bukti | Ya; keduanya 2/3 atau 4×9 = 6×6 |
 | GATE-01H | TKA-MODEL | Total dua wadah tidak diberikan; keduanya terisi 3/5. Apakah isi absolut sama? | Tidak dapat ditentukan; perlu kapasitas total |
 
-PASS hanya jika semua Skill ID wajib memiliki bukti sesuai rubrik; tidak ada kompensasi lintas skill. Jawaban benar tanpa alasan tidak lulus pada item yang mensyaratkan alasan. BLANK/INVALID/technical failure tidak dihitung sebagai INCORRECT. Uraian menunggu scorer manusia dan berstatus PENDING_REVIEW.
+PASS pada gerbang konten hanya jika semua Skill ID wajib memiliki bukti sesuai rubrik; tidak ada kompensasi lintas skill. Jawaban benar tanpa alasan tidak lulus pada item yang mensyaratkan alasan. Respons kosong, tidak terbaca, atau bukti belum lengkap tidak boleh disalahartikan sebagai miskonsepsi. Penanganan operasional respons tersebut berada di LMS.
 
 ### 9.2 Tiga Langkah Cepat
 
@@ -267,11 +267,11 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 
 ### 10.1 Scoring dan mastery
 
-- PG/isian terstruktur: server-side exact key atau daftar jawaban ekuivalen terversi.
-- Visual: server memvalidasi state, koordinat, partisi, dan relasi; bukan menerima klaim client.
-- Uraian: guru/reviewer manusia menggunakan rubric_version. AI bukan otoritas final pada pilot.
-- Uraian belum dinilai → PENDING_REVIEW; bukan PASS atau INCORRECT.
-- Blank, invalid, dan failed_technical dipisahkan.
+- PG/isian terstruktur: kunci jawaban dan daftar bentuk jawaban ekuivalen yang dapat diterima harus dinyatakan eksplisit.
+- Visual: kriteria penilaian harus menyebut state, koordinat, partisi, dan relasi yang benar.
+- Uraian: gunakan rubrik konten per komponen; jangan mengandalkan kesan umum atau jawaban akhir saja.
+- Uraian yang belum dinilai belum menjadi bukti PASS maupun bukti salah.
+- Respons kosong dan respons yang tidak dapat ditafsirkan dibedakan dari jawaban salah; kegagalan teknis ditangani di LMS.
 - Core mastery memerlukan minimal dua bukti positif dari dua item berbeda per skill wajib; minimal satu item baru/representasi berbeda bila konstruk memerlukan. Bukti prerequisite S00 tidak dihitung sebagai core mastery.
 - Chapter complete mensyaratkan seluruh skill wajib mastered dan semua sesi wajib selesai. Completion bukan sinonim mastery.
 
@@ -429,7 +429,7 @@ Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi ya
 
 ### 17.2 Batas klaim
 
-Belum ada aset final, HTML, H5P, runtime, uji aksesibilitas, uji guru/murid, kalibrasi, atau efektivitas pembelajaran. Blueprint ini belum teacher-ready dan belum production-ready. Audit LLM tidak menggantikan review ahli, approval pemilik, atau pengujian implementasi.
+Belum ada aset final, HTML, H5P, runtime, uji aksesibilitas, pilot siswa, kalibrasi, atau evaluasi efektivitas. Blueprint konten masih menunggu audit pihak ketiga dan approval sesuai §17.4. Audit LLM tidak menggantikan review ahli atau approval pemilik.
 
 ### 17.3 Batas cakupan repository materi
 
