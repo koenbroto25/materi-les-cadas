@@ -1,7 +1,8 @@
 # Register Revisi — Finalisasi Internal Pilot Blueprint Matematika
 
-**Status:** INTERNAL PATCHES APPLIED — READY FOR EXTERNAL SECOND OPINION
-**Baseline final dokumen primer:** `40466e2e61d49323870d18f0c47c4a97c0e782ea`
+**Status:** EXTERNAL AUDIT FINDINGS REVISED — READY FOR INDEPENDENT RE-AUDIT
+**Baseline audit eksternal:** `40466e2e61d49323870d18f0c47c4a97c0e782ea`
+**Patch commits:** blueprint v0.8 `d85d773d2c5f1686f5174b6cc22d35d66f137e63`; master clarification `d93531c42a3ef4cf108d1b346f36f8d627eae35e`; audit reference `c82440920b2cd7641328d1a80909c9613c1ac1e6`.
 **Repository:** https://github.com/koenbroto25/materi-les-cadas
 **Branch:** main
 
@@ -54,3 +55,64 @@ Belum ada laporan LLM pihak ketiga pada saat register ini diperbarui. Isi setela
 - [ ] Audit ulang pada SHA hasil perubahan eksternal jika patch diterapkan.
 
 **Status akhir:** finalisasi temuan internal selesai. Review eksternal belum dilakukan. Approval pemilik dan produksi tetap TERKUNCI.
+
+---
+
+## 6. Rekonsiliasi audit independen 1 Januari 2027
+
+Dokumen primer direvisi pada branch main setelah laporan eksternal CHANGES REQUIRED. Revisi utama:
+- Blueprint Pecahan Senilai v0.8: storyboard 2/5 × 4/4 = 8/20; routing S00/SP1/SP2 deterministik; Skill ID prasyarat terpisah; aset FT-03 diperbaiki melalui V10; Gerbang PASS dan Tiga Langkah Cepat ditulis; Three-Step dan contoh kerja; bank checkpoint; scorer/mastery; FT-11 keseluruhan berbeda ukuran; FT-12 transfer; retest transfer; konteks Question Detective; event/security/privacy; traceability dan batas aksesibilitas.
+- Master Blueprint Matematika v1.3: definisi readiness, parameter per bab, target waktu not_calibrated, dan status audit AI sebelum approval diklarifikasi.
+- AI Audit Reference Matematika v1.3: angka item/segmen tidak lagi menjadi aturan lintas bab; audit SHA tertentu dan batas klaim diperjelas.
+
+### 6.1 Register F-01–F-27 dan O-01
+
+| Finding | Keputusan revisi | Bukti patch | Status internal |
+|---|---|---|---|
+| F-01 BLOCKER | Gunakan 2/5 × 4/4 = 8/20; storyboard lama superseded; checkpoint dan highlight ×4 | Blueprint §7, §15.2, §21.1 | PATCHED — perlu audit ulang |
+| F-02 BLOCKER | S01 hanya unlock bila semua prasyarat kritis terpenuhi; SP1 gagal tidak mengabaikan gap; NEEDS_REVIEW terminal | Blueprint §21.2 | PATCHED — perlu uji seluruh kombinasi |
+| F-03 CRITICAL | Asset per item; FT-03 memakai V10 dengan 1/2, 2/5, 2/3 | Blueprint §21.3 | PATCHED — aset belum diproduksi |
+| F-04 CRITICAL | PASS gate GATE-01A/B/C di segmen 8 sebelum strategi cepat | Blueprint §21.4 | PATCHED — perlu review ahli |
+| F-05 CRITICAL | Three-Step, EX-W01–04, checkpoint S01-CP-01–09 dan S02 contract | Blueprint §21.5–21.6 | PARTIAL — respons salah/hint rinci belum lengkap untuk setiap item |
+| F-06 CRITICAL | Status response dan keputusan probe 2/2, 1/2, 0/2, blank, invalid | Blueprint §21.2 | PARTIAL — tabel lengkap per kombinasi konsep perlu audit |
+| F-07 CRITICAL | PRE-03/PRE-04 dipisahkan ke SD01-PRE-MULT/PRE-DIV | Blueprint §21.2 | PATCHED |
+| F-08 CRITICAL | Scorer per format, PENDING_REVIEW, rubrik komponen, dua bukti item berbeda | Blueprint §21.7 | PARTIAL — perlu uji konsistensi dengan semua item S-FINAL |
+| F-09 CRITICAL | FT-11 menguji dua whole berbeda ukuran | Blueprint §21.8 | PATCHED — stimulus final belum dibuat |
+| F-10 CRITICAL | FT-12 konteks transfer baru; FT-10 dipensiunkan sebagai transfer | Blueprint §21.8 | PATCHED — perlu pemeriksaan novelty lintas sumber |
+| F-11 MAJOR | Kartu SP dan exit/retest diperjelas; routing gap dipisah | Blueprint §21.2, §21.8 | PARTIAL — naskah lengkap setiap SP belum ditulis |
+| F-12 MAJOR | Gap konsep perlu dua bukti independen dan probe paralel; PRE-01B minta alasan | Blueprint §21.2 | PARTIAL — stimulus/probe konsep belum lengkap |
+| F-13 MAJOR | Status readiness, evidence conflict dan LMS gate diperjelas | Blueprint §21.2; Master §16.1 | PATCHED — perlu adversarial verification |
+| F-14 MAJOR | Terminal state S-FINAL dan gate S02/RETEST ditambahkan | Blueprint §21.6–21.8 | PARTIAL — transisi lengkap semua status perlu audit |
+| F-15 MAJOR | Dua transfer retest paralel; dua siklus maksimum; S-TRANSFER satu segmen | Blueprint §21.8 | PATCHED — butir lengkap dan scorer masih perlu dilengkapi |
+| F-16 MAJOR | §7 superseded; storyboard lama tidak aktif; instruksi video/scripts dicabut | Blueprint §7, §21.1, §21.12 | PARTIAL — bagian historis lain perlu scan |
+| F-17 MAJOR | CTX-01–03 ditulis dan dipetakan ke Question Detective | Blueprint §21.9 | PATCHED — review guru diperlukan |
+| F-18 MAJOR | Event schema, idempotency, ownership, server scoring, privasi/retensi | Blueprint §21.10 | PARTIAL — kebijakan retensi/consent menunggu keputusan pemilik |
+| F-19 MAJOR | Jumlah item/segmen ditetapkan per blueprint bab, bukan standar universal | Master §16.2; Audit Reference §15.1 | PATCHED |
+| F-20 MAJOR | Field traceability master ditetapkan | Blueprint §21.11 | PARTIAL — nilai tiap item belum seluruhnya diisi |
+| F-21 MODERATE | Alt text netral, alternatif nonvisual, keyboard/tap | Blueprint §21.3, §21.12 | PARTIAL — artefak belum dibuat/diuji |
+| F-22 MODERATE | not_calibrated tanpa target numerik | Master §13.4, §16.3; Blueprint §21.12 | PATCHED |
+| F-23 MODERATE | FPB(2,3)=1 ditambahkan untuk klaim bentuk paling sederhana | Blueprint §21.12 | PATCHED |
+| F-24 MODERATE | Format respons dan kasus tidak senilai diperjelas | Blueprint §21.8, §21.12 | PARTIAL — distribusi final test perlu review |
+| F-25 MODERATE | Status REVISED; audit AI boleh pra-approval; approval tetap terpisah | Master §16.4; Blueprint §21.12 | PATCHED |
+| F-26 MODERATE | PRE-NUM-03 faktor persekutuan menjadi penguat, bukan trigger SP2 otomatis | Blueprint §21.2 | PATCHED |
+| F-27 MINOR | Instruksi file turunan dicabut; FT-03 satu level; PR-TKA-03 klasifikasi | Blueprint §7, §21.12 | PATCHED |
+| O-01 OBSERVATION | Klaim stimulus resmi No. 22 tidak ditambah; tetap NOT VERIFIED | Blueprint §21.13 | OPEN — sumber stimulus belum diverifikasi |
+
+### 6.2 Pertanyaan pemilik yang masih perlu keputusan
+
+1. Target kelas dan durasi S01 yang dapat diterima belum ditentukan.
+2. Kebijakan consent/notice wali, retensi dan penghapusan data anak harus ditetapkan pemilik sistem sebelum implementasi.
+3. Guru/reviewer manusia adalah scorer uraian pada rancangan ini; ketersediaan dan SLA review belum ditentukan.
+4. Approval desain tetap milik pemilik; revisi ini tidak menyatakan blueprint approved.
+
+### 6.3 Gerbang audit ulang
+
+- [x] Tiga dokumen primer dipatch di main.
+- [x] Revision register mencatat semua finding dan status yang jujur.
+- [ ] Lakukan scan konsistensi menyeluruh terhadap bagian historis yang masih dapat terbaca sebagai instruksi aktif.
+- [ ] Jalankan audit internal ulang terhadap semua item, kunci, stimulus, flowchart, dan state.
+- [ ] Kirim tiga dokumen primer versi main kepada LLM independen tanpa laporan internal/register ini.
+- [ ] Terima hasil second opinion dan rekonsiliasi.
+- [ ] Review pemilik, review guru, dan uji runtime tetap terpisah.
+
+**Verdict:** revisi dokumen substantif telah diterapkan, tetapi tidak semua temuan dapat dinyatakan CLOSED. Status beberapa temuan PARTIAL dan O-01 OPEN; audit independen ulang diperlukan sebelum teacher review atau approval.
