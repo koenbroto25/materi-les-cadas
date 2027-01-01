@@ -336,7 +336,7 @@ LMS menggunakan empat status dari Master Blueprint Matematika: SIAP, HAMPIR SIAP
 | Item ID | Fungsi/prompt | Kunci/evidence | Feedback |
 |---|---|---|---|
 | SP1-CF-MEAN-01 | Probe konfirmasi: identifikasi 5/8 pada model baru | Lima dari delapan bagian sama besar | Salah → gap makna terkonfirmasi; benar → keluar untuk skill ini |
-| SP1-CF-WHOLE-01 | Probe konfirmasi: dua whole diketahui berbeda ukuran, masing-masing 1/3 diarsir; bandingkan panjang absolut | Pasti berbeda; whole lebih besar memiliki arsiran lebih panjang | Salah → gap whole terkonfirmasi |
+| SP1-CF-WHOLE-01 | Diberi tabel dua benda dengan ukuran whole 18 cm dan 30 cm, keduanya 1/3 ditandai. Pilih kolom yang menunjukkan whole, proporsi, dan panjang bagian; jelaskan hubungan antar kolom. | Whole 18/30 cm; proporsi 1/3; bagian 6/10 cm. Whole lebih besar menghasilkan bagian absolut lebih besar pada proporsi sama. | Salah mengidentifikasi kolom/relasi → gap whole terkonfirmasi |
 | SP1-TEACH-MEAN-01 | Tandai whole dan identifikasi pembilang/penyebut pada model 6/11 | 6 dipilih, 11 bagian total sama besar | ERR-NOTATION: penyebut menghitung semua bagian sama besar; pembilang menghitung bagian dipilih |
 | SP1-TEACH-WHOLE-01 | Bandingkan dua pita berbeda panjang, keduanya 1/2; pita 12 cm dan 20 cm | Bagian arsiran 6 cm dan 10 cm; pasti berbeda | ERR-WHOLE-MISMATCH: proporsi sama tidak berarti panjang absolut sama |
 | SP1-RT-MEAN-01 | Representasikan 3/8 pada pita baru dan jelaskan | 3 dari 8 bagian sama besar | Lulus jika model dan penjelasan benar |
@@ -429,10 +429,10 @@ S02 dikerjakan semua murid setelah S01. Delapan item wajib tersedia sebagai satu
 | S02-02 | EQUIV-VISUAL | Dua model whole sama: 3/11 dan 6/22. Apakah senilai? | Ya; faktor ×2. |
 | S02-03 | EQUIV-RULE | Lengkapi 2/9 = ?/36. | 8; faktor ×4. |
 | S02-04 | SIMPLIFY | Sederhanakan 25/35. | 5/7; bagi 5; FPB hasil 1. |
-| S02-05 | EQUIV-NUMBERLINE | Tempatkan 3/10 dan 6/20 pada garis 0–1. | Titik sama. |
-| S02-06 | EQUAL-WHOLE | Whole 14 cm dan 26 cm masing-masing 1/2 diarsir. Bandingkan bagian. | 7 cm dan 13 cm; berbeda. |
+| S02-05 | EQUIV-NUMBERLINE | Pada garis 0–1, titik berlabel 3/10 ditempatkan tepat di tengah. Pilih diagnosis yang benar dan koreksi posisi/labelnya. | Titik tengah adalah 1/2; 3/10 berada sebelum titik tengah. |
+| S02-06 | EQUAL-WHOLE | Tabel: papan A 14 cm dengan 1/2 ditandai; papan B 26 cm dengan 1/2 ditandai. Pilih klaim yang didukung data dan jelaskan mengapa proporsi sama tidak berarti panjang bagian sama. | A=7 cm dan B=13 cm; bagian absolut berbeda walau proporsinya sama. |
 | S02-07 | TKA-MODEL | Dua botol sama-sama berlabel 3/5 penuh. Kapasitas botol A 10 L, sedangkan kapasitas botol B tidak dicantumkan. Apakah volume keduanya dapat dibandingkan? Sebutkan data yang masih diperlukan. | Volume A = 6 L; volume B belum dapat dihitung. Kapasitas total botol B diperlukan. |
-| S02-08 | EQUIV-JUSTIFY | Nilai klaim 3/14 = 6/28 dan beri bukti. | Benar; faktor ×2. |
+| S02-08 | EQUIV-JUSTIFY | Pekerjaan siswa mengubah 3/8 menjadi 6/20. Temukan kesalahan faktor dan perbaiki dengan faktor yang sama pada pembilang dan penyebut. | Salah; penyebut seharusnya 16 sehingga 3/8=6/16. |
 
 Kontrak paket: H5P.QuestionSet, delapan item dalam urutan tersebut, dengan ID stabil, kunci/rubrik, feedback benar/salah/parsial/kosong, dan evidence. Paket aktual wajib memuat h5p.json, content/content.json, serta dependensi library yang tersedia pada lingkungan Lumi/H5P. Versi library dan validitas ZIP belum diverifikasi; jangan menambah dependency atau mengklaim paket valid sebelum pemeriksaan nyata.
 
@@ -464,7 +464,7 @@ Gerbang ditempatkan pada S01 segmen 8. Seluruh item di bawah adalah item baru da
 | GATE-01D | FRAC-MEANING | Pada 5/9, jelaskan arti 5 dan 9 dalam satu whole | 5 bagian dipilih dari 9 bagian sama besar |
 | GATE-01E | EQUAL-WHOLE | Dua whole diketahui berbeda ukuran, masing-masing 2/3 diarsir; bandingkan bagian absolut | Pasti berbeda; whole lebih besar menghasilkan bagian lebih besar |
 | GATE-01F | EQUIV-NUMBERLINE | 4/10 dan 2/5 pada garis 0–1; apakah titiknya sama? | Ya; alasan pecahan 4/10=2/5 diterima tanpa desimal. 0,4 boleh sebagai alternatif. |
-| GATE-01G | EQUIV-JUSTIFY | Nilai apakah 5/12 = 10/24; beri bukti | Ya; pembilang dan penyebut dikalikan 2. |
+| GATE-01G | EQUIV-JUSTIFY | Pilih diagram partisi dengan whole sama yang membuktikan 5/12 dan 10/24 menunjukkan luas sama; berikan alasan dengan mengelompokkan bagian. | Model 10/24: dua bagian dari 24 setara dengan satu bagian dari 12; luas total yang ditandai sama. |
 | GATE-01H | TKA-MODEL | Seorang murid menyimpulkan bahwa dua tangki yang sama-sama 3/5 penuh pasti berisi volume air yang sama. Nilai kesimpulan itu dan jelaskan bukti apa yang harus dibandingkan. | Kesimpulan tidak sah dari informasi yang tersedia. Bandingkan kapasitas total atau volume aktual; proporsi sama tidak menjamin volume sama. |
 
 PASS pada gerbang konten hanya jika semua Skill ID wajib memiliki bukti sesuai rubrik; tidak ada kompensasi lintas skill. Jawaban benar tanpa alasan tidak lulus pada item yang mensyaratkan alasan. Respons kosong, tidak terbaca, atau bukti belum lengkap tidak boleh disalahartikan sebagai miskonsepsi. Penanganan operasional respons tersebut berada di LMS.
@@ -484,14 +484,14 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | FT-01 | S-FINAL §10 | FRAC-MEANING / N/A—core | V01 | respons terstruktur; AUTO_KEY | KNOWING | ERR-NOTATION | 5/8; makna penyebut tepat | TKA_TIMED |
 | FT-02 | EQUIV-VISUAL | KNOWING | Pilih pecahan senilai dengan 2/7: 4/14, 4/12, 6/14 | PG | 4/14 |
 | FT-03 | S-FINAL §10 | EQUIV-VISUAL / N/A—core | V10 | pilihan + alasan; RUBRIC_REVIEW | KNOWING | ERR-EQUIVALENCE | 4/9=8/18 | TKA_TIMED |
-| FT-04 | EQUIV-NUMBERLINE | APPLYING | Pada garis 0–1, tandai 5/10 dan 1/2; jelaskan relasinya | Interaktif + alasan | Titik sama pada 0,5 |
+| FT-04 | EQUIV-NUMBERLINE | APPLYING | Pada garis 0–1 berinterval persepuluhan, tempatkan 5/10 dan tambahkan label pecahan lain yang setara pada titik itu. | Interaktif + alasan | Titik tengah; label setara 1/2. |
 | FT-05 | EQUIV-RULE | APPLYING | Lengkapi 7/10 = ?/50 dan tunjukkan transformasi | Isian + proses | 35; ×5 atas dan bawah |
 | FT-06 | EQUIV-RULE | APPLYING | Bentuk pecahan senilai dengan 5/11 menggunakan faktor 4 | Isian + proses | 20/44 |
-| FT-07 | SIMPLIFY | APPLYING | Dari model yang mewakili 6/8, 9/12, dan 12/16, konstruksi bentuk paling sederhana yang sama untuk ketiganya dan jelaskan. | Respons terstruktur + alasan | 3/4; ketiganya disederhanakan menjadi 3/4 dan 3 serta 4 tidak memiliki faktor persekutuan selain 1. |
+| FT-07 | SIMPLIFY | APPLYING | Pilih bentuk paling sederhana yang mewakili 6/8, 9/12, dan 12/16 dari beberapa kandidat; jelaskan mengapa kandidat lain belum paling sederhana. | Respons terstruktur + alasan | 3/4; kandidat lain yang ekuivalen tetapi belum sederhana masih memiliki faktor persekutuan lebih dari 1. |
 | FT-08 | SIMPLIFY | APPLYING | Apakah 24/36 sudah paling sederhana? Jika tidak, sederhanakan dan tunjukkan satu rute bertahap | Isian numerik + alasan | Tidak; contoh rute 24/36 → 12/18 → 6/9 → 2/3; bagi berturut-turut dengan 2, 2, lalu 3. FPB(2,3)=1. Terima cara ringkas lain hanya jika faktor tersebut telah diajarkan dan dijelaskan. |
 | FT-09 | EQUIV-JUSTIFY | REASONING | Murid menyatakan 4/10 = 8/20 karena atas dan bawah dikali 2. Nilai klaim | Uraian singkat | Klaim benar; transformasi faktor sama |
 | FT-10 | EQUIV-JUSTIFY | REASONING | Apakah 2/3 dan 3/5 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 2×5=10 sedangkan 3×3=9, sehingga hasil kali silang tidak sama. Terima metode pembuktian sah lain yang menunjukkan kedua nilai berbeda. |
-| FT-11 | EQUAL-WHOLE | APPLYING | Dua papan panjang 18 cm dan 30 cm. Masing-masing 1/3 ditandai. Apakah panjang tanda pasti sama? | PG + alasan | Pasti berbeda: 6 cm dan 10 cm |
+| FT-11 | EQUAL-WHOLE | APPLYING | Pada papan 18 cm, siswa mengklaim 1/3 panjangnya adalah 9 cm. Audit klaim dengan menghitung bagian dan jelaskan kesalahan. | Respons terstruktur + alasan | 1/3×18=6 cm; 9 cm adalah 1/2 dari 18 cm. |
 | FT-12 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V09 | hitung + perbandingan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | wadah A: 2/5 × 20 L = 8 L; wadah B: 2/5 × 30 L = 12 L; bagian absolut berbeda | TKA_TIMED |
 | FT-13 | TKA-MODEL | APPLYING | Pita panjangnya 45 cm; bagian sepanjang 35 cm ditandai. Nyatakan bagian itu sebagai pecahan dari seluruh pita, sederhanakan, dan buktikan kesetaraannya dengan 7/9. | Konteks terstruktur + alasan | 35/45 = 7/9; bagi pembilang dan penyebut dengan 5. Konstruk utama pecahan senilai, bukan menghitung 7/9 × 45. |
 | FT-14 | EQUIV-RULE | APPLYING | Tiga kartu pecahan 7/13, 14/26, 21/39 dalam pola titik pada grid baru; pilih kartu bernilai sama dan jelaskan faktor | Klasifikasi + alasan | Ketiganya senilai; 14/26 = 7/13 ×2; 21/39 = 7/13 ×3 |
@@ -692,7 +692,7 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | PROBE-NUM-02A | S00 §5.1 | SIMPLIFY / SD01-PRE-DIV | none | hitung; kunci 7; AUTO_KEY | NOT_MAPPED | ERR-DIVIDE | 42÷6=7 | ACCURACY_FIRST |
 | PROBE-NUM-02B | S00 §5.1 | SIMPLIFY / SD01-PRE-DIV | none | hitung; kunci 8; AUTO_KEY | NOT_MAPPED | ERR-DIVIDE | 48÷6=8 | ACCURACY_FIRST |
 | SP1-CF-MEAN-01 | SP1 §6.1 | FRAC-MEANING / SD01-PRE-MEANING | V01 | probe identifikasi; kunci; AUTO_KEY | KNOWING | ERR-NOTATION | model 5/8 dan penjelasan benar | ACCURACY_FIRST |
-| SP1-CF-WHOLE-01 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04 | probe banding; kunci/alasan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | ukuran whole berbeda → bagian absolut berbeda | ACCURACY_FIRST |
+| SP1-CF-WHOLE-01 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04 | interpretasi tabel + alasan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | Tabel whole 18/30 cm; proporsi 1/3; bagian 6/10 cm. Identifikasi relasi kolom dan simpulkan perbedaan absolut | ACCURACY_FIRST |
 | SP1-TEACH-MEAN-01 | SP1 §6.1 | FRAC-MEANING / SD01-PRE-MEANING | V01 | identifikasi; kunci; AUTO_KEY | KNOWING | ERR-NOTATION | 6 dipilih dari 11 bagian sama besar | ACCURACY_FIRST |
 | SP1-TEACH-WHOLE-01 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04 | hitung + banding; kunci/alasan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 6 cm dan 10 cm; tidak menyamakan proporsi dengan panjang | ACCURACY_FIRST |
 | SP1-RT-MEAN-01 | SP1 §6.1 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-NOTATION | model 3/8 dan interpretasi benar | ACCURACY_FIRST |
