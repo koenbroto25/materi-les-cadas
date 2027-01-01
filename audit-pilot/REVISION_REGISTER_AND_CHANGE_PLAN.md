@@ -253,8 +253,8 @@ Commit lanjutan pada blueprint setelah rekonstruksi:
 - Flowchart multi-gap dan checkpoint diperbaiki: 7c9a429bf5f92312c71f237113222f72f9dd2593.
 - Independensi stimulus dan key: 1e46b9347ea1f87959ed8ee6f4e6e126483c5e24, d24a1617f02425cfec2dc5485e0ca7a3374c4737, c129a6f6acb02ad9c16c6aabc3a32d21aa250614.
 - Spesifikasi aset diselaraskan: 4b99ee48deda3f63b1230bf9620154fc95f934a2.
-- Prompt audit independen disegarkan untuk v0.9: [akan diisi SHA commit setelah update].
-- Blob blueprint terbaru pada pemeriksaan ini: bad5f1fbf383129d9a... (verifikasi ulang blob SHA penuh pada HEAD sebelum audit independen).
+- Prompt audit independen disegarkan untuk v0.9: 9d6687cb383c06c3a7820d53270f84ddfcf79e2a.
+- Blob blueprint terbaru pada pemeriksaan ini: bad5f1fbf383129d01f54d5599184aca90369add.
 
 Pemeriksaan statis yang dijalankan:
 - [x] Versi v0.9 dan satu dokumen kanonis §§1–18.
@@ -269,3 +269,15 @@ Pemeriksaan statis yang dijalankan:
 - [ ] Uji runtime, aksesibilitas, guru, murid, dan kalibrasi.
 
 **Catatan:** pemeriksaan di atas adalah static/document review terbatas, bukan audit independen. Status finding yang belum ditutup tetap PARTIAL/OPEN sesuai §8.2.
+
+### 8.5 Provenance akhir sebelum audit independen
+
+HEAD main yang diverifikasi sebelum pembaruan register ini: 9c8c7c0fa459f7c013557e6224771536a6a495bb.
+
+Blob SHA:
+- Blueprint Pecahan Senilai v0.9: bad5f1fbf383129d01f54d5599184aca90369add (488 baris).
+- Master Blueprint Matematika v1.3: 5d75358e33047c56932ba412a5fb1f31c65500e0 (534 baris).
+- AI Audit Reference Matematika v1.3 + §19: 69de3a1bc4d8e35feb4989c53f6122979f00a4c5 (455 baris).
+- LLM second-opinion prompt v0.9: aaa426173a6a55ed5fa031bf803ee9af3fdc4edb (152 baris).
+
+Status: tiga dokumen primer telah tersedia di main dan prompt audit telah diselaraskan. Laporan audit eksternal berikutnya belum diterima.
