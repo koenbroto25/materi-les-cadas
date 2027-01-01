@@ -231,8 +231,10 @@ flowchart TD
  H -- "Ya" --> I["Ulangi pengajaran dengan representasi dan angka berbeda"]
  I --> D
  H -- "Tidak" --> J["Catat kebutuhan dukungan lanjutan; LMS menentukan tindak lanjut"]
- E -- "BLANK / INVALID" --> K["Jangan simpulkan gap; minta respons yang dapat dinilai atau NEEDS_REVIEW"]
- K --> E
+ E -- "BLANK / INVALID" --> K["Jangan simpulkan gap; tandai evidence belum lengkap"]
+ K --> L{"Respons valid diperoleh?"}
+ L -- "Ya" --> F
+ L -- "Tidak" --> J["Catat NEEDS_REVIEW; tindak lanjut LMS"]
 ```
 
 
