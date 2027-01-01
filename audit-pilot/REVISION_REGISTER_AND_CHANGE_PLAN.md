@@ -433,7 +433,7 @@ Batas numerik wajib mempertimbangkan usia/tahap belajar SD. Tidak boleh mengaran
 - CP-08, FT-13, RT-MODEL-A/B diubah menjadi konteks bagian-keseluruhan yang mengukur pecahan senilai, bukan operasi pecahan × bilangan asli.
 - RT-NL-A tidak lagi mengharuskan konversi 7/20 ke desimal perseratusan.
 - `ai-audit-reference-mat.md` ditambah §21.10 untuk audit prior learning dan batas numerik sesuai usia SD.
-- Prompt audit lanjutan yang sudah ada diperbarui agar auditor memeriksa riwayat pembelajaran, semua angka/operasi, dan risiko overreach kompetensi.
+- Prompt audit lanjutan disiapkan untuk diberikan langsung kepada auditor dalam percakapan; prompt tidak disimpan sebagai file baru/perubahan file, sesuai aturan kerja.
 
 ### 11.4 Batas closure
 

@@ -73,30 +73,12 @@ Periksa:
 - definisi pecahan senilai;
 - pembilang, penyebut, dan satu keseluruhan;
 - perkalian/pembagian dengan faktor sama dan bukan nol;
-- apakah seluruh konsep, operasi, representasi, istilah, dan strategi item telah diajarkan sebelumnya;
-- apakah kerangka TKA dan soal terdahulu dipakai hanya untuk relevansi/contoh stimulus, bukan sebagai alasan memperkenalkan kompetensi baru;
-- apakah angka, faktor, hasil antara, ukuran, satuan, dan jumlah langkah sesuai tahap perkembangan siswa SD dan batas numerik editorial SD-01;
-- apakah item pecahan dari kuantitas menguji kesetaraan dalam konteks atau diam-diam menguji operasi pecahan × bilangan asli sebagai kompetensi utama;
 - penyederhanaan dan FPB;
 - model visual dan garis bilangan;
 - kesetaraan nilai versus kuantitas absolut;
 - seluruh operasi, kunci, alasan, distraktor, dan feedback.
 
 Jangan membatasi audit pada contoh yang disebut dalam instruksi. Simpan bukti hitung ulang dan jelaskan item yang diperiksa.
-
-### 5.1 Audit prior learning dan batas numerik usia SD
-
-Ini merupakan pemeriksaan wajib, bukan catatan tambahan. Jangan menyimpulkan kompetensi telah diajarkan hanya karena tercantum dalam CP, kerangka TKA, atau contoh soal TKA terdahulu. Cari bukti materi/sumber pembelajaran terdahulu yang benar-benar tersedia. Jika tidak ada, catat `PRIOR-LEARNING NOT VERIFIED` dan jelaskan dampaknya.
-
-Untuk setiap item, audit:
-1. Konstruk yang diuji dan pengetahuan/operasi yang diperlukan.
-2. Bukti bahwa pengetahuan/operasi tersebut telah diajarkan sebelum item.
-3. Prasyarat aritmetika: perkalian, pembagian, faktor, desimal, ukuran, dan satuan.
-4. Nilai pembilang/penyebut, faktor, hasil antara, whole, satuan, dan jumlah langkah.
-5. Apakah kesulitan berasal dari penalaran pecahan senilai atau dari beban hitung yang tidak relevan.
-6. Apakah angka/operasi sesuai profil numerik SD-01 dan tidak melebihi batas editorial yang ditetapkan blueprint tanpa justifikasi.
-
-Jangan membuat batas maksimum resmi yang tidak dinyatakan CP/TKA. Bedakan batas normatif dari profil numerik editorial. Uji khusus: apakah siswa dapat gagal pada item pecahan senilai hanya karena harus mengerjakan operasi pecahan dari kuantitas yang belum diajarkan? Jika ya, temuan harus dilaporkan dengan severity dan acceptance criteria.
 
 ### 6. Audit pedagogis dan konsistensi metode
 
@@ -189,7 +171,6 @@ Periksa:
 - pemisahan cognitive level dari Easy/Medium/Hard;
 - format respons dan stimulus yang relevan;
 - sumber normatif dan provenance;
-- bukti riwayat pembelajaran sebelumnya dan kecocokan angka/operasi dengan usia SD;
 - klaim frekuensi kemunculan materi.
 
 Jika sumber resmi tidak dibuka langsung, tandai klaim terkait NOT VERIFIED. Jangan mengubah kutipan internal atau URL yang disebut dokumen menjadi bukti bahwa sumber resmi sudah diverifikasi.
