@@ -221,7 +221,7 @@ Durasi pada tabel lama adalah estimasi historis; target waktu per item untuk lat
 
 ### S05 — Membuat Pecahan Senilai
 - Narasi menjelaskan mengalikan pembilang dan penyebut dengan faktor sama.
-- Contoh: 2/5 dikalikan 3 pada pembilang dan penyebut menjadi 6/15.
+- Contoh: 2/5 dikalikan 4 pada pembilang dan penyebut menjadi 8/20, mengikuti contoh pada materi final.
 - Checkpoint 1: faktor apa yang digunakan pada pembilang?
 - Checkpoint 2: faktor apa yang harus digunakan pada penyebut?
 - Praktik: isi langkah dan jelaskan mengapa nilai tidak berubah.
@@ -302,9 +302,9 @@ Naskah dasar:
 - Durasi target: 90–120 detik.
 - Adegan 1: tampilkan 2/5 pada pita.
 - Adegan 2: setiap bagian dibagi menjadi tiga bagian lebih kecil; seluruh jumlah bagian berubah proporsional.
-- Adegan 3: 2/5 menjadi 6/15.
+- Adegan 3: 2/5 menjadi 8/20.
 - Adegan 4: sorot ×3 pada pembilang dan penyebut.
-- Checkpoint: “Jika pembilang dikali 3, penyebut harus dikali berapa?”
+- Checkpoint: “Jika pembilang dikali 4, penyebut harus dikali berapa?”
 - Jawaban: 3.
 - Checkpoint alasan: “Mengapa nilainya tetap?”
 - Jawaban: karena setiap bagian kecil dan jumlah bagian berubah dengan faktor yang sama sehingga bagian dari keseluruhan tetap sama.
@@ -333,7 +333,7 @@ Catatan: ketiga naskah dasar ini harus diperiksa terhadap seluruh notasi dan uru
 | SD01-V02 | 1/2 = 2/4 | Dua pita panjang sama; satu dari dua dan dua dari empat bagian diarsir | SVG |
 | SD01-V03 | 1/2 = 2/4 = 4/8 | Tiga pita panjang sama; luas/panjang arsiran identik | SVG |
 | SD01-V04 | Tidak senilai | Dua pita panjang sama dengan arsiran berbeda secara jelas | SVG |
-| SD01-V05 | Membuat pecahan senilai | 2/5 menjadi 6/15 melalui pembagian tiap unit menjadi 3 | SVG/HTML |
+| SD01-V05 | Membuat pecahan senilai | 2/5 menjadi 8/20 melalui pembagian tiap unit menjadi 4 | SVG/HTML |
 | SD01-V06 | Garis bilangan | 1/2 dan 2/4 berada tepat di koordinat yang sama; skala konsisten | SVG |
 | SD01-V07 | Penyederhanaan | Representasi sebelum/sesudah dengan nilai sama | SVG |
 | SD01-V08 | Konteks pembuka | Kue/pita/benda sehari-hari tanpa angka yang tertanam | ImageGen/Canva |
@@ -620,12 +620,12 @@ flowchart TD
 
 ~~~mermaid
 flowchart TD
-  A["Tampilkan 2/5 dan target faktor ×3"] --> B["Murid mengisi pembilang baru"]
+  A["Tampilkan 2/5 dan target faktor ×4"] --> B["Murid mengisi pembilang baru"]
   B --> C["Murid mengisi penyebut baru"]
   C --> D{"Kedua komponen memakai faktor sama?"}
   D -- "Tidak" --> E["Feedback: faktor harus sama pada atas dan bawah"]
   E --> B
-  D -- "Ya" --> F["Tampilkan 6/15"]
+  D -- "Ya" --> F["Tampilkan 8/20"]
   F --> G["Tanya: mengapa nilainya tetap?"]
   G --> H{"Alasan menunjukkan faktor sama menjaga nilai?"}
   H -- "Tidak" --> I["Tampilkan model pita yang dibagi lebih kecil"]
@@ -984,7 +984,7 @@ S01 menggunakan tiga video mikro inti. Segmen visual/garis bilangan lain dapat b
 | Video ID kanonis | Alias storyboard lama | Tujuan | Durasi target | Checkpoint |
 |---|---|---|---:|---|
 | VID-S01-01 | VID-S03-01 | Makna pecahan senilai dan keseluruhan setara | 60–90 detik | Mengapa dua pita harus memiliki keseluruhan sama? |
-| VID-S01-02 | VID-S05-01 | Membuat pecahan senilai dengan faktor sama | 90–120 detik | Jika pembilang dikali 3, apa yang dilakukan pada penyebut dan mengapa? |
+| VID-S01-02 | VID-S05-01 | Membuat pecahan senilai dengan faktor sama | 90–120 detik | Jika pembilang dikali 4, apa yang dilakukan pada penyebut dan mengapa? |
 | VID-S01-03 | VID-S07-01 | Menyederhanakan dengan pembagi sama | 90–120 detik | Mengapa pembilang dan penyebut harus dibagi faktor yang sama? |
 
 **Naskah VID-S01-01**
@@ -1331,7 +1331,7 @@ Aturan scoring untuk PGK, termasuk partial credit, harus mengikuti pedoman resmi
 | SD01-V02 | Dua pita dengan keseluruhan sama | SD01-EQUAL-WHOLE, SD01-EQUIV-VISUAL | S01, FT-02 | Panjang total identik; partisi sama besar di masing-masing pita; arsiran menunjukkan nilai yang sama | Brief ada; aset belum diproduksi |
 | SD01-V03 | Tiga pita pecahan senilai | SD01-EQUIV-VISUAL | ACT-VIS-01, FT-03 | Panjang total identik; representasi 1/2, 2/4, 4/8; arsir sejajar | Brief ada; aset belum diproduksi |
 | SD01-V04 | Pita pembanding tidak senilai | SD01-EQUIV-VISUAL | ACT-VIS-01 | Perbedaan arsiran jelas; keseluruhan tetap sama | Brief ada; aset belum diproduksi |
-| SD01-V05 | Model pembentukan pecahan senilai | SD01-EQUIV-RULE | S01, ACT-RULE-01 | Ilustrasi 2/5 menjadi 6/15 melalui pembagian tiap unit menjadi tiga; jangan mengubah nilai total | Brief ada; aset belum diproduksi |
+| SD01-V05 | Model pembentukan pecahan senilai | SD01-EQUIV-RULE | S01, ACT-RULE-01 | Ilustrasi 2/5 menjadi 8/20 melalui pembagian tiap unit menjadi empat; jangan mengubah nilai total | Brief ada; aset belum diproduksi |
 | SD01-V06 | Garis bilangan 0–1 | SD01-EQUIV-NUMBERLINE | ACT-NL-01, FT-04 | Interval sama; posisi 2/5 dan 4/10 tepat pada koordinat 0,4; label terbaca | Brief ada; aset belum diproduksi |
 | SD01-V07 | Sebelum/sesudah penyederhanaan | SD01-SIMPLIFY | ACT-SIMP-01 | Representasi mempertahankan nilai; notasi sesuai contoh | Brief ada; aset belum diproduksi |
 | SD01-V08 | Ilustrasi konteks dekoratif | Pendukung konteks | Pembuka saja | Tanpa angka/partisi presisi; tidak menjadi sumber data matematis | Brief ada; aset belum diproduksi |
