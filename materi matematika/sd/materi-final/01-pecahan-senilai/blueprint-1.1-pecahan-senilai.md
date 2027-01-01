@@ -493,37 +493,127 @@ Setiap latihan soal wajib memiliki spesifikasi presisi jawaban DAN presisi timin
 
 Jangan memberi label mastery hanya berdasarkan waktu cepat. Jangan pula menganggap target waktu sebagai benchmark empiris sebelum pilot dan kalibrasi.
 
-## 15. Traceability item — register wajib
+## 15. Traceability item — matriks terintegrasi per item
 
-Setiap item harus memiliki satu baris traceability tersendiri; rentang ID tidak menggantikan pencatatan per item. Kolom wajib: item_id; session_id; source_reference; primary_skill_id; prerequisite_id atau N/A beralasan; asset_id atau none beralasan; format; cognitive_level; scoring_spec; key/rubric_version; error_code; evidence_fields; accuracy_criterion; timing_mode; target_time_sec; timing_start_stop_rule; timing_calibration_status; provenance; review_status; novelty_check.
+Matriks ini berada di blueprint yang sama agar spesifikasi item, evidence, dan timing tidak terpisah dari keputusan pedagogis. Setiap item aktif dicatat satu per satu; rentang ID tidak dipakai sebagai pengganti baris individual. Matriks mencakup **74 item** yang terdaftar pada §§5–12.
 
-**Tabel di bawah hanya ringkasan cakupan item, bukan register traceability final per item.** Register per item yang mengisi seluruh kolom wajib — termasuk target timing individual — masih harus dilengkapi dan diaudit. Item tidak boleh dinyatakan siap sampai register per item lengkap.
+### 15.1 Aturan pengisian field yang berlaku untuk setiap baris
 
-| Item ID/rentang | Sesi | Primary Skill | Prerequisite ID | Asset | Scoring spec | Review status |
-|---|---|---|---|---|---|---|
-| PRE-01A, PRE-02A | S00 | FRAC-MEANING | SD01-PRE-MEANING | V01/none | Kunci terstruktur | Draft |
-| PRE-01B, PRE-02B | S00 | EQUAL-WHOLE | SD01-PRE-EQUAL-WHOLE | V04 | Kunci/rubrik konten | Draft |
-| PROBE-NUM-01A/B | S00 | EQUIV-RULE | SD01-PRE-MULT | none | Kunci terstruktur | Draft |
-| PROBE-NUM-02A/B | S00 | SIMPLIFY | SD01-PRE-DIV | none | Kunci terstruktur | Draft |
-| SP1-CF/TEACH/RT-MEAN | SP1 | FRAC-MEANING | SD01-PRE-MEANING | V01 | Kunci/rubrik konten | Draft |
-| SP1-CF/TEACH/RT-WHOLE | SP1 | EQUAL-WHOLE | SD01-PRE-EQUAL-WHOLE | V04/V09 | Kunci/rubrik konten | Draft |
-| SP2-TEACH/RT-M | SP2 | EQUIV-RULE | SD01-PRE-MULT | none | Kunci terstruktur | Draft |
-| SP2-TEACH/RT-D | SP2 | SIMPLIFY | SD01-PRE-DIV | none | Kunci terstruktur | Draft |
-| EX-W01–EX-W04 | S01 | VISUAL/RULE/SIMPLIFY/WHOLE | N/A | V02/V04/V05/V07 | Formative | Draft |
-| CP-01–CP-09 | S01 | Per §8.2 | N/A | Per §8.2 | Kunci/rubrik konten | Draft |
-| GATE-01A–H | S01 | Per §9.1 | N/A | V10/V04/V06 | Kunci/rubrik konten | Draft |
-| FT-01–FT-16 | S-FINAL | Per §10 | N/A | Per §10/§13 | Kunci/rubrik konten | Draft |
-| RT-MEAN-A/B | S-RETEST | FRAC-MEANING | SD01-PRE-MEANING | V01 | Kunci/rubrik konten | Draft |
-| RT-WHOLE-A/B | S-RETEST | EQUAL-WHOLE | SD01-PRE-EQUAL-WHOLE | V04/V09 | Kunci/rubrik konten | Draft |
-| RT-VIS-A/B | S-RETEST | EQUIV-VISUAL | N/A | V03 | Kunci/rubrik konten | Draft |
-| RT-NL-A/B | S-RETEST | EQUIV-NUMBERLINE | N/A | V06 | Kunci/rubrik konten | Draft |
-| RT-RULE-A/B | S-RETEST | EQUIV-RULE | N/A | V05 | Kunci/rubrik konten | Draft |
-| RT-SIMP-A/B | S-RETEST | SIMPLIFY | N/A | V07 | Kunci/rubrik konten | Draft |
-| RT-JUST-A/B | S-RETEST | EQUIV-JUSTIFY | N/A | none | Rubrik alasan | Draft |
-| RT-MODEL-A/B | S-RETEST | TKA-MODEL | N/A | none | Kunci/rubrik konten | Draft |
-| CTX-01–CTX-03 | S01/S02 | TKA-MODEL | N/A | V04/V09 | Kunci/rubrik konten | Draft |
+- **Source reference:** rujukan sesi dan subbagian pada kolom kedua adalah lokasi spesifikasi item/prompt/kunci dalam blueprint ini. Dokumen materi final `materi matematika/sd/materi-final/01-pecahan-senilai.md` menjadi sumber pendukung konsep dan contoh; item yang mengubah stimulus/angka tetap harus dinilai sebagai adaptasi blueprint, bukan diklaim kutipan langsung dari sumber.
+- **Provenance:** seluruh 74 item adalah rancangan konten internal SD-01 pada blueprint v1.1. Tidak ada klaim bahwa item berasal dari bank soal resmi TKA. Status provenance per item: `INTERNAL_BLUEPRINT_DESIGN`.
+- **Review status:** seluruh item `DRAFT — NOT INDEPENDENTLY REVIEWED`. Label level kognitif di bawah bersifat pemetaan editorial awal; `NOT_MAPPED` berarti item diagnostik prasyarat dan bukan klaim level kognitif TKA.
+- **Novelty check:** `NOT_VERIFIED` untuk seluruh item sampai auditor membandingkan prompt, stimulus, angka, struktur penalaran, dan representasi terhadap materi sumber lengkap serta seluruh item lain dalam paket. ID berbeda saja tidak membuktikan novelty.
+- **Rubric/key version:** versi konten yang dirujuk adalah blueprint `SD01-BP-1.1`. Kunci objektif mengacu pada kunci di bagian sumber; respons terbuka memakai rubrik konten §§10.2 dan 14.1. Rubrik belum mempunyai versi artefak terpisah; jangan mengarang versi rubrik independen.
+- **Evidence fields:** untuk semua item minimal `item_id, item_version, response, correctness, scoring_basis`; tambahkan `model_or_working, rationale, representation` jika prompt meminta proses/alasan/visual. Ini adalah spesifikasi bukti konten, bukan skema event atau API LMS.
+- **Timing start/stop:** untuk semua item, mulai ketika prompt dan stimulus lengkap sudah tampil dan item siap dikerjakan; waktu membaca termasuk. Berhenti ketika jawaban final dikirim atau manipulasi interaktif final dikonfirmasi. Tidak ada pause/resume atau aturan runtime yang ditetapkan di sini.
+- **Target time:** `target_time_sec = NOT_CALIBRATED` untuk setiap item. Tidak ditetapkan angka perkiraan tanpa klasifikasi kesulitan dan dasar kalibrasi item. Ini bukan berarti item bebas timing; artinya target numeriknya belum boleh diklaim.
+- **Timing calibration:** seluruh item `NOT_PILOTED / NOT_CALIBRATED`. Target hanya dapat ditetapkan setelah review item, klasifikasi kesulitan internal sesuai `acuan-tka-mat.md` §6, dan uji coba yang memadai. Jangan memakai benchmark 60/90/120 detik secara otomatis tanpa penetapan difficulty per item.
+- **Timing mode:** S00, SP1, SP2, worked examples, gate, dan retest memakai `ACCURACY_FIRST`; checkpoint serta konteks latihan memakai `GUIDED_TIMING`; S-FINAL memakai `TKA_TIMED`. Perpindahan mode tidak mengubah kriteria ketepatan: jawaban salah tidak menjadi mastery karena cepat.
+- **Accuracy criterion:** kolom evidence/accuracy criterion menyatakan hasil/proses minimum per item. Jika item meminta alasan, model, atau langkah, jawaban akhir saja tidak cukup.
 
-Tabel ini registry minimum, bukan klaim seluruh field telah lolos review. Sebelum approval, setiap baris harus dilengkapi source_reference tepat ke dokumen sumber, cognitive_level, error_code, rubric_version, evidence_fields, provenance, dan novelty_check. Item tanpa field wajib tidak boleh masuk produksi.
+### 15.2 Kode kesalahan konten
+
+Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback; kode tidak menentukan status runtime LMS.
+
+| Kode | Makna |
+|---|---|
+| ERR-PARTITION | Salah membaca whole atau partisi yang harus sama besar |
+| ERR-NOTATION | Tertukar makna pembilang dan penyebut |
+| ERR-WHOLE-MISMATCH | Menganggap proporsi sama menjamin ukuran absolut sama, atau mengabaikan ukuran whole |
+| ERR-MULTIPLY | Kesalahan fakta/representasi perkalian prasyarat |
+| ERR-DIVIDE | Kesalahan fakta/representasi pembagian prasyarat |
+| ERR-EQUIVALENCE | Salah menentukan nilai pecahan yang setara |
+| ERR-FACTOR-MISMATCH | Menggunakan faktor berbeda pada pembilang dan penyebut |
+| ERR-REDUCTION-INCOMPLETE | Berhenti sebelum bentuk paling sederhana |
+| ERR-NUMBERLINE | Salah menempatkan atau menyamakan nilai pada garis bilangan |
+| ERR-JUSTIFICATION | Alasan/bukti tidak sah atau tidak cukup |
+| ERR-MODEL | Salah menetapkan hubungan pecahan dengan kuantitas konteks |
+| ERR-INSUFFICIENT-DATA | Menyimpulkan kuantitas absolut saat ukuran whole tidak tersedia |
+
+### 15.3 Matriks traceability individual
+
+| Item ID | Sesi / source reference | Skill / prerequisite | Asset | Format / scoring | Cognitive level* | Error code | Evidence / accuracy criterion | Timing mode |
+|---|---|---|---|---|---|---|---|---|
+| PRE-01A | S00 §5.1 | FRAC-MEANING / SD01-PRE-MEANING | V01 | pilih model; kunci | NOT_MAPPED | ERR-PARTITION | model whole tunggal; 3/5 benar | ACCURACY_FIRST |
+| PRE-02A | S00 §5.1 | FRAC-MEANING / SD01-PRE-MEANING | V01 | identifikasi + makna; kunci | NOT_MAPPED | ERR-NOTATION | pembilang 4 dan penyebut 7 dimaknai benar | ACCURACY_FIRST |
+| PRE-01B | S00 §5.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04 | uraian singkat; rubrik alasan | NOT_MAPPED | ERR-WHOLE-MISMATCH | menyatakan perlu ukuran whole untuk panjang absolut | ACCURACY_FIRST |
+| PRE-02B | S00 §5.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04 | pilihan + alasan; kunci/rubrik | NOT_MAPPED | ERR-WHOLE-MISMATCH | menyimpulkan bagian absolut pasti berbeda | ACCURACY_FIRST |
+| PROBE-NUM-01A | S00 §5.1 | EQUIV-RULE / SD01-PRE-MULT | none | hitung; kunci 28 | NOT_MAPPED | ERR-MULTIPLY | 7×4=28 | ACCURACY_FIRST |
+| PROBE-NUM-01B | S00 §5.1 | EQUIV-RULE / SD01-PRE-MULT | none | hitung; kunci 30 | NOT_MAPPED | ERR-MULTIPLY | 6×5=30 | ACCURACY_FIRST |
+| PROBE-NUM-02A | S00 §5.1 | SIMPLIFY / SD01-PRE-DIV | none | hitung; kunci 7 | NOT_MAPPED | ERR-DIVIDE | 42÷6=7 | ACCURACY_FIRST |
+| PROBE-NUM-02B | S00 §5.1 | SIMPLIFY / SD01-PRE-DIV | none | hitung; kunci 7 | NOT_MAPPED | ERR-DIVIDE | 56÷8=7 | ACCURACY_FIRST |
+| SP1-CF-MEAN-01 | SP1 §6.1 | FRAC-MEANING / SD01-PRE-MEANING | V01 | probe identifikasi; kunci | KNOWING | ERR-NOTATION | model 5/8 dan penjelasan benar | ACCURACY_FIRST |
+| SP1-CF-WHOLE-01 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04 | probe banding; kunci/alasan | APPLYING | ERR-WHOLE-MISMATCH | ukuran whole berbeda → bagian absolut berbeda | ACCURACY_FIRST |
+| SP1-TEACH-MEAN-01 | SP1 §6.1 | FRAC-MEANING / SD01-PRE-MEANING | V01 | identifikasi; kunci | KNOWING | ERR-NOTATION | 6 dipilih dari 11 bagian sama besar | ACCURACY_FIRST |
+| SP1-TEACH-WHOLE-01 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04 | hitung + banding; kunci/alasan | APPLYING | ERR-WHOLE-MISMATCH | 6 cm dan 10 cm; tidak menyamakan proporsi dengan panjang | ACCURACY_FIRST |
+| SP1-RT-MEAN-01 | SP1 §6.1 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; rubrik | APPLYING | ERR-NOTATION | model 3/8 dan interpretasi benar | ACCURACY_FIRST |
+| SP1-RT-WHOLE-01 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | konteks + hitung; kunci/alasan | APPLYING | ERR-WHOLE-MISMATCH | 6 L dan 10 L; kesimpulan pasti berbeda | ACCURACY_FIRST |
+| SP2-TEACH-M01 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | hitung/representasi; kunci | KNOWING | ERR-MULTIPLY | 9×4=36 dengan kelompok tepat | ACCURACY_FIRST |
+| SP2-TEACH-D01 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | hitung/representasi; kunci | KNOWING | ERR-DIVIDE | 36÷6=6 dan cek 6×6=36 | ACCURACY_FIRST |
+| SP2-RT-M01 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | array + hitung; kunci | KNOWING | ERR-MULTIPLY | 8×5=40 dan array merepresentasikan kelompok | ACCURACY_FIRST |
+| SP2-RT-D01 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | hitung + cek; kunci | KNOWING | ERR-DIVIDE | 48÷8=6 dan cek balik tepat | ACCURACY_FIRST |
+| EX-W01 | S01 §8.1 | EQUIV-VISUAL / N/A—core | V02 | worked example; kunci + feedback | APPLYING | ERR-EQUIVALENCE | arsiran 2/6 dan 1/3 sama pada whole sama | ACCURACY_FIRST |
+| EX-W02 | S01 §8.1 | EQUIV-RULE / N/A—core | V05 | worked example; proses + kunci | APPLYING | ERR-FACTOR-MISMATCH | 2/5×4/4=8/20; faktor sama | ACCURACY_FIRST |
+| EX-W03 | S01 §8.1 | SIMPLIFY / N/A—core | V07 | worked example; proses + kunci | APPLYING | ERR-REDUCTION-INCOMPLETE | 12/18=2/3 dan FPB(2,3)=1 | ACCURACY_FIRST |
+| EX-W04 | S01 §8.1 | EQUAL-WHOLE / N/A—core | V04 | worked example; kunci + feedback | APPLYING | ERR-WHOLE-MISMATCH | 7 cm vs 11 cm; pasti berbeda | ACCURACY_FIRST |
+| CP-01 | S01 §8.2 | FRAC-MEANING / N/A—core | V03 | pilih model; kunci | KNOWING | ERR-PARTITION | 4/7 dan semua partisi sama besar | GUIDED_TIMING |
+| CP-02 | S01 §8.2 | EQUIV-VISUAL / N/A—core | V02 | pilih + alasan; kunci | APPLYING | ERR-EQUIVALENCE | 2/8 dan 1/4 bernilai sama | GUIDED_TIMING |
+| CP-03 | S01 §8.2 | EQUIV-RULE / N/A—core | none | banding + faktor; kunci | APPLYING | ERR-FACTOR-MISMATCH | 3/7=9/21; faktor ×3 | GUIDED_TIMING |
+| CP-04 | S01 §8.2 | EQUIV-RULE / N/A—core | none | isian; kunci/proses | APPLYING | ERR-FACTOR-MISMATCH | 5/12=15/36; faktor ×3 | GUIDED_TIMING |
+| CP-05 | S01 §8.2 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; rubrik | APPLYING | ERR-NUMBERLINE | 3/8 dan 6/16 di titik sama | GUIDED_TIMING |
+| CP-06 | S01 §8.2 | SIMPLIFY / N/A—core | V07 | isian + proses; kunci | APPLYING | ERR-REDUCTION-INCOMPLETE | 15/25=3/5; FPB hasil 1 | GUIDED_TIMING |
+| CP-07 | S01 §8.2 | EQUIV-JUSTIFY / N/A—core | none | koreksi klaim + alasan; rubrik | REASONING | ERR-JUSTIFICATION | 3/8≠9/20; koreksi 9/24 dan alasan faktor | GUIDED_TIMING |
+| CP-08 | S01 §8.2 | TKA-MODEL / N/A—core | none | konteks terstruktur; kunci/proses | APPLYING | ERR-MODEL | 2/3×9 m=6 m | GUIDED_TIMING |
+| CP-09 | S01 §8.2 | EQUIV-JUSTIFY / N/A—core | none | pilih strategi + alasan; rubrik | REASONING | ERR-JUSTIFICATION | bukti 5/6=15/18 melalui faktor ×3/model ekuivalen | GUIDED_TIMING |
+| GATE-01A | S01 §9.1 | EQUIV-VISUAL / N/A—core | V10 | pilihan + alasan; kunci/rubrik | KNOWING | ERR-EQUIVALENCE | 3/6=1/2 dan alasan nilai/whole | ACCURACY_FIRST |
+| GATE-01B | S01 §9.1 | EQUIV-RULE / N/A—core | none | isian + alasan; kunci/rubrik | APPLYING | ERR-FACTOR-MISMATCH | 7/12=28/48; faktor ×4 | ACCURACY_FIRST |
+| GATE-01C | S01 §9.1 | SIMPLIFY / N/A—core | V07 | isian + alasan; kunci/rubrik | APPLYING | ERR-REDUCTION-INCOMPLETE | 18/24=3/4; FPB hasil 1 | ACCURACY_FIRST |
+| GATE-01D | S01 §9.1 | FRAC-MEANING / N/A—core | V01 | uraian; rubrik alasan | KNOWING | ERR-NOTATION | 5 dipilih dari 9 bagian sama besar | ACCURACY_FIRST |
+| GATE-01E | S01 §9.1 | EQUAL-WHOLE / N/A—core | V04 | perbandingan + alasan; rubrik | APPLYING | ERR-WHOLE-MISMATCH | whole berbeda dan proporsi sama → bagian absolut berbeda | ACCURACY_FIRST |
+| GATE-01F | S01 §9.1 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; rubrik | APPLYING | ERR-NUMBERLINE | 4/10=2/5 pada 0,4 | ACCURACY_FIRST |
+| GATE-01G | S01 §9.1 | EQUIV-JUSTIFY / N/A—core | none | evaluasi + bukti; rubrik | REASONING | ERR-JUSTIFICATION | 4/6=6/9=2/3; bukti sah | ACCURACY_FIRST |
+| GATE-01H | S01 §9.1 | TKA-MODEL / N/A—core | V09 | evaluasi kecukupan data; rubrik | REASONING | ERR-INSUFFICIENT-DATA | tanpa kapasitas total, volume tidak dapat ditentukan | ACCURACY_FIRST |
+| FT-01 | S-FINAL §10 | FRAC-MEANING / N/A—core | V01 | respons terstruktur; kunci | KNOWING | ERR-NOTATION | 4/7; makna penyebut tepat | TKA_TIMED |
+| FT-02 | S-FINAL §10 | EQUIV-VISUAL / N/A—core | V10 | pilihan ganda; kunci | KNOWING | ERR-EQUIVALENCE | memilih 6/8 | TKA_TIMED |
+| FT-03 | S-FINAL §10 | EQUIV-VISUAL / N/A—core | V10 | pilihan + alasan; kunci/rubrik | KNOWING | ERR-EQUIVALENCE | memilih 2/3 dan alasan sah | TKA_TIMED |
+| FT-04 | S-FINAL §10 | EQUIV-NUMBERLINE / N/A—core | V06 | interaktif + alasan; rubrik | APPLYING | ERR-NUMBERLINE | 5/10 dan 1/2 pada 0,5 | TKA_TIMED |
+| FT-05 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian + proses; kunci | APPLYING | ERR-FACTOR-MISMATCH | 7/10=35/50; faktor ×5 | TKA_TIMED |
+| FT-06 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian + proses; kunci | APPLYING | ERR-FACTOR-MISMATCH | 5/11=20/44; faktor ×4 | TKA_TIMED |
+| FT-07 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian + alasan; kunci | APPLYING | ERR-REDUCTION-INCOMPLETE | 21/28=3/4; bagi 7 dan FPB 1 | TKA_TIMED |
+| FT-08 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | pilihan + alasan; kunci | APPLYING | ERR-REDUCTION-INCOMPLETE | 16/24=2/3; bagi 8 dan FPB 1 | TKA_TIMED |
+| FT-09 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian singkat; rubrik | REASONING | ERR-JUSTIFICATION | menilai klaim 4/10=8/20 dan faktor ×2 | TKA_TIMED |
+| FT-10 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian terstruktur; rubrik | REASONING | ERR-JUSTIFICATION | membuktikan 5/14≠10/21 dengan perkalian silang | TKA_TIMED |
+| FT-11 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V04 | pilihan + alasan; kunci/rubrik | APPLYING | ERR-WHOLE-MISMATCH | 18/3=6 cm; 30/3=10 cm; pasti berbeda | TKA_TIMED |
+| FT-12 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V09 | pilihan + alasan; kunci/rubrik | REASONING | ERR-INSUFFICIENT-DATA | kapasitas tidak diketahui → volume tidak dapat ditentukan | TKA_TIMED |
+| FT-13 | S-FINAL §10 | TKA-MODEL / N/A—core | none | konteks terstruktur; kunci/proses | APPLYING | ERR-MODEL | 7/9×45=35 m; model tepat | TKA_TIMED |
+| FT-14 | S-FINAL §10 | EQUIV-RULE / N/A—core | V08 | klasifikasi + alasan; rubrik | APPLYING | ERR-FACTOR-MISMATCH | ketiga kartu senilai; faktor 2 dan 3 konsisten | TKA_TIMED |
+| FT-15 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | pilih strategi + proses; rubrik | APPLYING | ERR-JUSTIFICATION | 5/13=15/39; strategi faktor 3 atau sederhanakan dengan 3 | TKA_TIMED |
+| FT-16 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | evaluasi klaim + contoh; rubrik | REASONING | ERR-JUSTIFICATION | bantahan sah 4/9=8/18 | TKA_TIMED |
+| RT-MEAN-A | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; rubrik | KNOWING | ERR-NOTATION | model 5/9 dan interpretasi benar | ACCURACY_FIRST |
+| RT-MEAN-B | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; rubrik | KNOWING | ERR-NOTATION | model 3/8 dan interpretasi benar | ACCURACY_FIRST |
+| RT-WHOLE-A | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + banding; rubrik | APPLYING | ERR-WHOLE-MISMATCH | 5 cm vs 8 cm; pasti berbeda | ACCURACY_FIRST |
+| RT-WHOLE-B | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + banding; rubrik | APPLYING | ERR-WHOLE-MISMATCH | 14 L vs 24 L; pasti berbeda | ACCURACY_FIRST |
+| RT-VIS-A | S-RETEST §11 | EQUIV-VISUAL / N/A—core | V03 | identifikasi + alasan; rubrik | APPLYING | ERR-EQUIVALENCE | 3/9=1/3 pada grid baru | ACCURACY_FIRST |
+| RT-VIS-B | S-RETEST §11 | EQUIV-VISUAL / N/A—core | V03 | identifikasi + alasan; rubrik | APPLYING | ERR-EQUIVALENCE | 4/12=1/3 pada susunan titik baru | ACCURACY_FIRST |
+| RT-NL-A | S-RETEST §11 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; rubrik | APPLYING | ERR-NUMBERLINE | 3/8 dan 6/16 di titik sama | ACCURACY_FIRST |
+| RT-NL-B | S-RETEST §11 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; rubrik | APPLYING | ERR-NUMBERLINE | 7/16 dan 14/32 di titik sama | ACCURACY_FIRST |
+| RT-RULE-A | S-RETEST §11 | EQUIV-RULE / N/A—core | V05 | isian + proses; kunci | APPLYING | ERR-FACTOR-MISMATCH | 5/9=20/36; faktor ×4 | ACCURACY_FIRST |
+| RT-RULE-B | S-RETEST §11 | EQUIV-RULE / N/A—core | V05 | isian + proses; kunci | APPLYING | ERR-FACTOR-MISMATCH | 4/11=12/33; faktor ×3 | ACCURACY_FIRST |
+| RT-SIMP-A | S-RETEST §11 | SIMPLIFY / N/A—core | V07 | isian + proses; kunci | APPLYING | ERR-REDUCTION-INCOMPLETE | 18/30=3/5; FPB hasil 1 | ACCURACY_FIRST |
+| RT-SIMP-B | S-RETEST §11 | SIMPLIFY / N/A—core | V07 | isian + proses; kunci | APPLYING | ERR-REDUCTION-INCOMPLETE | 24/32=3/4; FPB hasil 1 | ACCURACY_FIRST |
+| RT-JUST-A | S-RETEST §11 | EQUIV-JUSTIFY / N/A—core | none | uraian + bukti; rubrik | REASONING | ERR-JUSTIFICATION | 6/10=9/15 dan alasan valid | ACCURACY_FIRST |
+| RT-JUST-B | S-RETEST §11 | EQUIV-JUSTIFY / N/A—core | none | uraian + bukti; rubrik | REASONING | ERR-JUSTIFICATION | 5/16=15/48 dan alasan valid | ACCURACY_FIRST |
+| RT-MODEL-A | S-RETEST §11 | TKA-MODEL / N/A—core | none | konteks terstruktur; kunci/rubrik | APPLYING | ERR-MODEL | 3/5×25 m=15 m; model tepat | ACCURACY_FIRST |
+| RT-MODEL-B | S-RETEST §11 | TKA-MODEL / N/A—core | none | konteks terstruktur; kunci/rubrik | APPLYING | ERR-MODEL | 2/3×27 L=18 L; model tepat | ACCURACY_FIRST |
+| CTX-01 | S01 §12 | EQUAL-WHOLE / N/A—core | V09 | evaluasi kecukupan data; rubrik | REASONING | ERR-INSUFFICIENT-DATA | tanpa ukuran whole, panjang absolut tidak dapat ditentukan | GUIDED_TIMING |
+| CTX-02 | S01 §12 | EQUAL-WHOLE / N/A—core | V04/V09 | konteks + hitung; kunci/rubrik | APPLYING | ERR-WHOLE-MISMATCH | 10 cm dan 16 cm; pasti berbeda | GUIDED_TIMING |
+| CTX-03 | S01 §12 | EQUIV-JUSTIFY / N/A—core | none | banding + alasan; rubrik | APPLYING | ERR-EQUIVALENCE | 2/5 m=8/20 m; panjang sama | GUIDED_TIMING |
+
+*Level kognitif adalah pemetaan awal, bukan klasifikasi resmi atau hasil review independen. `NOT_MAPPED` digunakan untuk probe prasyarat S00 yang tidak dimaksudkan sebagai item TKA.*
+
+### 15.4 Batas closure
+
+Matriks ini menutup gap dokumentasi berupa pencatatan individual ID, rujukan, skill/prerequisite, aset, format/scoring, error code, evidence, accuracy criterion, dan timing mode untuk seluruh item yang tercantum. Matriks **tidak** menutup review independen, verifikasi novelty, review ahli atas level kognitif, penetapan target waktu numerik, pilot/kalibrasi, atau approval pemilik. Item tidak boleh dinyatakan siap produksi hanya karena seluruh baris sudah terisi.
 
 ## 16. Timing, calibration, TKA, dan batas verifikasi
 
