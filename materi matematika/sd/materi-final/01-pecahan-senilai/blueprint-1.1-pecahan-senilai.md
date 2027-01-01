@@ -221,7 +221,7 @@ flowchart TD
 |---|---|---|---|---|
 | PRE-01A | SD01-PRE-MEANING | SD01-FRAC-MEANING | Pilih model 3/5 dari lima bagian sama besar; satu opsi memiliki partisi tidak sama | Tiga dari lima bagian sama besar pada satu whole |
 | PRE-02A | SD01-PRE-MEANING | SD01-FRAC-MEANING | Pada representasi baru 4/7, identifikasi pembilang dan penyebut beserta maknanya | Pembilang 4 = bagian dipilih; penyebut 7 = seluruh bagian sama besar |
-| PRE-01B | SD01-PRE-EQUAL-WHOLE | SD01-EQUAL-WHOLE | Dua gambar memiliki ukuran whole berbeda; jelaskan syarat membandingkan panjang arsiran | Harus mengetahui ukuran whole; proporsi saja tidak memberi panjang absolut |
+| PRE-01B | SD01-PRE-EQUAL-WHOLE | SD01-EQUAL-WHOLE | Dua gambar memiliki ukuran whole yang tidak dicantumkan; jelaskan apakah panjang arsiran dapat dibandingkan dari proporsi saja | Tidak dapat ditentukan; ukuran whole diperlukan untuk menghitung panjang absolut |
 | PRE-02B | SD01-PRE-EQUAL-WHOLE | SD01-EQUAL-WHOLE | Dua whole secara eksplisit berbeda ukuran; masing-masing 1/2 diarsir. Apakah panjang arsiran pasti sama? | Pasti berbeda; whole yang lebih besar memiliki setengah yang lebih panjang |
 | PROBE-NUM-01A | SD01-PRE-MULT | SD01-EQUIV-RULE | Hitung 7 × 4 | 28 |
 | PROBE-NUM-01B | SD01-PRE-MULT | SD01-EQUIV-RULE | Hitung 6 × 5 | 30 |
@@ -370,7 +370,7 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | FT-09 | EQUIV-JUSTIFY | REASONING | Murid menyatakan 4/10 = 8/20 karena atas dan bawah dikali 2. Nilai klaim | Uraian singkat | Klaim benar; transformasi faktor sama |
 | FT-10 | EQUIV-JUSTIFY | REASONING | Apakah 5/14 dan 10/21 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 5×21 ≠ 14×10 |
 | FT-11 | EQUAL-WHOLE | APPLYING | Dua papan panjang 18 cm dan 30 cm. Masing-masing 1/3 ditandai. Apakah panjang tanda pasti sama? | PG + alasan | Pasti berbeda: 6 cm dan 10 cm |
-| FT-12 | EQUAL-WHOLE | REASONING | Dua tangki berbeda kapasitas, masing-masing terisi 5/11. Kapasitas tidak dicantumkan. Apakah volume air sama? | PG + alasan | Tidak dapat ditentukan; perlu kapasitas total |
+| FT-12 | EQUAL-WHOLE | REASONING | Dua tangki berbeda kapasitas, masing-masing terisi 5/11. Kapasitas tidak dicantumkan. Apakah volume air sama? | PG + alasan | Tidak; volume pasti berbeda karena proporsi sama pada kapasitas berbeda. Kapasitas total diperlukan untuk menghitung volume eksak |
 | FT-13 | TKA-MODEL | APPLYING | Pita 45 m dipakai 7/9. Tentukan panjang yang dipakai dan tunjukkan model | Konteks terstruktur | 35 m; 7/9 × 45 |
 | FT-14 | EQUIV-RULE | APPLYING | Tiga kartu pecahan 7/13, 14/26, 21/39 dalam pola titik pada grid baru; pilih kartu bernilai sama dan jelaskan faktor | Klasifikasi + alasan | Ketiganya senilai; 14/26 = 7/13 ×2; 21/39 = 7/13 ×3 |
 | FT-15 | EQUIV-JUSTIFY | APPLYING | Diberi 5/13 dan 15/39 pada papan skor; pilih strategi efisien untuk membuktikan kesetaraan dan tunjukkan | Strategi + proses | Kalikan pembilang/penyebut 5/13 dengan 3 atau sederhanakan 15/39 dengan 3 |
@@ -536,7 +536,7 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 |---|---|---|---|---|---|---|---|---|
 | PRE-01A | S00 §5.1 | FRAC-MEANING / SD01-PRE-MEANING | V01 | pilih model; kunci | NOT_MAPPED | ERR-PARTITION | model whole tunggal; 3/5 benar | ACCURACY_FIRST |
 | PRE-02A | S00 §5.1 | FRAC-MEANING / SD01-PRE-MEANING | V01 | identifikasi + makna; kunci | NOT_MAPPED | ERR-NOTATION | pembilang 4 dan penyebut 7 dimaknai benar | ACCURACY_FIRST |
-| PRE-01B | S00 §5.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04 | uraian singkat; rubrik alasan | NOT_MAPPED | ERR-WHOLE-MISMATCH | menyatakan perlu ukuran whole untuk panjang absolut | ACCURACY_FIRST |
+| PRE-01B | S00 §5.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04 | uraian singkat; RUBRIC_REVIEW | NOT_MAPPED | ERR-INSUFFICIENT-DATA | ukuran whole tidak diberikan → panjang absolut tidak dapat ditentukan | ACCURACY_FIRST |
 | PRE-02B | S00 §5.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04 | pilihan + alasan; kunci/rubrik | NOT_MAPPED | ERR-WHOLE-MISMATCH | menyimpulkan bagian absolut pasti berbeda | ACCURACY_FIRST |
 | PROBE-NUM-01A | S00 §5.1 | EQUIV-RULE / SD01-PRE-MULT | none | hitung; kunci 28 | NOT_MAPPED | ERR-MULTIPLY | 7×4=28 | ACCURACY_FIRST |
 | PROBE-NUM-01B | S00 §5.1 | EQUIV-RULE / SD01-PRE-MULT | none | hitung; kunci 30 | NOT_MAPPED | ERR-MULTIPLY | 6×5=30 | ACCURACY_FIRST |
@@ -584,7 +584,7 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | FT-09 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian singkat; rubrik | REASONING | ERR-JUSTIFICATION | menilai klaim 4/10=8/20 dan faktor ×2 | TKA_TIMED |
 | FT-10 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian terstruktur; rubrik | REASONING | ERR-JUSTIFICATION | membuktikan 5/14≠10/21 dengan perkalian silang | TKA_TIMED |
 | FT-11 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V04 | pilihan + alasan; kunci/rubrik | APPLYING | ERR-WHOLE-MISMATCH | 18/3=6 cm; 30/3=10 cm; pasti berbeda | TKA_TIMED |
-| FT-12 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V09 | pilihan + alasan; kunci/rubrik | REASONING | ERR-INSUFFICIENT-DATA | kapasitas tidak diketahui → volume tidak dapat ditentukan | TKA_TIMED |
+| FT-12 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V09 | PG + alasan; RUBRIC_REVIEW | REASONING | ERR-WHOLE-MISMATCH | kapasitas berbeda dan proporsi sama → volume pasti berbeda; nilai eksak perlu kapasitas | TKA_TIMED |
 | FT-13 | S-FINAL §10 | TKA-MODEL / N/A—core | none | konteks terstruktur; kunci/proses | APPLYING | ERR-MODEL | 7/9×45=35 m; model tepat | TKA_TIMED |
 | FT-14 | S-FINAL §10 | EQUIV-RULE / N/A—core | V08 | klasifikasi + alasan; rubrik | APPLYING | ERR-FACTOR-MISMATCH | ketiga kartu senilai; faktor 2 dan 3 konsisten | TKA_TIMED |
 | FT-15 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | pilih strategi + proses; rubrik | APPLYING | ERR-JUSTIFICATION | 5/13=15/39; strategi faktor 3 atau sederhanakan dengan 3 | TKA_TIMED |
