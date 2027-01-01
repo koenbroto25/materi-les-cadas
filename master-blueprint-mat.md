@@ -507,7 +507,7 @@ Blueprint belum siap diajukan approval bila:
 
 ---
 
-## 16. Klarifikasi standar setelah audit independen — 1 Januari 2027
+## 17. Klarifikasi standar setelah audit independen — 1 Januari 2027
 
 Bagian ini mengklarifikasi aturan lintas bab dan mengesampingkan interpretasi yang bertentangan pada versi sebelumnya.
 
