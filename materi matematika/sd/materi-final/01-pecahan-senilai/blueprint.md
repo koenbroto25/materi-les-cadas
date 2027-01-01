@@ -1101,18 +1101,18 @@ Setiap Activity ID wajib memiliki variasi soal, kunci, alternatif jawaban, error
 
 S-FINAL berisi 10 butir baru, tidak menyalin contoh/checkpoint secara persis. Seluruh item perlu telaah guru dan verifikasi kunci sebelum digunakan.
 
-| Item | Target skill | Tugas baru | Kunci/indikator |
+| Item | Target skill | Prompt dan stimulus yang harus ditampilkan | Kunci/indikator |
 |---|---|---|---|
-| FT-01 | FRAC-MEANING, EQUAL-WHOLE | Pilih representasi 2/3 dari tiga gambar dengan keseluruhan sama | 3 bagian sama besar, 2 diarsir |
-| FT-02 | EQUAL-WHOLE, EQUIV-VISUAL | Dua pita tidak sama panjang; jelaskan mengapa jumlah arsiran saja tidak cukup | Keseluruhan/unit pembanding harus setara |
-| FT-03 | EQUIV-VISUAL | Pasangkan 3/6 dengan representasi pita senilai | 3/6 = 1/2 |
-| FT-04 | EQUIV-NUMBERLINE | Tempatkan 2/5 dan 4/10 pada garis 0–1 | Kedua marker pada titik yang sama (2/5 = 4/10); tidak perlu memperkenalkan notasi desimal |
-| FT-05 | EQUIV-RULE | Buat pecahan senilai 3/7 dengan penyebut 28 | 12/28; faktor 4 |
-| FT-06 | EQUIV-RULE | Lengkapi 4/9 = ?/27 dan jelaskan faktor | 12; faktor 3 |
-| FT-07 | SIMPLIFY | Sederhanakan 18/24 dan tunjukkan faktor | 3/4; bagi 6 |
-| FT-08 | SIMPLIFY | Sederhanakan 21/35 dan periksa balik | 3/5; bagi 7; 3/5 × 7/7 = 21/35 |
-| FT-09 | EQUIV-JUSTIFY | Koreksi “3/8 = 3/16 karena penyebut dikali 2” | Salah; hasil yang benar 6/16 |
-| FT-10 | EQUIV-JUSTIFY/transfer | Uji klaim tambah 2 pada pembilang dan penyebut dengan 1/2 | 3/4 tidak senilai dengan 1/2 |
+| FT-01 | FRAC-MEANING, EQUAL-WHOLE | “Pilih gambar yang menunjukkan 2/3.” Opsi A: satu batang dibagi 3 bagian sama besar, 2 diarsir. Opsi B: 3 bagian tidak sama besar, 2 diarsir. Opsi C: 4 bagian sama besar, 2 diarsir. | A; penyebut menunjukkan 3 bagian sama besar dan pembilang 2 bagian dipilih. |
+| FT-02 | EQUAL-WHOLE, EQUIV-VISUAL | “Dua pita sama panjang. Pita A dibagi 6 bagian sama besar dan 2 diarsir. Pita B dibagi 9 bagian sama besar dan 3 diarsir. Apakah pecahannya senilai? Jelaskan.” | Ya; 2/6 = 1/3 dan 3/9 = 1/3. Keseluruhan sama panjang dan bagian sama besar. |
+| FT-03 | EQUIV-VISUAL | “Pilih model yang menunjukkan nilai sama dengan 3/6.” Tampilkan tiga pita sama panjang: A = 1 dari 2 bagian diarsir; B = 2 dari 5; C = 2 dari 3. | A; setengah pita sama dengan 3/6. |
+| FT-04 | EQUIV-NUMBERLINE | “Pada garis 0–1 yang dibagi menjadi 10 interval sama, tempatkan 2/5 dan 4/10. Apakah keduanya berada pada titik yang sama?” | Ya; keduanya di titik ke-4 dari 10 interval. |
+| FT-05 | EQUIV-RULE | “Buat pecahan senilai dengan 3/7 yang penyebutnya 28. Tuliskan faktor yang digunakan.” | 12/28; pembilang dan penyebut dikali 4. |
+| FT-06 | EQUIV-RULE | “Lengkapi 4/9 = □/27. Jelaskan bagaimana menentukan angka yang hilang.” | 12; penyebut dikali 3, pembilang juga dikali 3. |
+| FT-07 | SIMPLIFY | “Sederhanakan 18/24 sampai bentuk paling sederhana. Tunjukkan pembagi yang digunakan.” | 3/4; pembilang dan penyebut dibagi 6. |
+| FT-08 | SIMPLIFY | “Sederhanakan 21/35. Periksa jawabanmu dengan operasi balik.” | 3/5; bagi keduanya dengan 7; 3/5 × 7/7 = 21/35. |
+| FT-09 | EQUIV-JUSTIFY | “Raka menulis 3/8 = 3/16 karena penyebut dikali 2. Temukan kesalahannya dan perbaiki.” | Pembilang juga harus dikali 2; hasil benar 6/16. |
+| FT-10 | EQUIV-JUSTIFY/transfer | “Seseorang berkata: menambah 2 pada pembilang dan penyebut selalu mempertahankan nilai. Uji dengan 1/2 dan jelaskan.” | 1/2 menjadi 3/4, bukan pecahan senilai; operasi tambah bukan transformasi dengan faktor sama. |
 
 **Rubrik proses 0–2:** representasi/model; strategi/prosedur; alasan/pemeriksaan; final answer. Nilai 0 = salah/tidak ada, 1 = sebagian tepat, 2 = tepat dan lengkap. Komponen yang tidak relevan diberi N/A dengan alasan. Rubrik per item dapat menghilangkan komponen yang memang tidak diukur.
 
