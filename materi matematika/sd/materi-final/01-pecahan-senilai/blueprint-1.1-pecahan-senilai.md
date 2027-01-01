@@ -39,7 +39,7 @@ Keduanya wajib menjadi item yang berbeda. Jangan menggunakan kunci “tidak dapa
 
 | Jenjang/profil | Materi | Elemen/sub-elemen | TKA applicability | Pola/frekuensi kemunculan | Bukti kemunculan | Bentuk stimulus dan tuntutan kognitif | Catatan desain |
 |---|---|---|---|---|---|---|---|
-| SD/MI; profil yang dirujuk dalam acuan-tka-mat.md §2 (snapshot 2026; verifikasi normatif terbaru belum dilakukan) | Pecahan senilai, makna pecahan, penyederhanaan, representasi, dan konteks bagian dari kuantitas | Bilangan — bilangan rasional; submateri pecahan | in_scope untuk topik pecahan dalam acuan internal §4.1; status final menunggu pencocokan langsung dengan sumber normatif resmi | NOT VERIFIED — tidak ada klaim frekuensi/proporsi kemunculan | Rujukan internal: acuan-tka-mat.md §4.1; sumber resmi belum dibuka ulang untuk audit ini | Gambar/pita, garis bilangan, simbol, konteks kuantitas; knowing, applying, reasoning dipetakan per item secara provisional | Tabel menetapkan batas topik dan desain, bukan klaim statistik soal TKA atau jaminan bahwa setiap format muncul pada profil tahun tertentu. |
+| SD/MI; profil yang dirujuk dalam acuan-tka-mat.md §2 (snapshot 2026; verifikasi normatif terbaru belum dilakukan) | Pecahan senilai, makna pecahan, penyederhanaan, representasi, dan konteks bagian dari kuantitas | Bilangan — bilangan rasional; submateri pecahan | candidate in_scope berdasarkan acuan internal §4.1; status resmi tetap NOT VERIFIED sampai dicocokkan langsung dengan sumber normatif | NOT VERIFIED — tidak ada klaim frekuensi/proporsi kemunculan | Rujukan internal: acuan-tka-mat.md §4.1; sumber resmi belum dibuka ulang untuk audit ini | Gambar/pita, garis bilangan, simbol, konteks kuantitas; knowing, applying, reasoning dipetakan per item secara provisional | Tabel menetapkan batas topik dan desain, bukan klaim statistik soal TKA atau jaminan bahwa setiap format muncul pada profil tahun tertentu. |
 
 **Format respons dan alasan penggunaan:**
 
@@ -162,10 +162,16 @@ flowchart TD
 
 ```mermaid
 flowchart TD
-  A["Masuk SP1 karena gap makna/whole terkonfirmasi"] --> B["Probe konfirmasi sesuai skill"]
-  B --> C{"Gap masih tampak?"}
-  C -- "Tidak" --> D["Catat bukti konten; selesai SP1"]
-  C -- "Ya" --> E["Ajarkan makna, notasi, atau hubungan whole"]
+  A["Masuk SP1: GAP_CONFIRMED atau PROVISIONAL_GAP"] --> B{"Status awal?"}
+  B -- "PROVISIONAL_GAP" --> C["Probe konfirmasi baru sebelum pengajaran"]
+  B -- "GAP_CONFIRMED" --> E["Ajarkan makna, notasi, atau hubungan whole"]
+  C --> C1{"Probe CORRECT / PARTIAL / INCORRECT?"}
+  C1 -- "CORRECT" --> D["Catat STABLE; selesai SP1 untuk skill ini"]
+  C1 -- "PARTIAL" --> C2["Probe kedua dengan representasi berbeda"]
+  C1 -- "INCORRECT" --> E
+  C2 --> C3{"Bukti memenuhi rubrik?"}
+  C3 -- "Ya" --> D
+  C3 -- "Tidak" --> E
   E --> F["Latihan terbimbing dengan stimulus"]
   F --> G["Retest paralel: item baru"]
   G --> H{"Bukti konten memenuhi kriteria skill?"}
@@ -511,18 +517,18 @@ Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strate
 
 | Asset | Varian yang wajib disediakan sesuai item pemakai | Ukuran/resolusi dan status |
 |---|---|---|
-| V01 | PRE-01A: 3/5; PRE-02A: 4/7; SP1-CF-MEAN-01: 5/8; SP1-TEACH-MEAN-01: 6/11; SP1-RT-MEAN-01: 3/8; GATE-01D: 5/9; FT-01: 4/7; RT-MEAN-A: 4/11; RT-MEAN-B: 7/12. Setiap varian menampilkan satu whole dan partisi sama besar yang sesuai. | SVG responsif dengan viewBox scalable; ukuran tampilan akhir dan ketajaman belum diuji. Review varian: NOT REVIEWED. |
-| V02 | EX-W01: 2/6 vs 1/3; CP-02: 2/8 vs 1/4; kedua pasangan memakai whole sama. | SVG responsif; NOT REVIEWED. |
-| V03 | CP-01: tiga opsi—(a) 4 dari 7 partisi sama besar (benar), (b) 4 dari 7 bidang dengan partisi tidak sama besar (salah), (c) 3 dari 7 partisi sama besar (salah). RT-VIS-A: 3/9 vs 1/3; RT-VIS-B: 4/12 vs 1/3; grid baru dengan partisi sama besar. | SVG responsif; subvarian harus dibedakan dalam sumber desain; NOT REVIEWED. |
-| V04 | PRE-01B: ukuran whole tidak diberikan; PRE-02B: whole berbeda, masing-masing 1/2; SP1-CF-WHOLE-01: whole berbeda, masing-masing 1/3; SP1-TEACH-WHOLE-01: 12/20 cm, masing-masing 1/2; SP1-RT-WHOLE-01: 25/45 L, masing-masing 1/5; EX-W04: 14/22 cm, masing-masing 1/2; FT-11: 18/30 cm, masing-masing 1/3; GATE-01E: whole berbeda, masing-masing 2/3; RT-WHOLE-A: 28/44 cm, masing-masing 1/4; RT-WHOLE-B: 21/36 L, masing-masing 2/3; CTX-02: 15/24 cm, masing-masing 2/3. | Label ukuran whole dan hasil bagian harus tepat per varian; SVG responsif; NOT REVIEWED. |
-| V05 | EX-W02: 2/5 × 4/4 = 8/20; RT-RULE-A: 5/9 × 4/4 = 20/36; RT-RULE-B: 4/11 × 3/3 = 12/33. | SVG responsif atau tabel transformasi; NOT REVIEWED. |
-| V06 | CP-05: 3/8 dan 6/16; FT-04: 5/10 dan 1/2; GATE-01F: 4/10 dan 2/5; RT-NL-A: 7/20 dan 14/40 pada 0,35; RT-NL-B: 7/16 dan 14/32 pada 0,4375. | Garis 0–1 dengan skala dan tick konsisten; SVG responsif; NOT REVIEWED. |
-| V07 | EX-W03: 12/18 → 2/3; CP-06: 15/25 → 3/5; GATE-01C: 18/24 → 3/4; FT-07: 21/28 → 3/4; FT-08: 16/24 → 2/3; RT-SIMP-A: 18/30 → 3/5; RT-SIMP-B: 24/32 → 3/4. | SVG/tabel transformasi parametrik; setiap pecahan dan faktor harus sesuai item; NOT REVIEWED. |
-| V08 | FT-14: tiga kartu 7/13, 14/26, 21/39; semua setara, faktor ×2 dan ×3. | SVG responsif; NOT REVIEWED. |
-| V09 | GATE-01H: kapasitas total tidak diberikan; FT-12: kapasitas berbeda dan proporsi 5/11 sehingga volume pasti berbeda; CTX-01: ukuran whole tidak diberikan; CTX-02: 15/24 cm dan 2/3. | Diagram/tabel harus membedakan kasus ukuran tidak diketahui dan ukuran diketahui berbeda; SVG responsif; NOT REVIEWED. |
+| V01 | PRE-01A: 3/5; PRE-02A: 4/7; SP1-CF-MEAN-01: 5/8; SP1-TEACH-MEAN-01: 6/11; SP1-RT-MEAN-01: 3/8; GATE-01D: 5/9; FT-01: 4/7; RT-MEAN-A: 4/11; RT-MEAN-B: 7/12. Setiap varian menampilkan satu whole dan partisi sama besar yang sesuai. | SVG vector dengan viewBox minimum 960×540 dengan viewBox scalable; ukuran tampilan akhir dan ketajaman belum diuji. Review varian: NOT REVIEWED. |
+| V02 | EX-W01: 2/6 vs 1/3; CP-02: 2/8 vs 1/4; kedua pasangan memakai whole sama. | SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
+| V03 | CP-01: tiga opsi—(a) 4 dari 7 partisi sama besar (benar), (b) 4 dari 7 bidang dengan partisi tidak sama besar (salah), (c) 3 dari 7 partisi sama besar (salah). RT-VIS-A: 3/9 vs 1/3; RT-VIS-B: 4/12 vs 1/3; grid baru dengan partisi sama besar. | SVG vector dengan viewBox minimum 960×540; subvarian harus dibedakan dalam sumber desain; NOT REVIEWED. |
+| V04 | PRE-01B: ukuran whole tidak diberikan; PRE-02B: whole berbeda, masing-masing 1/2; SP1-CF-WHOLE-01: whole berbeda, masing-masing 1/3; SP1-TEACH-WHOLE-01: 12/20 cm, masing-masing 1/2; SP1-RT-WHOLE-01: 25/45 L, masing-masing 1/5; EX-W04: 14/22 cm, masing-masing 1/2; FT-11: 18/30 cm, masing-masing 1/3; GATE-01E: whole berbeda, masing-masing 2/3; RT-WHOLE-A: 28/44 cm, masing-masing 1/4; RT-WHOLE-B: 21/36 L, masing-masing 2/3; CTX-02: 15/24 cm, masing-masing 2/3. | Label ukuran whole dan hasil bagian harus tepat per varian; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
+| V05 | EX-W02: 2/5 × 4/4 = 8/20; RT-RULE-A: 5/9 × 4/4 = 20/36; RT-RULE-B: 4/11 × 3/3 = 12/33. | SVG vector dengan viewBox minimum 960×540 atau tabel transformasi; NOT REVIEWED. |
+| V06 | CP-05: 3/8 dan 6/16; FT-04: 5/10 dan 1/2; GATE-01F: 4/10 dan 2/5; RT-NL-A: 7/20 dan 14/40 pada 0,35; RT-NL-B: 7/16 dan 14/32 pada 0,4375. | Garis 0–1 dengan skala dan tick konsisten; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
+| V07 | EX-W03: 12/18 → 2/3; CP-06: 15/25 → 3/5; GATE-01C: 18/24 → 3/4; FT-07: 21/28 → 3/4; FT-08: 16/24 → 2/3; RT-SIMP-A: 18/30 → 3/5; RT-SIMP-B: 24/32 → 3/4. | SVG vector dengan viewBox minimum 960×540 atau tabel transformasi parametrik; setiap pecahan dan faktor harus sesuai item; NOT REVIEWED. |
+| V08 | FT-14: tiga kartu 7/13, 14/26, 21/39; semua setara, faktor ×2 dan ×3. | SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
+| V09 | GATE-01H: kapasitas total tidak diberikan; FT-12: kapasitas berbeda dan proporsi 5/11 sehingga volume pasti berbeda; CTX-01: ukuran whole tidak diberikan; CTX-02: 15/24 cm dan 2/3. | Diagram/tabel harus membedakan kasus ukuran tidak diketahui dan ukuran diketahui berbeda; SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
 | V10 | GATE-01A: opsi 1/2, 2/5, 2/3 untuk 3/6; FT-02: opsi 6/8, 6/10, 9/16 untuk 3/4; FT-03: opsi 2/3, 3/4, 4/5 untuk 6/9. | SVG/opsi teks; jangan gunakan varian opsi yang salah untuk item lain; NOT REVIEWED. |
 
-Semua aset harus memiliki viewBox scalable dan diuji pada ukuran layar target sebelum produksi. Resolusi/tampilan final, kontras, alt text, fokus, dan kecocokan setiap subvarian masih NOT VERIFIED; tidak boleh dianggap lulus hanya karena spesifikasi varian sudah ditulis.
+Semua aset SVG memakai viewBox minimum 960×540, dipertahankan proporsinya, dan harus tetap terbaca pada lebar tampilan 320 CSS px serta zoom 200%; uji pada ukuran layar target sebelum produksi. Resolusi/tampilan final, kontras, alt text, fokus, dan kecocokan setiap subvarian masih NOT VERIFIED; tidak boleh dianggap lulus hanya karena spesifikasi varian sudah ditulis.
 
 Setiap visual wajib memiliki alt text netral, deskripsi panjang, label semantik, alternatif nonvisual setara, dan urutan fokus. Drag bukan satu-satunya input; keyboard, tap, pembaca layar, kontras, caption/transkrip, reduced motion, dan status fokus diuji. Semua aset masih spesifikasi desain; aksesibilitas runtime NOT VERIFIED.
 
@@ -687,7 +693,7 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | RT-MODEL-B | S-RETEST §11 | TKA-MODEL / N/A—core | none | konteks terstruktur; RUBRIC_REVIEW; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 5/8×32 L=20 L; model tepat | ACCURACY_FIRST |
 | CTX-01 | S01 §12 | EQUAL-WHOLE / N/A—core | V09 | evaluasi kecukupan data; rubrik; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | tanpa ukuran whole, panjang absolut tidak dapat ditentukan | GUIDED_TIMING |
 | CTX-02 | S01 §12 | EQUAL-WHOLE / N/A—core | V04/V09 | konteks + hitung; kunci/rubrik; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 10 cm dan 16 cm; pasti berbeda | GUIDED_TIMING |
-| CTX-03 | S01 §12 | EQUIV-JUSTIFY / N/A—core | none | banding + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 2/5 m=8/20 m; panjang sama | GUIDED_TIMING |
+| CTX-03 | S01 §12 | EQUIV-JUSTIFY / N/A—core | none | banding + alasan; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 3/10 m=9/30 m; panjang sama | GUIDED_TIMING |
 
 *Level kognitif adalah pemetaan awal, bukan klasifikasi resmi atau hasil review independen. `NOT_MAPPED` digunakan untuk probe prasyarat S00 yang tidak dimaksudkan sebagai item TKA.*
 
