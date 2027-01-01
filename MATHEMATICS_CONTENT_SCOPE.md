@@ -11,7 +11,11 @@ This file is the working boundary for every future audit, revision, planning tas
 
 The repository develops precise, clear, implementable learning content for Les Cadas TKA preparation. The content is organized around TKA competencies, question types, reasoning demands, and performance needs — not a regular school-grade sequence.
 
-Do not infer a target grade or organize a topic as a grade-level regular tutoring unit unless the owner explicitly requests it.
+**Target for all SD materials: Grade 6 SD.** Use Grade 6 as the developmental, language, and cognitive-load reference for all SD TKA-preparation content. This does not turn the repository into a regular grade-by-grade tutoring sequence; do not ask the owner to select a target class again.
+
+## 1.1 Prerequisite content completeness
+
+Every prerequisite identified by a chapter blueprint must have its own learning material, worked examples, guided practice, feedback, and practice/retest items prepared in this repository. Prerequisite content must not be omitted merely because it may be conditionally displayed. The LMS alone decides whether and when prerequisite material is shown or assigned to a learner.
 
 ## 2. Teaching quality principles
 
