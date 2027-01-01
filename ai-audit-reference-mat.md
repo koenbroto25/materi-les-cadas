@@ -41,6 +41,24 @@ Untuk setiap audit bab, catat:
 
 Jika satu sumber penting tidak tersedia, tandai NOT VERIFIED atau NOT AUDITABLE sesuai dampaknya. Jangan mengisi gap dengan asumsi.
 
+### 2.1 Dua lapis audit dan batas pembuktian
+
+
+
+Pisahkan secara eksplisit dua jenis pemeriksaan:
+
+- **Audit internal/konsistensi dokumen:** memeriksa keselarasan antar dokumen, identitas sesi, routing, item, rubrik, flowchart, event, dan implementability berdasarkan artefak yang benar-benar disertakan.
+
+- **Verifikasi eksternal/provenance:** memeriksa klaim terhadap materi final, CP/kurikulum, regulasi, kerangka TKA, pedoman scoring, serta sumber resmi lain. Setiap klaim harus menyebut sumber, versi/tahun, halaman/bagian atau URL, tanggal akses, dan bagian yang benar-benar diverifikasi.
+
+
+
+Jika auditor hanya menerima tiga dokumen utama, hasilnya tidak boleh diklaim sebagai audit menyeluruh atas materi sumber atau regulasi. Klaim yang tidak dapat diverifikasi harus ditandai NOT VERIFIED/NOT AUDITABLE; auditor harus menyebut dokumen tambahan yang diperlukan. Jangan mengubah status NOT VERIFIED menjadi PASS hanya karena dokumen internal mengutip atau menyebut sumber tersebut.
+
+
+
+Untuk second opinion independen, reviewer menerima tiga dokumen primer dan prompt audit saja. Laporan internal/daftar temuan terdahulu tidak diberikan sebelum reviewer menyelesaikan penilaian mandiri agar tidak membiasakan reviewer pada temuan awal.
+
 ## 3. Gate A — integritas sumber dan matematika
 
 Periksa:
