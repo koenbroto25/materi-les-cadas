@@ -43,10 +43,11 @@ Keduanya wajib menjadi item yang berbeda. Jangan menggunakan kunci “tidak dapa
 
 **Rujukan normatif yang dibedakan fungsinya:**
 - Perka BSKAP No. 047/H/AN/2025, Kerangka Asesmen TKA SD/MI dan SMP/MTs: pecahan senilai melalui gambar dan simbol berada dalam cakupan Bilangan Rasional.
-- Keputusan Kepala BSKAP No. 046/H/KR/2025, CP Matematika Fase C: mencakup operasi perkalian/pembagian pecahan dengan bilangan asli. Ini menunjukkan kompetensi tersebut dapat menjadi bagian pengalaman belajar sebelumnya pada Fase C; bukan alasan otomatis menjadikannya tujuan inti bab Pecahan Senilai.
+- Keputusan Kepala BSKAP No. 046/H/KR/2025, CP Matematika Fase C: mencakup operasi perkalian/pembagian pecahan dengan bilangan asli. Siaran pers resmi Kemendikdasmen 23 Juni 2026 menyatakan perubahan CP melalui Keputusan Kepala BKPDM No. 020/2026 hanya menyentuh Agama dan Budi Pekerti; CP Matematika tetap mengacu pada 046/H/KR/2025. CP menunjukkan kompetensi yang dapat menjadi bagian pengalaman belajar Fase C, bukan bukti otomatis bahwa setiap siswa telah mempelajarinya atau alasan menjadikannya tujuan inti bab Pecahan Senilai.
+- Siaran pers resmi status perubahan CP 2026: https://www.kemendikdasmen.go.id/siaran-pers/15636-capaian-pembelajaran-baru-telah-terbit-yang-berubah-hanya-mata-pelajaran-agama-dan-budi-pekerti
 - Portal resmi TKA SD: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
 - Perka BSKAP 047/H/AN/2025: https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
-- CP Matematika 046/H/KR/2025: https://kurikulum.kemdikbud.go.id/file/cp/dasmen/046_H_KR_2025.pdf
+- CP Matematika 046/H/KR/2025: https://bpmpbabel.kemendikdasmen.go.id/PPID/wp-content/uploads/2025/07/KepKaBSKAP-046_2025-ttg-CP.pdf
 
 **Batas sumber:** verifikasi ini menetapkan hubungan antara kerangka asesmen dan CP, bukan frekuensi kemunculan soal. Profil pelaksanaan 2027, perubahan regulasi setelah sumber yang disebut, serta korpus frekuensi tidak diklaim telah diverifikasi.
 
@@ -398,7 +399,7 @@ Urutan konten:
 | EX-W03 | Sederhanakan 12/18: bagi keduanya dengan 6 → 2/3; FPB(2,3)=1 | Berhenti pada 6/9 | “6/9 masih dapat dibagi 3. Kesetaraan belum membuktikan paling sederhana.” |
 | EX-W04 | Dua pita berbeda panjang 14 cm dan 22 cm masing-masing 1/2 diarsir: 7 cm vs 11 cm | “Sama karena keduanya 1/2” | “Proporsi sama; ukuran whole berbeda. Hitung bagian absolut.” |
 
-Pengajaran pendukung/bridge pada segmen 5 — gunakan konteks pecahan dari kuantitas hanya jika pembagian whole menjadi bagian sama besar dan pengambilan beberapa bagian telah diajarkan sebelumnya. Contoh: 3/4 dari pita 28 m = 21 m (28÷4=7; 3×7=21). Hubungkan hasilnya kembali ke konstruk bab: 21 m dari 28 m adalah 21/28 dari keseluruhan, dan 21/28 = 3/4. Contoh ini hanya jembatan representasi dari konteks bagian-keseluruhan ke pecahan senilai; bukan tujuan baru atau bukti mastery operasi pecahan dari kuantitas. Jika riwayat pembelajaran operasi yang diperlukan tidak dapat diverifikasi, jangan menuntut perhitungan 28÷4 dan 3×7; gunakan model yang sudah diketahui atau hilangkan contoh kuantitatif tersebut. Three-Step: SIAPKAN (whole 28 m, 4 bagian sama besar, 3 bagian dipilih) → KERJAKAN (28÷4=7; 3×7=21) → SELESAIKAN (21/28=3/4; cek 4×7=28).
+Pengajaran pendukung/bridge pada segmen 5 — gunakan konteks pecahan dari kuantitas hanya jika pembagian whole menjadi bagian sama besar dan pengambilan beberapa bagian telah diajarkan sebelumnya. Contoh: 3/4 dari pita 28 cm = 21 cm (28÷4=7; 3×7=21). Hubungkan hasilnya kembali ke konstruk bab: 21 cm dari 28 cm adalah 21/28 dari keseluruhan, dan 21/28 = 3/4. Contoh ini hanya jembatan representasi dari konteks bagian-keseluruhan ke pecahan senilai; bukan tujuan baru atau bukti mastery operasi pecahan dari kuantitas. Jika riwayat pembelajaran operasi yang diperlukan tidak dapat diverifikasi, jangan menuntut perhitungan 28÷4 dan 3×7; gunakan model yang sudah diketahui atau hilangkan contoh kuantitatif tersebut. Three-Step: SIAPKAN (whole 28 cm, 4 bagian sama besar, 3 bagian dipilih) → KERJAKAN (28÷4=7; 3×7=21) → SELESAIKAN (21/28=3/4; cek 4×7=28).
 
 Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedback, hint alternatif, dan titik fading. Tabel ini spesifikasi naskah, bukan bukti media telah dibuat.
 
@@ -413,7 +414,7 @@ Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedb
 | CP-05 | Tempatkan 3/8 dan 6/16 pada garis 0–1 | Titik sama |
 | CP-06 | Sederhanakan 15/25 sampai paling sederhana | 3/5; bagi dengan 5; FPB(3,5)=1 |
 | CP-07 | Koreksi klaim 3/8 = 9/20 | Tidak senilai; faktor tidak sama; benar 9/24 |
-| CP-08 | Pita 9 m; bagian sepanjang 6 m ditandai. Tuliskan bagian sebagai pecahan dari seluruh pita, sederhanakan, dan jelaskan kesetaraannya dengan 2/3. | 6/9 = 2/3; konstruk utama pecahan senilai dalam konteks, bukan menghitung 2/3 × 9 m. |
+| CP-08 | Pita 9 cm; bagian sepanjang 6 cm ditandai. Tuliskan bagian sebagai pecahan dari seluruh pita, sederhanakan, dan jelaskan kesetaraannya dengan 2/3. | 6/9 = 2/3; konstruk utama pecahan senilai dalam konteks, bukan menghitung 2/3 × 9 cm. |
 | CP-09 | Pilih metode untuk memeriksa 5/6 = 15/18 dan jelaskan | Kalikan atas/bawah dengan 3 atau model ekuivalen |
 
 Checkpoint bersifat formatif dan tidak boleh dipakai sebagai dua bukti mastery independen bila item diulang.
@@ -461,7 +462,7 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | FT-10 | EQUIV-JUSTIFY | REASONING | Apakah 2/3 dan 3/5 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 2×5=10 sedangkan 3×3=9, sehingga hasil kali silang tidak sama. Terima metode pembuktian sah lain yang menunjukkan kedua nilai berbeda. |
 | FT-11 | EQUAL-WHOLE | APPLYING | Dua papan panjang 18 cm dan 30 cm. Masing-masing 1/3 ditandai. Apakah panjang tanda pasti sama? | PG + alasan | Pasti berbeda: 6 cm dan 10 cm |
 | FT-12 | EQUAL-WHOLE | REASONING | Dua tangki berbeda kapasitas, masing-masing terisi 5/11. Kapasitas tidak dicantumkan. Apakah volume air sama? | PG + alasan | Tidak; volume pasti berbeda karena proporsi sama pada kapasitas berbeda. Kapasitas total diperlukan untuk menghitung volume eksak |
-| FT-13 | TKA-MODEL | APPLYING | Pita panjangnya 45 m; bagian sepanjang 35 m ditandai. Nyatakan bagian itu sebagai pecahan dari seluruh pita, sederhanakan, dan buktikan kesetaraannya dengan 7/9. | Konteks terstruktur + alasan | 35/45 = 7/9; bagi pembilang dan penyebut dengan 5. Konstruk utama pecahan senilai, bukan menghitung 7/9 × 45. |
+| FT-13 | TKA-MODEL | APPLYING | Pita panjangnya 45 cm; bagian sepanjang 35 cm ditandai. Nyatakan bagian itu sebagai pecahan dari seluruh pita, sederhanakan, dan buktikan kesetaraannya dengan 7/9. | Konteks terstruktur + alasan | 35/45 = 7/9; bagi pembilang dan penyebut dengan 5. Konstruk utama pecahan senilai, bukan menghitung 7/9 × 45. |
 | FT-14 | EQUIV-RULE | APPLYING | Tiga kartu pecahan 7/13, 14/26, 21/39 dalam pola titik pada grid baru; pilih kartu bernilai sama dan jelaskan faktor | Klasifikasi + alasan | Ketiganya senilai; 14/26 = 7/13 ×2; 21/39 = 7/13 ×3 |
 | FT-15 | EQUIV-JUSTIFY | APPLYING | Diberi 5/13 dan 15/39 pada papan skor; pilih strategi efisien untuk membuktikan kesetaraan dan tunjukkan | Strategi + proses | Kalikan pembilang/penyebut 5/13 dengan 3 atau sederhanakan 15/39 dengan 3 |
 | FT-16 | EQUIV-JUSTIFY | REASONING | Nilai pernyataan “Jika pembilang dan penyebut berbeda, pecahan pasti tidak senilai.” Beri contoh bantahan | PG + alasan | Salah; contoh 4/9 = 8/18 |
@@ -503,7 +504,7 @@ Remediasi ditentukan berdasarkan Skill ID dan jenis kesalahan konseptual, bukan 
 | EQUIV-RULE | RT-RULE-A: 5/9 dengan faktor 4 → 20/36 | RT-RULE-B: 4/11 dengan faktor 3 → 12/33 | Faktor sama pada pembilang dan penyebut |
 | SIMPLIFY | RT-SIMP-A: 18/30 → 3/5 | RT-SIMP-B: 24/32 → 3/4 | Faktor persekutuan dan FPB hasil = 1 |
 | EQUIV-JUSTIFY | RT-JUST-A: nilai 6/10 dan 9/15 | RT-JUST-B: nilai 5/16 dan 15/48 | Justifikasi benar dan relevan |
-| TKA-MODEL | RT-MODEL-A: pita 25 m, bagian 15 m ditandai; tuliskan 15/25 dan sederhanakan menjadi 3/5 | RT-MODEL-B: wadah 32 L, bagian 20 L terisi; tuliskan 20/32 dan sederhanakan menjadi 5/8 | Menetapkan whole/part, menuliskan pecahan bagian-keseluruhan, dan membuktikan kesetaraan; tidak menguji pecahan × bilangan asli |
+| TKA-MODEL | RT-MODEL-A: pita 25 cm, bagian 15 cm ditandai; tuliskan 15/25 dan sederhanakan menjadi 3/5 | RT-MODEL-B: wadah 32 L, bagian 20 L terisi; tuliskan 20/32 dan sederhanakan menjadi 5/8 | Menetapkan whole/part, menuliskan pecahan bagian-keseluruhan, dan membuktikan kesetaraan; tidak menguji pecahan × bilangan asli |
 
 Dua cycle maksimum per skill merupakan batas rancangan konten awal dan harus ditinjau berdasarkan hasil pilot. Jangan mengulang item identik untuk retest. Setelah dua cycle, blueprint hanya menyatakan bahwa siswa memerlukan tindak lanjut pembelajaran; mekanisme penugasan dan eskalasinya ditetapkan di LMS.
 
@@ -677,7 +678,7 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | CP-05 | S01 §8.2 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 3/8 dan 6/16 di titik sama | GUIDED_TIMING |
 | CP-06 | S01 §8.2 | SIMPLIFY / N/A—core | V07 | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 15/25=3/5; FPB hasil 1 | GUIDED_TIMING |
 | CP-07 | S01 §8.2 | EQUIV-JUSTIFY / N/A—core | none | koreksi klaim + alasan; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 3/8≠9/20; koreksi 9/24 dan alasan faktor | GUIDED_TIMING |
-| CP-08 | S01 §8.2 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 6 m dari 9 m = 6/9 = 2/3; kesetaraan dibuktikan dengan membagi pembilang dan penyebut dengan 3 | GUIDED_TIMING |
+| CP-08 | S01 §8.2 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 6 cm dari 9 cm = 6/9 = 2/3; kesetaraan dibuktikan dengan membagi pembilang dan penyebut dengan 3 | GUIDED_TIMING |
 | CP-09 | S01 §8.2 | EQUIV-JUSTIFY / N/A—core | none | pilih strategi + alasan; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | bukti 5/6=15/18 melalui faktor ×3/model ekuivalen | GUIDED_TIMING |
 | GATE-01A | S01 §9.1 | EQUIV-VISUAL / N/A—core | V10 | pilihan + alasan; kunci/rubrik; RUBRIC_REVIEW | KNOWING | ERR-EQUIVALENCE | 3/6=1/2 dan alasan nilai/whole | ACCURACY_FIRST |
 | GATE-01B | S01 §9.1 | EQUIV-RULE / N/A—core | none | isian + alasan; kunci/rubrik; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 7/12=28/48; faktor ×4 | ACCURACY_FIRST |
@@ -699,7 +700,7 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | FT-10 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian terstruktur; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | membuktikan 2/3≠3/5; hasil kali silang 10≠9 | TKA_TIMED |
 | FT-11 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V04 | pilihan + alasan; kunci/rubrik; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 18/3=6 cm; 30/3=10 cm; pasti berbeda | TKA_TIMED |
 | FT-12 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V09 | PG + alasan; RUBRIC_REVIEW | REASONING | ERR-WHOLE-MISMATCH | kapasitas berbeda dan proporsi sama → volume pasti berbeda; nilai eksak perlu kapasitas | TKA_TIMED |
-| FT-13 | S-FINAL §10 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 35 m dari 45 m = 35/45 = 7/9; pembilang dan penyebut dibagi 5 | TKA_TIMED |
+| FT-13 | S-FINAL §10 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 35 cm dari 45 cm = 35/45 = 7/9; pembilang dan penyebut dibagi 5 | TKA_TIMED |
 | FT-14 | S-FINAL §10 | EQUIV-RULE / N/A—core | V08 | klasifikasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | ketiga kartu senilai; faktor 2 dan 3 konsisten | TKA_TIMED |
 | FT-15 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | pilih strategi + proses; rubrik; RUBRIC_REVIEW | APPLYING | ERR-JUSTIFICATION | 5/13=15/39; strategi faktor 3 atau sederhanakan dengan 3 | TKA_TIMED |
 | FT-16 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PG + alasan; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | bantahan sah 4/9=8/18 | TKA_TIMED |
@@ -794,5 +795,5 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 
 - v0.1–v0.8.1: versi historis dan addenda yang telah digantikan. Isi lama tidak menjadi spesifikasi aktif.
 - v0.9 — 1 Januari 2027: rekonstruksi satu dokumen kanonis; aturan aktif dipindahkan ke §§1–18; konflik whole-size, final assessment, PASS gate, prerequisite mapping, routing, scoring, traceability, dan event schema ditangani secara eksplisit.
-- v1.0 — 1 Januari 2027: prinsip prior-learning ditegaskan sebagai dasar materi TKA; profil numerik SD-01 dibatasi secara editorial dan dibedakan dari batas resmi; CP-08, FT-13, dan RT-MODEL-A/B diubah agar mengukur pecahan bagian-keseluruhan/pecahan senilai, bukan operasi pecahan × bilangan asli; contoh 3/4 dari 28 m ditandai sebagai bridge bersyarat dan dihubungkan ke 21/28 = 3/4.
+- v1.0 — 1 Januari 2027: prinsip prior-learning ditegaskan sebagai dasar materi TKA; profil numerik SD-01 dibatasi secara editorial dan dibedakan dari batas resmi; CP-08, FT-13, dan RT-MODEL-A/B diubah agar mengukur pecahan bagian-keseluruhan/pecahan senilai, bukan operasi pecahan × bilangan asli; contoh 3/4 dari 28 cm ditandai sebagai bridge bersyarat dan dihubungkan ke 21/28 = 3/4.
 - Rekonstruksi ini tidak menyatakan seluruh finding audit telah CLOSED. Closure harus ditetapkan oleh audit internal adversarial dan second opinion independen.

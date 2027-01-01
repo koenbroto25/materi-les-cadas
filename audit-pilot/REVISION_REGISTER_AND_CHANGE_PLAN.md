@@ -429,7 +429,7 @@ Batas numerik wajib mempertimbangkan usia/tahap belajar SD. Tidak boleh mengaran
 - Blueprint SD-01 dinaikkan dari v0.9 ke v1.0.
 - Ditambahkan prinsip prior-learning dan urutan otoritas: materi terdahulu → CP/fase → kerangka TKA → contoh soal terdahulu.
 - Ditambahkan profil numerik editorial SD-01: pembilang/penyebut dan hasil transformasi maksimal 50; faktor utama 2–5, faktor 6/7 hanya bila telah diajarkan; keseluruhan konteks maksimal 45 satuan; desimal satu angka di belakang koma bila memang diperlukan dan telah diajarkan.
-- Contoh 3/4 dari 28 m dipertahankan sebagai bridge bersyarat dan dihubungkan ke 21/28 = 3/4.
+- Contoh 3/4 dari 28 cm dipertahankan sebagai bridge bersyarat dan dihubungkan ke 21/28 = 3/4.
 - CP-08, FT-13, RT-MODEL-A/B diubah menjadi konteks bagian-keseluruhan yang mengukur pecahan senilai, bukan operasi pecahan × bilangan asli.
 - RT-NL-A tidak lagi mengharuskan konversi 7/20 ke desimal perseratusan.
 - `ai-audit-reference-mat.md` ditambah §21.10 untuk audit prior learning dan batas numerik sesuai usia SD.
