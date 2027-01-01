@@ -98,7 +98,120 @@ S00, SP1, SP2, dan S01 tidak digabung. Welcome/orientasi adalah segmen internal 
 8. Gerbang PASS.
 9. Tiga Langkah Cepat dan pengantar transfer.
 
-**Gerbang penting:** segmen 9 tidak boleh ditampilkan kepada murid yang belum lulus Gerbang PASS. Flowchart pada §7 adalah satu-satunya flowchart routing kanonis.
+**Gerbang penting:** segmen 9 tidak boleh ditampilkan kepada murid yang belum lulus Gerbang PASS. Diagram di bawah adalah flowchart pedagogis/konten: diagram menjelaskan urutan belajar, sasaran sesi, bukti konten, dan transisi pembelajaran. Diagram ini bukan spesifikasi state machine, assignment, retry orchestration, status runtime, atau kebijakan reviewer LMS. Penanganan respons kosong/tidak valid, evidence conflict, gangguan teknis, dan keputusan routing operasional tetap menjadi tanggung jawab repository LMS.
+
+### 7.1 Master journey — alur konten bab
+
+```mermaid
+flowchart TD
+  A["S00 — diagnosis prasyarat"] --> B{"Evidence konten cukup dan dapat ditafsirkan?"}
+  B -- "Tidak / belum cukup" --> X["Tandai kebutuhan probe atau review; jangan simpulkan mastery"]
+  B -- "Ya" --> C{"Gap makna/whole terkonfirmasi?"}
+  C -- "Ya" --> D["SP1 — penguatan makna/whole"]
+  C -- "Tidak" --> E{"Gap operasi terkonfirmasi?"}
+  D --> E
+  E -- "Ya" --> F["SP2 — penguatan operasi"]
+  E -- "Tidak" --> G["S01 — pembelajaran inti wajib"]
+  F --> G
+  G --> H["S-FINAL — asesmen akhir dan transfer"]
+  H --> I{"Seluruh skill wajib memiliki bukti mastery konten?"}
+  I -- "Ya" --> J["Bukti penguasaan bab lengkap"]
+  I -- "Tidak" --> K["S-REMED — dukungan per skill/error"]
+  K --> L["S-RETEST — item paralel"]
+  L --> H
+```
+
+### 7.2 S00 — flowchart konten diagnostik
+
+```mermaid
+flowchart TD
+  A["Mulai S00"] --> B["Berikan item prasyarat per Skill/Prerequisite ID"]
+  B --> C["Periksa respons terhadap kunci/rubrik konten"]
+  C --> D["Catat bukti per skill: benar, parsial, salah, kosong/tidak dapat ditafsirkan"]
+  D --> E["Hasil konten dan gap yang terindikasi diserahkan sebagai evidence"]
+  E --> F["Selesai S00 — keputusan routing lintas sesi berada di LMS"]
+```
+
+### 7.3 SP1 — flowchart penguatan makna dan whole
+
+```mermaid
+flowchart TD
+  A["Masuk SP1 karena gap makna/whole terkonfirmasi"] --> B["Probe konfirmasi sesuai skill"]
+  B --> C{"Gap masih tampak?"}
+  C -- "Tidak" --> D["Catat bukti konten; selesai SP1"]
+  C -- "Ya" --> E["Ajarkan makna, notasi, atau hubungan whole"]
+  E --> F["Latihan terbimbing dengan stimulus"]
+  F --> G["Retest paralel: item baru"]
+  G --> H{"Bukti konten memenuhi kriteria skill?"}
+  H -- "Ya" --> D
+  H -- "Belum" --> I{"Siklus instruksional kurang dari 2?"}
+  I -- "Ya" --> J["Ulangi dukungan dengan stimulus berbeda"]
+  J --> E
+  I -- "Tidak" --> K["Catat kebutuhan dukungan lanjutan; LMS menentukan tindak lanjut"]
+```
+
+### 7.4 SP2 — flowchart penguatan operasi
+
+```mermaid
+flowchart TD
+  A["Masuk SP2 karena gap operasi terkonfirmasi"] --> B["Probe operasi sesuai skill"]
+  B --> C{"Gap operasi masih tampak?"}
+  C -- "Tidak" --> D["Catat bukti konten; selesai SP2"]
+  C -- "Ya" --> E["Ajarkan kelompok, perkalian, atau pembagian"]
+  E --> F["Latihan terbimbing dan pemeriksaan operasi balik"]
+  F --> G["Retest paralel: angka/representasi baru"]
+  G --> H{"Bukti konten memenuhi kriteria skill?"}
+  H -- "Ya" --> D
+  H -- "Belum" --> I{"Siklus instruksional kurang dari 2?"}
+  I -- "Ya" --> J["Ulangi dukungan dengan stimulus berbeda"]
+  J --> E
+  I -- "Tidak" --> K["Catat kebutuhan dukungan lanjutan; LMS menentukan tindak lanjut"]
+```
+
+### 7.5 S01 — flowchart pembelajaran inti dan Gerbang PASS
+
+```mermaid
+flowchart TD
+  A["Segmen 1 — orientasi dan tujuan"] --> B["Segmen 2 — makna pecahan"]
+  B --> C["Segmen 3 — nilai sama, bentuk berbeda"]
+  C --> D["Segmen 4 — laboratorium pita/whole"]
+  D --> E["Segmen 5 — membentuk pecahan senilai"]
+  E --> F["Segmen 6 — garis bilangan"]
+  F --> G["Segmen 7 — penyederhanaan"]
+  G --> H["Segmen 8 — Gerbang PASS per skill"]
+  H --> I{"Semua skill wajib memenuhi kriteria PASS?"}
+  I -- "Ya" --> J["Segmen 9 — Tiga Langkah Cepat dan transfer"]
+  I -- "Tidak" --> K["Jangan ajarkan strategi cepat; catat skill yang perlu dukungan"]
+  J --> L["Selesai S01"]
+  K --> L
+```
+
+### 7.6 S-FINAL — flowchart asesmen akhir
+
+```mermaid
+flowchart TD
+  A["Mulai S-FINAL"] --> B["Kerjakan item final dan transfer"]
+  B --> C["Nilai jawaban, proses, alasan, dan evidence sesuai rubrik"]
+  C --> D{"Seluruh skill wajib memiliki evidence mastery yang cukup?"}
+  D -- "Ya" --> E["Catat hasil penguasaan konten bab"]
+  D -- "Tidak" --> F["Petakan gap ke Skill ID dan error yang relevan"]
+  F --> G["S-REMED dan S-RETEST sesuai skill yang belum terpenuhi"]
+```
+
+### 7.7 S-REMED dan S-RETEST — flowchart dukungan konten
+
+```mermaid
+flowchart TD
+  A["Terima daftar skill/error yang perlu dukungan"] --> B["Pilih penjelasan dan latihan spesifik"]
+  B --> C["Berikan latihan dengan feedback korektif"]
+  C --> D["Berikan item retest paralel yang belum pernah dilihat"]
+  D --> E["Periksa hasil dengan rubrik skill yang sama"]
+  E --> F{"Bukti skill memenuhi kriteria?"}
+  F -- "Ya" --> G["Kirim evidence baru untuk penilaian bab"]
+  F -- "Tidak" --> H["Catat kebutuhan pembelajaran lanjutan; jangan mengulang item identik"]
+```
+
+**Batas diagram:** cabang di atas hanya mendefinisikan urutan pedagogis dan hasil bukti konten. Diagram tidak menetapkan event/API, status runtime, assignment, antrean reviewer, timeout teknis, retry platform, penyimpanan, atau otorisasi. Kondisi kosong/tidak valid/evidence conflict tidak boleh dipaksa menjadi benar/salah oleh konten; perlakuan operasionalnya dimiliki LMS.
 
 ## 5. S00 — diagnostik prasyarat
 
@@ -195,7 +308,7 @@ Urutan konten:
 | EX-W01 | Bandingkan 2/6 dan 1/3 pada pita whole sama; arsiran sama panjang, jadi senilai | Menganggap jumlah partisi berbeda berarti nilai berbeda | Overlay pita; tunjukkan pembagian ulang whole yang sama |
 | EX-W02 | Buat pecahan senilai dengan 2/5 memakai faktor 4: 2×4=8 dan 5×4=20; hasil 8/20 | 8/15 | “Pembilang memakai ×4 tetapi penyebut ×3. Faktor harus sama. Hitung 5×4.” |
 | EX-W03 | Sederhanakan 12/18: bagi keduanya dengan 6 → 2/3; FPB(2,3)=1 | Berhenti pada 6/9 | “6/9 masih dapat dibagi 3. Kesetaraan belum membuktikan paling sederhana.” |
-| EX-W04 | Dua pita berbeda panjang 12 cm dan 20 cm masing-masing 1/2 diarsir: 6 cm vs 10 cm | “Sama karena keduanya 1/2” | “Proporsi sama; ukuran whole berbeda. Hitung bagian absolut.” |
+| EX-W04 | Dua pita berbeda panjang 14 cm dan 22 cm masing-masing 1/2 diarsir: 7 cm vs 11 cm | “Sama karena keduanya 1/2” | “Proporsi sama; ukuran whole berbeda. Hitung bagian absolut.” |
 
 Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedback, hint alternatif, dan titik fading. Tabel ini spesifikasi naskah, bukan bukti media telah dibuat.
 
@@ -259,11 +372,11 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | FT-11 | EQUAL-WHOLE | Dua papan panjang 18 cm dan 30 cm. Masing-masing 1/3 ditandai. Apakah panjang tanda pasti sama? | PG + alasan | Pasti berbeda: 6 cm dan 10 cm |
 | FT-12 | EQUAL-WHOLE | Dua tangki berbeda kapasitas, masing-masing terisi 5/11. Kapasitas tidak dicantumkan. Apakah volume air sama? | PG + alasan | Tidak dapat ditentukan; perlu kapasitas total |
 | FT-13 | TKA-MODEL | Pita 45 m dipakai 7/9. Tentukan panjang yang dipakai dan tunjukkan model | Konteks terstruktur | 35 m; 7/9 × 45 |
-| FT-14 | EQUIV-TRANSFER | Tiga kartu pecahan 7/13, 14/26, 21/39 dalam pola titik pada grid baru; pilih kartu bernilai sama dan jelaskan faktor | Klasifikasi + alasan | Ketiganya senilai; 14/26 = 7/13 ×2; 21/39 = 7/13 ×3 |
-| FT-15 | EQUIV-TRANSFER | Diberi 5/13 dan 15/39 pada papan skor; pilih strategi efisien untuk membuktikan kesetaraan dan tunjukkan | Strategi + proses | Kalikan pembilang/penyebut 5/13 dengan 3 atau sederhanakan 15/39 dengan 3 |
+| FT-14 | EQUIV-RULE | Tiga kartu pecahan 7/13, 14/26, 21/39 dalam pola titik pada grid baru; pilih kartu bernilai sama dan jelaskan faktor | Klasifikasi + alasan | Ketiganya senilai; 14/26 = 7/13 ×2; 21/39 = 7/13 ×3 |
+| FT-15 | EQUIV-JUSTIFY | Diberi 5/13 dan 15/39 pada papan skor; pilih strategi efisien untuk membuktikan kesetaraan dan tunjukkan | Strategi + proses | Kalikan pembilang/penyebut 5/13 dengan 3 atau sederhanakan 15/39 dengan 3 |
 | FT-16 | EQUIV-JUSTIFY | Nilai pernyataan “Jika pembilang dan penyebut berbeda, pecahan pasti tidak senilai.” Beri contoh bantahan | PG + alasan | Salah; contoh 4/9 = 8/18 |
 
-**Catatan transfer:** FT-14 dan FT-15 menguji pemilihan strategi pada representasi baru; bukan mengulang konteks whole berbeda. Kebaruan harus diperiksa lagi terhadap materi sumber lengkap dan seluruh artefak sebelum item dikalibrasi.
+**Catatan transfer:** FT-14 dan FT-15 menguji pemilihan strategi pada representasi baru; transfer adalah tuntutan aplikasi M6, bukan otomatis Skill ID baru. FT-14 dipetakan ke EQUIV-RULE karena bukti utamanya adalah penggunaan faktor yang sama; FT-15 dipetakan ke EQUIV-JUSTIFY karena bukti utamanya adalah pemilihan dan pembuktian strategi kesetaraan. Kebaruan tetap harus diperiksa terhadap materi sumber lengkap dan seluruh artefak sebelum item dikalibrasi.
 
 ### 10.1 Scoring dan mastery
 
@@ -292,7 +405,7 @@ Remediasi ditentukan berdasarkan Skill ID dan jenis kesalahan konseptual, bukan 
 | Skill | Retest Cycle A | Retest Cycle B | Kriteria konten |
 |---|---|---|---|
 | FRAC-MEANING | RT-MEAN-A: model 5/9 baru | RT-MEAN-B: model 3/8 baru | Model dan interpretasi pembilang/penyebut benar |
-| EQUAL-WHOLE | RT-WHOLE-A: whole 15 cm vs 24 cm, masing-masing 1/3 | RT-WHOLE-B: kapasitas 21 L vs 36 L, masing-masing 2/3 | Membedakan whole diketahui berbeda dan whole tidak diketahui |
+| EQUAL-WHOLE | RT-WHOLE-A: whole 15 cm vs 24 cm, masing-masing 1/3 → 5 cm vs 8 cm, pasti berbeda | RT-WHOLE-B: kapasitas 21 L vs 36 L, masing-masing 2/3 → 14 L vs 24 L, pasti berbeda | Membedakan whole diketahui berbeda dan whole tidak diketahui |
 | EQUIV-VISUAL | RT-VIS-A: 3/9 dan 1/3 pada grid baru | RT-VIS-B: 4/12 dan 1/3 pada susunan titik | Mengidentifikasi kesetaraan dan memberi alasan |
 | EQUIV-NUMBERLINE | RT-NL-A: 3/8 dan 6/16 | RT-NL-B: 7/16 dan 14/32 | Menempatkan nilai pada titik sama |
 | EQUIV-RULE | RT-RULE-A: 5/9 dengan faktor 4 → 20/36 | RT-RULE-B: 4/11 dengan faktor 3 → 12/33 | Faktor sama pada pembilang dan penyebut |
@@ -328,7 +441,7 @@ Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strate
 | SD01-V01 | Varian per item: PRE-01A satu whole 5 partisi, 3 diarsir; FT-01 satu whole 7 partisi, 4 diarsir | PRE-01A, FT-01 | Teks “3 dari 5 bagian sama besar” |
 | SD01-V02 | Dua pita whole sama panjang; 2/6 dan 1/3 | EX-W01, CP-02 | Deskripsi partisi dan panjang arsiran |
 | SD01-V03 | Dua model whole sama, satu pasangan senilai dan satu tidak | CP-01, latihan | Tabel jumlah total/dipilih |
-| SD01-V04 | Varian per item: PRE-02B dua whole berbeda masing-masing 1/2; EX-W04 whole 12/20 cm masing-masing 1/2; FT-11 whole 18/30 cm masing-masing 1/3 | PRE-02B, EX-W04, FT-11 | Tabel ukuran whole dan hasil bagian absolut sesuai item |
+| SD01-V04 | Varian per item: PRE-02B dua whole berbeda masing-masing 1/2; EX-W04 whole 14/22 cm masing-masing 1/2; FT-11 whole 18/30 cm masing-masing 1/3 | PRE-02B, EX-W04, FT-11 | Tabel ukuran whole dan hasil bagian absolut sesuai item |
 | SD01-V05 | Model 2/5 → 8/20 dengan empat subdivisi | EX-W02 | Tabel transformasi atas/bawah |
 | SD01-V06 | Garis 0–1 dengan pecahan senilai pada titik sama | CP-05, FT-04 | Tabel posisi pecahan dan koordinat |
 | SD01-V07 | 12/18 → 2/3; faktor persekutuan | EX-W03, latihan | Langkah hitung teks |
