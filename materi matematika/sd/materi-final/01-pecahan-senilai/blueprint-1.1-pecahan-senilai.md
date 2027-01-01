@@ -707,10 +707,10 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | S02-02 | S02 §8.3 | EQUIV-VISUAL / N/A—core | V02 | pilihan + alasan; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 3/11=6/22 | ACCURACY_FIRST |
 | S02-03 | S02 §8.3 | EQUIV-RULE / N/A—core | none | isian + proses; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 2/9=8/36; ×4 | ACCURACY_FIRST |
 | S02-04 | S02 §8.3 | SIMPLIFY / N/A—core | V07 | isian + proses; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 25/35=5/7; FPB 1 | ACCURACY_FIRST |
-| S02-05 | S02 §8.3 | EQUIV-NUMBERLINE / N/A—core | V06 | interaktif + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 3/10 dan 6/20 di titik sama | ACCURACY_FIRST |
+| S02-05 | S02 §8.3 | EQUIV-NUMBERLINE / N/A—core | V06 | diagnosis posisi + koreksi; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | Pada garis 0–1, titik diberi label 3/10 tetapi berada tepat di tengah; siswa mengoreksi posisi/label. Titik tengah bernilai 1/2, sedangkan 3/10 berada sebelum 1/2 | ACCURACY_FIRST |
 | S02-06 | S02 §8.3 | EQUAL-WHOLE / N/A—core | V04 | pilihan + alasan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | whole 14 cm dan 26 cm, masing-masing 1/2; bagian 7 cm dan 13 cm, pasti berbeda | ACCURACY_FIRST |
 | S02-07 | S02 §8.3 | TKA-MODEL / N/A—core | V09 | pilihan + alasan; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | 3/5 dari whole tak diketahui → tidak dapat ditentukan | ACCURACY_FIRST |
-| S02-08 | S02 §8.3 | EQUIV-JUSTIFY / N/A—core | none | pilihan + alasan; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 3/14=6/28; ×2 | ACCURACY_FIRST |
+| S02-08 | S02 §8.3 | EQUIV-JUSTIFY / N/A—core | none | analisis kesalahan + koreksi; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | Lembar kerja mengubah 3/8 menjadi 6/20; tunjukkan kesalahan faktor dan koreksi menjadi 6/16 dengan faktor ×2 pada keduanya | ACCURACY_FIRST |
 | EX-W01 | S01 §8.1 | EQUIV-VISUAL / N/A—core | V02 | worked example; kunci + feedback; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | arsiran 2/6 dan 1/3 sama pada whole sama | ACCURACY_FIRST |
 | EX-W02 | S01 §8.1 | EQUIV-RULE / N/A—core | V05 | worked example; proses + kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 2/5×4/4=8/20; faktor sama | ACCURACY_FIRST |
 | EX-W03 | S01 §8.1 | SIMPLIFY / N/A—core | V07 | worked example; proses + kunci; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 12/18=2/3 dan FPB(2,3)=1 | ACCURACY_FIRST |
@@ -730,19 +730,19 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | GATE-01D | S01 §9.1 | FRAC-MEANING / N/A—core | V01 | uraian; rubrik alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | 5 dipilih dari 9 bagian sama besar | ACCURACY_FIRST |
 | GATE-01E | S01 §9.1 | EQUAL-WHOLE / N/A—core | V04 | perbandingan + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | whole berbeda dan proporsi sama → bagian absolut berbeda | ACCURACY_FIRST |
 | GATE-01F | S01 §9.1 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 4/10=2/5 pada 0,4 | ACCURACY_FIRST |
-| GATE-01G | S01 §9.1 | EQUIV-JUSTIFY / N/A—core | none | evaluasi + bukti; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 5/12=10/24; faktor sama ×2 | ACCURACY_FIRST |
+| GATE-01G | S01 §9.1 | EQUIV-JUSTIFY / N/A—core | none | pilihan model + justifikasi; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | Dari diagram partisi dengan whole sama, pilih model yang menunjukkan 5/12 dan 10/24 memiliki luas sama; bukti dengan menyandingkan/kelompok partisi | ACCURACY_FIRST |
 | GATE-01H | S01 §9.1 | TKA-MODEL / N/A—core | V09 | evaluasi kecukupan data; rubrik; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | tanpa kapasitas total, volume tidak dapat ditentukan | ACCURACY_FIRST |
 | FT-01 | S-FINAL §10 | FRAC-MEANING / N/A—core | V01 | respons terstruktur; AUTO_KEY | KNOWING | ERR-NOTATION | 5/8; makna penyebut tepat | TKA_TIMED |
 | FT-02 | S-FINAL §10 | EQUIV-VISUAL / N/A—core | V10 | PG; AUTO_KEY | KNOWING | ERR-EQUIVALENCE | 4/14 untuk 2/7 | TKA_TIMED |
 | FT-03 | S-FINAL §10 | EQUIV-VISUAL / N/A—core | V10 | pilihan + alasan; RUBRIC_REVIEW | KNOWING | ERR-EQUIVALENCE | 4/9=8/18 | TKA_TIMED |
-| FT-04 | S-FINAL §10 | EQUIV-NUMBERLINE / N/A—core | V06 | interaktif + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 5/10 dan 1/2 pada 0,5 | TKA_TIMED |
+| FT-04 | S-FINAL §10 | EQUIV-NUMBERLINE / N/A—core | V06 | interaktif + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | Pada garis 0–1 berinterval persepuluhan, tempatkan 5/10 dan beri label pecahan lain yang tepat pada titik itu; titik tengah bernilai 1/2 | TKA_TIMED |
 | FT-05 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 7/10=35/50; faktor ×5 | TKA_TIMED |
 | FT-06 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 5/11=20/44; faktor ×4 | TKA_TIMED |
 | FT-07 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian + alasan; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 12/16=3/4; bagi 4 | TKA_TIMED |
 | FT-08 | S-FINAL §10 | SIMPLIFY / N/A—core | V07 | isian numerik + alasan; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 24/36=2/3; rute bertahap 12/18 → 6/9 → 2/3 dengan pembagi 2, 2, lalu 3; FPB hasil 1 | TKA_TIMED |
 | FT-09 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian singkat; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | menilai klaim 4/10=8/20 dan faktor ×2 | TKA_TIMED |
 | FT-10 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | uraian terstruktur; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | membuktikan 2/3≠3/5; hasil kali silang 10≠9 | TKA_TIMED |
-| FT-11 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V04 | pilihan + alasan; kunci/rubrik; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 18/3=6 cm; 30/3=10 cm; pasti berbeda | TKA_TIMED |
+| FT-11 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V04 | audit klaim + respons terstruktur; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | Satu papan 18 cm diberi tanda 1/3. Klaim 9 cm salah; 1/3 dari 18 cm = 6 cm. 9 cm adalah 1/2 papan | TKA_TIMED |
 | FT-12 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | V09 | hitung + perbandingan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | wadah A: 2/5 × 20 L = 8 L; wadah B: 2/5 × 30 L = 12 L; bagian absolut berbeda | TKA_TIMED |
 | FT-13 | S-FINAL §10 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 35 cm dari 45 cm = 35/45 = 7/9; pembilang dan penyebut dibagi 5 | TKA_TIMED |
 | FT-14 | S-FINAL §10 | EQUIV-RULE / N/A—core | V08 | klasifikasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | ketiga kartu senilai; faktor 2 dan 3 konsisten | TKA_TIMED |
@@ -754,10 +754,10 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | RT-WHOLE-B | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + bandingkan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | pita A: 2/3 × 18 cm = 12 cm; pita B: 1/2 × 24 cm = 12 cm; panjang arsiran sama walau proporsi dan whole berbeda | ACCURACY_FIRST |
 | RT-VIS-A | S-RETEST §11 | EQUIV-VISUAL / N/A—core | V03 | identifikasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 3/9=1/3 pada grid baru | ACCURACY_FIRST |
 | RT-VIS-B | S-RETEST §11 | EQUIV-VISUAL / N/A—core | V03 | identifikasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 4/12=1/3 pada susunan titik baru | ACCURACY_FIRST |
-| RT-NL-A | S-RETEST §11 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 7/20 dan 14/40 berada pada titik yang sama; tidak perlu mengubahnya menjadi desimal perseratusan | ACCURACY_FIRST |
-| RT-NL-B | S-RETEST §11 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 7/16 dan 14/32 di titik sama | ACCURACY_FIRST |
+| RT-NL-A | S-RETEST §11 | EQUIV-NUMBERLINE / N/A—core | V06 | membangun garis + penempatan + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | Bangun garis 0–1 dengan partisi delapan sama besar; tempatkan 3/8 dan 6/16 pada titik sama | ACCURACY_FIRST |
+| RT-NL-B | S-RETEST §11 | EQUIV-NUMBERLINE / N/A—core | V06 | diagnosis grafik + koreksi + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | Grafik salah menempatkan 5/12 pada tick 1/2; koreksi posisi dan jelaskan pembagian interval yang tepat | ACCURACY_FIRST |
 | RT-RULE-A | S-RETEST §11 | EQUIV-RULE / N/A—core | V05 | isian + proses; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 7/15=14/30; ×2 | ACCURACY_FIRST |
-| RT-RULE-B | S-RETEST §11 | EQUIV-RULE / N/A—core | V05 | isian + proses; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 4/13=12/39; ×3 | ACCURACY_FIRST |
+| RT-RULE-B | S-RETEST §11 | EQUIV-RULE / N/A—core | V05 | analisis kesalahan + koreksi; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | Lembar kerja menyatakan 5/12=10/36 dengan pembilang ×2 dan penyebut ×3; identifikasi faktor tidak sama dan koreksi menjadi 10/24 | ACCURACY_FIRST |
 | RT-SIMP-A | S-RETEST §11 | SIMPLIFY / N/A—core | V07 | isian + proses; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 16/28=4/7; FPB 1 | ACCURACY_FIRST |
 | RT-SIMP-B | S-RETEST §11 | SIMPLIFY / N/A—core | V07 | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 24/32=3/4; FPB hasil 1 | ACCURACY_FIRST |
 | RT-JUST-A | S-RETEST §11 | EQUIV-JUSTIFY / N/A—core | none | uraian + bukti; rubrik; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | 6/10=9/15 dan alasan valid | ACCURACY_FIRST |
@@ -765,7 +765,7 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | RT-MODEL-A | S-RETEST §11 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 15/25 = 3/5; tulis pecahan dari whole dan sederhanakan dengan ÷5 | ACCURACY_FIRST |
 | RT-MODEL-B | S-RETEST §11 | TKA-MODEL / N/A—core | none | konteks bagian-keseluruhan; proses + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 20/32 = 5/8; tulis pecahan dari whole dan sederhanakan dengan ÷4 | ACCURACY_FIRST |
 | CTX-01 | S01 §12 | EQUAL-WHOLE / N/A—core | V09 | bangun contoh tandingan + alasan; RUBRIC_REVIEW | REASONING | ERR-WHOLE-MISMATCH | untuk proporsi 2/5, whole 10 cm dan 20 cm menghasilkan arsiran 4 cm dan 8 cm; pecahan sama tidak menjamin panjang absolut sama | ACCURACY_FIRST |
-| CTX-02 | S01 §12 | EQUAL-WHOLE / N/A—core | V04/V09 | banding kualitatif; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 15 vs 24 cm, proporsi 2/3; pita 24 cm lebih panjang | ACCURACY_FIRST |
+| CTX-02 | S01 §12 | EQUAL-WHOLE / N/A—core | V04/V09 | urutan kualitatif + alasan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | Urutkan bagian arsiran dari terpendek ke terpanjang berdasarkan diagram whole berbeda dengan proporsi sama; jelaskan hubungan skala tanpa mengulang hitungan FT-12 | ACCURACY_FIRST |
 | CTX-03 | S01 §12 | EQUIV-JUSTIFY / N/A—core | none | banding + alasan; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 7/12 m=21/36 m; panjang sama | GUIDED_TIMING |
 
 *Level kognitif adalah pemetaan awal, bukan klasifikasi resmi atau hasil review independen. `NOT_MAPPED` digunakan untuk probe prasyarat S00 yang tidak dimaksudkan sebagai item TKA.*
