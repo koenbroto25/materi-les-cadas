@@ -177,3 +177,71 @@ Penajaman:
 - LLM re-audit prompt blob SHA: 8b3a2e78271d692cad089e8660c8b1b26741a694.
 
 Static verification confirmed: storyboard factor ×4, legacy S00 flowchart marked superseded, diagnostic pairs, PASS gate, FT-11/FT-12, and SP1/SP2 item IDs are present. This is a repository content check, not an independent external audit or runtime test.
+
+
+## 8. Rekonstruksi kanonis v0.9 — 1 Januari 2027
+
+**Blueprint:** materi matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md  
+**Versi:** 0.9  
+**Commit rekonstruksi awal:** 309bc9e0d2ba0f04496ba6faabeff5acd0f2a415  
+**Commit koreksi stimulus/novelty:** 40bb83b993e6865f6478eccb8e5f4466133ae3d5  
+**Status:** dokumen direkonstruksi; belum lolos audit independen dan belum disetujui pemilik.
+
+### 8.1 Perubahan struktur dan isi
+
+- Menghapus pola addendum aktif §21–§22 dengan membangun ulang blueprint menjadi satu dokumen kanonis §§1–18.
+- Menetapkan satu mapping Prerequisite ID → Skill ID yang tidak tertukar.
+- Memisahkan whole berbeda ukuran yang diketahui (jawaban pasti berbeda) dari whole yang ukurannya tidak diketahui (kuantitas absolut tidak dapat ditentukan).
+- Memperbaiki feedback SP2-TEACH-M01: 9 kelompok × 4 = 36; tidak lagi menyebut 7 kelompok.
+- Melengkapi Gerbang PASS dengan target, opsi, dan kunci; FT-03 memakai target 4/8 dan kunci 1/2.
+- Menulis S-FINAL aktif FT-01–FT-16; menandai FT lama sebagai historis, bukan spesifikasi aktif.
+- Menetapkan Tiga Langkah Cepat setelah PASS; jalur belum PASS tidak dapat membuka segmen 9.
+- Menambahkan item konfirmasi SP1 terpisah untuk makna dan whole, retest paralel per skill, human review workflow, status transisi, dan pemisahan client submission/server scoring.
+- Menambahkan registry item, traceability fields, dan alternatif nonvisual per asset.
+- Menghapus target waktu numerik yang belum dikalibrasi; memakai not_calibrated.
+- O-01 stimulus resmi nomor 22 tetap NOT VERIFIED.
+
+### 8.2 Status finding setelah rekonstruksi
+
+| Finding | Status internal pascarekonstruksi | Catatan |
+|---|---|---|
+| R-01 | PATCHED — perlu audit | Dua kasus whole kini terpisah; periksa setiap key |
+| R-02 | PATCHED — perlu audit | Feedback 9 kelompok × 4 |
+| R-03 | PARTIAL | S-FINAL aktif FT-01–FT-16 sudah ada; audit kelengkapan rubrik/traceability per item tetap diperlukan |
+| R-04 | PATCHED — perlu audit | GATE-01A dan FT-03 kini memiliki target, opsi, dan key |
+| R-05 | PATCHED — perlu audit | Segmen 9 dikunci setelah PASS; audit flowchart dan gate |
+| R-06 | PARTIAL | Beberapa stimulus yang sebelumnya berulang telah dipisahkan; audit novelty lengkap lintas seluruh sumber dan item masih diperlukan |
+| R-07 | PATCHED — perlu audit | Mapping prerequisite/skill tunggal pada §3.1 |
+| R-08 | PATCHED — perlu audit | SP1 memiliki probe konfirmasi makna dan whole yang terpisah |
+| R-09 | PARTIAL | Workflow PENDING_REVIEW ditulis; SLA reviewer belum diputuskan |
+| R-10 | PARTIAL | FT-14/FT-15 memakai bentuk transfer baru; novelty terhadap sumber lengkap belum diverifikasi |
+| R-11 | PATCHED — perlu audit | Flowchart dan invariant multi-gap ditulis; adversarial execution tetap perlu |
+| R-12 | PATCHED — perlu audit | Header v0.9 dan §§1–18 kanonis; histori lama hanya di §18 |
+| R-13 | PARTIAL | Gate mencakup 8 skill; review ahli atas kecukupan dua bukti per skill masih diperlukan |
+| R-14 | PARTIAL | Worked example, checkpoint, final dan item transfer diisi; kelengkapan feedback/hint tiap item dan S02 masih perlu ditelaah |
+| R-15 | PARTIAL | Dua set retest per skill didefinisikan; validitas dan kebaruan perlu audit |
+| R-16 | PARTIAL | Status transisi ditulis; perlu uji seluruh kombinasi runtime |
+| R-17 | PARTIAL | Client/server schema dipisah dan field ditambah; keamanan runtime/retensi belum diuji |
+| R-18 | PARTIAL | CTX-01–03 ditautkan ke sesi; rubrik final tiap konteks perlu dilengkapi |
+| R-19 | PARTIAL | Registry per item/rentang ada; source_reference dan semua field wajib belum terisi |
+| R-20 | PATCHED — perlu audit | Readiness dibaca per gap; konfirmasi keselarasan Master §3.3 tetap wajib |
+| R-21 | PATCHED — perlu audit | Item difficulty/time not_calibrated; scan historis diperlukan |
+| R-22 | PARTIAL | Alternatif nonvisual dipetakan per aset; belum ada pengujian aksesibilitas |
+| R-23 | PATCHED — perlu audit | Alasan FPB(2,3)=1 dijelaskan pada worked example |
+| R-24 | PARTIAL | Kasus senilai/tidak senilai dan whole-known/unknown tersedia; distribusi final perlu review ahli |
+| R-25 | PATCHED — perlu audit | Audit Reference diperbarui agar segmen 9 conditional setelah PASS |
+| O-01 | OPEN / NOT VERIFIED | Stimulus resmi nomor 22 belum diperiksa langsung |
+
+**Verdict internal:** rekonstruksi dokumen diterapkan, tetapi belum ada dasar untuk menyatakan seluruh finding CLOSED. Tidak ada klaim runtime, teacher-ready, production-ready, atau approval pemilik.
+
+### 8.3 Gerbang berikutnya
+
+- [x] Rekonstruksi blueprint menjadi satu dokumen kanonis v0.9.
+- [x] Memperbarui audit reference khusus Matematika untuk aturan PASS/segmen 9 dan pemeriksaan v0.9.
+- [x] Memperbarui revision register dengan provenance dan status realistis.
+- [ ] Audit internal adversarial atas seluruh 25 finding dan seluruh item.
+- [ ] Verifikasi ulang commit/blob SHA dan CI bila tersedia.
+- [ ] Kirim tiga dokumen primer ke LLM berbeda dalam konteks baru, tanpa laporan audit lama.
+- [ ] Review ahli Matematika/guru.
+- [ ] Keputusan pemilik atas pertanyaan terbuka.
+- [ ] Approval desain sebelum produksi.
