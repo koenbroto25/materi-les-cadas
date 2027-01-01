@@ -1,0 +1,376 @@
+# MASTER BLUEPRINT MATEMATIKA — LES CADAS
+
+- **Status:** DRAFT — standar teknis khusus produksi pembelajaran Matematika; belum menggantikan atau mengubah standar universal.
+- **Versi:** 1.0
+- **Tanggal:** 1 Januari 2027
+- **Cakupan:** seluruh jenjang, fase, bab, dan paket Matematika Les Cadas.
+- **Dokumen induk universal:** `master-blueprint.md`.
+- **Dokumen audit universal:** `ai-audit-reference.md`.
+- **Audit khusus Matematika:** `ai-audit-reference-mat.md`.
+- **Berlaku untuk:** instructional designer, penulis materi Matematika, penulis naskah, pembuat visual/HTML/H5P, integrator LMS, guru/ahli Matematika, dan auditor.
+- **Aturan konflik:** standar universal tetap mengatur approval, provenance, keselamatan, UX, aksesibilitas, evidence, LMS, dan batas klaim. Dokumen ini mengatur keputusan teknis-pedagogis Matematika. Ketentuan resmi kurikulum/asesmen dan kebenaran matematika tidak boleh diubah oleh dokumen internal.
+
+---
+
+## 1. Cara menggunakan standar
+
+Untuk setiap bab Matematika, baca berurutan:
+
+1. `master-blueprint.md` — aturan universal Les Cadas.
+2. Dokumen materi final bab dan sumber resmi CP/TKA yang relevan.
+3. Dokumen ini — aturan khusus Matematika.
+4. `ai-audit-reference.md` dan `ai-audit-reference-mat.md` — standar audit.
+5. Blueprint khusus bab yang sedang dirancang.
+
+Blueprint bab harus menjadi spesifikasi operasional tunggal untuk bab tersebut. Jangan membuat artefak turunan sebelum blueprint mendapat approval eksplisit sesuai gerbang pada master universal.
+
+**Wajib:** semua bab Matematika memiliki S00 pretest diagnostik, pemetaan prasyarat, S01 Full HTML core, penerapan Three-Step yang sesuai jenis soal, latihan bertingkat, Gerbang PASS, Tiga Langkah Cepat, dan transfer. Bentuk serta kedalaman setiap komponen harus disesuaikan dengan kompetensi bab; jangan menambahkan soal/teknik di luar cakupan sumber.
+
+## 2. Model kompetensi Matematika
+
+Setiap blueprint bab wajib memetakan target ke Skill ID yang dapat diamati. Gunakan lapisan berikut; gabungkan bila satu kompetensi memang mengukur lebih dari satu lapisan, tetapi jangan menghilangkan bukti yang diperlukan.
+
+| Lapisan | Kompetensi | Bukti minimum |
+|---|---|---|
+| M0 | Kesiapan/prasyarat | Respons diagnostik per prerequisite/Skill ID |
+| M1 | Makna dan konsep | Penjelasan, klasifikasi, representasi atau alasan |
+| M2 | Representasi | Translasi konkret/visual/verbal/simbolik yang relevan |
+| M3 | Prosedur dan operasi | Langkah antara, hasil, dan validasi prosedur |
+| M4 | Pemodelan masalah | Pertanyaan, data, hubungan, model/operasi yang sesuai |
+| M5 | Penalaran dan justifikasi | Alasan, pemeriksaan, deteksi/koreksi kesalahan |
+| M6 | Aplikasi dan transfer | Soal baru/representasi/konteks baru yang masih dalam batas materi |
+
+Jangan menganggap semua bab memiliki komposisi yang sama. Bab geometri dapat lebih berat pada visual-spasial; bab data pada interpretasi; bab bilangan pada konsep nilai tempat dan operasi. Pemetaan harus mengikuti sumber bab.
+
+### 2.1 Format Skill ID
+
+Gunakan ID stabil, spesifik, dan tidak bergantung pada urutan tampilan. Contoh:
+
+- `SD01-FRAC-MEANING`
+- `SD01-EQUIV-VISUAL`
+- `SD01-EQUIV-RULE`
+- `SD01-SIMPLIFY`
+- `SD01-TKA-MODEL`
+
+Setiap Skill ID memiliki: definisi, prasyarat, indikator, bukti, miskonsepsi/error code, aktivitas pengajaran, kriteria evidence, dan relasi ke sesi. Jangan menggunakan satu Skill ID generik untuk konsep dan prosedur yang berbeda.
+
+## 3. Arsitektur prasyarat Matematika — wajib
+
+Prasyarat harus dibuktikan sebelum murid masuk ke prosedur inti yang bergantung padanya. Jangan menyamakan “pernah diajarkan” dengan “sudah dikuasai”.
+
+### 3.1 Kartu prasyarat
+
+Setiap prerequisite wajib memiliki:
+
+| Field | Isi wajib |
+|---|---|
+| Prerequisite ID | ID unik |
+| Skill ID | Kompetensi yang diukur |
+| Deskripsi | Perilaku/kemampuan spesifik |
+| Jenis | Kritis / penguat |
+| Dependency | Skill target yang membutuhkan |
+| Alasan | Mengapa prasyarat dibutuhkan |
+| Indikator | Respons yang dapat diamati |
+| Diagnostik | Minimal satu butir/observasi yang valid |
+| Kunci/rubrik | Jawaban dan cara menilai |
+| Error code | Kode kesalahan yang dapat ditindaklanjuti |
+| Jalur remediasi | Sesi/penjelasan/latihan yang tepat |
+| Retest | Butir paralel, bukan salinan |
+| Gate | Kondisi lulus dan aturan evidence |
+
+Bedakan:
+- **Kritis:** jika belum dikuasai, murid belum dapat mengikuti bagian inti yang bergantung pada skill tersebut.
+- **Penguat:** membantu kelancaran, tetapi tidak otomatis memblokir seluruh bab. Berikan dukungan saat dibutuhkan.
+
+Jangan memasukkan prasyarat hanya karena berdekatan topiknya. Harus ada hubungan dependency yang dapat dijelaskan.
+
+### 3.2 S00 pretest
+
+S00 wajib untuk semua murid dan harus berdiri sebagai sesi diagnostik tersendiri.
+
+Persyaratan:
+1. Mengukur prasyarat yang benar-benar diperlukan untuk bab.
+2. Setiap item terhubung ke Prerequisite ID dan Skill ID.
+3. Menggunakan lebih dari satu bentuk bukti bila satu item rawan menebak atau tidak cukup mewakili skill.
+4. Memisahkan hasil per skill; skor agregat tidak boleh menjadi satu-satunya dasar routing.
+5. Menyediakan kunci, rubrik, error code, serta keputusan untuk respons benar, salah, kosong, tidak lengkap, dan tidak valid.
+6. Tidak menguji materi inti yang belum diajarkan sebagai prasyarat.
+7. Tidak menghukum murid atau memaksa pengulangan kompetensi yang telah terbukti dikuasai.
+8. Retest memakai item paralel dengan tingkat tuntutan sebanding.
+
+### 3.3 Empat status kesiapan dan routing
+
+Gunakan empat status operasional berikut pada profil kesiapan. Status adalah ringkasan routing; keputusan tetap harus dapat ditelusuri ke evidence per skill.
+
+| Status | Kondisi operasional | Routing |
+|---|---|---|
+| **SIAP** | Semua prasyarat kritis yang relevan memiliki evidence memadai dan stabil | Langsung ke S01 |
+| **HAMPIR SIAP** | Satu skill kritis belum stabil / hanya satu evidence yang memadai / kesalahan terlokalisasi | Micro-lesson atau SP yang menargetkan skill tersebut, lalu retest |
+| **PERLU PEMATANGAN** | Dua atau lebih prasyarat kritis belum dikuasai atau terdapat gap konseptual/prosedural yang saling terkait | Jalur prasyarat terarah (SP1/SP2 atau sesi lebih spesifik), praktik, lalu retest |
+| **NEEDS_REVIEW** | Evidence tidak cukup/bertentangan, respons tidak dapat dinilai, atau kegagalan berulang setelah dukungan yang dirancang | Jangan auto-pass/auto-fail; minta pemeriksaan guru atau diagnostik alternatif |
+
+Aturan:
+- Jangan menetapkan ambang angka universal untuk semua bab.
+- Tetapkan kriteria per skill setelah item/rubrik diperiksa.
+- Status SIAP tidak membebaskan murid dari S01.
+- Murid yang belum siap hanya mengerjakan prasyarat yang relevan, bukan mengulang seluruh materi.
+- Setelah remediasi, retest harus mengukur skill yang sama dengan item baru.
+- Bila dua siklus remediasi tidak menghasilkan evidence kemajuan, hentikan retry identik dan arahkan ke NEEDS_REVIEW/dukungan guru. Jumlah siklus dapat disesuaikan jika blueprint memberi alasan dan aturan yang jelas.
+
+## 4. Urutan pengajaran Matematika
+
+Gunakan urutan fungsional ini dan sesuaikan dengan materi:
+
+1. **Prasyarat:** diagnosis dan pematangan skill yang dibutuhkan.
+2. **Makna konsep:** bangun pengertian sebelum memperkenalkan shortcut.
+3. **Representasi:** gunakan konkret, visual, verbal, tabel, diagram, garis bilangan, atau simbol sesuai konsep.
+4. **Prosedur/operasi:** ajarkan kapan, mengapa, dan bagaimana prosedur berlaku.
+5. **Pemodelan soal:** identifikasi tuntutan, data, hubungan, dan model jika soal memerlukan pemodelan.
+6. **Three-Step:** terapkan metode dasar secara eksplisit dan konsisten.
+7. **Latihan terbimbing:** guru/HTML memberi prompt, murid mengambil keputusan dan mengerjakan.
+8. **Gerbang PASS:** buktikan kompetensi dasar sebelum memperkenalkan strategi cepat.
+9. **Tiga Langkah Cepat:** ajarkan strategi efisien hanya setelah dasar benar-benar dikuasai.
+10. **Transfer:** uji pada soal/representasi/konteks baru yang masih berada dalam batas kompetensi.
+
+Urutan boleh mengulang konsep dan prosedur secara spiral bila diperlukan, tetapi blueprint harus menyatakan alasan, transisi, dan evidence tiap tahap.
+
+## 5. TKA Question Detective — teknik pemodelan soal
+
+Gunakan untuk soal cerita atau soal yang membutuhkan pemahaman stimulus dan pemodelan. Jangan menjadikannya ritual isian untuk soal simbolik langsung yang tidak memerlukannya.
+
+Lima operasi berpikir:
+
+1. **Find the Question / DITANYAKAN:** apa yang benar-benar diminta?
+2. **Find the Data / DIKETAHUI:** informasi apa yang tersedia?
+3. **Find the Relationship:** hubungan matematika apa yang mengaitkan data dengan pertanyaan? Bedakan data relevan, pengalih, dan data yang tidak cukup.
+4. **Choose the Strategy:** model/representasi/operasi apa yang sesuai dan mengapa?
+5. **Check the Answer:** apakah hasil menjawab pertanyaan dan masuk akal?
+
+Aturan:
+- Jangan mengajarkan pencocokan kata kunci mekanis (misalnya satu kata selalu berarti operasi tertentu).
+- Murid harus menjelaskan hubungan, bukan sekadar menandai kata.
+- Jika informasi tidak cukup atau ada data pengalih, desain harus menguji keputusan itu secara sahih.
+- Model dapat berupa gambar, tabel, diagram, persamaan, ekspresi, garis bilangan, atau operasi.
+- Question Detective adalah tahap pemahaman/pemodelan; bukan pengganti Three-Step.
+
+## 6. Three-Step Solutive Learning — wajib untuk Matematika
+
+Gunakan istilah baku: **SIAPKAN → KERJAKAN → SELESAIKAN**. Ketiga langkah harus terlihat dalam contoh kerja, latihan terbimbing, dan asesmen yang memang menilai proses penyelesaian. Jangan hanya menampilkan tiga label tanpa tindakan murid.
+
+### 6.1 Sebelum Three-Step: pahami soal
+
+Untuk soal konteks, murid lebih dahulu mengidentifikasi:
+- **DITANYAKAN** — target yang harus dijawab;
+- **DIKETAHUI** — data/informasi yang diberikan;
+- **DATA RELEVAN** — data yang diperlukan, pengalih, atau informasi yang belum cukup;
+- **HUBUNGAN/MODEL** — relasi matematika yang mewakili situasi.
+
+Untuk soal simbolik langsung, cukup identifikasi target dan data dari ekspresi; jangan memaksakan format soal cerita.
+
+### 6.2 Tiga langkah dasar
+
+| Langkah | Tindakan murid | Prompt pemandu | Bukti yang dicatat |
+|---|---|---|---|
+| **SIAPKAN** | Memastikan apa yang ditanyakan; memilih data/operasi/model; menyamakan satuan atau menyiapkan representasi bila diperlukan | “Apa yang dicari? Informasi mana yang dipakai? Operasi/model apa yang sesuai? Apakah satuannya sudah sama?” | Target, data, model/operasi, persiapan/satuan |
+| **KERJAKAN** | Menjalankan operasi/prosedur secara benar; menulis langkah antara yang relevan | “Tunjukkan prosesnya. Apa yang kamu lakukan terlebih dahulu dan mengapa?” | Langkah hitung, transformasi, intermediate values |
+| **SELESAIKAN** | Menyederhanakan/mengonversi bila perlu; memeriksa kewajaran atau operasi balik; menulis satuan dan jawaban akhir yang tepat | “Apakah hasilnya masuk akal? Bagaimana memeriksanya? Apakah sudah menjawab pertanyaan?” | Pemeriksaan, interpretasi, satuan, final answer |
+
+Aturan domain:
+- Tidak semua soal membutuhkan satuan atau konversi; tandai N/A bila tidak relevan.
+- Tidak semua soal membutuhkan model cerita; gunakan representasi yang tepat.
+- Pemeriksaan dapat berupa operasi balik, estimasi, substitusi, pembandingan visual, atau cara lain yang sahih.
+- Jangan memberi nilai penuh hanya karena final answer benar bila asesmen memang menilai proses.
+- Jangan menghukum murid karena tidak menulis langkah yang tidak relevan; rubrik harus sesuai konstruk yang diukur.
+
+### 6.3 Naskah pengajaran dan respons korektif
+
+Untuk setiap contoh kerja/latihan terbimbing, blueprint harus menuliskan:
+- pertanyaan pemandu guru/HTML;
+- respons yang diharapkan;
+- minimal satu respons salah yang mungkin muncul;
+- feedback korektif yang spesifik;
+- representasi/hint alternatif;
+- titik pengurangan bantuan.
+
+Feedback tidak boleh hanya berkata “salah, coba lagi”. Jelaskan kesalahan dan arahkan ke keputusan berikutnya.
+
+## 7. Gerbang PASS — bukti penguasaan dasar
+
+Gerbang PASS harus ditempatkan setelah murid mendapat pengajaran dan latihan yang cukup, sebelum strategi cepat.
+
+Setiap blueprint wajib menetapkan:
+- kompetensi/Skill ID yang diuji;
+- jumlah dan jenis bukti;
+- item baru (bukan menyalin contoh);
+- kriteria per skill;
+- aturan jawaban ekuivalen;
+- rubric proses dan final answer;
+- kondisi lulus, belum lulus, dan evidence tidak cukup;
+- routing setelah keputusan.
+
+Aturan:
+- Tidak ada persentase PASS universal.
+- Skor agregat tidak boleh mengompensasi kegagalan pada skill kritis.
+- Satu jawaban benar tidak cukup untuk mastery bila skill membutuhkan bukti berulang/representasi berbeda.
+- Jawaban benar tanpa alasan/proses tidak memenuhi kriteria jika alasan/proses merupakan target.
+- Gerbang PASS adalah keputusan desain asesmen; status murid aktual ditentukan LMS berdasarkan evidence dan rule yang disetujui.
+
+## 8. Tiga Langkah Cepat — strategi efisien setelah dasar
+
+Tiga Langkah Cepat adalah lapisan strategi efisien, bukan pengganti Three-Step dasar. Ajarkan setelah murid lulus Gerbang PASS untuk kompetensi dasar yang relevan.
+
+Setiap strategi cepat wajib memuat:
+1. **Kapan digunakan** — kondisi/struktur soal yang cocok.
+2. **Langkah ringkas** — prosedur efisien yang dapat dijalankan.
+3. **Mengapa sahih** — alasan matematis, bukan trik hafalan.
+4. **Batas penggunaan** — kondisi ketika strategi tidak berlaku/tidak efisien.
+5. **Kontra-contoh** — soal yang tampak mirip tetapi tidak cocok.
+6. **Pemeriksaan** — cara memastikan hasil tetap benar.
+7. **Transfer** — soal baru untuk menguji pemilihan strategi, bukan hanya meniru.
+
+Jangan menyebut strategi “cepat” bila hanya menghilangkan langkah penting atau menurunkan ketepatan. Murid harus dapat memilih metode dasar saat strategi cepat tidak cocok.
+
+## 9. Desain contoh dan latihan
+
+Blueprint bab harus menyediakan contoh kerja dan latihan bertingkat.
+
+### 9.1 Setiap worked example
+- tujuan/Skill ID;
+- stimulus dan data;
+- DITANYAKAN/DIKETAHUI bila relevan;
+- representasi/model;
+- SIAPKAN, KERJAKAN, SELESAIKAN;
+- alasan tiap keputusan penting;
+- cek hasil;
+- kemungkinan miskonsepsi;
+- pertanyaan pemandu dan respons yang diharapkan;
+- respons korektif;
+- variasi tanpa bantuan.
+
+### 9.2 Jenjang latihan
+Gunakan jenjang yang relevan, bukan sekadar menambah angka:
+- **Fondasi:** konsep/representasi/prasyarat langsung.
+- **Prosedur:** akurasi langkah dasar.
+- **Aplikasi:** pemilihan operasi/model pada konteks.
+- **Penalaran:** alasan, perbandingan strategi, atau analisis kesalahan.
+- **Transfer:** variasi konteks/representasi yang belum dilatih secara identik.
+
+Setiap butir wajib punya Item ID, Skill ID, kunci, solusi, rubrik, error code, dan status inti/pengayaan.
+
+## 10. Sesi dan flowchart
+
+### 10.1 Kontrak sesi minimal
+
+| Session ID | Fungsi | Wajib |
+|---|---|---|
+| S00 | Pretest prasyarat/kesiapan | Semua murid |
+| SP1/SP2 | Pematangan prasyarat terarah; jumlah dapat bertambah bila perlu | Kondisional |
+| S01 | Full HTML core: penjelasan, representasi, checkpoint, worked example, praktik terbimbing, feedback, ringkasan | Semua murid |
+| S02+ | Latihan mandiri/aktivitas lanjutan | Sesuai blueprint bab |
+| S-FINAL | Asesmen akhir bab dan transfer yang ditetapkan | Semua murid |
+| S-REMED | Remediasi spesifik per gap | Kondisional |
+| S-RETEST | Retest paralel | Kondisional |
+
+Nama sesi tambahan dapat digunakan, tetapi manifest harus menjaga identitas dan fungsi yang jelas. Jangan mengandalkan nomor sesi lama jika sudah ada manifest kanonis.
+
+### 10.2 Flowchart wajib
+
+Setiap blueprint bab Matematika harus memuat:
+1. **Master journey flowchart** yang menghubungkan seluruh sesi, menunjukkan wajib/kondisional, jenis artefak, dan routing.
+2. **Flowchart S00** untuk diagnostik dan klasifikasi readiness.
+3. Flowchart setiap sesi prasyarat.
+4. **Flowchart S01** untuk penjelasan, checkpoint, Three-Step, feedback, dan praktik terbimbing.
+5. Flowchart setiap sesi HTML mandiri.
+6. Flowchart setiap aktivitas H5P/native interaktif yang berdiri sendiri.
+7. Flowchart S-FINAL, remediasi, dan retest.
+
+Flowchart harus menyebut kondisi keputusan, bukan hanya panah “lanjut”. ID pada diagram harus cocok dengan Session ID, Skill ID, Activity ID, Error Code, dan Item ID.
+
+## 11. Rubrik, evidence, dan mastery
+
+Setiap event/evidence harus dapat ditautkan ke:
+- chapter/material ID dan version;
+- session ID;
+- activity/item ID;
+- skill/prerequisite ID;
+- attempt ID;
+- artifact/rubric version;
+- response atau referensi response;
+- correctness/score bila relevan;
+- process/step evidence bila dinilai;
+- error code/hint bila ada;
+- completion state dan timestamp.
+
+Pisahkan:
+- **activity completion** — aktivitas selesai;
+- **skill evidence** — bukti kemampuan tertentu;
+- **skill mastery** — status penguasaan menurut rule;
+- **chapter completion** — seluruh kewajiban bab terpenuhi.
+
+LMS menjadi sumber kebenaran mastery dan routing lintas sesi. HTML/H5P mengirim evidence; tidak menetapkan mastery final. Jangan mengklaim mastery dari video view, jumlah klik, atau skor total saja.
+
+## 12. Standar visual dan representasi matematika
+
+- Diagram/garis bilangan/tabel harus memiliki skala, label, ukuran, dan relasi yang benar.
+- Pecahan: keseluruhan dan bagian sama besar harus benar; pembilang/penyebut harus sesuai visual.
+- Geometri: bentuk, sudut, ukuran, orientasi, dan relasi tidak boleh menyesatkan.
+- Pengukuran: besaran, satuan, konversi, dan simbol harus benar.
+- Data: angka, frekuensi, skala, sumbu, dan legenda harus cocok dengan sumber.
+- Visual dekoratif tidak boleh menyamar sebagai bukti matematis.
+- Gunakan SVG/HTML terukur untuk diagram yang memerlukan presisi. Jangan mengandalkan gambar generatif untuk geometri/kuantitas presisi.
+- Informasi tidak boleh bergantung pada warna saja.
+
+## 13. Batas kurikulum, TKA, dan sumber
+
+Untuk setiap bab:
+- petakan tujuan ke materi final dan sumber resmi;
+- bedakan CP (urutan/kedalaman pembelajaran) dari kisi-kisi TKA (cakupan asesmen);
+- catat fase, elemen, sub-elemen, tanggal dan status verifikasi;
+- tandai inti, pendukung, pengayaan, dan transfer;
+- jangan mengklaim topik pengayaan sebagai kompetensi inti TKA;
+- jangan menambah teknik/operasi di luar cakupan tanpa label dan alasan;
+- bila sumber salah/ambigu, hentikan klaim dan minta verifikasi ahli.
+
+## 14. Kartu spesifikasi bab — 12 komponen
+
+Setiap blueprint Matematika wajib memiliki 12 kartu/komponen berikut:
+
+1. **Identity & source:** Material ID, jenjang/fase, judul, sumber, versi, batas cakupan.
+2. **Outcome map:** tujuan, kompetensi, Skill ID, indikator.
+3. **Prerequisite map:** dependency, status kritis/penguat, alasan.
+4. **S00 diagnostic:** item, kunci, rubrik, error code, readiness routing.
+5. **Core learning map:** urutan konsep → representasi → prosedur.
+6. **Three-Step lesson design:** contoh, prompt guru, respons, feedback.
+7. **Question Detective map:** hanya pada soal yang memerlukan pemodelan.
+8. **Worked examples & exercise ladder:** fondasi, prosedur, aplikasi, penalaran.
+9. **PASS gate & quick strategy:** kriteria skill, Tiga Langkah Cepat, batas/kontra-contoh/cek.
+10. **Transfer & final assessment:** item baru, rubrik, mastery evidence.
+11. **Remediation & retest:** error-to-skill routing, parallel items, needs_review.
+12. **Technical/QA contract:** flowcharts, events, accessibility, H5P/HTML, versioning, acceptance.
+
+## 15. Definition of Done blueprint Matematika
+
+Blueprint belum siap diajukan approval bila:
+- sumber materi dan kurikulum belum diverifikasi;
+- kompetensi/Skill ID tidak terukur;
+- prasyarat tidak memiliki dependency dan bukti;
+- S00 tidak memetakan item ke skill;
+- routing empat status readiness tidak jelas;
+- Three-Step hanya menjadi slogan tanpa prompt, respons, dan evidence;
+- Question Detective dipakai secara mekanis atau tidak relevan;
+- contoh kerja tidak menunjukkan alasan dan pemeriksaan;
+- latihan tidak bertingkat;
+- Gerbang PASS tidak memiliki kriteria per skill;
+- Tiga Langkah Cepat tidak memiliki kondisi, batas, kontra-contoh, dan cek;
+- transfer tidak menguji pemilihan strategi pada variasi baru;
+- flowchart wajib hilang atau bertentangan dengan tabel sesi;
+- answer key/rubrik belum diverifikasi;
+- traceability sumber → skill → prerequisite → item → session → activity → evidence → LMS terputus.
+
+## 16. Status dan perubahan
+
+- Dokumen ini adalah standar khusus Matematika dan berdampingan dengan master universal.
+- Tidak mengubah standar untuk Bahasa Indonesia, IPA, IPS, PAI, atau mata pelajaran lain.
+- Perubahan pada definisi Three-Step, prasyarat, Gerbang PASS, Tiga Langkah Cepat, dan routing merupakan perubahan substantif dan perlu versioning/review.
+- Persetujuan blueprint bab tetap mengikuti aturan sederhana pada `master-blueprint.md`.
+- Approval dokumen master ini tidak otomatis menyetujui blueprint bab atau artefak produksi.
