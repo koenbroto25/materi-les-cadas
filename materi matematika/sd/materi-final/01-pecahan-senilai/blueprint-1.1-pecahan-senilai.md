@@ -529,7 +529,7 @@ Remediasi ditentukan berdasarkan Skill ID dan jenis kesalahan konseptual, bukan 
 | Skill | Retest Cycle A | Retest Cycle B | Kriteria konten |
 |---|---|---|---|
 | FRAC-MEANING | RT-MEAN-A: model 4/11 baru | RT-MEAN-B: model 7/12 baru | Model dan interpretasi pembilang/penyebut benar |
-| EQUAL-WHOLE | RT-WHOLE-A: whole 15 cm vs 27 cm, masing-masing 1/3; bandingkan secara kualitatif | RT-WHOLE-B: pita 18 cm dengan 2/3 diarsir dibandingkan pita 24 cm dengan 1/2 diarsir | Menentukan panjang absolut; RT-WHOLE-B membuktikan proporsi berbeda dapat menghasilkan panjang arsiran sama |
+| EQUAL-WHOLE | RT-WHOLE-A: whole 15 cm vs 27 cm, masing-masing 1/3; bandingkan secara kualitatif | RT-WHOLE-B: tabel dua pita (18 cm dengan 2/3 dan 24 cm dengan 1/2) dengan kolom klaim siswa; siswa memilih klaim mana yang didukung data dan membuktikan kedua arsiran 12 cm | Menentukan panjang absolut; Cycle B meminta evaluasi argumen dan bukti, tidak sekadar mengulang perhitungan Cycle A |
 | EQUIV-VISUAL | RT-VIS-A: 3/9 dan 1/3 pada grid baru | RT-VIS-B: 4/12 dan 1/3 pada susunan titik | Mengidentifikasi kesetaraan dan memberi alasan |
 | EQUIV-NUMBERLINE | RT-NL-A: bangun garis 0–1 dan letakkan 3/8 serta 6/16 pada titik sama | RT-NL-B: diagnosis grafik salah yang menempatkan 5/12 pada tick 1/2; koreksi posisi dan jelaskan | Membangun representasi dan mendiagnosis posisi yang keliru |
 | EQUIV-RULE | RT-RULE-A: 7/15 dengan faktor 2 → 14/30 | RT-RULE-B: lembar kerja mengubah 5/12 menjadi 10/36; identifikasi faktor tidak sama dan koreksi menjadi 10/24 | Faktor sama pada pembilang dan penyebut |
@@ -751,7 +751,7 @@ Seluruh 84 baris memiliki `item_version = 1.1`; status review `DRAFT — MENUNGG
 | RT-MEAN-A | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 4/11 dan interpretasi benar | ACCURACY_FIRST |
 | RT-MEAN-B | S-RETEST §11 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | model 5/12 | ACCURACY_FIRST |
 | RT-WHOLE-A | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | banding kualitatif + alasan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | whole 15 vs 27 cm; bagian pada 27 cm lebih panjang | ACCURACY_FIRST |
-| RT-WHOLE-B | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | hitung + bandingkan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | pita A: 2/3 × 18 cm = 12 cm; pita B: 1/2 × 24 cm = 12 cm; panjang arsiran sama walau proporsi dan whole berbeda | ACCURACY_FIRST |
+| RT-WHOLE-B | S-RETEST §11 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | evaluasi klaim + bukti numerik; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | Tabel 18 cm pada 2/3 dan 24 cm pada 1/2; hitung kedua arsiran 12 cm, lalu evaluasi klaim bahwa proporsi sama diperlukan agar panjang sama (klaim salah) | ACCURACY_FIRST |
 | RT-VIS-A | S-RETEST §11 | EQUIV-VISUAL / N/A—core | V03 | identifikasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 3/9=1/3 pada grid baru | ACCURACY_FIRST |
 | RT-VIS-B | S-RETEST §11 | EQUIV-VISUAL / N/A—core | V03 | membangun array + alasan; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | Susun 12 titik menjadi tiga kelompok sama besar untuk menunjukkan 4/12=1/3; jelaskan kelompok yang dibentuk | ACCURACY_FIRST |
 | RT-NL-A | S-RETEST §11 | EQUIV-NUMBERLINE / N/A—core | V06 | membangun garis + penempatan + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | Bangun garis 0–1 dengan partisi delapan sama besar; tempatkan 3/8 dan 6/16 pada titik sama | ACCURACY_FIRST |
