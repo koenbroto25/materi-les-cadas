@@ -892,7 +892,7 @@ Bagian ini menjadi spesifikasi kanonis. Bila §5, §6, §14, §17, atau tabel/fl
 | S-FINAL | Final test bab | Sesi asesmen tersendiri | Wajib | Sampel semua skill target |
 | S-REMED | Remediasi spesifik | Sesi/aktivitas sesuai gap | Kondisional | Skill/error code yang belum lulus |
 | S-RETEST | Retest paralel | Sesi asesmen tersendiri atau bagian terkontrol S-REMED | Kondisional | Kompetensi yang diremediasi |
-| S-TRANSFER | Transfer dan refleksi | Sesi tersendiri atau segmen S02/S-FINAL yang ditandai | Wajib sebagai bukti transfer | Penerapan pada soal/representasi baru |
+| S-TRANSFER | Segmen transfer dan refleksi | Bagian wajib S-FINAL; dapat dipisah sebagai sesi hanya bila manifest/blueprint versi berikutnya menetapkannya | Wajib sebagai bukti transfer | Penerapan pada soal/representasi baru |
 
 **Pemetaan ID lama:** S00 Welcome menjadi orientasi internal S01; S01 Diagnostik lama digantikan S00 Pretest; S02A menjadi SP1; S02B menjadi SP2; S03–S09 menjadi segmen internal S01, bukan sesi HTML terpisah; S10 menjadi S02; S11 menjadi S-FINAL; S12 menjadi S-TRANSFER. ID lama tidak boleh dipakai sebagai Session ID baru.
 
@@ -1081,17 +1081,20 @@ flowchart TD
  E -->|"Ya"| F["Kirim evidence per Skill ID"]
  F --> G["LMS evaluasi rule version dan bukti per skill"]
  G --> H{"Evidence cukup dan semua skill kritis memenuhi rule?"}
- H -->|"Ya"| I["Unlock S-TRANSFER / tandai final test lulus"]
- H -->|"Tidak"| J["Peta gap per Skill ID dan Error Code"]
- J --> K["Unlock S-REMED lalu S-RETEST paralel"]
- K --> L["LMS evaluasi evidence retest"]
- L --> H
+ H -->|"Ya"| I["Evaluasi segmen transfer FT-10"]
+ I --> J{"Evidence transfer memadai?"}
+ J -->|"Ya"| K["Tandai S-FINAL lulus; kirim laporan bab"]
+ J -->|"Tidak"| M["Peta gap Skill ID/Error Code"]
+ H -->|"Tidak"| M
+ M --> N["Unlock S-REMED lalu S-RETEST paralel"]
+ N --> O["LMS evaluasi evidence retest"]
+ O --> H
 ~~~
 
 ### 19.7B Flowchart S-TRANSFER — penerapan baru
 ~~~mermaid
 flowchart TD
- A["LMS launch S-TRANSFER"] --> B["Tampilkan soal/representasi baru yang belum pernah dipakai"]
+ A["S-FINAL membuka segmen transfer S-TRANSFER"] --> B["Tampilkan soal/representasi baru yang belum pernah dipakai"]
  B --> C["Murid memilih strategi dan menyelesaikan secara mandiri"]
  C --> D["Murid memberi alasan atau pemeriksaan sesuai skill"]
  D --> E["Rubrik menilai penerapan dan transfer"]
