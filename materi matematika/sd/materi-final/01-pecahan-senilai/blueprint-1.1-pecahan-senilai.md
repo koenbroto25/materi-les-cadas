@@ -165,13 +165,13 @@ flowchart TD
  F -- Ya --> G[SP2: pengajaran operasi]
  F -- Tidak --> H[NEEDS_REVIEW / probe alternatif]
  E --> I{Gap konsep selesai?}
- I -- Tidak --> J{Gap operasi terpisah masih terkonfirmasi?}
+ I -- Tidak --> J{Gap operasi terpisah masih terkonfirmasi dan SP2 belum dijalankan?}
  J -- Ya --> G
  J -- Tidak --> H
  I -- Ya --> K{Gap operasi masih terkonfirmasi?}
  K -- Ya --> G
  K -- Tidak --> C
- G --> L{Gap operasi selesai?}
+ G --> L{Semua gap kritis yang terkonfirmasi sudah selesai?}
  L -- Ya --> C
  L -- Tidak --> H
  C --> M[Gerbang PASS]
@@ -190,7 +190,7 @@ flowchart TD
 **Invarian:**
 1. Segmen Tiga Langkah Cepat hanya terbuka setelah PASS.
 2. Kegagalan SP1 tidak menghapus gap operasi yang terpisah; jika gap operasi telah terkonfirmasi, SP2 tetap dijalankan.
-3. Jika gap masih terkonfirmasi dan SP terkait belum dijalankan, jalankan SP tersebut sebelum NEEDS_REVIEW.
+3. Jika SP1 gagal sementara gap operasi terpisah telah terkonfirmasi dan SP2 belum dijalankan, jalankan SP2; setelah SP2, evaluasi ulang SEMUA gap. SP2 lulus tidak menghapus gap konsep yang masih terbuka.
 4. Setelah semua SP relevan dijalankan, gap belum selesai → NEEDS_REVIEW; S01 tetap terkunci sampai keputusan terdokumentasi.
 5. PENDING_REVIEW bukan PASS/FAIL. Sesi menunggu hasil review; murid tidak boleh terjebak tanpa status.
 6. Override hanya oleh guru berwenang, server-side, dengan actor, reason, note, timestamp, prior_state, new_state, dan evidence_ref.
@@ -225,7 +225,7 @@ Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedb
 | Item ID | Prompt/stimulus | Kunci |
 |---|---|---|
 | CP-01 | Pilih model 4/7 dari tiga gambar; satu memiliki bagian tidak sama besar | 4 dari 7 bagian sama besar |
-| CP-02 | Dua pita sama panjang: 3/6 dan 1/2; apakah arsiran sama? | Ya, nilai sama |
+| CP-02 | Dua pita sama panjang: 2/8 dan 1/4; apakah arsiran sama? | Ya, nilai sama |
 | CP-03 | Bandingkan 3/7 dengan 9/21 | Senilai; faktor ×3 |
 | CP-04 | Lengkapi 4/9 = ?/27 | 12; faktor ×3 |
 | CP-05 | Tempatkan 3/8 dan 6/16 pada garis 0–1 | Titik sama |
