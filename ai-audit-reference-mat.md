@@ -1,7 +1,7 @@
 # AI AUDIT REFERENCE — BLUEPRINT MATEMATIKA LES CADAS
 
 - **Status:** DRAFT — standar audit teknis khusus blueprint Matematika.
-- **Versi:** 1.3
+- **Versi:** 1.4
 - **Tanggal:** 1 Januari 2027
 - **Cakupan:** audit terhadap `master-blueprint-mat.md` dan seluruh blueprint bab Matematika Les Cadas.
 - **Dokumen pendamping wajib:** `master-blueprint.md`, `master-blueprint-mat.md`, `acuan-tka-mat.md`, `ai-audit-reference.md`, materi final bab, dan sumber resmi Matematika yang relevan.
@@ -607,3 +607,31 @@ Sebelum mengeluarkan verdict, auditor wajib memastikan:
 - [ ] Kebutuhan integrasi LMS dipisahkan dari kewajiban konten.
 - [ ] Status naskah, blueprint, approval, runtime, aksesibilitas, dan efektivitas tidak dicampur.
 - [ ] Setiap temuan memiliki bukti, severity, disposition, acceptance criteria, dan status closure yang benar.
+- [ ] Riwayat pembelajaran sebelumnya dapat ditelusuri; jangan menganggap CP, kerangka TKA, atau soal terdahulu sebagai bukti bahwa kompetensi telah diajarkan kepada siswa.
+- [ ] Setiap angka, operasi antara, faktor, hasil, satuan, dan representasi sesuai tahap belajar/usia SD serta prasyarat yang telah diajarkan.
+- [ ] Batas numerik editorial dibedakan dari batas normatif resmi; jangan menciptakan batas resmi yang tidak dinyatakan sumber.
+- [ ] Soal konteks mengukur konstruk bab; jangan mengubahnya menjadi tes operasi lain yang hanya berdekatan dengan topik.
+
+
+### 21.10 Riwayat pembelajaran sebelumnya dan batas numerik sesuai usia
+
+Prinsip utama untuk materi persiapan TKA: **materi yang diuji harus berakar pada kompetensi, konsep, representasi, dan operasi yang telah diajarkan sebelumnya kepada siswa.** Kerangka TKA menetapkan relevansi asesmen; bukan silabus pengajaran yang otomatis membenarkan pengenalan materi baru. Soal TKA terdahulu dapat memberi contoh stimulus/tuntutan, tetapi tidak membuktikan frekuensi kemunculan, tidak menetapkan urutan pembelajaran, dan tidak menggantikan bukti bahwa suatu kompetensi telah diajarkan.
+
+Auditor wajib memisahkan empat lapis bukti:
+1. **Prior learning evidence:** materi/sumber pembelajaran sebelumnya, urutan prasyarat, dan kompetensi yang benar-benar diajarkan.
+2. **CP/fase:** kesesuaian perkembangan dan cakupan kompetensi pembelajaran.
+3. **Kerangka TKA/profil tahun:** relevansi kompetensi untuk asesmen yang berlaku.
+4. **Soal/contoh TKA terdahulu:** observasi bentuk stimulus dan tuntutan, bukan satu-satunya sumber scope atau dasar klaim frekuensi.
+
+Untuk setiap item, periksa:
+- apakah konstruk, operasi, representasi, istilah, dan strategi telah diajarkan sebelum item diberikan;
+- apakah item hanya mentransfer pengetahuan yang telah dipelajari ke konteks/representasi baru, atau justru memperkenalkan prosedur baru;
+- apakah prasyarat numerik (perkalian, pembagian, faktor, desimal, pengukuran, konversi satuan) telah diajarkan dan dibuktikan;
+- rentang pembilang/penyebut, faktor, bilangan antara, hasil, keseluruhan, satuan, jumlah langkah, dan kompleksitas hitung;
+- apakah beban numerik mendukung konstruk atau menjadi sumber kesulitan yang tidak relevan;
+- apakah angka yang dipakai realistis, mudah dibaca, dan sesuai perkembangan siswa SD;
+- apakah desimal/perseratusan, bilangan besar, pecahan campuran, atau operasi multi-langkah memerlukan kompetensi yang belum pernah diajarkan.
+
+**Tidak ada batas maksimum numerik universal yang boleh dikarang auditor.** Gunakan batas resmi jika sumber normatif benar-benar menetapkannya. Jika tidak, nilai profil numerik editorial per bab berdasarkan sumber pembelajaran terdahulu, CP/fase, prasyarat, serta kompleksitas operasi. Profil editorial harus diberi label PROVISIONAL bila belum divalidasi ahli/pilot dan tidak boleh dipresentasikan sebagai batas resmi TKA/kurikulum.
+
+Temuan MAJOR/CRITICAL jika item wajib mengukur operasi atau konsep baru yang tidak pernah diajarkan, atau beban numerik membuat item terutama menguji kemampuan aritmetika di luar konstruk yang dinyatakan. Rekomendasi tidak otomatis menjadi temuan; auditor harus menunjukkan item, bukti prior learning yang tersedia/tidak tersedia, operasi yang dituntut, dan dampaknya.

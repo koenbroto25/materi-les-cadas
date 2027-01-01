@@ -404,3 +404,37 @@ Laporan rekonsiliasi lengkap disimpan pada:
 Baseline yang dinyatakan auditor eksternal: `038f544e97147491535e05afac69a3ca79cd5d48`.
 
 Dokumen hasil rekonsiliasi dan perbaikan dibuat di branch `main` saja. Gunakan HEAD dan blob SHA aktual terbaru sebelum audit independen berikutnya; jangan memakai provenance lama dari register ini sebagai baseline audit baru.
+
+
+## 11. Keputusan pemilik dan revisi N-12 — 1 Januari 2027
+
+### 11.1 Prinsip pemilik yang menjadi dasar revisi
+
+Pemilik menegaskan bahwa materi persiapan TKA disusun dari kompetensi, konsep, representasi, dan operasi yang telah diajarkan sebelumnya kepada siswa. Fokus utama bukan menyalin daftar acuan TKA atau mengulang bentuk soal yang pernah keluar. Kerangka TKA digunakan untuk memeriksa relevansi asesmen; CP/fase dan materi terdahulu digunakan untuk memeriksa riwayat serta kesiapan belajar; soal terdahulu hanya menjadi contoh stimulus/tuntutan dan bukan bukti frekuensi atau dasar tunggal scope.
+
+Batas numerik wajib mempertimbangkan usia/tahap belajar SD. Tidak boleh mengarang batas resmi yang tidak dinyatakan sumber. Profil numerik editorial SD-01 ditetapkan secara konservatif di blueprint dan diberi label sebagai batas desain paket, bukan ketentuan resmi TKA/CP.
+
+### 11.2 Disposisi keputusan yang sebelumnya terbuka
+
+| Pertanyaan/isu | Disposisi setelah instruksi pemilik | Status |
+|---|---|---|
+| Target kelas reguler | Tidak diperlukan sebagai target administratif; SD-01 adalah materi persiapan TKA. Kesesuaian tahap belajar ditentukan dari CP/fase dan bukti materi yang telah diajarkan, bukan label kelas yang dipaksakan. | RESOLVED BY OWNER PRINCIPLE |
+| Cakupan pecahan dari kuantitas | Bukan tujuan inti SD-01. Dapat muncul sebagai bridge kontekstual hanya bila operasi yang dibutuhkan telah diajarkan; asesmen SD-01 harus tetap mengukur pecahan senilai/konteks bagian-keseluruhan. | RESOLVED FOR SD-01 |
+| Batas numerik SD | Gunakan profil editorial konservatif pada blueprint; bedakan dari batas resmi. Item di luar profil perlu bukti prior learning dan alasan pedagogis. | AUTHOR-ADDRESSED; independent review pending |
+| Durasi total S01 | Tidak menetapkan angka total tanpa data durasi segmen/pilot; pertahankan target waktu item sebagai NOT_CALIBRATED sampai dasar tersedia. | OPEN — EVIDENCE REQUIRED |
+| Consent/privasi, reviewer availability/SLA | Di luar repository materi dan tetap menjadi keputusan/pekerjaan repository LMS. | LMS BOUNDARY |
+
+### 11.3 Perubahan penulis yang diterapkan
+
+- Blueprint SD-01 dinaikkan dari v0.9 ke v1.0.
+- Ditambahkan prinsip prior-learning dan urutan otoritas: materi terdahulu → CP/fase → kerangka TKA → contoh soal terdahulu.
+- Ditambahkan profil numerik editorial SD-01: pembilang/penyebut dan hasil transformasi maksimal 50; faktor utama 2–5, faktor 6/7 hanya bila telah diajarkan; keseluruhan konteks maksimal 45 satuan; desimal satu angka di belakang koma bila memang diperlukan dan telah diajarkan.
+- Contoh 3/4 dari 28 m dipertahankan sebagai bridge bersyarat dan dihubungkan ke 21/28 = 3/4.
+- CP-08, FT-13, RT-MODEL-A/B diubah menjadi konteks bagian-keseluruhan yang mengukur pecahan senilai, bukan operasi pecahan × bilangan asli.
+- RT-NL-A tidak lagi mengharuskan konversi 7/20 ke desimal perseratusan.
+- `ai-audit-reference-mat.md` ditambah §21.10 untuk audit prior learning dan batas numerik sesuai usia SD.
+- Prompt audit lanjutan yang sudah ada diperbarui agar auditor memeriksa riwayat pembelajaran, semua angka/operasi, dan risiko overreach kompetensi.
+
+### 11.4 Batas closure
+
+Perubahan ini adalah tindakan penulis berdasarkan instruksi pemilik, bukan closure independen. Seluruh perubahan harus diperiksa ulang oleh auditor fresh-room pada commit terbaru. MAJ-03, novelty penuh, review ahli atas level kognitif, kalibrasi waktu, dan approval pemilik tetap mengikuti gerbang sebelumnya. Tidak ada file baru, branch baru, artefak produksi, atau deployment yang dibuat.
