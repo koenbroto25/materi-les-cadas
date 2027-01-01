@@ -874,7 +874,7 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 ### 17.4 Status persetujuan
 
 - Master Blueprint Matematika (master-blueprint-mat.md): DRAFT; masih menunggu review independen pihak ketiga sesuai project-rules.md §6.4 dan §7.2.
-- Blueprint khusus Matematika: laporan 1 Januari 2027 diterima, tetapi berstatus NOT AUDITABLE AS INDEPENDENT REVIEW; revisi pada commit ini belum memperoleh re-audit independen yang dapat diverifikasi.
+- Blueprint khusus SD-01: audit independen fresh-room Z.ai GLM-5.3 tanggal 1 Januari 2027 menyatakan CHANGES REQUIRED (11 MAJOR, 6 MINOR, 4 observation; 115/115 klaim hitung benar). Revisi penulis pasca-audit sudah diterapkan pada blueprint v1.0; re-audit independen atas revisi ini masih menunggu.
 - Blueprint khusus Matematika belum boleh diajukan untuk review pemilik sampai seluruh temuan review pihak ketiga telah diperbaiki, diverifikasi, dan dinyatakan approved.
 - Status progres, checklist internal, atau penutupan temuan oleh penulis bukan pengganti persetujuan pihak ketiga maupun persetujuan pemilik.
 
