@@ -748,11 +748,11 @@ Matriks ini berada di blueprint yang sama agar spesifikasi item, evidence, dan t
 ### 15.1 Aturan pengisian field yang berlaku untuk setiap baris
 
 - **Source reference:** rujukan sesi dan subbagian pada kolom kedua adalah lokasi spesifikasi item/prompt/kunci dalam blueprint ini. Dokumen materi final `materi matematika/sd/materi-final/01-pecahan-senilai.md` menjadi sumber pendukung konsep dan contoh; item yang mengubah stimulus/angka tetap harus dinilai sebagai adaptasi blueprint, bukan diklaim kutipan langsung dari sumber.
-- **Item version:** seluruh 84 item pada matriks §15.3 memiliki `item_version = 1.5`.
+- **Item version:** 82 item yang tidak berubah memiliki `item_version = 1.5`; PRE-02B dan CP-02 yang prompt/opsinya direvisi pada v1.8 memiliki `item_version = 1.6`.
 - **Provenance:** seluruh 84 item adalah rancangan konten internal SD-01 pada blueprint v1.1. Tidak ada klaim bahwa item berasal dari bank soal resmi TKA. Status provenance per item: `INTERNAL_BLUEPRINT_DESIGN`.
 - **Review status:** seluruh item `DRAFT — MENUNGGU RE-AUDIT INDEPENDEN`. Label level kognitif di bawah bersifat pemetaan editorial awal; `NOT_MAPPED` berarti item diagnostik prasyarat dan bukan klaim level kognitif TKA.
 - **Novelty check:** `NOT_VERIFIED` untuk seluruh item sampai auditor membandingkan prompt, stimulus, angka, struktur penalaran, dan representasi terhadap materi sumber lengkap serta seluruh item lain dalam paket. ID berbeda saja tidak membuktikan novelty.
-- **Rubric/key version:** versi konten item dan rubrik adalah `1.5` (`SD01-BP-1.5`); versi dokumen blueprint dapat berubah tanpa mengubah versi item bila konstruk/prompt/kunci tidak berubah.
+- **Rubric/key version:** item yang tidak berubah tetap `1.5` (`SD01-BP-1.5`); PRE-02B dan CP-02 menggunakan `1.6` (`SD01-BP-1.6`) karena prompt/opsi dikoreksi. Versi dokumen blueprint dapat berubah tanpa mengubah versi item bila konstruk/prompt/kunci tidak berubah.
 - **Evidence fields:** untuk semua item minimal `item_id, item_version, response, correctness, scoring_basis`; tambahkan `model_or_working, rationale, representation` jika prompt meminta proses/alasan/visual. Ini adalah spesifikasi bukti konten, bukan skema event atau API LMS.
 - **Timing start/stop:** untuk semua item, mulai ketika prompt dan stimulus lengkap sudah tampil dan item siap dikerjakan; waktu membaca termasuk. Berhenti ketika jawaban final dikirim atau manipulasi interaktif final dikonfirmasi. Tidak ada pause/resume atau aturan runtime yang ditetapkan di sini.
 - **Target time:** `target_time_sec = NOT_CALIBRATED` untuk setiap item. Tidak ditetapkan angka perkiraan tanpa klasifikasi kesulitan dan dasar kalibrasi item. Ini bukan berarti item bebas timing; artinya target numeriknya belum boleh diklaim.
@@ -781,14 +781,14 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 
 ### 15.3 Matriks traceability individual
 
-Terdapat 84 item dengan ID unik; seluruh `item_version = 1.5`. Setiap baris mencantumkan `target_time_sec = NOT_CALIBRATED` secara eksplisit (tidak ada angka waktu yang dikarang), klasifikasi `core_enrichment` (`PREREQUISITE` atau `CORE`), dan `rubric_profile` yang merujuk §10.3. Status review tetap `DRAFT — MENUNGGU RE-AUDIT INDEPENDEN`; pencatatan metadata bukan bukti novelty atau approval.
+Terdapat 84 item dengan ID unik: 82 item `item_version = 1.5` dan dua item yang prompt/opsinya direvisi (PRE-02B, CP-02) `item_version = 1.6`. Setiap baris mencantumkan `target_time_sec = NOT_CALIBRATED` secara eksplisit (tidak ada angka waktu yang dikarang), klasifikasi `core_enrichment` (`PREREQUISITE` atau `CORE`), dan `rubric_profile` yang merujuk §10.3. Status review tetap `DRAFT — MENUNGGU RE-AUDIT INDEPENDEN`; pencatatan metadata bukan bukti novelty atau approval.
 
 | Item ID | item_version | Sesi / source reference | Skill / prerequisite | Asset | Format / scoring_basis | Cognitive level* | Error code | Evidence / accuracy criterion | Timing mode | target_time_sec | core_enrichment | rubric_profile |
 |---|---|---|---|---|---|---|---|---|---|
 | PRE-01A | 1.5 | S00 §5.1 | FRAC-MEANING / SD01-PRE-MEANING | SD01-V01 | pilih model; kunci; AUTO_KEY | NOT_MAPPED | ERR-PARTITION | model whole tunggal; 3/5 benar | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-MEANING |
 | PRE-02A | 1.5 | S00 §5.1 | FRAC-MEANING / SD01-PRE-MEANING | SD01-V01 | identifikasi + makna; kunci; AUTO_KEY | NOT_MAPPED | ERR-NOTATION | pembilang 4 dan penyebut 7 dimaknai benar | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-MEANING |
 | PRE-01B | 1.5 | S00 §5.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | SD01-V04 | uraian singkat; RUBRIC_REVIEW | NOT_MAPPED | ERR-INSUFFICIENT-DATA | ukuran whole tidak diberikan → panjang absolut tidak dapat ditentukan | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-WHOLE |
-| PRE-02B | 1.5 | S00 §5.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | SD01-V04 | pilihan + alasan; kunci/rubrik; RUBRIC_REVIEW | NOT_MAPPED | ERR-WHOLE-MISMATCH | menyimpulkan bagian absolut pasti berbeda | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-WHOLE |
+| PRE-02B | 1.6 | S00 §5.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | SD01-V04 | pilihan + alasan; kunci/rubrik; RUBRIC_REVIEW | NOT_MAPPED | ERR-WHOLE-MISMATCH | menyimpulkan bagian absolut pasti berbeda | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-WHOLE |
 | PROBE-NUM-01A | 1.5 | S00 §5.1 | EQUIV-RULE / SD01-PRE-MULT | none | hitung; kunci 28; AUTO_KEY | NOT_MAPPED | ERR-MULTIPLY | 7×4=28 | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-MULT |
 | PROBE-NUM-01B | 1.5 | S00 §5.1 | EQUIV-RULE / SD01-PRE-MULT | none | hitung; kunci 30; AUTO_KEY | NOT_MAPPED | ERR-MULTIPLY | 6×5=30 | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-MULT |
 | PROBE-NUM-02A | 1.5 | S00 §5.1 | SIMPLIFY / SD01-PRE-DIV | none | hitung; kunci 8; AUTO_KEY | NOT_MAPPED | ERR-DIVIDE | 32÷4=8 | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-DIV |
@@ -818,7 +818,7 @@ Terdapat 84 item dengan ID unik; seluruh `item_version = 1.5`. Setiap baris menc
 | EX-W03 | 1.5 | S01 §8.1 | SIMPLIFY / N/A—core | SD01-V07 | worked example; proses + kunci; INSTRUCTIONAL_ONLY | APPLYING | ERR-REDUCTION-INCOMPLETE | 12/18=2/3 dan FPB(2,3)=1 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-INSTRUCTION |
 | EX-W04 | 1.5 | S01 §8.1 | EQUAL-WHOLE / N/A—core | SD01-V04 | worked example; kunci + feedback; INSTRUCTIONAL_ONLY | APPLYING | ERR-WHOLE-MISMATCH | 7 cm vs 11 cm; pasti berbeda | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-INSTRUCTION |
 | CP-01 | 1.5 | S01 §8.2 | FRAC-MEANING / N/A—core | SD01-V03 | pilih model; kunci; AUTO_KEY | KNOWING | ERR-PARTITION | 4/7 dan semua partisi sama besar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MEANING |
-| CP-02 | 1.5 | S01 §8.2 | FRAC-MEANING (primary); EQUIV-VISUAL (secondary) / N/A—core | SD01-V02-CP02A + SD01-V02-CP02B | dua bagian: diagnosis model + konstruksi kesetaraan; RUBRIC_REVIEW | APPLYING | ERR-PARTITION; ERR-EQUIVALENCE | Bagian A: identifikasi partisi tidak sama. Bagian B: model whole sama menunjukkan 3/12=1/4. Kedua komponen dinilai terpisah. | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MEANING + R-VISUAL (komponen terpisah) |
+| CP-02 | 1.6 | S01 §8.2 | FRAC-MEANING (primary); EQUIV-VISUAL (secondary) / N/A—core | SD01-V02-CP02A + SD01-V02-CP02B | dua bagian: diagnosis model + konstruksi kesetaraan; RUBRIC_REVIEW | APPLYING | ERR-PARTITION; ERR-EQUIVALENCE | Bagian A: identifikasi partisi tidak sama. Bagian B: model whole sama menunjukkan 3/12=1/4. Kedua komponen dinilai terpisah. | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MEANING + R-VISUAL (komponen terpisah) |
 | CP-03 | 1.5 | S01 §8.2 | EQUIV-RULE / N/A—core | none | banding + faktor; kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 3/7=9/21; faktor ×3 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
 | CP-04 | 1.5 | S01 §8.2 | EQUIV-RULE / N/A—core | none | isian; kunci/proses; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 5/12=15/36; faktor ×3 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
 | CP-05 | 1.5 | S01 §8.2 | EQUIV-NUMBERLINE / N/A—core | SD01-V06 | penempatan + alasan; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 5/14 dan 10/28 di titik sama | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-NUMBERLINE |
@@ -1029,6 +1029,34 @@ Pemeriksaan historis dilakukan terhadap isi blueprint, materi final bab, standar
 
 **Verdict pemeriksaan ini:** `INTERNAL STATIC RE-AUDIT — PASS WITH CONDITIONS` untuk struktur, metadata, pemetaan rubrik, dan konsistensi varian yang disebut di atas. Ini bukan verdict audit independen. Status keseluruhan blueprint tetap `REVISED — MENUNGGU RE-AUDIT INDEPENDEN FRESH-ROOM` dan approval pemilik. Review ahli Matematika bukan syarat. Sumber normatif eksternal, visual final, aksesibilitas runtime, pilot, dan kalibrasi tidak diuji ulang dalam sesi ini dan tidak diklaim PASS.
 
+
+### 15.4E Tindak lanjut temuan fresh-room SD-01 v1.7 — revisi penulis v1.8
+
+Baseline audit independen: commit `80882b77a9a5dc637fdf24c8c773db478` (laporan 2 Januari 2027; blob blueprint `2971f0fc2a63aab2b542caee1bec6e40e628d2f9`). Tabel ini merekam tindakan penulis setelah laporan diterima. Status AUTHOR-FIXED berarti perubahan diterapkan dan diperiksa secara internal; **bukan closure independen atau approval pemilik**.
+
+| Finding | Tindakan v1.8 | Status setelah tindakan penulis |
+|---|---|---|
+| FR-01 P1 | Evidence GATE-01A pada §15.3 dikoreksi menjadi 6/15=2/5 dengan pengelompokan 3→1; dilakukan sweep silang nilai pada register terhadap prompt/kunci sumber. | AUTHOR-FIXED; diff re-verification independen pending |
+| FR-02 P1 | Prompt CP-02 dikoreksi menjadi pengelompokan tiga bagian kedua belas menjadi satu bagian keempat; CP-02 dinaikkan ke item_version 1.6. | AUTHOR-FIXED; diff re-verification independen pending |
+| FR-03 P2 | §8.3A memetakan CP-02A ke segmen 2, CP-02B ke segmen 3, CP-07 dan CTX-03 ke segmen 5. | AUTHOR-FIXED; diff re-verification independen pending |
+| FR-04 P2 | Varian V05 pada inventaris utama diselaraskan dengan tiga varian aktual di tabel per-item: 2/5→8/20, 7/15→14/30, 7/15→21/45. | AUTHOR-FIXED; diff re-verification independen pending |
+| FR-05 P2 | Tautan V09 yang tidak dispesifikasikan dihapus dari SP1-RT-WHOLE-01, RT-WHOLE-A, dan RT-WHOLE-B; V04 tetap menjadi aset yang ditautkan. | AUTHOR-FIXED; diff re-verification independen pending |
+| FR-06 P2 | Kolom prerequisite untuk empat retest core MEAN/WHOLE diseragamkan menjadi N/A—core; retest tetap mengukur Skill ID core. | AUTHOR-FIXED; diff re-verification independen pending |
+| FR-07 P2 | §4.8A ditambahkan sebagai peta aktivitas remediasi konten per Skill ID/error, dengan latihan terarah dan retest paralel; keputusan pedagogis tidak lagi diserahkan ke LMS. | AUTHOR-FIXED; diff re-verification independen pending |
+| FR-08 P3 | Cognitive level GATE-01A diubah menjadi APPLYING karena wajib membaca model dan memberi alasan pengelompokan. | AUTHOR-FIXED; diff re-verification independen pending |
+| FR-09 P3 | Error code CTX-03 diselaraskan menjadi ERR-JUSTIFICATION. | AUTHOR-FIXED; diff re-verification independen pending |
+| FR-10 P3 | Status versi §17.4, label review, penunjuk sumber portal TKA No. 22, dan redaksi review ahli diselaraskan; review ahli tidak menjadi gerbang. | AUTHOR-FIXED; diff re-verification independen pending |
+| FR-11 P3 | Redaksi SP1 kini mengakomodasi probe kedua dengan representasi berbeda pada respons PARTIAL. | AUTHOR-FIXED; diff re-verification independen pending |
+| FR-12 P3 | PRE-02B kini mengenumerasi opsi A/B/C dan kunci B; PRE-02B dinaikkan ke item_version 1.6. Spesifikasi distraktor PRE-01A ditambahkan pada V01. | AUTHOR-FIXED; diff re-verification independen pending |
+| FR-13 P3 | §15.4A ditambah dokumentasi pasangan lintas stream, klaster nilai 1/3, kemiripan struktur CP-08/FT-13 dan S02-01/FT-01, serta nilai yang muncul pada materi sumber. | AUTHOR-FIXED; novelty tetap dapat dinilai ulang independen |
+| FR-14a P3 | `ai-audit-reference-mat.md` v1.6 memperbaiki rujukan SP2 yang basi menjadi kontrak faktor/pembagi 2–5 dan Cycle A/B. | AUTHOR-FIXED pada dokumen standar; diff re-verification independen pending |
+| FR-14b P3 | `MATHEMATICS_CONTENT_SCOPE.md` dan `lms-recommendation.md` tidak ditemukan di repo; tidak dibuat dokumen pengganti. Input tetap NOT VERIFIED. | OPEN — menunggu ketersediaan sumber yang dirujuk; tidak mengarang isi |
+| FR-14c P3 | Register AUD historis dipertahankan agar provenance tidak rusak; nomor/isi historis tetap harus dibaca bersama disclaimer versi yang sudah ada. | NOT CHANGED — rekomendasi opsional, bukan acceptance blocker |
+| FR-14d P3 | Baris status SP2 Cycle B ditambahkan pada §5.1A. | AUTHOR-FIXED; diff re-verification independen pending |
+
+**Catatan versi item:** hanya PRE-02B dan CP-02 yang prompt/opsinya berubah sehingga item_version dan rubric/key version dinaikkan menjadi 1.6. Item lain tetap 1.5. Versi dokumen blueprint 1.8 tidak otomatis mengubah versi seluruh 84 item.
+
+**Batas status:** pemeriksaan internal penulis tidak mengubah verdict fresh-room CHANGES REQUIRED menjadi PASS. Diperlukan re-verifikasi independen bertarget atas diff FR-01–FR-14d yang dapat diperbaiki, lalu approval pemilik. Review ahli Matematika, produksi aset, runtime LMS, H5P/HTML, pilot, dan kalibrasi tidak ditambahkan sebagai blocker kelengkapan dokumen.
 
 ## 16. Timing, calibration, TKA, dan batas verifikasi
 
