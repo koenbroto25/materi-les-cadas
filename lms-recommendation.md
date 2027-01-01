@@ -201,7 +201,7 @@ Dokumen ini adalah rekomendasi desain, bukan klaim bahwa fitur sudah tersedia, d
 Ketentuan ini menyelaraskan rekomendasi LMS dengan spesifikasi kanonis pada blueprint bab. Bila contoh lama bertentangan, gunakan bagian ini.
 
 ### 13.1 Identitas sesi kanonis
-Untuk pilot Pecahan Senilai gunakan S00, SP1, SP2, S01, S02, S-FINAL, S-REMED, S-RETEST, dan S-TRANSFER. S03–S09 lama adalah segmen internal S01, bukan sesi mandiri. LMS membaca manifest dan tidak mengandalkan urutan hardcoded di HTML.
+Untuk pilot Pecahan Senilai gunakan S00, SP1, SP2, S01, S02, S-FINAL, S-REMED, dan S-RETEST. S-TRANSFER adalah segmen wajib di dalam S-FINAL (bukan sesi mandiri kecuali manifest versi mendatang menetapkannya). S03–S09 lama adalah segmen internal S01, bukan sesi mandiri. LMS membaca manifest dan tidak mengandalkan urutan hardcoded di HTML.
 
 ### 13.2 Kontrak routing
 1. S00 wajib untuk bab ini.
