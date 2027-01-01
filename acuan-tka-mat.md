@@ -1,7 +1,7 @@
 # ACUAN TKA MATEMATIKA — PROTOKOL TEKNIS LES CADAS
 
 - **Status:** DRAFT — protokol teknis untuk penyusunan dan audit blueprint Matematika; menunggu review pemilik.
-- **Versi:** 1.0
+- **Versi:** 1.1
 - **Tanggal verifikasi dokumen:** 1 Januari 2027
 - **Cakupan:** TKA Matematika SD/MI dan SMP/MTs; profil ujian harus dipilih per tahun.
 - **Dipakai oleh:** `master-blueprint-mat.md`, `ai-audit-reference-mat.md`, blueprint bab Matematika, dan rekomendasi LMS pada `lms-recommendation.md`.
@@ -71,6 +71,12 @@ Catat untuk setiap item:
 - stimulus_ref dan group_id bila item berkelompok.
 
 Jangan menambahkan aturan partial credit yang tidak terverifikasi. Bedakan bentuk item dari cara scoring.
+
+### 3.1 Stimulus dan representasi item
+
+Bentuk respons tidak sama dengan bentuk stimulus. Setiap item dapat menyajikan stimulus melalui narasi, gambar, diagram, tabel, grafik, garis bilangan, bangun geometri, ekspresi simbolik, atau kombinasi. Blueprint bab wajib menganalisis stimulus yang benar-benar relevan dengan submateri dan sumber contoh TKA; jangan menyimpulkan bahwa semua item TKA berupa soal cerita.
+
+Untuk analisis pola kemunculan materi/jenis stimulus, catat sumber resmi/contoh soal yang dapat ditelusuri, tahun, nomor item/halaman, jumlah item yang diperiksa, dan keterbatasan sampel. Jangan menyebut suatu materi “sering muncul” tanpa korpus yang memadai. Dokumen ini menyediakan konteks dan sumber; standar wajib perancangan blueprint ditetapkan dalam master-blueprint-mat.md.
 
 ## 4. Cakupan materi TKA
 
@@ -263,3 +269,4 @@ Jangan membuat angka/kuota tahun baru dari asumsi atau berita tidak resmi.
 ## 11. Change log
 
 - 1.0 — 1 Januari 2027: protokol pertama; pemisahan profil resmi TKA, klasifikasi item internal, target waktu item, dan data aktual siswa.
+- 1.1 — 1 Januari 2027: memperjelas pemisahan bentuk respons dan stimulus, serta persyaratan evidence untuk klaim frekuensi kemunculan materi/jenis soal.
