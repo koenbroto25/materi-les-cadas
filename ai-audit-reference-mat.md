@@ -120,7 +120,7 @@ Pastikan S00 wajib untuk semua murid, berupa tepat satu HTML mandiri khusus diag
 | S00 | Satu HTML diagnostik; jumlah item dasar dan probe sesuai blueprint bab; evidence per skill; output LMS | Jumlah item/probe tidak terdefinisi dalam blueprint bab, pengajaran inti, atau routing diputuskan HTML |
 | SP1 | Satu HTML mandiri; gap konseptual/notasi; checkpoint, batas siklus, evidence, exit/fallback | Dipanggil tanpa gap, retry tak terbatas, atau exit tidak jelas |
 | SP2 | Satu HTML mandiri; gap operasi dasar; checkpoint, batas siklus, evidence, exit/fallback | Dipanggil tanpa gap, retry tak terbatas, atau exit tidak jelas |
-| S01 | Satu Full HTML wajib semua murid bila ditetapkan blueprint; jumlah segmen sesuai blueprint; satu flowchart kanonis | Dipecah tanpa approval, jumlah segmen tidak konsisten, atau murid yang diwajibkan tidak menjalankannya |
+| S01 | Satu Full HTML wajib semua murid; sembilan segmen internal sesuai blueprint bab; Gerbang PASS pada segmen 8 dan Tiga Langkah Cepat pada segmen 9 hanya setelah PASS; satu flowchart kanonis | Dipecah tanpa approval, segmen 9 terbuka sebelum PASS, jumlah segmen tidak konsisten, atau murid tidak menjalankan sesi wajib |
 | S02+ | Tiap artefak memiliki ID, tujuan, skill, bentuk, flowchart, assignment/routing | Peta latihan dan Session ID bertentangan |
 | S-FINAL | Asesmen tersendiri, cakupan skill dan transfer terpetakan | Tidak ada aturan exit/transfer |
 | S-REMED/S-RETEST | Gap/error-to-skill, aktivitas spesifik, item paralel, histori attempt, batas retry/fallback | Remediasi generik, item retest identik, atau loop tak berujung |
@@ -134,7 +134,7 @@ Pastikan S00 wajib untuk semua murid, berupa tepat satu HTML mandiri khusus diag
 - [ ] Status tanpa gap yang dapat diidentifikasi → probe alternatif/review, bukan auto-pass.
 - [ ] NEEDS_REVIEW tidak auto-unlock S01 sebelum gap kritis terselesaikan atau keputusan guru terdokumentasi.
 - [ ] Setelah setiap SP, LMS menghitung ulang evidence dan hanya membuka sesi yang masih relevan.
-- [ ] Semua murid tetap wajib menyelesaikan S01.
+- [ ] Semua murid tetap wajib menyelesaikan S01; segmen 9 hanya terbuka setelah Gerbang PASS dan tidak boleh tampil pada jalur belum PASS.
 - [ ] Retest/probe memakai item baru/paralel; histori attempt dipertahankan.
 - [ ] Semua loop mempunyai batas, terminal state, dan fallback eksplisit.
 - [ ] HTML mengirim evidence; LMS menentukan routing lintas sesi dan mastery.
@@ -432,3 +432,23 @@ Auditor harus memeriksa pemisahan prerequisite evidence dari core mastery eviden
 ### 15.5 Status audit dan batas klaim
 
 Audit AI dapat dilakukan sebelum approval sebagai quality gate. Audit AI bukan approval pemilik, review guru/ahli, verifikasi sumber yang belum diakses, uji runtime, uji aksesibilitas, atau uji murid. Semua status tersebut harus dilaporkan terpisah.
+
+
+## 19. Persyaratan audit khusus rekonstruksi Blueprint Pecahan Senilai v0.9
+
+Dokumen blueprint bab v0.9 adalah satu-satunya spesifikasi aktif. Jangan menggunakan §§17–22 versi sebelumnya sebagai sumber aturan. Auditor wajib menguji hal berikut secara langsung terhadap dokumen v0.9:
+
+1. Dua konstruk whole dipisahkan: ukuran whole diketahui berbeda → kuantitas bagian pasti berbeda; ukuran whole tidak diketahui → kuantitas absolut tidak dapat ditentukan.
+2. Setiap MCQ memiliki target eksplisit, opsi, satu kunci, dan alasan bila konstruk meminta justifikasi. Periksa GATE-01A dan FT-03.
+3. Tidak ada numerical stimulus yang didaur ulang antara worked examples, checkpoint, gate, final, dan retest sehingga evidence mastery tetap independen.
+4. S-FINAL memiliki item aktif FT-01–FT-16 dengan prompt, format, key/rubric, Skill ID, dan scorer. Tidak boleh mengandalkan FT-01–FT-10 historis.
+5. Gerbang PASS mencakup FRAC-MEANING, EQUAL-WHOLE, EQUIV-VISUAL, EQUIV-NUMBERLINE, EQUIV-RULE, SIMPLIFY, EQUIV-JUSTIFY, dan TKA-MODEL.
+6. Segmen 9 Tiga Langkah Cepat hanya dapat dibuka setelah PASS; jalur belum PASS tidak boleh menerima SD01-FAST-01.
+7. Pairing Prerequisite ID ↔ Skill ID pada §3.1 konsisten dengan setiap item S00 dan routing.
+8. SP1 mempunyai probe konfirmasi terpisah untuk makna dan whole; SP2 mempunyai feedback aritmetika yang sesuai prompt 9 × 4 = 36.
+9. Dua gap yang masih ada harus dirutekan secara deterministik; SP pertama yang gagal tidak boleh menghilangkan SP kedua yang masih relevan.
+10. PENDING_REVIEW, BLANK, INVALID, failed_technical, abandoned, PASS, NOT_YET, dan NEEDS_REVIEW mempunyai transisi dan pemilik keputusan yang jelas.
+11. Client submission tidak mengirim status scoring authoritative; server menghasilkan response_status dan memvalidasi idempotency, ownership, assignment, versi, serta role.
+12. Traceability dan alternatif aksesibilitas diperiksa per item/aset. Status runtime/accessibility harus tetap NOT VERIFIED bila belum diuji.
+
+Temuan pada v0.9 tidak boleh dianggap CLOSED hanya karena tabel register atau riwayat revisi menyatakan telah ditangani. Setiap closure memerlukan bukti aktual dari konten dan/atau uji yang sesuai.
