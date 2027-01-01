@@ -1,6 +1,6 @@
 # Blueprint Khusus — 1.1 Pecahan Senilai
 
-- **Versi:** 1.1 — revisi berdasarkan audit independen fresh-room 1 Januari 2027.
+- **Versi:** 1.1 — revisi berdasarkan audit independen fresh-room 1 Januari 2027; revisi penulis lanjutan AUD-15 pada commit `85e1cd3568001ad82c51be49488fdd774469db9e` (1 Januari 2027). Versi minor 1.1 dipertahankan; perubahan belum mendapat re-audit independen.
 - **Tanggal:** 1 Januari 2027.
 - **Status desain:** REVISED AFTER INDEPENDENT AUDIT — menunggu re-audit independen atas commit revisi dan review ahli Matematika; belum diajukan untuk approval pemilik.
 - **Status produksi:** TERKUNCI. Dokumen ini bukan izin membuat HTML, H5P, video, aset final, atau melakukan deployment.
