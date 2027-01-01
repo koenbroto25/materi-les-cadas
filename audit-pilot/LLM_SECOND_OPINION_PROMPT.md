@@ -14,20 +14,20 @@ Lakukan audit independen, skeptis, berbasis bukti. Jangan menganggap dokumen ben
 Audit tiga dokumen utama Les Cadas sebagai pilot project:
 
 1. **Master Blueprint Matematika**  
-   https://github.com/koenbroto25/materi-les-cadas/blob/40466e2e61d49323870d18f0c47c4a97c0e782ea/master-blueprint-mat.md
+   https://github.com/koenbroto25/materi-les-cadas/blob/main/master-blueprint-mat.md
 
 2. **AI Audit Reference Matematika**  
-   https://github.com/koenbroto25/materi-les-cadas/blob/40466e2e61d49323870d18f0c47c4a97c0e782ea/ai-audit-reference-mat.md
+   https://github.com/koenbroto25/materi-les-cadas/blob/main/ai-audit-reference-mat.md
 
 3. **Blueprint Bab 1.1 — Pecahan Senilai**  
-   https://github.com/koenbroto25/materi-les-cadas/blob/40466e2e61d49323870d18f0c47c4a97c0e782ea/materi%20matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md
+   https://github.com/koenbroto25/materi-les-cadas/blob/main/materi%20matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md
 
 Repository: https://github.com/koenbroto25/materi-les-cadas  
 Branch: main  
-Audit baseline commit: `40466e2e61d49323870d18f0c47c4a97c0e782ea`  
-Versi dokumen pada baseline: Master Blueprint Matematika v1.3; AI Audit Reference Matematika v1.3; Blueprint Pecahan Senilai v0.7.
+Audit baseline commit: `main`  
+Target audit: HEAD branch main pada saat audit dimulai. Revisi dokumen: Master Blueprint Matematika v1.3 + klarifikasi §16; AI Audit Reference Matematika v1.3 + klarifikasi §15; Blueprint Pecahan Senilai v0.8 + Addendum §21. Catat commit SHA HEAD dan blob SHA aktual ketiga dokumen sebelum membaca.
 
-Gunakan isi pada commit tersebut sebagai baseline audit. Jika tidak dapat membaca commit yang dipatok, nyatakan keterbatasan dan jangan diam-diam mengganti baseline dengan versi lain. Catat versi, blob SHA, dan jumlah baris setiap dokumen jika dapat diperoleh.
+Gunakan HEAD main yang dibaca pada awal audit sebagai baseline yang dipatok. Catat commit SHA HEAD, blob SHA, versi dan jumlah baris setiap dokumen. Jangan berpindah ke commit lain selama audit. Jika main berubah saat audit berlangsung, nyatakan SHA yang benar-benar diaudit.
 
 ## Aturan independensi dan larangan
 - Mulai dari dokumen primer di atas. Jangan mencari atau membaca laporan audit internal, prompt lain, atau usulan revisi yang mungkin dibuat setelah baseline ini.
@@ -219,3 +219,69 @@ Setelah laporan, berikan:
 
 ## Instruksi akhir
 Bersikap kritis dan adil. Cari kekuatan dokumen, tetapi jangan mencari pembenaran atas pekerjaan sebelumnya. Prioritaskan keselamatan keputusan belajar murid, kebenaran matematika, keterlaksanaan LMS, dan kejelasan kontrak sesi. Jika ragu, tunjukkan bukti dan batas keyakinan Anda, bukan membuat asumsi.
+
+
+---
+
+## Addendum instruksi re-audit — revisi 1 Januari 2027
+
+### Target revisi
+
+Lakukan audit baru dari awal terhadap HEAD main. Jangan membaca folder audit-pilot, revision register, laporan audit terdahulu, atau komentar yang mengungkap keputusan patch sebelum menyelesaikan penilaian independen atas tiga dokumen primer. Jangan menganggap addendum §21 benar hanya karena diberi label kanonis.
+
+Setelah penilaian independen selesai, buat bagian kedua yang menilai apakah spesifikasi terbaru benar-benar menutup risiko desain berikut. Gunakan status CLOSED, PARTIAL, OPEN, NOT VERIFIED, atau NOT AUDITABLE, dan berikan bukti lokasi aktual:
+
+1. Konsistensi semua faktor pembilang/penyebut, visual, checkpoint, key, feedback dan contoh pembentukan pecahan senilai.
+2. Semua jalur S00 → SP1/SP2 → S01, khususnya SP1 gagal sementara gap operasi terpisah masih ada; tidak boleh ada S01 unlock bila gap kritis belum selesai.
+3. Ketepatan aset dan opsi visual FT-01 sampai FT-04, termasuk apakah setiap opsi memiliki nilai berbeda yang benar-benar membedakan.
+4. Gerbang PASS, item, Skill ID, rubrik, entry/exit, retry dan transisi ke Tiga Langkah Cepat.
+5. Three-Step untuk setiap tipe soal, contoh kerja, respons salah, feedback, hint dan pengurangan bantuan.
+6. Determinisme semua kombinasi CORRECT/PARTIAL/INCORRECT/BLANK/INVALID dan hasil probe konsep/operasi.
+7. Pemisahan prerequisite evidence dari core mastery evidence.
+8. Konsistensi scorer, rubrik, ambang per komponen, PENDING_REVIEW, dua bukti independen dan chapter completion.
+9. Bukti eksplisit SD01-EQUAL-WHOLE pada final assessment dengan whole berbeda ukuran.
+10. Kebaruan transfer: bandingkan setiap item transfer dengan materi sumber, worked example, checkpoint dan item lain; kemiripan konteks atau struktur harus dinilai.
+11. Kelengkapan SP1/SP2, retest paralel, S02 assignment, S-FINAL, S-REMED dan seluruh terminal state.
+12. Apakah bagian historis yang lama masih bisa dibaca sebagai instruksi aktif atau bertentangan dengan §21.
+13. Butir konteks Question Detective dan kesesuaiannya dengan kompetensi yang dimaksud.
+14. Kontrak event, server-side scoring/key, idempotency, attempt/cycle, failed_technical, privasi dan otorisasi override.
+15. Traceability setiap item ke sumber, Skill ID, aset, rubrik, scorer, evidence dan sesi.
+16. Aksesibilitas item visual, alternatif nonvisual, keyboard, caption, reduced motion dan status NOT VERIFIED.
+17. Difficulty, cognitive level dan target waktu; item belum dikalibrasi tidak boleh memiliki target numerik.
+18. Logika penyederhanaan: bukti kesetaraan dibedakan dari bukti bentuk paling sederhana.
+19. Distribusi format respons dan keberadaan kasus “tidak senilai”.
+20. Status dokumen, approval, urutan audit AI, review guru dan larangan produksi sebelum approval.
+
+### Adversarial tests wajib
+
+Jalankan minimal 20 skenario, termasuk:
+- SP1 gagal + SP2 tidak diperlukan;
+- SP1 gagal + gap operasi independen terkonfirmasi;
+- SP1 lulus + SP2 gagal;
+- dua gap, salah satu selesai dan yang lain belum;
+- probe hasil 2/2, 1/2, 0/2, hasil campuran, blank, invalid;
+- respons benar tanpa alasan ketika alasan diwajibkan;
+- jawaban salah dengan proses benar;
+- dua whole berbeda ukuran dengan proporsi sama;
+- transfer gagal dua kali;
+- human scorer belum tersedia;
+- duplicate event_id;
+- network failure permanen;
+- NEEDS_REVIEW dengan dan tanpa override sah;
+- murid mencoba membuka S01 tanpa prasyarat selesai;
+- semua status terminal S-FINAL dan S-RETEST.
+
+### Format laporan yang diminta
+
+1. Executive verdict: PASS / PASS WITH CONDITIONS / CHANGES REQUIRED.
+2. Audit provenance: commit SHA, blob SHA, versi, line count, file yang benar-benar dibaca.
+3. Findings table: ID, severity, lokasi, bukti, dampak, rekomendasi, acceptance criteria.
+4. Closure matrix atas 27 finding terdahulu tanpa menganggap klaim revision register sebagai bukti.
+5. Adversarial test matrix dengan expected vs actual documented behavior.
+6. Math re-check: hitung ulang setiap angka/kunci/formula dan konflik visual yang dapat diverifikasi dari dokumen.
+7. Pedagogical/assessment review: konstruk, diagnostik, mastery, transfer, cognitive demand.
+8. LMS/technical/security/accessibility review.
+9. Owner questions: hanya keputusan yang benar-benar tidak dapat diputuskan dari dokumen.
+10. Boundary statement: apa yang tidak dapat dinilai tanpa aset/HTML/runtime/sumber eksternal/reviewer manusia.
+
+Jangan mengedit repository atau membuat commit. Jangan mengirim laporan internal kepada pihak lain. Laporan harus mandiri, menyebutkan keterbatasan, dan tidak menyatakan teacher-ready/production-ready tanpa bukti yang cukup.
