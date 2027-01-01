@@ -979,7 +979,7 @@ Three-Step untuk bab ini: SIAPKAN (keseluruhan, notasi, faktor), KERJAKAN (opera
 
 **Otoritas diagram:** bagian ini sengaja tidak memiliki flowchart. Satu-satunya flowchart implementasi S01 adalah §17.6. Jika ringkasan ini berbeda, §17.6 yang berlaku.
 
-### 19.4A Peta video, naskah inti, dan checkpoint S01
+### 19.4A Peta video, naskah inti, dan checkpoint S01 — diperbarui agar konsisten dengan §21.1
 
 S01 menggunakan tiga video mikro inti. Segmen visual/garis bilangan lain dapat berupa interaksi HTML tanpa video tersendiri agar tidak menambah video hanya demi jumlah.
 
@@ -995,10 +995,10 @@ S01 menggunakan tiga video mikro inti. Segmen visual/garis bilangan lain dapat b
 Checkpoint: “Apa yang membuat dua model pita ini dapat dibandingkan dengan adil?” Kunci: keseluruhan/panjang pita sama dan pembagian masing-masing sama besar.
 
 **Naskah VID-S01-02**
-“Sekarang kita buat pecahan senilai dari dua per lima. Kita ingin mengubah bentuk angkanya, tetapi nilainya harus tetap. Bayangkan setiap bagian pada pita dibagi lagi menjadi tiga bagian sama besar. Bagian yang kita ambil menjadi enam bagian kecil, sedangkan seluruhnya menjadi lima belas bagian kecil. Jadi dua per lima sama dengan enam per lima belas. Perhatikan, pembilang dan penyebut sama-sama dikalikan tiga. Jika hanya salah satunya yang dikalikan, nilai pecahan berubah. Faktor yang digunakan harus sama pada keduanya.”
+“Sekarang kita buat pecahan senilai dari dua per lima. Kita ingin mengubah bentuk angkanya, tetapi nilainya harus tetap. Setiap bagian dari lima bagian besar dibagi lagi menjadi empat bagian sama besar. Dua bagian yang diambil menjadi delapan bagian kecil, sedangkan seluruhnya menjadi dua puluh bagian kecil. Jadi dua per lima sama dengan delapan per dua puluh. Pembilang dan penyebut sama-sama dikalikan empat. Jika hanya salah satunya yang dikalikan atau faktornya berbeda, nilai pecahan berubah.”
 
-Checkpoint 1: “Jika pembilang dikali tiga, penyebut dikali berapa?” Kunci: tiga.
-Checkpoint 2: “Mengapa keduanya memakai faktor sama?” Kunci: jumlah bagian yang diambil dan jumlah seluruh bagian berubah sebanding sehingga nilai pecahan tetap.
+Checkpoint 1: “Jika pembilang dikali empat, penyebut dikali berapa?” Kunci: empat.
+Checkpoint 2: “Mengapa keduanya memakai faktor sama?” Kunci: pembilang dan penyebut berubah sebanding; pecahan dikalikan 4/4 yang bernilai 1.
 
 **Naskah VID-S01-03**
 “Menyederhanakan pecahan berarti menulis pecahan senilai dengan angka yang lebih kecil. Perhatikan dua belas per delapan belas. Pembilang dua belas dan penyebut delapan belas sama-sama dapat dibagi enam. Dua belas dibagi enam menjadi dua, dan delapan belas dibagi enam menjadi tiga. Hasilnya dua per tiga. Kita membagi pembilang dan penyebut dengan faktor yang sama, sehingga nilainya tidak berubah. Periksa kembali: dua per tiga dikalikan enam per enam menghasilkan dua belas per delapan belas. Jadi, dua per tiga adalah bentuk paling sederhana.”
@@ -1008,7 +1008,9 @@ Checkpoint: “Mengapa pembilang dan penyebut dibagi enam, bukan angka yang berb
 **Kriteria naskah/video:** setiap angka yang tampil harus sama dengan narasi; checkpoint muncul setelah konsep yang diujinya dijelaskan; caption dan transkrip disediakan; visual matematis dibuat deterministik; durasi adalah target, bukan batas keras.
 
 
-### 19.5 Flowchart S00 dan sesi prasyarat
+### 19.5 Flowchart S00 dan sesi prasyarat — HISTORIS / SUPERSEDED OLEH §21.2
+
+Diagram lama di bawah tidak boleh digunakan untuk implementasi. §21.2 adalah routing kanonis.
 
 **S00 Pretest — enam item dasar dan probe adaptif**
 ~~~mermaid
@@ -1032,10 +1034,11 @@ flowchart TD
  M -->|"Ya"| O{"Gap konseptual?"}
  O -->|"Ya"| P["LMS unlock SP1"]
  O -->|"Tidak"| Q{"Gap operasi?"}
- P --> R["Setelah SP1, LMS hitung ulang gap"]
- R --> S{"Gap operasi masih ada?"}
- S -->|"Ya"| T["LMS unlock SP2"]
- S -->|"Tidak"| U["LMS unlock S01"]
+ P --> R["Setelah SP1, LMS evaluasi ulang SELURUH prasyarat kritis"]
+ R --> S{"Semua prasyarat kritis terpenuhi?"}
+ S -->|"Ya"| U["LMS unlock S01"]
+ S -->|"Tidak; gap operasi terpisah terkonfirmasi"| T["LMS unlock SP2; S01 tetap blocked"]
+ S -->|"Tidak; tidak ada gap operasi terkonfirmasi"| N["NEEDS_REVIEW; S01 tetap blocked"]
  Q -->|"Ya"| T
  Q -->|"Tidak"| U
  T --> V["Setelah SP2, LMS hitung ulang evidence"]
@@ -1054,7 +1057,9 @@ Flowchart implementasi SP1 hanya berada di §17.4. Flowchart implementasi SP2 ha
 
 Aturan batas yang berlaku untuk keduanya: maksimum dua instructional cycle per skill; cycle kedua menggunakan item/representasi berbeda; setelah dua cycle tanpa evidence memadai, terminal state adalah needs_review dan LMS menerima event serta histori attempt. Resume teknis bukan cycle baru.
 
-### 19.7A Flowchart S-FINAL — asesmen bab
+### 19.7A Flowchart S-FINAL — HISTORIS / SUPERSEDED OLEH §21.8
+
+Jumlah item, retest, dan transfer aktif ditentukan oleh §21.8.
 ~~~mermaid
 flowchart TD
  A["LMS launch S-FINAL; load item/rubric version"] --> B["Murid mengerjakan 10 butir baru"]
@@ -1075,7 +1080,9 @@ flowchart TD
  K -->|"Tidak"| N["needs_review; hentikan loop otomatis dan minta dukungan guru"]
 ~~~
 
-### 19.7B Flowchart S-TRANSFER — penerapan baru
+### 19.7B Flowchart S-TRANSFER — HISTORIS / SUPERSEDED OLEH §21.8
+
+S-TRANSFER adalah segmen S-FINAL, bukan artefak terpisah.
 ~~~mermaid
 flowchart TD
  A["S-FINAL membuka segmen transfer"] --> B["Tampilkan soal/representasi baru"]
@@ -1118,7 +1125,7 @@ flowchart TD
 
 Setiap Activity ID wajib memiliki variasi soal, kunci, alternatif jawaban, error code, hint, dan evidence. Flowchart rinci pada §15 adalah detail interaksi, bukan pengganti flowchart sesi mandiri.
 
-### 19.7 Final test, rubrik, dan aturan kelulusan
+### 19.7 Final test, rubrik, dan aturan kelulusan — HISTORIS / SUPERSEDED OLEH §21.7–§21.8
 
 S-FINAL berisi 10 butir baru, tidak menyalin contoh/checkpoint secara persis. Seluruh item perlu telaah guru dan verifikasi kunci sebelum digunakan.
 
@@ -1139,7 +1146,7 @@ S-FINAL berisi 10 butir baru, tidak menyalin contoh/checkpoint secara persis. Se
 
 Tidak ada persentase total universal. Skill kritis memerlukan evidence memadai pada sekurangnya dua kesempatan/representasi di S01, S02, dan S-FINAL. S-FINAL menguji setiap skill target; satu item benar tidak menjadi satu-satunya bukti mastery. Bila evidence hanya satu, status insufficient_evidence dan LMS meminta butir paralel/review. Skor agregat tidak mengompensasi kegagalan skill kritis. Mastery ditetapkan LMS dan dapat ditinjau guru.
 
-### 19.8 Remediasi dan retest
+### 19.8 Remediasi dan retest — HISTORIS / SUPERSEDED OLEH §21.8
 
 | Error code | Diagnosis | Remediasi | Retest paralel |
 |---|---|---|---|
