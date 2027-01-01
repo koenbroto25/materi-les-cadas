@@ -932,7 +932,7 @@ Audit AI terhadap blueprint bab ini wajib menggunakan `ai-audit-reference-mat.md
 
 ## 19. Konsolidasi audit AI — spesifikasi kanonis dan pengganti bagian lama
 
-Bagian ini menjadi spesifikasi kanonis untuk identitas sesi, routing, kompetensi, evidence, dan asesmen. Bila §5, §6, §14, §17, atau tabel/flowchart lama bertentangan dengan §19, gunakan §19. Bagian lama yang tidak bertentangan hanya menjadi detail desain historis, bukan kontrak Session ID aktif. §20 melengkapi kontrak TKA dan coverage matrix. Tidak ada artefak produksi dibuat melalui revisi ini.
+Bagian ini menjadi spesifikasi kanonis untuk identitas Session ID, kompetensi, evidence, dan asesmen. §17 adalah kontrak operasional terperinci untuk peta sesi, bentuk artefak, sembilan segmen internal S01, flowchart, dan routing LMS; keduanya wajib dibaca bersama dan tidak boleh saling bertentangan. Jika tabel/flowchart lama pada §5, §6, atau §14 bertentangan dengan §17/§19, gunakan spesifikasi §17 dan §19 ini. Bagian lama yang tidak bertentangan hanya menjadi detail desain historis, bukan kontrak Session ID aktif. §20 melengkapi kontrak TKA dan coverage matrix. Tidak ada artefak produksi dibuat melalui revisi ini.
 
 ### 19.1 Struktur sesi final dan identitas kanonis
 
