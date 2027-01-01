@@ -153,47 +153,26 @@ Feedback ladder SP1: (1) tandai satu whole; (2) hitung seluruh bagian sama besar
 
 Feedback ladder SP2: identifikasi kelompok/total → representasi array atau lompatan bilangan → operasi invers untuk pemeriksaan. Siklus kedua wajib memakai angka dan representasi berbeda. Setiap skill punya dua set retest paralel (Cycle A dan Cycle B); hanya satu set dipakai per attempt. Setelah dua siklus tanpa evidence memadai → NEEDS_REVIEW.
 
-## 7. Flowchart routing kanonis
+## 7. Urutan pedagogis dan prasyarat
 
-~~~mermaid
-flowchart TD
- A[S00 pretest] --> B{Semua prerequisite kritis STABLE?}
- B -- Ya --> C[S01 segmen 1-8]
- B -- Tidak --> D{Gap konsep terkonfirmasi?}
- D -- Ya --> E[SP1: probe konfirmasi bila provisional, lalu pengajaran]
- D -- Tidak --> F{Gap operasi terkonfirmasi?}
- F -- Ya --> G[SP2: pengajaran operasi]
- F -- Tidak --> H[NEEDS_REVIEW / probe alternatif]
- E --> I{Gap konsep selesai?}
- I -- Tidak --> J{Gap operasi terpisah masih terkonfirmasi dan SP2 belum dijalankan?}
- J -- Ya --> G
- J -- Tidak --> H
- I -- Ya --> K{Gap operasi masih terkonfirmasi?}
- K -- Ya --> G
- K -- Tidak --> C
- G --> L{Semua gap kritis yang terkonfirmasi sudah selesai?}
- L -- Ya --> C
- L -- Tidak --> H
- C --> M[Gerbang PASS]
- M -- PASS --> N[S01 segmen 9: Tiga Langkah Cepat]
- M -- Belum PASS --> O[Remediasi skill terkait]
- O --> P[Retest paralel]
- P -- PASS --> N
- P -- Belum / evidence tidak cukup --> H
- N --> Q[S-FINAL]
- Q --> R{Semua skill wajib lulus?}
- R -- Ya --> S[Chapter complete]
- R -- Tidak --> T[S-REMED lalu S-RETEST]
- T --> Q
-~~~
+Bagian ini menetapkan urutan belajar dan kondisi pedagogis. Implementasi assignment, state machine, scoring runtime, dan routing teknis dimiliki repository LMS.
 
-**Invarian:**
-1. Segmen Tiga Langkah Cepat hanya terbuka setelah PASS.
-2. Kegagalan SP1 tidak menghapus gap operasi yang terpisah; jika gap operasi telah terkonfirmasi, SP2 tetap dijalankan.
-3. Jika SP1 gagal sementara gap operasi terpisah telah terkonfirmasi dan SP2 belum dijalankan, jalankan SP2; setelah SP2, evaluasi ulang SEMUA gap. SP2 lulus tidak menghapus gap konsep yang masih terbuka.
-4. Setelah semua SP relevan dijalankan, gap belum selesai → NEEDS_REVIEW; S01 tetap terkunci sampai keputusan terdokumentasi.
-5. PENDING_REVIEW bukan PASS/FAIL. Sesi menunggu hasil review; murid tidak boleh terjebak tanpa status.
-6. Override hanya oleh guru berwenang, server-side, dengan actor, reason, note, timestamp, prior_state, new_state, dan evidence_ref.
+Urutan konten:
+1. Semua siswa mengerjakan S00 untuk memetakan kesiapan prasyarat.
+2. Siswa dengan gap makna/whole yang terkonfirmasi mempelajari SP1.
+3. Siswa dengan gap operasi yang terkonfirmasi mempelajari SP2.
+4. Jika dua gap terkonfirmasi, kedua penguatan tetap diperlukan. Kelulusan SP1 tidak menghapus gap operasi; kelulusan SP2 tidak menghapus gap konsep.
+5. S01 segmen 1–8 mengajarkan dan memeriksa kompetensi inti.
+6. Gerbang PASS berada pada segmen 8. Hanya siswa yang memenuhi kriteria PASS boleh mempelajari Tiga Langkah Cepat pada segmen 9.
+7. S-FINAL memeriksa penguasaan seluruh kompetensi wajib. S-REMED dan S-RETEST menyediakan latihan dan bukti baru untuk skill yang belum dikuasai.
+
+**Aturan konten yang harus dipenuhi integrasi LMS:**
+- Jangan membuka segmen 9 sebelum bukti PASS gerbang.
+- Jangan menganggap keberhasilan pada satu skill sebagai pengganti skill lain.
+- Bila dua gap terkonfirmasi, keduanya harus memperoleh pembelajaran/penguatan dan pemeriksaan yang sesuai.
+- Bukti yang ambigu atau belum dinilai tidak boleh dianggap sebagai bukti mastery.
+- Setiap remediasi harus diikuti item retest baru yang tidak mengulang stimulus.
+- Keputusan teknis tentang status, assignment, antrean review, retry, dan override tidak ditetapkan di repository materi.
 
 ## 8. S01 — kontrak sembilan segmen
 
@@ -306,35 +285,31 @@ Setiap komponen wajib dinilai 0/1:
 
 N/A hanya untuk komponen yang sejak desain dinyatakan tidak relevan. Item lulus jika seluruh komponen wajib = 1. Jika respons sebagian benar, simpan PARTIAL dan komponen rubrik; jangan mengubahnya menjadi CORRECT hanya dari jawaban akhir.
 
-## 11. Remediasi, retest, dan terminal states
+## 11. Remediasi dan retest — spesifikasi konten
 
-S-REMED ditentukan per Skill ID dan error_code, bukan berdasarkan skor agregat. S-RETEST menggunakan set paralel yang belum pernah dilihat murid.
+Remediasi ditentukan berdasarkan Skill ID dan jenis kesalahan konseptual, bukan skor agregat semata. Retest memakai set paralel yang belum pernah dilihat siswa.
 
-| Skill | Retest Cycle A | Retest Cycle B | Kriteria lulus |
+| Skill | Retest Cycle A | Retest Cycle B | Kriteria konten |
 |---|---|---|---|
 | FRAC-MEANING | RT-MEAN-A: model 5/9 baru | RT-MEAN-B: model 3/8 baru | Model dan interpretasi pembilang/penyebut benar |
-| EQUAL-WHOLE | RT-WHOLE-A: whole 15 cm vs 24 cm, masing-masing 1/3 | RT-WHOLE-B: kapasitas 21 L vs 36 L, masing-masing 2/3 | Menjawab pasti berbeda bila ukuran diketahui berbeda; menjelaskan data yang diperlukan |
+| EQUAL-WHOLE | RT-WHOLE-A: whole 15 cm vs 24 cm, masing-masing 1/3 | RT-WHOLE-B: kapasitas 21 L vs 36 L, masing-masing 2/3 | Membedakan whole diketahui berbeda dan whole tidak diketahui |
 | EQUIV-VISUAL | RT-VIS-A: 3/9 dan 1/3 pada grid baru | RT-VIS-B: 4/12 dan 1/3 pada susunan titik | Mengidentifikasi kesetaraan dan memberi alasan |
-| EQUIV-NUMBERLINE | RT-NL-A: 3/6 dan 1/2 | RT-NL-B: 4/8 dan 2/4 | Menempatkan nilai pada titik sama |
-| EQUIV-RULE | RT-RULE-A: 5/9 dengan faktor 4 → 20/36 | RT-RULE-B: 4/11 dengan faktor 3 → 12/33 | Faktor sama pada atas dan bawah |
+| EQUIV-NUMBERLINE | RT-NL-A: 3/8 dan 6/16 | RT-NL-B: 7/16 dan 14/32 | Menempatkan nilai pada titik sama |
+| EQUIV-RULE | RT-RULE-A: 5/9 dengan faktor 4 → 20/36 | RT-RULE-B: 4/11 dengan faktor 3 → 12/33 | Faktor sama pada pembilang dan penyebut |
 | SIMPLIFY | RT-SIMP-A: 18/30 → 3/5 | RT-SIMP-B: 24/32 → 3/4 | Faktor persekutuan dan FPB hasil = 1 |
-| EQUIV-JUSTIFY | RT-JUST-A: nilai 6/10 dan 9/15 | RT-JUST-B: nilai 4/7 dan 12/21 | Justifikasi benar dan relevan |
+| EQUIV-JUSTIFY | RT-JUST-A: nilai 6/10 dan 9/15 | RT-JUST-B: nilai 5/16 dan 15/48 | Justifikasi benar dan relevan |
 | TKA-MODEL | RT-MODEL-A: konteks 3/5 dari 25 m | RT-MODEL-B: konteks 2/3 dari 27 L | Menetapkan target, data, hubungan, dan hasil |
 
-Retest adalah rancangan item; sebelum penggunaan perlu review ahli dan novelty check. Dua cycle maksimum per skill. Gagal setelah cycle B → NEEDS_REVIEW dan rujukan guru; tidak ada retry identik.
+Dua cycle maksimum per skill merupakan batas rancangan konten awal dan harus ditinjau berdasarkan hasil pilot. Jangan mengulang item identik untuk retest. Setelah dua cycle, blueprint hanya menyatakan bahwa siswa memerlukan tindak lanjut pembelajaran; mekanisme penugasan dan eskalasinya ditetapkan di LMS.
 
-| State | Makna | Transisi yang diizinkan |
-|---|---|---|
-| PASS | Semua kriteria item/skill yang dinilai terpenuhi | Lanjut ke segmen/sesi berikutnya yang diizinkan |
-| NOT_YET | Respons dinilai tetapi kriteria belum terpenuhi | Assignment remediasi sesuai gap |
-| PENDING_REVIEW | Respons menunggu penilai manusia | Tetap antre; setelah dinilai menjadi PASS atau NOT_YET |
-| NEEDS_REVIEW | Evidence ambigu/konflik atau batas siklus tercapai | Review guru/probe alternatif/override sah |
-| BLANK | Tidak ada jawaban | Prompt ulang sesuai kebijakan; bukan salah |
-| INVALID | Format/respons tidak dapat diparse | Minta perbaikan atau pemulihan teknis |
-| failed_technical | Submit/storage/network gagal melewati retry teknis | Simpan draft; retry idempoten atau dukungan teknis |
-| abandoned | Murid keluar sebelum selesai | Resume dari state tersimpan; tidak diberi PASS |
+### 11.1 Prinsip penilaian konten
 
-**Human review workflow:** uraian masuk antrean dengan item_id, learner_ref pseudonim, rubric_version, response, attempt_id, submitted_at, dan review_status. Guru berwenang mengambil tugas, memberi skor per komponen dan alasan, lalu submit keputusan server-side. SLA belum ditetapkan pemilik; sampai reviewer tersedia status tetap PENDING_REVIEW dan LMS menahan keputusan yang bergantung pada item tersebut. Murid dapat melanjutkan aktivitas non-dependent yang diizinkan, tetapi tidak dapat melewati gate/final mastery yang membutuhkan keputusan tersebut.
+- Jawaban benar tanpa alasan tidak memenuhi rubrik item yang secara eksplisit meminta alasan.
+- Proses benar dengan jawaban akhir salah dicatat berbeda dari proses dan jawaban yang sama-sama salah.
+- Respons sebagian benar harus dipetakan ke komponen rubrik, bukan dipaksa menjadi benar/salah tunggal.
+- Item uraian harus memiliki rubrik yang dapat dipakai penilai; siapa penilainya, antrean, dan SLA bukan ketentuan repository ini.
+- Bukti dari pretest prasyarat tidak menggantikan bukti penguasaan materi inti.
+- Kecepatan tidak menggantikan ketepatan. Mastery konten menuntut jawaban dan penalaran yang benar; timing dievaluasi sebagai dimensi performa terpisah.
 
 ## 12. Question Detective — konteks terdaftar
 
@@ -363,60 +338,43 @@ Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strate
 
 Setiap visual wajib memiliki alt text netral, deskripsi panjang, label semantik, alternatif nonvisual setara, dan urutan fokus. Drag bukan satu-satunya input; keyboard, tap, pembaca layar, kontras, caption/transkrip, reduced motion, dan status fokus diuji. Semua aset masih spesifikasi desain; aksesibilitas runtime NOT VERIFIED.
 
-## 14. Kontrak data dan LMS
+## 14. Spesifikasi evidence dan penilaian konten
 
-### 14.1 Client submission — bukan keputusan scoring
+Bagian ini hanya menetapkan informasi yang harus tersedia pada spesifikasi item agar jawaban dapat dinilai secara konsisten. Format event, API, penyimpanan, otorisasi, idempotency, dan implementasi server merupakan tanggung jawab repository LMS.
 
-Client mengirim respons mentah dan metadata, bukan status CORRECT/PASS yang dipercaya server.
+Setiap item wajib mendefinisikan:
+- item_id dan versi konten;
+- primary Skill ID dan prerequisite ID bila relevan;
+- prompt, stimulus, format respons, dan jawaban/kunci;
+- komponen alasan atau langkah yang wajib ditunjukkan;
+- rubrik per komponen untuk jawaban terbuka;
+- kesalahan umum dan error concept yang hendak didiagnosis;
+- feedback, hint, dan penjelasan korektif;
+- dimensi ketepatan jawaban dan timing yang relevan;
+- kebutuhan representasi/aksesibilitas konten dan alternatif nonvisual;
+- sumber, provenance, status review, dan pemeriksaan novelty.
 
-~~~json
-{
-  "schema_version": "1.1",
-  "event_id": "uuid",
-  "event_type": "response_submitted",
-  "learner_ref": "pseudonymous-id",
-  "chapter_id": "SD-01",
-  "session_id": "S00|SP1|SP2|S01|S02|S-FINAL|S-REMED|S-RETEST",
-  "activity_id": "stable-id",
-  "item_id": "stable-id",
-  "skill_id": "SD01-EQUIV-RULE",
-  "prerequisite_id": "SD01-PRE-MULT",
-  "attempt_id": "uuid",
-  "attempt_no": 1,
-  "cycle_no": 1,
-  "item_version": "0.9",
-  "artifact_version": "0.9",
-  "rubric_version": "0.9",
-  "response": {},
-  "client_response_state": "SUBMITTED|BLANK|INVALID",
-  "client_timestamp": "ISO-8601"
-}
-~~~
+### 14.1 Rubrik konten
 
-### 14.2 Server scoring result
+Untuk item uraian, gunakan komponen berikut bila relevan:
+1. Model/representasi tepat.
+2. Transformasi/prosedur tepat.
+3. Alasan relevan.
+4. Kesimpulan tepat.
 
-Server memvalidasi assignment, ownership, item/artifact/rubric version, jawaban, dan status. Server menghasilkan result terpisah.
+Setiap komponen diberi deskriptor yang dapat diamati dan skor yang jelas. N/A hanya digunakan jika sejak desain dinyatakan tidak relevan. Rubrik tidak boleh hanya mengatakan “jelas”, “tepat”, atau “baik” tanpa indikator perilaku/jawaban yang dapat diperiksa.
 
-~~~json
-{
-  "event_id": "uuid",
-  "scoring_authority": "server",
-  "response_status": "CORRECT|PARTIAL|INCORRECT|BLANK|INVALID|PENDING_REVIEW|failed_technical",
-  "skill_id": "SD01-EQUIV-RULE",
-  "prerequisite_id": "SD01-PRE-MULT",
-  "error_code": null,
-  "rubric_version": "0.9",
-  "evidence_ref": "server-evidence-id",
-  "completion_state": "IN_PROGRESS|COMPLETED|BLOCKED",
-  "scored_at": "ISO-8601"
-}
-~~~
+### 14.2 Ketepatan dan timing
 
-event_id adalah idempotency key. Duplicate tidak boleh menggandakan evidence. Server mengotorisasi assignment, attempt, role, review, dan override. Simpan artifact_version, item_version, rubric_version, skill_id, prerequisite_id, error_code, completion_state, attempt/cycle, dan provenance.
+Semua latihan harus berkontribusi pada ketepatan jawaban dan timing. Untuk setiap latihan, tentukan:
+- strategi/metode yang sedang dilatih;
+- indikator jawaban dan proses yang benar;
+- apakah timing diukur atau hanya diamati;
+- kapan siswa siap berpindah dari latihan tanpa tekanan waktu ke latihan bertiming;
+- target waktu hanya jika telah ditetapkan melalui alasan desain yang jelas atau hasil kalibrasi yang sah;
+- cara membaca trade-off antara akurasi dan kecepatan.
 
-### 14.3 Privasi dan teknis
-
-Sebelum implementasi, pemilik wajib menetapkan notice/consent wali, dasar pemrosesan, retensi, penghapusan, akses laporan, dan role permission. Gunakan pseudonymous learner_ref dan minimisasi data. Retensi dan consent belum diputuskan. Retry teknis: maksimal 3 pengiriman ulang idempoten dengan backoff; setelah itu failed_technical dan antrean dukungan. Batas ini aturan desain teknis, bukan bukti runtime.
+Jangan memberi label mastery hanya berdasarkan waktu cepat. Jangan pula menganggap target waktu sebagai benchmark empiris sebelum pilot dan kalibrasi.
 
 ## 15. Traceability item — register wajib
 
@@ -424,27 +382,27 @@ Setiap item harus memiliki satu baris traceability. Kolom wajib: item_id; sessio
 
 | Item ID/rentang | Sesi | Primary Skill | Prerequisite ID | Asset | Scorer | Review status |
 |---|---|---|---|---|---|---|
-| PRE-01A, PRE-02A | S00 | FRAC-MEANING | SD01-PRE-MEANING | V01/none | Server | Draft |
-| PRE-01B, PRE-02B | S00 | EQUAL-WHOLE | SD01-PRE-EQUAL-WHOLE | V04 | Server/structured | Draft |
-| PROBE-NUM-01A/B | S00 | EQUIV-RULE | SD01-PRE-MULT | none | Server | Draft |
-| PROBE-NUM-02A/B | S00 | SIMPLIFY | SD01-PRE-DIV | none | Server | Draft |
-| SP1-CF/TEACH/RT-MEAN | SP1 | FRAC-MEANING | SD01-PRE-MEANING | V01 | Server | Draft |
-| SP1-CF/TEACH/RT-WHOLE | SP1 | EQUAL-WHOLE | SD01-PRE-EQUAL-WHOLE | V04/V09 | Server | Draft |
-| SP2-TEACH/RT-M | SP2 | EQUIV-RULE | SD01-PRE-MULT | none | Server | Draft |
-| SP2-TEACH/RT-D | SP2 | SIMPLIFY | SD01-PRE-DIV | none | Server | Draft |
+| PRE-01A, PRE-02A | S00 | FRAC-MEANING | SD01-PRE-MEANING | V01/none | Kunci terstruktur | Draft |
+| PRE-01B, PRE-02B | S00 | EQUAL-WHOLE | SD01-PRE-EQUAL-WHOLE | V04 | Kunci/rubrik konten | Draft |
+| PROBE-NUM-01A/B | S00 | EQUIV-RULE | SD01-PRE-MULT | none | Kunci terstruktur | Draft |
+| PROBE-NUM-02A/B | S00 | SIMPLIFY | SD01-PRE-DIV | none | Kunci terstruktur | Draft |
+| SP1-CF/TEACH/RT-MEAN | SP1 | FRAC-MEANING | SD01-PRE-MEANING | V01 | Kunci/rubrik konten | Draft |
+| SP1-CF/TEACH/RT-WHOLE | SP1 | EQUAL-WHOLE | SD01-PRE-EQUAL-WHOLE | V04/V09 | Kunci/rubrik konten | Draft |
+| SP2-TEACH/RT-M | SP2 | EQUIV-RULE | SD01-PRE-MULT | none | Kunci terstruktur | Draft |
+| SP2-TEACH/RT-D | SP2 | SIMPLIFY | SD01-PRE-DIV | none | Kunci terstruktur | Draft |
 | EX-W01–EX-W04 | S01 | VISUAL/RULE/SIMPLIFY/WHOLE | N/A | V02/V04/V05/V07 | Formative | Draft |
-| CP-01–CP-09 | S01 | Per §8.2 | N/A | Per §8.2 | Server/structured | Draft |
-| GATE-01A–H | S01 | Per §9.1 | N/A | V10/V04/V06 | Server/human | Draft |
-| FT-01–FT-16 | S-FINAL | Per §10 | N/A | Per §10/§13 | Server/human per format | Draft |
-| RT-MEAN-A/B | S-RETEST | FRAC-MEANING | SD01-PRE-MEANING | V01 | Server | Draft |
-| RT-WHOLE-A/B | S-RETEST | EQUAL-WHOLE | SD01-PRE-EQUAL-WHOLE | V04/V09 | Server | Draft |
-| RT-VIS-A/B | S-RETEST | EQUIV-VISUAL | N/A | V03 | Server | Draft |
-| RT-NL-A/B | S-RETEST | EQUIV-NUMBERLINE | N/A | V06 | Server | Draft |
-| RT-RULE-A/B | S-RETEST | EQUIV-RULE | N/A | V05 | Server | Draft |
-| RT-SIMP-A/B | S-RETEST | SIMPLIFY | N/A | V07 | Server | Draft |
-| RT-JUST-A/B | S-RETEST | EQUIV-JUSTIFY | N/A | none | Human/server structured | Draft |
-| RT-MODEL-A/B | S-RETEST | TKA-MODEL | N/A | none | Server/human | Draft |
-| CTX-01–CTX-03 | S01/S02 | TKA-MODEL | N/A | V04/V09 | Server/human | Draft |
+| CP-01–CP-09 | S01 | Per §8.2 | N/A | Per §8.2 | Kunci/rubrik konten | Draft |
+| GATE-01A–H | S01 | Per §9.1 | N/A | V10/V04/V06 | Kunci/rubrik konten | Draft |
+| FT-01–FT-16 | S-FINAL | Per §10 | N/A | Per §10/§13 | Kunci/rubrik konten | Draft |
+| RT-MEAN-A/B | S-RETEST | FRAC-MEANING | SD01-PRE-MEANING | V01 | Kunci/rubrik konten | Draft |
+| RT-WHOLE-A/B | S-RETEST | EQUAL-WHOLE | SD01-PRE-EQUAL-WHOLE | V04/V09 | Kunci/rubrik konten | Draft |
+| RT-VIS-A/B | S-RETEST | EQUIV-VISUAL | N/A | V03 | Kunci/rubrik konten | Draft |
+| RT-NL-A/B | S-RETEST | EQUIV-NUMBERLINE | N/A | V06 | Kunci/rubrik konten | Draft |
+| RT-RULE-A/B | S-RETEST | EQUIV-RULE | N/A | V05 | Kunci/rubrik konten | Draft |
+| RT-SIMP-A/B | S-RETEST | SIMPLIFY | N/A | V07 | Kunci/rubrik konten | Draft |
+| RT-JUST-A/B | S-RETEST | EQUIV-JUSTIFY | N/A | none | Rubrik alasan | Draft |
+| RT-MODEL-A/B | S-RETEST | TKA-MODEL | N/A | none | Kunci/rubrik konten | Draft |
+| CTX-01–CTX-03 | S01/S02 | TKA-MODEL | N/A | V04/V09 | Kunci/rubrik konten | Draft |
 
 Tabel ini registry minimum, bukan klaim seluruh field telah lolos review. Sebelum approval, setiap baris harus dilengkapi source_reference tepat ke dokumen sumber, cognitive_level, error_code, rubric_version, evidence_fields, provenance, dan novelty_check. Item tanpa field wajib tidak boleh masuk produksi.
 
@@ -462,7 +420,7 @@ Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi ya
 - [ ] Audit konstruk: skill, prerequisite, evidence, gate, final, transfer.
 - [ ] Audit novelty: item final/retest dibandingkan sumber, contoh, checkpoint, gate, dan satu sama lain.
 - [ ] Audit flowchart: seluruh state dan kombinasi gap menghasilkan satu rute.
-- [ ] Audit LMS: client/server schema, idempotency, PENDING_REVIEW, terminal states, override.
+- [ ] Verifikasi kebutuhan evidence konten yang akan diintegrasikan oleh LMS; implementasi teknisnya diuji dan dikelola di repository LMS.
 - [ ] Traceability lengkap untuk setiap item.
 - [ ] Review aksesibilitas per aset.
 - [ ] Review guru/ahli Matematika.
