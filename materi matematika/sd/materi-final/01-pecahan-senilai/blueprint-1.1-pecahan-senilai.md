@@ -206,6 +206,7 @@ flowchart TD
   C2 --> C3{"Bukti memenuhi rubrik?"}
   C3 -- "Ya" --> D
   C3 -- "Tidak" --> E
+  C3 -- "BLANK / INVALID" --> K
   E --> F["Latihan terbimbing dengan stimulus"]
   F --> G["Retest paralel: item baru"]
   G --> H{"Bukti konten memenuhi kriteria skill?"}
@@ -301,7 +302,7 @@ flowchart TD
 
 | Item ID | Prerequisite ID | Skill ID | Prompt ringkas | Kunci |
 |---|---|---|---|---|
-| PRE-01A | SD01-PRE-MEANING | Pilih model 3/5: A) satu whole dengan lima partisi sama besar dan tiga diarsir; B) lima bidang dengan partisi tidak sama dan tiga diarsir; C) satu whole dengan lima partisi sama besar dan empat diarsir. | A; 3 dari 5 bagian sama besar. |
+| PRE-01A | SD01-PRE-MEANING | SD01-FRAC-MEANING | Pilih model 3/5: A) satu whole dengan lima partisi sama besar dan tiga diarsir; B) lima bidang dengan partisi tidak sama dan tiga diarsir; C) satu whole dengan lima partisi sama besar dan empat diarsir. | A; 3 dari 5 bagian sama besar. |
 | PRE-02A | SD01-PRE-MEANING | SD01-FRAC-MEANING | Pada representasi baru 4/7, identifikasi pembilang dan penyebut beserta maknanya | Pembilang 4 = bagian dipilih; penyebut 7 = seluruh bagian sama besar |
 | PRE-01B | SD01-PRE-EQUAL-WHOLE | SD01-EQUAL-WHOLE | Dua gambar memiliki ukuran whole yang tidak dicantumkan; jelaskan apakah panjang arsiran dapat dibandingkan dari proporsi saja | Tidak dapat ditentukan; ukuran whole diperlukan untuk menghitung panjang absolut |
 | PRE-02B | SD01-PRE-EQUAL-WHOLE | SD01-EQUAL-WHOLE | Dua whole secara eksplisit berbeda ukuran; masing-masing 1/2 diarsir. Apakah panjang arsiran pasti sama? | Pasti berbeda; whole yang lebih besar memiliki setengah yang lebih panjang |
@@ -311,6 +312,15 @@ flowchart TD
 | PROBE-NUM-02B | SD01-PRE-DIV | SD01-SIMPLIFY | Hitung 48 ÷ 6 | 8 |
 
 Untuk pasangan konseptual: 2/2 benar = STABLE; 0/2 = GAP_CONFIRMED; 1/2 = PROVISIONAL_GAP dan wajib probe konfirmasi baru sebelum pengajaran. BLANK/INVALID tidak dihitung sebagai salah konsep. Untuk pasangan operasi: 2/2 = STABLE; 0/2 = GAP_CONFIRMED; 1/2 = NEEDS_REVIEW/probe alternatif, bukan SP2 otomatis. BLANK/INVALID masuk pemulihan teknis atau NEEDS_REVIEW.
+
+**Probe alternatif untuk operasi yang NEEDS_REVIEW (bentuk paralel dari pasangan PROBE-NUM, bukan item mastery baru):**
+
+| Prerequisite | Probe alternatif A/B | Interpretasi setelah dua respons dapat dinilai |
+|---|---|---|
+| SD01-PRE-MULT | 3×4=12 dan 4×5=20 | 2 benar → STABLE; 2 salah → GAP_CONFIRMED; campuran → NEEDS_REVIEW. Hanya GAP_CONFIRMED yang boleh masuk SP2. |
+| SD01-PRE-DIV | 35÷5=7 dan 24÷3=8 | 2 benar → STABLE; 2 salah → GAP_CONFIRMED; campuran → NEEDS_REVIEW. Hanya GAP_CONFIRMED yang boleh masuk SP2. |
+
+Jika respons BLANK/INVALID, jangan masukkan ke pasangan agregasi; minta respons yang dapat dinilai. Jika probe alternatif tetap tidak dapat ditafsirkan atau hasilnya campuran, hentikan klasifikasi otomatis dan tandai NEEDS_REVIEW untuk proses yang dimiliki LMS. Probe alternatif ini adalah bentuk diagnostik prasyarat, bukan bukti core mastery dan bukan penambahan jumlah item pada register 84.
 
 ### 5.1A Rubrik status respons diagnostik
 
@@ -356,12 +366,12 @@ LMS menggunakan empat status dari Master Blueprint Matematika: SIAP, HAMPIR SIAP
 
 | Item ID | Fungsi/prompt | Kunci/evidence | Feedback |
 |---|---|---|---|
-| SP2-TEACH-M01 | Gunakan array 4 baris × 4 kolom. Hitung 6 × 4 dengan enam kelompok berisi empat; tulis hasil dan jelaskan array. | 24; enam kelompok berisi empat. | ERR-MULTIPLY: periksa jumlah kelompok dan isi tiap kelompok. |
+| SP2-TEACH-M01 | Gunakan array 5 baris × 4 kolom. Hitung 5 × 4 dengan lima kelompok berisi empat; tulis hasil dan jelaskan array. | 20; lima kelompok berisi empat. | ERR-MULTIPLY: periksa jumlah kelompok dan isi tiap kelompok. |
 | SP2-TEACH-D01 | Ada 40 benda dibagi sama rata ke dalam 5 kelompok. Berapa benda tiap kelompok? Verifikasi dengan perkalian balik. | 40÷5=8; cek 8×5=40. | ERR-DIVIDE: gunakan kelompok sama banyak dan cek balik. |
-| SP2-RT-M01 | Susun 35 titik menjadi 7 kelompok sama banyak. Berapa titik tiap kelompok? Nyatakan perkalian yang sesuai. | 35÷7=5; 7×5=35. | ERR-MULTIPLY: periksa relasi kelompok dan hasil. |
+| SP2-RT-M01 | Susun 15 titik menjadi 3 kelompok sama banyak. Berapa titik tiap kelompok? Nyatakan perkalian yang sesuai. | 15÷3=5; 3×5=15. | ERR-MULTIPLY: periksa relasi kelompok dan hasil. |
 | SP2-RT-D01 | Hitung 24÷4 dengan membagi 24 benda menjadi 4 kelompok sama banyak; verifikasi dengan perkalian balik. | 24÷4=6; cek 6×4=24. | ERR-DIVIDE: periksa jumlah kelompok dan isi tiap kelompok. |
 
-Feedback ladder SP2: Cycle A memakai item pengajaran dan retest di atas. Cycle B memakai SP2-C2-M01 (9×4=36) dengan array berbeda dan SP2-C2-D01 (35÷5=7) dengan pengelompokan berbeda. Semua faktor/pembagi SP2 berada pada rentang 2–5. Cycle B hanya dipakai bila diperlukan; setelah dua siklus tanpa evidence memadai → NEEDS_REVIEW.
+Feedback ladder SP2: Cycle A memakai item pengajaran dan retest di atas. Cycle B memakai SP2-C2-M01 (4×3=12) dengan array berbeda dan SP2-C2-D01 (35÷5=7) dengan pengelompokan berbeda. Semua faktor/pembagi SP2 berada pada rentang 2–5. Cycle B hanya dipakai bila diperlukan; setelah dua siklus tanpa evidence memadai → NEEDS_REVIEW.
 
 ## 7. Urutan pedagogis dan prasyarat
 
@@ -609,7 +619,7 @@ Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strate
 | V07 | EX-W03: 12/18→2/3; CP-06: 16/20→8/10→4/5; S02-04: 25/35→5/7; GATE-01C: 18/24→3/4; FT-07: 6/8, 9/12, 12/16→3/4; FT-08: 24/36→2/3; RT-SIMP-A: 16/28→4/7; RT-SIMP-B: 21/28→3/4. |
 | V08 | FT-14: tiga kartu 7/13, 14/26, 21/39; semua setara, faktor ×2 dan ×3. | SVG vector dengan viewBox minimum 960×540; NOT REVIEWED. |
 | V09 | S02-07: kapasitas A 10 L, B tidak diketahui; GATE-01H: evaluasi klaim dua tangki 3/5 penuh; FT-12: kapasitas 20/30 L, masing-masing 2/5 → 8/12 L; CTX-01: whole 10/20 cm pada 2/5 → arsiran 4/8 cm; CTX-02: whole 15/24 cm pada 2/3. |
-| V10 | GATE-01A: opsi 1/2, 2/5, 2/3 untuk 3/6; FT-02: opsi 6/8, 6/10, 9/16 untuk 3/4; FT-03: opsi 2/3, 3/4, 4/5 untuk 6/9. | SVG vector dengan viewBox minimum 960×540 atau opsi teks; jangan gunakan varian opsi yang salah untuk item lain; NOT REVIEWED. |
+| V10 | GATE-01A: 1/2, 2/5, 2/3 untuk 3/6; FT-02: 4/14, 4/12, 6/14 untuk 2/7; FT-03: 8/18, 8/16, 6/18 untuk 4/9. | Opsi teks dengan satu jawaban benar; distraktor dipetakan ke miskonsepsi faktor/penyebut. |
 
 **Inventaris aset existing:** audit independen melaporkan `materi matematika/sd/aset-visual/01-pecahan-senilai.svg` sebagai draf batang 3/4 = 6/8 dan garis bilangan. Status `EXISTING_DRAFT — NOT REVIEWED`; bukan aset final dan tidak boleh dipakai otomatis. Reviewer wajib memeriksa visual, nilai/label, skala, provenance, dan aksesibilitas. Jika sesuai, petakan subvarian ke V02/V06; jika tidak, ganti dan catat alasan. Jangan membuat duplikat sebelum draf existing ditinjau.
 
@@ -722,11 +732,11 @@ Seluruh 84 baris memiliki `item_version = 1.2`; status review `DRAFT — MENUNGG
 | SP1-TEACH-WHOLE-01 | 1.2 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04 | hitung + banding; kunci/alasan; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 6 cm dan 10 cm; tidak menyamakan proporsi dengan panjang | ACCURACY_FIRST |
 | SP1-RT-MEAN-01 | 1.2 | SP1 §6.1 | FRAC-MEANING / SD01-PRE-MEANING | V01 | representasi + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-NOTATION | model 3/8 dan interpretasi benar | ACCURACY_FIRST |
 | SP1-RT-WHOLE-01 | 1.2 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | V04/V09 | konteks + hitung; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | 5 L dan 9 L; kesimpulan pasti berbeda | ACCURACY_FIRST |
-| SP2-TEACH-M01 | 1.2 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | hitung/representasi; RUBRIC_REVIEW | KNOWING | ERR-MULTIPLY | 6×4=24 | ACCURACY_FIRST |
+| SP2-TEACH-M01 | 1.2 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | hitung/representasi; RUBRIC_REVIEW | KNOWING | ERR-MULTIPLY | 5×4=20 | ACCURACY_FIRST |
 | SP2-TEACH-D01 | 1.2 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | hitung/representasi; RUBRIC_REVIEW | KNOWING | ERR-DIVIDE | 40÷5=8; cek 8×5=40 | ACCURACY_FIRST |
-| SP2-RT-M01 | 1.2 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | array + hitung; AUTO_KEY | KNOWING | ERR-MULTIPLY | 7×5=35 | ACCURACY_FIRST |
+| SP2-RT-M01 | 1.2 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | array + hitung; AUTO_KEY | KNOWING | ERR-MULTIPLY | 3×5=15 | ACCURACY_FIRST |
 | SP2-RT-D01 | 1.2 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | hitung + cek; AUTO_KEY | KNOWING | ERR-DIVIDE | 24÷4=6; cek balik tepat | ACCURACY_FIRST |
-| SP2-C2-M01 | 1.2 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | array + hitung; AUTO_KEY | KNOWING | ERR-MULTIPLY | 8×3=24 pada array baru | ACCURACY_FIRST |
+| SP2-C2-M01 | 1.2 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | array + hitung; AUTO_KEY | KNOWING | ERR-MULTIPLY | 4×3=12 pada array baru | ACCURACY_FIRST |
 | SP2-C2-D01 | 1.2 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | pengelompokan + cek; AUTO_KEY | KNOWING | ERR-DIVIDE | 36÷4=9; cek 9×4=36 | ACCURACY_FIRST |
 | S02-01 | 1.2 | S02 §8.3 | FRAC-MEANING / N/A—core | V01 | model + interpretasi; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | 5/8; penyebut 8 | ACCURACY_FIRST |
 | S02-02 | 1.2 | S02 §8.3 | EQUIV-VISUAL / N/A—core | V02 | pilihan + alasan; RUBRIC_REVIEW | APPLYING | ERR-EQUIVALENCE | 3/11=6/22 | ACCURACY_FIRST |
@@ -755,7 +765,7 @@ Seluruh 84 baris memiliki `item_version = 1.2`; status review `DRAFT — MENUNGG
 | GATE-01D | 1.2 | S01 §9.1 | FRAC-MEANING / N/A—core | V01 | uraian; rubrik alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | 5 dipilih dari 9 bagian sama besar | ACCURACY_FIRST |
 | GATE-01E | 1.2 | S01 §9.1 | EQUAL-WHOLE / N/A—core | V04 | perbandingan + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-WHOLE-MISMATCH | whole berbeda dan proporsi sama → bagian absolut berbeda | ACCURACY_FIRST |
 | GATE-01F | 1.2 | S01 §9.1 | EQUIV-NUMBERLINE / N/A—core | V06 | penempatan + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | 4/10=2/5 pada 0,4 | ACCURACY_FIRST |
-| GATE-01G | 1.2 | S01 §9.1 | EQUIV-JUSTIFY / N/A—core | none | pilihan model + justifikasi; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | Dari diagram partisi dengan whole sama, pilih model yang menunjukkan 5/12 dan 10/24 memiliki luas sama; bukti dengan menyandingkan/kelompok partisi | ACCURACY_FIRST |
+| GATE-01G | 1.2 | S01 §9.1 | EQUIV-JUSTIFY / N/A—core | V02 | pilihan model + justifikasi; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | Dari diagram partisi dengan whole sama, pilih model yang menunjukkan 5/12 dan 10/24 memiliki luas sama; bukti dengan menyandingkan/kelompok partisi | ACCURACY_FIRST |
 | GATE-01H | 1.2 | S01 §9.1 | TKA-MODEL / N/A—core | V09 | evaluasi kecukupan data; rubrik; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | tanpa kapasitas total, volume tidak dapat ditentukan | ACCURACY_FIRST |
 | FT-01 | 1.2 | S-FINAL §10 | FRAC-MEANING / N/A—core | V01 | respons terstruktur + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | Model 8/13; penyebut 13 menyatakan seluruh bagian sama besar | TKA_TIMED |
 | FT-02 | 1.2 | S-FINAL §10 | EQUIV-VISUAL / N/A—core | V10 | PG; AUTO_KEY | KNOWING | ERR-EQUIVALENCE | 4/14 untuk 2/7 | TKA_TIMED |
@@ -801,7 +811,7 @@ Difficulty berikut merupakan klasifikasi editorial awal Mudah/Sedang, bukan hasi
 
 | Item ID | Difficulty editorial | Alasan difficulty dan cognitive level |
 |---|---|---|
-| PRE-01A, PRE-02A, PRE-02B, PROBE-NUM-01A/B, PROBE-NUM-02A/B, SP1-CF-MEAN-01, SP1-TEACH-MEAN-01, SP1-TEACH-WHOLE-01, SP1-RT-MEAN-01, SP1-RT-WHOLE-01, SP2-TEACH-M01, SP2-TEACH-D01, SP2-RT-M01, SP2-RT-D01, SP2-C2-M01, SP2-C2-D01, S02-01, S02-02, S02-03, S02-04, EX-W01–EX-W04, CP-01, CP-03, CP-04, CP-08, CP-09, GATE-01A–GATE-01F, FT-01, FT-02, FT-03, FT-05, FT-06, FT-09, FT-15, RT-MEAN-A, RT-MEAN-B, RT-WHOLE-A, RT-VIS-A, RT-RULE-A, RT-SIMP-A, RT-MODEL-A, RT-MODEL-B, CTX-02, CTX-03 | Mudah | Satu relasi/operasi dominan dan satu prosedur/interpretasi utama; Knowing meminta identifikasi langsung, Applying meminta penerapan prosedur/representasi pada data baru. |
+| PRE-01A, PRE-02A, PRE-02B, PROBE-NUM-01A, PROBE-NUM-01B, PROBE-NUM-02A, PROBE-NUM-02B, SP1-CF-MEAN-01, SP1-TEACH-MEAN-01, SP1-TEACH-WHOLE-01, SP1-RT-MEAN-01, SP1-RT-WHOLE-01, SP2-TEACH-M01, SP2-TEACH-D01, SP2-RT-M01, SP2-RT-D01, SP2-C2-M01, SP2-C2-D01, S02-01, S02-02, S02-03, S02-04, EX-W01, EX-W02, EX-W03, EX-W04, CP-01, CP-03, CP-04, CP-08, CP-09, GATE-01A, GATE-01B, GATE-01C, GATE-01D, GATE-01E, GATE-01F, FT-01, FT-02, FT-03, FT-05, FT-06, FT-09, FT-15, RT-MEAN-A, RT-MEAN-B, RT-WHOLE-A, RT-VIS-A, RT-RULE-A, RT-SIMP-A, RT-MODEL-A, RT-MODEL-B, CTX-02, CTX-03 | Mudah | Satu relasi/operasi dominan dan satu prosedur/interpretasi utama; Knowing meminta identifikasi langsung, Applying meminta penerapan prosedur/representasi pada data baru. |
 | PRE-01B, SP1-CF-WHOLE-01, S02-05, S02-06, S02-07, S02-08, CP-02, CP-05, CP-06, CP-07, GATE-01G, GATE-01H, FT-04, FT-07, FT-08, FT-10, FT-11, FT-12, FT-13, FT-14, FT-16, RT-WHOLE-B, RT-VIS-B, RT-NL-A, RT-NL-B, RT-RULE-B, RT-SIMP-B, RT-JUST-A, RT-JUST-B, CTX-01 | Sedang | Menggabungkan representasi/langkah, membaca data visual/konteks, atau memberi justifikasi; Reasoning memerlukan evaluasi klaim, bukti, atau contoh tandingan. |
 
 S00 tetap `NOT_MAPPED` karena merupakan probe prasyarat, bukan item TKA. Klasifikasi editorial wajib ditinjau ahli sebelum kalibrasi.
