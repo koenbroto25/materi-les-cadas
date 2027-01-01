@@ -473,12 +473,26 @@ Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi ya
 
 Belum ada aset final, HTML, H5P, runtime, uji aksesibilitas, uji guru/murid, kalibrasi, atau efektivitas pembelajaran. Blueprint ini belum teacher-ready dan belum production-ready. Audit LLM tidak menggantikan review ahli, approval pemilik, atau pengujian implementasi.
 
-### 17.3 Keputusan pemilik yang masih terbuka
+### 17.3 Batas cakupan repository materi
 
-1. Target kelas spesifik dan durasi pengalaman S01.
-2. Ketersediaan reviewer manusia dan SLA review uraian.
-3. Kebijakan consent/notice wali, retensi, dan penghapusan data anak.
-4. Approval desain setelah audit independen dan review ahli.
+Repository ini khusus mengembangkan konten les persiapan TKA. Materi tidak diturunkan dari kelas reguler, melainkan dari kompetensi, karakteristik soal, strategi, dan kebutuhan performa siswa dalam persiapan TKA.
+
+Setiap topik, sesi, dan durasi harus memenuhi prinsip:
+1. Penjelasan ringkas, jelas, dan cukup untuk membangun pemahaman; tidak memperpanjang materi tanpa manfaat belajar.
+2. Bahasa disesuaikan dengan siswa dan istilah matematika dijelaskan secara tepat.
+3. Setiap penjelasan bersifat implementatif: siswa dapat langsung menerapkan langkahnya pada latihan soal.
+4. Video bimbingan memperagakan cara berpikir, langkah, pemeriksaan, dan strategi yang benar-benar dapat dipakai saat mengerjakan soal.
+5. Semua latihan — bukan hanya latihan kecepatan — melatih presisi jawaban dan presisi timing. Timing dilatih bertahap setelah strategi dan ketepatan dipahami; tidak boleh mendorong tebakan atau mengorbankan akurasi.
+6. Strategi cepat harus memiliki syarat penggunaan, batas, contoh, kontra-contoh, dan cara memeriksa hasil.
+
+**Di luar cakupan repository materi:** ketersediaan guru/reviewer, antrean dan SLA penilaian manusia, identitas/akun murid, consent wali, privasi dan keamanan data, retensi/penghapusan, role permission, infrastruktur, serta operasional LMS. Hal-hal tersebut dimiliki dan dirancang di repository LMS. Blueprint materi hanya boleh mendefinisikan kebutuhan pedagogis/evidence yang perlu dipenuhi LMS; jangan mendesain atau mengimplementasikan kebijakan LMS di repository ini.
+
+### 17.4 Status persetujuan
+
+- Master Blueprint Matematika: sudah disetujui pemilik.
+- Blueprint khusus Matematika: menunggu review LLM pihak ketiga.
+- Blueprint khusus Matematika belum boleh diajukan untuk review pemilik sampai seluruh temuan review pihak ketiga telah diperbaiki, diverifikasi, dan dinyatakan approved.
+- Status progres, checklist internal, atau penutupan temuan oleh penulis bukan pengganti persetujuan pihak ketiga maupun persetujuan pemilik.
 
 ## 18. Riwayat dan provenance rekonstruksi
 
