@@ -125,11 +125,11 @@ Satuan/konversi diberi N/A bila tidak relevan. Jangan memberi nilai penuh hanya 
 
 | Session ID | Fungsi | Artefak | Assignment | Input/launch context | Output/evidence konten | Kondisi selesai konten | Transisi pedagogis |
 |---|---|---|---|---|---|---|---|
-| S00 | Pretest prasyarat saja | Tepat 1 HTML mandiri | Wajib semua murid | Tujuan bab, delapan item prerequisite, instruksi menjawab mandiri | Respons per item, komponen rubrik, bukti per Prerequisite ID | Seluruh item memiliki respons yang dapat dinilai atau ditandai belum lengkap; blank/invalid bukan bukti salah konsep | Gap konsep terkonfirmasi → SP1; gap operasi terkonfirmasi → SP2; semua murid → S01 |
-| SP1 | Penguatan/konfirmasi makna dan whole | Tepat 1 HTML mandiri | Kondisional, hanya gap konsep terkonfirmasi | Prerequisite gap dan probe konfirmasi yang relevan | Respons probe, model whole/partisi, alasan, hitungan kuantitas | Bukti skill memenuhi rubrik atau dua siklus instruksional selesai tanpa bukti memadai | Bukti cukup → S01; belum cukup → rekomendasi tindak lanjut LMS |
-| SP2 | Penguatan operasi perkalian/pembagian | Tepat 1 HTML mandiri | Kondisional, hanya gap operasi terkonfirmasi | Prerequisite gap operasi dan probe yang relevan | Hasil operasi, representasi kelompok/array, cek balik | Bukti skill memenuhi rubrik atau dua siklus instruksional selesai tanpa bukti memadai | Bukti cukup → S01; belum cukup → rekomendasi tindak lanjut LMS |
-| S01 | Full HTML pembelajaran inti | Tepat 1 HTML utuh, sembilan segmen internal | Wajib semua murid | Tujuan, materi inti, dan hasil prasyarat sebagai konteks | Checkpoint, model, prosedur, alasan, gate per skill | Segmen 1–8 selesai dan hasil gate per skill tersedia; segmen 9 hanya setelah PASS | PASS → segmen 9; belum PASS → remediasi skill yang belum terpenuhi |
-| S02 | Latihan mandiri/penguatan | HTML/H5P sesuai assignment; tiap artefak punya kontrak sendiri | Kondisional sesuai LMS | Skill/error yang ditargetkan dan instruksi item | Respons, proses, alasan, accuracy/timing evidence | Kriteria konten pada kontrak artefak tercapai atau bukti belum cukup dicatat | Evidence baru → penilaian skill; assignment lanjutan ditentukan LMS |
+| S00 | Pretest prasyarat saja | Tepat 1 HTML mandiri; seluruh materi dan item diagnostik tersedia di repository | Wajib tersedia di repository; semua murid mengerjakan sesuai rancangan bab | Tujuan bab, delapan item prerequisite, instruksi menjawab mandiri | Respons per item, komponen rubrik, bukti per Prerequisite ID | Seluruh item memiliki respons yang dapat dinilai atau ditandai belum lengkap; blank/invalid bukan bukti salah konsep | Bukti prasyarat menjadi input pedagogis; pemunculan dan routing teknis milik LMS |
+| SP1 | Materi prasyarat makna dan whole | Tepat 1 HTML mandiri lengkap dengan materi, contoh, latihan terbimbing, feedback, dan retest | Wajib tersedia lengkap di repository; LMS menentukan apakah/kapan ditampilkan | Prerequisite gap dan tujuan penguatan yang relevan | Respons probe, model whole/partisi, alasan, bukti latihan dan retest | Bukti skill memenuhi rubrik atau seluruh siklus konten yang ditetapkan selesai tanpa bukti memadai | Seluruh materi tetap tersedia; keputusan pemunculan/routing milik LMS |
+| SP2 | Materi prasyarat operasi perkalian/pembagian | Tepat 1 HTML mandiri lengkap dengan materi, contoh, latihan terbimbing, feedback, dan retest | Wajib tersedia lengkap di repository; LMS menentukan apakah/kapan ditampilkan | Prerequisite gap operasi dan tujuan penguatan yang relevan | Hasil operasi, representasi kelompok/array, cek balik, bukti latihan dan retest | Bukti skill memenuhi rubrik atau seluruh siklus konten yang ditetapkan selesai tanpa bukti memadai | Seluruh materi tetap tersedia; keputusan pemunculan/routing milik LMS |
+| S01 | Video pembelajaran inti + H5P Interactive Video | Satu video penjelasan utuh dengan sembilan scene/segmen dan interaksi latihan terbimbing di dalam H5P Interactive Video | Wajib tersedia di repository dan dipelajari semua murid | Tujuan, materi inti, dan bukti prasyarat sebagai konteks | Jawaban interaksi, model, prosedur, alasan, gate per skill | Scene 1–8 dan Gerbang PASS selesai; scene 9 hanya setelah PASS | PASS → strategi cepat; belum PASS → dukungan skill terkait; pemunculan/routing teknis milik LMS |
+| S02 | Latihan mandiri/penguatan setelah pembelajaran inti | Paket latihan mandiri lengkap per Skill ID; 8 item pada §12.1; HTML native dan/atau H5P sesuai kontrak aktivitas | Wajib dibuat dan tersedia di repository; LMS menentukan apakah/kapan ditampilkan | Skill/error yang ditargetkan dan instruksi item | Respons, proses, alasan, accuracy/timing evidence | Kriteria konten pada kontrak artefak tercapai atau bukti belum cukup dicatat | Evidence baru → penilaian skill; assignment dan waktu pemunculan ditentukan LMS |
 | S-FINAL | Asesmen akhir termasuk transfer | Sesi asesmen tersendiri; transfer menjadi segmen di dalamnya | Wajib | Blueprint item final, instruksi, dan aturan respons | Respons item, skor/rubrik per skill, alasan dan transfer | Semua item yang ditetapkan selesai atau status evidence belum lengkap dinyatakan | Semua skill mastered → bukti penguasaan; gap skill → S-REMED |
 | S-REMED | Dukungan terarah per skill/error | Artefak yang ditetapkan LMS dari assignment terversi | Kondisional | Skill ID dan error code yang belum dikuasai | Bukti latihan dan perbaikan miskonsepsi | Kriteria konten remediasi dipenuhi atau batas dua siklus tercapai | Bukti cukup → S-RETEST; belum cukup → tindak lanjut LMS |
 | S-RETEST | Asesmen paralel setelah remediasi | Item baru/paralel | Kondisional | Skill/error target dan item set yang belum pernah dilihat | Respons item baru, alasan, model, dan rubrik | Bukti baru memenuhi kriteria skill atau tetap belum memadai | Kirim evidence untuk penilaian bab; routing berikutnya milik LMS |
@@ -419,6 +419,28 @@ Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedb
 
 Checkpoint bersifat formatif dan tidak boleh dipakai sebagai dua bukti mastery independen bila item diulang.
 
+### 8.3 S01 — kontrak produksi video dan H5P Interactive Video
+
+**Bentuk wajib:** satu video penjelasan utuh yang dimasukkan ke H5P Interactive Video. Video memuat sembilan scene: (1) orientasi; (2) makna pecahan; (3) pecahan senilai 5/8 = 10/16 dengan whole sama; (4) model pita 2/6 = 1/3; (5) aturan faktor sama 3/5 = 6/10; (6) garis bilangan 3/4 = 6/8; (7) penyederhanaan 20/35 = 4/7; (8) Gerbang PASS; (9) Tiga Langkah Cepat hanya setelah PASS.
+
+| Scene | Durasi editorial | Narasi/visual utama | Interaksi H5P dan video bimbingan |
+|---|---:|---|---|
+| 1 | 20–30 dtk | “Dua pecahan bisa berbeda bentuk tetapi bernilai sama. Kita buktikan dengan gambar, garis bilangan, dan faktor yang sama.” | Pemantik: apakah pecahan berbeda bentuk selalu berbeda nilai? |
+| 2 | 60–90 dtk | Satu pita dibagi 8 bagian sama besar, 5 diarsir. Narasi pembilang = bagian dipilih; penyebut = seluruh bagian sama besar. | Single Choice Set: pilih model 5/8; video menyorot whole, 8 partisi, 5 dipilih. |
+| 3 | 75–100 dtk | Setiap bagian dari whole 5/8 dibelah dua; 8 bagian menjadi 16, 5 arsiran menjadi 10. Narasi: luas arsiran tidak berubah. | Pilih 10/16 atau 10/15; kunci 10/16. Bimbingan video menunjukkan faktor ×2 pada atas dan bawah. |
+| 4 | 60–90 dtk | Overlay 2/6 dan 1/3 pada whole sama. | Pilih alasan; video menunjukkan dua arsiran sama panjang. |
+| 5 | 90–120 dtk | 3/5 × 2/2 = 6/10; jelaskan 2/2=1. | Isian: 3/5 = ?/10; kunci 6; video menulis ×2 pada pembilang dan penyebut. |
+| 6 | 60–90 dtk | 3/4 dan 6/8 berada pada titik sama pada garis 0–1. | Drag/keyboard-select; video membagi interval dan menunjukkan titik sama. |
+| 7 | 75–100 dtk | 20/35 ÷5 = 4/7; FPB(4,7)=1. | Isian 20÷5 dan 35÷5; video memeriksa bentuk paling sederhana. |
+| 8 | 120–180 dtk + respons | GATE-01A–H menguji delapan skill wajib. | Interaksi gate dengan feedback video per skill; PASS tidak dikompensasikan antar-skill. |
+| 9 | 45–75 dtk | Tiga Langkah Cepat dan kontra-contoh 2/5→8/20 benar, 2/5→8/15 salah. | Interaksi transfer hanya pada jalur PASS. |
+
+Durasi adalah estimasi editorial, bukan hasil kalibrasi. Setiap pertanyaan memberi kesempatan mencoba sebelum jawaban/feedback. Feedback harus menjelaskan miskonsepsi dan langkah koreksi, bukan hanya menampilkan kunci.
+
+**Peta interaksi:** IV-01 (scene 2, Single Choice Set, model 5/8); IV-02 (scene 3, Single Choice, 10/16); IV-03 (scene 4, True/False + alasan, 2/6=1/3); IV-04 (scene 5, Fill in the Blanks, 6); IV-05 (scene 6, Drag and Drop dengan alternatif keyboard, 3/4=6/8); IV-06 (scene 7, Fill in the Blanks, 4/7); IV-07 (scene 8, GATE-01A–H); IV-08 (scene 9, alasan faktor sama). Gunakan jenis interaksi yang tersedia pada versi H5P Interactive Video aktual; jika format tidak didukung, petakan ke interaksi native terdekat tanpa mengubah konstruk/rubrik. Jangan mengklaim kompatibilitas versi sebelum library aktual diperiksa.
+
+**Aksesibilitas dan QA:** caption/subtitle Bahasa Indonesia dan transkrip penuh; informasi visual penting juga dinarasikan; pecahan/teks terbaca pada layar ponsel; alternatif keyboard/tap untuk drag; animasi tidak berkedip/berlebihan; kontrol pause/replay; QA matematika, sinkronisasi caption, keyboard, kontras, dan responsif. Uji runtime H5P/integrasi LMS tetap milik repository LMS.
+
 ## 9. Gerbang PASS dan Tiga Langkah Cepat
 
 ### 9.1 Gerbang PASS
@@ -526,6 +548,25 @@ Dua cycle maksimum per skill merupakan batas rancangan konten awal dan harus dit
 | CTX-03 | Dua pita memiliki panjang 3/10 m dan 9/30 m. Apakah panjangnya sama? | Ya; 9/30 = 3/10 | S01/latihan konteks |
 
 Murid mengidentifikasi DITANYAKAN, DIKETAHUI, hubungan, data cukup/tidak, strategi, dan pemeriksaan. CTX-01 dan CTX-02 sengaja berbeda: ukuran whole tidak diketahui versus dinyatakan berbeda.
+
+### 12.1 S02 — paket latihan mandiri wajib tersedia di repository
+
+S02 wajib dibuat sebagai latihan mandiri setelah pengajaran inti. Seluruh item berikut harus tersedia di repository, meskipun LMS dapat memutuskan tidak menampilkan atau menugaskan item tertentu kepada siswa tertentu. Setiap item memiliki prompt, kunci/rubrik, feedback, Skill ID, dan spesifikasi timing.
+
+| Item ID | Skill | Prompt/aktivitas mandiri | Kunci dan alasan | Feedback korektif |
+|---|---|---|---|---|
+| S02-01 | FRAC-MEANING | Pita dibagi 13 bagian sama besar; 6 bagian diarsir. Tulis pecahan dan jelaskan arti penyebut. | 6/13; 13 adalah jumlah seluruh bagian sama besar. | Penyebut menghitung seluruh bagian sama besar, bukan hanya bagian diarsir. |
+| S02-02 | EQUAL-WHOLE | Dua kertas berukuran 20 cm dan 35 cm masing-masing memiliki 2/5 bagian diarsir. Tanpa menghitung panjang arsiran, kertas mana memiliki arsiran lebih panjang? | Kertas 35 cm; whole lebih besar dengan proporsi sama menghasilkan bagian absolut lebih besar. | Proporsi sama tidak berarti panjang absolut sama ketika ukuran whole berbeda. |
+| S02-03 | EQUIV-VISUAL | Pada whole sama, bandingkan 5/12 dan 10/24 melalui model pita. Apakah arsiran sama? | Senilai; setiap bagian dari 12 dibagi dua sehingga 5 bagian menjadi 10 dari 24. | Bandingkan panjang arsiran pada whole sama; jangan hanya membandingkan angka. |
+| S02-04 | EQUIV-NUMBERLINE | Tempatkan 2/7 dan 4/14 pada garis 0–1. Apakah keduanya berada pada titik sama? | Ya; 4/14 = 2/7, faktor ×2. | Pecahan senilai berada pada titik sama meskipun pembilang/penyebut berbeda. |
+| S02-05 | EQUIV-RULE | Bentuk pecahan senilai dengan 3/11 menggunakan faktor 4. | 12/44; 3×4 dan 11×4. | Faktor sama harus digunakan pada pembilang dan penyebut. |
+| S02-06 | SIMPLIFY | Sederhanakan 16/24 dengan pembagian bertahap menggunakan faktor 2. | 16/24 → 8/12 → 4/6 → 2/3; setiap langkah membagi atas dan bawah dengan 2; FPB(2,3)=1. | Jika hasil masih punya faktor persekutuan, lanjutkan; jangan berhenti sebelum paling sederhana. |
+| S02-07 | EQUIV-JUSTIFY | Apakah 4/9 dan 12/27 senilai? Tunjukkan bukti. | Ya; pembilang dan penyebut 4/9 dikali 3 menghasilkan 12/27. | Bukti harus menunjukkan faktor sama atau model ekuivalen. |
+| S02-08 | TKA-MODEL | Dua wadah masing-masing terisi 3/5, tetapi kapasitas total kedua wadah tidak diketahui dan tidak ada informasi apakah kapasitasnya sama. Apakah volume isinya dapat dipastikan sama? | Tidak dapat ditentukan; ukuran whole dan hubungan kedua whole belum diketahui. | Untuk membandingkan volume absolut, diperlukan kapasitas atau informasi hubungan ukuran wadah. |
+
+**Kontrak timing S02:** seluruh delapan item berstatus ACCURACY_FIRST; `target_time_sec=NOT_CALIBRATED`; timing mulai saat prompt/stimulus lengkap tampil dan berhenti saat jawaban final dikirim. Guided timing hanya dapat digunakan pada varian latihan lanjutan setelah dua respons ACCURACY_FIRST yang benar pada Skill ID yang sama. Tidak ada target empiris sebelum pilot.
+
+**Format produksi S02:** item visual/garis bilangan dapat dibuat sebagai H5P atau HTML native sesuai kebutuhan interaksi; item isian/justifikasi dapat memakai HTML native atau H5P yang mendukung rubrik. H5P bukan kewajiban untuk semua item S02. Semua prompt, kunci, feedback, aset, dan alternatif aksesibilitas tetap menjadi sumber konten repository.
 
 ## 13. Aset visual dan aksesibilitas
 
