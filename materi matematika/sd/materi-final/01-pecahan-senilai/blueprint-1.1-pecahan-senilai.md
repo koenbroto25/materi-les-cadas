@@ -940,7 +940,7 @@ S00 diagnostik, bukan tes penguasaan materi inti. Enam butir berikut adalah base
 | PRE-01A | PRE-FRAC-01 | SD01-FRAC-MEANING | Pilih gambar 3/5 dengan lima bagian sama besar pada satu keseluruhan | Tiga dari lima bagian sama besar diarsir | SP1 |
 | PRE-01B | PRE-FRAC-01 | SD01-EQUAL-WHOLE | Bandingkan dua gambar; apakah arsiran dapat dibandingkan langsung bila keseluruhan berbeda ukuran? | Menyatakan perlu keseluruhan setara | SP1 |
 | PRE-02A | PRE-FRAC-02 | SD01-FRAC-MEANING | Pada 3/5, identifikasi pembilang/penyebut dan maknanya | 3 bagian diperhatikan; 5 jumlah bagian sama besar | SP1 |
-| PRE-02B | PRE-FRAC-02 | SD01-FRAC-MEANING | Cocokkan 2/4 dengan representasi empat bagian sama besar, dua dipilih | Representasi tepat | SP1 |
+| PRE-02B | PRE-FRAC-02 | SD01-EQUAL-WHOLE | Bandingkan dua model 1/2 dengan ukuran keseluruhan berbeda; apakah jumlah arsiran absolut pasti sama? | Proporsi sama, jumlah absolut tidak dapat disimpulkan tanpa ukuran whole | SP1 |
 | PRE-03 | PRE-NUM-01 | SD01-EQUIV-RULE | Hitung 2×3 dan 5×3 | 6 dan 15 | SP2 bila gagal setelah probe |
 | PRE-04 | PRE-NUM-02 | SD01-SIMPLIFY | Hitung 12÷4 dan 20÷4 | 3 dan 5 | SP2 bila gagal setelah probe |
 
@@ -1464,14 +1464,15 @@ PRE-03 dan PRE-04 mengukur hanya SD01-PRE-MULT dan SD01-PRE-DIV. Evidence hitung
 Status respons item: CORRECT, PARTIAL, INCORRECT, BLANK, INVALID. PARTIAL hanya digunakan bila komponen rubrik item memang terpisah. BLANK adalah tidak ada respons sampai batas sesi; INVALID adalah payload tidak dapat diparse/divalidasi.
 
 Keputusan probe operasi:
-- Dua probe paralel, masing-masing dua subitem, benar penuh: STABLE.
-- Kedua probe masing-masing 0/2 atau 1/2: GAP_CONFIRMED.
-- Hasil campuran antarprobe, evidence tidak lengkap, atau kontradiktif: NEEDS_REVIEW.
+- Dua probe paralel untuk satu skill, keduanya benar: STABLE.
+- Kedua probe salah: GAP_CONFIRMED.
+- Tepat satu benar dan satu salah: NEEDS_REVIEW karena evidence campuran.
+- BLANK/INVALID atau hasil tidak lengkap: NEEDS_REVIEW / pemulihan teknis.
 - PRE-03/PRE-04 salah atau sebagian memicu dua probe paralel; hasil 1/2 tidak boleh dibiarkan tanpa keputusan.
 - BLANK memicu satu prompt netral untuk membedakan kendala respons; bila tetap kosong, NEEDS_REVIEW, bukan otomatis gap.
 - INVALID memicu pemulihan teknis satu kali; bila gagal, failed_technical dan NEEDS_REVIEW, bukan skor salah.
 
-Untuk PRE-01A/B dan PRE-02A/B, gap konsep terkonfirmasi hanya bila dua bukti independen pada skill sama menunjukkan kesalahan searah. Satu salah menghasilkan PROVISIONAL_GAP dan probe konsep paralel dengan angka/representasi berbeda. PRE-01B meminta alasan singkat, bukan jawaban ya/tidak saja. Evidence konflik atau tidak lengkap menghasilkan NEEDS_REVIEW.
+Pasangan evidence konseptual: PRE-01A + PRE-02A untuk SD01-PRE-FRAC-MEANING; PRE-01B + PRE-02B untuk SD01-PRE-EQUAL-WHOLE. Per pasangan: 2/2 benar = STABLE; 0/2 benar = GAP_CONFIRMED; 1/2 benar = PROVISIONAL_GAP dan memicu SP1 yang dimulai dengan checkpoint konfirmasi paralel sebelum pengajaran; BLANK/INVALID = NEEDS_REVIEW atau pemulihan teknis. Jika checkpoint konfirmasi SP1 benar, tutup gap dan keluar tanpa pengajaran; jika salah, berikan pengajaran terarah lalu retest baru. PRE-01B meminta alasan singkat.
 
 Routing kanonis:
 
@@ -1642,3 +1643,76 @@ Setiap item harus mengisi source_profile_id, source_reference, topic_id, prerequ
 ### 21.13 Status dan batas acceptance
 
 Closure F-01 sampai F-27 dan O-01 harus dicatat pada revision register. Closure final hanya setelah audit internal ulang dan second opinion independen pada SHA baru. O-01 tetap NOT VERIFIED sampai stimulus contoh resmi No. 22 dapat diperiksa langsung. Tidak ada uji runtime, visual/video final, aksesibilitas, guru atau murid pada revisi ini. Produksi turunan tetap TERKUNCI sampai approval eksplisit.
+
+
+---
+
+## 22. Penajaman diagnostik dan remediasi — versi 0.8.1
+
+Bagian ini memperjelas pairing diagnostik dan konten minimum SP1/SP2. Jika berbeda dengan tabel lama §17.2/§19.2, gunakan ketentuan bagian ini.
+
+### 22.1 Pairing diagnostik konseptual
+
+| Skill prasyarat | Item pertama | Item kedua | Kriteria |
+|---|---|---|---|
+| SD01-PRE-FRAC-MEANING | PRE-01A: identifikasi 3/5 dari model lima bagian sama besar | PRE-02A: identifikasi pembilang, penyebut dan makna 3/5 dalam representasi baru | 2/2 benar STABLE; 0/2 benar GAP_CONFIRMED; 1/2 PROVISIONAL_GAP |
+| SD01-PRE-EQUAL-WHOLE | PRE-01B: bandingkan model dengan whole berbeda dan jelaskan syarat perbandingan | PRE-02B: dua model 1/2 pada whole berbeda; apakah jumlah arsiran absolut pasti sama? | 2/2 benar STABLE; 0/2 benar GAP_CONFIRMED; 1/2 PROVISIONAL_GAP |
+
+Untuk PROVISIONAL_GAP, SP1 dibuka hanya sebagai sesi konfirmasi: tampilkan satu item paralel baru sebelum pengajaran. Jika benar, catat STABLE dan akhiri SP1 tanpa remediasi. Jika salah, gap menjadi GAP_CONFIRMED dan pengajaran terarah dimulai. BLANK/INVALID tidak boleh dihitung sebagai salah konsep.
+
+### 22.2 Item probe operasi yang eksplisit
+
+| Probe ID | Prompt | Kunci | Skill |
+|---|---|---:|---|
+| PROBE-NUM-01A | Hitung 7 × 4 | 28 | SD01-PRE-MULT |
+| PROBE-NUM-01B | Hitung 6 × 5 | 30 | SD01-PRE-MULT |
+| PROBE-NUM-02A | Hitung 36 ÷ 6 | 6 | SD01-PRE-DIV |
+| PROBE-NUM-02B | Hitung 42 ÷ 7 | 6 | SD01-PRE-DIV |
+
+Keputusan per pasangan: 2/2 benar = STABLE; 0/2 benar = GAP_CONFIRMED; 1/2 benar = NEEDS_REVIEW karena evidence campuran. BLANK/INVALID = NEEDS_REVIEW atau pemulihan teknis. Satu item salah tidak boleh secara otomatis mengubah mastery atau memicu SP2 tanpa pasangan probe.
+
+### 22.3 SP1 — konten dan retest minimum
+
+| Item ID | Prompt/aktivitas | Kunci/evidence | Error/feedback |
+|---|---|---|---|
+| SP1-CF-01 | Sebelum pengajaran, pilih model 4/6 dari tiga model dengan partisi berbeda | Empat dari enam bagian sama besar diarsir | Jika salah, gap terkonfirmasi; jika benar, keluar SP1 sebagai STABLE |
+| SP1-TEACH-01 | Tandai satu whole; identifikasi jumlah seluruh bagian dan jumlah bagian dipilih pada model 3/5 | Penyebut 5; pembilang 3 | ERR-NOTATION: “Penyebut menunjukkan jumlah seluruh bagian sama besar; pembilang menunjukkan bagian yang dipilih.” |
+| SP1-TEACH-02 | Bandingkan dua pita berbeda panjang yang masing-masing 1/2 diarsir | Proporsi sama, jumlah absolut tidak otomatis sama | ERR-WHOLE-MISMATCH: “Periksa ukuran seluruh pita sebelum membandingkan panjang arsiran.” |
+| SP1-RT-01 | Item paralel: representasikan 2/6 pada pita baru dan jelaskan whole | Dua dari enam bagian sama besar; satu whole eksplisit | Lulus bila representasi dan alasan benar |
+| SP1-RT-02 | Dua wadah berbeda kapasitas, masing-masing 1/3 penuh; apakah isi sama banyak? | Tidak dapat disimpulkan tanpa kapasitas | Lulus bila membedakan proporsi dan jumlah absolut |
+
+Feedback ladder SP1:
+1. Hint 1: “Tunjukkan satu keseluruhan terlebih dahulu.”
+2. Hint 2: “Berapa bagian sama besar seluruhnya? Berapa yang dipilih?”
+3. Hint 3: “Apakah ukuran keseluruhan kedua model sama?”
+4. Worked example menampilkan model lengkap; cycle kedua menggunakan konteks/angka berbeda.
+Setelah maksimal dua cycle, gagal atau evidence tidak dapat dinilai → NEEDS_REVIEW.
+
+### 22.4 SP2 — konten dan retest minimum
+
+| Item ID | Prompt/aktivitas | Kunci/evidence | Error/feedback |
+|---|---|---|---|
+| SP2-TEACH-M01 | Hitung 7 × 4 dengan kelompok sama besar atau penjumlahan berulang | 28 | ERR-MULTIPLY: “Ada 7 kelompok, masing-masing berisi 4; hitung seluruhnya.” |
+| SP2-TEACH-D01 | Hitung 36 ÷ 6 dengan membentuk kelompok sama banyak | 6 | ERR-DIVIDE: “Cari berapa kelompok berisi 6 yang membentuk 36; cek dengan 6 × 6.” |
+| SP2-RT-M01 | Hitung 8 × 5 menggunakan representasi berbeda | 40 | Lulus bila hasil dan hubungan kelompok tepat |
+| SP2-RT-D01 | Hitung 42 ÷ 7 lalu cek dengan perkalian | 6 | Lulus bila hasil dan cek balik tepat |
+
+Feedback ladder SP2:
+1. Hint 1: identifikasi banyak kelompok dan isi tiap kelompok (perkalian), atau total dan ukuran kelompok (pembagian).
+2. Hint 2: gunakan gambar kelompok atau lompatan bilangan.
+3. Hint 3: gunakan operasi invers untuk memeriksa.
+Cycle kedua wajib memakai angka dan representasi berbeda. Setelah dua cycle per skill tanpa evidence memadai, NEEDS_REVIEW.
+
+### 22.5 Worked-example feedback yang eksplisit
+
+- EX-W02 prompt: “Buat pecahan senilai dengan 2/5 menggunakan faktor 4.” Respons salah: 8/15. Feedback: “Pembilang dikali 4, tetapi penyebut dikali 3. Faktor harus sama. Coba hitung 5 × 4.” Hint berikutnya menampilkan 4/4 sebagai faktor pengali.
+- EX-W03 prompt: “Sederhanakan 12/18 sampai paling sederhana.” Respons salah: 6/9 lalu berhenti. Feedback: “6/9 masih dapat dibagi 3. Bentuk setara belum tentu paling sederhana; cari FPB pembilang dan penyebut.”
+- EX-W04 prompt: “Dua pita berbeda panjang sama-sama memiliki setengah bagian diarsir. Apakah panjang arsiran sama?” Respons salah: “Ya, karena keduanya 1/2.” Feedback: “Nilai proporsinya sama, tetapi panjang whole berbeda. Kamu memerlukan ukuran kedua pita untuk membandingkan panjang absolut.”
+
+### 22.6 Transfer dengan data eksplisit
+
+FT-12 menggunakan tiga paket dengan berat total 400 g, 600 g, dan 800 g. Masing-masing memakai 3/4 isi paket. Jumlah yang dipakai berturut-turut 300 g, 450 g, dan 600 g; nilainya berbeda. Murid menjelaskan bahwa proporsi sama tidak berarti kuantitas absolut sama. Item retest TR-02 menggunakan kapasitas wadah berbeda dan proporsi 2/3; jangan menyalin angka atau stimulus FT-12.
+
+### 22.7 Batas kelengkapan
+
+Bagian ini melengkapi desain diagnostik dan SP minimum. Butir final masih memerlukan review ahli, pemeriksaan novelty terhadap seluruh materi sumber, pengisian traceability per item, dan validasi rubrik/scorer. Jangan menyatakan F-05/F-11/F-12/F-20 CLOSED sebelum audit ulang membuktikan seluruh field dan semua jalur lengkap.
