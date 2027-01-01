@@ -406,12 +406,12 @@ Urutan konten:
 
 ### 8.1 Worked examples
 
-| ID | Prompt dan jawaban benar | Respons salah yang diprediksi | Feedback/hint |
-|---|---|---|---|
-| EX-W01 | Bandingkan 2/6 dan 1/3 pada pita whole sama; arsiran sama panjang, jadi senilai | Menganggap jumlah partisi berbeda berarti nilai berbeda | Overlay pita; tunjukkan pembagian ulang whole yang sama |
-| EX-W02 | Buat pecahan senilai dengan 2/5 memakai faktor 4: 2×4=8 dan 5×4=20; hasil 8/20 | 8/15 | “Pembilang memakai ×4 tetapi penyebut ×3. Faktor harus sama. Hitung 5×4.” |
-| EX-W03 | Sederhanakan 12/18: bagi keduanya dengan 6 → 2/3; FPB(2,3)=1 | Berhenti pada 6/9 | “6/9 masih dapat dibagi 3. Kesetaraan belum membuktikan paling sederhana.” |
-| EX-W04 | Dua pita berbeda panjang 14 cm dan 22 cm masing-masing 1/2 diarsir: 7 cm vs 11 cm | “Sama karena keduanya 1/2” | “Proporsi sama; ukuran whole berbeda. Hitung bagian absolut.” |
+| ID | Prompt, DIKETAHUI/DITANYAKAN, dan jawaban benar | Respons salah yang diprediksi | Hint 1 / Hint alternatif | Feedback dan titik fading |
+|---|---|---|---|---|
+| EX-W01 | Bandingkan 2/6 dan 1/3 pada pita whole sama. DIKETAHUI: dua pita sama panjang. DITANYAKAN: apakah arsiran sama? Jawab: ya, senilai. | Menganggap jumlah partisi berbeda berarti nilai berbeda | H1: “Bandingkan panjang arsiran.” H2: “Kelompokkan enam bagian menjadi tiga pasangan.” | Overlay pita dan tunjukkan pembagian ulang whole sama. Fading: hilangkan garis pasangan dan minta siswa menjelaskan. |
+| EX-W02 | Buat pecahan senilai dengan 2/5 memakai faktor 4: 2×4=8 dan 5×4=20; hasil 8/20. | 8/15 | H1: “Faktor apa yang dipakai pada pembilang?” H2: “Gunakan faktor yang sama pada penyebut.” | “Pembilang memakai ×4 tetapi penyebut ×3. Faktor harus sama.” Fading: tampilkan ×4 hanya pada pembilang dan minta siswa melengkapi penyebut. |
+| EX-W03 | Sederhanakan 12/18: bagi keduanya dengan 6 → 2/3; FPB(2,3)=1. | Berhenti pada 6/9 | H1: “Apakah 6 dan 9 masih punya faktor sama?” H2: “Coba bagi keduanya dengan 3.” | “6/9 masih dapat dibagi 3. Kesetaraan belum membuktikan paling sederhana.” Fading: hilangkan petunjuk faktor dan minta siswa memilih sendiri. |
+| EX-W04 | DIKETAHUI: dua pita berbeda panjang 14 cm dan 22 cm; masing-masing 1/2 diarsir. DITANYAKAN: apakah panjang arsiran sama? Jawab: tidak; whole berbeda, proporsi sama, bagian absolut pasti berbeda. | “Sama karena keduanya 1/2” | H1: “Apakah ukuran whole sama?” H2: “Whole mana yang lebih panjang?” | “Proporsi sama tidak berarti ukuran absolut sama.” Fading: hilangkan label panjang dan minta siswa menyimpulkan dari relasi whole. |
 
 **Bridge lama 3/4 dari 28 cm dihapus.** Ganti dengan pembuktian langsung pecahan senilai: satu whole dibagi 8 bagian sama besar dengan 5 bagian diarsir (5/8); whole yang sama kemudian dibagi menjadi 16 bagian dengan membelah setiap bagian menjadi dua, sehingga 10 bagian diarsir (10/16). Luas arsiran tetap sama. Secara simbolik: 5/8 × 2/2 = 10/16 karena 2/2 = 1. Three-Step: SIAPKAN (pastikan whole sama dan partisi sama besar) → KERJAKAN (belah setiap bagian menjadi dua; pembilang dan penyebut dikali 2) → SELESAIKAN (5/8 = 10/16; periksa luas arsiran tetap). Tidak ada operasi pecahan dari kuantitas.
 
