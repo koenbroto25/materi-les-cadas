@@ -455,3 +455,155 @@ Temuan pada v0.9 tidak boleh dianggap CLOSED hanya karena tabel register atau ri
 6. Jawaban cepat tetapi salah tidak menjadi mastery. Presisi timing harus dibangun setelah siswa memahami strategi dan dapat menerapkannya dengan benar.
 7. Ketersediaan guru/reviewer, privasi/consent murid, retention, roles, server scoring, event transport, state machine, infrastruktur, dan operasional LMS berada di luar audit repository materi. Catat kebutuhan integrasi konten saja; jangan meminta implementasi kebijakan LMS di repository materi.
 8. General/master blueprint telah owner-approved. Blueprint Matematika khusus belum diajukan kepada owner; tunggu semua temuan third-party review diperbaiki, diverifikasi, dan dinyatakan approved sebelum meminta owner review.
+---
+
+## 21. Protokol audit presisi lintas blueprint Matematika
+
+Bagian ini berlaku untuk audit master blueprint dan blueprint bab Matematika berikutnya. Gunakan bersama project-rules.md, MATHEMATICS_CONTENT_SCOPE.md, master-blueprint-mat.md, acuan-tka-mat.md, dan standar audit universal. Bagian ini memperjelas cara memeriksa bukti dan batas kewenangan; tidak mengganti keputusan pemilik atau menambahkan kewajiban LMS ke repository materi.
+
+### 21.1 Provenance dan paket audit
+
+Sebelum menilai isi, auditor wajib:
+1. Mengunci satu commit SHA dan menyebut apakah SHA tersebut sama dengan HEAD main pada waktu audit.
+2. Mencatat blob SHA, versi, dan status setiap dokumen yang diperiksa.
+3. Memisahkan dokumen wajib, dokumen pendukung yang benar-benar dibaca, dan dokumen yang tidak diperiksa.
+4. Tidak mengklaim audit regulasi/CP/TKA telah diverifikasi jika sumber normatif asli tidak dibuka dan diperiksa langsung.
+5. Menyatakan apakah pemeriksaan kunci dilakukan secara BLIND, NON-BLIND, atau PARTIAL-BLIND per item/kelompok item.
+6. Membedakan audit dokumen statis, pemeriksaan hitung ulang, pemeriksaan aset, runtime, aksesibilitas, uji guru, uji murid, dan kalibrasi empiris.
+
+Audit tidak boleh menyebut “menyeluruh” tanpa menyatakan objek dan batas yang benar-benar diperiksa.
+
+### 21.2 Batas flowchart konten dan flowchart LMS
+
+Auditor harus menerapkan batas flowchart yang telah ditetapkan pada project-rules.md dan §10.2 master-blueprint-mat.md:
+
+**Flowchart yang wajib ada di repository materi:**
+- perjalanan pedagogis bab;
+- urutan aktivitas dan sesi konten;
+- kondisi pedagogis yang menentukan materi/latihan yang dipelajari;
+- urutan pengajaran, checkpoint, Gerbang PASS, strategi cepat, transfer;
+- alur remediasi dan retest dari sisi materi;
+- evidence konten yang dihasilkan dan kriteria selesai dari sisi pembelajaran.
+
+**Bukan kewajiban implementasi repository materi:**
+- state machine runtime;
+- assignment engine dan adaptive routing teknis;
+- event/API, transport, storage, idempotency;
+- retry teknis, timeout, resume, network failure;
+- antrean reviewer, SLA, override permission;
+- terminal state operasional LMS.
+
+Respons BLANK, INVALID, PARTIAL, atau evidence tidak cukup harus dibedakan pada rubrik/kriteria konten bila relevan. Namun blueprint materi hanya menyatakan bahwa respons tersebut tidak membuktikan mastery atau memerlukan bukti tambahan. Jangan meminta blueprint materi menentukan bagaimana LMS menyimpan event, mengatur retry platform, atau mengoperasikan NEEDS_REVIEW.
+
+Jika diagram konten tidak ada, temuan dapat berlaku pada repository materi. Jika diagram konten sudah ada tetapi tidak merinci runtime LMS, itu bukan temuan repository materi. Jangan menaikkan temuan menjadi BLOCKER hanya karena detail teknis LMS tidak tersedia di blueprint materi.
+
+### 21.3 Skill ID dan transfer
+
+Gunakan daftar Skill ID kanonis sebagai daftar tertutup untuk setiap blueprint bab:
+- Setiap Skill ID yang dipakai pada item harus didefinisikan dalam registry.
+- Cocokkan seluruh pemakaian ID terhadap registry secara otomatis atau dengan pemeriksaan lengkap; laporkan semua ID yang tidak terdaftar.
+- Jangan membuat Skill ID baru hanya karena suatu item memakai konteks, angka, atau representasi baru.
+- Transfer adalah tuntutan aplikasi pada konteks/representasi baru dan dapat menguji Skill ID yang sudah ada.
+- Buat Skill ID transfer terpisah hanya jika terdapat konstruk/kemampuan yang berbeda secara operasional, dengan indikator, bukti, prasyarat, dan rubrik tersendiri.
+- Jika satu item mengukur beberapa skill, tentukan primary Skill ID dan secondary skill bila relevan; jangan mengganti pemetaan dengan label generik.
+
+### 21.4 Traceability per item — tidak boleh memakai rentang sebagai pengganti
+
+Setiap item individual harus memiliki satu record. Baris seperti FT-01–FT-16, CP-01–CP-09, atau RT-A/B hanya boleh dipakai sebagai ringkasan cakupan, bukan bukti bahwa register lengkap.
+
+Periksa sekurang-kurangnya:
+- item_id dan versi;
+- session_id/activity_id;
+- source_reference/provenance;
+- primary Skill ID dan prerequisite ID/N/A beralasan;
+- asset_id/N/A beralasan;
+- format/stimulus;
+- cognitive_level;
+- scoring_spec, key/rubric_version;
+- error_code/N/A beralasan;
+- evidence_fields;
+- accuracy_criterion;
+- timing_mode;
+- target_time_sec atau status NOT_CALIBRATED yang eksplisit;
+- timing_start_stop_rule;
+- timing_calibration_status;
+- review_status;
+- novelty_check.
+
+Aturan pengisian:
+1. N/A hanya boleh dipakai dengan alasan spesifik; jangan mengosongkan field wajib.
+2. NOT_CALIBRATED bukan nilai waktu numerik dan tidak boleh dipresentasikan sebagai target yang telah ditetapkan.
+3. Jika angka target belum memiliki dasar, jangan mengarang angka untuk menutup kolom. Tandai belum dikalibrasi dan nyatakan sebagai pekerjaan terbuka sebelum timed practice/approval yang mensyaratkannya.
+4. Draft, pending, atau not_reviewed adalah status, bukan bukti bahwa isi field sudah valid.
+5. Kelengkapan register tidak sama dengan validitas item; auditor tetap harus memeriksa kunci, rubrik, konstruk, dan provenance.
+
+### 21.5 Cognitive level dan difficulty
+
+Gunakan KNOWING, APPLYING, dan REASONING sesuai definisi pada acuan-tka-mat.md untuk jenjang/profil yang sedang diaudit.
+
+- Klasifikasikan per item, bukan hanya per bab.
+- Berikan alasan berdasarkan operasi kognitif yang diminta item.
+- Pisahkan cognitive level dari Easy/Medium/Hard.
+- Jangan menetapkan level hanya dari panjang narasi, jumlah angka, atau waktu pengerjaan.
+- Klasifikasi awal penulis boleh dicatat PROVISIONAL/PENDING_EXPERT_REVIEW; jangan mengklaim telah divalidasi ahli.
+- Jika sumber resmi atau profil jenjang belum diverifikasi, tandai kesesuaian normatif sebagai NOT VERIFIED.
+
+### 21.6 Novelty dan independensi bukti
+
+Audit novelty harus membedakan fungsi pedagogis item:
+- Worked example dan item pengajaran boleh mengulang struktur/angka secara sengaja bila pengulangan membantu pemodelan atau penguatan.
+- Checkpoint, Gerbang PASS, final assessment, dan retest harus menjaga independensi bukti sesuai konstruk dan tujuan penggunaannya.
+- Retest tidak boleh mengulang item identik; stimulus baru harus tetap mengukur skill yang sama dengan tingkat tuntutan sebanding.
+- Transfer harus mengubah konteks/representasi atau cara penyajian secara bermakna, bukan sekadar mengganti angka.
+- Duplikasi stimulus pengajaran bukan otomatis BLOCKER/MAJOR. Nilai dampak terhadap novelty, scaffolding, kebocoran kunci, dan validitas evidence; severity harus sebanding.
+- Periksa seluruh item terhadap materi sumber, worked examples, checkpoint, gate, final, retest, serta item lain. Laporkan pasangan yang dibandingkan dan alasan mengapa duplikasi merusak atau tidak merusak bukti.
+
+### 21.7 Status lintas dokumen dan target jenjang
+
+Auditor harus membedakan status berdasarkan objek yang dinilai:
+- Lulus audit naskah materi tidak berarti blueprint teknis/pedagogis/asesmen lulus.
+- Lulus audit blueprint tidak berarti aset/HTML/H5P/video telah dibuat atau diuji.
+- Audit AI bukan review ahli, approval pemilik, uji murid, runtime, aksesibilitas, atau kalibrasi empiris.
+
+Jangan menganggap ketiadaan target kelas reguler sebagai kekurangan jika mandat produk adalah persiapan TKA dan MATHEMATICS_CONTENT_SCOPE.md melarang asumsi kelas target. Catat keputusan target kelas hanya jika dibutuhkan oleh sumber/profil resmi atau keputusan pemilik yang relevan; jangan menciptakan blocker administratif tanpa dampak yang dapat dibuktikan.
+
+### 21.8 Severity, disposition, dan closure
+
+Untuk setiap temuan, auditor wajib menyatakan:
+- severity;
+- apakah masalah berada di repository materi, LMS, sumber normatif, atau memerlukan keputusan pemilik;
+- apakah temuan merupakan fakta, ketidaksesuaian standar, risiko, atau rekomendasi;
+- acceptance criteria yang dapat diverifikasi;
+- bukti yang diperlukan untuk closure.
+
+Gunakan disposition berikut dalam rekonsiliasi:
+- VALID — IN SCOPE: temuan benar dan harus diperbaiki di repository materi.
+- VALID — LMS BOUNDARY: kebutuhan valid, tetapi implementasi berada di repository LMS.
+- PARTIAL: sebagian benar; perbaiki rumusan/lingkup temuan.
+- NOT VALID: bukti tidak mendukung temuan.
+- OWNER DECISION: terdapat keputusan desain yang tidak dapat diambil auditor.
+- OPEN — EVIDENCE REQUIRED: belum dapat ditutup karena artefak atau pengujian belum tersedia.
+
+Aturan closure:
+1. Perubahan oleh penulis hanya berarti AUTHOR-ADDRESSED, bukan otomatis INDEPENDENTLY-CLOSED.
+2. Temuan eksternal baru dinyatakan INDEPENDENTLY-CLOSED setelah auditor independen memeriksa artefak pada commit baru dan menerima acceptance criteria.
+3. Temuan yang membutuhkan review ahli tetap menunggu ahli meskipun pemetaan awal sudah diisi.
+4. Temuan yang memerlukan pilot/kalibrasi tetap OPEN sampai bukti empiris tersedia.
+5. Jangan mengubah verdict menjadi PASS jika BLOCKER/CRITICAL/MAJOR yang valid masih terbuka.
+
+### 21.9 Checklist audit untuk blueprint bab berikutnya
+
+Sebelum mengeluarkan verdict, auditor wajib memastikan:
+- [ ] Baseline commit dan blob SHA tiap dokumen tercatat.
+- [ ] Scope dan batas dokumen yang tidak diperiksa dinyatakan.
+- [ ] Semua Skill ID item cocok dengan registry.
+- [ ] Semua item individual tercatat dalam traceability register.
+- [ ] Cognitive level dan difficulty dipisahkan serta diberi alasan.
+- [ ] Timing item memiliki mode, aturan mulai/berhenti, kriteria akurasi, dan status kalibrasi yang jujur.
+- [ ] Flowchart pedagogis ada untuk sesi/artefak yang diwajibkan; tidak menuntut implementasi runtime LMS di repository materi.
+- [ ] Novelty diperiksa lintas sumber, contoh, checkpoint, gate, final, dan retest dengan mempertimbangkan fungsi pedagogis item.
+- [ ] Kunci, rubrik, stimulus, visual, dan contoh dihitung/diperiksa ulang.
+- [ ] Transfer menguji penerapan bermakna pada variasi baru.
+- [ ] Kebutuhan integrasi LMS dipisahkan dari kewajiban konten.
+- [ ] Status naskah, blueprint, approval, runtime, aksesibilitas, dan efektivitas tidak dicampur.
+- [ ] Setiap temuan memiliki bukti, severity, disposition, acceptance criteria, dan status closure yang benar.
