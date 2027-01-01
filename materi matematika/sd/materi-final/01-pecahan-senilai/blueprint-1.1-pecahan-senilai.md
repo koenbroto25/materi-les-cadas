@@ -226,7 +226,7 @@ Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedb
 |---|---|---|
 | CP-01 | Pilih model 4/7 dari tiga gambar; satu memiliki bagian tidak sama besar | 4 dari 7 bagian sama besar |
 | CP-02 | Dua pita sama panjang: 3/6 dan 1/2; apakah arsiran sama? | Ya, nilai sama |
-| CP-03 | Bandingkan 2/5 dengan 8/20 | Senilai; faktor ×4 |
+| CP-03 | Bandingkan 3/7 dengan 9/21 | Senilai; faktor ×3 |
 | CP-04 | Lengkapi 4/9 = ?/27 | 12; faktor ×3 |
 | CP-05 | Tempatkan 3/8 dan 6/16 pada garis 0–1 | Titik sama |
 | CP-06 | Sederhanakan 15/25 sampai paling sederhana | 3/5; bagi dengan 5; FPB(3,5)=1 |
@@ -244,7 +244,7 @@ Gerbang ditempatkan pada S01 segmen 8. Seluruh item di bawah adalah item baru da
 
 | Item ID | Skill | Prompt dan opsi | Kunci/aturan |
 |---|---|---|---|
-| GATE-01A | EQUIV-VISUAL | “Model mana yang senilai dengan 3/6?” Opsi: 1/2; 2/5; 2/3 | 1/2; alasan menyebut nilai/whole |
+| GATE-01A | EQUIV-VISUAL | “Pecahan mana yang senilai dengan 3/6?” Opsi: 1/2; 2/5; 2/3 | 1/2; alasan menyebut nilai/whole |
 | GATE-01B | EQUIV-RULE | Lengkapi 5/8 = ?/40; jelaskan faktor | 25; ×5 pada atas dan bawah |
 | GATE-01C | SIMPLIFY | Sederhanakan 18/24 sampai paling sederhana | 3/4; bagi 6; FPB(3,4)=1 |
 | GATE-01D | FRAC-MEANING | Pada 5/9, jelaskan arti 5 dan 9 dalam satu whole | 5 bagian dipilih dari 9 bagian sama besar |
@@ -269,7 +269,7 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 |---|---|---|---|---|
 | FT-01 | FRAC-MEANING | Model baru: 7 bagian sama besar, 4 diarsir. Tulis pecahan dan makna penyebut | Terstruktur | 4/7; penyebut 7 adalah jumlah bagian sama besar |
 | FT-02 | EQUIV-VISUAL | Pilih pecahan senilai dengan 3/4: 6/8, 6/10, 9/16 | PG | 6/8 |
-| FT-03 | EQUIV-VISUAL | “Model mana yang senilai dengan 3/6?” Opsi: 1/2, 2/5, 2/3 | PG + alasan singkat | 1/2 |
+| FT-03 | EQUIV-VISUAL | “Pecahan mana yang senilai dengan 4/8?” Opsi: 1/2, 2/3, 3/5 | PG + alasan singkat | 1/2 |
 | FT-04 | EQUIV-NUMBERLINE | Pada garis 0–1, tandai 5/10 dan 1/2; jelaskan relasinya | Interaktif + alasan | Titik sama pada 0,5 |
 | FT-05 | EQUIV-RULE | Lengkapi 4/7 = ?/35 dan tunjukkan transformasi | Isian + proses | 20; ×5 atas dan bawah |
 | FT-06 | EQUIV-RULE | Bentuk pecahan senilai dengan 3/8 menggunakan faktor 3 | Isian + proses | 9/24 |
@@ -277,7 +277,7 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | FT-08 | SIMPLIFY | Apakah 16/24 sudah paling sederhana? Jika tidak, sederhanakan | Isian + alasan | Tidak; 2/3 setelah dibagi 8; FPB(2,3)=1 |
 | FT-09 | EQUIV-JUSTIFY | Murid menyatakan 4/10 = 8/20 karena atas dan bawah dikali 2. Nilai klaim | Uraian singkat | Klaim benar; transformasi faktor sama |
 | FT-10 | EQUIV-JUSTIFY | Apakah 5/8 dan 10/18 senilai? Buktikan atau bantah | Uraian terstruktur | Tidak; 5/8 ≠ 5/9; atau 5×18 ≠ 8×10 |
-| FT-11 | EQUAL-WHOLE | Dua papan panjang 12 cm dan 20 cm. Masing-masing 1/2 ditandai. Apakah panjang tanda pasti sama? | PG + alasan | Pasti berbeda: 6 cm dan 10 cm |
+| FT-11 | EQUAL-WHOLE | Dua papan panjang 18 cm dan 30 cm. Masing-masing 1/3 ditandai. Apakah panjang tanda pasti sama? | PG + alasan | Pasti berbeda: 6 cm dan 10 cm |
 | FT-12 | EQUAL-WHOLE | Dua tangki berbeda kapasitas, masing-masing terisi 2/3. Kapasitas tidak dicantumkan. Apakah volume air sama? | PG + alasan | Tidak dapat ditentukan; perlu kapasitas total |
 | FT-13 | TKA-MODEL | Pita 18 m dipakai 2/3. Tentukan panjang yang dipakai dan tunjukkan model | Konteks terstruktur | 12 m; 2/3 × 18 |
 | FT-14 | EQUIV-TRANSFER | Tiga kartu pecahan 3/5, 9/15, 12/20 dalam pola titik pada grid baru; pilih kartu bernilai sama dan jelaskan faktor | Klasifikasi + alasan | Ketiganya senilai; 9/15 = 3/5 ×3; 12/20 = 3/5 ×4 |
