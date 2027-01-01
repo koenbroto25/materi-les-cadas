@@ -734,6 +734,8 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 | SP2-RT-D01 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | hitung + cek; kunci; AUTO_KEY | KNOWING | ERR-DIVIDE | 30÷5=6 dan cek balik tepat | ACCURACY_FIRST |
 | SP2-RT-M02 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | kelompok + hitung; kunci; AUTO_KEY | KNOWING | ERR-MULTIPLY | 3×5=15 dan representasi kelompok tepat | ACCURACY_FIRST |
 | SP2-RT-D02 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | kelompok + cek; kunci; AUTO_KEY | KNOWING | ERR-DIVIDE | 24÷4=6 dan cek 6×4=24 tepat | ACCURACY_FIRST |
+| SP2-RT-M02 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | kelompok + hitung; kunci; AUTO_KEY | KNOWING | ERR-MULTIPLY | 3×5=15 dan representasi kelompok tepat | ACCURACY_FIRST |
+| SP2-RT-D02 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | kelompok + cek; kunci; AUTO_KEY | KNOWING | ERR-DIVIDE | 24÷4=6 dan cek 6×4=24 tepat | ACCURACY_FIRST |
 | EX-W01 | S01 §8.1 | EQUIV-VISUAL / N/A—core | V02 | worked example; kunci + feedback; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | arsiran 2/6 dan 1/3 sama pada whole sama | ACCURACY_FIRST |
 | EX-W02 | S01 §8.1 | EQUIV-RULE / N/A—core | V05 | worked example; proses + kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 2/5×4/4=8/20; faktor sama | ACCURACY_FIRST |
 | EX-W03 | S01 §8.1 | SIMPLIFY / N/A—core | V07 | worked example; proses + kunci; RUBRIC_REVIEW | APPLYING | ERR-REDUCTION-INCOMPLETE | 12/18=2/3 dan FPB(2,3)=1 | ACCURACY_FIRST |
