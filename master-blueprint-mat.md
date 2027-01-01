@@ -1,7 +1,7 @@
 # MASTER BLUEPRINT MATEMATIKA — LES CADAS
 
 - **Status:** DRAFT — standar teknis khusus produksi pembelajaran Matematika; belum menggantikan atau mengubah standar universal.
-- **Versi:** 1.1
+- **Versi:** 1.2
 - **Tanggal:** 1 Januari 2027
 - **Cakupan:** seluruh jenjang, fase, bab, dan paket Matematika Les Cadas.
 - **Dokumen induk universal:** `master-blueprint.md`.
@@ -321,15 +321,107 @@ LMS menjadi sumber kebenaran mastery dan routing lintas sesi. HTML/H5P mengirim 
 - Gunakan SVG/HTML terukur untuk diagram yang memerlukan presisi. Jangan mengandalkan gambar generatif untuk geometri/kuantitas presisi.
 - Informasi tidak boleh bergantung pada warna saja.
 
-## 13. Integrasi acuan TKA
+## 13. Kontrak TKA Matematika — wajib diterapkan pada setiap blueprint bab
 
-Gunakan `acuan-tka-mat.md` sebagai protokol teknis tunggal untuk penurunan kerangka resmi TKA ke blueprint bab Matematika. Jangan menyalin daftar materi, matriks, format, klasifikasi kesulitan, komposisi, atau parameter waktu TKA ke dokumen master ini.
+**Master Blueprint Matematika ini adalah ACUAN UTAMA dan kontrak teknis yang wajib diikuti saat membuat blueprint setiap bab Matematika.** Blueprint bab tidak boleh hanya merujuk ke dokumen acuan lalu menentukan sendiri pendekatan TKA. Semua persyaratan operasional pada bagian ini wajib diterjemahkan menjadi rancangan konkret di blueprint bab.
 
-Setiap blueprint bab wajib mengisi: jenjang/fase, tahun profil TKA, `tka_applicability`, elemen/sub-elemen, `cognitive_level`, bentuk respons, `item_difficulty`, alasan klasifikasi, `target_time_sec`, Skill ID, rubrik/evidence, sumber, dan tanggal verifikasi.
+acuan-tka-mat.md adalah dokumen pendukung yang dibaca untuk memperoleh konteks, sumber normatif, profil tahun, matriks, bentuk asesmen, dan parameter TKA. Dokumen tersebut tidak menggantikan master blueprint ini. Jika ditemukan informasi TKA baru yang belum terakomodasi, catat gap dan usulkan pembaruan master blueprint sebelum menerapkannya sebagai standar lintas bab.
 
-`cognitive_level` resmi dan `item_difficulty` internal Les Cadas adalah dua field independen. Dilarang menyimpulkan Knowing = Easy, Applying = Medium, atau Reasoning = Hard. Target waktu internal bukan batas pemutusan siswa selama belajar. Profil jumlah soal/durasi harus dipilih berdasarkan tahun dan jenjang yang terverifikasi. Data waktu aktual dan laporan guru didefinisikan di `lms-recommendation.md`.
+### 13.1 Analisis cakupan dan kemunculan materi TKA
 
-CP/kurikulum mengatur tujuan dan kedalaman pembelajaran; kerangka TKA mengatur cakupan dan konstruk asesmen. Tandai kompetensi inti, pendukung, pengayaan, dan transfer. Jangan mengklaim topik pengayaan sebagai kompetensi inti TKA. Bila sumber salah atau ambigu, hentikan klaim dan minta verifikasi.
+Sebelum merancang latihan, blueprint bab wajib memiliki TKA Topic & Evidence Analysis:
+
+| Field | Isi wajib |
+|---|---|
+| Jenjang/profil | SD/MI atau SMP/MTs, tahun profil, sumber normatif |
+| Materi bab | Materi/submateri dan batas cakupan |
+| Elemen/sub-elemen | Pemetaan ke matriks resmi |
+| Relevansi TKA | In-scope / supporting / out-of-scope / not applicable |
+| Pola kemunculan | Materi/submateri yang ditemukan pada contoh, soal resmi, atau paket TKA yang sahih |
+| Bukti kemunculan | ID/nama sumber, tahun, halaman/nomor item/URL, tanggal akses |
+| Bentuk stimulus | Teks, gambar, diagram, tabel, grafik, garis bilangan, bangun geometri, peta/ilustrasi, atau gabungan |
+| Tuntutan kognitif | Knowing / Applying / Reasoning sesuai sumber resmi |
+| Catatan desain | Apa yang wajib direpresentasikan dalam latihan dan ujian bab |
+
+Jangan menulis klaim “sering muncul” berdasarkan ingatan atau intuisi. Gunakan korpus soal resmi/contoh resmi yang dapat diperiksa. Jika hanya satu sumber tersedia, tulis “teramati pada sumber X”, bukan “sering muncul”. Catat jumlah sampel dan tahun; jangan menyimpulkan frekuensi populasi dari sampel kecil. Soal latihan buatan Les Cadas tidak boleh disamarkan sebagai soal resmi.
+
+### 13.2 Jenis latihan TKA-like yang wajib dipertimbangkan
+
+Setiap blueprint bab harus memilih dan memetakan bentuk respons yang relevan:
+- pilihan ganda satu jawaban benar;
+- pilihan ganda kompleks/multi-select;
+- pilihan ganda kompleks kategori (mis. benar/salah atau sesuai/tidak sesuai untuk beberapa pernyataan);
+- respons terbuka/isian/penjelasan sebagai latihan pedagogis tambahan bila lebih tepat untuk mengukur proses.
+
+Tiga format pertama adalah bentuk item TKA yang disebut dalam protokol acuan; format respons terbuka dapat digunakan untuk pembelajaran dan evidence proses, tetapi jangan mengklaimnya sebagai format TKA jika tidak didukung profil resmi.
+
+Setiap format yang relevan harus muncul pada peta latihan dan/atau asesmen bab dengan alasan. Tidak semua format wajib dipaksakan ke setiap bab. Jika satu format tidak relevan, tulis N/A beserta alasan. Jangan membuat semua latihan hanya berupa soal cerita atau hanya PG.
+
+### 13.3 Keragaman stimulus dan aset visual — wajib
+
+Blueprint wajib mengaudit ragam stimulus yang dibutuhkan oleh materi dan profil TKA, bukan hanya ragam teks soal. Pilih dari:
+- soal berbasis narasi/konteks;
+- gambar atau ilustrasi sebagai data/stimulus;
+- diagram/model matematika;
+- bangun, sudut, jaring-jaring, koordinat, atau representasi geometri;
+- tabel dan data;
+- grafik/diagram data;
+- garis bilangan;
+- ekspresi, notasi, atau bentuk simbolik;
+- kombinasi teks dan visual.
+
+Untuk setiap jenis stimulus yang relevan, blueprint wajib menyertakan sekurang-kurangnya satu contoh rancangan item/representasi dan aset yang diperlukan. Jika jenis stimulus tidak relevan, nyatakan alasan. Visual tidak boleh hanya dekorasi; jelaskan data/relasi yang harus dibaca siswa. Aset gambar harus akurat, berlabel, dapat dibaca, memiliki alt text/aksesibilitas, dan ditautkan ke item serta Skill ID. Jangan membuat visual geometri/kuantitas presisi dengan gambar generatif tanpa verifikasi matematis.
+
+### 13.4 Target waktu latihan
+
+Gunakan target editorial per item berikut sebagai parameter awal internal:
+
+| Difficulty internal | Target |
+|---|---:|
+| Easy | 60 detik |
+| Medium | 90 detik |
+| Hard | 120 detik |
+| Not calibrated | Tidak ditetapkan |
+
+Aturan penggunaan:
+1. Blueprint harus menetapkan difficulty dan target per item; jangan hanya memberi satu waktu total tanpa rincian item.
+2. Target berlaku untuk latihan kelancaran/performance practice dan perencanaan paket, bukan untuk memutus siswa saat belajar konsep.
+3. Pada concept learning, worked example, remediasi, dan latihan yang sedang membangun strategi, siswa diberi waktu memadai/tanpa timer paksa.
+4. Pada timed practice, target ditampilkan sebagai benchmark/indikator, bukan auto-fail. Sediakan kesempatan review dan jelaskan apakah waktu dihitung sebagai active atau elapsed.
+5. Item belum dikalibrasi tidak boleh diberi target secara otomatis.
+6. cognitive_level Knowing/Applying/Reasoning tidak boleh dipakai untuk menetapkan difficulty.
+7. Target 60/90/120 adalah standar internal Les Cadas, bukan ketentuan resmi TKA.
+
+### 13.5 Standar soal TKA-like dalam latihan dan ujian akhir bab
+
+Setiap blueprint bab wajib menyediakan TKA-style item coverage matrix yang mencakup:
+
+| Komponen | Persyaratan |
+|---|---|
+| Kompetensi/submateri | Semua skill inti bab dan bagian TKA-relevant |
+| Cognitive level | Level yang relevan berdasarkan konstruk dan tuntutan item |
+| Item format | Format respons TKA yang relevan |
+| Stimulus modality | Teks, gambar, diagram, tabel, grafik, simbol, atau gabungan |
+| Difficulty | Easy/Medium/Hard internal, dengan alasan |
+| Target waktu | 60/90/120 detik atau not_calibrated |
+| Evidence | Kunci, solusi, rubrik, error code, Skill ID |
+| Lokasi | Sesi latihan, practice set, Gerbang PASS, final test |
+
+Minimal desain:
+- Latihan bertahap: memperkenalkan bentuk item TKA-like yang sesuai materi, dengan scaffold yang kemudian dikurangi.
+- Latihan campuran: menggabungkan format dan stimulus berbeda agar siswa tidak hanya mengenali satu pola.
+- Latihan mandiri/timed practice: berisi item baru dengan target waktu yang sesuai difficulty.
+- Ujian akhir bab: memuat sampel representatif dari submateri/skill inti, bentuk item relevan, dan ragam stimulus yang sesuai. Jangan menjadikan ujian akhir seluruhnya soal cerita bila konstruk bab memerlukan diagram, tabel, grafik, gambar, atau simbol.
+- Transfer: sekurang-kurangnya sebagian item memakai konteks, representasi, atau cara penyajian yang belum identik dengan contoh.
+
+Tidak ada kuota persentase universal untuk format, stimulus, elemen, atau cognitive level kecuali sumber resmi profil tahun menetapkannya. Blueprint bab wajib memberikan alasan distribusi berdasarkan cakupan bab, bukti kemunculan, dan tujuan belajar. Untuk klaim simulasi TKA penuh, gunakan jumlah item/durasi resmi pada profil jenjang/tahun yang terverifikasi; ujian akhir satu bab tidak boleh dilabeli simulasi TKA penuh.
+
+### 13.6 Traceability wajib per item dan aset
+
+Setiap item TKA-like harus dapat ditelusuri:
+source/profile → topic/subtopic → Skill ID → cognitive_level → item_format → stimulus_type → asset_id → item_difficulty → target_time_sec → session → rubric/evidence → LMS.
+
+Jika stimulus visual dipakai, catat asset_id, jenis visual, sumber atau brief; data/relasi yang harus dibaca; spesifikasi akurasi dan label; ukuran/resolusi dan keterbacaan; alt text/deskripsi aksesibel; item dan Skill ID yang memakai aset; serta status verifikasi subject-matter reviewer.
 
 ## 14. Kartu spesifikasi bab — 12 komponen
 
@@ -374,3 +466,5 @@ Blueprint belum siap diajukan approval bila:
 - Perubahan pada definisi Three-Step, prasyarat, Gerbang PASS, Tiga Langkah Cepat, dan routing merupakan perubahan substantif dan perlu versioning/review.
 - Persetujuan blueprint bab tetap mengikuti aturan sederhana pada `master-blueprint.md`.
 - Approval dokumen master ini tidak otomatis menyetujui blueprint bab atau artefak produksi.
+- Master Blueprint Matematika adalah acuan utama operasional untuk seluruh blueprint bab Matematika. acuan-tka-mat.md adalah acuan pendukung konteks/profil/sumber; jika ada gap, revisi master blueprint melalui change control.
+- Setiap perubahan pada bentuk item TKA, stimulus/aset, target waktu, atau standar ujian akhir bab harus dicatat dalam version history dan diaudit ulang.
