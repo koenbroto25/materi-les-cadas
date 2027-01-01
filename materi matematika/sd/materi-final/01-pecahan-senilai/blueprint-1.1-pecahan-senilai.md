@@ -544,8 +544,8 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 | Item ID | Skill | Cognitive level (provisional) | Stimulus/prompt | Format | Kunci/rubrik ringkas |
 |---|---|---|---|---|---|
 | FT-01 | FRAC-MEANING | KNOWING | Pada pita yang dibagi menjadi 13 bagian sama besar, 8 bagian diarsir. Tuliskan pecahan dan jelaskan arti penyebutnya. | Respons terstruktur + alasan | 8/13; penyebut 13 menyatakan seluruh bagian sama besar. |
-| FT-02 | EQUIV-VISUAL | KNOWING | Pilih pecahan senilai dengan 2/7: 4/14, 4/12, 6/14 | PG | 4/14 |
-| FT-03 | EQUIV-VISUAL | KNOWING | Pilih pasangan pecahan yang senilai dengan 4/9: A) 8/18; B) 8/16; C) 6/18. Jelaskan faktor yang digunakan. | PG + alasan | A) 8/18; pembilang dan penyebut dikali 2. |
+| FT-02 | EQUIV-RULE | KNOWING | Pilih pecahan senilai dengan 2/7: 4/14, 4/12, 6/14 | PG | 4/14 |
+| FT-03 | EQUIV-RULE | APPLYING | Pilih pasangan pecahan yang senilai dengan 4/9: A) 8/18; B) 8/16; C) 6/18. Jelaskan faktor yang digunakan. | PG + alasan | A) 8/18; pembilang dan penyebut dikali 2. |
 | FT-04 | EQUIV-NUMBERLINE | APPLYING | Pada garis 0–1 berinterval persepuluhan, tempatkan 5/10 dan tambahkan label pecahan lain yang setara pada titik itu. | Interaktif + alasan | Titik tengah; label setara 1/2. |
 | FT-05 | EQUIV-RULE | APPLYING | Lengkapi 7/10 = ?/50 dan tunjukkan transformasi | Isian + proses | 35; ×5 atas dan bawah |
 | FT-06 | EQUIV-RULE | APPLYING | Bentuk pecahan senilai dengan 5/11 menggunakan faktor 4 | Isian + proses | 20/44 |
@@ -586,7 +586,7 @@ N/A hanya untuk komponen yang sejak desain dinyatakan tidak relevan. Item lulus 
 
 ### 10.3 Rubric profile operasional per Skill ID
 
-Kolom `rubric_profile` pada §15.3 menghubungkan setiap item dengan rubrik berikut. Untuk item `AUTO_KEY`, jawaban dinilai 1 hanya jika cocok dengan kunci atau bentuk ekuivalen yang secara eksplisit diterima; selain itu 0. Untuk item `RUBRIC_REVIEW`, setiap komponen wajib diberi 0/1, komponen yang tidak muncul/keliru bernilai 0, dan respons parsial tetap disimpan sebagai PARTIAL. Bukti positif untuk PASS/mastery hanya diberikan bila seluruh komponen wajib pada profil item tersebut bernilai 1. Respons kosong/invalid bukan bukti salah konsep. `INSTRUCTIONAL_ONLY` hanya untuk worked example EX-W01–EX-W04 dan tidak boleh dihitung sebagai evidence mastery.
+Kolom `rubric_profile` pada §15.3 menghubungkan setiap item dengan rubrik berikut. Untuk item `AUTO_KEY`, gunakan aturan `R-KEY`: jawaban dinilai 1 hanya jika cocok dengan kunci atau bentuk ekuivalen yang secara eksplisit diterima; selain itu 0. Profile Skill ID tetap mencatat konstruk yang ditargetkan, tetapi komponen profil uraian tidak boleh dianggap terukur bila item otomatis tidak meminta/merekamnya. Untuk item `RUBRIC_REVIEW`, setiap komponen wajib diberi 0/1, komponen yang tidak muncul/keliru bernilai 0, dan respons parsial tetap disimpan sebagai PARTIAL. Bukti positif untuk PASS/mastery hanya diberikan bila seluruh komponen wajib pada profil item tersebut bernilai 1. Respons kosong/invalid bukan bukti salah konsep. `INSTRUCTIONAL_ONLY` hanya untuk worked example EX-W01–EX-W04 dan tidak boleh dihitung sebagai evidence mastery.
 
 | Rubric profile | Skill/jenis item | Komponen 0/1 dan kriteria penerimaan |
 |---|---|---|
@@ -816,8 +816,8 @@ Terdapat 84 item dengan ID unik; seluruh `item_version = 1.5`. Setiap baris menc
 | GATE-01G | 1.5 | S01 §9.1 | EQUIV-JUSTIFY / N/A—core | SD01-V02 | pilihan model + justifikasi; RUBRIC_REVIEW | REASONING | ERR-JUSTIFICATION | Dari diagram partisi dengan whole sama, pilih model yang menunjukkan 5/12 dan 10/24 memiliki luas sama; bukti dengan menyandingkan/kelompok partisi | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
 | GATE-01H | 1.5 | S01 §9.1 | TKA-MODEL / N/A—core | SD01-V09 | evaluasi kecukupan data; rubrik; RUBRIC_REVIEW | REASONING | ERR-INSUFFICIENT-DATA | tanpa kapasitas total, volume tidak dapat ditentukan | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL |
 | FT-01 | 1.5 | S-FINAL §10 | FRAC-MEANING / N/A—core | SD01-V01 | respons terstruktur + alasan; RUBRIC_REVIEW | KNOWING | ERR-NOTATION | Model 8/13; penyebut 13 menyatakan seluruh bagian sama besar | TKA_TIMED | NOT_CALIBRATED | CORE | R-MEANING |
-| FT-02 | 1.5 | S-FINAL §10 | EQUIV-VISUAL / N/A—core | SD01-V10 | PG; AUTO_KEY | KNOWING | ERR-EQUIVALENCE | 4/14 untuk 2/7 | TKA_TIMED | NOT_CALIBRATED | CORE | R-VISUAL |
-| FT-03 | 1.5 | S-FINAL §10 | EQUIV-VISUAL / N/A—core | SD01-V10 | PG + alasan; RUBRIC_REVIEW | KNOWING | ERR-EQUIVALENCE | Opsi A 8/18 benar; B 8/16 dan C 6/18 salah | TKA_TIMED | NOT_CALIBRATED | CORE | R-VISUAL |
+| FT-02 | 1.5 | S-FINAL §10 | EQUIV-RULE / N/A—core | SD01-V10 | PG; AUTO_KEY | KNOWING | ERR-EQUIVALENCE | 4/14 untuk 2/7 | TKA_TIMED | NOT_CALIBRATED | CORE | R-RULE |
+| FT-03 | 1.5 | S-FINAL §10 | EQUIV-RULE / N/A—core | SD01-V10 | PG + alasan; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | Opsi A 8/18 benar; B 8/16 dan C 6/18 salah | TKA_TIMED | NOT_CALIBRATED | CORE | R-RULE |
 | FT-04 | 1.5 | S-FINAL §10 | EQUIV-NUMBERLINE / N/A—core | SD01-V06 | interaktif + alasan; rubrik; RUBRIC_REVIEW | APPLYING | ERR-NUMBERLINE | Pada garis 0–1 berinterval persepuluhan, tempatkan 5/10 dan beri label pecahan lain yang tepat pada titik itu; titik tengah bernilai 1/2 | TKA_TIMED | NOT_CALIBRATED | CORE | R-NUMBERLINE |
 | FT-05 | 1.5 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 7/10=35/50; faktor ×5 | TKA_TIMED | NOT_CALIBRATED | CORE | R-RULE |
 | FT-06 | 1.5 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian + proses; kunci; RUBRIC_REVIEW | APPLYING | ERR-FACTOR-MISMATCH | 5/11=20/44; faktor ×4 | TKA_TIMED | NOT_CALIBRATED | CORE | R-RULE |
