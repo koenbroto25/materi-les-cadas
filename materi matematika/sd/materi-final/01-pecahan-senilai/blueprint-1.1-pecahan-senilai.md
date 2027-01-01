@@ -135,7 +135,7 @@ LMS menggunakan empat status dari Master Blueprint Matematika: SIAP, HAMPIR SIAP
 |---|---|---|---|
 | SP1-CF-MEAN-01 | Probe konfirmasi: identifikasi 5/8 pada model baru | Lima dari delapan bagian sama besar | Salah → gap makna terkonfirmasi; benar → keluar untuk skill ini |
 | SP1-CF-WHOLE-01 | Probe konfirmasi: dua whole diketahui berbeda ukuran, masing-masing 1/3 diarsir; bandingkan panjang absolut | Pasti berbeda; whole lebih besar memiliki arsiran lebih panjang | Salah → gap whole terkonfirmasi |
-| SP1-TEACH-MEAN-01 | Tandai whole dan identifikasi pembilang/penyebut pada model 4/7 | 4 dipilih, 7 bagian total sama besar | ERR-NOTATION: penyebut menghitung semua bagian sama besar; pembilang menghitung bagian dipilih |
+| SP1-TEACH-MEAN-01 | Tandai whole dan identifikasi pembilang/penyebut pada model 6/11 | 6 dipilih, 11 bagian total sama besar | ERR-NOTATION: penyebut menghitung semua bagian sama besar; pembilang menghitung bagian dipilih |
 | SP1-TEACH-WHOLE-01 | Bandingkan dua pita berbeda panjang, keduanya 1/2; pita 12 cm dan 20 cm | Bagian arsiran 6 cm dan 10 cm; pasti berbeda | ERR-WHOLE-MISMATCH: proporsi sama tidak berarti panjang absolut sama |
 | SP1-RT-MEAN-01 | Representasikan 3/8 pada pita baru dan jelaskan | 3 dari 8 bagian sama besar | Lulus jika model dan penjelasan benar |
 | SP1-RT-WHOLE-01 | Dua wadah berkapasitas 18 L dan 30 L masing-masing terisi 1/3; bandingkan isi | 6 L dan 10 L; pasti berbeda | Lulus jika membedakan proporsi dan jumlah absolut |
