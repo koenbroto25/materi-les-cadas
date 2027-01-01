@@ -1,11 +1,11 @@
 # AI AUDIT REFERENCE — BLUEPRINT MATEMATIKA LES CADAS
 
-- **Status:** DRAFT — standar audit teknis khusus blueprint Matematika.
-- **Versi:** 1.4
-- **Tanggal:** 1 Januari 2027
+- **Status:** DRAFT — protokol operasional audit teknis khusus blueprint Matematika; bukan approval atas blueprint yang diaudit.
+- **Versi:** 1.5
+- **Tanggal:** 2 Januari 2027
 - **Cakupan:** audit terhadap `master-blueprint-mat.md` dan seluruh blueprint bab Matematika Les Cadas.
 - **Dokumen pendamping wajib:** `master-blueprint.md`, `master-blueprint-mat.md`, `acuan-tka-mat.md`, `ai-audit-reference.md`, materi final bab, dan sumber resmi Matematika yang relevan.
-- **Batas:** audit ini tidak berlaku untuk Bahasa Indonesia, IPA, IPS, PAI, atau mata pelajaran lain. Tidak menggantikan approval manusia, review guru/ahli Matematika, validasi kurikulum, uji runtime, accessibility testing, atau uji murid.
+- **Batas:** audit ini tidak berlaku untuk Bahasa Indonesia, IPA, IPS, PAI, atau mata pelajaran lain. Audit internal tidak menggantikan re-audit independen fresh-room yang diwajibkan `project-rules.md` maupun approval pemilik. Review ahli Matematika bukan persyaratan acceptance dan bukan blocker. Validasi sumber normatif, runtime LMS, accessibility testing, serta uji/pilot murid harus dilaporkan terpisah; tahap downstream tersebut tidak menjadi blocker kelengkapan dokumen blueprint.
 
 ---
 
@@ -335,7 +335,6 @@ Jangan menggunakan skor total untuk menutupi BLOCKER/CRITICAL. Temuan substantif
 
 Status PASS audit desain tidak berarti:
 - blueprint telah disetujui pemilik;
-- materi telah disetujui guru/ahli;
 - HTML/video/H5P sudah dibuat;
 - H5P xAPI/runtime sudah berfungsi;
 - accessibility telah lulus;
@@ -545,7 +544,7 @@ Gunakan KNOWING, APPLYING, dan REASONING sesuai definisi pada acuan-tka-mat.md u
 - Berikan alasan berdasarkan operasi kognitif yang diminta item.
 - Pisahkan cognitive level dari Easy/Medium/Hard.
 - Jangan menetapkan level hanya dari panjang narasi, jumlah angka, atau waktu pengerjaan.
-- Klasifikasi awal penulis boleh dicatat PROVISIONAL/PENDING_EXPERT_REVIEW; jangan mengklaim telah divalidasi ahli.
+- Klasifikasi awal penulis boleh dicatat PROVISIONAL/NOT_INDEPENDENTLY_REVIEWED; jangan mengklaim telah divalidasi secara independen.
 - Jika sumber resmi atau profil jenjang belum diverifikasi, tandai kesesuaian normatif sebagai NOT VERIFIED.
 
 ### 21.6 Novelty dan independensi bukti
@@ -563,7 +562,7 @@ Audit novelty harus membedakan fungsi pedagogis item:
 Auditor harus membedakan status berdasarkan objek yang dinilai:
 - Lulus audit naskah materi tidak berarti blueprint teknis/pedagogis/asesmen lulus.
 - Lulus audit blueprint tidak berarti aset/HTML/H5P/video telah dibuat atau diuji.
-- Audit AI bukan review ahli, approval pemilik, uji murid, runtime, aksesibilitas, atau kalibrasi empiris.
+- Audit internal AI bukan re-audit independen fresh-room sesuai `project-rules.md`, bukan approval pemilik, dan bukan bukti uji murid, runtime, aksesibilitas, atau kalibrasi empiris. Review ahli Matematika tidak diwajibkan sebagai gerbang acceptance.
 
 Untuk seluruh materi persiapan TKA SD Les Cadas, target peserta adalah kelas 6 SD. Jangan meminta pemilik menentukan target kelas berulang kali. Gunakan kelas 6 SD sebagai acuan bahasa, perkembangan, dan beban kognitif; jangan mengubah repository menjadi urutan les reguler kelas 1–6.
 
@@ -587,8 +586,8 @@ Gunakan disposition berikut dalam rekonsiliasi:
 Aturan closure:
 1. Perubahan oleh penulis hanya berarti AUTHOR-ADDRESSED, bukan otomatis INDEPENDENTLY-CLOSED.
 2. Temuan eksternal baru dinyatakan INDEPENDENTLY-CLOSED setelah auditor independen memeriksa artefak pada commit baru dan menerima acceptance criteria.
-3. Temuan yang membutuhkan review ahli tetap menunggu ahli meskipun pemetaan awal sudah diisi.
-4. Temuan yang memerlukan pilot/kalibrasi tetap OPEN sampai bukti empiris tersedia.
+3. Review ahli Matematika bukan jalur closure wajib. Jika suatu isu benar-benar membutuhkan keputusan pemilik, catat OWNER DECISION; jika membutuhkan pemeriksaan independen, gunakan re-audit fresh-room sesuai project-rules.md.
+4. Temuan yang memerlukan pilot/kalibrasi tetap OPEN hanya untuk klaim empiris/kalibrasi yang dinilai; hal itu bukan blocker kelengkapan dokumen blueprint kecuali acceptance criteria eksplisit memang mensyaratkan bukti empiris.
 5. Jangan mengubah verdict menjadi PASS jika BLOCKER/CRITICAL/MAJOR yang valid masih terbuka.
 
 ### 21.9 Checklist audit untuk blueprint bab berikutnya
@@ -635,3 +634,8 @@ Untuk setiap item, periksa:
 **Tidak ada batas maksimum numerik universal yang boleh dikarang auditor.** Gunakan batas resmi jika sumber normatif benar-benar menetapkannya. Jika tidak, nilai profil numerik editorial per bab berdasarkan sumber pembelajaran terdahulu, CP/fase, prasyarat, serta kompleksitas operasi. Profil editorial harus diberi label PROVISIONAL bila belum divalidasi ahli/pilot dan tidak boleh dipresentasikan sebagai batas resmi TKA/kurikulum.
 
 Temuan MAJOR/CRITICAL jika item wajib mengukur operasi atau konsep baru yang tidak pernah diajarkan, atau beban numerik membuat item terutama menguji kemampuan aritmetika di luar konstruk yang dinyatakan. Rekomendasi tidak otomatis menjadi temuan; auditor harus menunjukkan item, bukti prior learning yang tersedia/tidak tersedia, operasi yang dituntut, dan dampaknya.
+
+
+## 22. Change log
+
+- **v1.5 — 2 Januari 2027:** menghapus review ahli Matematika sebagai persyaratan acceptance/closure; membedakan re-audit independen fresh-room dan approval pemilik dari review ahli; memperjelas bahwa pilot, kalibrasi, runtime, aksesibilitas, dan produksi aset merupakan pemeriksaan/tahap terpisah dan tidak otomatis menjadi blocker kelengkapan dokumen; mengganti status `PENDING_EXPERT_REVIEW` menjadi `NOT_INDEPENDENTLY_REVIEWED`.
