@@ -4,6 +4,7 @@
 - Dokumen induk: master-blueprint.md
 - Blueprint pilot: materi matematika/sd/materi-final/01-pecahan-senilai/blueprint.md
 - Status: RECOMMENDATION / DESIGN INPUT — bukan persetujuan implementasi atau deployment.
+- Pembaruan: 1 Januari 2027 — kontrak kanonis sesi, routing, evidence, dan accessibility acceptance diselaraskan dengan blueprint Pecahan Senilai v0.4.
 
 ## 1. Tujuan
 
@@ -194,3 +195,32 @@ Dokumen ini adalah rekomendasi desain, bukan klaim bahwa fitur sudah tersedia, d
 
 ## Riwayat revisi
 - 0.1 — 31 Desember 2026: rekomendasi awal orkestrasi LMS untuk pretest mandiri, adaptive routing, modular sessions, Full HTML inti wajib, evidence/mastery, lazy loading, resume, keamanan, dan acceptance criteria.
+
+## 13. Konsolidasi kontrak setelah audit blueprint 1 Januari 2027
+
+Ketentuan ini menyelaraskan rekomendasi LMS dengan spesifikasi kanonis pada blueprint bab. Bila contoh lama bertentangan, gunakan bagian ini.
+
+### 13.1 Identitas sesi kanonis
+Untuk pilot Pecahan Senilai gunakan S00, SP1, SP2, S01, S02, S-FINAL, S-REMED, S-RETEST, dan S-TRANSFER. S03–S09 lama adalah segmen internal S01, bukan sesi mandiri. LMS membaca manifest dan tidak mengandalkan urutan hardcoded di HTML.
+
+### 13.2 Kontrak routing
+1. S00 wajib untuk bab ini.
+2. Evaluasi evidence per Prerequisite ID/Skill ID; insufficient_evidence memicu probe/review, bukan auto-pass.
+3. Gap makna/notasi → SP1; gap perkalian/pembagian → SP2; dua gap → SP1 lalu SP2.
+4. Setelah prasyarat kritis terpenuhi, S01 dibuka.
+5. S01 wajib untuk semua murid.
+6. S02 dan aktivitas tambahan mengikuti blueprint/assignment.
+7. S-FINAL wajib. Gap membuka S-REMED dan S-RETEST paralel.
+8. Setelah dua siklus remediasi tanpa kemajuan, tandai needs_review dan tawarkan dukungan guru; jangan loop tanpa batas.
+
+### 13.3 Session Manifest — schema konseptual minimum
+Setiap sesi memerlukan chapter_id, chapter_version, session_id, session_role, artifact_type, artifact_ref, artifact_version, required, conditional, dependencies, unlock_rule, skill_ids, prerequisite_ids, activity_ids, completion_rule, routing_outcomes, rubric_version, manifest_version, dan publication_state. Manifest divalidasi sebelum publish. Ini bukan JSON Schema final; implementasi tetap memerlukan schema formal, versioning, dan validasi.
+
+### 13.4 Event dan evidence
+Setiap event memiliki event_id/idempotency key, session/attempt/activity reference, skill_id, artifact/rubric version, response atau response_ref, correctness/score bila relevan, error_code, hint_count, step_status, timestamp, dan completion_state. Server memverifikasi ownership dan token; jangan percaya learner_id atau role dari payload client. Retry membuat attempt baru dan tidak menimpa histori.
+
+### 13.5 Aksesibilitas dan perlindungan murid
+Acceptance mencakup keyboard/focus, label dan heading semantik, kontras, teks alternatif, caption/transkrip, non-color cues, reduced motion, alternatif drag/tap, layar kecil/zoom, serta state error/offline/sync. Data murid diminimalkan, tujuan penggunaan dijelaskan, akses dibatasi, retensi/penghapusan ditetapkan, dan AI bukan satu-satunya penentu keputusan berdampak tinggi.
+
+### 13.6 Batas klaim
+Ini tetap rekomendasi desain. Belum ada implementasi routing, manifest schema, API, database, H5P runtime, atau accessibility yang diuji/diubah. Tidak ada migration, provisioning, atau deployment yang diizinkan.
