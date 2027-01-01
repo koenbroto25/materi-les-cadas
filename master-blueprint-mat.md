@@ -1,11 +1,12 @@
 # MASTER BLUEPRINT MATEMATIKA — LES CADAS
 
 - **Status:** DRAFT — standar teknis khusus produksi pembelajaran Matematika; belum menggantikan atau mengubah standar universal.
-- **Versi:** 1.0
+- **Versi:** 1.1
 - **Tanggal:** 1 Januari 2027
 - **Cakupan:** seluruh jenjang, fase, bab, dan paket Matematika Les Cadas.
 - **Dokumen induk universal:** `master-blueprint.md`.
 - **Dokumen audit universal:** `ai-audit-reference.md`.
+- **Protokol TKA Matematika:** `acuan-tka-mat.md`.
 - **Audit khusus Matematika:** `ai-audit-reference-mat.md`.
 - **Berlaku untuk:** instructional designer, penulis materi Matematika, penulis naskah, pembuat visual/HTML/H5P, integrator LMS, guru/ahli Matematika, dan auditor.
 - **Aturan konflik:** standar universal tetap mengatur approval, provenance, keselamatan, UX, aksesibilitas, evidence, LMS, dan batas klaim. Dokumen ini mengatur keputusan teknis-pedagogis Matematika. Ketentuan resmi kurikulum/asesmen dan kebenaran matematika tidak boleh diubah oleh dokumen internal.
@@ -320,16 +321,15 @@ LMS menjadi sumber kebenaran mastery dan routing lintas sesi. HTML/H5P mengirim 
 - Gunakan SVG/HTML terukur untuk diagram yang memerlukan presisi. Jangan mengandalkan gambar generatif untuk geometri/kuantitas presisi.
 - Informasi tidak boleh bergantung pada warna saja.
 
-## 13. Batas kurikulum, TKA, dan sumber
+## 13. Integrasi acuan TKA
 
-Untuk setiap bab:
-- petakan tujuan ke materi final dan sumber resmi;
-- bedakan CP (urutan/kedalaman pembelajaran) dari kisi-kisi TKA (cakupan asesmen);
-- catat fase, elemen, sub-elemen, tanggal dan status verifikasi;
-- tandai inti, pendukung, pengayaan, dan transfer;
-- jangan mengklaim topik pengayaan sebagai kompetensi inti TKA;
-- jangan menambah teknik/operasi di luar cakupan tanpa label dan alasan;
-- bila sumber salah/ambigu, hentikan klaim dan minta verifikasi ahli.
+Gunakan `acuan-tka-mat.md` sebagai protokol teknis tunggal untuk penurunan kerangka resmi TKA ke blueprint bab Matematika. Jangan menyalin daftar materi, matriks, format, klasifikasi kesulitan, komposisi, atau parameter waktu TKA ke dokumen master ini.
+
+Setiap blueprint bab wajib mengisi: jenjang/fase, tahun profil TKA, `tka_applicability`, elemen/sub-elemen, `cognitive_level`, bentuk respons, `item_difficulty`, alasan klasifikasi, `target_time_sec`, Skill ID, rubrik/evidence, sumber, dan tanggal verifikasi.
+
+`cognitive_level` resmi dan `item_difficulty` internal Les Cadas adalah dua field independen. Dilarang menyimpulkan Knowing = Easy, Applying = Medium, atau Reasoning = Hard. Target waktu internal bukan batas pemutusan siswa selama belajar. Profil jumlah soal/durasi harus dipilih berdasarkan tahun dan jenjang yang terverifikasi. Data waktu aktual dan laporan guru didefinisikan di `lms-recommendation.md`.
+
+CP/kurikulum mengatur tujuan dan kedalaman pembelajaran; kerangka TKA mengatur cakupan dan konstruk asesmen. Tandai kompetensi inti, pendukung, pengayaan, dan transfer. Jangan mengklaim topik pengayaan sebagai kompetensi inti TKA. Bila sumber salah atau ambigu, hentikan klaim dan minta verifikasi.
 
 ## 14. Kartu spesifikasi bab — 12 komponen
 
