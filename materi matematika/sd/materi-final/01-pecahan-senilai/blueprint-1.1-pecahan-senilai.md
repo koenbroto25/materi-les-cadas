@@ -1,10 +1,10 @@
 # Blueprint Khusus — 1.1 Pecahan Senilai
 
-- **Status approval:** REVISED AFTER AI AUDIT — v0.5; menunggu review/persetujuan ulang pemilik. Produksi tetap terkunci.
-- **Catatan otoritas:** §19 dan §20 adalah spesifikasi kanonis. §20 menjadi kontrak TKA, coverage matrix, timing, dan traceability final; ketentuan lama yang bertentangan tidak berlaku.
+- **Status approval:** REVISED AFTER AI AUDIT — v0.6; menunggu review/persetujuan ulang pemilik. Produksi tetap terkunci.
+- **Catatan otoritas:** §17 adalah kontrak operasional peta sesi dan routing; §19 mengunci identitas/evidence; §20 mengunci kontrak TKA, coverage matrix, timing, dan traceability. Ketiganya wajib konsisten.
 - **Status produksi:** TERKUNCI. Developer dilarang membuat dokumen turunan, naskah/storyboard terpisah, bank soal terpisah, visual brief terpisah, H5P, HTML, manifest, atau artefak produksi sebelum pemilik memberikan approval eksplisit terhadap versi blueprint ini.
-- **Status:** Blueprint desain v0.5 hasil audit dan revisi AI; belum disetujui ulang pemilik dan belum menjadi HTML/video/H5P.
-- **Versi:** 0.5
+- **Status:** Blueprint desain v0.6 hasil audit dan revisi AI; belum disetujui ulang pemilik dan belum menjadi HTML/video/H5P.
+- **Versi:** 0.6
 - **Tanggal:** 1 Januari 2027
 - **Jenjang:** SD/MI — persiapan TKA Matematika.
 - **Material ID:** SD-01
@@ -1313,7 +1313,7 @@ Aturan:
 
 ### 19.12 Status dan tindak lanjut
 - Human approval terdahulu hanya berlaku untuk versi sebelumnya dan tidak otomatis berlaku untuk revisi substantif.
-- Revisi substantif ini adalah blueprint v0.5 dan tetap CHANGES_REQUESTED sampai pemilik meninjau dan menyatakan approved.
+- Revisi substantif ini adalah blueprint v0.6 dan tetap CHANGES_REQUESTED sampai pemilik meninjau dan menyatakan approved.
 - Produksi turunan tetap terkunci.
 - Setelah approval baru, audit AI ulang pada SHA yang disetujui; review guru/ahli dan uji runtime tetap terpisah.
 
@@ -1321,11 +1321,12 @@ Aturan:
 ### Riwayat revisi tambahan
 - **0.4 — 1 Januari 2027:** flowchart terpisah SP1, SP2, S-FINAL, dan S-TRANSFER; koreksi item final test; batas retry dan dukungan alternatif. Status menunggu persetujuan ulang pemilik.
 - **0.5 — 1 Januari 2027:** audit terhadap Master Blueprint Matematika v1.2; penegasan otoritas; analisis TKA SD berbasis kerangka resmi; pemetaan format soal/stimulus; target waktu per item; coverage matrix final test dan latihan; traceability aset; konsolidasi QA. Status menunggu review pemilik.
+- **0.6 — 1 Januari 2027:** pemetaan sesi dijadikan kontrak implementasi eksplisit; S00 ditetapkan sebagai satu HTML pretest mandiri; SP1/SP2 sebagai HTML mandiri kondisional; S01 sebagai satu Full HTML berisi sembilan segmen internal; routing diputuskan LMS; audit checklist diperketat; diagram routing lama ditandai superseded. Status menunggu review/approval pemilik.
 
 
 ---
 
-## 20. Kontrak TKA SD, coverage matrix, timing, dan traceability — FINAL DRAFT v0.5
+## 20. Kontrak TKA SD, coverage matrix, timing, dan traceability — FINAL DRAFT v0.6
 
 Bagian ini menerjemahkan §13 pada `master-blueprint-mat.md` menjadi rancangan operasional khusus Pecahan Senilai. Bagian ini wajib dibaca bersama §19. Tidak ada klaim bahwa blueprint atau item ini merupakan soal resmi TKA; seluruh item FT/PR yang ditulis Les Cadas adalah item orisinal untuk latihan/asesmen internal.
 
@@ -1468,7 +1469,7 @@ Blueprint tidak boleh diajukan sebagai FINAL/APPROVED sampai:
 
 ### 20.10 Status setelah revisi
 
-- Blueprint v0.5 adalah revisi desain dan belum memperoleh approval ulang.
+- Blueprint v0.6 adalah revisi desain dan belum memperoleh approval ulang.
 - Analisis cakupan TKA didukung kerangka resmi yang diperiksa; frekuensi kemunculan submateri tetap NOT VERIFIED.
 - Item FT dan PR adalah rancangan orisinal Les Cadas; belum diuji pada murid dan belum dikalibrasi.
 - Brief visual telah dipetakan; aset belum diproduksi atau diverifikasi.
