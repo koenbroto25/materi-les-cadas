@@ -377,10 +377,10 @@ Gerbang readiness dijalankan setelah S00 dan semua SP1/SP2 yang diperlukan seles
 | READY-01B | FRAC-MEANING | Pada model baru 5 dari 12 bagian sama besar diarsir, pilih pecahan dan semua interpretasi benar. | 5/12; 5 pembilang/bagian dipilih; 12 penyebut/seluruh bagian sama besar. |
 | READY-02A | EQUAL-WHOLE | Dua pita 12 cm dan 18 cm masing-masing menunjukkan 1/3. Pilih panjang bagian yang diarsir dan alasan benar. | 4 cm dan 6 cm; whole berbeda menghasilkan panjang absolut berbeda. |
 | READY-02B | EQUAL-WHOLE | Dua wadah 20 L dan 30 L masing-masing 2/5 penuh. Pilih pernyataan benar. | 8 L dan 12 L; proporsi sama tidak berarti volume absolut sama. |
-| READY-03A | PREREQ-MULT | Ada 8 kelompok, masing-masing berisi 3 benda. Isi jumlah seluruh benda dan pilih operasi yang sesuai. | 24; 8×3=24; delapan kelompok berisi tiga. |
-| READY-03B | PREREQ-MULT | Ada 9 kelompok, masing-masing berisi 4 benda. Isi jumlah seluruh benda dan pilih representasi yang sesuai. | 36; 9×4=36; sembilan kelompok berisi empat. |
-| READY-04A | PREREQ-DIV | Ada 36 benda dibagi sama rata ke dalam 4 kelompok. Isi banyak benda per kelompok dan hasil cek balik. | 9; 9×4=36. |
-| READY-04B | PREREQ-DIV | Ada 40 benda dibagi sama rata ke dalam 5 kelompok. Isi banyak benda per kelompok dan hasil cek balik. | 8; 8×5=40. |
+| READY-03A | EQUIV-RULE / SD01-PRE-MULT | Ada 8 kelompok, masing-masing berisi 3 benda. Isi jumlah seluruh benda dan pilih operasi yang sesuai. | 24; 8×3=24; delapan kelompok berisi tiga. |
+| READY-03B | EQUIV-RULE / SD01-PRE-MULT | Ada 9 kelompok, masing-masing berisi 4 benda. Isi jumlah seluruh benda dan pilih representasi yang sesuai. | 36; 9×4=36; sembilan kelompok berisi empat. |
+| READY-04A | SIMPLIFY / SD01-PRE-DIV | Ada 36 benda dibagi sama rata ke dalam 4 kelompok. Isi banyak benda per kelompok dan hasil cek balik. | 9; 9×4=36. |
+| READY-04B | SIMPLIFY / SD01-PRE-DIV | Ada 40 benda dibagi sama rata ke dalam 5 kelompok. Isi banyak benda per kelompok dan hasil cek balik. | 8; 8×5=40. |
 
 Semua delapan item memakai stimulus baru dan format terstruktur yang dapat dinilai otomatis: isian angka/operasi serta pilihan representasi/cek balik. Setiap prerequisite memiliki dua bukti pada dua item berbeda. PASS readiness mensyaratkan kedua item pada setiap prasyarat benar secara exact-set. Blank/invalid berarti evidence belum cukup, bukan miskonsepsi. Gap FRAC-MEANING/EQUAL-WHOLE kembali ke SP1; gap perkalian/pembagian kembali ke SP2; bila dua siklus penguatan tidak menghasilkan evidence cukup, NEEDS_REVIEW.
 
