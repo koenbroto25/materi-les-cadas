@@ -3,7 +3,7 @@
 
 - **Status:** Standar induk wajib dibaca sebelum merancang, menulis, membuat, menguji, atau memperbarui paket pembelajaran digital untuk setiap bab.
 - **Status audit AI:** REVISED AFTER AUDIT — koreksi cakupan universal, bukti proses mandiri, dan gerbang review telah diterapkan pada v2.5; menunggu review/persetujuan pemilik untuk versi baru. Produksi tetap terkunci.
-- **Versi:** 2.6
+- **Versi:** 2.7
 - **Tanggal:** 2 Januari 2027
 - **Bahasa:** Indonesia.
 - **Cakupan:** seluruh jenjang dan mata pelajaran Les Cadas yang diputuskan untuk dikembangkan menjadi pengalaman belajar digital. Bagian Matematika adalah contoh domain, bukan batas cakupan.
@@ -79,6 +79,10 @@ Urutan sumber kebenaran dan otoritas dokumen:
 Jika acuan pendukung memberi data atau konteks yang belum tercermin dalam master blueprint domain, blueprint bab tetap wajib menerapkan aturan teknis yang ditetapkan master blueprint. Usulan perubahan standar harus diajukan ke master blueprint dan disetujui sebelum dipakai sebagai aturan baru.
 
 Blueprint khusus tidak boleh memperluas, mengubah, atau mengurangi kompetensi materi final secara diam-diam. Jika ditemukan pertentangan, hentikan bagian yang terdampak, tulis gap/keputusan, dan minta penetapan sumber kebenaran sebelum produksi.
+
+### 1.4 Hubungan empat dokumen acuan
+
+Untuk governance dokumen internal, `master-blueprint.md` adalah acuan universal tertinggi; `master-blueprint-mat.md` mengoperasionalkan standar domain Matematika dan tidak boleh bertentangan dengan dokumen ini; `ai-audit-reference.md` menguji kepatuhan terhadap master universal serta master domain yang relevan; `ai-audit-reference-mat.md` menerapkan audit universal pada Matematika dan menguji master Matematika. Dokumen audit adalah prosedur pemeriksaan, bukan sumber standar pedagogis baru. Konflik diselesaikan dengan mengacu pada dokumen induk dan memperbaiki dokumen turunan terlebih dahulu. Perubahan prinsip universal memerlukan keputusan eksplisit pemilik dan analisis dampak terhadap dokumen turunan.
 
 ---
 
@@ -622,6 +626,8 @@ Bila checkpoint lulus:
 - jangan mengulang video tanpa alasan.
 
 ### 6.9 Bank soal dan format respons
+
+Untuk PG satu jawaban benar, setiap distraktor wajib salah secara deterministik berdasarkan stimulus dan konstruk, tidak ambigu atau tumpang tindih dengan kunci/opsi lain, serta masuk akal sebagai pilihan siswa. Jika digunakan untuk diagnosis, petakan distraktor ke miskonsepsi atau pola kesalahan yang dapat dijelaskan. Jangan membuat opsi jebakan yang hanya menguji tafsir bahasa.
 
 Untuk setiap sesi/aktivitas, blueprint harus merinci:
 - soal dan stimulus lengkap;
@@ -1432,6 +1438,7 @@ Ketentuan ini menjadi standar otoritatif arsitektur perjalanan belajar dan mengg
 
 ### 24.3 Pemisahan tanggung jawab
 - HTML/H5P menjalankan satu sesi dengan tujuan, interaksi, feedback, dan kondisi penyelesaian yang jelas.
+- Istilah **LMS** dalam dokumen Les Cadas merujuk pada Cadas Learning Engine/LMS Cadas sebagai sistem orkestrasi identitas, kelas, progress, evidence, dan mastery. Definisi ini tidak menyatakan bahwa seluruh kemampuan tersebut telah diimplementasikan atau diuji.
 - LMS mengatur perjalanan antarsesi: routing, unlock, progress, attempts, resume, mastery, remediasi, dan pelaporan.
 - Artefak hanya mengirim evidence; LMS memutuskan status penguasaan dan sesi berikutnya.
 
