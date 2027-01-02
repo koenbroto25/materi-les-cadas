@@ -1,11 +1,11 @@
 # AI AUDIT REFERENCE — BLUEPRINT MATEMATIKA LES CADAS
 
-- **Status:** DRAFT — protokol operasional audit teknis khusus blueprint Matematika; bukan approval atas blueprint yang diaudit.
-- **Versi:** 1.6
+- **Status:** REVISED — protokol operasional audit teknis khusus blueprint Matematika; v1.7 menambahkan kontrol hasil pembelajaran dari proses SD-01 v2.2. Perubahan protokol ini sendiri belum merupakan approval Master Blueprint Matematika atau blueprint bab lain.
+- **Versi:** 1.7
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** audit terhadap `master-blueprint-mat.md` dan seluruh blueprint bab Matematika Les Cadas.
 - **Dokumen pendamping wajib:** `master-blueprint.md`, `master-blueprint-mat.md`, `acuan-tka-mat.md`, `ai-audit-reference.md`, materi final bab, dan sumber resmi Matematika yang relevan.
-- **Batas:** audit ini tidak berlaku untuk Bahasa Indonesia, IPA, IPS, PAI, atau mata pelajaran lain. Audit internal tidak menggantikan re-audit independen fresh-room yang diwajibkan `project-rules.md` maupun approval pemilik. Review ahli Matematika bukan persyaratan acceptance dan bukan blocker. Validasi sumber normatif, runtime LMS, accessibility testing, serta uji/pilot murid harus dilaporkan terpisah; tahap downstream tersebut tidak menjadi blocker kelengkapan dokumen blueprint.
+- **Batas:** audit ini tidak berlaku untuk Bahasa Indonesia, IPA, IPS, PAI, atau mata pelajaran lain. Audit internal tidak boleh disebut audit independen. Jika pemilik secara eksplisit memberi waiver re-audit untuk objek dan versi tertentu, waiver hanya berlaku pada ruang lingkup yang dicatat; status harus tetap disebut OWNER-WAIVED / NOT INDEPENDENTLY VERIFIED, bukan INDEPENDENTLY-CLOSED. Waiver tidak otomatis mengubah gerbang proyek untuk dokumen lain. Approval pemilik tetap terpisah dari verdict audit. Review ahli Matematika bukan persyaratan acceptance dan bukan blocker. Validasi sumber normatif, runtime LMS, accessibility testing, serta uji/pilot murid harus dilaporkan terpisah; tahap downstream tersebut tidak menjadi blocker kelengkapan dokumen blueprint.
 
 ---
 
@@ -636,7 +636,127 @@ Untuk setiap item, periksa:
 Temuan MAJOR/CRITICAL jika item wajib mengukur operasi atau konsep baru yang tidak pernah diajarkan, atau beban numerik membuat item terutama menguji kemampuan aritmetika di luar konstruk yang dinyatakan. Rekomendasi tidak otomatis menjadi temuan; auditor harus menunjukkan item, bukti prior learning yang tersedia/tidak tersedia, operasi yang dituntut, dan dampaknya.
 
 
-## 22. Change log
+
+## 22. Kontrol acceptance hasil proses SD-01 v2.2
+
+Bagian ini mengoperasionalkan pelajaran dari audit dan revisi internal SD-01 Pecahan Senilai v2.2. Kriteria ini wajib digunakan pada audit Matematika berikutnya. Kriteria tidak mengubah isi blueprint yang telah disetujui tanpa proses perubahan tersendiri.
+
+### 22.1 Rekonsiliasi item end-to-end
+
+Untuk setiap item, auditor wajib memeriksa satu rantai utuh berikut, bukan hanya memeriksa kolom traceability atau kunci secara terpisah:
+1. tujuan/konstruk dan Skill ID;
+2. stimulus, konteks, diagram, tabel, atau visual;
+3. prompt/instruksi dan tuntutan respons;
+4. opsi jawaban atau ruang respons;
+5. exact key/accepted answer set;
+6. scoring rule dan rubrik;
+7. feedback, error code, serta remediasi;
+8. versi item dan provenance;
+9. traceability register;
+10. peran item dalam checkpoint, Gerbang PASS, final, retest, atau transfer.
+
+Periksa keselarasan semantik, bukan hanya kecocokan ID. Prompt “pilih semua” harus mempunyai opsi lengkap dan exact key yang benar; visual harus mendukung klaim yang dinilai; rubrik tidak boleh memberi kredit pada alasan yang tidak diminta atau menerima jawaban yang bertentangan dengan stimulus.
+
+### 22.2 MCMA dan bentuk respons yang dapat dinilai otomatis
+
+Untuk setiap item PGK MCMA, wajib periksa:
+- prompt menyatakan secara eksplisit bahwa satu atau lebih pilihan dapat benar;
+- semua opsi berbeda secara substantif, tidak saling tumpang tindih, dan tidak membuat jawaban benar bergantung pada tafsir bahasa;
+- exact-set answer key dicatat sebagai himpunan opsi yang benar, bukan hanya jumlah opsi atau huruf yang tidak ditautkan ke prompt;
+- setiap opsi benar dan salah diperiksa satu per satu terhadap stimulus dan konstruk;
+- aturan scoring menyatakan apakah harus tepat seluruh himpunan (exact-set) atau memakai skema parsial; jangan mengasumsikan partial credit;
+- bila exact-set digunakan, tambahan satu opsi salah atau hilangnya satu opsi benar tidak boleh dinilai benar;
+- urutan opsi boleh berubah hanya jika key dan mapping ikut diperbarui;
+- setiap perubahan prompt, stimulus, opsi, atau urutan opsi memicu pemeriksaan ulang key, scoring, feedback, dan traceability.
+
+Untuk pembelajaran mandiri tanpa guru, respons yang diwajibkan harus dapat dinilai otomatis secara deterministik, misalnya PG, PGK MCMA, atau PGK kategori. Respons uraian bebas hanya boleh menjadi aktivitas yang dinilai guru saat pengajaran langsung; jangan menjadikannya satu-satunya bukti wajib untuk membuka gate mandiri. Jika item mengandung jawaban numerik/teks pendek, spesifikasi harus menyatakan format respons, normalisasi yang diizinkan, toleransi, dan aturan penilaian.
+
+### 22.3 Normalisasi input dan jawaban ekuivalen
+
+Normalisasi bukan izin untuk menebak maksud murid. Untuk setiap item yang menerima lebih dari satu bentuk jawaban, dokumentasikan bentuk kanonis, variasi yang diterima, variasi yang ditolak, aturan ekuivalensi matematika, toleransi numerik dan satuan bila ada, serta perilaku untuk input kosong, malformed, ambigu, atau di luar domain.
+
+Uji setidaknya jawaban kanonis, setiap variasi yang diterima, variasi yang tampak mirip tetapi tidak ekuivalen, input malformed, dan nilai batas. Jangan menerapkan toleransi numerik, penyederhanaan pecahan, konversi satuan, atau penghapusan karakter secara global bila tidak relevan dengan konstruk item.
+
+Untuk pecahan, auditor harus membedakan ekuivalensi nilai dari format yang diminta. Jika prompt meminta bentuk paling sederhana, pecahan ekuivalen yang belum disederhanakan tidak otomatis diterima. Jika prompt hanya meminta nilai, bentuk ekuivalen dapat diterima bila aturan item menyatakannya. Jika item menilai prosedur, jawaban akhir yang benar tidak menggantikan bukti proses yang menjadi konstruk.
+
+### 22.4 Validitas visual dan representasi
+
+Jika jawaban bergantung pada visual, auditor harus memeriksa file/aset aktual bila tersedia. Spesifikasi visual dalam blueprint bukan bukti bahwa aset final sudah benar atau sudah diproduksi.
+
+Periksa whole/unit yang dibandingkan, jumlah bagian, kesetaraan bagian, arsiran, label, skala, orientasi, proporsi, elemen dekoratif, alternatif teks/aksesibilitas, dan mapping Asset ID ke prompt/item.
+
+Jika aset belum ada, catat ASSET NOT PRODUCED atau NOT VERIFIED; jangan memberi PASS pada akurasi visual aktual. Hal tersebut dapat tetap non-blocking bagi approval dokumen bila spesifikasi blueprint memadai dan aturan acceptance menyatakannya sebagai tahap produksi terpisah.
+
+### 22.5 Novelty, independensi bukti, dan variasi retest
+
+Bandingkan isi item, bukan hanya ID atau angka. Buat pasangan/kelompok perbandingan untuk worked example → checkpoint, checkpoint → Gerbang PASS, Gerbang PASS → final, final → retest, pengajaran/prasyarat → item mastery, serta item mastery → transfer.
+
+Untuk setiap pasangan, nyatakan apakah pengulangan adalah scaffolding yang disengaja, latihan prosedur, atau kebocoran bukti. Retest harus menggunakan item baru yang menguji skill sama dengan tuntutan sebanding. Transfer harus menuntut penerapan bermakna pada konteks/representasi/struktur baru. Jangan menyatakan novelty lulus hanya karena ID, angka, atau redaksi berbeda.
+
+### 22.6 Status temuan, closure, dan owner waiver
+
+Gunakan status berikut secara konsisten:
+
+| Status | Makna dan bukti minimum |
+|---|---|
+| OPEN | Temuan belum ditangani atau acceptance criteria belum dipenuhi. |
+| AUTHOR-ADDRESSED | Penulis telah melakukan perubahan; belum berarti temuan diverifikasi pihak lain. |
+| INDEPENDENTLY-CLOSED | Auditor independen memeriksa commit/artefak baru dan menerima acceptance criteria. |
+| OWNER-ACCEPTED | Pemilik secara eksplisit menerima risiko/penyimpangan yang dijelaskan; bukan bukti bahwa masalah teknis telah diperbaiki. |
+| OWNER-WAIVED | Pemilik secara eksplisit membebaskan objek/versi tertentu dari suatu gerbang review/pengujian; ruang lingkup, alasan, tanggal, dan dampak harus dicatat. |
+| NOT-APPLICABLE | Kriteria tidak relevan, disertai alasan spesifik. |
+
+Aturan wajib:
+1. AUTHOR-ADDRESSED tidak otomatis menjadi INDEPENDENTLY-CLOSED.
+2. OWNER-ACCEPTED dan OWNER-WAIVED bukan sinonim PASS dan tidak boleh ditampilkan sebagai verifikasi independen.
+3. Waiver harus menyebut pemilik pemberi keputusan, tanggal, objek, versi/commit, gerbang yang diwaive, alasan bila tersedia, batas cakupan, dan dampak terhadap klaim.
+4. Waiver untuk satu blueprint/versi tidak berlaku otomatis untuk master blueprint, bab lain, atau versi baru.
+5. Bila waiver diberikan untuk re-audit independen, tulis verdict audit internal secara terpisah dan nyatakan NOT INDEPENDENTLY VERIFIED.
+6. Waiver tidak boleh menyembunyikan temuan yang belum terselesaikan, bukti yang belum tersedia, atau risiko yang masih berlaku.
+7. Jangan menyatakan INDEPENDENTLY-CLOSED jika pemeriksaan independen tidak terjadi. Jangan menyatakan keseluruhan blueprint PASS hanya karena pemilik memberi waiver; jelaskan dasar audit internal dan residual risk.
+8. Approval pemilik merupakan keputusan governance terpisah. Catat status approval, tanggal, objek/versi, cakupan yang disetujui, dan batas yang tidak ikut disetujui.
+
+### 22.7 Approval dokumen versus otorisasi produksi
+
+Setiap laporan dan blueprint wajib memisahkan gerbang berikut:
+1. Content/material approval: persetujuan naskah atau materi sumber.
+2. Blueprint/design approval: persetujuan spesifikasi pedagogis, asesmen, sesi, item, dan kontrak konten.
+3. Production authorization: izin membuat aset final, HTML, video, H5P, atau artefak turunan.
+4. Production QA: pemeriksaan hasil produksi aktual terhadap blueprint.
+5. Runtime/integration acceptance: pengujian integrasi dan perilaku di LMS.
+6. Empirical validation: uji guru/murid, pilot, kalibrasi timing, dan evaluasi efektivitas.
+
+Approval pada satu gerbang tidak otomatis mengesahkan gerbang berikutnya. Blueprint yang disetujui tidak membuktikan aset telah diproduksi, runtime berfungsi, atau pembelajaran efektif. Jika produksi masih terkunci, nyatakan eksplisit dan jangan mulai membuat artefak produksi.
+
+### 22.8 Contoh penerapan keputusan SD-01 v2.2
+
+Catat kasus berikut sebagai preseden terbatas, bukan kebijakan waiver global:
+- Objek: Blueprint SD-01 Pecahan Senilai v2.2.
+- Keputusan pemilik: re-audit independen fresh-room dilewati atas instruksi eksplisit pemilik pada 2 Januari 2027.
+- Status audit: PASS — AUDIT INTERNAL PENULIS; bukan verdict independen.
+- Status waiver: OWNER-WAIVED untuk re-audit independen SD-01 v2.2 saja.
+- Status approval: APPROVED oleh pemilik pada 2 Januari 2027 sebagai dokumen desain.
+- Batas: aset final V01–V10 belum diproduksi; runtime, aksesibilitas, pilot, kalibrasi empiris, dan efektivitas belum diuji. Approval desain tidak memberi izin produksi/deployment.
+- Preseden ini tidak mengubah gerbang review Master Blueprint Matematika atau blueprint bab lain.
+
+### 22.9 Checklist acceptance hasil SD-01
+
+Sebelum menutup audit blueprint Matematika, auditor harus memastikan:
+- [ ] seluruh item aktual tercatat individual; jumlah harus dihitung dari artefak, bukan disalin dari klaim;
+- [ ] tidak ada duplicate item ID dan struktur register konsisten;
+- [ ] prompt, stimulus, opsi, key, scoring, feedback, error code, dan traceability diperiksa silang;
+- [ ] semua MCMA memiliki instruksi multi-select eksplisit dan exact-set key/scoring yang tidak ambigu;
+- [ ] jawaban ekuivalen dan normalisasi input ditentukan per item, bukan diasumsikan global;
+- [ ] bentuk respons mandiri dapat dinilai otomatis; uraian bebas tidak menjadi gate wajib tanpa guru;
+- [ ] visual aktual diperiksa jika tersedia; visual yang belum diproduksi ditandai belum diverifikasi;
+- [ ] novelty dan independensi bukti diuji lintas fungsi item;
+- [ ] semua temuan mempunyai status, severity, disposition, acceptance criteria, dan bukti closure;
+- [ ] waiver dan owner acceptance dicatat dengan ruang lingkup terbatas dan tidak disamakan dengan independent closure;
+- [ ] approval desain dipisahkan dari otorisasi produksi, QA, runtime, dan validasi empiris;
+- [ ] residual risk dan pekerjaan downstream tetap terlihat.
+
+## 23. Change log
 
 - **v1.5 — 2 Januari 2027:** menghapus review ahli Matematika sebagai persyaratan acceptance/closure; membedakan re-audit independen fresh-room dan approval pemilik dari review ahli; memperjelas bahwa pilot, kalibrasi, runtime, aksesibilitas, dan produksi aset merupakan pemeriksaan/tahap terpisah dan tidak otomatis menjadi blocker kelengkapan dokumen; mengganti status `PENDING_EXPERT_REVIEW` menjadi `NOT_INDEPENDENTLY_REVIEWED`.
 - **v1.6 — 2 Januari 2027:** menyelaraskan checklist audit SP2 dengan kontrak SD-01 terkini: faktor/pembagi 2–5, prompt dan evidence Cycle A/B, serta pengecekan silang prompt–kunci–rubrik–traceability; review ahli tetap bukan gerbang acceptance.
+- **v1.7 — 2 Januari 2027:** menambahkan kontrol acceptance hasil SD-01 v2.2: rekonsiliasi item end-to-end, MCMA exact-set, normalisasi input/jawaban ekuivalen, validasi visual, novelty lintas fungsi item, status closure/owner waiver, pemisahan approval desain dari otorisasi produksi, serta preseden waiver yang terbatas hanya untuk SD-01 v2.2.
