@@ -142,6 +142,11 @@ Pastikan S00 wajib untuk semua murid, berupa tepat satu HTML mandiri khusus diag
 - [ ] Semua loop mempunyai batas, terminal state, dan fallback eksplisit.
 - [ ] HTML mengirim evidence; LMS menentukan routing lintas sesi dan mastery.
 - [ ] Kriteria keputusan ditetapkan per skill; tidak ada ambang persentase universal.
+- [ ] Pemetaan enam tahap pedagogis ke S00/SP/S01/S02-A/S02-B/S-FINAL jelas; Pahami adalah orientasi/pengaktifan sebelum S00, S00 adalah diagnosis, dan Gerbang PASS readiness adalah keputusan setelah evidence prasyarat terkumpul.
+- [ ] GAP_CONFIRMED hanya ditetapkan dari evidence valid, dapat ditafsirkan, cukup dan saling menguatkan per Skill ID; satu respons ambigu tidak otomatis membuktikan miskonsepsi.
+- [ ] BLANK, INVALID, PARTIAL, INCOMPLETE, EVIDENCE_INSUFFICIENT, dan bukti yang saling bertentangan diperlakukan terpisah; kondisi tidak pasti menuju NEEDS_REVIEW/probe alternatif.
+- [ ] Kegagalan berulang menghentikan loop identik dan menyediakan jalur alternatif serta terminal learner-facing; LMS tetap bertanggung jawab atas state, unlock, notifikasi dan eskalasi.
+
 
 ## 6. Gate D — konsep, representasi, dan prosedur
 
@@ -562,7 +567,7 @@ Periksa sekurang-kurangnya:
 
 Aturan pengisian:
 1. N/A hanya boleh dipakai dengan alasan spesifik; jangan mengosongkan field wajib.
-2. `not_calibrated` bukan nilai waktu numerik dan tidak boleh dipresentasikan sebagai target yang telah ditetapkan.
+2. `not_calibrated` bukan nilai waktu numerik dan tidak boleh dipresentasikan sebagai target yang telah ditetapkan. Nilai enum item_difficulty yang disimpan harus lowercase `not_calibrated`; jangan menggantinya dengan `NOT_CALIBRATED`. Field `calibration_status` terpisah dan harus memakai enum persis dari acuan TKA, misalnya `reviewed_not_piloted` tidak sama dengan `piloted`.
 3. Jika angka target belum memiliki dasar, jangan mengarang angka untuk menutup kolom. Tandai belum dikalibrasi dan nyatakan sebagai pekerjaan terbuka sebelum timed practice/approval yang mensyaratkannya.
 4. Draft, pending, atau not_reviewed adalah status, bukan bukti bahwa isi field sudah valid.
 5. Kelengkapan register tidak sama dengan validitas item; auditor tetap harus memeriksa kunci, rubrik, konstruk, dan provenance.
