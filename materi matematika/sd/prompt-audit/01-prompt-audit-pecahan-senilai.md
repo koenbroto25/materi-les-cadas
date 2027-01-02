@@ -125,3 +125,6 @@ Gunakan soal sama: “Buat pecahan senilai dengan 1/3 yang penyebutnya 6” atau
 
 - **v1.1 — 2 Januari 2027:** memperjelas bahwa prompt ini mengaudit naskah materi, bukan blueprint teknis; menetapkan rujukan audit blueprint ke `ai-audit-reference-mat.md` v1.6; menghapus kemungkinan penggunaan review ahli Matematika sebagai blocker; memisahkan re-audit independen, approval pemilik, dan tahap produksi/validasi downstream.
 - **v1.2 — 2 Januari 2027:** memperbarui dua rujukan ke `ai-audit-reference-mat.md` v1.6 setelah standar audit matematika dinaikkan ke versi tersebut (NF-03).
+
+## Sinkronisasi standar 2 Januari 2027
+Prompt ini wajib dijalankan bersama [PROMPT-AUDIT-SYNC-ADDENDUM-2027-01-02.md](../../../PROMPT-AUDIT-SYNC-ADDENDUM-2027-01-02.md). Jika ada teks lama yang bertentangan, addendum dan Master Blueprint Matematika v2.0 berlaku. Rujukan ini tidak menyatakan prompt atau materi target telah diaudit ulang.
