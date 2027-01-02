@@ -229,6 +229,8 @@ Fase wajib A1–A5:
 - A4 variasi dan transfer;
 - A5 validasi presisi memakai item baru.
 
+Untuk setiap fase, periksa keberadaan tujuan, Skill ID, set item/varian, instruksi siswa, urutan aktivitas, bantuan/hint, feedback, evidence, exit criteria, dan aturan remediasi. A5 wajib memakai item baru yang tidak pernah digunakan sebagai bukti formatif sebelumnya. Delapan item S02-01–S02-08 dalam blueprint SD-01 v2.4 adalah bank latihan inti yang dipetakan ke S02-A; jangan otomatis menganggap delapan item itu telah mencakup seluruh fase A1–A5 atau telah menjadi validasi A5. Periksa crosswalk item ke fase yang benar dan identifikasi fase yang belum memiliki konten/item/evidence memadai.
+
 Kelulusan harus menilai **presisi teknik/proses dan presisi jawaban secara bersamaan** per Skill ID. Kecepatan bukan kriteria lulus S02-A. Setiap fase memiliki tujuan, item, feedback, error code, evidence, exit criteria, dan remediasi yang dapat ditelusuri.
 
 ### S02-B — kecepatan dan manajemen waktu
@@ -237,6 +239,8 @@ S02-B wajib tersedia pada setiap bab Matematika, tetapi hanya dibuka setelah S02
 - B1 kelancaran dengan tekanan waktu minimal/tanpa timer ketat;
 - B2 benchmark waktu per item setelah target direview dan dikalibrasi;
 - B3 latihan campuran/simulasi paket berbatas waktu dan manajemen alokasi.
+
+Periksa bahwa S02-B benar-benar merupakan paket/fase konten terpisah dari S02-A dan tidak sekadar satu tombol timer setelah latihan presisi. Verifikasi bank item/paket, Skill ID, kategori kesulitan, target waktu per item, aturan membaca/mulai/berhenti timer, akurasi dan presisi proses yang dipantau, strategi alokasi waktu, serta kriteria exit tiap fase. B2/B3 tidak boleh memakai target numerik yang belum ditetapkan dan dikalibrasi. Bila target belum tersedia, aktivitas waktu harus berstatus observasi non-penilaian; jangan mengarang target.
 
 Akurasi, presisi proses, jawaban, dan waktu harus dipantau terpisah. Kecepatan tanpa presisi bukan keberhasilan.
 
@@ -617,7 +621,7 @@ Periksa secara khusus:
 - semua Skill ID, prerequisite, item, rubrik, error code, retest, transfer, dan Asset ID pada blueprint;
 - batas materi sumber dan cakupan TKA SD.
 
-Periksa seluruh 84 baris matriks yang tercantum pada blueprint v2.4 sebagai baseline awal, tetapi gunakan jumlah/ID aktual bila dokumen berubah. Jumlah 84 saja bukan bukti integritas; cocokkan satu per satu dengan prompt dan sumber spesifikasi.
+Periksa seluruh 84 baris matriks yang tercantum pada blueprint v2.4 sebagai baseline awal, tetapi gunakan jumlah/ID aktual bila dokumen berubah. Jumlah 84 saja bukan bukti integritas; cocokkan satu per satu dengan prompt dan sumber spesifikasi. Cocokkan juga setiap item latihan S02-A terhadap fase A1–A5 dan setiap item/paket S02-B terhadap B1–B3. Bila bank latihan, mapping Skill ID, target waktu, atau evidence pada suatu fase belum disediakan, catat temuan spesifik; jangan menyatakan S02-A/S02-B lengkap hanya karena label sesi dan flowchart tersedia.
 
 ---
 
