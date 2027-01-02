@@ -53,3 +53,6 @@ Identitas/cakupan; peta sumber; kelengkapan; definisi/notasi; prosedur; prasyara
 
 ## Gerbang
 Jangan ubah HTML, buat branch lain, H5P, deploy, atau provisioning cloud. Fetch ulang target dan prompt dari main; audit 6 contoh, 18 latihan/kunci, 4 transfer; catat pada §30.60 acuan utama.
+
+## Sinkronisasi standar 2 Januari 2027
+Prompt ini wajib dijalankan bersama [PROMPT-AUDIT-SYNC-ADDENDUM-2027-01-02.md](../../../PROMPT-AUDIT-SYNC-ADDENDUM-2027-01-02.md). Jika ada teks lama yang bertentangan, addendum dan Master Blueprint Matematika v2.0 berlaku. Rujukan ini tidak menyatakan prompt atau materi target telah diaudit ulang.
