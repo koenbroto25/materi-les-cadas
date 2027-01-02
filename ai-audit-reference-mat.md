@@ -1,6 +1,6 @@
 # AI AUDIT REFERENCE — BLUEPRINT MATEMATIKA LES CADAS
 
-- **Status:** REVISED — protokol audit teknis khusus Matematika v2.0; diselaraskan dengan master universal dan master domain. Status approval pemilik dan verifikasi independen wajib dibaca terpisah.
+- **Status:** REVISED — protokol audit teknis khusus Matematika v2.1; diselaraskan dengan master universal dan master domain. Status approval pemilik dan verifikasi independen wajib dibaca terpisah.
 - **Versi:** 2.1
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** audit terhadap `master-blueprint-mat.md` dan seluruh blueprint bab Matematika Les Cadas.
