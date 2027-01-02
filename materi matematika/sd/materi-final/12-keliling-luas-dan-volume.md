@@ -260,7 +260,7 @@ Semua butir adalah **simulasi Les Cadas**, bukan soal resmi TKA. Semua ukuran ya
 | Jumlah bagian gabungan | Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa. | — | Soal cerita satu–dua langkah | Gabungan ≤ 3 bagian; maksimal satu irisan atau satu rongga per soal | Rongga bertingkat; beberapa irisan | Sesuai beban kognitif jenjang; keputusan desain |
 | Satuan dan konversi | Hubungan antar-satuan panjang/volume tercantum sebagai kompetensi terpisah pada elemen Pengukuran | Portal (baris satuan baku) | Fase B–C: satuan baku bertahap | cm dan m; cm² dan m²; cm³ dan L (1 L=1.000 cm³) | Konversi faktor kuadrat/kubik antar-satuan panjang | Konversi lengkap diajarkan di bab 2.3–2.4; bab ini fokus pembedaan satuan |
 | Representasi | Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa. | — | CP menekankan representasi berganda | Semua soal dapat dijawab dari ukuran yang tertulis lengkap pada teks; gambar opsional | Stimulus gambar susunan kubus (bab 2.2) | Tidak ada soal bergantung pada gambar yang tidak tersedia |
-| Target waktu per butir | Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa. | — | — | Tidak dipakai sebagai standar pada naskah | — | Angka waktu pada dokumen induk berstatus hipotesis simulasi internal |
+| Target waktu per butir | Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa. | — | — | Tidak dipakai sebagai standar pada naskah | — | Benchmark item 60/90/120 detik adalah target editorial internal awal, bukan standar resmi TKA; 2,5 menit adalah rata-rata agregat profil TKA 2026 (75 menit/30 butir), bukan target atau batas per item. |
 
 ## 14. GERBANG PASS
 Target desain tercapai jika murid dapat:
