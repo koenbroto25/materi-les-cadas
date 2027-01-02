@@ -28,7 +28,7 @@ Urutan otoritas: ketentuan resmi kurikulum/asesmen dan sumber normatif tetap men
 
 Blueprint bab harus menjadi spesifikasi operasional tunggal untuk bab tersebut. Jangan membuat artefak turunan sebelum blueprint mendapat approval eksplisit sesuai gerbang pada master universal.
 
-**Wajib:** semua bab Matematika memiliki S00 pretest diagnostik, materi dan latihan prasyarat yang lengkap, S01 pengalaman belajar inti (HTML atau video pembelajaran dengan H5P Interactive Video sesuai keputusan blueprint bab), penerapan Three-Step yang sesuai jenis soal, S02-A penguasaan presisi teknik dan jawaban melalui fase latihan bertahap, S02-B latihan kecepatan dan manajemen waktu dengan pemeliharaan presisi, latihan bertingkat, Gerbang PASS, Tiga Langkah Cepat, dan transfer. Seluruh materi/latihan prasyarat, S02-A, dan S02-B wajib tersedia di repository; LMS menentukan apakah/kapan ditampilkan. Bentuk serta kedalaman setiap komponen harus disesuaikan dengan kompetensi bab; jangan menambahkan soal/teknik di luar cakupan sumber.
+**Wajib:** semua bab Matematika memiliki S00 pretest diagnostik, materi dan latihan prasyarat yang lengkap, S01 pengalaman belajar inti dalam satu Full HTML utuh; video dan H5P Interactive Video dapat menjadi komponen di dalam sesi tersebut, penerapan Three-Step yang sesuai jenis soal, S02-A penguasaan presisi teknik dan jawaban melalui fase latihan bertahap, S02-B latihan kecepatan dan manajemen waktu dengan pemeliharaan presisi, latihan bertingkat, Gerbang PASS, Tiga Langkah Cepat, dan transfer. Seluruh materi/latihan prasyarat, S02-A, dan S02-B wajib tersedia di repository; LMS menentukan apakah/kapan ditampilkan. Bentuk serta kedalaman setiap komponen harus disesuaikan dengan kompetensi bab; jangan menambahkan soal/teknik di luar cakupan sumber.
 
 ## 2. Model kompetensi Matematika
 
@@ -494,9 +494,9 @@ source/profile → topic/subtopic → Skill ID → cognitive_level → item_form
 
 Jika stimulus visual dipakai, catat asset_id, jenis visual, sumber atau brief; data/relasi yang harus dibaca; spesifikasi akurasi dan label; ukuran/resolusi dan keterbacaan; alt text/deskripsi aksesibel; item dan Skill ID yang memakai aset; serta status produksi dan QA aktual. Catat review subject-matter bila dilakukan, tetapi review ahli Matematika bukan persyaratan acceptance atau blocker.
 
-## 14. Kartu spesifikasi bab — 13 komponen
+## 14. Kartu spesifikasi bab — 14 komponen
 
-Setiap blueprint Matematika wajib memiliki 12 kartu/komponen berikut:
+Setiap blueprint Matematika wajib memiliki 14 kartu/komponen berikut:
 
 1. **Identity & source:** Material ID, jenjang/fase, judul, sumber, versi, batas cakupan.
 2. **Outcome map:** tujuan, kompetensi, Skill ID, indikator.
@@ -562,6 +562,7 @@ Blueprint belum siap diajukan approval bila:
 
 ### 16.1 Riwayat versi
 
+- **v1.9 — 2 Januari 2027:** menyelaraskan kontrak S01 dengan Full HTML inti universal; memperbaiki jumlah kartu spesifikasi menjadi 14; memperjelas landasan Three-Step dan disambiguasi Gerbang PASS; menambahkan standar mutu distraktor PG.
 - **v1.8 — 2 Januari 2027:** mengoreksi pembagian fungsi S02. S02-A kini menjadi jalur penguasaan presisi teknik dan jawaban melalui fase A1 diagnosis, A2 latihan terbimbing, A3 latihan mandiri, A4 variasi/transfer, dan A5 validasi presisi; kelulusan memerlukan presisi teknik/proses dan jawaban sekaligus, tanpa target kecepatan. S02-B kini khusus peningkatan kecepatan dan manajemen waktu melalui B1 kelancaran, B2 benchmark waktu terkalibrasi, dan B3 simulasi paket. Presisi dipantau sebagai guardrail; bila turun, siswa dikembalikan ke fase S02-A yang relevan dan harus lulus validasi ulang sebelum kembali ke S02-B. Perubahan v1.8 belum dinyatakan independently reviewed.
 - **v1.7 — 2 Januari 2027:** memecah S02 menjadi S02-A (penguasaan Three-Step dengan presisi teknik dan jawaban, tanpa menjadikan kecepatan sebagai tujuan utama) dan S02-B (latihan mandiri khusus presisi teknik, jawaban, dan waktu). Menetapkan urutan unlock S02-B setelah bukti penguasaan dasar S02-A, serta mengoperasionalkan rata-rata 150 detik/butir sebagai acuan agregat paket TKA 2026, bukan hard limit per item. Perubahan v1.7 belum dinyatakan independently reviewed.
 - **v1.6 — 2 Januari 2027:** mencatat approval pemilik atas standar desain Matematika v1.5 dan memperluas standar menjadi kompetensi performa berbatas waktu: progresi akurasi → kelancaran → benchmark → timed practice/paket, pengelolaan waktu, pemeriksaan ulang, pemisahan metrik akurasi/proses/waktu, serta DoD dan kartu spesifikasi khusus. Memperjelas urutan baca agar `acuan-tka-mat.md` menjadi referensi wajib eksplisit. Perubahan v1.6 belum dinyatakan independently reviewed.
