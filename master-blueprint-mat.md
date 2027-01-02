@@ -1,7 +1,7 @@
 # MASTER BLUEPRINT MATEMATIKA — LES CADAS
 
-- **Status:** OWNER-APPROVED DESIGN STANDARD — v1.6; approval pemilik berlaku untuk standar desain Matematika. Revisi v1.6 menambahkan kompetensi performa berbatas waktu dan memperjelas penggunaan protokol TKA; revisi ini tetap memerlukan review/re-audit atas perubahan sebelum dinyatakan terverifikasi independen. Tidak membuka produksi artefak.
-- **Versi:** 1.6
+- **Status:** OWNER-APPROVED DESIGN STANDARD — v1.7; approval pemilik berlaku untuk standar desain Matematika v1.5. Revisi v1.6–v1.7 menambahkan kompetensi performa berbatas waktu dan memisahkan S02 menjadi penguasaan Three-Step (S02-A) serta latihan mandiri presisi (S02-B). Perubahan revisi tetap memerlukan review/re-audit sebelum dinyatakan terverifikasi independen. Tidak membuka produksi artefak.
+- **Versi:** 1.7
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** seluruh jenjang, fase, bab, dan paket Matematika Les Cadas.
 - **Dokumen induk universal:** `master-blueprint.md`.
@@ -28,7 +28,7 @@ Urutan otoritas: ketentuan resmi kurikulum/asesmen dan sumber normatif tetap men
 
 Blueprint bab harus menjadi spesifikasi operasional tunggal untuk bab tersebut. Jangan membuat artefak turunan sebelum blueprint mendapat approval eksplisit sesuai gerbang pada master universal.
 
-**Wajib:** semua bab Matematika memiliki S00 pretest diagnostik, materi dan latihan prasyarat yang lengkap, S01 pengalaman belajar inti (HTML atau video pembelajaran dengan H5P Interactive Video sesuai keputusan blueprint bab), penerapan Three-Step yang sesuai jenis soal, S02 latihan mandiri, latihan bertingkat, Gerbang PASS, Tiga Langkah Cepat, dan transfer. Seluruh materi/latihan prasyarat dan S02 wajib tersedia di repository; LMS menentukan apakah/kapan ditampilkan. Bentuk serta kedalaman setiap komponen harus disesuaikan dengan kompetensi bab; jangan menambahkan soal/teknik di luar cakupan sumber.
+**Wajib:** semua bab Matematika memiliki S00 pretest diagnostik, materi dan latihan prasyarat yang lengkap, S01 pengalaman belajar inti (HTML atau video pembelajaran dengan H5P Interactive Video sesuai keputusan blueprint bab), penerapan Three-Step yang sesuai jenis soal, S02-A penguasaan Three-Step, S02-B latihan mandiri presisi teknik/jawaban/waktu, latihan bertingkat, Gerbang PASS, Tiga Langkah Cepat, dan transfer. Seluruh materi/latihan prasyarat, S02-A, dan S02-B wajib tersedia di repository; LMS menentukan apakah/kapan ditampilkan. Bentuk serta kedalaman setiap komponen harus disesuaikan dengan kompetensi bab; jangan menambahkan soal/teknik di luar cakupan sumber.
 
 ## 2. Model kompetensi Matematika
 
@@ -300,7 +300,8 @@ Peta sesi setiap bab wajib ditulis sebagai kontrak implementasi, bukan hanya daf
 | SP1 | Penguatan prasyarat konseptual/notasi yang dipilih dari gap S00 | 1 HTML mandiri untuk sesi SP1 | Kondisional |
 | SP2 | Penguatan prasyarat prosedural/operasi dasar yang dipilih dari gap S00 | 1 HTML mandiri untuk sesi SP2 | Kondisional |
 | S01 | Pengalaman belajar inti setelah kesiapan dan materi prasyarat; dapat berupa HTML atau video dengan H5P Interactive Video sesuai blueprint bab | Artefak lengkap yang memuat penjelasan, contoh, latihan terbimbing, dan feedback | Wajib tersedia di repository; pemunculan/routing ditentukan LMS |
-| S02 | Latihan mandiri setelah pembelajaran inti | Paket latihan per Skill ID, HTML native dan/atau H5P | Wajib dibuat dan tersedia di repository; LMS menentukan apakah/kapan ditampilkan |
+| S02-A | Penguasaan materi dan penerapan Three-Step (SIAPKAN → KERJAKAN → SELESAIKAN) sampai akurasi teknik, proses, dan jawaban memenuhi kriteria penguasaan dasar per Skill ID; bukan sesi drilling kecepatan | Paket belajar/latihan penguasaan per Skill ID, HTML native dan/atau H5P | Wajib; tersedia untuk semua murid setelah S01 |
+| S02-B | Latihan mandiri khusus untuk meningkatkan dan membuktikan presisi teknik, ketepatan jawaban, konsistensi proses, kelancaran, serta pengelolaan waktu pada item baru; latihan bertahap dari tanpa timer ke benchmark dan timed practice | Paket latihan mandiri terpisah per Skill ID/kelompok skill, HTML native dan/atau H5P, dengan item baru dan metrik akurasi/proses/waktu terpisah | Wajib; tersedia untuk semua murid setelah S02-A memenuhi kriteria penguasaan dasar; LMS menentukan unlock/routing |
 | S-FINAL | Asesmen akhir bab termasuk segmen transfer yang ditetapkan | Sesi asesmen tersendiri | Wajib semua murid |
 | S-REMED | Dukungan terarah untuk skill/error code yang belum terpenuhi | Artefak/aktivitas sesuai gap | Kondisional |
 | S-RETEST | Asesmen paralel atas skill yang diremediasi | Sesi asesmen tersendiri atau bagian terkontrol S-REMED | Kondisional |
@@ -310,7 +311,7 @@ Peta sesi setiap bab wajib ditulis sebagai kontrak implementasi, bukan hanya daf
 2. S00 mengirim respons/evidence; LMS menghitung profil kesiapan dan memilih routing. HTML S00 tidak memutuskan jalur bab.
 3. SP1 dan SP2 masing-masing merupakan materi prasyarat mandiri yang wajib lengkap dan tersedia di repository, termasuk penjelasan, worked examples, latihan, feedback, dan retest. LMS yang menentukan apakah/kapan gap terkait ditampilkan; keduanya tidak boleh digabung otomatis menjadi satu prasyarat universal.
 4. S01 adalah satu pengalaman belajar inti yang wajib untuk semua murid; dapat berupa satu HTML utuh atau video penjelasan dengan latihan terbimbing di H5P Interactive Video sesuai blueprint bab. Welcome/orientasi merupakan scene/segmen internal, bukan artefak/session terpisah.
-5. Scene/segmen internal S01 tidak diberi Session ID baru dan tidak menjadi file terpisah kecuali perubahan blueprint disetujui secara eksplisit. S02 latihan mandiri wajib tersedia sebagai paket konten lengkap di repository.
+5. Scene/segmen internal S01 tidak diberi Session ID baru dan tidak menjadi file terpisah kecuali perubahan blueprint disetujui secara eksplisit. S02-A dan S02-B adalah dua sesi/paket konten mandiri yang berbeda dan wajib tersedia lengkap di repository; S02-B tidak boleh dilebur ke S02-A atau hanya menjadi timer di akhir S02-A.
 6. Setelah sesi prasyarat, LMS mengevaluasi evidence baru. S01 dibuka setelah prasyarat kritis terpenuhi atau setelah NEEDS_REVIEW ditangani sesuai kebijakan bab; tidak ada retry identik tanpa batas.
 7. Semua sesi mandiri harus memiliki flowchart sendiri dan kontrak input/output yang eksplisit.
 
@@ -476,9 +477,10 @@ Setiap blueprint bab wajib menyediakan TKA-style item coverage matrix yang menca
 Minimal desain:
 - Latihan bertahap: memperkenalkan bentuk item TKA-like yang sesuai materi, dengan scaffold yang kemudian dikurangi.
 - Latihan campuran: menggabungkan format dan stimulus berbeda agar siswa tidak hanya mengenali satu pola.
-- Latihan mandiri tanpa timer: memeriksa akurasi, strategi, dan ketuntasan skill tanpa tekanan waktu.
-- Latihan kelancaran/benchmark waktu: berisi item baru dengan target waktu yang sesuai dan berstatus kalibrasi jelas; hasil dibaca sebagai feedback, bukan auto-fail.
-- Latihan campuran/timed practice: melatih pemilihan strategi, pengelolaan waktu antaritem, keputusan melanjutkan/menandai/melewati item bila relevan, dan pemeriksaan ulang. Pisahkan metrik akurasi, proses, dan waktu.
+- **S02-A — penguasaan Three-Step:** latihan mandiri tanpa tekanan timer untuk memastikan siswa dapat memilih dan menjalankan SIAPKAN → KERJAKAN → SELESAIKAN secara benar, menjaga ketepatan prosedur, menunjukkan pemeriksaan yang relevan, dan menghasilkan jawaban akhir yang tepat. Gunakan item baru dan kriteria penguasaan dasar §7; sesi ini bukan sesi mengejar kecepatan.
+- **S02-B — presisi mandiri:** sesi terpisah setelah S02-A memenuhi kriteria dasar. Mulai dengan set tanpa timer/tekanan untuk menstabilkan teknik dan jawaban, lanjutkan ke benchmark waktu, lalu timed practice dan set campuran. Gunakan item baru; ukur dan laporkan akurasi, kualitas proses/teknik, ketepatan jawaban, dan waktu secara terpisah. Siswa berlatih mengalokasikan waktu, memutuskan lanjut/menandai/melewati item bila format memungkinkan, serta memeriksa ulang.
+- **Acuan waktu TKA 2026:** 75 menit untuk 30 butir menghasilkan rata-rata aritmetis 2,5 menit/butir (150 detik) pada tingkat paket. Ini bukan batas maksimal, target wajib, atau hard limit untuk setiap item; distribusi waktu antaritem tidak ditetapkan oleh angka rata-rata tersebut. Latihan S02-B harus melatih ritme dan alokasi waktu paket, termasuk memberi waktu lebih pada item yang menuntut lebih banyak dan menghemat waktu pada item yang lebih sederhana. Gunakan target item internal 60/90/120 detik hanya sebagai benchmark editorial awal sesuai status kalibrasi, bukan sebagai ketentuan resmi TKA atau auto-fail.
+- **Kriteria kemajuan S02-B:** peningkatan waktu hanya dianggap kemajuan jika akurasi, teknik/proses, dan ketepatan jawaban tetap memenuhi kriteria. Hasil lebih cepat dengan kesalahan lebih banyak bukan peningkatan performa.
 - Ujian akhir bab: memuat sampel representatif dari submateri/skill inti, bentuk item relevan, ragam stimulus yang sesuai, serta kondisi waktu yang dinyatakan. Bila menggunakan timer, jelaskan konstruk performa berbatas waktu yang hendak diamati; jangan mengubahnya menjadi satu-satunya ukuran mastery konsep. Jangan menjadikan ujian akhir seluruhnya soal cerita bila konstruk bab memerlukan diagram, tabel, grafik, gambar, atau simbol.
 - Transfer: sekurang-kurangnya sebagian item memakai konteks, representasi, atau cara penyajian yang belum identik dengan contoh.
 
@@ -491,7 +493,7 @@ source/profile → topic/subtopic → Skill ID → cognitive_level → item_form
 
 Jika stimulus visual dipakai, catat asset_id, jenis visual, sumber atau brief; data/relasi yang harus dibaca; spesifikasi akurasi dan label; ukuran/resolusi dan keterbacaan; alt text/deskripsi aksesibel; item dan Skill ID yang memakai aset; serta status produksi dan QA aktual. Catat review subject-matter bila dilakukan, tetapi review ahli Matematika bukan persyaratan acceptance atau blocker.
 
-## 14. Kartu spesifikasi bab — 12 komponen
+## 14. Kartu spesifikasi bab — 13 komponen
 
 Setiap blueprint Matematika wajib memiliki 12 kartu/komponen berikut:
 
@@ -508,6 +510,7 @@ Setiap blueprint Matematika wajib memiliki 12 kartu/komponen berikut:
 11. **Remediation & retest:** error-to-skill routing, parallel items, needs_review.
 12. **Content integration & QA contract:** flowchart pedagogis, kebutuhan evidence konten, aksesibilitas, spesifikasi H5P/HTML, versioning, dan acceptance konten. Detail runtime, event transport, API, storage, dan permission tetap milik repository LMS.
 13. **Timed Performance & Time Management:** kompetensi performa berbatas waktu yang relevan, prasyarat akurasi/penguasaan, progresi latihan tanpa timer → benchmark → timed practice/paket, target dan status kalibrasi per item, strategi alokasi waktu, metrik akurasi/proses/waktu yang terpisah, serta batas penggunaan timer.
+14. **S02-A/S02-B separation:** tujuan dan evidence penguasaan Three-Step pada S02-A; latihan presisi teknik, jawaban, dan waktu pada S02-B; syarat unlock; item baru; urutan tanpa timer → benchmark → timed practice; serta interpretasi metrik terpisah.
 
 ## 15. Definition of Done blueprint Matematika
 
@@ -536,6 +539,8 @@ Blueprint belum siap diajukan approval bila:
 - ragam stimulus (gambar, diagram, tabel, grafik, garis bilangan, geometri, simbol) yang relevan tidak dianalisis atau tidak memiliki aset yang diperlukan;
 - target waktu per item tidak ditetapkan untuk timed practice atau dipakai sebagai auto-fail saat pembelajaran;
 - kompetensi performa berbatas waktu yang relevan tidak dipetakan ke latihan bertahap, timed practice, atau asesmen paket;
+- S02 tidak dipisah menjadi S02-A untuk penguasaan Three-Step dan S02-B untuk latihan mandiri presisi teknik, jawaban, serta waktu;
+- S02-B tidak memiliki syarat masuk setelah bukti penguasaan dasar S02-A, item baru, progresi tanpa timer → benchmark → timed practice, dan metrik terpisah;
 - latihan timed tidak memisahkan akurasi, proses, dan waktu atau tidak memiliki aturan interpretasi hasil;
 - latihan campuran/paket tidak melatih keputusan alokasi waktu dan pemeriksaan ulang ketika konstruk tersebut relevan;
 - final test bab tidak memiliki coverage matrix untuk skill, cognitive level, format, stimulus, difficulty, waktu, dan evidence.
@@ -553,6 +558,7 @@ Blueprint belum siap diajukan approval bila:
 
 ### 16.1 Riwayat versi
 
+- **v1.7 — 2 Januari 2027:** memecah S02 menjadi S02-A (penguasaan Three-Step dengan presisi teknik dan jawaban, tanpa menjadikan kecepatan sebagai tujuan utama) dan S02-B (latihan mandiri khusus presisi teknik, jawaban, dan waktu). Menetapkan urutan unlock S02-B setelah bukti penguasaan dasar S02-A, serta mengoperasionalkan rata-rata 150 detik/butir sebagai acuan agregat paket TKA 2026, bukan hard limit per item. Perubahan v1.7 belum dinyatakan independently reviewed.
 - **v1.6 — 2 Januari 2027:** mencatat approval pemilik atas standar desain Matematika v1.5 dan memperluas standar menjadi kompetensi performa berbatas waktu: progresi akurasi → kelancaran → benchmark → timed practice/paket, pengelolaan waktu, pemeriksaan ulang, pemisahan metrik akurasi/proses/waktu, serta DoD dan kartu spesifikasi khusus. Memperjelas urutan baca agar `acuan-tka-mat.md` menjadi referensi wajib eksplisit. Perubahan v1.6 belum dinyatakan independently reviewed.
 - **v1.5 — 2 Januari 2027:** menutup/menangani temuan review F-01 sampai F-11 dan F-13: menyelaraskan urutan pedagogis dan makna Gerbang PASS, mendeterminiskan readiness/routing, mengoperasionalkan bukti proses otomatis, verifikasi kunci independen, scoring PGK kategori per item, novelty/lantai bukti, normalisasi lintas domain jawaban, batas LMS, serta kosakata timing/governance. F-12 ditangani pada Audit Reference Matematika v1.8.
 - **v1.4 — 2 Januari 2027:** revisi internal pasca-SD-01 v2.2; memperjelas urutan pedagogis induk, respons mandiri yang dapat dinilai otomatis, exact-set MCMA, normalisasi jawaban per item, evidence konten versus implementasi LMS, kontrol novelty/visual, serta pemisahan approval desain dari otorisasi produksi. Menunggu review independen pihak ketiga dan approval pemilik.
