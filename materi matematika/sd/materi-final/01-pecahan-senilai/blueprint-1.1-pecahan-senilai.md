@@ -780,8 +780,8 @@ Gerbang ini terpisah dari validasi penguasaan dasar. Delapan item READY-01A–RE
 |---|---|---|---|
 | FRAC-MEANING | READY-01A | READY-01B | Whole, partisi sama, pembilang dan penyebut benar pada dua model. |
 | EQUAL-WHOLE | READY-02A | READY-02B | Proporsi dibedakan dari kuantitas absolut pada dua konteks. |
-| EQUIV-VISUAL | READY-03A | READY-03B | Kesamaan arsiran pada whole identik dibuktikan dengan model/partisi. |
-| EQUIV-NUMBERLINE | READY-04A | READY-04B | Posisi dan label pecahan senilai benar pada dua garis berbeda. |
+| SD01-PRE-MULT | READY-03A | READY-03B | Fakta perkalian dan representasi kelompok benar pada dua item berbeda. |
+| SD01-PRE-DIV | READY-04A | READY-04B | Hasil pembagian dan cek balik benar pada dua item berbeda. |
 
 PASS readiness hanya jika kedua item setiap skill benar dan evidence interaksi lengkap. Tidak ada kompensasi antar-skill. Salah memicu SP1 terarah; BLANK/INVALID/interaksi tidak terekam berarti evidence tidak cukup dan perlu probe baru atau NEEDS_REVIEW.
 
