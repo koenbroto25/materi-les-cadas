@@ -1,7 +1,7 @@
 # AI AUDIT REFERENCE — BLUEPRINT MATEMATIKA LES CADAS
 
 - **Status:** REVISED — protokol operasional audit teknis khusus blueprint Matematika v1.8; direkonsiliasi terhadap review fresh-room 2 Januari 2027. Menunggu review/approval pemilik sebagai standar audit.
-- **Versi:** 1.9
+- **Versi:** 2.0
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** audit terhadap `master-blueprint-mat.md` dan seluruh blueprint bab Matematika Les Cadas.
 - **Dokumen pendamping wajib:** `master-blueprint.md`, `master-blueprint-mat.md`, `acuan-tka-mat.md`, `ai-audit-reference.md`, materi final bab, dan sumber resmi Matematika yang relevan.
@@ -36,7 +36,7 @@ Untuk setiap audit bab, catat:
 | Dokumen materi final | Isi, contoh, latihan, kunci, batas |
 | CP/TKA/sumber resmi | Validitas cakupan, fase, istilah, status berlaku |
 | Blueprint bab | Spesifikasi pengalaman belajar |
-| `MATHEMATICS_CONTENT_SCOPE.md` | Batas konten TKA, pedagogi, timing, dan approval |
+| `acuan-tka-mat.md` + §21 dokumen ini | Batas konten TKA, pedagogi, timing, dan provenance; `MATHEMATICS_CONTENT_SCOPE.md` tidak tersedia di repository dan bukan input wajib |
 | Blueprint/artefak yang sudah ada | Duplikasi, versi, konflik, provenance |
 
 Jika satu sumber penting tidak tersedia, tandai NOT VERIFIED atau NOT AUDITABLE sesuai dampaknya. Jangan mengisi gap dengan asumsi.
@@ -288,6 +288,8 @@ Berikan hasil PASS/FAIL/NOT VERIFIED untuk tiap komponen:
 10. Transfer & final assessment.
 11. Remediation & retest.
 12. Content integration and QA requirements.
+13. Timed Performance & Time Management.
+14. S02-A/S02-B separation.
 
 Komponen Question Detective dapat dinyatakan NOT APPLICABLE untuk subbagian yang murni simbolik, dengan alasan; jangan menghapus pemodelan dari bab yang memang memiliki soal konteks.
 
