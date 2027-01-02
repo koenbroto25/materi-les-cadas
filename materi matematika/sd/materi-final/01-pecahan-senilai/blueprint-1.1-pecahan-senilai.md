@@ -1,8 +1,8 @@
 # Blueprint Khusus — 1.1 Pecahan Senilai
 
-- **Versi:** 1.9 — penutupan NF-01–NF-03; pemetaan tematis GATE-01H, penyelarasan retest SIMPLIFY dengan prasyarat pembagian faktor 2–5, dan pembaruan referensi prompt audit.
+- **Versi:** 2.0 — standardisasi alasan matematis pada jalur belajar mandiri menjadi PGK Multiple Answer (MCMA); respons uraian bebas dibatasi untuk pembelajaran langsung bersama guru.
 - **Tanggal:** 2 Januari 2027.
-- **Status desain:** REVISED v1.9 — re-audit independen fresh-room atas v1.8 menghasilkan PASS WITH CONDITIONS; NF-01–NF-03 telah ditindaklanjuti pada v1.9 dan diverifikasi secara terarah oleh penulis sebagaimana dicatat di §15.4F. Approval pemilik tetap pending; blueprint belum berstatus APPROVED. Review ahli Matematika bukan persyaratan acceptance. Aset final belum diproduksi dan bukan blocker kelengkapan dokumen blueprint; produksi tetap terkunci.
+- **Status desain:** REVISED v2.0 — perubahan format respons dan aturan penilaian mandiri diterapkan di atas v1.9. Re-audit independen fresh-room yang tercatat tetap merujuk v1.8; perubahan v2.0 belum diaudit independen. Approval pemilik tetap pending; blueprint belum berstatus APPROVED. Review ahli Matematika bukan persyaratan acceptance. Aset final belum diproduksi dan bukan blocker kelengkapan dokumen blueprint; produksi tetap terkunci.
 - **Status produksi:** TERKUNCI. Dokumen ini bukan izin membuat HTML, H5P, video, aset final, atau melakukan deployment.
 - **Material ID:** SD-01.
 - **Jenjang:** SD/MI kelas 6; persiapan TKA Matematika.
@@ -56,14 +56,16 @@ Keduanya wajib menjadi item yang berbeda. Jangan menggunakan kunci “tidak dapa
 | Format | Status pada blueprint SD-01 | Alasan |
 |---|---|---|
 | Single choice / PG | Digunakan | Cocok untuk identifikasi nilai, pemilihan model, dan evaluasi klaim dengan distraktor terencana. |
-| Multiple select / PGK | N/A pada paket SD-01 saat ini | Tidak ada item yang menuntut pemilihan beberapa jawaban benar secara simultan; ini keputusan desain paket, bukan klaim format tersebut tidak ada dalam TKA. |
-| Complex category | N/A pada paket SD-01 saat ini | Belum ada item klasifikasi multi-kategori yang diperlukan untuk mengukur konstruk bab; tidak menyatakan format ini tidak resmi. |
-| Constructed response / isian / uraian | Digunakan sebagai latihan pedagogis dan evidence proses | Tidak diklaim sebagai replika format resmi TKA; digunakan untuk memeriksa langkah dan alasan yang tidak terlihat dari jawaban pilihan. |
+| Multiple select / PGK MCMA | Digunakan untuk alasan matematis pada jalur mandiri | Siswa memilih semua alasan/pernyataan yang benar; kunci berupa himpunan opsi yang benar dan dinilai otomatis. |
+| Complex category / PGK kategori | Opsional bila konstruk memerlukan klasifikasi per pernyataan | Setiap pernyataan memiliki label/kunci sendiri dan dapat dinilai otomatis; bukan pengganti MCMA bila siswa harus memilih semua alasan benar. |
+| Constructed response / uraian bebas | Hanya untuk pengajaran langsung bersama guru | Guru dapat meminta siswa menuliskan proses atau menjelaskan alasan dan menilai dengan rubrik. Tidak menjadi item wajib pada jalur belajar mandiri tanpa guru. |
 | Interactive / garis bilangan | Digunakan sebagai latihan representasi | Bentuk interaksi pedagogis; tidak diklaim sebagai format resmi TKA tanpa sumber yang memverifikasi. |
 
 **Batas verifikasi:** matriks TKA 047/H/AN/2025 dan CP Fase C 046/H/KR/2025 telah ditelaah sebagai sumber normatif untuk cakupan yang disebut di atas. Profil pelaksanaan TKA 2027, perubahan regulasi setelah sumber tersebut, dan korpus frekuensi soal belum diverifikasi; jangan membuat klaim tentang ketiganya.
 
-### 1.2 Prinsip riwayat pembelajaran dan batas numerik SD-01
+#**Aturan respons mandiri (berlaku untuk seluruh sesi wajib S00, S01, S02, S-FINAL, dan S-RETEST):** setiap prompt yang meminta alasan matematis harus menyediakan opsi jawaban dan menggunakan PGK MCMA (pilih semua jawaban yang benar), atau PGK kategori bila tiap pernyataan memang perlu diklasifikasikan. Tidak boleh ada jawaban alasan berupa paragraf/uraian bebas yang wajib diketik siswa dalam alur mandiri. Kunci MCMA harus menyebut seluruh kombinasi opsi benar; penilaian otomatis menggunakan kecocokan himpunan jawaban. Respons parsial boleh diberi feedback diagnostik, tetapi tidak dihitung sebagai bukti mastery/PASS kecuali seluruh opsi benar dipilih dan tidak ada opsi salah dipilih. Isian angka/pecahan tetap boleh digunakan bila dapat dinilai otomatis dengan daftar jawaban ekuivalen yang eksplisit. Respons uraian bebas hanya boleh muncul sebagai aktivitas tambahan guru saat pembelajaran langsung; tidak masuk completion, mastery, PASS, atau retest wajib mandiri.
+
+## 1.2 Prinsip riwayat pembelajaran dan batas numerik SD-01
 
 **Prinsip utama:** materi persiapan TKA harus bertumpu pada kompetensi, konsep, representasi, dan operasi yang telah diajarkan sebelumnya kepada siswa. TKA mengukur hasil belajar yang telah diperoleh; blueprint tidak boleh memakai kerangka TKA atau soal yang pernah keluar sebagai alasan untuk memperkenalkan diam-diam konsep/operasi baru.
 
@@ -589,13 +591,15 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 
 - PG/isian terstruktur: kunci jawaban dan daftar bentuk jawaban ekuivalen yang dapat diterima harus dinyatakan eksplisit.
 - Visual: kriteria penilaian harus menyebut state, koordinat, partisi, dan relasi yang benar.
-- Uraian: gunakan rubrik konten per komponen; jangan mengandalkan kesan umum atau jawaban akhir saja.
-- Uraian yang belum dinilai belum menjadi bukti PASS maupun bukti salah.
+- PGK MCMA alasan: tetapkan seluruh opsi benar dan seluruh distraktor; skor mastery/PASS hanya jika himpunan pilihan siswa tepat sama dengan himpunan kunci.
+- Uraian bebas: hanya aktivitas guru-led tambahan; gunakan rubrik konten per komponen. Respons uraian yang belum dinilai tidak menjadi bukti PASS maupun bukti salah dan tidak boleh menghambat penyelesaian jalur mandiri.
 - Respons kosong dan respons yang tidak dapat ditafsirkan dibedakan dari jawaban salah; kegagalan teknis ditangani di LMS.
 - Core mastery memerlukan minimal dua bukti positif dari dua item berbeda per skill wajib; minimal satu item baru/representasi berbeda bila konstruk memerlukan. Bukti prerequisite S00 tidak dihitung sebagai core mastery.
 - Chapter complete mensyaratkan seluruh skill wajib mastered dan semua sesi wajib selesai. Completion bukan sinonim mastery.
 
-### 10.2 Rubrik uraian
+### 10.2 Rubrik aktivitas uraian guru-led
+
+Rubrik berikut hanya berlaku untuk aktivitas tambahan saat guru mengajar langsung; bukan untuk item wajib belajar mandiri.
 
 Setiap komponen wajib dinilai 0/1:
 1. Model/representasi tepat.
@@ -643,10 +647,10 @@ Dua cycle maksimum per skill merupakan batas rancangan konten awal dan harus dit
 
 ### 11.1 Prinsip penilaian konten
 
-- Jawaban benar tanpa alasan tidak memenuhi rubrik item yang secara eksplisit meminta alasan.
-- Proses benar dengan jawaban akhir salah dicatat berbeda dari proses dan jawaban yang sama-sama salah.
-- Respons sebagian benar harus dipetakan ke komponen rubrik, bukan dipaksa menjadi benar/salah tunggal.
-- Item uraian harus memiliki rubrik yang dapat dipakai penilai; siapa penilainya, antrean, dan SLA bukan ketentuan repository ini.
+- Pada item mandiri PGK MCMA, jawaban akhir tanpa pemilihan alasan yang benar tidak memenuhi kunci; semua opsi kunci harus dipilih dan distraktor harus ditinggalkan.
+- Proses/uraian bebas hanya dikumpulkan pada aktivitas guru-led tambahan dan dinilai guru dengan rubrik; tidak menjadi syarat kelulusan mandiri.
+- Respons MCMA parsial disimpan sebagai PARTIAL untuk feedback, tetapi bukan bukti mastery/PASS.
+- Siapa penilai guru-led, antrean, dan SLA bukan ketentuan repository materi.
 - Bukti dari pretest prasyarat tidak menggantikan bukti penguasaan materi inti.
 - Kecepatan tidak menggantikan ketepatan. Mastery konten menuntut jawaban dan penalaran yang benar; timing dievaluasi sebagai dimensi performa terpisah.
 
@@ -951,7 +955,8 @@ Audit novelty dibedakan menurut fungsi pedagogis. Pengulangan pada pengajaran/la
 - Analisis kesalahan harus menyertakan artefak kerja siswa yang perlu dikoreksi, bukan hanya pernyataan "benar/salah".
 - Representasi visual: siswa membangun/melengkapi atau membaca model; aset berbeda harus mengubah relasi yang harus dibaca, bukan warna atau tata letak dekoratif.
 - Garis bilangan: pisahkan membangun, membaca, dan mendiagnosis representasi yang salah.
-- Respons terstruktur/uraian: minta bukti proses, alasan, atau konstruksi contoh tandingan bila konstruk menuntutnya.
+- Alasan pada item mandiri: sajikan beberapa pernyataan/argumen dan minta siswa memilih semua yang benar (PGK MCMA); distraktor harus mewakili miskonsepsi spesifik.
+- Respons uraian/constructed response: hanya aktivitas guru-led tambahan, tidak masuk jalur mandiri wajib atau evidence mastery otomatis.
 - Konteks cerita hanya dipakai saat pemodelan bagian-keseluruhan relevan; tidak memaksa DITANYAKAN/DIKETAHUI pada item simbolik.
 
 **Catatan konflik spesifikasi yang wajib ditutup dalam re-audit:** matriks §15.3 sebelumnya menyebut S02-06 sebagai "14/26 cm, 1/2; 7 vs 13 cm"; angka pertama adalah ukuran whole, bukan pecahan. Baris dikoreksi agar dua whole diketahui dan hasil 7 cm vs 13 cm jelas. Auditor tetap harus mencocokkan prompt, kunci, rubrik, dan aset visual pada seluruh item.
@@ -1142,3 +1147,4 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 - v1.7 — 2 Januari 2027: sinkronkan prompt dan standar audit; koreksi versi metadata §15.1, varian CP-02B, dan aturan rubric profile gabungan; rekonsiliasi status RAR-09–RAR-11; catat re-audit statis internal NON-BLIND beserta batas klaim. Fresh-room independen dan approval pemilik tetap pending.
 - v1.8 — 2 Januari 2027: perbaiki FR-01–FR-07 dan FR-08–FR-12/FR-14d dari laporan fresh-room 2 Januari 2027: koreksi evidence GATE-01A dan prompt CP-02; lengkapi pemetaan segmen S01; sinkronkan V05/V09; normalkan prasyarat retest; tambahkan peta aktivitas remediasi konten; selaraskan level kognitif, error code, referensi TKA, opsi diagnostik, redaksi probe, dan status approval. Re-audit independen menghasilkan PASS WITH CONDITIONS; approval pemilik tetap pending.
 - v1.9 — 2 Januari 2027: tutup NF-01 dengan pemetaan tematis GATE-01H ke segmen 4 dan penjelasan bahwa seluruh gate dilaksanakan pada segmen 8; tutup NF-02 dengan mengganti RT-SIMP-B dari 21/28 (pembagi 7) menjadi 28/40=7/10 (pembagi 4), menaikkan item_version ke 1.6, dan menyelaraskan V07, retest, traceability, serta novelty; tutup NF-03 dengan memperbarui referensi prompt audit ke ai-audit-reference-mat.md v1.6. Verifikasi terarah penulis atas v1.9 selesai; approval pemilik tetap pending.
+- v2.0 — 2 Januari 2027: menetapkan PGK MCMA sebagai format baku untuk alasan matematis pada jalur belajar mandiri; uraian bebas dibatasi untuk aktivitas tambahan guru-led dan tidak menjadi evidence mastery/PASS mandiri. Menyelaraskan format respons, aturan scoring, rubrik, dan prinsip variasi format. Daftar item yang memerlukan konversi prompt/opsi MCMA harus diverifikasi pada re-audit v2.0; belum ada klaim bahwa seluruh item telah dikonversi atau diuji.
