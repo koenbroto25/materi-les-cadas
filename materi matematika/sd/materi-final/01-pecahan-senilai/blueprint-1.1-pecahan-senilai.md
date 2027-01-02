@@ -1143,6 +1143,19 @@ Revisi v2.0 mengubah format bukti alasan pada jalur mandiri. Item yang meminta p
 
 
 
+### 15.4H Audit struktural penulis dan disposisi v2.1
+
+| Temuan | Koreksi | Status |
+|---|---|---|
+| Delimiter matriks §15.3 tidak sesuai dengan header 13 kolom. | Delimiter diperbaiki menjadi 13 kolom. | FIXED |
+| Sembilan item prosedural mandiri masih memakai RUBRIC_REVIEW. | Diubah menjadi field terstruktur AUTO_KEY dengan kunci komponen. | FIXED |
+| Sejumlah prompt MCMA belum menampilkan opsi berlabel dan distraktor eksplisit. | Opsi/distraktor dilengkapi pada item yang teridentifikasi dalam pemeriksaan penulis. | FIXED |
+| EX-W03 memakai faktor 6 tanpa memastikan faktor itu diajarkan pada prasyarat. | Prosedur dipecah menjadi ÷2 lalu ÷3. | FIXED |
+| FT-10 memakai hasil kali silang, bukan metode penyebut sama yang diajarkan. | Kunci diubah ke 10/15 dan 9/15. | FIXED |
+
+**Batas verifikasi:** ini audit penulis, bukan re-audit independen fresh-room. Auditor independen tetap perlu memeriksa seluruh 84 prompt, visual, opsi, kunci, novelty, dan rantai evidence sebelum approval.
+
+
 ### 15.4I Audit internal dan revisi penulis v2.2 — 2 Januari 2027
 
 **Baseline:** branch `main`, blueprint v2.1, blob SHA `8362f8400401f7d83f5a1c539e438ce96a32cb4d`. Pemeriksaan ini adalah audit internal NON-BLIND oleh penulis berdasarkan laporan fresh-room; bukan audit independen baru.
@@ -1165,19 +1178,6 @@ Revisi v2.0 mengubah format bukti alasan pada jalur mandiri. Item yang meminta p
 | AUD-14 | CP-02 tetap satu item dengan dua komponen scoring terpisah; penyajian dua layar diperbolehkan tanpa menggabungkan key set. | AUTHOR-FIXED |
 
 **Batas verifikasi:** audit internal ini menindaklanjuti temuan dan perubahan yang tercantum di atas. Ini bukan pengulangan audit independen penuh atas seluruh 84 item, seluruh aset visual, dan semua pasangan novelty. Status: `REVISED v2.2 — INTERNAL AUDIT COMPLETE; INDEPENDENT RE-AUDIT PENDING; OWNER APPROVAL PENDING`. Produksi HTML/H5P/aset final tetap terkunci.
-
-### 15.4H Audit struktural penulis dan disposisi v2.1
-
-| Temuan | Koreksi | Status |
-|---|---|---|
-| Delimiter matriks §15.3 tidak sesuai dengan header 13 kolom. | Delimiter diperbaiki menjadi 13 kolom. | FIXED |
-| Sembilan item prosedural mandiri masih memakai RUBRIC_REVIEW. | Diubah menjadi field terstruktur AUTO_KEY dengan kunci komponen. | FIXED |
-| Sejumlah prompt MCMA belum menampilkan opsi berlabel dan distraktor eksplisit. | Opsi/distraktor dilengkapi pada item yang teridentifikasi dalam pemeriksaan penulis. | FIXED |
-| EX-W03 memakai faktor 6 tanpa memastikan faktor itu diajarkan pada prasyarat. | Prosedur dipecah menjadi ÷2 lalu ÷3. | FIXED |
-| FT-10 memakai hasil kali silang, bukan metode penyebut sama yang diajarkan. | Kunci diubah ke 10/15 dan 9/15. | FIXED |
-
-**Batas verifikasi:** ini audit penulis, bukan re-audit independen fresh-room. Auditor independen tetap perlu memeriksa seluruh 84 prompt, visual, opsi, kunci, novelty, dan rantai evidence sebelum approval.
-
 
 ## 16. Timing, calibration, TKA, dan batas verifikasi
 
