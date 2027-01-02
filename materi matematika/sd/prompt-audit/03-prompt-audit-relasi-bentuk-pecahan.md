@@ -110,3 +110,6 @@ Bandingkan 2/5 ke desimal/persen dengan (a) penyebut 10/100, (b) pembagian 2÷5,
 8. Fetch ulang materi dan prompt setelah perubahan. Laporkan bukti verifikasi, status tiap komponen, gap yang tersisa, dan alasan jika belum LULUS.
 
 **Keluaran:** revisi substantif langsung pada materi target, dengan audit desain tertanam di dalam dokumen. Tidak ada laporan audit terpisah. Setelah seluruh butir dan kunci diverifikasi serta tidak ada gap desain kritis, tetapkan status `LULUS AUDIT DESAIN`; jangan mempertahankan `ON PROGRESS` hanya karena belum ada uji siswa atau produksi visual yang memang ditunda. Prompt ini telah diterapkan pada target dan tidak memerlukan pengulangan audit yang sama.
+
+## Sinkronisasi standar 2 Januari 2027
+Prompt ini wajib dijalankan bersama [PROMPT-AUDIT-SYNC-ADDENDUM-2027-01-02.md](../../../PROMPT-AUDIT-SYNC-ADDENDUM-2027-01-02.md). Jika ada teks lama yang bertentangan, addendum dan Master Blueprint Matematika v2.0 berlaku. Rujukan ini tidak menyatakan prompt atau materi target telah diaudit ulang.
