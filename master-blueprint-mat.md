@@ -136,6 +136,8 @@ Jangan menetapkan ambang angka universal untuk semua bab. Kriteria evidence dan 
 
 ## 4. Urutan pengajaran Matematika
 
+**Disambiguasi Gerbang PASS:** Gerbang PASS dalam standar Matematika adalah gerbang kesiapan prasyarat/readiness. Istilah PASS pada final test universal berarti lulus asesmen akhir. Keduanya bukan gerbang yang sama dan tidak boleh digabung dalam status, evidence, atau routing.
+
 Pertahankan urutan pedagogis induk Les CADAS: **Pahami → Matangkan Prasyarat → Lulus Gerbang PASS → Terapkan Tiga Langkah Dasar → Kuasai Strategi Cepat → Transfer ke Soal Baru**.
 
 Makna tahap dan urutan operasionalnya:
@@ -169,6 +171,8 @@ Aturan:
 - Question Detective adalah tahap pemahaman/pemodelan; bukan pengganti Three-Step.
 
 ## 6. Three-Step Solutive Learning — wajib untuk Matematika
+
+**Landasan universal:** kewajiban Three-Step untuk domain Matematika mengoperasionalkan pola domain pada `master-blueprint.md` §26.8. Penerapannya wajib pada kompetensi/jenis soal yang sesuai, mengikuti cakupan dan metode yang didukung materi final. Ketentuan ini bukan kewajiban universal lintas mata pelajaran.
 
 Gunakan istilah baku: **SIAPKAN → KERJAKAN → SELESAIKAN**. Ketiga langkah harus terlihat dalam contoh kerja, latihan terbimbing, dan asesmen yang memang menilai proses penyelesaian. Jangan hanya menampilkan tiga label tanpa tindakan murid.
 
