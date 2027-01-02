@@ -193,3 +193,17 @@ Setelah Master Blueprint Matematika v2.0 disetujui Owner, dilakukan pemeriksaan 
 - **SMP cross-audit:** tetap `NOT CLOSED / NOT PASS` sampai P0-SCR-10, P0-SCR-11, worksheet key-hidden 385 item, dan bukti §23.2 dipenuhi.
 - **Pembuatan materi baru:** dapat dimulai menggunakan Master Matematika v2.0 dan addendum sebagai standar authoring aktif. Materi baru tetap harus melewati audit bab dan acceptance yang berlaku; pekerjaan closure historis berjalan terpisah dan tidak boleh dianggap selesai.
 - **Approval lain:** Master Universal v2.9 dan Audit Universal v1.6 belum dinyatakan approved dalam addendum ini. Approval Master Matematika v2.0 tetap terbatas pada versi tersebut.
+
+## 12. Kesiapan produksi materi dan migrasi legacy — 2 Januari 2027
+
+Dibuat `MATERIAL-PRODUCTION-READINESS-2027-01-02.md` sebagai kontrak operasional untuk memisahkan kesiapan authoring materi baru dari konformitas 32 materi lama.
+
+Hasil pemeriksaan file final SD/SMP: **32/32 tidak memuat label eksplisit S02-A atau S02-B**. Semua memiliki bagian lama terkait strategi cepat, tetapi itu tidak membuktikan adanya fase S02-A A1–A5 dan S02-B B1–B3 sesuai Master Matematika v2.0. Karena itu seluruh 32 bab ditandai BELUM DIVERIFIKASI untuk konformitas S02-A/S02-B; ini bukan temuan bahwa konten lama salah, melainkan gap bukti penerapan standar terbaru.
+
+Keputusan operasional:
+- **READY TO AUTHOR** untuk materi Matematika baru: YES, dengan Master Matematika v2.0, addendum prompt, acuan TKA, dan audit reference sebagai acuan aktif.
+- **V2.0 CONFORMANT** untuk seluruh 32 materi lama: NOT YET VERIFIED.
+- **Cross-audit:** tetap NOT CLOSED / NOT PASS; P0-SCR-10, P0-SCR-11, worksheet key-hidden 385 latihan, dan gerbang §23.2 tetap terbuka.
+- Migrasi 32 bab dan penutupan audit historis dilakukan sebagai workstream terpisah; jangan menahan authoring materi baru hanya karena closure legacy belum selesai.
+
+Readiness register: `MATERIAL-PRODUCTION-READINESS-2027-01-02.md` (commit `e22c772014c3cc13b5ccf01ba8ac77894e343438`).
