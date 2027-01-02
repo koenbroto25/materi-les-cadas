@@ -430,13 +430,13 @@ Gunakan target editorial per item berikut sebagai parameter awal internal:
 | Not calibrated | Tidak ditetapkan |
 
 Aturan penggunaan:
-1. Blueprint harus menetapkan difficulty dan target per item yang sudah dapat ditentukan; untuk item yang belum dikalibrasi atau belum memiliki dasar memadai, wajib memakai status not_calibrated dan tidak menetapkan target numerik.
+1. Difficulty dan target waktu adalah field terpisah. Untuk item yang belum memiliki dasar target memadai, gunakan status `NOT_CALIBRATED` dan jangan menetapkan target numerik.
 2. Target berlaku untuk latihan kelancaran/performance practice dan perencanaan paket, bukan untuk memutus siswa saat belajar konsep.
 3. Pada concept learning, worked example, remediasi, dan latihan yang sedang membangun strategi, siswa diberi waktu memadai/tanpa timer paksa.
-4. Pada timed practice, target ditampilkan sebagai benchmark/indikator, bukan auto-fail. Sediakan kesempatan review dan jelaskan apakah waktu dihitung sebagai active atau elapsed.
+4. Pada timed practice, target ditampilkan sebagai benchmark/indikator, bukan auto-fail. Definisi pengukuran active/elapsed merupakan detail instrumentasi LMS; blueprint konten hanya menjelaskan tujuan timing dan kondisi aktivitas.
 5. Item belum dikalibrasi tidak boleh diberi target secara otomatis.
 6. cognitive_level Knowing/Applying/Reasoning tidak boleh dipakai untuk menetapkan difficulty.
-7. Target 60/90/120 adalah standar internal Les Cadas, bukan ketentuan resmi TKA.
+7. Target 60/90/120 adalah benchmark internal awal, bukan ketentuan resmi TKA dan bukan nilai universal lintas item.
 
 ### 13.5 Standar soal TKA-like dalam latihan dan ujian akhir bab
 
@@ -540,11 +540,11 @@ Bagian ini mengklarifikasi aturan lintas bab dan mengesampingkan interpretasi ya
 
 ### 17.1 Definisi readiness dan bukti routing
 
-- HAMPIR SIAP berarti satu prasyarat kritis belum stabil atau hanya memiliki satu bukti; status ini tidak otomatis membuktikan gap dan tidak otomatis membuka SP. LMS meminta probe alternatif atau bukti kedua.
-- PERLU PEMATANGAN berarti dua atau lebih prasyarat kritis belum dikuasai berdasarkan bukti yang cukup; SP dibuka hanya untuk gap yang teridentifikasi.
-- NEEDS_REVIEW berarti evidence tidak cukup, kontradiktif, tidak valid, atau batas dukungan telah tercapai. Status ini bukan PASS dan tidak membuka S01 otomatis.
-- Setiap blueprint wajib mendefinisikan hasil untuk CORRECT, PARTIAL, INCORRECT, BLANK, INVALID dan hasil probe yang mungkin. Kombinasi yang tidak dapat diputuskan deterministik masuk NEEDS_REVIEW.
-- Setelah setiap SP, LMS memeriksa ulang setiap prasyarat kritis. S01 hanya dibuka bila seluruh gap kritis selesai atau ada override manusia yang berwenang, tercatat dan dapat diaudit.
+- HAMPIR SIAP berarti tepat satu prasyarat kritis memiliki gap terkonfirmasi dan terlokalisasi berdasarkan evidence memadai. Evidence tunggal/tidak cukup tanpa gap yang dapat dipastikan masuk NEEDS_REVIEW, bukan HAMPIR SIAP.
+- PERLU PEMATANGAN berarti dua atau lebih prasyarat kritis memiliki gap terkonfirmasi berdasarkan evidence memadai.
+- NEEDS_REVIEW berarti evidence tidak cukup, kontradiktif, invalid/tidak dapat ditafsirkan, gap tidak dapat dipetakan, atau batas dukungan konten tercapai. Status ini bukan PASS dan bukan kegagalan murid.
+- Setiap blueprint wajib mendefinisikan hasil CORRECT, PARTIAL, INCORRECT, BLANK, INVALID dan probe alternatif per item/skill.
+- Setelah setiap SP, evaluasi ulang seluruh gap kritis. SP berikutnya hanya relevan jika gap pemicunya masih terkonfirmasi. Persyaratan ini adalah kontrak pedagogis; implementasi state, unlock, dan override merupakan tanggung jawab LMS.
 - Evidence prasyarat tidak boleh digunakan sebagai mastery skill inti kecuali konstruknya memang sama dan pemetaan itu dijustifikasi secara eksplisit.
 
 ### 17.2 Parameter per bab, bukan angka lintas bab
@@ -553,11 +553,11 @@ Jumlah item S00, jumlah probe adaptif, jumlah segmen S01, jumlah item final, dan
 
 ### 17.3 Target waktu
 
-Difficulty, cognitive level, dan target waktu adalah field terpisah. Target editorial 60/90/120 detik pada §13.4 adalah titik awal internal, bukan target universal yang harus dipaksakan ke semua item. Blueprint bab menetapkan target per item berdasarkan operasi, jumlah langkah, representasi, beban baca, dan profil siswa; tandai PROVISIONAL/NOT_CALIBRATED bila belum ada dasar empiris yang cukup. Jangan mengarang angka hanya untuk melengkapi tabel. Target internal bukan syarat lulus dan tidak menjadi auto-fail.
+Difficulty, cognitive level, dan target waktu adalah field terpisah. Target editorial 60/90/120 detik pada §13.4 adalah benchmark internal awal, bukan target universal yang harus dipaksakan ke semua item. Blueprint bab menetapkan target per item berdasarkan operasi, jumlah langkah, representasi, beban baca, dan profil siswa; gunakan status kanonis `NOT_CALIBRATED` bila target belum memiliki dasar yang cukup. Jangan mengarang angka hanya untuk melengkapi tabel. Target internal bukan syarat lulus dan tidak menjadi auto-fail. Kosakata status kalibrasi item mengikuti `acuan-tka-mat.md`: `draft`, `reviewed_not_piloted`, `piloted`, atau `recalibrated`.
 
-### 17.4 Approval dan audit AI
+### 17.4 Fresh-room review, audit AI, dan approval
 
-Audit AI boleh dilakukan sebelum approval sebagai quality gate. Audit AI tidak menggantikan review independen yang diwajibkan project-rules.md, approval pemilik, verifikasi sumber resmi, atau pengujian runtime. Review ahli Matematika bukan persyaratan acceptance tersendiri. Status dokumen harus tunggal dan menyebut tahap aktual; jangan memakai FINAL/APPROVED bila approval belum diberikan. Approval blueprint tidak otomatis menjadi production authorization.
+Fresh-room review independen dilakukan sebelum pengajuan approval pemilik sesuai `project-rules.md`. Reviewer dapat berupa manusia independen atau LLM eksternal yang membaca baseline terkini secara mandiri; jenis reviewer dan batas pembuktiannya harus dicatat. Review LLM eksternal bukan review manusia/ahli dan bukan validasi empiris. Audit AI internal merupakan aktivitas terpisah dan dapat dilakukan setelah approval untuk pemeriksaan acceptance. Review ahli Matematika bukan persyaratan acceptance universal tersendiri. Status dokumen harus tunggal dan menyebut tahap aktual; jangan memakai FINAL/APPROVED bila approval belum diberikan. Approval blueprint tidak otomatis menjadi production authorization.
 
 ## 18. Kontrol desain dan acceptance pasca-SD-01 v2.2
 
