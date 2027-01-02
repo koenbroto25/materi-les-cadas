@@ -1039,7 +1039,7 @@ Pemeriksaan historis dilakukan terhadap isi blueprint, materi final bab, standar
 
 **Pemeriksaan struktural yang dijalankan:**
 - 84 baris item; 84 Item ID unik; tidak ada baris dengan jumlah kolom yang tidak sesuai.
-- Seluruh 84 baris memakai `target_time_sec=NOT_CALIBRATED` dan klasifikasi `PREREQUISITE` atau `CORE`; distribusi item_version v2.0 adalah 26 × 1.5 dan 58 × 2.0.
+- Seluruh 84 baris memakai `target_time_sec=NOT_CALIBRATED` dan klasifikasi `PREREQUISITE` atau `CORE`; distribusi item_version v2.0 adalah 25 × 1.5 dan 59 × 2.0.
 - Seluruh 84 baris memiliki rubric profile; seluruh profile tunggal terdefinisi pada §10.3. Profile gabungan `R-MEANING + R-VISUAL` kini memiliki aturan penerapan eksplisit.
 - Inventaris V01–V10 tetap berupa spesifikasi aset, bukan bukti file final. Tiga SVG lama tidak dipakai dan tetap dihapus.
 - Revisi internal menemukan dan memperbaiki metadata versi item/rubrik yang tertinggal di §15.1 serta ketidaksesuaian varian visual CP-02B antara tabel inventaris dan spesifikasi subvarian.
@@ -1109,7 +1109,7 @@ Revisi v2.0 mengubah format bukti alasan pada jalur mandiri. Item yang meminta p
 | Prerequisite/SP/retest/transfer | Prompt alasan pada PRE-01B/02A/02B, SP1 whole/meaning, SP2-TEACH-M01, RT, dan CTX diselaraskan dengan aturan MCMA/bank opsi. | AUTHOR-FIXED; audit item-level independen pending |
 | §15.3 | 84 Item ID unik; item yang ditandai PGK MCMA dinaikkan ke item_version 2.0; item prosedural yang tidak berubah mempertahankan versi sebelumnya. | INTERNAL STRUCTURAL CHECK |
 
-**Hasil pemeriksaan statis penulis:** 84 baris item teridentifikasi pada matriks §15.3; 84 Item ID unik; tidak ada duplikasi ID. Sebanyak 58 item yang menggunakan PGK MCMA telah diberi item_version 2.0, sedangkan 26 item prosedural tetap 1.5. Item yang hanya menguji jawaban numerik/prosedur tanpa meminta alasan tetap memakai format isian/PG dan tidak dipaksa menjadi MCMA. Kunci aritmetika yang direvisi pada prompt S-FINAL, S02, CP, dan GATE diperiksa ulang terhadap operasi yang ditampilkan.
+**Hasil pemeriksaan statis penulis:** 84 baris item teridentifikasi pada matriks §15.3; 84 Item ID unik; tidak ada duplikasi ID. Sebanyak 59 item yang menggunakan PGK MCMA telah diberi item_version 2.0, sedangkan 25 item prosedural tetap 1.5. Item yang hanya menguji jawaban numerik/prosedur tanpa meminta alasan tetap memakai format isian/PG dan tidak dipaksa menjadi MCMA. Kunci aritmetika yang direvisi pada prompt S-FINAL, S02, CP, dan GATE diperiksa ulang terhadap operasi yang ditampilkan.
 
 **Batas verifikasi:** pemeriksaan ini adalah pemeriksaan internal penulis terhadap perubahan v2.0, bukan fresh-room re-audit independen. Sebelum approval, auditor independen tetap harus memeriksa 84 prompt lengkap, opsi, exact-set key, distractor, rubric profile, item_version, novelty, visual dependency, dan konsistensi antarbagian. Jangan mengklaim approval atau final readiness sampai re-audit independen selesai dan pemilik memberi keputusan. Review ahli Matematika, pilot siswa, produksi aset, dan runtime LMS bukan blocker acceptance dokumen blueprint.
 
