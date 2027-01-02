@@ -510,3 +510,15 @@ Dokumen pedoman audit ini juga harus diaudit. Sebelum digunakan pada blueprint b
 - **1.4 — 2 Januari 2027:** memperjelas hierarki audit dengan master blueprint domain dan acuan pendukung; menyelaraskan kontrak S01 Full HTML inti; menambahkan pemeriksaan kualitas distraktor PG; menempatkan aktivitas tambahan guru sebagai rekomendasi opsional kecuali diwajibkan blueprint; memperjelas subordinasi dan approval dokumen audit. Commit perubahan yang tercatat: `6a61be604534fd8303b386d9fc5da1840f9fb7d7`.
 - **1.5 — 2 Januari 2027:** memisahkan audit implementability blueprint/konten pada repository materi dari pengujian teknis/runtime pada repository LMS. Blueprint menetapkan kontrak konten, kebutuhan integrasi, dan acceptance criteria; event transport, penyimpanan, idempotensi, retry, authorization, observability, serta pengujian runtime harus diverifikasi pada implementasi.
 - **1.6 — 2 Januari 2027:** menambahkan rujukan eksplisit ke ketentuan khusus domain Matematika: S02-A dan S02-B wajib pada setiap bab, serta TKA menjadi model acuan desain latihan waktu dan ujian sekolah Matematika. Ketentuan ini tetap khusus domain Matematika, bukan kewajiban universal lintas mata pelajaran.
+
+
+---
+
+## Persetujuan Owner
+
+- **Dokumen:** `ai-audit-reference.md`
+- **Versi yang disetujui:** 1.6
+- **Status persetujuan Owner:** `APPROVED`
+- **Tanggal persetujuan:** 3 Januari 2027
+- **Keputusan:** Owner memberikan persetujuan eksplisit atas versi 1.6 sebagai pedoman audit AI lintas mata pelajaran.
+- **Batas persetujuan:** persetujuan ini mengesahkan standar/prosedur audit pada versi tersebut; tidak menyatakan bahwa audit ulang seluruh materi telah dilakukan, semua temuan terdahulu telah ditutup, atau bukti empiris/runtime telah tersedia. Setiap audit tetap harus menyertakan bukti aktual sesuai protokol.
