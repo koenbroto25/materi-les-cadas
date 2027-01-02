@@ -1,7 +1,7 @@
 # AI AUDIT REFERENCE — BLUEPRINT MATEMATIKA LES CADAS
 
-- **Status:** REVISED — protokol operasional audit teknis khusus blueprint Matematika v1.7; menambahkan kontrol hasil pembelajaran dari proses SD-01 v2.2. Menunggu review dan approval pemilik sebagai standar audit; bukan approval Master Blueprint Matematika atau blueprint bab lain.
-- **Versi:** 1.7
+- **Status:** REVISED — protokol operasional audit teknis khusus blueprint Matematika v1.8; direkonsiliasi terhadap review fresh-room 2 Januari 2027. Menunggu review/approval pemilik sebagai standar audit.
+- **Versi:** 1.8
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** audit terhadap `master-blueprint-mat.md` dan seluruh blueprint bab Matematika Les Cadas.
 - **Dokumen pendamping wajib:** `master-blueprint.md`, `master-blueprint-mat.md`, `acuan-tka-mat.md`, `ai-audit-reference.md`, materi final bab, dan sumber resmi Matematika yang relevan.
@@ -118,9 +118,9 @@ Pastikan S00 wajib untuk semua murid, berupa tepat satu HTML mandiri khusus diag
 | Session ID | Auditor wajib menemukan | BLOCKER/CRITICAL bila |
 |---|---|---|
 | S00 | Satu HTML diagnostik; jumlah item dasar dan probe sesuai blueprint bab; evidence per skill; output LMS | Jumlah item/probe tidak terdefinisi dalam blueprint bab, pengajaran inti, atau routing diputuskan HTML |
-| SP1 | Materi prasyarat lengkap dalam HTML mandiri: penjelasan makna/whole/notasi, worked examples, latihan terbimbing, feedback, retest, dan seluruh varian stimulus; wajib tersedia di repository | Materi atau latihan prasyarat tidak lengkap/tidak tersedia, atau hanya mengandalkan routing LMS |
-| SP2 | Materi prasyarat lengkap dalam HTML mandiri: perkalian/pembagian dasar, kelompok/array, operasi invers, worked examples, latihan terbimbing, feedback, dua set retest; wajib tersedia di repository | Materi atau latihan prasyarat tidak lengkap/tidak tersedia, atau operasi baru dituntut tanpa diajarkan |
-| S01 | Satu video penjelasan dengan H5P Interactive Video; sembilan scene internal; latihan terbimbing dan feedback video; Gerbang PASS pada scene 8 dan Tiga Langkah Cepat pada scene 9 hanya setelah PASS | Tidak ada video/interaksi/bimbingan yang dispesifikasikan, scene 9 terbuka sebelum PASS, atau konstruk gate berubah |
+| SP1 | Materi penguatan prasyarat konseptual/notasi yang dipicu oleh gap terverifikasi; format, jumlah contoh/latihan/retest, dan cakupan ditetapkan blueprint bab | Gap konseptual tidak ditargetkan atau materi/latihan yang diperlukan tidak tersedia |
+| SP2 | Materi penguatan prasyarat prosedural/operasi yang dipicu oleh gap terverifikasi; format, jumlah contoh/latihan/retest, dan cakupan ditetapkan blueprint bab | Gap prosedural tidak ditargetkan atau prosedur dituntut tanpa pengajaran yang memadai |
+| S01 | Satu pengalaman belajar inti yang wajib; dapat berupa HTML utuh atau video dengan H5P Interactive Video sesuai blueprint bab; Three-Step dan Gerbang PASS readiness ditempatkan sesuai urutan induk; validasi penguasaan dasar dilakukan setelah latihan Three-Step dan sebelum strategi cepat | S01 tidak memuat pengalaman inti/latihan terbimbing yang memadai, atau urutan tahap bertentangan dengan blueprint bab |
 | S02 | Paket latihan mandiri wajib tersedia di repository dengan item, skill, prompt, kunci/rubrik, feedback, timing, dan aset; LMS menentukan apakah/kapan ditampilkan | Konten S02 tidak dibuat atau item tidak memiliki kontrak lengkap |
 | S-FINAL | Asesmen tersendiri, cakupan skill dan transfer terpetakan | Tidak ada aturan exit/transfer |
 | S-REMED/S-RETEST | Gap/error-to-skill, aktivitas spesifik, item paralel, histori attempt, batas retry/fallback | Remediasi generik, item retest identik, atau loop tak berujung |
@@ -130,10 +130,10 @@ Pastikan S00 wajib untuk semua murid, berupa tepat satu HTML mandiri khusus diag
 - [ ] Matriks status readiness × gap konseptual × gap operasi × evidence conflict tersedia dan deterministik.
 - [ ] SIAP + tanpa gap terkonfirmasi → S01; SIAP yang bertentangan dengan evidence gap → NEEDS_REVIEW.
 - [ ] HAMPIR SIAP/PERLU PEMATANGAN diarahkan hanya berdasarkan gap yang terbukti, bukan status saja.
-- [ ] Gap konseptual saja → SP1; gap operasi saja → SP2; keduanya → SP1 lalu SP2.
-- [ ] Status tanpa gap yang dapat diidentifikasi → probe alternatif/review, bukan auto-pass.
-- [ ] NEEDS_REVIEW tidak auto-unlock S01 sebelum gap kritis terselesaikan atau keputusan guru terdokumentasi.
-- [ ] Setelah setiap SP, LMS menghitung ulang evidence dan hanya membuka sesi yang masih relevan.
+- [ ] Tepat satu gap kritis terkonfirmasi → hanya SP yang relevan; dua atau lebih gap → dukungan bertahap, evaluasi ulang setelah setiap SP.
+- [ ] Gap prasyarat penguat tidak memblokir readiness; dukung secara non-blocking dalam sesi yang relevan.
+- [ ] Evidence tidak cukup/konflik/invalid → NEEDS_REVIEW atau probe alternatif, bukan auto-pass/auto-fail.
+- [ ] Setelah setiap SP, evaluasi ulang seluruh gap; sesi berikutnya hanya dilanjutkan jika gap terkait masih terkonfirmasi.
 - [ ] Semua murid tetap wajib menyelesaikan S01; segmen 9 hanya terbuka setelah Gerbang PASS dan tidak boleh tampil pada jalur belum PASS.
 - [ ] Retest/probe memakai item baru/paralel; histori attempt dipertahankan.
 - [ ] Semua loop mempunyai batas, terminal state, dan fallback eksplisit.
@@ -240,10 +240,13 @@ CRITICAL jika shortcut diajarkan sebelum kompetensi dasar atau dipresentasikan s
 
 Periksa:
 - [ ] Final test memetakan semua skill target.
-- [ ] Item ID unik, kunci dan solusi diverifikasi.
+- [ ] Item ID unik; kunci dan solusi diverifikasi terpisah dari penyusun melalui penyelesaian ulang independen oleh pemeriksa kedua yang kompeten atau pemeriksaan komputasional yang dapat direproduksi; metode, versi item, tanggal, hasil, dan disposition dicatat.
+- [ ] PGK kategori memiliki scoring rule eksplisit per item (all-or-nothing atau per pernyataan) dan error/evidence per pernyataan bila digunakan untuk diagnosis; jangan mengklaim skema internal sebagai aturan resmi TKA tanpa sumber normatif.
+- [ ] Bukti proses pada gate mandiri dapat dinilai otomatis secara deterministik; uraian bebas tidak menjadi satu-satunya bukti wajib tanpa guru penilai.
 - [ ] Rubrik memisahkan proses, alasan, representasi, cek, dan jawaban akhir sesuai konstruk.
 - [ ] Error code mengarah ke remediasi tertentu.
-- [ ] Retest menggunakan item paralel.
+- [ ] Retest menggunakan item paralel: Skill ID dan tuntutan kognitif sama, tingkat kesulitan sebanding, tetapi stimulus/representasi/angka/susunan informasi baru; tidak mengulang item yang sama.
+- [ ] Transfer mengubah konteks/representasi/struktur secara bermakna; mengganti angka saja tidak cukup.
 - [ ] Latihan ulang memiliki batas pedagogis dan alternatif item yang tidak mengulang stimulus.
 - [ ] Evidence per skill dapat ditelusuri ke item dan rubrik yang berlaku.
 - [ ] Kriteria mastery konten dibedakan dari sekadar penyelesaian latihan.
@@ -423,9 +426,11 @@ BLOCKER bila blueprint mengabaikan stimulus penting yang menjadi bagian konstruk
 
 ---
 
-## 20. Persyaratan audit khusus Blueprint Pecahan Senilai v1.0
+## 20. Catatan historis audit SD-01 Pecahan Senilai v1.0 — non-normatif
 
-Dokumen blueprint bab v1.0 adalah satu-satunya spesifikasi aktif. Jangan menggunakan versi historis v0.9 atau bagian lama sebagai sumber aturan. Auditor wajib menguji hal berikut secara langsung terhadap dokumen v1.0:
+Bagian ini adalah catatan historis untuk memahami konteks audit SD-01 v1.0. **Bukan checklist acceptance lintas bab, bukan spesifikasi aktif SD-01 v2.2, dan bukan dasar untuk menilai bab Matematika lain.** Untuk audit aktual, gunakan blueprint bab dan versi materi yang sedang berlaku serta kriteria umum pada bagian lain dokumen ini.
+
+Butir berikut hanya menunjukkan jenis risiko yang pernah diperiksa pada SD-01 v1.0; seluruh ID, angka, siklus, dan struktur khusus di bawah tidak boleh diterapkan sebagai kewajiban universal:
 
 1. Dua konstruk whole dipisahkan: ukuran whole diketahui berbeda → kuantitas bagian pasti berbeda; ukuran whole tidak diketahui → kuantitas absolut tidak dapat ditentukan.
 2. Setiap MCQ memiliki target eksplisit, opsi, satu kunci, dan alasan bila konstruk meminta justifikasi. Periksa GATE-01A dan FT-03.
@@ -448,8 +453,8 @@ Temuan pada v0.9 tidak boleh dianggap CLOSED hanya karena tabel register atau ri
 1. Materi SD dikembangkan untuk persiapan TKA dengan target siswa kelas 6 SD. Struktur materi tetap berdasarkan kompetensi TKA, bukan urutan les reguler kelas 1–6.
 2. Penjelasan harus ringkas, jelas, sesuai bahasa siswa, dan langsung dapat diterapkan pada latihan soal.
 3. Video, worked example, feedback, dan latihan harus mengajarkan strategi serta langkah yang konsisten.
-4. **Setiap item latihan** harus memiliki spesifikasi presisi jawaban dan presisi timing. Wajib ada timing_mode, target_time_sec individual, aturan mulai/berhenti waktu, kriteria akurasi, dan status kalibrasi.
-5. Timing_mode minimal membedakan ACCURACY_FIRST, GUIDED_TIMING, dan TKA_TIMED. Target yang belum diuji ditandai PROVISIONAL/NOT_CALIBRATED; jangan mengarang benchmark empiris atau menghilangkan field timing.
+4. Setiap item yang menggunakan timing wajib mencatat timing_mode, target waktu bila sudah ditetapkan, aturan mulai/berhenti, kriteria akurasi, dan status kalibrasi. Item yang belum memiliki dasar target waktu ditandai NOT_CALIBRATED; jangan mengarang angka.
+5. Gunakan kosakata kanonis: timing_mode = ACCURACY_FIRST, GUIDED_TIMING, atau TKA_TIMED; calibration_status = draft, reviewed_not_piloted, piloted, atau recalibrated; NOT_CALIBRATED berarti target waktu belum ditetapkan, bukan angka.
 6. Jawaban cepat tetapi salah tidak menjadi mastery. Presisi timing harus dibangun setelah siswa memahami strategi dan dapat menerapkannya dengan benar.
 7. Ketersediaan guru/reviewer, privasi/consent murid, retention, roles, server scoring, event transport, state machine, infrastruktur, dan operasional LMS berada di luar audit repository materi. Catat kebutuhan integrasi konten saja; jangan meminta implementasi kebijakan LMS di repository materi.
 8. General/master blueprint telah owner-approved. Blueprint Matematika khusus belum diajukan kepada owner; tunggu semua temuan third-party review diperbaiki, diverifikasi, dan dinyatakan approved sebelum meminta owner review.
@@ -459,7 +464,7 @@ Temuan pada v0.9 tidak boleh dianggap CLOSED hanya karena tabel register atau ri
 
 Bagian ini berlaku untuk audit master blueprint dan blueprint bab Matematika berikutnya. Gunakan bersama project-rules.md, MATHEMATICS_CONTENT_SCOPE.md, master-blueprint-mat.md, acuan-tka-mat.md, dan standar audit universal. Bagian ini memperjelas cara memeriksa bukti dan batas kewenangan; tidak mengganti keputusan pemilik atau menambahkan kewajiban LMS ke repository materi.
 
-### 21.1 Provenance dan paket audit
+### 22.1 Provenance dan paket audit
 
 Sebelum menilai isi, auditor wajib:
 1. Mengunci satu commit SHA dan menyebut apakah SHA tersebut sama dengan HEAD main pada waktu audit.
@@ -471,7 +476,7 @@ Sebelum menilai isi, auditor wajib:
 
 Audit tidak boleh menyebut “menyeluruh” tanpa menyatakan objek dan batas yang benar-benar diperiksa.
 
-### 21.2 Batas flowchart konten dan flowchart LMS
+### 22.2 Batas flowchart konten dan flowchart LMS
 
 Auditor harus menerapkan batas flowchart yang telah ditetapkan pada project-rules.md dan §10.2 master-blueprint-mat.md:
 
@@ -495,7 +500,7 @@ Respons BLANK, INVALID, PARTIAL, atau evidence tidak cukup harus dibedakan pada 
 
 Jika diagram konten tidak ada, temuan dapat berlaku pada repository materi. Jika diagram konten sudah ada tetapi tidak merinci runtime LMS, itu bukan temuan repository materi. Jangan menaikkan temuan menjadi BLOCKER hanya karena detail teknis LMS tidak tersedia di blueprint materi.
 
-### 21.3 Skill ID dan transfer
+### 22.3 Skill ID dan transfer
 
 Gunakan daftar Skill ID kanonis sebagai daftar tertutup untuk setiap blueprint bab:
 - Setiap Skill ID yang dipakai pada item harus didefinisikan dalam registry.
@@ -505,7 +510,7 @@ Gunakan daftar Skill ID kanonis sebagai daftar tertutup untuk setiap blueprint b
 - Buat Skill ID transfer terpisah hanya jika terdapat konstruk/kemampuan yang berbeda secara operasional, dengan indikator, bukti, prasyarat, dan rubrik tersendiri.
 - Jika satu item mengukur beberapa skill, tentukan primary Skill ID dan secondary skill bila relevan; jangan mengganti pemetaan dengan label generik.
 
-### 21.4 Traceability per item — tidak boleh memakai rentang sebagai pengganti
+### 22.4 Traceability per item — tidak boleh memakai rentang sebagai pengganti
 
 Setiap item individual harus memiliki satu record. Baris seperti FT-01–FT-16, CP-01–CP-09, atau RT-A/B hanya boleh dipakai sebagai ringkasan cakupan, bukan bukti bahwa register lengkap.
 
@@ -535,7 +540,7 @@ Aturan pengisian:
 4. Draft, pending, atau not_reviewed adalah status, bukan bukti bahwa isi field sudah valid.
 5. Kelengkapan register tidak sama dengan validitas item; auditor tetap harus memeriksa kunci, rubrik, konstruk, dan provenance.
 
-### 21.5 Cognitive level dan difficulty
+### 22.5 Cognitive level dan difficulty
 
 Gunakan KNOWING, APPLYING, dan REASONING sesuai definisi pada acuan-tka-mat.md untuk jenjang/profil yang sedang diaudit.
 
@@ -546,7 +551,7 @@ Gunakan KNOWING, APPLYING, dan REASONING sesuai definisi pada acuan-tka-mat.md u
 - Klasifikasi awal penulis boleh dicatat PROVISIONAL/NOT_INDEPENDENTLY_REVIEWED; jangan mengklaim telah divalidasi secara independen.
 - Jika sumber resmi atau profil jenjang belum diverifikasi, tandai kesesuaian normatif sebagai NOT VERIFIED.
 
-### 21.6 Novelty dan independensi bukti
+### 22.6 Novelty dan independensi bukti
 
 Audit novelty harus membedakan fungsi pedagogis item:
 - Worked example dan item pengajaran boleh mengulang struktur/angka secara sengaja bila pengulangan membantu pemodelan atau penguatan.
@@ -556,7 +561,7 @@ Audit novelty harus membedakan fungsi pedagogis item:
 - Duplikasi stimulus pengajaran bukan otomatis BLOCKER/MAJOR. Nilai dampak terhadap novelty, scaffolding, kebocoran kunci, dan validitas evidence; severity harus sebanding.
 - Periksa seluruh item terhadap materi sumber, worked examples, checkpoint, gate, final, retest, serta item lain. Laporkan pasangan yang dibandingkan dan alasan mengapa duplikasi merusak atau tidak merusak bukti.
 
-### 21.7 Status lintas dokumen dan target jenjang
+### 22.7 Status lintas dokumen dan target jenjang
 
 Auditor harus membedakan status berdasarkan objek yang dinilai:
 - Lulus audit naskah materi tidak berarti blueprint teknis/pedagogis/asesmen lulus.
@@ -565,7 +570,7 @@ Auditor harus membedakan status berdasarkan objek yang dinilai:
 
 Untuk seluruh materi persiapan TKA SD Les Cadas, target peserta adalah kelas 6 SD. Jangan meminta pemilik menentukan target kelas berulang kali. Gunakan kelas 6 SD sebagai acuan bahasa, perkembangan, dan beban kognitif; jangan mengubah repository menjadi urutan les reguler kelas 1–6.
 
-### 21.8 Severity, disposition, dan closure
+### 22.8 Severity, disposition, dan closure
 
 Untuk setiap temuan, auditor wajib menyatakan:
 - severity;
@@ -589,7 +594,7 @@ Aturan closure:
 4. Temuan yang memerlukan pilot/kalibrasi tetap OPEN hanya untuk klaim empiris/kalibrasi yang dinilai; hal itu bukan blocker kelengkapan dokumen blueprint kecuali acceptance criteria eksplisit memang mensyaratkan bukti empiris.
 5. Jangan mengubah verdict menjadi PASS jika BLOCKER/CRITICAL/MAJOR yang valid masih terbuka.
 
-### 21.9 Checklist audit untuk blueprint bab berikutnya
+### 22.9 Checklist audit untuk blueprint bab berikutnya
 
 Sebelum mengeluarkan verdict, auditor wajib memastikan:
 - [ ] Baseline commit dan blob SHA tiap dokumen tercatat.
@@ -611,7 +616,7 @@ Sebelum mengeluarkan verdict, auditor wajib memastikan:
 - [ ] Soal konteks mengukur konstruk bab; jangan mengubahnya menjadi tes operasi lain yang hanya berdekatan dengan topik.
 
 
-### 21.10 Riwayat pembelajaran sebelumnya dan batas numerik sesuai usia
+### 22.10 Riwayat pembelajaran sebelumnya dan batas numerik sesuai usia
 
 Prinsip utama untuk materi persiapan TKA: **materi yang diuji harus berakar pada kompetensi, konsep, representasi, dan operasi yang telah diajarkan sebelumnya kepada siswa.** Kerangka TKA menetapkan relevansi asesmen; bukan silabus pengajaran yang otomatis membenarkan pengenalan materi baru. Soal TKA terdahulu dapat memberi contoh stimulus/tuntutan, tetapi tidak membuktikan frekuensi kemunculan, tidak menetapkan urutan pembelajaran, dan tidak menggantikan bukti bahwa suatu kompetensi telah diajarkan.
 
@@ -640,7 +645,7 @@ Temuan MAJOR/CRITICAL jika item wajib mengukur operasi atau konsep baru yang tid
 
 Bagian ini mengoperasionalkan pelajaran dari audit dan revisi internal SD-01 Pecahan Senilai v2.2. Kriteria ini wajib digunakan pada audit Matematika berikutnya. Kriteria tidak mengubah isi blueprint yang telah disetujui tanpa proses perubahan tersendiri.
 
-### 22.1 Rekonsiliasi item end-to-end
+### 23.1 Rekonsiliasi item end-to-end
 
 Untuk setiap item, auditor wajib memeriksa satu rantai utuh berikut, bukan hanya memeriksa kolom traceability atau kunci secara terpisah:
 1. tujuan/konstruk dan Skill ID;
@@ -656,7 +661,7 @@ Untuk setiap item, auditor wajib memeriksa satu rantai utuh berikut, bukan hanya
 
 Periksa keselarasan semantik, bukan hanya kecocokan ID. Prompt “pilih semua” harus mempunyai opsi lengkap dan exact key yang benar; visual harus mendukung klaim yang dinilai; rubrik tidak boleh memberi kredit pada alasan yang tidak diminta atau menerima jawaban yang bertentangan dengan stimulus.
 
-### 22.2 MCMA dan bentuk respons yang dapat dinilai otomatis
+### 23.2 MCMA dan bentuk respons yang dapat dinilai otomatis
 
 Untuk setiap item PGK MCMA, wajib periksa:
 - prompt menyatakan secara eksplisit bahwa satu atau lebih pilihan dapat benar;
@@ -670,7 +675,7 @@ Untuk setiap item PGK MCMA, wajib periksa:
 
 Untuk pembelajaran mandiri tanpa guru, respons yang diwajibkan harus dapat dinilai otomatis secara deterministik, misalnya PG, PGK MCMA, atau PGK kategori. Respons uraian bebas hanya boleh menjadi aktivitas yang dinilai guru saat pengajaran langsung; jangan menjadikannya satu-satunya bukti wajib untuk membuka gate mandiri. Jika item mengandung jawaban numerik/teks pendek, spesifikasi harus menyatakan format respons, normalisasi yang diizinkan, toleransi, dan aturan penilaian.
 
-### 22.3 Normalisasi input dan jawaban ekuivalen
+### 23.3 Normalisasi input dan jawaban ekuivalen
 
 Normalisasi bukan izin untuk menebak maksud murid. Untuk setiap item yang menerima lebih dari satu bentuk jawaban, dokumentasikan bentuk kanonis, variasi yang diterima, variasi yang ditolak, aturan ekuivalensi matematika, toleransi numerik dan satuan bila ada, serta perilaku untuk input kosong, malformed, ambigu, atau di luar domain.
 
@@ -678,7 +683,7 @@ Uji setidaknya jawaban kanonis, setiap variasi yang diterima, variasi yang tampa
 
 Untuk pecahan, auditor harus membedakan ekuivalensi nilai dari format yang diminta. Jika prompt meminta bentuk paling sederhana, pecahan ekuivalen yang belum disederhanakan tidak otomatis diterima. Jika prompt hanya meminta nilai, bentuk ekuivalen dapat diterima bila aturan item menyatakannya. Jika item menilai prosedur, jawaban akhir yang benar tidak menggantikan bukti proses yang menjadi konstruk.
 
-### 22.4 Validitas visual dan representasi
+### 23.4 Validitas visual dan representasi
 
 Jika jawaban bergantung pada visual, auditor harus memeriksa file/aset aktual bila tersedia. Spesifikasi visual dalam blueprint bukan bukti bahwa aset final sudah benar atau sudah diproduksi.
 
@@ -686,13 +691,13 @@ Periksa whole/unit yang dibandingkan, jumlah bagian, kesetaraan bagian, arsiran,
 
 Jika aset belum ada, catat ASSET NOT PRODUCED atau NOT VERIFIED; jangan memberi PASS pada akurasi visual aktual. Hal tersebut dapat tetap non-blocking bagi approval dokumen bila spesifikasi blueprint memadai dan aturan acceptance menyatakannya sebagai tahap produksi terpisah.
 
-### 22.5 Novelty, independensi bukti, dan variasi retest
+### 23.5 Novelty, independensi bukti, dan variasi retest
 
 Bandingkan isi item, bukan hanya ID atau angka. Buat pasangan/kelompok perbandingan untuk worked example → checkpoint, checkpoint → Gerbang PASS, Gerbang PASS → final, final → retest, pengajaran/prasyarat → item mastery, serta item mastery → transfer.
 
 Untuk setiap pasangan, nyatakan apakah pengulangan adalah scaffolding yang disengaja, latihan prosedur, atau kebocoran bukti. Retest harus menggunakan item baru yang menguji skill sama dengan tuntutan sebanding. Transfer harus menuntut penerapan bermakna pada konteks/representasi/struktur baru. Jangan menyatakan novelty lulus hanya karena ID, angka, atau redaksi berbeda.
 
-### 22.6 Status temuan, closure, dan owner waiver
+### 23.6 Status temuan, closure, dan owner waiver
 
 Gunakan status berikut secara konsisten:
 
@@ -715,7 +720,7 @@ Aturan wajib:
 7. Jangan menyatakan INDEPENDENTLY-CLOSED jika pemeriksaan independen tidak terjadi. Jangan menyatakan keseluruhan blueprint PASS hanya karena pemilik memberi waiver; jelaskan dasar audit internal dan residual risk.
 8. Approval pemilik merupakan keputusan governance terpisah. Catat status approval, tanggal, objek/versi, cakupan yang disetujui, dan batas yang tidak ikut disetujui.
 
-### 22.7 Approval dokumen versus otorisasi produksi
+### 23.7 Approval dokumen versus otorisasi produksi
 
 Setiap laporan dan blueprint wajib memisahkan gerbang berikut:
 1. Content/material approval: persetujuan naskah atau materi sumber.
@@ -727,7 +732,7 @@ Setiap laporan dan blueprint wajib memisahkan gerbang berikut:
 
 Approval pada satu gerbang tidak otomatis mengesahkan gerbang berikutnya. Blueprint yang disetujui tidak membuktikan aset telah diproduksi, runtime berfungsi, atau pembelajaran efektif. Jika produksi masih terkunci, nyatakan eksplisit dan jangan mulai membuat artefak produksi.
 
-### 22.8 Contoh penerapan keputusan SD-01 v2.2
+### 23.8 Contoh penerapan keputusan SD-01 v2.2
 
 Catat kasus berikut sebagai preseden terbatas, bukan kebijakan waiver global:
 - Objek: Blueprint SD-01 Pecahan Senilai v2.2.
@@ -738,7 +743,7 @@ Catat kasus berikut sebagai preseden terbatas, bukan kebijakan waiver global:
 - Batas: aset final V01–V10 belum diproduksi; runtime, aksesibilitas, pilot, kalibrasi empiris, dan efektivitas belum diuji. Approval desain tidak memberi izin produksi/deployment.
 - Preseden ini tidak mengubah gerbang review Master Blueprint Matematika atau blueprint bab lain.
 
-### 22.9 Checklist acceptance hasil SD-01
+### 23.9 Checklist acceptance hasil SD-01
 
 Sebelum menutup audit blueprint Matematika, auditor harus memastikan:
 - [ ] seluruh item aktual tercatat individual; jumlah harus dihitung dari artefak, bukan disalin dari klaim;
@@ -758,4 +763,4 @@ Sebelum menutup audit blueprint Matematika, auditor harus memastikan:
 
 - **v1.5 — 2 Januari 2027:** menghapus review ahli Matematika sebagai persyaratan acceptance/closure; membedakan re-audit independen fresh-room dan approval pemilik dari review ahli; memperjelas bahwa pilot, kalibrasi, runtime, aksesibilitas, dan produksi aset merupakan pemeriksaan/tahap terpisah dan tidak otomatis menjadi blocker kelengkapan dokumen; mengganti status `PENDING_EXPERT_REVIEW` menjadi `NOT_INDEPENDENTLY_REVIEWED`.
 - **v1.6 — 2 Januari 2027:** menyelaraskan checklist audit SP2 dengan kontrak SD-01 terkini: faktor/pembagi 2–5, prompt dan evidence Cycle A/B, serta pengecekan silang prompt–kunci–rubrik–traceability; review ahli tetap bukan gerbang acceptance.
-- **v1.7 — 2 Januari 2027:** menambahkan kontrol acceptance hasil SD-01 v2.2: rekonsiliasi item end-to-end, MCMA exact-set, normalisasi input/jawaban ekuivalen, validasi visual, novelty lintas fungsi item, status closure/owner waiver, pemisahan approval desain dari otorisasi produksi, serta preseden waiver yang terbatas hanya untuk SD-01 v2.2.
+- **v1.8 — 2 Januari 2027:** merekonsiliasi review fresh-room: menghapus kriteria sesi yang mengunci desain SD-01 dari acceptance lintas bab, memberi label non-normatif pada catatan historis SD-01 v1.0, menyelaraskan routing dan timing, menambahkan verifikasi kunci independen, bukti proses otomatis, scoring PGK kategori, serta definisi item paralel/transfer. Penomoran subbagian §22–§23 diselaraskan.
