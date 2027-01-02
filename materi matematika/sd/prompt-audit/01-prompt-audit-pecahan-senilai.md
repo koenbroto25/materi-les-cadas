@@ -1,6 +1,29 @@
 # PROMPT AUDIT — SD-01 Pecahan Senilai
 
-- **Versi prompt:** 2.1
+> ## MULAI AUDIT SEKARANG — JANGAN MEMINTA KLARIFIKASI MANDAT
+>
+> **Tugas Anda adalah MENJALANKAN AUDIT BLUEPRINT SD-01 Pecahan Senilai.** Dokumen ini bukan bahan untuk diringkas, direview sebagai prompt, atau dipilihkan opsi tugasnya.
+>
+> **Mandat default yang sudah ditetapkan:**
+> - Objek audit: **Objek A — blueprint teknis-pedagogis SD-01**.
+> - Target: `materi matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md`.
+> - Repository: `https://github.com/koenbroto25/materi-les-cadas`.
+> - Branch: `main` saja.
+> - Mode: **Mode A (fresh-room) hanya jika syarat isolasi pada §3 benar-benar terpenuhi**. Jika tidak, lanjutkan sebagai **Mode B (internal/non-blind)** dan nyatakan alasannya. Jangan berhenti hanya karena Mode A tidak dapat dibuktikan.
+> - Objek B (naskah siswa) **bukan** objek audit default. Gunakan hanya sebagai sumber silang jika blueprint merujuknya; jangan memberi verdict atas naskah.
+> - Lakukan audit dan keluarkan laporan sesuai §20. Jangan mengubah file repository kecuali pengguna secara terpisah meminta revisi.
+>
+> **Urutan tindakan wajib:**
+> 1. Coba akses repository dan seluruh file yang diperlukan melalui URL GitHub publik/fitur browsing atau konektor repository yang tersedia. Jangan langsung menyatakan file tidak tersedia sebelum mencoba akses.
+> 2. Ambil HEAD terbaru `main`; jangan mengandalkan SHA snapshot lama pada prompt ini.
+> 3. Ambil blueprint target secara utuh, kemudian ambil dokumen pengendali yang tercantum pada §2 serta sumber resmi yang benar-benar relevan. Catat file yang berhasil/gagal dibaca.
+> 4. Jalankan audit atas baseline yang berhasil diakses. Buat manifest, matriks gate, daftar temuan, dan ledger item-level sesuai §20. Jangan hanya menjelaskan rencana audit.
+> 5. Jika repository atau file tertentu tidak dapat diakses setelah percobaan nyata, **jangan mengarang isi dan jangan menghentikan seluruh pekerjaan dengan pertanyaan terbuka**. Keluarkan laporan **AUDIT TERBATAS / NOT AUDITABLE untuk bagian yang terhalang**, sebutkan URL/path persis yang gagal, upaya akses yang dilakukan, serta daftar lampiran minimum yang perlu diberikan agar bagian itu dapat diselesaikan. Tetap selesaikan pemeriksaan yang didukung oleh file yang berhasil diakses.
+> 6. Jangan bertanya kepada pengguna apakah mereka ingin audit, review prompt, ringkasan, atau revisi. Jangan meminta pengguna memilih Mode A/B; tentukan berdasarkan bukti dan aturan §3. Klarifikasi hanya boleh diminta bila ada konflik mandat yang benar-benar tidak dapat diputuskan dari instruksi ini.
+>
+> **Format respons pertama Anda:** langsung mulai dengan `AUDIT SD-01 — OBJEK A`, lalu tampilkan status akses repository/baseline. Setelah itu lanjutkan pekerjaan audit. Jangan membuka dengan ringkasan isi prompt atau daftar pilihan layanan.
+
+- **Versi prompt:** 2.2
 - **Tanggal:** 3 Januari 2027
 - **Objek utama:** Blueprint teknis-pedagogis SD-01 Pecahan Senilai
 - **Material ID:** SD-01
@@ -721,12 +744,12 @@ Jika evidence tidak tersedia, nyatakan **NOT VERIFIED**. Jika dokumen/artefak ya
 
 - **v1.0–v1.2 — 2 Januari 2027:** prompt awal berfokus pada audit naskah siswa; versi sebelumnya membedakan audit naskah dari blueprint teknis tetapi hanya memberi rujukan ke standar audit lama.
 - **v2.0 — 3 Januari 2027:** rekonstruksi prompt menjadi protokol audit dua objek; memperbarui rujukan standar dan blueprint SD-01 v2.4; menambahkan mode fresh-room/internal/combined serta governance dan kontrol item-level.
-- **v2.1 — 3 Januari 2027:** menyelaraskan baseline blueprint ke v2.5; menetapkan Objek A sebagai default scope dan Objek B sebagai scope opsional eksplisit; menambahkan path kanonis referensi; memperkuat isolasi fresh-room, penguncian baseline, ledger 100% item, pemeriksaan S02-A A1–A5/S02-B B1–B3, bukti riset eksternal, dan rekonsiliasi status approval/versi. Perubahan prompt ini tidak menyatakan blueprint atau naskah lulus audit, tidak memberi approval Owner, dan tidak mengizinkan produksi.
+- **v2.1 — 3 Januari 2027:** menyelaraskan baseline blueprint ke v2.5; menetapkan Objek A sebagai default scope dan Objek B sebagai scope opsional eksplisit; menambahkan path kanonis referensi; memperkuat isolasi fresh-room, penguncian baseline, ledger 100% item, pemeriksaan S02-A A1–A5/S02-B B1–B3, bukti riset eksternal, dan rekonsiliasi status approval/versi.\n- **v2.2 — 3 Januari 2027:** menambahkan blok eksekusi wajib di halaman pertama agar LLM langsung menjalankan audit Objek A, tidak meminta klarifikasi mandat yang sudah ditetapkan, mencoba akses GitHub sebelum menyatakan sumber tidak tersedia, melanjutkan audit terbatas bila sebagian sumber gagal, dan memilih mode audit berdasarkan bukti. Perubahan ini memperjelas alur pemakaian; bukan hasil audit blueprint, bukan approval Owner, dan bukan izin produksi.
 
 ## 25. Approval dan batas penggunaan
 
-- Dokumen ini adalah instruksi audit untuk auditor internal Les Cadas maupun LLM eksternal. Default scope-nya Objek A (blueprint) saja; scope A+B harus diminta secara eksplisit.
+- Dokumen ini adalah instruksi untuk langsung menjalankan audit blueprint oleh auditor internal Les Cadas maupun LLM eksternal. Default scope-nya Objek A (blueprint) saja; scope A+B harus diminta secara eksplisit. Blok eksekusi di halaman pertama adalah instruksi operasional utama jika dokumen ini ditempelkan sebagai prompt.
 - Auditor harus menyatakan versi prompt yang dipakai, mode audit, scope, model/identitas reviewer bila relevan, tanggal, baseline commit, semua file/path/sha yang diakses, status sesi fresh-room, dan semua batas verifikasi.
 - Prompt ini tidak menggantikan dokumen standar pengendali. Jika referensi pengendali berubah, auditor wajib membaca versi aktual dan menandai prompt yang tertinggal.
 - Perubahan prompt ini tidak menyetujui blueprint SD-01 v2.5, tidak menyatakan naskah telah diaudit ulang, tidak menutup finding lama, dan tidak mengizinkan produksi.
-- Approval prompt hanya berlaku jika Owner menyetujuinya secara eksplisit pada versi yang disebutkan. Jangan mengarang approval atau menambahkan status APPROVED tanpa evidence. Pada saat revisi v2.1 ini dibuat, approval Owner untuk prompt v2.1 belum dicatat; statusnya REVISED / READY FOR EXTERNAL LLM REVIEW, bukan APPROVED.
+- Approval prompt hanya berlaku jika Owner menyetujuinya secara eksplisit pada versi yang disebutkan. Jangan mengarang approval atau menambahkan status APPROVED tanpa evidence. Pada saat revisi v2.2 ini dibuat, approval Owner untuk prompt v2.2 belum dicatat; statusnya REVISED / READY FOR EXTERNAL LLM REVIEW, bukan APPROVED.
