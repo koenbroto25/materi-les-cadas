@@ -350,15 +350,15 @@ Audit ulang diperlukan setelah perubahan substantif pada kompetensi, prasyarat, 
 
 ## 16. Klarifikasi audit lintas bab pasca-audit independen — 1 Januari 2027
 
-### 15.1 Jumlah artefak dan item
+### 16.1 Jumlah artefak dan item
 
 Angka jumlah item, probe, segmen, checkpoint, dan retest tidak boleh di-hardcode sebagai standar lintas bab. Nilainya harus mengikuti blueprint bab yang diaudit. Audit menilai apakah jumlah yang ditetapkan memadai untuk konstruk, validitas diagnostik, risiko menebak, dan implementability. Enam item dasar dan sembilan segmen adalah keputusan khusus pilot Pecahan Senilai, bukan persyaratan universal.
 
-### 15.2 Routing deterministik
+### 16.2 Routing deterministik
 
 Untuk setiap item diagnostik, auditor harus menemukan aturan eksplisit bagi CORRECT, PARTIAL, INCORRECT, BLANK dan INVALID. Untuk probe, semua kombinasi hasil yang mungkin harus memiliki satu outcome. Evidence yang tidak lengkap atau bertentangan tidak boleh otomatis dianggap salah atau benar; gunakan NEEDS_REVIEW. Setelah setiap sesi remediasi, semua prasyarat kritis dievaluasi ulang dan S01 hanya terbuka setelah semuanya terpenuhi atau ada override manusia berwenang yang tercatat.
 
-### 15.3 Audit pada commit tertentu
+### 16.3 Audit pada commit tertentu
 
 Auditor boleh menerima SHA yang dipatok sebagai objek audit, dengan syarat:
 1. SHA dan blob SHA tiap file dicatat.
@@ -366,11 +366,11 @@ Auditor boleh menerima SHA yang dipatok sebagai objek audit, dengan syarat:
 3. Bila berbeda dari HEAD main, hasil hanya berlaku untuk SHA yang diaudit dan tidak boleh diklaim sebagai audit HEAD main.
 4. Perubahan setelah SHA audit memerlukan audit ulang atas SHA baru.
 
-### 15.4 Scoring, evidence dan status
+### 16.4 Scoring, evidence dan status
 
 Auditor harus memeriksa pemisahan prerequisite evidence dari core mastery evidence, scorer tiap format, pending human review, status blank/invalid/technical failure, ambang per komponen, bukti lintas item, dan definisi chapter completion. Tidak boleh menerima istilah “dua kesempatan” tanpa definisi item, sesi, scorer, versi, dan cara menggabungkan evidence.
 
-### 15.5 Status audit dan batas klaim
+### 16.5 Status audit dan batas klaim
 
 Audit AI dapat dilakukan sebelum approval sebagai quality gate. Audit AI bukan approval pemilik, review guru/ahli, verifikasi sumber yang belum diakses, uji runtime, uji aksesibilitas, atau uji murid. Semua status tersebut harus dilaporkan terpisah.
 
