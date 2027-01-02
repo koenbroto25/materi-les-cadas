@@ -527,3 +527,68 @@ Semua 17 file materi final memiliki bagian **Acceptance konten item-level — 31
 ### 22.5 HEAD untuk kelanjutan
 
 Semua perubahan sampai bagian ini berada di branch `main`. Status CI pada HEAD register tidak PASS: GitHub menunjukkan `pending`, tanpa status checks dan tanpa workflow run. Ini tidak membatalkan cross-check konten, tetapi juga tidak boleh disebut CI PASS.
+
+## 23. Rekonsiliasi acceptance dan status gerbang — 2 Januari 2027
+
+**Tujuan:** menyatukan hasil CA-001–CA-008, screening P0-SCR, ledger item-level, dan gerbang §12 tanpa menaikkan status melampaui bukti.
+
+**Baseline rekonsiliasi:** branch `main`; cross-audit blob `88a734bd23b30afe4994477dccd7106f4aa70e88`; ledger item-level blob `ef1012ede1b191bf17059f8e42c23f376231b2a2`. Semua perubahan/rujukan harus di-fetch ulang dari HEAD setelah commit addendum ini.
+
+### 23.1 Keputusan per CA
+
+| ID | Hasil yang tercatat | Batas bukti | Status acceptance |
+|---|---|---|---|
+| CA-001 | Nomor kanonik dan dependensi aljabar konsisten setelah koreksi register. | Keputusan berlaku pada sambungan dan label yang diperiksa; bukan sertifikasi seluruh butir bab. | AUTHOR-ADDRESSED; hasil substantif tercatat |
+| CA-002 | Faktor skala panjang, luas, dan volume dibedakan konsisten. | Sambungan konsep yang diperiksa. | AUTHOR-ADDRESSED; hasil substantif tercatat |
+| CA-003 | Terminologi jaring-jaring dan pengukuran ditinjau. | Sambungan konsep yang diperiksa. | AUTHOR-ADDRESSED; hasil substantif tercatat |
+| CA-004 | Statistika, frekuensi relatif, peluang teoretis, dan harapan dibedakan. | Sambungan konsep yang diperiksa. | AUTHOR-ADDRESSED; hasil substantif tercatat |
+| CA-005 | Bilangan, estimasi, rasio, unit rate, dan pemodelan konsisten pada sambungan yang diperiksa. | Pemeriksaan konteks soal secara menyeluruh masih dapat diperluas. | AUTHOR-ADDRESSED; hasil substantif tercatat |
+| CA-006 | Sudut, Pythagoras, kongruensi, dan kesebangunan konsisten pada sambungan yang diperiksa. | Sambungan konsep yang diperiksa. | AUTHOR-ADDRESSED; hasil substantif tercatat |
+| CA-007 | Cek kewajaran Pythagoras diperjelas melalui revisi SMP 3.2. | Perlu dipahami sebagai koreksi/penajaman, bukan bukti audit seluruh butir. | AUTHOR-ADDRESSED; revisi tercatat |
+| CA-008 | Fungsi, input-output, posisi/suku barisan, dan jumlah deret dibedakan. | Sambungan konsep yang diperiksa. | AUTHOR-ADDRESSED; hasil substantif tercatat |
+
+AUTHOR-ADDRESSED tidak sama dengan INDEPENDENTLY-CLOSED. Tidak ada CA yang dinaikkan menjadi independently closed tanpa review independen yang sesuai.
+
+### 23.2 Rekonsiliasi gerbang §12
+
+| Gerbang §12 | Bukti terkini | Keputusan |
+|---|---|---|
+| Seluruh 17 materi tercatat diperiksa | Inventaris 17/17 dan catatan CA pada materi terkait. | TERPENUHI untuk inventaris/review yang tercatat. |
+| Semua jalur prasyarat relevan dinilai | CA-001–CA-008 dan P0-SCR-01–09 mempunyai hasil tertulis pada sambungan yang diperiksa. P0-SCR-02 masih menyebut perluasan konteks soal. | PARTIAL; tidak boleh diperluas menjadi klaim semua jalur dan semua item. |
+| Tidak ada P0 terkonfirmasi yang terbuka | Tidak ada P0 kesalahan terkonfirmasi pada CA-001–CA-008; P0-SCR-10 dan P0-SCR-11 masih berstatus BELUM DITUTUP sebagai screening global. | BELUM TERPENUHI. |
+| Setiap P1 memiliki keputusan/tindak lanjut | CA-001 dan CA-007 memiliki keputusan/revisi tertulis; catatan lainnya tercatat pada bab terkait. | TERPENUHI pada P1 yang teridentifikasi; tetap tunduk pada verifikasi catatan/commit. |
+| Catatan relevan ditempel pada bab terkait | Log §18 menyebut catatan CA-001–CA-008 telah ditambahkan pada bab yang terlibat. | TERCATAT; provenance file/commit tetap harus dipelihara. |
+| Setiap revisi di-fetch ulang dari main | Riwayat commit tersedia; fetch pascaperubahan untuk baseline rekonsiliasi ini wajib dilakukan. | PARTIAL sampai verifikasi pascakomit addendum. |
+| Klaim TKA dapat ditelusuri ke sumber resmi | Sumber primer dan pemetaan judul tercatat pada §20.1–20.2. Audit per klaim/subbagian/butir belum lengkap. | PARTIAL; P0-SCR-10 tetap terbuka. |
+| Batas audit dinyatakan | §20.3–20.6 dan ledger §8–§11 menyatakan batas pemeriksaan. | TERPENUHI. |
+
+### 23.3 Batas acceptance ledger — 385 latihan
+
+Ledger item-level mencatat 385 latihan dengan nomor kunci yang cocok, 116 contoh kerja, 35 PG, 19 PGK, dan 70 transfer. Namun, ledger secara eksplisit menyatakan bahwa prompt dan kunci terlihat bersamaan serta tidak ada rekaman hasil hitung independen key-hidden untuk seluruh 385 item.
+
+Karena itu:
+- `CONTENT DESK ACCEPTANCE PASS` hanya berlaku pada inventaris dan cross-check non-blind yang dijelaskan ledger;
+- `STRICT BLIND ACCEPTANCE` tetap `NOT CERTIFIED`;
+- tidak boleh menyebut 385 soal telah lulus hitung ulang key-hidden;
+- penerimaan akhir ledger tetap ditahan sampai worksheet key-hidden per item tersedia, berisi hasil/jejak hitung independen sebelum kunci dibuka, lalu dilakukan rekonsiliasi hasil independen terhadap kunci.
+
+### 23.4 Status akhir rekonsiliasi
+
+**CROSS-AUDIT ACCEPTANCE: NOT CLOSED / NOT PASS.**
+
+Alasan yang menentukan:
+1. P0-SCR-10 (verifikasi klaim cakupan TKA/CP/pengayaan per klaim dan per butir) belum ditutup.
+2. P0-SCR-11 (sweep global istilah, notasi, satuan, dan pembulatan pada 17 materi) belum ditutup.
+3. Acceptance ledger 385 latihan belum memiliki bukti strict key-blinded per item.
+4. Sejumlah hasil CA adalah keputusan pada sambungan yang diperiksa, bukan bukti bahwa semua butir lintas 17 materi telah diaudit ulang.
+
+**Langkah penutupan berikutnya (urutan wajib):**
+1. Buat worksheet key-hidden yang memuat prompt/item ID dan data soal saja; jangan sertakan kunci, pembahasan, atau jawaban terbitan.
+2. Catat perhitungan/penalaran independen per item sebelum membuka kunci; simpan jejak yang dapat diaudit.
+3. Setelah seluruh item yang diwajibkan selesai, buka kunci dan rekonsiliasi jawaban, distraktor, satuan, pembulatan, asumsi, dan ketunggalan jawaban.
+4. Selesaikan P0-SCR-10 per klaim sumber dan per item; bedakan TKA eksplisit, CP, pengayaan, dan dukungan pedagogis.
+5. Selesaikan P0-SCR-11 melalui sweep global semua istilah, simbol, satuan, indeks, desimal/pemisah ribuan, dan aturan pembulatan.
+6. Periksa semua catatan bab, perbaikan, dan SHA dari `main`; tutup setiap temuan hanya dengan bukti yang sesuai.
+7. Jalankan kembali matriks §23.2. Hanya jika seluruh gerbang wajib terpenuhi, acceptance dapat diajukan untuk penutupan.
+
+Tidak ada perubahan pada materi final dalam addendum ini. Addendum ini merekonsiliasi status; bukan pengganti worksheet key-hidden dan bukan klaim bahwa audit global telah selesai.
