@@ -2,9 +2,9 @@
 ## Pedoman Universal Produksi Pembelajaran Digital Lintas Mata Pelajaran Les Cadas
 
 - **Status:** Standar induk wajib dibaca sebelum merancang, menulis, membuat, menguji, atau memperbarui paket pembelajaran digital untuk setiap bab.
-- **Status audit AI:** REVISED AFTER AUDIT — koreksi cakupan universal dan tata nomor telah diterapkan pada v2.4; menunggu review/persetujuan pemilik untuk versi baru. Produksi tetap terkunci.
-- **Versi:** 2.4
-- **Tanggal:** 1 Januari 2027
+- **Status audit AI:** REVISED AFTER AUDIT — koreksi cakupan universal, bukti proses mandiri, dan gerbang review telah diterapkan pada v2.5; menunggu review/persetujuan pemilik untuk versi baru. Produksi tetap terkunci.
+- **Versi:** 2.5
+- **Tanggal:** 2 Januari 2027
 - **Bahasa:** Indonesia.
 - **Cakupan:** seluruh jenjang dan mata pelajaran Les Cadas yang diputuskan untuk dikembangkan menjadi pengalaman belajar digital. Bagian Matematika adalah contoh domain, bukan batas cakupan.
 - **Catatan penerapan:** bagian §3–§16 awalnya dirumuskan dengan contoh operasional Matematika; prinsip lintas domain wajib dibaca bersama §26, sedangkan metode/representasi Matematika tidak boleh dipaksakan ke domain lain.
