@@ -824,7 +824,7 @@ Terdapat 84 item dengan ID unik: 81 item `item_version = 1.5` dan tiga item yang
 | SP1-TEACH-WHOLE-01 | 2.0 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | SD01-V04 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | 6 cm dan 10 cm; tidak menyamakan proporsi dengan panjang | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-WHOLE |
 | SP1-RT-MEAN-01 | 2.0 | SP1 §6.1 | FRAC-MEANING / SD01-PRE-MEANING | SD01-V01 | PGK MCMA; AUTO_KEY | APPLYING | ERR-NOTATION | model 3/8 dan interpretasi benar | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-MEANING |
 | SP1-RT-WHOLE-01 | 2.0 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | SD01-V04 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | 5 L dan 9 L; kesimpulan pasti berbeda | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-WHOLE |
-| SP2-TEACH-M01 | 1.5 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | hitung/representasi; RUBRIC_REVIEW | KNOWING | ERR-MULTIPLY | 5×4=20 | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-MULT |
+| SP2-TEACH-M01 | 2.0 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | PGK MCMA; AUTO_KEY | KNOWING | ERR-MULTIPLY | 5×4=20; lima kelompok berisi empat; pilih semua pernyataan benar tentang array | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-MULT |
 | SP2-TEACH-D01 | 1.5 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | hitung/representasi; RUBRIC_REVIEW | KNOWING | ERR-DIVIDE | 40÷5=8; cek 8×5=40 | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-DIV |
 | SP2-RT-M01 | 1.5 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | array + hitung; AUTO_KEY | KNOWING | ERR-MULTIPLY | 3×5=15; tiga kelompok berisi lima | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-MULT |
 | SP2-RT-D01 | 1.5 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | hitung + cek; AUTO_KEY | KNOWING | ERR-DIVIDE | 24÷4=6; cek balik tepat | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-DIV |
@@ -1039,7 +1039,7 @@ Pemeriksaan historis dilakukan terhadap isi blueprint, materi final bab, standar
 
 **Pemeriksaan struktural yang dijalankan:**
 - 84 baris item; 84 Item ID unik; tidak ada baris dengan jumlah kolom yang tidak sesuai.
-- Seluruh 84 baris memakai `item_version=1.5`, `target_time_sec=NOT_CALIBRATED`, dan klasifikasi `PREREQUISITE` atau `CORE`.
+- Seluruh 84 baris memakai `target_time_sec=NOT_CALIBRATED` dan klasifikasi `PREREQUISITE` atau `CORE`; distribusi item_version v2.0 adalah 29 × 1.5 dan 55 × 2.0.
 - Seluruh 84 baris memiliki rubric profile; seluruh profile tunggal terdefinisi pada §10.3. Profile gabungan `R-MEANING + R-VISUAL` kini memiliki aturan penerapan eksplisit.
 - Inventaris V01–V10 tetap berupa spesifikasi aset, bukan bukti file final. Tiga SVG lama tidak dipakai dan tetap dihapus.
 - Revisi internal menemukan dan memperbaiki metadata versi item/rubrik yang tertinggal di §15.1 serta ketidaksesuaian varian visual CP-02B antara tabel inventaris dan spesifikasi subvarian.
