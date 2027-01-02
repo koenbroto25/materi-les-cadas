@@ -97,7 +97,7 @@ Gunakan urutan otoritas berikut:
 
 1. Instruksi dan keputusan eksplisit terbaru dari pemilik.
 2. `project-rules.md` untuk batas kewenangan, prosedur kerja, approval, dan pemisahan tanggung jawab repository.
-3. `master-blueprint.md` sebagai standar universal produksi pembelajaran lintas mata pelajaran; statusnya telah disetujui pemilik.
+3. `master-blueprint.md` sebagai standar universal produksi pembelajaran lintas mata pelajaran. Status approval harus diperiksa per versi: approval versi sebelumnya tidak otomatis mengesahkan revisi v2.4 atau versi sesudahnya; header dan catatan keputusan pemilik pada versi terkini menjadi acuan.
 4. Blueprint khusus mata pelajaran yang telah melewati review dan approval pemilik. Untuk Matematika, `master-blueprint-mat.md` masih menunggu review independen pihak ketiga dan belum boleh diajukan untuk review pemilik sebelum semua temuan ditutup dan dinyatakan approved.
 5. Dokumen audit mata pelajaran dan blueprint bab, sesuai status persetujuan dan versi masing-masing.
 6. Materi final, ledger, prompt audit, register revisi, dan dokumen pendukung sesuai fungsi dan statusnya.
@@ -113,13 +113,12 @@ Jangan menganggap dokumen turunan, audit report, atau revision register dapat me
 
 ## 7. Gerbang review dan approval yang sedang berlaku
 
-1. `master-blueprint.md` telah disetujui pemilik. Jangan meminta persetujuan ulang tanpa perubahan substantif yang memang memerlukan keputusan baru.
-2. `master-blueprint-mat.md` dan blueprint Matematika terkait masih berada dalam proses review independen pihak ketiga. Jangan meminta pemilik meninjau atau menyetujui blueprint Matematika sebelum review pihak ketiga selesai, seluruh temuan ditangani, bukti closure diverifikasi, dan verdict akhir memenuhi gerbang yang ditetapkan.
-   - **Pengecualian terbatas yang telah diputuskan pemilik:** Blueprint SD-01 Pecahan Senilai v2.2 mendapat waiver re-audit independen fresh-room dan approval pemilik pada 2 Januari 2027. Keputusan ini hanya berlaku untuk SD-01 v2.2 sebagai dokumen desain; bukan perubahan gerbang umum, bukan preseden otomatis untuk master blueprint atau bab lain, dan bukan otorisasi produksi/deployment.
-3. Audit internal bukan review independen pihak ketiga.
-4. Audit AI bukan persetujuan pemilik, bukan uji murid, bukan uji guru, bukan runtime test, dan bukan bukti efektivitas empiris.
-5. Jangan mengklaim “all approved”, “independent review complete”, “PASS”, atau “closed” tanpa bukti yang sesuai dan provenance yang jelas.
-6. Jika pihak ketiga belum mengembalikan hasil, statusnya adalah menunggu review; jangan mengarang progres atau menganggap prompt yang disiapkan sudah dikirim.
+1. Review independen fresh-room dilakukan sebelum pengajuan approval pemilik. Reviewer dapat berupa pihak manusia independen atau LLM eksternal yang membaca baseline terkini secara mandiri. Catat jenis reviewer dan batas pembuktiannya. Review LLM eksternal dapat menjadi fresh-room AI review, tetapi tidak boleh diklaim sebagai review manusia/ahli atau validasi empiris.
+2. Untuk `master-blueprint-mat.md` dan blueprint Matematika terkait, seluruh temuan substantif harus direkonsiliasi, closure diverifikasi pada commit terbaru, dan verdict fresh-room review harus memenuhi kriteria sebelum diajukan kepada pemilik.
+3. **Pengecualian terbatas yang telah diputuskan pemilik:** Blueprint SD-01 Pecahan Senilai v2.2 mendapat waiver re-audit independen fresh-room dan approval pemilik pada 2 Januari 2027. Keputusan ini hanya berlaku untuk SD-01 v2.2 sebagai dokumen desain; bukan perubahan gerbang umum, bukan preseden otomatis untuk master blueprint atau bab lain, dan bukan otorisasi produksi/deployment.
+4. Audit internal bukan fresh-room review independen. Audit AI internal setelah approval adalah pemeriksaan terpisah dan bukan persetujuan pemilik, bukan uji murid/guru, bukan runtime test, dan bukan bukti efektivitas empiris.
+5. Approval pemilik tetap diberikan secara eksplisit. Jangan mengklaim “all approved”, “independent review complete”, “PASS”, atau “closed” tanpa bukti dan provenance yang sesuai.
+6. Jika reviewer belum mengembalikan hasil, statusnya menunggu review; jangan mengarang progres atau menganggap prompt yang disiapkan sudah dikirim.
 
 ## 8. Disiplin repository, perubahan, dan deployment
 
