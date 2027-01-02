@@ -1,7 +1,7 @@
 # AI AUDIT REFERENCE — BLUEPRINT MATEMATIKA LES CADAS
 
 - **Status:** REVISED — protokol operasional audit teknis khusus blueprint Matematika v1.8; direkonsiliasi terhadap review fresh-room 2 Januari 2027. Menunggu review/approval pemilik sebagai standar audit.
-- **Versi:** 1.8
+- **Versi:** 1.9
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** audit terhadap `master-blueprint-mat.md` dan seluruh blueprint bab Matematika Les Cadas.
 - **Dokumen pendamping wajib:** `master-blueprint.md`, `master-blueprint-mat.md`, `acuan-tka-mat.md`, `ai-audit-reference.md`, materi final bab, dan sumber resmi Matematika yang relevan.
@@ -761,9 +761,51 @@ Sebelum menutup audit blueprint Matematika, auditor harus memastikan:
 - [ ] approval desain dipisahkan dari otorisasi produksi, QA, runtime, dan validasi empiris;
 - [ ] residual risk dan pekerjaan downstream tetap terlihat.
 
+## 23. Gate M — pemisahan S02-A presisi dan S02-B performa waktu
+
+Gate ini wajib digunakan untuk mengaudit `master-blueprint-mat.md` dan setiap blueprint bab Matematika yang menerapkan S02. Auditor tidak boleh menyamakan presisi teknik/jawaban dengan kecepatan.
+
+### 23.1 S02-A — penguasaan presisi teknik dan jawaban
+
+Periksa apakah S02-A dibagi menjadi fase latihan yang mempunyai tujuan, Skill ID, item, feedback, evidence, dan kondisi selesai yang dapat diperiksa:
+
+- [ ] **A1 Diagnosis teknik:** mengidentifikasi kesalahan pemahaman, pemilihan strategi, dan/atau penerapan Three-Step.
+- [ ] **A2 Latihan terbimbing:** membangun prosedur SIAPKAN → KERJAKAN → SELESAIKAN dengan bantuan dan feedback korektif.
+- [ ] **A3 Latihan mandiri:** menguji penerapan teknik tanpa bantuan penuh.
+- [ ] **A4 Variasi dan transfer:** menguji penerapan pada item/konteks/representasi baru, bukan sekadar mengganti angka.
+- [ ] **A5 Validasi presisi:** menggunakan item baru yang tidak dipakai pada latihan sebelumnya untuk membuktikan penguasaan.
+- [ ] Kelulusan S02-A mensyaratkan **presisi teknik/proses dan presisi jawaban secara bersamaan** sesuai kriteria per Skill ID.
+- [ ] Kecepatan/waktu bukan syarat kelulusan S02-A; timer tidak boleh mengganggu pembuktian presisi.
+- [ ] Siswa yang belum memenuhi kriteria diarahkan ke fase remediasi yang sesuai dengan Skill ID/error code, kemudian menjalani validasi ulang menggunakan item paralel.
+- [ ] Bukti untuk keputusan presisi mencukupi dan independen sesuai lantai bukti §18.3; item validasi bukan salinan contoh/checkpoint.
+
+### 23.2 S02-B — peningkatan kecepatan dan manajemen waktu
+
+Periksa apakah S02-B hanya dibuka setelah gerbang presisi S02-A lulus dan memiliki progresi yang jelas:
+
+- [ ] **B1 Kelancaran:** meningkatkan kelancaran penerapan teknik yang sudah dikuasai tanpa tekanan timer ketat.
+- [ ] **B2 Benchmark waktu:** latihan dengan target waktu yang memiliki dasar dan status kalibrasi yang dinyatakan.
+- [ ] **B3 Latihan campuran/simulasi paket:** melatih alokasi waktu, pemilihan strategi, keputusan lanjut/tandai/lewati bila format memungkinkan, serta pemeriksaan ulang.
+- [ ] Tujuan utama S02-B adalah peningkatan kecepatan dan manajemen waktu; bukan mengajarkan ulang presisi sebagai konstruk utama.
+- [ ] Presisi teknik/proses dan jawaban tetap dipantau sebagai guardrail; metrik presisi dan waktu dicatat serta dilaporkan terpisah.
+- [ ] Hasil lebih cepat dengan kesalahan bertambah tidak dinilai sebagai kemajuan.
+- [ ] Target waktu per item mengikuti status kalibrasi; rata-rata waktu paket TKA tidak diubah menjadi hard limit per item.
+- [ ] Jumlah item, paket, dan pengulangan ditentukan per Skill ID/blueprint bab; jangan mengunci jumlah universal tanpa dasar.
+
+### 23.3 Pengembalian dari S02-B ke S02-A
+
+- [ ] Blueprint menetapkan kondisi terukur yang menunjukkan presisi teknik/proses atau jawaban turun di bawah kriteria S02-A.
+- [ ] Saat presisi turun, progresi timed dihentikan dan siswa dikembalikan ke fase S02-A yang relevan berdasarkan Skill ID/error code.
+- [ ] Remediasi tidak mengulang paket identik secara mekanis; gunakan dukungan dan item paralel yang sesuai dengan akar kesalahan.
+- [ ] Siswa wajib lulus validasi presisi ulang sebelum melanjutkan S02-B.
+- [ ] Flowchart pedagogis menampilkan arah kembali tersebut; implementasi state, routing, unlock, penyimpanan, dan riwayat tetap menjadi tanggung jawab LMS, bukan detail runtime di repository materi.
+
+**Temuan MAJOR** bila S02-A dan S02-B masih mencampur sasaran presisi dan waktu, fase latihan tidak menghasilkan evidence yang dapat diverifikasi, atau aturan kembali tidak tersedia. **BLOCKER/CRITICAL** bila desain memaksa siswa mengejar waktu sebelum presisi terbukti sehingga berisiko mengukuhkan prosedur/jawaban yang salah, atau menganggap hasil cepat yang salah sebagai mastery. Tingkat severity akhir mengikuti dampak aktual pada blueprint yang diaudit.
+
 ## 24. Change log
 
 - **v1.5 — 2 Januari 2027:** menghapus review ahli Matematika sebagai persyaratan acceptance/closure; membedakan re-audit independen fresh-room dan approval pemilik dari review ahli; memperjelas bahwa pilot, kalibrasi, runtime, aksesibilitas, dan produksi aset merupakan pemeriksaan/tahap terpisah dan tidak otomatis menjadi blocker kelengkapan dokumen; mengganti status `PENDING_EXPERT_REVIEW` menjadi `NOT_INDEPENDENTLY_REVIEWED`.
 - **v1.6 — 2 Januari 2027:** menyelaraskan checklist audit SP2 dengan kontrak SD-01 terkini: faktor/pembagi 2–5, prompt dan evidence Cycle A/B, serta pengecekan silang prompt–kunci–rubrik–traceability; review ahli tetap bukan gerbang acceptance.
 - **v1.7 — 2 Januari 2027:** menambahkan kontrol acceptance SD-01 v2.2 untuk MCMA exact-set, normalisasi jawaban, visual, novelty, status closure/waiver, dan pemisahan approval desain dari otorisasi produksi.
 - **v1.8 — 2 Januari 2027:** merekonsiliasi review fresh-room: menghapus kriteria sesi yang mengunci desain SD-01 dari acceptance lintas bab, memberi label non-normatif pada catatan historis SD-01 v1.0, menyelaraskan routing dan timing, menambahkan verifikasi kunci independen, bukti proses otomatis, scoring PGK kategori, serta definisi item paralel/transfer. Penomoran subbagian §22–§23 diselaraskan.
+- **v1.9 — 2 Januari 2027:** menambahkan Gate M untuk mengaudit pemisahan S02-A (fase A1–A5 guna membuktikan presisi teknik/proses dan jawaban) dari S02-B (fase B1–B3 khusus peningkatan kecepatan/manajemen waktu), gerbang presisi, pemantauan metrik terpisah, pengembalian ke fase S02-A yang relevan, dan validasi ulang sebelum kembali ke latihan waktu.
