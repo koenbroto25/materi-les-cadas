@@ -205,3 +205,28 @@ Untuk pekerjaan lintas mata pelajaran, gunakan audit reference universal dan blu
 **Minta approval pemilik:** ide baru di luar dokumen/keputusan, perubahan standar atau arsitektur, perubahan scope, pekerjaan lintas-repository, dan tindakan berisiko/berkonsekuensi operasional.
 
 **Jangan lakukan:** mengulang pertanyaan atau pekerjaan tanpa alasan terverifikasi, memperluas scope diam-diam, mengubah keputusan yang disetujui, mengklaim hasil yang belum diuji, atau melakukan deployment/perubahan production tanpa persetujuan eksplisit.
+
+
+---
+
+## 8. Register keputusan Owner — 3 Januari 2027
+
+### 8.1 Persetujuan dokumen dan benchmark
+
+Owner memberikan persetujuan eksplisit pada 3 Januari 2027 untuk:
+
+1. `master-blueprint.md` versi 2.9 — `APPROVED`.
+2. `ai-audit-reference.md` versi 1.6 — `APPROVED`.
+3. `master-blueprint-mat.md` versi 2.0 — `APPROVED`.
+4. Kerangka/benchmark desain waktu soal Matematika — `APPROVED` sebagai kerangka desain untuk dikalibrasi.
+
+Persetujuan benchmark tidak boleh ditafsirkan sebagai klaim bahwa kalibrasi empiris telah selesai. Validasi melalui pilot/data aktual tetap diperlukan sebelum menyatakan benchmark tervalidasi secara empiris.
+
+### 8.2 T-06 — persetujuan sementara bersyarat
+
+- **Item:** usulan penambahan kualifikasi “bila tersedia” pada rekomendasi terkait di `lms-recommendation.md`.
+- **Status keputusan Owner:** `TEMPORARY APPROVED`.
+- **Tanggal keputusan:** 3 Januari 2027.
+- **Syarat peninjauan ulang:** setelah (1) LES CADAS LMS selesai dan (2) pilot project CADAS Materi Production selesai.
+- **Tindakan setelah kedua syarat terpenuhi:** tinjau kembali kebutuhan dan dampak kualifikasi tersebut, lalu minta keputusan final Owner. Sampai keputusan final diberikan, status T-06 tidak boleh dinaikkan menjadi `APPROVED` permanen.
+- **Batas repository:** pada saat pencatatan ini, `lms-recommendation.md` tidak ditemukan pada root repository `materi-les-cadas` di branch `main`. Karena itu, keputusan sementara dicatat di register governance ini; file rekomendasi yang tidak tersedia tidak dibuat atau diubah dengan asumsi.
