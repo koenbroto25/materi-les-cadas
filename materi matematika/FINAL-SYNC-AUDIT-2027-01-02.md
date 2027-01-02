@@ -32,7 +32,7 @@ Hierarki yang berlaku:
 | Dokumen | Versi/status yang terlihat di main | Kesimpulan |
 |---|---|---|
 | `acuan-tka-mat.md` | v1.4 — APPROVED, 2 Jan 2027 | Approval eksplisit Owner terverifikasi dan terbatas pada dokumen/versi ini. |
-| `master-blueprint-mat.md` | v2.0 — REVISED, menunggu approval Owner | v1.9 tetap versi terakhir yang disetujui; v2.0 belum boleh dianggap approved. |
+| `master-blueprint-mat.md` | v2.0 — APPROVED oleh Owner, 2 Jan 2027 | Approval eksplisit berlaku untuk file dan versi 2.0; fresh-room independent review, jika belum dilakukan, tetap merupakan gerbang terpisah. |
 | `master-blueprint.md` | v2.9 — REVISED | Isi dan changelog menunjukkan revisi; approval Owner untuk v2.9 tidak tercatat secara eksplisit pada metadata yang diperiksa. |
 | `ai-audit-reference.md` | v1.6 — REVISED; approval NOT RECORDED / NOT VERIFIED | v1.5 dan v1.6 merupakan revisi berurutan; metadata approval menyatakan belum tercatat/terverifikasi. |
 | `ai-audit-reference-mat.md` | v2.1 — REVISED | Isi v2.1 terverifikasi pada commit `634102b`; header/status disejajarkan pada `9d09cbf`. Entri changelog memang tertinggal dan perlu direkonsiliasi berbasis dua commit tersebut. |
@@ -54,9 +54,9 @@ Persetujuan SD-01 v2.2 yang dicatat dalam `ai-audit-reference-mat.md` §23.8 ada
 - **Status:** AUTHOR-ADDRESSED melalui rekonsiliasi changelog berbasis bukti commit `634102b` (isi v2.1) dan `9d09cbf` (header/status v2.1); perlu verifikasi fetch ulang setelah commit.
 
 ### SYNC-03 — Approval Master Blueprint Matematika v2.0
-- **Temuan:** v2.0 adalah revisi substantif yang menegaskan TKA sebagai model acuan latihan berbasis waktu dan menetapkan S02-B wajib setiap bab; status dokumen secara eksplisit menunggu Owner.
-- **Tindakan:** tidak mengubah status menjadi APPROVED.
-- **Status:** WAITING OWNER APPROVAL. Approval v1.9 tidak diwariskan ke v2.0.
+- **Temuan:** v2.0 adalah revisi substantif yang menegaskan TKA sebagai model acuan latihan berbasis waktu dan menetapkan S02-B wajib setiap bab.
+- **Tindakan:** Owner memberikan persetujuan eksplisit untuk `master-blueprint-mat.md` versi 2.0 pada 2 Januari 2027; status dan jejak approval dicatat pada dokumen master.
+- **Status:** APPROVED BY OWNER — terbatas pada file/versi 2.0. Fresh-room independent review, audit acceptance, produksi, runtime/integrasi, dan validasi empiris tetap terpisah.
 
 ### SYNC-04 — Status approval Master Blueprint universal dan Audit Reference universal
 - **Temuan:** Master Blueprint universal v2.9 dan Audit Reference universal v1.6 berstatus REVISED; approval dokumen untuk versi tersebut tidak terbukti pada metadata yang diperiksa. Audit Reference universal secara eksplisit menyatakan approval NOT RECORDED / NOT VERIFIED.
@@ -106,7 +106,7 @@ Pemeriksaan prompt audit dilakukan untuk mendeteksi rujukan waktu atau versi mas
 | ID | Pekerjaan | Status | Syarat penutupan |
 |---|---|---|---|
 | R-01 | Rekonsiliasi header v2.1 dan changelog pada `ai-audit-reference-mat.md` | AUTHOR-ADDRESSED | Entri v2.1 ditambahkan berdasarkan commit `634102b` dan `9d09cbf`; verifikasi pascaperubahan. |
-| R-02 | Approval Master Blueprint Matematika v2.0 | WAITING OWNER | Persetujuan eksplisit Owner atas versi 2.0. |
+| R-02 | Approval Master Blueprint Matematika v2.0 | CLOSED — OWNER APPROVED | Approval eksplisit Owner untuk `master-blueprint-mat.md` v2.0 pada 2 Jan 2027; gerbang review independen dan acceptance lain tetap terpisah. |
 | R-03 | Approval Master Blueprint universal v2.9 | NOT RECORDED / NOT VERIFIED | Keputusan eksplisit Owner dan pencatatan status sesuai aturan. |
 | R-04 | Approval Audit Reference universal v1.6 | NOT RECORDED / NOT VERIFIED | Keputusan eksplisit Owner jika diperlukan sebagai dokumen approved. |
 | R-05 | Penutupan Cross-Audit SMP CA-001–CA-008 dan gerbang §12 | OPEN — ACCEPTANCE HELD | Hasil CA-001–CA-008 telah dicatat, tetapi gerbang §12 belum lengkap; ledger menyatakan strict key-blinded acceptance belum tersertifikasi. Selesaikan worksheet key-hidden per item dan rekonsiliasi semua syarat §12. |
@@ -162,3 +162,8 @@ Perubahan tekstual di atas **tidak** menutup approval Owner untuk Master Matemat
 - **Text-level integration:** perbaikan INT-01, INT-02, INT-03, dan INT-07 telah diterapkan; INT-04 dan INT-08 parsial; INT-05 parsial; INT-06 menunggu keputusan Owner; INT-09 terbuka; INT-10 masih memerlukan penerapan lintas 32 materi.
 - **Acceptance keseluruhan repository:** belum dapat dinyatakan final.
 - **HEAD yang dicatat saat addendum disusun:** `9d8600698e3f7c350046beb5d33c3263a5aaad23`.
+
+
+## 10. Addendum keputusan Owner — approval Master Matematika v2.0 (2 Januari 2027)
+
+Owner secara eksplisit menyatakan: **“Approval Master Matematika v2.0 = approved”.** Keputusan ini dicatat sebagai approval untuk `master-blueprint-mat.md` versi 2.0 saja. Dokumen master diperbarui untuk mencatat status APPROVED dan jejak keputusan tersebut. Approval ini tidak memperluas persetujuan ke blueprint bab, audit reference, materi, produksi aset/HTML/H5P, runtime/integrasi LMS, atau validasi empiris. Fresh-room independent review tetap berstatus terpisah sesuai bukti yang tersedia.
