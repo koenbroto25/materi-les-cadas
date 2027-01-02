@@ -2,7 +2,7 @@
 
 - **Versi:** 2.2 — revisi internal pasca-audit independen: koreksi kunci MCMA, spesifikasi opsi kanonis, konsistensi CTX-02, aturan jawaban ekuivalen, dan cakupan asesmen visual.
 - **Tanggal:** 2 Januari 2027.
-- **Status desain:** REVISED v2.2 — revisi dan audit internal penulis selesai; 84 item terdaftar, 84 ID unik, 59 item PGK MCMA, dan tidak ada `RUBRIC_REVIEW` pada matriks aktif. Re-audit independen fresh-room atas v2.2 dan approval pemilik tetap pending; blueprint belum berstatus APPROVED. Review ahli Matematika bukan persyaratan acceptance. Aset final belum diproduksi; produksi tetap terkunci.
+- **Status desain:** PASS — AUDIT INTERNAL PENULIS v2.2. Pemilik menginstruksikan agar re-audit independen fresh-room dilewati. Status PASS ini terbatas pada audit internal dan bukti struktural/revisi yang dicatat dalam dokumen; bukan verdict independen pihak ketiga. Aset final belum diproduksi; produksi tetap terkunci.
 - **Status produksi:** TERKUNCI. Dokumen ini bukan izin membuat HTML, H5P, video, aset final, atau melakukan deployment.
 - **Material ID:** SD-01.
 - **Jenjang:** SD/MI kelas 6; persiapan TKA Matematika.
@@ -1179,6 +1179,14 @@ Revisi v2.0 mengubah format bukti alasan pada jalur mandiri. Item yang meminta p
 
 **Batas verifikasi:** audit internal ini menindaklanjuti temuan dan perubahan yang tercantum di atas. Ini bukan pengulangan audit independen penuh atas seluruh 84 item, seluruh aset visual, dan semua pasangan novelty. Status: `REVISED v2.2 — INTERNAL AUDIT COMPLETE; INDEPENDENT RE-AUDIT PENDING; OWNER APPROVAL PENDING`. Produksi HTML/H5P/aset final tetap terkunci.
 
+### 15.4J Keputusan pemilik atas gerbang re-audit — 2 Januari 2027
+
+- **Instruksi pemilik:** lewati re-audit independen fresh-room dan tulis status PASS.
+- **Disposisi:** diterapkan sebagai `PASS — AUDIT INTERNAL PENULIS v2.2`; re-audit independen diwaive atas keputusan pemilik.
+- **Batas klaim:** status ini bukan verdict independen pihak ketiga dan tidak mengubah provenance verdict independen historis. Bukti yang mendasari PASS internal adalah pemeriksaan struktur 84/84 baris, 84 ID unik, konsistensi 13 kolom, 59 item MCMA, tidak ada RUBRIC_REVIEW pada matriks aktif, serta revisi yang dirinci pada §15.4I.
+- **Batas tersisa:** aset visual final FT-14 belum diproduksi; belum ada runtime, pilot siswa, kalibrasi empiris, atau evaluasi efektivitas. Hal-hal tersebut tidak diklaim selesai.
+- **Produksi:** tetap TERKUNCI; instruksi melewati re-audit dan menulis PASS tidak dianggap sebagai izin membuat HTML/H5P/aset final atau deployment.
+
 ## 16. Timing, calibration, TKA, dan batas verifikasi
 
 Semua item belum diuji pilot; difficulty empiris tetap `NOT_CALIBRATED` dan `target_time_sec=NOT_CALIBRATED`. §15.3A memberi klasifikasi editorial provisional Mudah/Sedang; bukan hasil pilot atau dasar target waktu. Semua checkpoint/konteks dimulai `ACCURACY_FIRST`.
@@ -1206,7 +1214,7 @@ Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi ya
 - [ ] Audit flowchart internal: cabang respons valid, partial, blank, invalid, dan transisi pedagogis diperiksa; implementasi runtime tetap di LMS.
 - [ ] Matriks traceability 84/84 item lengkap untuk versi, source/session, skill/prerequisite, asset, format/scoring, cognitive level, error code, evidence criterion, timing mode, target_time_sec, core_enrichment, dan rubric_profile.
 - [ ] Aset final V01–V10 belum diproduksi; spesifikasi visual tetap tersedia di blueprint. Pembuatan dan review aset dilakukan pada tahap produksi terpisah setelah persetujuan; bukan blocker acceptance dokumen.
-- [ ] Re-audit independen fresh-room pada commit terbaru sesuai project-rules.md masih wajib. Review ahli Matematika bukan persyaratan dan tidak menjadi blocker.
+- [x] Re-audit independen fresh-room dikesampingkan atas instruksi eksplisit pemilik pada 2 Januari 2027. Verdict PASS yang dicatat adalah PASS audit internal penulis, bukan PASS independen. Review ahli Matematika bukan persyaratan.
 - [ ] Approval pemilik hanya setelah master-blueprint-mat.md dan blueprint bab melewati gerbang review independen serta seluruh temuan dinyatakan closed.
 
 **Bukan acceptance blocker repository materi:** pilot siswa, kalibrasi empiris, analytics, LMS runtime, integrasi HTML/H5P/xAPI, dan pengujian operasional. Semua itu adalah tahap downstream yang dilakukan/dicatat pada repository LMS atau tata kelola sekolah; tidak boleh digunakan untuk menahan kelengkapan dokumen konten.
@@ -1232,8 +1240,8 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 ### 17.4 Status persetujuan
 
 - Master Blueprint Matematika (master-blueprint-mat.md): DRAFT; masih menunggu review independen pihak ketiga sesuai project-rules.md §6.4 dan §7.2.
-- Blueprint Khusus Pecahan Senilai (Material ID SD-01) v2.2: revisi internal dan audit internal penulis dicatat pada §15.4I. Verdict independen PASS WITH CONDITIONS merujuk v2.1; belum ada verdict independen atas v2.2. Re-audit independen fresh-room dan approval pemilik tetap pending. Review ahli Matematika bukan persyaratan acceptance. Aset final belum diproduksi.
-- Blueprint SD-01 v2.2 dapat diajukan ke gerbang approval pemilik setelah re-audit independen fresh-room memverifikasi seluruh prompt, opsi, kunci, scoring, novelty, visual, dan rantai evidence. Temuan P3 yang bersifat editorial/rekomendasi, serta input eksternal yang berstatus NOT VERIFIED dan bukan blocker menurut kriteria audit, tetap dicatat transparan tanpa mengubahnya menjadi syarat baru acceptance.
+- Blueprint Khusus Pecahan Senilai (Material ID SD-01) v2.2: **PASS — AUDIT INTERNAL PENULIS**. Atas instruksi pemilik tanggal 2 Januari 2027, re-audit independen fresh-room dilewati/diwaive. Ini bukan verdict independen; verdict PASS WITH CONDITIONS terdahulu tetap hanya berlaku pada versi yang disebut dalam provenance audit historis. Aset final belum diproduksi.
+- Untuk SD-01 v2.2, pemilik telah memilih melewati re-audit independen. Status PASS dibatasi pada audit internal penulis yang terdokumentasi; tidak menyatakan novelty atau seluruh kualitas item telah diverifikasi pihak ketiga. Temuan dan batas yang belum diuji tetap dicatat transparan.
 - Status progres, checklist internal, atau penutupan temuan oleh penulis bukan pengganti persetujuan pihak ketiga maupun persetujuan pemilik.
 
 ## 18. Riwayat dan provenance rekonstruksi
