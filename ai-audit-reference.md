@@ -381,15 +381,16 @@ Setiap kompetensi target harus memiliki jalur yang dapat ditelusuri. Jika satu m
 
 ## 12. Gerbang persetujuan dan urutan kerja
 
-Urutan yang berlaku:
-1. Blueprint disusun dan direview oleh pemilik.
-2. Pemilik memberikan persetujuan manusia dengan balasan eksplisit **“approved”**.
-3. Setelah persetujuan manusia, audit AI dilakukan menggunakan pedoman ini.
-4. Jika audit menemukan BLOCKER/CRITICAL atau perubahan desain substantif, sampaikan temuan dan kembalikan status ke CHANGES_REQUESTED untuk keputusan pemilik.
-5. Setelah koreksi dan audit ulang yang diperlukan, barulah artefak turunan dapat diproduksi sesuai gerbang yang berlaku.
-6. Human/teacher/academic review tetap diperlukan untuk penilaian yang membutuhkan keahlian atau observasi pembelajaran nyata.
+Urutan review dan approval yang berlaku:
+1. Blueprint disusun dan diperiksa terhadap sumber serta aturan yang berlaku.
+2. Lakukan fresh-room review independen sebelum pengajuan approval pemilik sesuai project-rules.md. Review dapat dilakukan oleh reviewer manusia independen atau LLM eksternal yang membaca baseline terkini secara mandiri; catat jenis reviewer dan batasnya. Review LLM bukan review manusia/ahli dan bukan bukti efektivitas empiris.
+3. Rekonsiliasi temuan, perbaiki dokumen, dan verifikasi closure pada commit terbaru.
+4. Pemilik memberikan keputusan manusia dengan balasan eksplisit **“approved”** atau meminta perubahan.
+5. Setelah approval pemilik, audit AI internal dapat dilakukan untuk memeriksa konsistensi/acceptance sesuai pedoman ini. Temuan BLOCKER/CRITICAL atau perubahan desain substantif dikembalikan kepada pemilik dan dapat mengubah status menjadi CHANGES_REQUESTED.
+6. Artefak turunan hanya boleh diproduksi setelah blueprint approved dan otorisasi produksi terpisah terpenuhi.
+7. Human/teacher/academic review tetap diperlukan ketika suatu keputusan atau penilaian memang membutuhkan keahlian atau observasi pembelajaran nyata; ini tidak berarti review ahli wajib untuk setiap dokumen blueprint.
 
-Audit AI adalah pemeriksaan terpisah setelah human approval, bukan formulir tambahan untuk mempersulit approval manusia.
+Audit AI internal, fresh-room review independen, human approval, dan pengujian empiris adalah aktivitas berbeda. Jangan menyamakan atau mengklaim satu sebagai pengganti yang lain.
 
 ## 13. Format laporan audit AI
 
@@ -486,3 +487,4 @@ Dokumen pedoman audit ini juga harus diaudit. Sebelum digunakan pada blueprint b
 ## Riwayat revisi
 - **1.0 — 31 Desember 2026:** pedoman acuan audit AI lintas mata pelajaran berdasarkan prinsip dan keputusan pedagogi Les Cadas; mencakup universal-vs-subject-specific, adaptive journey, LMS orchestration, evidence, severity, traceability, approval, dan batas klaim.
 - **1.1 — 1 Januari 2027:** audit dan perbaikan tata kelola sumber berdasarkan domain otoritas, logika keputusan severity, rubrik skor, privasi dan perlindungan anak, bias/fairness, aksesibilitas teruji, serta self-audit dan change control.
+- **1.2 — 2 Januari 2027:** menyelaraskan urutan fresh-room review independen sebelum approval pemilik, audit AI internal setelah approval, serta batas klaim reviewer LLM eksternal.
