@@ -74,7 +74,7 @@ Ambil semua file dari branch `main` pada saat audit. Catat commit SHA, blob SHA,
 **Perhatian versi dan approval:**
 - Approval `master-blueprint-mat.md` v2.0 hanya berlaku untuk versi 2.0; tidak diwariskan otomatis.
 - Approval `acuan-tka-mat.md` v1.4 hanya berlaku untuk versi 1.4; tidak mengesahkan blueprint bab atau dokumen audit.
-- Approval `ai-audit-reference.md` v1.6 hanya berlaku pada versi 1.6.
+- `ai-audit-reference.md` v1.6 memuat konflik metadata approval; jangan menganggapnya APPROVED atau NOT APPROVED secara final sebelum bukti/rekonsiliasi tersedia. Catat status `NOT VERIFIED`.
 - Jangan mengasumsikan `ai-audit-reference-mat.md` v2.1 telah disetujui bila bukti approval eksplisitnya tidak tersedia.
 - Blueprint SD-01 v2.5 mencatat approval historis Owner untuk v2.2, tetapi v2.5 berstatus NOT NEWLY OWNER-APPROVED. Jangan menulis bahwa v2.5 telah disetujui. Approval historis v2.2 tidak diwariskan ke v2.5.
 - Waiver re-audit untuk SD-01 v2.2, bila dirujuk, hanya berlaku pada objek/versi dan batas yang disebut dalam keputusan Owner. Jangan memperluas waiver ke v2.5 atau dokumen lain.
