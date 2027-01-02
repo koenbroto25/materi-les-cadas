@@ -6,7 +6,7 @@
 - Status: aturan operasional repository.
 - Versi: 1.1
 - Tanggal: 2 Januari 2027
-- Riwayat revisi: v1.1 — menyelaraskan hierarki otoritas dokumen, provenance approval per versi, dan ketersediaan dokumen rujukan.
+- Riwayat revisi: v1.1 — menyelaraskan hierarki otoritas dokumen, provenance approval per versi, dan ketersediaan dokumen rujukan. Commit perubahan awal: `830270ce1a6e7cd4faa731d47a67549343f350d2`; metadata SHA ini dicatat pada revisi lanjutan.
 
 Dokumen ini tidak memberi persetujuan otomatis untuk mengubah keputusan pemilik, mengimplementasikan rekomendasi LMS, atau melakukan deployment.
 
