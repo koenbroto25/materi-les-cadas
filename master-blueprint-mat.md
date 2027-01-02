@@ -151,6 +151,21 @@ Makna tahap dan urutan operasionalnya:
 
 Konsep, representasi, pemodelan, dan prosedur diajarkan pada tahap yang relevan sebelum siswa diminta menerapkannya. Aktivitas boleh berulang secara spiral bila alasan, transisi, dan evidence dinyatakan. Jangan menukar urutan induk atau memakai istilah PASS untuk dua keputusan yang berbeda.
 
+### 4.1 Pemetaan urutan pedagogis ke sesi — kontrak kanonis
+
+Urutan enam tahap di §4 adalah urutan pedagogis, sedangkan S00/S01/S02 adalah identitas sesi/artefak. Pemetaan berikut berlaku sebagai interpretasi kanonis agar perbedaan nama tahap dan sesi tidak dibaca sebagai konflik:
+
+| Tahap pedagogis | Implementasi dalam arsitektur sesi | Batas dan evidence |
+|---|---|---|
+| **Pahami** | Orientasi/pengaktifan pengetahuan awal pada pembuka perjalanan bab, sebelum diagnostik S00. | Menjelaskan tujuan, konteks, dan apa yang akan dipelajari; tidak mengajarkan prosedur inti atau mengasumsikan prasyarat telah dikuasai. |
+| **Matangkan Prasyarat** | S00 mendiagnosis seluruh murid; SP1/SP2 atau dukungan relevan mematangkan hanya gap kritis yang terbukti. | Hasil dipetakan per Prerequisite ID/Skill ID. Murid tanpa gap kritis tetap melewati sesi remediasi, bukan melewati S00. |
+| **Lulus Gerbang PASS (readiness)** | Gerbang keputusan setelah S00 dan penguatan prasyarat yang diperlukan, sebelum penerapan Three-Step pada S01. | PASS ini memeriksa readiness prasyarat; bukan validasi penguasaan Three-Step dan bukan final test. |
+| **Terapkan Tiga Langkah Dasar** | S01 Full HTML inti: pengajaran konsep, Question Detective bila relevan, contoh kerja, latihan terbimbing, dan praktik Three-Step. | Semua murid wajib menyelesaikan S01; readiness SIAP tidak membebaskan murid dari sesi inti. |
+| **Kuasai Strategi Cepat** | S02-A memvalidasi presisi dasar; setelah lulus, S02-B melatih efisiensi dan manajemen waktu. | S02-B wajib tersedia pada setiap bab Matematika, tetapi hanya terbuka setelah S02-A lulus. |
+| **Transfer ke Soal Baru** | Transfer bertahap di S01/S02 sesuai tujuan, termasuk variasi/transfer S02-A dan penerapan pada latihan campuran/final test. | Transfer harus mengubah konteks, representasi, atau struktur secara bermakna; jangan menghitung ulang evidence yang sama sebagai dua bukti. |
+
+Dengan demikian, **Pahami bukan sesi remediasi dan bukan materi inti tambahan sebelum pretest**; ia adalah orientasi/pengaktifan singkat. S00 tetap wajib bagi semua murid. **S00 bukan Gerbang PASS**: S00 mengumpulkan diagnosis, sedangkan Gerbang PASS mengambil keputusan readiness berdasarkan evidence yang cukup. Sesi SP hanya diberikan bila gap kritis terbukti. Pemetaan ini tidak mengubah urutan enam tahap atau identitas sesi yang ditetapkan pada bagian lain.
+
 ## 5. TKA Question Detective — teknik pemodelan soal
 
 Gunakan untuk soal cerita atau soal yang membutuhkan pemahaman stimulus dan pemodelan. Jangan menjadikannya ritual isian untuk soal simbolik langsung yang tidak memerlukannya.
