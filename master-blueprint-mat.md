@@ -527,6 +527,33 @@ Blueprint belum siap diajukan approval bila:
 
 
 
+---
+
+## 17. Klarifikasi standar setelah audit independen — 1 Januari 2027
+
+Bagian ini mengklarifikasi aturan lintas bab dan mengesampingkan interpretasi yang bertentangan pada versi sebelumnya.
+
+### 17.1 Definisi readiness dan bukti routing
+
+- HAMPIR SIAP berarti satu prasyarat kritis belum stabil atau hanya memiliki satu bukti; status ini tidak otomatis membuktikan gap dan tidak otomatis membuka SP. LMS meminta probe alternatif atau bukti kedua.
+- PERLU PEMATANGAN berarti dua atau lebih prasyarat kritis belum dikuasai berdasarkan bukti yang cukup; SP dibuka hanya untuk gap yang teridentifikasi.
+- NEEDS_REVIEW berarti evidence tidak cukup, kontradiktif, tidak valid, atau batas dukungan telah tercapai. Status ini bukan PASS dan tidak membuka S01 otomatis.
+- Setiap blueprint wajib mendefinisikan hasil untuk CORRECT, PARTIAL, INCORRECT, BLANK, INVALID dan hasil probe yang mungkin. Kombinasi yang tidak dapat diputuskan deterministik masuk NEEDS_REVIEW.
+- Setelah setiap SP, LMS memeriksa ulang setiap prasyarat kritis. S01 hanya dibuka bila seluruh gap kritis selesai atau ada override manusia yang berwenang, tercatat dan dapat diaudit.
+- Evidence prasyarat tidak boleh digunakan sebagai mastery skill inti kecuali konstruknya memang sama dan pemetaan itu dijustifikasi secara eksplisit.
+
+### 17.2 Parameter per bab, bukan angka lintas bab
+
+Jumlah item S00, jumlah probe adaptif, jumlah segmen S01, jumlah item final, dan jumlah retest ditetapkan oleh blueprint bab berdasarkan kompetensi dan risiko salah klasifikasi. Standar ini tidak mewajibkan enam item S00 atau sembilan segmen S01 untuk semua bab. Auditor harus menilai kelengkapan dan determinisme sesuai rancangan bab, bukan membandingkan dengan angka pilot Pecahan Senilai.
+
+### 17.3 Target waktu
+
+Difficulty, cognitive level, dan target waktu adalah field terpisah. Target editorial 60/90/120 detik pada §13.4 adalah titik awal internal, bukan target universal yang harus dipaksakan ke semua item. Blueprint bab menetapkan target per item berdasarkan operasi, jumlah langkah, representasi, beban baca, dan profil siswa; tandai PROVISIONAL/NOT_CALIBRATED bila belum ada dasar empiris yang cukup. Jangan mengarang angka hanya untuk melengkapi tabel. Target internal bukan syarat lulus dan tidak menjadi auto-fail.
+
+### 17.4 Approval dan audit AI
+
+Audit AI boleh dilakukan sebelum approval sebagai quality gate. Audit AI tidak menggantikan review independen yang diwajibkan project-rules.md, approval pemilik, verifikasi sumber resmi, atau pengujian runtime. Review ahli Matematika bukan persyaratan acceptance tersendiri. Status dokumen harus tunggal dan menyebut tahap aktual; jangan memakai FINAL/APPROVED bila approval belum diberikan. Approval blueprint tidak otomatis menjadi production authorization.
+
 ## 18. Kontrol desain dan acceptance pasca-SD-01 v2.2
 
 Bagian ini mengonsolidasikan keputusan desain yang telah diuji dalam penyusunan SD-01 Pecahan Senilai v2.2. Standar ini berlaku sebagai kriteria desain untuk blueprint Matematika berikutnya. Penerapannya tidak mengubah blueprint bab yang telah disetujui tanpa change control.
@@ -566,31 +593,3 @@ Blueprint yang disetujui tidak membuktikan aset telah diproduksi, runtime berfun
 ### 18.6 Status audit dan keputusan pemilik
 
 Audit internal, review independen, keputusan pemilik, dan uji empiris harus dicatat sebagai status berbeda. Perubahan penulis berarti AUTHOR-ADDRESSED, bukan otomatis INDEPENDENTLY-CLOSED. Waiver pemilik hanya berlaku pada objek/versi/gerbang yang disebut eksplisit dan tidak menjadi bukti verifikasi independen. Untuk Master Blueprint Matematika ini, gerbang review independen pada project-rules.md tetap berlaku kecuali pemilik memberikan keputusan waiver eksplisit yang secara khusus menyebut dokumen ini. Sampai gerbang yang berlaku dipenuhi, status dokumen tetap REVISED dan belum APPROVED.
-
-
----
-
-## 17. Klarifikasi standar setelah audit independen — 1 Januari 2027
-
-Bagian ini mengklarifikasi aturan lintas bab dan mengesampingkan interpretasi yang bertentangan pada versi sebelumnya.
-
-### 17.1 Definisi readiness dan bukti routing
-
-- HAMPIR SIAP berarti satu prasyarat kritis belum stabil atau hanya memiliki satu bukti; status ini tidak otomatis membuktikan gap dan tidak otomatis membuka SP. LMS meminta probe alternatif atau bukti kedua.
-- PERLU PEMATANGAN berarti dua atau lebih prasyarat kritis belum dikuasai berdasarkan bukti yang cukup; SP dibuka hanya untuk gap yang teridentifikasi.
-- NEEDS_REVIEW berarti evidence tidak cukup, kontradiktif, tidak valid, atau batas dukungan telah tercapai. Status ini bukan PASS dan tidak membuka S01 otomatis.
-- Setiap blueprint wajib mendefinisikan hasil untuk CORRECT, PARTIAL, INCORRECT, BLANK, INVALID dan hasil probe yang mungkin. Kombinasi yang tidak dapat diputuskan deterministik masuk NEEDS_REVIEW.
-- Setelah setiap SP, LMS memeriksa ulang setiap prasyarat kritis. S01 hanya dibuka bila seluruh gap kritis selesai atau ada override manusia yang berwenang, tercatat dan dapat diaudit.
-- Evidence prasyarat tidak boleh digunakan sebagai mastery skill inti kecuali konstruknya memang sama dan pemetaan itu dijustifikasi secara eksplisit.
-
-### 17.2 Parameter per bab, bukan angka lintas bab
-
-Jumlah item S00, jumlah probe adaptif, jumlah segmen S01, jumlah item final, dan jumlah retest ditetapkan oleh blueprint bab berdasarkan kompetensi dan risiko salah klasifikasi. Standar ini tidak mewajibkan enam item S00 atau sembilan segmen S01 untuk semua bab. Auditor harus menilai kelengkapan dan determinisme sesuai rancangan bab, bukan membandingkan dengan angka pilot Pecahan Senilai.
-
-### 17.3 Target waktu
-
-Difficulty, cognitive level, dan target waktu adalah field terpisah. Target editorial 60/90/120 detik pada §13.4 adalah titik awal internal, bukan target universal yang harus dipaksakan ke semua item. Blueprint bab menetapkan target per item berdasarkan operasi, jumlah langkah, representasi, beban baca, dan profil siswa; tandai PROVISIONAL/NOT_CALIBRATED bila belum ada dasar empiris yang cukup. Jangan mengarang angka hanya untuk melengkapi tabel. Target internal bukan syarat lulus dan tidak menjadi auto-fail.
-
-### 17.4 Approval dan audit AI
-
-Audit AI boleh dilakukan sebelum approval sebagai quality gate. Audit AI tidak menggantikan review independen yang diwajibkan project-rules.md, approval pemilik, verifikasi sumber resmi, atau pengujian runtime. Review ahli Matematika bukan persyaratan acceptance tersendiri. Status dokumen harus tunggal dan menyebut tahap aktual; jangan memakai FINAL/APPROVED bila approval belum diberikan. Approval blueprint tidak otomatis menjadi production authorization.
