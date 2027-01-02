@@ -37,23 +37,20 @@ Aturan:
 ## 2. Profil pelaksanaan TKA SD/SMP 2026
 
 | Parameter | SD/MI 2026 | SMP/MTs 2026 |
-|---|---:|---:|
+|---|---|---|
 | Mata uji hari pertama | Matematika termasuk Numerasi | Matematika termasuk Numerasi |
-| Jumlah butir Matematika | 30 | 30 |
+| Jumlah butir Matematika | NOT VERIFIED dari sumber primer yang berhasil diperiksa | NOT VERIFIED dari sumber primer yang berhasil diperiksa |
 | Alokasi Matematika | 75 menit | 75 menit |
-| Rata-rata alokasi | 2,5 menit/butir | 2,5 menit/butir |
+| Rata-rata alokasi per butir | Tidak dihitung sebelum jumlah butir terverifikasi | Tidak dihitung sebelum jumlah butir terverifikasi |
 | Latihan sebelum mata uji | 10 menit | 10 menit |
 | Survei setelah mata uji | Survei Karakter 20 menit | Survei Karakter 20 menit |
 
-Rumus: `exam_minutes / item_count = average_minutes_per_item`; untuk profil 2026: `75 / 30 = 2.5`.
-
 Interpretasi:
-- 2,5 menit adalah rata-rata ketersediaan waktu ujian per item, bukan target wajib tiap item.
-- Ini tidak berarti setiap item mempunyai hard limit 150 detik.
-- Alokasi total memberi siswa ruang untuk mendistribusikan waktu, meninjau, mengoreksi, dan menghadapi item yang lebih menyita waktu.
-- Simulasi harus mengikuti durasi total profil, bukan membuat timer otomatis 150 detik yang memutus setiap item.
-- Jangan menjadikan 2,5 menit sebagai standar penilaian kecepatan individual siswa.
-- Untuk tahun selain 2026, jangan memakai angka ini sebelum pedoman tahun tersebut diverifikasi.
+- Alokasi 75 menit adalah durasi mata uji Matematika yang terverifikasi pada pedoman yang diperiksa.
+- Jumlah 30 butir dan rata-rata 2,5 menit/butir belum boleh dinyatakan sebagai ketentuan normatif karena sumber primer yang diperiksa belum membuktikannya.
+- Jangan menetapkan hard limit per item berdasarkan pembagian durasi total.
+- Simulasi yang mengklaim mereplikasi profil resmi hanya boleh menetapkan jumlah item setelah parameter itu ditemukan pada sumber normatif primer yang dapat dikutip.
+- Untuk tahun selain 2026, verifikasi pedoman tahun tersebut sebelum menggunakan angka historis.
 
 ## 3. Format item asesmen
 
@@ -190,7 +187,7 @@ Pemeriksaan:
 1. Pastikan semua target skill yang dinyatakan benar-benar terwakili.
 2. Jangan menyimpulkan paket representatif dari jumlah soal saja.
 3. Jangan menyamakan distribusi difficulty dengan distribusi cognitive_level.
-4. Bila paket menyatakan simulasi TKA 2026 SD/SMP, gunakan 30 item dan 75 menit.
+4. Bila paket menyatakan simulasi TKA 2026 SD/SMP, gunakan durasi 75 menit yang terverifikasi; jumlah item wajib mengikuti sumber primer yang berhasil diverifikasi. Jangan mencantumkan 30 item sebagai ketentuan resmi sampai sumber normatif yang membuktikannya ditemukan.
 5. Komposisi item harus mengikuti blueprint paket dan materi yang relevan; jangan mengarang kuota per elemen jika tidak tersedia di sumber resmi.
 6. Untuk latihan akhir satu bab, tidak wajib memakai 30 item atau 75 menit; nyatakan bahwa itu asesmen bab, bukan simulasi TKA penuh.
 7. Total target item tidak harus sama dengan durasi paket; selisih adalah ruang alokasi untuk item yang memerlukan waktu lebih dan review.
