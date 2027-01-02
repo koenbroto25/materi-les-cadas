@@ -888,7 +888,7 @@ Phase 4 ini adalah landasan riset/rasional desain, bukan sumber angka operasiona
 
 | Area | Status | Catatan |
 |---|---|---|
-| Model waktu 2,5 menit rata-rata | PROPOSED BASELINE | Angka operasional dari rancangan simulasi; perlu dicocokkan dengan durasi dan jumlah soal paket aktual |
+| Ritme rata-rata paket 2,5 menit (TKA 2026) | VERIFIED — ARITMETIS BERDASARKAN PROFIL OPERASIONAL | 75 menit/30 butir; hanya rata-rata agregat paket, bukan batas item atau norma universal |
 | Target mudah/sedang/sulit 1/1,5/2 menit | PROPOSED BASELINE | Kategori subjektif siswa; perlu validasi pilot |
 | Pembedaan persepsi dan kinerja aktual | DEFINED | Wajib catat persepsi, waktu, ketepatan, kesalahan, keyakinan |
 | Rubrik kelulusan metode cepat | DEFINED | Akurasi, pemahaman, kecocokan, penghematan waktu |
@@ -1005,7 +1005,7 @@ Sumber: https://www.sciencedirect.com/science/article/pii/S0022096525001547
 
 ### 25.6 Dampak terhadap target waktu Phase 4
 
-- Angka 2,5 menit rata-rata serta target subjektif 1/1,5/2 menit tetap berstatus **PROPOSED BASELINE**, bukan norma universal atau hasil riset yang menetapkan durasi ideal setiap soal.
+- Ritme 2,5 menit berstatus **VERIFIED sebagai rata-rata aritmetis profil operasional TKA 2026** (75 menit/30 butir), bukan norma universal dan bukan batas per item. Target item 1/1,5/2 menit tetap **PROPOSED BASELINE editorial** sampai dikalibrasi; riset tidak menetapkan durasi ideal universal per soal.
 - Riset yang diperiksa mendukung pembentukan kelancaran melalui latihan singkat dan terarah, tetapi tidak menetapkan bahwa semua soal TKA SD/SMP harus selesai dalam 1, 1,5, atau 2 menit.
 - Label mudah/sedang/sulit tetap persepsi siswa untuk keputusan saat simulasi; diagnosis penguasaan harus memakai akurasi, waktu, jenis kesalahan, keyakinan, dan transfer.
 - Jangan menggunakan tekanan waktu untuk mengajarkan konsep baru. Gunakan waktu sebagai metrik latihan setelah konsep dan strategi dikuasai.
@@ -1747,7 +1747,7 @@ Alasannya bukan karena seluruh isi salah. Dokumen sudah mempunyai fondasi kuat: 
 | M-03 | Dokumen belum menetapkan secara lengkap bahwa setiap dokumen bab harus berupa materi final yang dapat langsung dipakai guru dan menjadi sumber tunggal untuk kisi-kisi, soal, pembahasan, dan kunci. | Dokumen bab berisiko hanya menjadi laporan audit atau ringkasan teori. | Standar wajib keluaran per bab ditetapkan pada §30.5–§30.7. |
 | M-04 | §29.9 memuat URL portal Pusmendik lama pada domain `kemdikbud.go.id`. | Tautan dapat salah/berubah dan menyulitkan verifikasi. | URL diganti ke halaman kerangka aktif pada domain `pusmendik.kemendikdasmen.go.id`. |
 | M-05 | Sumber CP resmi disebut secara umum pada §28.1 tetapi belum dicatat sebagai keputusan/sumber primer bernomor dan bertahun. | Urutan konsep, kelas/fase, serta prasyarat dapat diputuskan tanpa dasar CP yang dapat dilacak. | Tambahkan Keputusan Kepala BSKAP Nomor 046/H/KR/2025 tentang Capaian Pembelajaran; CP dipakai untuk kedalaman dan urutan belajar, bukan untuk memperluas cakupan TKA. |
-| M-06 | Target 1/1,5/2 menit dan rata-rata 2,5 menit di §24/§27 masih berupa rancangan, tetapi berpotensi terbaca sebagai standar penyelesaian atau syarat materi. | Guru dapat memaksa tempo yang belum tervalidasi dan menganggapnya sebagai standar resmi. | Target tersebut hanya hipotesis uji/simulasi internal; tidak boleh menjadi standar final bab, indikator penguasaan, atau batas waktu siswa sebelum ada bukti durasi resmi dan pilot yang sesuai. |
+| M-06 | Temuan historis tentang status target waktu pada baseline audit sebelumnya. | Risiko salah tafsir antara pacing paket dan target item. | **Diperbarui oleh protokol TKA v1.4 dan Master Matematika v2.0:** 2,5 menit adalah rata-rata agregat profil TKA 2026 yang terverifikasi; target item 1/1,5/2 menit tetap benchmark editorial awal yang memerlukan kalibrasi. Temuan lama tidak lagi menjadi rumusan operasional terkini. |
 | M-07 | Struktur materi §9 dan bank soal §10 masih berupa daftar komponen umum; belum mengatur keluaran langkah demi langkah dan jawaban antara. | Penjelasan guru berisiko melompati proses berpikir; kunci jawaban hanya memuat hasil akhir. | Spesifikasi rinci dan wajib ditambahkan pada §30.5–§30.7. |
 | M-08 | Status historis §15, §20, §22–§29 berada di beberapa tempat dan tidak ada satu tabel status terkini yang mengikat. | Pembaca dapat keliru menganggap status lama masih berlaku atau menganggap semua bab sudah diaudit. | Tabel status otoritatif saat ini ditetapkan pada §30.9; jika berbeda dengan tabel status historis sebelumnya, §30.9 yang berlaku sampai diperbarui. |
 | M-09 | Contoh resmi pada portal dapat memuat gambar/stimulus yang pada hasil ekstraksi teks tampil sebagai placeholder “Image”. | Soal bisa direproduksi tanpa stimulus penting atau ditafsirkan salah. | Setiap contoh resmi yang digunakan wajib diperiksa tampilan asli dan seluruh gambar/tabel/diagramnya; teks hasil ekstraksi saja tidak cukup. |
@@ -1843,7 +1843,7 @@ Tabel tersebut adalah format penjelasan, bukan kewajiban bahwa setiap soal memil
 
 ### 30.8 Penggunaan target waktu dan klaim efektivitas
 
-- Target 2,5 menit rata-rata serta 1/1,5/2 menit yang muncul pada §24 dan §27 adalah **hipotesis desain simulasi internal**, bukan waktu resmi per butir, bukan standar universal, dan bukan target wajib untuk semua siswa.
+- Catatan historis pada baseline ini telah diperbarui: 2,5 menit merupakan rata-rata agregat profil operasional TKA 2026 (75 menit/30 butir), bukan waktu resmi per butir; 1/1,5/2 menit tetap benchmark editorial internal yang bukan standar universal atau target wajib semua siswa.
 - Jangan masukkan angka waktu itu sebagai instruksi baku pada dokumen final bab sebelum durasi resmi, jumlah butir, dan format pelaksanaan TKA yang berlaku sudah diperiksa.
 - Jangan menyebut suatu strategi paling cepat/terbaik/terbukti efektif berdasarkan analisis matematis atau demonstrasi pembuat materi saja.
 - Status klaim strategi harus dipisah: **valid matematis**, **layak sebagai desain pengajaran**, **kandidat efisiensi**, dan **teruji pada siswa**.
