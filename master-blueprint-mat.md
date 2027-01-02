@@ -1,6 +1,6 @@
 # MASTER BLUEPRINT MATEMATIKA — LES CADAS
 
-- **Status:** REVISED AFTER EXTERNAL FRESH-ROOM REVIEW — v1.5; temuan review 2 Januari 2027 sedang direkonsiliasi/ditutup melalui revisi dokumen. Belum menjadi standar APPROVED dan tidak membuka produksi artefak.
+- **Status:** REVISED AFTER EXTERNAL FRESH-ROOM REVIEW — v1.5; temuan F-01–F-13 telah direkonsiliasi pada dokumen terkait dan menunggu fresh-room re-review atas versi revisi serta approval pemilik. Belum menjadi standar APPROVED dan tidak membuka produksi artefak.
 - **Versi:** 1.5
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** seluruh jenjang, fase, bab, dan paket Matematika Les Cadas.
@@ -227,7 +227,7 @@ Aturan:
 
 ## 8. Tiga Langkah Cepat — strategi efisien setelah dasar
 
-Tiga Langkah Cepat adalah lapisan strategi efisien, bukan pengganti Three-Step dasar. Ajarkan setelah murid lulus Gerbang PASS untuk kompetensi dasar yang relevan.
+Tiga Langkah Cepat adalah lapisan strategi efisien, bukan pengganti Three-Step dasar. Ajarkan setelah siswa memenuhi validasi penguasaan dasar pada §7 untuk kompetensi yang relevan; Gerbang PASS readiness pada §4 saja belum cukup untuk membuka strategi cepat.
 
 Setiap strategi cepat wajib memuat:
 1. **Kapan digunakan** — kondisi/struktur soal yang cocok.
@@ -313,7 +313,7 @@ Peta sesi setiap bab wajib ditulis sebagai kontrak implementasi, bukan hanya daf
 - Semua prasyarat kritis siap → S00 → S01; SP1 dan SP2 dilewati.
 - Gap makna/notasi → S00 → SP1 → evaluasi evidence LMS → S01 bila terpenuhi.
 - Gap operasi dasar → S00 → SP2 → evaluasi evidence LMS → S01 bila terpenuhi.
-- Gap konseptual dan operasi → S00 → SP1 → SP2 → evaluasi evidence LMS → S01.
+- Gap konseptual dan operasi → S00 → SP1 → evaluasi evidence → SP2 hanya jika gap operasi masih terkonfirmasi → evaluasi akhir → S01 bila prasyarat kritis terpenuhi.
 - Evidence tidak cukup/bertentangan → NEEDS_REVIEW/probe atau pemeriksaan guru; bukan auto-pass/auto-fail.
 - Semua jalur tetap menuju S01; lulus S00 tidak pernah membebaskan murid dari S01.
 
