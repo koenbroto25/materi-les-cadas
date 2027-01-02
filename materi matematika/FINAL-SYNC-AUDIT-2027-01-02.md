@@ -130,3 +130,35 @@ Laporan ini dibuat untuk merekam pemeriksaan sinkronisasi dan sisa pekerjaan sec
 - Commit koreksi: `a629595e3afeaac9f44082b0ee18ff3d1119cad5`.
 
 Laporan ini tidak mengubah status approval atau menggantikan dokumen acuan yang menjadi objek audit.
+
+
+## 9. Addendum integrasi dokumen — 2 Januari 2027
+
+Pemeriksaan lanjutan setelah baseline laporan ini menghasilkan perubahan tekstual berikut pada branch `main`:
+
+1. `master-blueprint-mat.md`: ditambahkan §4.1 yang memetakan enam tahap pedagogis ke orientasi awal, S00, SP, Gerbang PASS readiness, S01, S02-A/S02-B, dan transfer. Urutan pedagogis Owner tidak diubah.
+2. `master-blueprint-mat.md`: kontrak evidence prasyarat diperjelas. Gap terkonfirmasi membutuhkan evidence valid, cukup, dapat ditafsirkan, dan saling menguatkan per Skill ID; bukti ambigu/konflik masuk NEEDS_REVIEW. Ditambahkan terminal pedagogis setelah dua siklus tanpa kemajuan, termasuk jalur jeda/minta bantuan untuk belajar mandiri.
+3. `master-blueprint-mat.md` dan `ai-audit-reference-mat.md`: ditegaskan bahwa enum item `not_calibrated` menggunakan lowercase dan terpisah dari field `calibration_status`; status `reviewed_not_piloted` tidak sama dengan `piloted`.
+4. `ai-audit-reference-mat.md`: checklist routing ditambah pemeriksaan pemetaan enam tahap, klasifikasi evidence, dan terminal learner-facing.
+5. `ai-audit-reference.md`: changelog v1.0–v1.6 diurutkan kronologis; dua entri v1.5 yang duplikatif digabung menjadi satu catatan yang mencakup pemisahan kontrak konten dan runtime LMS.
+6. Dibuat `INTEGRATION-CLOSURE-REGISTER-2027-01-02.md` untuk melacak INT-01–INT-10 dan syarat penutupan.
+
+### 9.1 Commit perubahan
+
+- `ad5a09006b11444cdb6d85060b8c61f44d15bf09` — membuat Integration Closure Register.
+- `ed0d837e40e9cf05dc182d2424a9e731f8661156` — pemetaan enam tahap ke sesi.
+- `01d172be6c8a3a6d4013ff45f8f02cf559c4974d` — kontrak evidence prasyarat dan terminal kegagalan berulang.
+- `e0d53fb03a56303b96c5003504c962913972e969` — konsistensi enum timing pada master Matematika.
+- `93c25e56cdaa712a50c457e8fbda16889320d8e5` — koreksi changelog audit universal.
+- `0a7825efa234159bd954a6b764e01a1c0a11ba31` — penyelarasan checklist audit Matematika.
+- `9d8600698e3f7c350046beb5d33c3263a5aaad23` — pembaruan status register.
+
+### 9.2 Status yang tidak berubah
+
+Perubahan tekstual di atas **tidak** menutup approval Owner untuk Master Matematika v2.0, Master Universal v2.9, atau Audit Universal v1.6. Perubahan ini juga tidak menyelesaikan fresh-room independent review, strict key-blinded acceptance 385 latihan SMP, P0-SCR-10/11, atau kalibrasi empiris timing. Cross-audit SMP tetap `NOT CLOSED / NOT PASS` sampai gerbang §12/§23 dipenuhi. Produksi HTML/H5P dan pengujian runtime LMS tetap di luar cakupan pekerjaan ini.
+
+### 9.3 Status integrasi pada HEAD ini
+
+- **Text-level integration:** perbaikan INT-01, INT-02, INT-03, dan INT-07 telah diterapkan; INT-04 dan INT-08 parsial; INT-05 parsial; INT-06 menunggu keputusan Owner; INT-09 terbuka; INT-10 masih memerlukan penerapan lintas 32 materi.
+- **Acceptance keseluruhan repository:** belum dapat dinyatakan final.
+- **HEAD yang dicatat saat addendum disusun:** `9d8600698e3f7c350046beb5d33c3263a5aaad23`.
