@@ -14,7 +14,7 @@
 
 ## 1. Mandat audit dan dua objek yang berbeda
 
-Prompt ini mengatur audit SD-01 dengan dua objek yang saling terkait, tetapi **tidak boleh dicampur status maupun verdict-nya**.
+Prompt ini mengatur audit SD-01 dengan dua objek yang saling terkait, tetapi **tidak boleh dicampur status maupun verdict-nya**. Baseline blueprint yang dirujuk untuk audit sekarang adalah **v2.4**. Jika HEAD `main` menunjukkan versi lebih baru, auditor wajib mengikuti isi dan versi aktual serta mencatat perubahan; jangan memaksa audit memakai snapshot v2.4.
 
 ### Objek A — Blueprint teknis-pedagogis
 
@@ -123,7 +123,7 @@ Gunakan bila Objek A dan Objek B diperiksa bersama. Jalankan pemeriksaan bluepri
 
 Sebelum memberi temuan:
 
-1. Ambil HEAD branch `main` dan commit SHA.
+1. Ambil HEAD branch `main` dan commit SHA. Verifikasi bahwa path dan isi blueprint yang dibaca sesuai dengan `materi matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md` versi v2.4 atau versi lebih baru yang benar-benar ada di HEAD.
 2. Fetch semua dokumen wajib dan catat blob SHA setiap file.
 3. Catat versi, tanggal, status, approver, scope approval, waiver, serta perubahan sejak baseline audit terakhir.
 4. Verifikasi file target benar, bukan duplikat/versi lama.
