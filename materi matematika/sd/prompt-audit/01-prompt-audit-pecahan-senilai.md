@@ -52,19 +52,24 @@ Ambil semua file dari branch `main` pada saat audit. Catat commit SHA, blob SHA,
 
 ### Referensi wajib
 
-| Prioritas | Dokumen | Versi/status yang diketahui pada 3 Januari 2027 | Fungsi audit |
-|---|---|---|---|
-| 1 | Sumber resmi kurikulum, regulasi, dan kerangka asesmen TKA yang relevan | Verifikasi versi/tanggal aktual; jangan menganggap snapshot lama masih terbaru | Menentukan batas normatif, kompetensi, jenjang, dan fakta TKA yang boleh diklaim |
-| 2 | `materi matematika/sd/materi-final/01-pecahan-senilai.md` | Naskah materi aktual; status historis LULUS AUDIT DESAIN NASKAH MATERI 30 Desember 2026 | Sumber isi dan materi siswa; statusnya hanya berlaku pada naskah yang disetujui |
-| 3 | Keputusan Owner yang terdokumentasi dan spesifik objek/versi | Catat bukti dan tanggal; jangan menyimpulkan persetujuan dari perubahan file | Mengatur keputusan eksplisit pemilik dan pengecualian yang sah |
-| 4 | `master-blueprint.md` | v2.9; periksa status approval aktual | Standar universal Les Cadas |
-| 5 | `master-blueprint-mat.md` | v2.0 — APPROVED khusus versi 2.0 | Standar wajib domain Matematika |
-| 6 | `acuan-tka-mat.md` | v1.4 — APPROVED khusus versi 1.4 | Acuan kerangka TKA, profil paket, timing, benchmark, dan batas klaim |
-| 7 | `ai-audit-reference.md` | v1.6 — APPROVED khusus versi 1.6 | Aturan audit universal, severity, keputusan, evidence, dan governance |
-| 8 | `ai-audit-reference-mat.md` | v2.1; periksa status approval aktual | Checklist dan gerbang audit teknis khusus Matematika |
-| 9 | Blueprint bab SD-01 | v2.5 — REVISED; INTERNAL STATIC RE-AUDIT PASS WITH CONDITIONS; NOT NEWLY OWNER-APPROVED (snapshot saat prompt v2.1 disusun; wajib diverifikasi ulang) | Objek utama audit teknis-pedagogis |
-| 10 | `project-rules.md` | Baca versi aktual | Aturan repository, audit independen, approval, dan change control |
-| 11 | Dokumen rujukan lain yang disebut secara spesifik | Baca jika tersedia dan relevan | Konteks tambahan; bukan pengganti referensi pengendali |
+Path kanonis pada repository (diverifikasi pada snapshot prompt v2.1):
+
+| Prioritas | Dokumen | Path repository |
+|---|---|---|
+| 1 | Sumber resmi kurikulum, regulasi, dan kerangka TKA | URL resmi yang relevan; auditor wajib membuka sumber primer aktual |
+| 2 | Naskah materi siswa SD-01 | `materi matematika/sd/materi-final/01-pecahan-senilai.md` |
+| 3 | Keputusan Owner | Bukti keputusan yang tersedia dan spesifik objek/versi; jangan mengasumsikan semua keputusan berada dalam satu file |
+| 4 | Master Blueprint universal | `master-blueprint.md` |
+| 5 | Master Blueprint Matematika | `master-blueprint-mat.md` |
+| 6 | Acuan TKA Matematika | `acuan-tka-mat.md` |
+| 7 | AI Audit Reference universal | `ai-audit-reference.md` |
+| 8 | AI Audit Reference Matematika | `ai-audit-reference-mat.md` |
+| 9 | Blueprint bab SD-01 | `materi matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md` |
+| 10 | Project Rules | `project-rules.md` |
+
+Snapshot prompt v2.1: `master-blueprint.md` v2.9; `master-blueprint-mat.md` v2.0; `acuan-tka-mat.md` v1.4; `ai-audit-reference.md` v1.6; `ai-audit-reference-mat.md` v2.1; `project-rules.md` v1.1; blueprint SD-01 v2.5. Status approval setiap dokumen harus dibaca dari isi aktual, bukan dari tabel ini saja. Khusus `ai-audit-reference.md` v1.6, metadata awal menyebut approval NOT RECORDED/NOT VERIFIED, sementara bagian approval di dalam file memuat status APPROVED; catat sebagai konflik internal dan status approval NOT VERIFIED sampai ada bukti yang merekonsiliasikannya. Jangan menyalin status APPROVED dari satu bagian tanpa menyelesaikan konflik.
+
+Ambil semua file dari branch `main` pada saat audit. Catat commit SHA, blob SHA, versi dokumen, tanggal/status approval, dan tanggal pengambilan. Jangan memakai ingatan, ringkasan percakapan, atau salinan lokal lama sebagai pengganti isi aktual.
 
 **Perhatian versi dan approval:**
 - Approval `master-blueprint-mat.md` v2.0 hanya berlaku untuk versi 2.0; tidak diwariskan otomatis.
@@ -112,8 +117,10 @@ Fresh-room adalah kondisi proses yang harus dibuktikan, bukan label yang cukup d
 
 Tujuan: memperoleh penilaian mandiri atas baseline terbaru, tanpa bias dari verdict auditor sebelumnya.
 
-1. Baca brief audit, project rules, master universal, master Matematika, acuan TKA, audit references yang berlaku, sumber resmi, naskah materi, dan blueprint target.
+1. Baca brief audit, project rules, master universal, master Matematika, acuan TKA, audit references yang berlaku, sumber resmi, dan blueprint target. Baca naskah siswa secara penuh hanya bila scope mencakup Objek B; untuk Objek A, buka bagian naskah hanya bila dibutuhkan sebagai sumber silang yang dirujuk blueprint.
 2. Catat SHA/versi/status dan batas bukti.
+
+**Default audit Mode A untuk mandat blueprint SD-01:** Objek A saja. Objek B tidak otomatis menjadi objek audit hanya karena path-nya tercantum.
 3. Jangan membaca laporan audit sebelumnya, komentar reviewer, register finding historis, atau jawaban penulis sampai verdict awal, daftar temuan, severity, dan acceptance criteria auditor sendiri telah dibekukan.
 4. Bandingkan hasil fresh-room dengan register lama hanya setelah verdict awal selesai. Perbedaan harus dijelaskan; jangan mengubah temuan hanya untuk menyamai register lama.
 5. Nyatakan secara eksplisit bahwa pemeriksaan dilakukan fresh-room oleh LLM; jangan mengklaim review manusia/ahli atau validasi empiris.
@@ -256,6 +263,8 @@ Untuk setiap fase, periksa keberadaan tujuan, Skill ID, set item/varian, instruk
 Kelulusan harus menilai **presisi teknik/proses dan presisi jawaban secara bersamaan** per Skill ID. Kecepatan bukan kriteria lulus S02-A. Setiap fase memiliki tujuan, item, feedback, error code, evidence, exit criteria, dan remediasi yang dapat ditelusuri.
 
 ### S02-B — kecepatan dan manajemen waktu
+
+Snapshot v2.5 memuat enam item: `S02-B1-01`, `S02-B1-02`, `S02-B2-01`, `S02-B2-02`, `S02-B3-01`, dan `S02-B3-02` (dua per fase). Auditor wajib memverifikasi isi, Skill ID, key, timing guardrail, dan kriteria performa aktual pada blueprint yang di-fetch; jangan menganggap daftar ID ini tetap jika versi blueprint berubah.
 
 S02-B wajib tersedia pada setiap bab Matematika, tetapi hanya dibuka setelah S02-A lulus:
 - B1 kelancaran dengan tekanan waktu minimal/tanpa timer ketat;
@@ -458,7 +467,7 @@ Periksa:
 - status aktif tidak bertentangan dengan riwayat historis;
 - seluruh referensi versi dokumen pengendali tepat.
 
-Jangan menyatakan 84/84 lengkap hanya berdasarkan jumlah baris; cocokkan ID, field, sumber, dan isi aktual.
+Jangan menyatakan seluruh item lengkap hanya berdasarkan jumlah baris; cocokkan setiap ID, field, sumber, dan isi aktual.
 
 ---
 
@@ -499,7 +508,7 @@ Minimal bandingkan:
 
 ## 17. Severity, status temuan, dan keputusan audit
 
-Gunakan definisi severity dan decision dari `ai-audit-reference.md` v1.6. Audit Reference Matematika v2.1 menambahkan gate domain dan tidak mengganti severity universal.
+Gunakan definisi severity dan decision dari `ai-audit-reference.md` v1.6 setelah memeriksa konflik status/approval yang dicatat pada §2. Jika konflik konten atau versi memengaruhi definisi, catat dan gunakan definisi severity yang dapat diverifikasi. Audit Reference Matematika v2.1 menambahkan gate domain dan tidak mengganti severity universal.
 
 | Severity | Pemakaian |
 |---|---|
@@ -602,7 +611,9 @@ Bila diminta merevisi file:
 
 ### Matriks gerbang
 
-Berikan PASS / FAIL / NOT VERIFIED untuk:
+Untuk default scope Objek A, gate bahasa siswa hanya dinilai pada bagian blueprint yang menentukan microcopy/pengalaman siswa; kualitas naskah siswa tidak diberi verdict. Jika Objek B tidak termasuk scope, tulis `NOT IN SCOPE` untuk verdict naskah.
+
+Berikan PASS / FAIL / NOT VERIFIED / NOT IN SCOPE untuk:
 1. Source/version governance;
 2. scope dan kebenaran matematika;
 3. kurikulum/TKA;
@@ -694,7 +705,7 @@ Jika evidence tidak tersedia, nyatakan **NOT VERIFIED**. Jika dokumen/artefak ya
 1. Nyatakan mode dan scope.
 2. Fetch baseline `main`, catat SHA, versi, approval.
 3. Baca seluruh standar pengendali dan sumber.
-4. Baca blueprint dan naskah penuh.
+4. Baca blueprint penuh; baca naskah penuh hanya jika Objek B termasuk scope. Untuk Objek A, periksa hanya rujukan naskah yang diperlukan dan catat batasnya.
 5. Pada fresh-room: kunci verdict awal sebelum membaca audit terdahulu.
 6. Audit Gate A–J dan seluruh kontrol khusus SD-01.
 7. Periksa seluruh item/matriks, bukan sampel saja.
