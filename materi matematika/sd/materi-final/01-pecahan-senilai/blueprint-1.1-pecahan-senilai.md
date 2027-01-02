@@ -265,7 +265,7 @@ flowchart TD
   K --> L
 ```
 
-### 4.6 S02-A — flowchart latihan presisi
+### 4.6A S02-A — flowchart latihan presisi
 
 ```mermaid
 flowchart TD
@@ -517,7 +517,7 @@ Delapan item S02-01–S02-08 adalah bank latihan inti yang dipetakan ke S02-A. B
 | S02-07 | TKA-MODEL | Dua botol sama-sama 3/5 penuh. Kapasitas A 10 L; kapasitas B tidak dicantumkan. Pilih satu kesimpulan: (A) volume A 6 L dan B belum dapat ditentukan; (B) keduanya 6 L; (C) volume B 3 L. Pilih semua alasan benar: (D) 3/5×10 L=6 L; (E) volume B tidak dapat ditentukan tanpa kapasitas B; (F) proporsi sama tidak menjamin volume sama; (G) B pasti 6 L karena proporsinya sama. | A, D, E, F. Distraktor B, C, G. |
 | S02-08 | EQUIV-JUSTIFY | Pekerjaan siswa mengubah 3/8 menjadi 6/20. Pilih satu koreksi: (A) 6/16; (B) 6/20; (C) 5/16. Pilih semua alasan benar: (D) pembilang dikali 2; (E) penyebut juga harus dikali 2; (F) 8×2=16; (G) faktor pembilang dan penyebut boleh berbeda. | A, D, E, F. Distraktor B, C, G. |
 
-Kontrak paket: H5P.QuestionSet, delapan item dalam urutan tersebut, dengan ID stabil, kunci/rubrik, feedback benar/salah/parsial/kosong, dan evidence. Paket aktual wajib memuat h5p.json, content/content.json, serta dependensi library yang tersedia pada lingkungan Lumi/H5P. Versi library dan validitas ZIP belum diverifikasi; jangan menambah dependency atau mengklaim paket valid sebelum pemeriksaan nyata.
+**Kontrak konten S02-A:** delapan item memiliki ID stabil, primary Skill ID, prompt/stimulus, format respons yang dapat dinilai otomatis, kunci exact-set atau aturan normalisasi, feedback untuk CORRECT/PARTIAL/INCORRECT/BLANK/INVALID, serta evidence per komponen. Delapan item ini merupakan bank latihan core, bukan keseluruhan fase A1–A5 dan bukan item validasi A5 secara otomatis. Bentuk artefak (HTML/H5P/Question Set atau komposisi aktivitas) diputuskan pada tahap produksi setelah kemampuan platform/library aktual diverifikasi. S02-B bukan bagian dari delapan item ini; ia memerlukan bank latihan kelancaran, item benchmark dengan target terkalibrasi, dan latihan campuran/paket terpisah. Validitas ZIP H5P maupun ketersediaan library belum diverifikasi dan tidak boleh diklaim.
 
 ### 8.3A Pemetaan item ke segmen S01
 
@@ -1289,9 +1289,6 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 
 ## 18. Riwayat dan provenance rekonstruksi
 
-- **v2.4 — 3 Januari 2027:** menyelaraskan blueprint SD-01 dengan `master-blueprint-mat.md` v2.0 dan `acuan-tka-mat.md` v1.4; memisahkan S02-A presisi A1–A5 dari S02-B kelancaran/waktu B1–B3; menambahkan guardrail pengembalian latihan timed ke S02-A bila presisi turun; melarang timer bertekanan pada item tanpa target waktu terkalibrasi; mengubah seluruh 16 item S-FINAL dari TKA_TIMED menjadi ACCURACY_FIRST karena target item masih NOT_CALIBRATED; merekonsiliasi approval master dan provenance approval khusus SD-01 v2.2. Revisi ini adalah penyelarasan internal, bukan audit independen baru, bukan pilot/kalibrasi empiris, bukan approval baru atas blueprint bab, dan bukan otorisasi produksi.
-
-
 - v0.1–v0.8.1: versi historis dan addenda yang telah digantikan. Isi lama tidak menjadi spesifikasi aktif.
 - v0.9 — 1 Januari 2027: rekonstruksi satu dokumen kanonis; aturan aktif dipindahkan ke §§1–18; konflik whole-size, final assessment, PASS gate, prerequisite mapping, routing, scoring, traceability, dan event schema ditangani secara eksplisit.
 - v1.0 — 1 Januari 2027: prinsip prior-learning ditegaskan; profil numerik SD-01 dibatasi secara editorial; CP-08, FT-13, dan RT-MODEL-A/B diselaraskan dengan konstruk pecahan bagian-keseluruhan.
@@ -1307,3 +1304,4 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 - v2.0 — 2 Januari 2027: menetapkan PGK MCMA sebagai format baku untuk alasan matematis pada jalur belajar mandiri; uraian bebas dibatasi untuk aktivitas tambahan guru-led dan tidak menjadi evidence mastery/PASS mandiri. Mengonversi item S02, checkpoint CP, asesmen final FT, serta sebagian item prerequisite/retest ke opsi alasan PGK MCMA; menambahkan bank opsi alasan per rubric profile; menyelaraskan matriks format/scoring untuk item yang terdampak. Item lain yang masih meminta alasan wajib dikonversi sesuai bank §10.3A sebelum status final/approval; tidak mengklaim 84/84 prompt telah dikonversi. Audit struktural penulis dan re-audit independen fresh-room dicatat terpisah.
 - v2.1 — 2 Januari 2027: melengkapi opsi/distraktor eksplisit pada item MCMA yang masih ambigu; mengubah sembilan item proses mandiri dari RUBRIC_REVIEW menjadi field AUTO_KEY; memperbaiki delimiter 13 kolom dan field evidence/timing; mengganti FT-10 ke pembandingan penyebut sama; memperjelas prosedur EX-W03 bertahap; menegaskan CTX-02 sebagai bukti wajib sebelum PASS. Audit struktural penulis lulus; re-audit independen fresh-room dan approval pemilik tetap pending.
 - v2.2 — 2 Januari 2027: koreksi exact-set FT-01/FT-11; tambahkan opsi kanonis untuk 15 MCMA; sinkronkan CTX-02; perluas FT-14 untuk bukti visual final; terima rute penyederhanaan RT-SIMP-A langsung/bertahap; tegaskan pemisahan prompt-kunci dan normalisasi jawaban; catat disposisi AUD-05/08/09/11/14. Audit internal penulis selesai; re-audit independen fresh-room diwaive oleh pemilik; approval SD-01 v2.2 diberikan oleh pemilik pada 2 Januari 2027.
+- **v2.4 — 3 Januari 2027:** menyelaraskan blueprint SD-01 dengan `master-blueprint-mat.md` v2.0 dan `acuan-tka-mat.md` v1.4; memisahkan S02-A presisi A1–A5 dari S02-B kelancaran/waktu B1–B3; menambahkan guardrail pengembalian latihan timed ke S02-A bila presisi turun; melarang timer bertekanan pada item tanpa target waktu terkalibrasi; mengubah seluruh 16 item S-FINAL dari TKA_TIMED menjadi ACCURACY_FIRST karena target item masih NOT_CALIBRATED; merekonsiliasi approval master dan provenance approval khusus SD-01 v2.2. Revisi ini adalah penyelarasan internal, bukan audit independen baru, bukan pilot/kalibrasi empiris, bukan approval baru atas blueprint bab, dan bukan otorisasi produksi.
