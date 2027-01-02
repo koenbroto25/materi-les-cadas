@@ -206,15 +206,16 @@ Uji kontra:
 
 ## 9. Gate G — Gerbang PASS, Tiga Langkah Cepat, dan transfer
 
-### 9.1 Gerbang PASS
+### 9.1 Gerbang PASS readiness dan validasi penguasaan dasar
 
-- [ ] Ditempatkan setelah pengajaran dan latihan dasar.
-- [ ] Item baru, tidak menyalin contoh/checkpoint.
-- [ ] Kriteria per skill kritis.
-- [ ] Evidence memadai pada lebih dari satu kesempatan/representasi bila konstruk memerlukannya.
+- [ ] Gerbang PASS readiness memeriksa prasyarat kritis per Skill ID setelah pematangan prasyarat dan sebelum penerapan Three-Step.
+- [ ] Gerbang PASS readiness tidak menguji materi inti yang belum diajarkan.
+- [ ] Setelah Three-Step diajarkan dan dilatih, validasi penguasaan dasar terpisah dilakukan sebelum Tiga Langkah Cepat.
+- [ ] Item validasi baru dan tidak menyalin contoh/checkpoint.
+- [ ] Kriteria per skill kritis, kondisi insufficient_evidence, dan bukti minimum dinyatakan.
 - [ ] Skor agregat tidak mengompensasi kegagalan skill kritis.
-- [ ] Jawaban, proses, alasan, dan cek dinilai sesuai tujuan.
-- [ ] Kondisi insufficient_evidence dinyatakan.
+- [ ] Jawaban, proses, alasan, dan cek dinilai sesuai konstruk; bukti proses gate mandiri dapat dinilai otomatis secara deterministik.
+- [ ] Skill kritis memiliki sekurang-kurangnya dua observasi evidence independen, kecuali ada justifikasi konstruk-spesifik.
 
 ### 9.2 Tiga Langkah Cepat
 
@@ -526,10 +527,10 @@ Periksa sekurang-kurangnya:
 - error_code/N/A beralasan;
 - evidence_fields;
 - accuracy_criterion;
-- timing_mode;
-- target_time_sec atau status NOT_CALIBRATED yang eksplisit;
-- timing_start_stop_rule;
-- timing_calibration_status;
+- timing_mode bila item menggunakan timing;
+- target_time_sec bila target telah ditetapkan, atau status NOT_CALIBRATED bila belum ada dasar target;
+- timing_start_stop_rule bila timing digunakan;
+- calibration_status menggunakan enum kanonis pada acuan-tka-mat.md;
 - review_status;
 - novelty_check.
 
@@ -602,7 +603,7 @@ Sebelum mengeluarkan verdict, auditor wajib memastikan:
 - [ ] Semua Skill ID item cocok dengan registry.
 - [ ] Semua item individual tercatat dalam traceability register.
 - [ ] Cognitive level dan difficulty dipisahkan serta diberi alasan.
-- [ ] Timing item memiliki mode, aturan mulai/berhenti, kriteria akurasi, dan status kalibrasi yang jujur.
+- [ ] Jika timing digunakan, mode dan aturan mulai/berhenti tercatat; jika target belum memiliki dasar, status NOT_CALIBRATED digunakan tanpa angka rekaan.
 - [ ] Flowchart pedagogis ada untuk sesi/artefak yang diwajibkan; tidak menuntut implementasi runtime LMS di repository materi.
 - [ ] Novelty diperiksa lintas sumber, contoh, checkpoint, gate, final, dan retest dengan mempertimbangkan fungsi pedagogis item.
 - [ ] Kunci, rubrik, stimulus, visual, dan contoh dihitung/diperiksa ulang.
