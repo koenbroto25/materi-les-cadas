@@ -1,6 +1,6 @@
 # AI AUDIT REFERENCE — BLUEPRINT MATEMATIKA LES CADAS
 
-- **Status:** REVISED — protokol operasional audit teknis khusus blueprint Matematika v1.8; direkonsiliasi terhadap review fresh-room 2 Januari 2027. Menunggu review/approval pemilik sebagai standar audit.
+- **Status:** REVISED — protokol audit teknis khusus Matematika v2.0; diselaraskan dengan master universal dan master domain. Status approval pemilik dan verifikasi independen wajib dibaca terpisah.
 - **Versi:** 2.0
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** audit terhadap `master-blueprint-mat.md` dan seluruh blueprint bab Matematika Les Cadas.
@@ -120,7 +120,7 @@ Pastikan S00 wajib untuk semua murid, berupa tepat satu HTML mandiri khusus diag
 | S00 | Satu HTML diagnostik; jumlah item dasar dan probe sesuai blueprint bab; evidence per skill; output LMS | Jumlah item/probe tidak terdefinisi dalam blueprint bab, pengajaran inti, atau routing diputuskan HTML |
 | SP1 | Materi penguatan prasyarat konseptual/notasi yang dipicu oleh gap terverifikasi; format, jumlah contoh/latihan/retest, dan cakupan ditetapkan blueprint bab | Gap konseptual tidak ditargetkan atau materi/latihan yang diperlukan tidak tersedia |
 | SP2 | Materi penguatan prasyarat prosedural/operasi yang dipicu oleh gap terverifikasi; format, jumlah contoh/latihan/retest, dan cakupan ditetapkan blueprint bab | Gap prosedural tidak ditargetkan atau prosedur dituntut tanpa pengajaran yang memadai |
-| S01 | Satu pengalaman belajar inti yang wajib; dapat berupa HTML utuh atau video dengan H5P Interactive Video sesuai blueprint bab; Three-Step dan Gerbang PASS readiness ditempatkan sesuai urutan induk; validasi penguasaan dasar dilakukan setelah latihan Three-Step dan sebelum strategi cepat | S01 tidak memuat pengalaman inti/latihan terbimbing yang memadai, atau urutan tahap bertentangan dengan blueprint bab |
+| S01 | Satu pengalaman belajar inti dalam satu Full HTML utuh; video/H5P Interactive Video boleh menjadi komponen di dalamnya; Three-Step dan Gerbang PASS readiness mengikuti urutan induk; validasi penguasaan dasar dilakukan setelah latihan Three-Step dan sebelum strategi cepat | S01 tidak memuat satu pengalaman HTML utuh atau tidak memiliki latihan terbimbing yang memadai |
 | S02-A | Paket latihan mandiri wajib untuk presisi teknik/proses dan jawaban; fase A1–A5, item baru, evidence per Skill ID, dan validasi presisi | S02-A tidak membuktikan presisi teknik/proses dan jawaban secara bersamaan, atau memakai kecepatan sebagai syarat lulus |
 | S02-B | Paket latihan kecepatan/manajemen waktu; hanya terbuka setelah S02-A lulus; presisi dipantau sebagai guardrail dan penurunan memicu pengembalian ke S02-A | S02-B terbuka sebelum S02-A lulus, tidak memantau presisi, atau tidak memiliki aturan pengembalian/validasi ulang |
 | S-FINAL | Asesmen tersendiri, cakupan skill dan transfer terpetakan | Tidak ada aturan exit/transfer |
@@ -464,12 +464,12 @@ Temuan pada v0.9 tidak boleh dianggap CLOSED hanya karena tabel register atau ri
 5. Jika timing digunakan, catat timing_mode (ACCURACY_FIRST, GUIDED_TIMING, atau TKA_TIMED), target_time_sec bila sudah ditetapkan, aturan mulai/berhenti, kriteria akurasi, serta calibration_status. Gunakan `not_calibrated` bila target belum memiliki dasar; jangan mengarang angka atau menghilangkan status.
 6. Jawaban cepat tetapi salah tidak menjadi mastery. Presisi timing harus dibangun setelah siswa memahami strategi dan dapat menerapkannya dengan benar.
 7. Ketersediaan guru/reviewer, privasi/consent murid, retention, roles, server scoring, event transport, state machine, infrastruktur, dan operasional LMS berada di luar audit repository materi. Catat kebutuhan integrasi konten saja; jangan meminta implementasi kebijakan LMS di repository materi.
-8. Approval berlaku per versi. Master Blueprint universal v2.5 dan Master Blueprint Matematika v1.5 masih menunggu approval pemilik; review fresh-room atas revisi Matematika harus selesai dan temuan substantif dinyatakan tertutup sebelum pengajuan approval pemilik.
+8. Approval berlaku per versi dan harus diambil dari status terkini yang telah dikonfirmasi pemilik. Jangan mengasumsikan status approval dari versi lama atau changelog yang saling bertentangan. Pisahkan approval pemilik dari review fresh-room/independen dan audit AI internal; approval tidak membuktikan verifikasi independen.
 ---
 
 ## 22. Protokol audit presisi lintas blueprint Matematika
 
-Bagian ini berlaku untuk audit master blueprint dan blueprint bab Matematika berikutnya. Gunakan bersama project-rules.md, MATHEMATICS_CONTENT_SCOPE.md, master-blueprint-mat.md, acuan-tka-mat.md, dan standar audit universal. Bagian ini memperjelas cara memeriksa bukti dan batas kewenangan; tidak mengganti keputusan pemilik atau menambahkan kewajiban LMS ke repository materi.
+Bagian ini berlaku untuk audit master blueprint dan blueprint bab Matematika berikutnya. Gunakan bersama `project-rules.md`, `master-blueprint.md`, `master-blueprint-mat.md`, `acuan-tka-mat.md`, dan standar audit universal. `MATHEMATICS_CONTENT_SCOPE.md` tidak tersedia pada repository saat sinkronisasi ini; jangan menjadikannya input wajib. Cakupan TKA dirujuk ke `acuan-tka-mat.md` dan ketentuan terkait dalam dokumen ini. Bagian ini memperjelas cara memeriksa bukti dan batas kewenangan; tidak mengganti keputusan pemilik atau menambahkan kewajiban LMS ke repository materi.
 
 ### 22.1 Provenance dan paket audit
 
