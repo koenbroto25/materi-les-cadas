@@ -1,8 +1,8 @@
 # MASTER BLUEPRINT MATEMATIKA — LES CADAS
 
-- **Status:** DRAFT — standar teknis khusus produksi pembelajaran Matematika; belum menggantikan atau mengubah standar universal.
-- **Versi:** 1.3
-- **Tanggal:** 1 Januari 2027
+- **Status:** REVISED AFTER INTERNAL AUDIT — v1.4; menunggu review independen pihak ketiga dan approval pemilik sesuai project-rules.md. Belum menjadi standar APPROVED dan tidak membuka produksi artefak.
+- **Versi:** 1.4
+- **Tanggal:** 2 Januari 2027
 - **Cakupan:** seluruh jenjang, fase, bab, dan paket Matematika Les Cadas.
 - **Dokumen induk universal:** `master-blueprint.md`.
 - **Dokumen audit universal:** `ai-audit-reference.md`.
@@ -131,7 +131,7 @@ Jangan menetapkan ambang angka universal untuk semua bab. Kriteria evidence dan 
 
 ## 4. Urutan pengajaran Matematika
 
-Gunakan urutan fungsional ini dan sesuaikan dengan materi:
+Gunakan urutan pedagogis induk ini: **Pahami → Matangkan Prasyarat → Lulus Gerbang PASS → Terapkan Tiga Langkah Dasar → Kuasai Strategi Cepat → Transfer ke Soal Baru**. Urutan fungsional rinci di bawah mengoperasionalkan prinsip tersebut; penempatan aktivitas dapat berulang secara spiral bila alasan dan evidence-nya dinyatakan.
 
 1. **Prasyarat:** diagnosis dan pematangan skill yang dibutuhkan.
 2. **Makna konsep:** bangun pengertian sebelum memperkenalkan shortcut.
@@ -267,7 +267,21 @@ Gunakan jenjang yang relevan, bukan sekadar menambah angka:
 - **Penalaran:** alasan, perbandingan strategi, atau analisis kesalahan.
 - **Transfer:** variasi konteks/representasi yang belum dilatih secara identik.
 
-Setiap butir wajib punya Item ID, Skill ID, kunci, solusi, rubrik, error code, dan status inti/pengayaan.
+Setiap butir wajib punya Item ID, Skill ID, kunci, solusi, rubrik/scoring rule, error code atau alasan N/A, dan status inti/pengayaan. Prompt, stimulus, opsi, key, scoring, feedback, dan traceability harus saling konsisten.
+
+### 9.3 Format respons dan penilaian otomatis
+
+Untuk pembelajaran mandiri tanpa guru, respons wajib yang menjadi dasar gate/mastery harus dapat dinilai otomatis secara deterministik. Gunakan format yang sesuai konstruk, misalnya PG, PGK MCMA, atau PGK kategori. Respons uraian bebas hanya digunakan sebagai aktivitas yang dinilai guru saat pengajaran langsung; jangan jadikan uraian bebas sebagai satu-satunya bukti wajib untuk membuka gate mandiri.
+
+Untuk setiap item MCMA:
+- prompt secara eksplisit menyatakan bahwa satu atau lebih opsi dapat benar;
+- setiap opsi diperiksa terhadap stimulus dan konstruk, tanpa opsi tumpang tindih atau ambigu;
+- kunci dinyatakan sebagai exact set opsi benar dan dihubungkan ke versi serta urutan opsi;
+- scoring rule menyatakan exact-set atau skema parsial secara eksplisit; jangan mengasumsikan partial credit;
+- jika exact-set, satu opsi salah yang ikut dipilih atau satu opsi benar yang tidak dipilih membuat respons tidak tepat;
+- perubahan stimulus, prompt, opsi, atau urutan opsi memicu pemeriksaan ulang key, scoring, feedback, dan traceability.
+
+Untuk jawaban numerik/teks pendek, blueprint wajib menetapkan format input, bentuk kanonis, normalisasi yang diterima/ditolak, ekuivalensi matematika, toleransi/satuan bila relevan, serta perilaku untuk blank, malformed, ambigu, dan out-of-domain. Jangan menerapkan normalisasi atau toleransi global tanpa justifikasi per item. Pecahan ekuivalen yang belum disederhanakan tidak otomatis diterima bila prompt meminta bentuk paling sederhana.
 
 ## 10. Sesi dan flowchart
 
@@ -321,18 +335,18 @@ Setiap blueprint bab Matematika harus memuat master journey, S00, flowchart terp
 
 ## 11. Rubrik, evidence, dan mastery
 
-Setiap event/evidence harus dapat ditautkan ke:
+Setiap spesifikasi evidence konten harus mengidentifikasi sekurang-kurangnya:
 - chapter/material ID dan version;
-- session ID;
-- activity/item ID;
-- skill/prerequisite ID;
-- attempt ID;
-- artifact/rubric version;
-- response atau referensi response;
+- session ID dan activity/item ID;
+- Skill ID dan/atau Prerequisite ID;
+- item/artifact/rubric version;
+- response atau referensi respons yang diperlukan;
 - correctness/score bila relevan;
 - process/step evidence bila dinilai;
 - error code/hint bila ada;
-- completion state dan timestamp.
+- status evidence: sufficient, insufficient, invalid, atau not applicable sesuai rubrik.
+
+Attempt ID, timestamp, penyimpanan, event transport, API, idempotency, dan implementasi event merupakan tanggung jawab LMS. Blueprint hanya menyatakan kebutuhan evidence konten dan makna pedagogisnya; jangan menetapkan mekanisme teknis penyimpanan atau pengiriman.
 
 Pisahkan:
 - **activity completion** — aktivitas selesai;
@@ -453,7 +467,7 @@ Tidak ada kuota persentase universal untuk format, stimulus, elemen, atau cognit
 Setiap item TKA-like harus dapat ditelusuri:
 source/profile → topic/subtopic → Skill ID → cognitive_level → item_format → stimulus_type → asset_id → item_difficulty → target_time_sec → session → rubric/evidence → LMS.
 
-Jika stimulus visual dipakai, catat asset_id, jenis visual, sumber atau brief; data/relasi yang harus dibaca; spesifikasi akurasi dan label; ukuran/resolusi dan keterbacaan; alt text/deskripsi aksesibel; item dan Skill ID yang memakai aset; serta status verifikasi subject-matter reviewer.
+Jika stimulus visual dipakai, catat asset_id, jenis visual, sumber atau brief; data/relasi yang harus dibaca; spesifikasi akurasi dan label; ukuran/resolusi dan keterbacaan; alt text/deskripsi aksesibel; item dan Skill ID yang memakai aset; serta status produksi dan QA aktual. Catat review subject-matter bila dilakukan, tetapi review ahli Matematika bukan persyaratan acceptance atau blocker.
 
 ## 14. Kartu spesifikasi bab — 12 komponen
 
@@ -470,7 +484,7 @@ Setiap blueprint Matematika wajib memiliki 12 kartu/komponen berikut:
 9. **PASS gate & quick strategy:** kriteria skill, Tiga Langkah Cepat, batas/kontra-contoh/cek.
 10. **Transfer & final assessment:** item baru, rubrik, mastery evidence.
 11. **Remediation & retest:** error-to-skill routing, parallel items, needs_review.
-12. **Technical/QA contract:** flowcharts, events, accessibility, H5P/HTML, versioning, acceptance.
+12. **Content integration & QA contract:** flowchart pedagogis, kebutuhan evidence konten, aksesibilitas, spesifikasi H5P/HTML, versioning, dan acceptance konten. Detail runtime, event transport, API, storage, dan permission tetap milik repository LMS.
 
 ## 15. Definition of Done blueprint Matematika
 
@@ -489,7 +503,11 @@ Blueprint belum siap diajukan approval bila:
 - transfer tidak menguji pemilihan strategi pada variasi baru;
 - flowchart wajib hilang atau bertentangan dengan tabel sesi;
 - answer key/rubrik belum diverifikasi;
-- traceability sumber → skill → prerequisite → item → session → activity → evidence → LMS terputus.
+- prompt, stimulus, opsi, key, scoring, feedback, dan traceability tidak konsisten;
+- MCMA tidak memiliki instruksi multi-select dan exact-set/scoring rule yang jelas;
+- respons wajib pembelajaran mandiri tidak dapat dinilai otomatis secara deterministik;
+- aturan jawaban ekuivalen/normalisasi input ambigu atau tidak ditetapkan per item;
+- traceability sumber → skill → prerequisite → item → session → activity → evidence konten terputus.
 - TKA Topic & Evidence Analysis tidak ada atau klaim kemunculan materi tidak memiliki sumber/sampel;
 - bentuk item TKA-like yang relevan tidak dipetakan ke latihan dan ujian akhir bab;
 - ragam stimulus (gambar, diagram, tabel, grafik, garis bilangan, geometri, simbol) yang relevan tidak dianalisis atau tidak memiliki aset yang diperlukan;
@@ -503,8 +521,51 @@ Blueprint belum siap diajukan approval bila:
 - Perubahan pada definisi Three-Step, prasyarat, Gerbang PASS, Tiga Langkah Cepat, dan routing merupakan perubahan substantif dan perlu versioning/review.
 - Persetujuan blueprint bab tetap mengikuti aturan sederhana pada `master-blueprint.md`.
 - Approval dokumen master ini tidak otomatis menyetujui blueprint bab atau artefak produksi.
+- Approval blueprint/design, production authorization, production QA, runtime/integration acceptance, dan empirical validation adalah gerbang terpisah. Approval satu gerbang tidak otomatis memberi izin pada gerbang berikutnya.
 - Master Blueprint Matematika adalah acuan utama operasional untuk seluruh blueprint bab Matematika. acuan-tka-mat.md adalah acuan pendukung konteks/profil/sumber; jika ada gap, revisi master blueprint melalui change control.
 - Setiap perubahan pada bentuk item TKA, stimulus/aset, target waktu, atau standar ujian akhir bab harus dicatat dalam version history dan diaudit ulang.
+
+
+
+## 18. Kontrol desain dan acceptance pasca-SD-01 v2.2
+
+Bagian ini mengonsolidasikan keputusan desain yang telah diuji dalam penyusunan SD-01 Pecahan Senilai v2.2. Standar ini berlaku sebagai kriteria desain untuk blueprint Matematika berikutnya. Penerapannya tidak mengubah blueprint bab yang telah disetujui tanpa change control.
+
+### 18.1 Rekonsiliasi item end-to-end
+
+Setiap item harus diperiksa sebagai satu kontrak utuh: konstruk/Skill ID → stimulus/visual → prompt → opsi/respons → key → scoring/rubrik → feedback/error code → retest/remediasi → traceability/version. Pemeriksaan hanya pada key atau matriks tidak cukup. Perubahan satu komponen harus memicu pemeriksaan dependensi yang terpengaruh.
+
+### 18.2 Exactness dan ekuivalensi jawaban
+
+- Kunci harus spesifik terhadap versi item dan opsi.
+- Aturan exact-set, partial credit, toleransi numerik, satuan, bentuk ekuivalen, dan format paling sederhana ditetapkan per item.
+- Jawaban benar tidak menggantikan proses/justifikasi bila proses/justifikasi merupakan konstruk yang diukur.
+- Input blank, invalid, malformed, ambigu, dan di luar domain tidak boleh diperlakukan sebagai jawaban salah biasa bila rubrik membutuhkan status berbeda.
+- Tidak boleh ada asumsi bahwa semua bentuk ekuivalen diterima; aturan mengikuti redaksi prompt.
+
+### 18.3 Novelty dan bukti
+
+Blueprint harus membedakan item pengajaran/scaffolding dari item yang dipakai untuk keputusan penguasaan. Checkpoint, Gerbang PASS, final, dan retest harus menjaga independensi bukti sesuai konstruk. Retest mengukur skill yang sama dengan item paralel baru; transfer menguji penerapan bermakna pada konteks/representasi/struktur baru. Perbedaan ID atau angka saja bukan bukti novelty.
+
+### 18.4 Visual dan aset
+
+Blueprint menetapkan brief dan kriteria akurasi; aset final diperiksa setelah diproduksi. Jangan menyatakan visual aktual telah diverifikasi jika file aset belum ada. Status aset harus dinyatakan terpisah: specified, produced, QA-passed, atau not produced/not verified. Aset yang belum diproduksi tidak otomatis menggagalkan approval dokumen jika spesifikasinya lengkap dan aturan acceptance menyatakannya sebagai tahap produksi terpisah.
+
+### 18.5 Gerbang persetujuan
+
+Bedakan secara eksplisit:
+1. approval materi sumber;
+2. approval blueprint/desain;
+3. otorisasi produksi aset/HTML/video/H5P;
+4. QA artefak produksi;
+5. acceptance runtime/integrasi LMS;
+6. validasi empiris melalui guru/murid, pilot, kalibrasi, atau evaluasi.
+
+Blueprint yang disetujui tidak membuktikan aset telah diproduksi, runtime berfungsi, atau pembelajaran efektif. Produksi hanya dimulai setelah mandat/otorisasi produksi yang terpisah.
+
+### 18.6 Status audit dan keputusan pemilik
+
+Audit internal, review independen, keputusan pemilik, dan uji empiris harus dicatat sebagai status berbeda. Perubahan penulis berarti AUTHOR-ADDRESSED, bukan otomatis INDEPENDENTLY-CLOSED. Waiver pemilik hanya berlaku pada objek/versi/gerbang yang disebut eksplisit dan tidak menjadi bukti verifikasi independen. Untuk Master Blueprint Matematika ini, gerbang review independen pada project-rules.md tetap berlaku kecuali pemilik memberikan keputusan waiver eksplisit yang secara khusus menyebut dokumen ini. Sampai gerbang yang berlaku dipenuhi, status dokumen tetap REVISED dan belum APPROVED.
 
 
 ---
@@ -528,8 +589,8 @@ Jumlah item S00, jumlah probe adaptif, jumlah segmen S01, jumlah item final, dan
 
 ### 17.3 Target waktu
 
-Difficulty, cognitive level dan target waktu adalah field terpisah. Item yang belum dikalibrasi diberi not_calibrated; jangan mengarang target hanya untuk melengkapi tabel. Target internal bukan syarat lulus dan tidak menjadi auto-fail.
+Difficulty, cognitive level, dan target waktu adalah field terpisah. Target editorial 60/90/120 detik pada §13.4 adalah titik awal internal, bukan target universal yang harus dipaksakan ke semua item. Blueprint bab menetapkan target per item berdasarkan operasi, jumlah langkah, representasi, beban baca, dan profil siswa; tandai PROVISIONAL/NOT_CALIBRATED bila belum ada dasar empiris yang cukup. Jangan mengarang angka hanya untuk melengkapi tabel. Target internal bukan syarat lulus dan tidak menjadi auto-fail.
 
 ### 17.4 Approval dan audit AI
 
-Audit AI boleh dilakukan sebelum approval sebagai quality gate. Audit AI tidak menggantikan approval pemilik, validasi guru/ahli, verifikasi sumber resmi, atau pengujian runtime. Status dokumen harus tunggal dan menyebut tahap aktual; jangan memakai FINAL/APPROVED bila approval belum diberikan.
+Audit AI boleh dilakukan sebelum approval sebagai quality gate. Audit AI tidak menggantikan review independen yang diwajibkan project-rules.md, approval pemilik, verifikasi sumber resmi, atau pengujian runtime. Review ahli Matematika bukan persyaratan acceptance tersendiri. Status dokumen harus tunggal dan menyebut tahap aktual; jangan memakai FINAL/APPROVED bila approval belum diberikan. Approval blueprint tidak otomatis menjadi production authorization.
