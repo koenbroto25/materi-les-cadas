@@ -1,7 +1,7 @@
 # MASTER BLUEPRINT MATEMATIKA — LES CADAS
 
-- **Status:** REVISED AFTER INTERNAL AUDIT — v1.4; menunggu review independen pihak ketiga dan approval pemilik sesuai project-rules.md. Belum menjadi standar APPROVED dan tidak membuka produksi artefak.
-- **Versi:** 1.4
+- **Status:** REVISED AFTER EXTERNAL FRESH-ROOM REVIEW — v1.5; temuan review 2 Januari 2027 sedang direkonsiliasi/ditutup melalui revisi dokumen. Belum menjadi standar APPROVED dan tidak membuka produksi artefak.
+- **Versi:** 1.5
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** seluruh jenjang, fase, bab, dan paket Matematika Les Cadas.
 - **Dokumen induk universal:** `master-blueprint.md`.
@@ -103,48 +103,48 @@ Persyaratan:
 
 Gunakan empat status operasional berikut pada profil kesiapan. Status adalah ringkasan, bukan input tunggal untuk routing. LMS wajib membaca evidence dan gap per Prerequisite ID/Skill ID.
 
-| Status | Kondisi operasional | Makna keputusan |
+| Status | Kondisi operasional tunggal | Makna keputusan |
 |---|---|---|
-| **SIAP** | Semua prasyarat kritis relevan memiliki evidence memadai dan stabil | Boleh langsung ke S01 hanya jika tidak ada gap/evidence conflict |
-| **HAMPIR SIAP** | Satu skill kritis belum stabil, evidence tunggal, atau kesalahan terlokalisasi | Berikan SP/micro-lesson hanya untuk skill yang teridentifikasi |
-| **PERLU PEMATANGAN** | Dua atau lebih prasyarat kritis belum dikuasai atau gap saling terkait | Jalur SP terarah sesuai seluruh gap terverifikasi |
-| **NEEDS_REVIEW** | Evidence tidak cukup/bertentangan, respons tidak dapat dinilai, atau kegagalan setelah batas dukungan | Tahan auto-routing; probe alternatif atau pemeriksaan guru |
+| **SIAP** | Semua prasyarat kritis relevan memiliki evidence yang cukup, konsisten, dan memenuhi kriteria per skill; tidak ada gap kritis terkonfirmasi | Boleh menuju Gerbang PASS readiness; prasyarat penguat dapat diberi dukungan non-blocking |
+| **HAMPIR SIAP** | Tepat satu prasyarat kritis memiliki gap terkonfirmasi dan terlokalisasi | Berikan hanya penguatan yang menargetkan gap tersebut |
+| **PERLU PEMATANGAN** | Dua atau lebih prasyarat kritis memiliki gap terkonfirmasi berdasarkan evidence memadai | Berikan penguatan bertahap sesuai daftar gap; evaluasi ulang setelah setiap sesi |
+| **NEEDS_REVIEW** | Evidence tidak cukup, saling bertentangan, invalid/tidak dapat ditafsirkan, atau gap tidak dapat dipetakan secara andal | Tidak auto-pass dan tidak auto-fail; gunakan probe alternatif atau pemeriksaan guru |
 
 **Matriks keputusan LMS wajib**
 
-| Status | Tidak ada gap terkonfirmasi | Gap konseptual/notasi saja | Gap operasi saja | Kedua gap terkonfirmasi | Gap tidak jelas / evidence konflik |
-|---|---|---|---|---|---|
-| SIAP | Buka S01 | Konflik status-evidence → NEEDS_REVIEW | Konflik status-evidence → NEEDS_REVIEW | Konflik status-evidence → NEEDS_REVIEW | NEEDS_REVIEW |
-| HAMPIR SIAP | Probe alternatif; jika tetap tak jelas → NEEDS_REVIEW | SP1 → evaluasi LMS → S01 bila siap | SP2 → evaluasi LMS → S01 bila siap | SP1 → SP2 → evaluasi LMS → S01 bila siap | Probe alternatif; lalu NEEDS_REVIEW bila belum jelas |
-| PERLU PEMATANGAN | Jangan auto-pass; diagnostik tambahan/review | SP1 → evaluasi LMS → S01 bila siap | SP2 → evaluasi LMS → S01 bila siap | SP1 → SP2 → evaluasi LMS → S01 bila siap | NEEDS_REVIEW / diagnostik alternatif |
-| NEEDS_REVIEW | Review/probe alternatif; status hanya berubah setelah evidence baru ditelaah | Review gap; SP1 hanya jika gap tetap terbukti | Review gap; SP2 hanya jika gap tetap terbukti | Review gap; SP1 lalu SP2 jika keduanya tetap terbukti | Tetap NEEDS_REVIEW sampai ada keputusan terdokumentasi |
+| Kondisi evidence | Keputusan konten/routing |
+|---|---|
+| Tidak ada gap kritis terkonfirmasi | Status SIAP; lanjut ke Gerbang PASS readiness. |
+| Tepat satu gap kritis konseptual/notasi terkonfirmasi | SP1; evaluasi ulang sebelum sesi lain dibuka. |
+| Tepat satu gap kritis operasi terkonfirmasi | SP2; evaluasi ulang sebelum sesi lain dibuka. |
+| Dua atau lebih gap kritis terkonfirmasi | Pilih SP yang relevan untuk gap pertama; evaluasi ulang. Buka SP berikutnya hanya jika gap-nya masih ada. |
+| Hanya gap prasyarat penguat | Tidak memblokir readiness; berikan dukungan terintegrasi/non-blocking pada S01 atau S02 sesuai kebutuhan. |
+| Evidence tidak cukup, invalid, atau konflik | NEEDS_REVIEW/probe alternatif; jangan auto-pass atau auto-fail. |
 
 **Invariant routing**
-1. Status readiness tidak boleh menghapus gap per skill; gap/evidence yang bertentangan dengan status SIAP selalu memicu NEEDS_REVIEW.
-2. HAMPIR SIAP dan PERLU PEMATANGAN tidak otomatis berarti SP1 dan SP2 sekaligus. Jalur ditentukan oleh gap yang benar-benar terbukti.
-3. Status tanpa gap yang dapat diidentifikasi tidak boleh membuka sesi remediasi secara spekulatif; gunakan probe alternatif atau NEEDS_REVIEW.
-4. NEEDS_REVIEW bukan status lulus dan bukan kegagalan murid. S01 tetap wajib, tetapi LMS menahan unlock sampai prasyarat kritis terselesaikan atau ada keputusan guru yang terdokumentasi.
-5. Setelah setiap SP, LMS menghitung ulang status dan gap; hanya sesi yang masih relevan yang dibuka.
-6. Bila dua siklus remediasi pada skill yang sama tidak menghasilkan evidence kemajuan, hentikan retry identik dan arahkan ke NEEDS_REVIEW/dukungan guru.
+1. Status readiness selalu diturunkan dari evidence per Prerequisite ID/Skill ID; skor agregat tidak dapat menghapus gap kritis.
+2. HAMPIR SIAP berarti tepat satu gap kritis terkonfirmasi; PERLU PEMATANGAN berarti sedikitnya dua gap kritis terkonfirmasi. Evidence yang belum cukup/konflik masuk NEEDS_REVIEW, bukan HAMPIR SIAP.
+3. Gap prasyarat penguat tidak memblokir readiness dan tidak otomatis membuka SP1/SP2.
+4. Setelah setiap SP, evaluasi ulang seluruh gap kritis. Sesi SP berikutnya hanya dibuka jika gap yang menjadi alasannya masih terkonfirmasi.
+5. NEEDS_REVIEW bukan status lulus atau kegagalan murid. Keputusan konten hanya dapat berubah setelah evidence baru/probe atau penelaahan guru; implementasi state dan unlock adalah tanggung jawab LMS.
+6. Bila dua siklus dukungan konten pada skill yang sama tidak menghasilkan kemajuan evidence, hentikan pengulangan identik dan rekomendasikan probe berbeda atau dukungan guru. Definisi kemajuan ada pada §18.3.
 
 Jangan menetapkan ambang angka universal untuk semua bab. Kriteria evidence dan jumlah bukti ditetapkan per skill. Status SIAP tidak membebaskan murid dari S01.
 
 ## 4. Urutan pengajaran Matematika
 
-Gunakan urutan pedagogis induk ini: **Pahami → Matangkan Prasyarat → Lulus Gerbang PASS → Terapkan Tiga Langkah Dasar → Kuasai Strategi Cepat → Transfer ke Soal Baru**. Urutan fungsional rinci di bawah mengoperasionalkan prinsip tersebut; penempatan aktivitas dapat berulang secara spiral bila alasan dan evidence-nya dinyatakan.
+Pertahankan urutan pedagogis induk Les CADAS: **Pahami → Matangkan Prasyarat → Lulus Gerbang PASS → Terapkan Tiga Langkah Dasar → Kuasai Strategi Cepat → Transfer ke Soal Baru**.
 
-1. **Prasyarat:** diagnosis dan pematangan skill yang dibutuhkan.
-2. **Makna konsep:** bangun pengertian sebelum memperkenalkan shortcut.
-3. **Representasi:** gunakan konkret, visual, verbal, tabel, diagram, garis bilangan, atau simbol sesuai konsep.
-4. **Prosedur/operasi:** ajarkan kapan, mengapa, dan bagaimana prosedur berlaku.
-5. **Pemodelan soal:** identifikasi tuntutan, data, hubungan, dan model jika soal memerlukan pemodelan.
-6. **Three-Step:** terapkan metode dasar secara eksplisit dan konsisten.
-7. **Latihan terbimbing:** guru/HTML memberi prompt, murid mengambil keputusan dan mengerjakan.
-8. **Gerbang PASS:** buktikan kompetensi dasar sebelum memperkenalkan strategi cepat.
-9. **Tiga Langkah Cepat:** ajarkan strategi efisien hanya setelah dasar benar-benar dikuasai.
-10. **Transfer:** uji pada soal/representasi/konteks baru yang masih berada dalam batas kompetensi.
+Makna tahap dan urutan operasionalnya:
 
-Urutan boleh mengulang konsep dan prosedur secara spiral bila diperlukan, tetapi blueprint harus menyatakan alasan, transisi, dan evidence tiap tahap.
+1. **Pahami:** jelaskan tujuan, konteks, makna awal konsep, dan aktifkan pengetahuan sebelumnya. Tahap ini tidak boleh mengandaikan prasyarat sudah dikuasai.
+2. **Matangkan Prasyarat:** lakukan diagnosis S00 dan berikan penguatan hanya pada prasyarat kritis yang gap-nya terbukti. Prasyarat penguat tidak otomatis memblokir jalur inti.
+3. **Lulus Gerbang PASS (readiness):** buktikan kesiapan prasyarat kritis per Skill ID sebelum siswa memasuki penerapan Three-Step. Gerbang ini bukan tes penguasaan akhir Three-Step dan tidak boleh dipakai untuk menguji materi inti yang belum diajarkan.
+4. **Terapkan Tiga Langkah Dasar:** setelah readiness terpenuhi, ajarkan dan terapkan SIAPKAN → KERJAKAN → SELESAIKAN melalui contoh kerja dan latihan terbimbing.
+5. **Kuasai Strategi Cepat:** setelah latihan Three-Step, periksa penguasaan dasar menggunakan kriteria pada §7. Hanya siswa yang memenuhi bukti dasar yang diperkenalkan strategi cepat. Pemeriksaan ini adalah validasi penguasaan dasar, bukan Gerbang PASS readiness kedua.
+6. **Transfer ke Soal Baru:** uji pemilihan dan penerapan strategi pada konteks, representasi, atau struktur masalah baru yang masih berada dalam cakupan kompetensi.
+
+Konsep, representasi, pemodelan, dan prosedur diajarkan pada tahap yang relevan sebelum siswa diminta menerapkannya. Aktivitas boleh berulang secara spiral bila alasan, transisi, dan evidence dinyatakan. Jangan menukar urutan induk atau memakai istilah PASS untuk dua keputusan yang berbeda.
 
 ## 5. TKA Question Detective — teknik pemodelan soal
 
@@ -206,26 +206,24 @@ Untuk setiap contoh kerja/latihan terbimbing, blueprint harus menuliskan:
 
 Feedback tidak boleh hanya berkata “salah, coba lagi”. Jelaskan kesalahan dan arahkan ke keputusan berikutnya.
 
-## 7. Gerbang PASS — bukti penguasaan dasar
+## 7. Validasi penguasaan dasar sebelum strategi cepat
 
-Gerbang PASS harus ditempatkan setelah murid mendapat pengajaran dan latihan yang cukup, sebelum strategi cepat.
+Gerbang PASS pada §4 adalah gerbang readiness prasyarat sebelum penerapan Three-Step. Setelah siswa diajarkan dan berlatih Three-Step, blueprint wajib menetapkan validasi penguasaan dasar sebelum strategi cepat diperkenalkan. Jangan menyebut validasi kedua ini sebagai Gerbang PASS agar dua keputusan tidak tertukar.
 
 Setiap blueprint wajib menetapkan:
-- kompetensi/Skill ID yang diuji;
-- jumlah dan jenis bukti;
-- item baru (bukan menyalin contoh);
-- kriteria per skill;
-- aturan jawaban ekuivalen;
-- rubric proses dan final answer;
-- kondisi lulus, belum lulus, dan evidence tidak cukup;
-- routing setelah keputusan.
+- kompetensi/Skill ID yang diuji setelah pengajaran dan latihan Three-Step;
+- bukti minimum per skill dan alasan jika hanya satu bukti dianggap cukup;
+- item baru yang tidak menyalin contoh atau checkpoint;
+- kriteria per skill, jawaban ekuivalen, rubrik proses, dan final answer;
+- kondisi memenuhi/belum memenuhi/evidence tidak cukup;
+- dukungan atau remediasi yang relevan setelah keputusan.
 
 Aturan:
-- Tidak ada persentase PASS universal.
+- Tidak ada persentase kelulusan universal.
 - Skor agregat tidak boleh mengompensasi kegagalan pada skill kritis.
-- Satu jawaban benar tidak cukup untuk mastery bila skill membutuhkan bukti berulang/representasi berbeda.
-- Jawaban benar tanpa alasan/proses tidak memenuhi kriteria jika alasan/proses merupakan target.
-- Gerbang PASS adalah keputusan desain asesmen; status murid aktual ditentukan LMS berdasarkan evidence dan rule yang disetujui.
+- Untuk skill kritis, gunakan sekurang-kurangnya dua observasi evidence yang independen (misalnya dua item/keputusan berbeda); pengecualian harus dijustifikasi berdasarkan konstruk dan risiko salah klasifikasi.
+- Jawaban benar tanpa alasan/proses tidak memenuhi kriteria bila alasan/proses merupakan target, tetapi bukti proses wajib untuk belajar mandiri harus menggunakan format yang dinilai otomatis secara deterministik.
+- Validasi penguasaan dasar ini bukan Gerbang PASS readiness pada §4.
 
 ## 8. Tiga Langkah Cepat — strategi efisien setelah dasar
 
@@ -281,7 +279,9 @@ Untuk setiap item MCMA:
 - jika exact-set, satu opsi salah yang ikut dipilih atau satu opsi benar yang tidak dipilih membuat respons tidak tepat;
 - perubahan stimulus, prompt, opsi, atau urutan opsi memicu pemeriksaan ulang key, scoring, feedback, dan traceability.
 
-Untuk jawaban numerik/teks pendek, blueprint wajib menetapkan format input, bentuk kanonis, normalisasi yang diterima/ditolak, ekuivalensi matematika, toleransi/satuan bila relevan, serta perilaku untuk blank, malformed, ambigu, dan out-of-domain. Jangan menerapkan normalisasi atau toleransi global tanpa justifikasi per item. Pecahan ekuivalen yang belum disederhanakan tidak otomatis diterima bila prompt meminta bentuk paling sederhana.
+Untuk PGK kategori, setiap item wajib menetapkan label kategori, kunci per pernyataan, serta aturan scoring eksplisit: all-or-nothing atau penilaian per pernyataan. Jika skor parsial digunakan, nyatakan rumus, bobot, dan konsekuensi kesalahan; jangan mengklaimnya sebagai skema resmi TKA tanpa sumber normatif yang memverifikasi.
+
+Untuk jawaban numerik/teks pendek, blueprint wajib menetapkan format input, bentuk kanonis, normalisasi yang diterima/ditolak, ekuivalensi matematika, toleransi/satuan bila relevan, serta perilaku untuk blank, malformed, ambigu, dan out-of-domain. Gunakan katalog bentuk kanonis sesuai domain jawaban (misalnya pecahan, desimal, persen, akar, notasi ilmiah, bentuk faktor/ekspansi, suku aljabar, satuan, dan pembulatan) lalu tetapkan aturan per item. Jangan menerapkan normalisasi atau toleransi global tanpa justifikasi. Bentuk ekuivalen yang tidak memenuhi permintaan eksplisit—misalnya pecahan belum paling sederhana—tidak diterima bila prompt meminta bentuk paling sederhana.
 
 ## 10. Sesi dan flowchart
 
@@ -527,6 +527,7 @@ Blueprint belum siap diajukan approval bila:
 
 ### 16.1 Riwayat versi
 
+- **v1.5 — 2 Januari 2027:** menutup/menangani temuan review F-01 sampai F-11 dan F-13: menyelaraskan urutan pedagogis dan makna Gerbang PASS, mendeterminiskan readiness/routing, mengoperasionalkan bukti proses otomatis, verifikasi kunci independen, scoring PGK kategori per item, novelty/lantai bukti, normalisasi lintas domain jawaban, batas LMS, serta kosakata timing/governance. F-12 ditangani pada Audit Reference Matematika v1.8.
 - **v1.4 — 2 Januari 2027:** revisi internal pasca-SD-01 v2.2; memperjelas urutan pedagogis induk, respons mandiri yang dapat dinilai otomatis, exact-set MCMA, normalisasi jawaban per item, evidence konten versus implementasi LMS, kontrol novelty/visual, serta pemisahan approval desain dari otorisasi produksi. Menunggu review independen pihak ketiga dan approval pemilik.
 
 
@@ -566,6 +567,8 @@ Bagian ini mengonsolidasikan keputusan desain yang telah diuji dalam penyusunan 
 
 Setiap item harus diperiksa sebagai satu kontrak utuh: konstruk/Skill ID → stimulus/visual → prompt → opsi/respons → key → scoring/rubrik → feedback/error code → retest/remediasi → traceability/version. Pemeriksaan hanya pada key atau matriks tidak cukup. Perubahan satu komponen harus memicu pemeriksaan dependensi yang terpengaruh.
 
+Setiap kunci dan solusi harus memiliki verifikasi yang terpisah dari penyusunnya. Verifikasi dapat berupa (a) penyelesaian ulang independen oleh pemeriksa kedua yang kompeten, atau (b) pemeriksaan komputasional/skrip yang dapat direproduksi untuk item deterministik, disertai pemeriksaan bahwa model/rumus dan domainnya benar. Catat verifier/method, tanggal, item version, hasil, dan disposition. Ini tidak menetapkan kewajiban universal reviewer ahli Matematika; item yang memerlukan pertimbangan non-deterministik harus ditelaah manusia yang kompeten dan tidak boleh diperlakukan sebagai auto-graded tanpa dasar.
+
 ### 18.2 Exactness dan ekuivalensi jawaban
 
 - Kunci harus spesifik terhadap versi item dan opsi.
@@ -576,7 +579,12 @@ Setiap item harus diperiksa sebagai satu kontrak utuh: konstruk/Skill ID → sti
 
 ### 18.3 Novelty dan bukti
 
-Blueprint harus membedakan item pengajaran/scaffolding dari item yang dipakai untuk keputusan penguasaan. Checkpoint, Gerbang PASS, final, dan retest harus menjaga independensi bukti sesuai konstruk. Retest mengukur skill yang sama dengan item paralel baru; transfer menguji penerapan bermakna pada konteks/representasi/struktur baru. Perbedaan ID atau angka saja bukan bukti novelty.
+Blueprint harus membedakan item pengajaran/scaffolding dari item yang dipakai untuk keputusan penguasaan. Checkpoint, validasi penguasaan dasar, final, dan retest harus menjaga independensi bukti sesuai konstruk.
+
+- **Item paralel/retest:** mengukur Skill ID dan tuntutan kognitif yang sama pada tingkat kesulitan sebanding, tetapi menggunakan stimulus/angka/representasi atau susunan informasi baru sehingga tidak dapat dijawab hanya dengan mengingat jawaban sebelumnya. Retest tidak boleh mengulang item yang sama.
+- **Transfer:** menguji penerapan kompetensi pada konteks, representasi, atau struktur masalah yang bermakna baru. Mengganti angka saja tanpa mengubah tuntutan pemilihan/penalaran bukan bukti transfer.
+- **Kemajuan evidence:** ditunjukkan oleh perubahan teramati yang relevan terhadap skill, misalnya peningkatan ketepatan, berkurangnya error code yang sama, berkurangnya bantuan yang dibutuhkan, atau keberhasilan pada item paralel. Waktu lebih cepat saja bukan bukti kemajuan bila akurasi turun.
+- **Lantai bukti:** skill kritis memerlukan sekurang-kurangnya dua observasi evidence independen untuk keputusan penguasaan, kecuali blueprint memberi alasan konstruk-spesifik mengapa satu observasi cukup dan menjelaskan mitigasi risiko salah klasifikasi.
 
 ### 18.4 Visual dan aset
 
@@ -596,4 +604,4 @@ Blueprint yang disetujui tidak membuktikan aset telah diproduksi, runtime berfun
 
 ### 18.6 Status audit dan keputusan pemilik
 
-Audit internal, review independen, keputusan pemilik, dan uji empiris harus dicatat sebagai status berbeda. Perubahan penulis berarti AUTHOR-ADDRESSED, bukan otomatis INDEPENDENTLY-CLOSED. Waiver pemilik hanya berlaku pada objek/versi/gerbang yang disebut eksplisit dan tidak menjadi bukti verifikasi independen. Untuk Master Blueprint Matematika ini, gerbang review independen pada project-rules.md tetap berlaku kecuali pemilik memberikan keputusan waiver eksplisit yang secara khusus menyebut dokumen ini. Sampai gerbang yang berlaku dipenuhi, status dokumen tetap REVISED dan belum APPROVED.
+Audit internal, fresh-room review independen (termasuk review oleh LLM eksternal), keputusan pemilik, dan uji empiris harus dicatat sebagai status berbeda. Review oleh LLM eksternal dapat menjadi bukti fresh-room AI review bila reviewer membaca baseline terkini secara mandiri; review tersebut tidak boleh dilabeli sebagai review manusia/ahli atau bukti efektivitas empiris. Perubahan penulis berarti AUTHOR-ADDRESSED, bukan otomatis INDEPENDENTLY-CLOSED. Waiver pemilik hanya berlaku pada objek/versi/gerbang yang disebut eksplisit dan tidak menjadi bukti verifikasi independen. Untuk Master Blueprint Matematika ini, gerbang review independen pada project-rules.md tetap berlaku kecuali pemilik memberikan keputusan waiver eksplisit yang secara khusus menyebut dokumen ini. Sampai gerbang yang berlaku dipenuhi, status dokumen tetap REVISED dan belum APPROVED.
