@@ -507,7 +507,7 @@ Blueprint belum siap diajukan approval bila:
 - MCMA tidak memiliki instruksi multi-select dan exact-set/scoring rule yang jelas;
 - respons wajib pembelajaran mandiri tidak dapat dinilai otomatis secara deterministik;
 - aturan jawaban ekuivalen/normalisasi input ambigu atau tidak ditetapkan per item;
-- traceability sumber → skill → prerequisite → item → session → activity → evidence konten terputus.
+- traceability sumber → skill → prerequisite → item → session → activity → evidence konten terputus;
 - TKA Topic & Evidence Analysis tidak ada atau klaim kemunculan materi tidak memiliki sumber/sampel;
 - bentuk item TKA-like yang relevan tidak dipetakan ke latihan dan ujian akhir bab;
 - ragam stimulus (gambar, diagram, tabel, grafik, garis bilangan, geometri, simbol) yang relevan tidak dianalisis atau tidak memiliki aset yang diperlukan;
@@ -524,6 +524,10 @@ Blueprint belum siap diajukan approval bila:
 - Approval blueprint/design, production authorization, production QA, runtime/integration acceptance, dan empirical validation adalah gerbang terpisah. Approval satu gerbang tidak otomatis memberi izin pada gerbang berikutnya.
 - Master Blueprint Matematika adalah acuan utama operasional untuk seluruh blueprint bab Matematika. acuan-tka-mat.md adalah acuan pendukung konteks/profil/sumber; jika ada gap, revisi master blueprint melalui change control.
 - Setiap perubahan pada bentuk item TKA, stimulus/aset, target waktu, atau standar ujian akhir bab harus dicatat dalam version history dan diaudit ulang.
+
+### 16.1 Riwayat versi
+
+- **v1.4 — 2 Januari 2027:** revisi internal pasca-SD-01 v2.2; memperjelas urutan pedagogis induk, respons mandiri yang dapat dinilai otomatis, exact-set MCMA, normalisasi jawaban per item, evidence konten versus implementasi LMS, kontrol novelty/visual, serta pemisahan approval desain dari otorisasi produksi. Menunggu review independen pihak ketiga dan approval pemilik.
 
 
 
