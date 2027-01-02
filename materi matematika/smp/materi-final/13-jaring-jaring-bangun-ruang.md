@@ -205,7 +205,7 @@ Semua butir adalah **simulasi Les Cadas**, bukan soal resmi TKA.
 | Luas permukaan | Tidak tercantum sebagai butir eksplisit pada kerangka yang diperiksa | Sub-elemen Objek Geometri tidak memuat luas permukaan | Panduan Fase D memuat luas permukaan sebagai cakupan kurikulum | Hanya koneksi pendukung (menjumlah luas bidang jaring-jaring) bila relevan | Luas permukaan sebagai target tersendiri | Tidak boleh menggeser target jaring-jaring |
 | Uji kelayakan susunan | Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa. | — | Penalaran proporsional Fase D | Susunan tunggal; satu jenis kecacatan per soal (komponen kurang, ukuran tak cocok, atau letak salah) | Beberapa kecacatan sekaligus | Sesuai level penalaran TKA; keputusan desain |
 | Bentuk soal | PG, PGK MCMA, PGK Kategori tersedia pada kerangka | Portal SMP (contoh soal) | — | Butir naskah respons terbuka; pemetaan bentuk pada kisi-kisi | — | Tidak memaksakan satu bentuk; tanpa klaim frekuensi |
-| Target waktu per butir | Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa. | — | — | Tidak dipakai sebagai standar pada naskah ini | — | Angka waktu pada dokumen induk berstatus hipotesis simulasi internal |
+| Target waktu per butir | Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa. | — | — | Tidak dipakai sebagai standar pada naskah ini | — | Benchmark item 60/90/120 detik adalah target editorial internal awal, bukan standar resmi TKA; 2,5 menit adalah rata-rata agregat profil TKA 2026 (75 menit/30 butir), bukan target atau batas per item. |
 
 ## 12. Kisi-kisi mini
 
