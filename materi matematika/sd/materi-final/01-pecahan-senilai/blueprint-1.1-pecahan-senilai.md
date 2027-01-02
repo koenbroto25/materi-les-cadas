@@ -131,7 +131,7 @@ Satuan/konversi diberi N/A bila tidak relevan. Jangan memberi nilai penuh hanya 
 | S00 | Pretest prasyarat saja | Tepat 1 HTML mandiri | Wajib semua murid | Tujuan bab, delapan item prerequisite, instruksi menjawab mandiri | Respons per item, komponen rubrik, bukti per Prerequisite ID | Seluruh item memiliki respons yang dapat dinilai atau ditandai belum lengkap; blank/invalid bukan bukti salah konsep | Gap makna/whole → SP1; gap operasi → SP2; tanpa gap → Gerbang PASS readiness |
 | SP1 | Penguatan/konfirmasi makna dan whole | Tepat 1 HTML mandiri | Kondisional, hanya gap konsep terkonfirmasi | Prerequisite gap dan probe konfirmasi yang relevan | Respons probe, model whole/partisi, alasan, hitungan kuantitas | Bukti skill memenuhi rubrik atau dua siklus instruksional selesai tanpa bukti memadai | Jika gap lain juga ada → SP2; seluruh gap selesai → readiness gate |
 | SP2 | Penguatan operasi perkalian/pembagian | Tepat 1 HTML mandiri | Kondisional, hanya gap operasi terkonfirmasi | Prerequisite gap operasi dan probe yang relevan | Hasil operasi, representasi kelompok/array, cek balik | Bukti skill memenuhi rubrik atau dua siklus instruksional selesai tanpa bukti memadai | Seluruh gap selesai → readiness gate |
-| GERBANG-READINESS | PASS readiness sebelum Three-Step | 8 item READY-01A–READY-04B; tidak menjadi HTML terpisah | Wajib semua murid setelah S00/SP yang diperlukan | Bukti readiness per 4 Skill ID | Dua evidence positif per skill; exact-set/position | 8/8 item lulus dan interaksi lengkap | PASS → S01; gap → SP1/probe; evidence tidak cukup → NEEDS_REVIEW |
+| GERBANG-READINESS | PASS readiness sebelum Three-Step | 8 item READY-01A–READY-04B; tidak menjadi HTML terpisah | Wajib semua murid setelah S00/SP yang diperlukan | Bukti readiness per 4 prerequisite ID | Dua evidence positif per prasyarat; exact-set/structured response | 8/8 item lulus | PASS → S01; gap makna/whole → SP1; gap operasi → SP2; evidence tidak cukup → NEEDS_REVIEW |
 | S01 | Pembelajaran inti dalam satu Full HTML utuh | 1 Full HTML; H5P dapat menjadi komponen internal | Wajib semua murid setelah readiness PASS | Tujuan, hasil prasyarat, readiness evidence | Konsep, Three-Step, worked examples, checkpoint, feedback, validasi dasar | Segmen 1–8 selesai dan validasi dasar lulus; segmen 9 strategi cepat hanya setelah validasi | Lulus validasi → strategi cepat/segmen 9; gap → S-REMED/S-RETEST |
 | S02-A | Penguasaan presisi teknik/proses dan jawaban | Fase A1–A5; bank latihan dan item validasi baru | Wajib semua murid setelah validasi dasar S01 | Skill ID, error, tujuan presisi | Response, proses, jawaban, faktor, alasan, error code | A1 diagnosis → A2 terbimbing → A3 mandiri → A4 variasi/transfer → A5 8 item baru; PASS hanya jika proses dan jawaban benar | PASS → S02-B; gagal → remediasi per skill/error |
 | S02-B | Kelancaran dan manajemen waktu | Fase B1–B3; 6 item baru/paket campuran | Wajib semua murid setelah S02-A PASS | Skill lulus, profile item, target waktu bila terkalibrasi | Actual time, akurasi, presisi proses, strategi, alokasi/review | B1 tanpa timer ketat; B2 benchmark hanya setelah kalibrasi; B3 mixed package; presisi dan waktu dinilai terpisah | Presisi turun → kembali S02-A; lulus → S-FINAL |
@@ -382,7 +382,7 @@ Gerbang readiness dijalankan setelah S00 dan semua SP1/SP2 yang diperlukan seles
 | READY-04A | PREREQ-DIV | Ada 36 benda dibagi sama rata ke dalam 4 kelompok. Isi banyak benda per kelompok dan hasil cek balik. | 9; 9×4=36. |
 | READY-04B | PREREQ-DIV | Ada 40 benda dibagi sama rata ke dalam 5 kelompok. Isi banyak benda per kelompok dan hasil cek balik. | 8; 8×5=40. |
 
-Semua delapan item memakai stimulus baru dan format otomatis (interaksi penempatan + PGK MCMA, atau PGK MCMA pada stimulus garis yang tetap terbaca). Setiap skill memiliki dua bukti pada dua item berbeda. PASS readiness mensyaratkan kedua item pada setiap skill benar secara exact-set dan bukti interaksi lengkap bila diwajibkan. Blank, invalid, atau interaksi tidak terekam berarti evidence belum cukup, bukan miskonsepsi. Gap terkonfirmasi kembali ke SP1; bila dua siklus penguatan tidak menghasilkan evidence cukup, NEEDS_REVIEW.
+Semua delapan item memakai stimulus baru dan format terstruktur yang dapat dinilai otomatis: isian angka/operasi serta pilihan representasi/cek balik. Setiap prerequisite memiliki dua bukti pada dua item berbeda. PASS readiness mensyaratkan kedua item pada setiap prasyarat benar secara exact-set. Blank/invalid berarti evidence belum cukup, bukan miskonsepsi. Gap FRAC-MEANING/EQUAL-WHOLE kembali ke SP1; gap perkalian/pembagian kembali ke SP2; bila dua siklus penguatan tidak menghasilkan evidence cukup, NEEDS_REVIEW.
 
 #### 4.9.3 Struktur S01 Full HTML setelah readiness
 
@@ -488,7 +488,7 @@ LMS menggunakan empat status dari Master Blueprint Matematika: SIAP, HAMPIR SIAP
 | SD01-PRE-MULT | READY-03A | READY-03B | Fakta perkalian dan representasi kelompok benar pada dua item berbeda. | SP2 perkalian; array/kelompok baru. |
 | SD01-PRE-DIV | READY-04A | READY-04B | Hasil pembagian dan cek balik benar pada dua item berbeda. | SP2 pembagian; kelompok sama banyak baru. |
 
-PASS readiness hanya jika kedua item setiap skill benar dan bukti interaksi lengkap. Tidak ada kompensasi antar-skill. Salah memicu penguatan terarah; BLANK/INVALID/interaksi tidak terekam berarti evidence tidak cukup dan perlu probe baru atau NEEDS_REVIEW. Semua siswa tetap wajib menyelesaikan S01 Full HTML setelah lulus readiness.
+PASS readiness hanya jika kedua item setiap prerequisite benar. Tidak ada kompensasi antar-prasyarat. Gap makna/whole memicu SP1; gap perkalian/pembagian memicu SP2. BLANK/INVALID berarti evidence tidak cukup dan perlu probe baru atau NEEDS_REVIEW. Semua siswa tetap wajib menyelesaikan S01 Full HTML setelah lulus readiness.
 
 ## 6. SP1 dan SP2 — kontrak pengajaran dan retest
 
@@ -774,7 +774,7 @@ Hint tingkat 1 mengarahkan perhatian; tingkat 2 memberi representasi/langkah ant
 
 ### 9.0 Gerbang PASS readiness — sebelum Three-Step (aktif v2.5)
 
-Gerbang ini terpisah dari validasi penguasaan dasar. Delapan item READY-01A–READY-04B pada §4.9.2 dan §5.3 mengukur kesiapan konsep/prasyarat yang telah diajarkan; bukan prosedur Three-Step.
+Gerbang ini terpisah dari validasi penguasaan dasar. Delapan item READY-01A–READY-04B pada §4.9.2 dan §5.3 mengukur empat prasyarat yang sudah diajarkan: FRAC-MEANING, EQUAL-WHOLE, perkalian, dan pembagian; bukan EQUIV-VISUAL/EQUIV-NUMBERLINE yang diajarkan pada S01, dan bukan prosedur Three-Step.
 
 | Skill ID | Item 1 | Item 2 | Kriteria |
 |---|---|---|---|
