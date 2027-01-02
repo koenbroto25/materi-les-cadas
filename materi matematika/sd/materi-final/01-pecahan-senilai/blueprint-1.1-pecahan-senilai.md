@@ -1,15 +1,15 @@
 # Blueprint Khusus — 1.1 Pecahan Senilai
 
-- **Versi:** 2.3 — revisi internal dan audit ulang berbasis empat standar Les Cadas yang telah disetujui pemilik: rekonsiliasi status/approval, koreksi redaksi S02-05, dan verifikasi ulang struktur traceability.
-- **Tanggal:** 2 Januari 2027.
-- **Status desain:** PASS — AUDIT INTERNAL PENULIS v2.2. Pemilik menginstruksikan agar re-audit independen fresh-room dilewati. Status PASS ini terbatas pada audit internal dan bukti struktural/revisi yang dicatat dalam dokumen; bukan verdict independen pihak ketiga. Aset final belum diproduksi; produksi tetap terkunci.
+- **Versi:** 2.4 — penyelarasan wajib dengan Master Blueprint Matematika v2.0 dan Acuan TKA Matematika v1.4; pemisahan S02-A/S02-B, pemulihan kontrak timing, serta rekonsiliasi provenance persetujuan dan status audit.
+- **Tanggal:** 3 Januari 2027.
+- **Status desain:** REVISED — penyelarasan struktur dan pemeriksaan internal terbatas pada perubahan v2.4. Status historis PASS — AUDIT INTERNAL PENULIS v2.2/v2.3 tetap dibatasi pada lingkup pemeriksaan yang dicatat; bukan verdict independen atas v2.4. Tidak ada klaim re-audit fresh-room baru atau validasi empiris. Produksi tetap terkunci.
 - **Status produksi:** TERKUNCI. Dokumen ini bukan izin membuat HTML, H5P, video, aset final, atau melakukan deployment.
 - **Material ID:** SD-01.
 - **Jenjang:** SD/MI kelas 6; persiapan TKA Matematika.
 - **Sumber materi:** materi matematika/sd/materi-final/01-pecahan-senilai.md.
-- **Standar pengendali:** master-blueprint-mat.md, master-blueprint.md, ai-audit-reference-mat.md, dan ai-audit-reference.md.
+- **Standar pengendali:** `master-blueprint.md` v2.9, `master-blueprint-mat.md` v2.0, `ai-audit-reference.md` v1.6, `ai-audit-reference-mat.md` v2.1, serta `acuan-tka-mat.md` v1.4.
 - **Otoritas:** materi sumber dan kebenaran matematika mengatur isi; Master Blueprint Matematika mengatur desain pedagogis; LMS/Cadas menghitung status, mastery, assignment, dan routing. HTML bukan otoritas keputusan.
-- **Dokumen kanonis tunggal:** seluruh spesifikasi aktif berada pada §§1–18. Tidak ada addendum atau bagian lama yang menjadi acuan paralel.
+- **Dokumen kanonis tunggal:** seluruh spesifikasi aktif berada pada §§1–18. Riwayat audit/revisi di §15 dan §18 hanya provenance historis; ketentuan aktif ditetapkan oleh isi spesifikasi terbaru di §§1–14 dan status/acceptance terbaru di §§16–17.
 
 ---
 
@@ -131,12 +131,13 @@ Satuan/konversi diberi N/A bila tidak relevan. Jangan memberi nilai penuh hanya 
 | SP1 | Penguatan/konfirmasi makna dan whole | Tepat 1 HTML mandiri | Kondisional, hanya gap konsep terkonfirmasi | Prerequisite gap dan probe konfirmasi yang relevan | Respons probe, model whole/partisi, alasan, hitungan kuantitas | Bukti skill memenuhi rubrik atau dua siklus instruksional selesai tanpa bukti memadai | Bukti cukup → S01; belum cukup → rekomendasi tindak lanjut LMS |
 | SP2 | Penguatan operasi perkalian/pembagian | Tepat 1 HTML mandiri | Kondisional, hanya gap operasi terkonfirmasi | Prerequisite gap operasi dan probe yang relevan | Hasil operasi, representasi kelompok/array, cek balik | Bukti skill memenuhi rubrik atau dua siklus instruksional selesai tanpa bukti memadai | Bukti cukup → S01; belum cukup → rekomendasi tindak lanjut LMS |
 | S01 | Pembelajaran inti melalui video bimbingan interaktif | 1 sesi HTML pembungkus berisi H5P Interactive Video dengan 9 segmen; video adalah media inti | Wajib semua murid | Tujuan, materi inti, hasil prasyarat | Checkpoint H5P, model, prosedur, alasan, gate per skill | Segmen 1–8 selesai; segmen 9 hanya setelah PASS | PASS → segmen 9; belum PASS → remediasi |
-| S02 | Latihan mandiri wajib | 1 H5P Question Set (H5P.QuestionSet), 8 item mandiri dan manifest paket | Wajib semua murid setelah S01 | Skill/error yang ditargetkan | Respons, proses, alasan, accuracy/timing evidence | Delapan item selesai atau evidence belum lengkap dicatat | Evidence baru → penilaian skill; S02 tidak menggantikan S-FINAL |
+| S02-A | Penguasaan presisi teknik/proses dan jawaban | Fase latihan terstruktur A1–A5; paket latihan mandiri terversi, item baru untuk validasi A5 | Wajib semua murid setelah S01; tidak memakai timer sebagai syarat lulus | Skill ID, hasil S01/gate, kesalahan spesifik, dan tujuan presisi | Respons, jawaban, faktor/prosedur yang digunakan, alasan bila diminta, error code, akurasi proses dan hasil | A1 diagnosis → A2 terbimbing → A3 mandiri → A4 variasi/transfer → A5 validasi presisi dengan item baru; PASS hanya bila presisi proses dan jawaban terpenuhi | S02-A PASS → buka S02-B; belum PASS → remediasi S02-A per skill/error |
+| S02-B | Kelancaran, kecepatan, dan manajemen waktu | Fase B1–B3: kelancaran tanpa tekanan ketat, latihan benchmark per item terkalibrasi, dan latihan campuran/simulasi paket | Wajib semua murid setelah lulus S02-A; aktivasi timer bertekanan hanya pada item dengan target waktu yang sudah dikalibrasi | Skill ID yang lulus S02-A, difficulty/item profile, target waktu terverifikasi, dan profil paket TKA yang relevan | Actual time, akurasi jawaban, presisi proses, penggunaan strategi, alokasi waktu, dan keputusan pemeriksaan | B1 kelancaran → B2 benchmark item terkalibrasi → B3 latihan campuran/paket; keputusan performa memakai metrik presisi dan waktu terpisah | Jika presisi turun di bawah kriteria S02-A, hentikan progresi timed dan kembali ke fase S02-A yang relevan; setelah lulus validasi presisi ulang, boleh lanjut S02-B |
 | S-FINAL | Asesmen akhir termasuk transfer | Sesi asesmen tersendiri; transfer menjadi segmen di dalamnya | Wajib | Blueprint item final, instruksi, dan aturan respons | Respons item, skor/rubrik per skill, alasan dan transfer | Semua item yang ditetapkan selesai atau status evidence belum lengkap dinyatakan | Semua skill mastered → bukti penguasaan; gap skill → S-REMED |
 | S-REMED | Dukungan terarah per skill/error | Penjelasan/aktivitas konten yang dipetakan pada §4.8A, ditambah assignment terversi oleh LMS | Kondisional | Skill ID dan error code yang belum dikuasai | Bukti latihan dan perbaikan miskonsepsi sesuai aktivitas terpilih | Kriteria konten remediasi dipenuhi atau batas dua siklus tercapai | Bukti cukup → S-RETEST; belum cukup → tindak lanjut LMS |
 | S-RETEST | Asesmen paralel setelah remediasi | Item baru/paralel | Kondisional | Skill/error target dan item set yang belum pernah dilihat | Respons item baru, alasan, model, dan rubrik | Bukti baru memenuhi kriteria skill atau tetap belum memadai | Kirim evidence untuk penilaian bab; routing berikutnya milik LMS |
 
-S00, SP1, SP2, S01, dan S02 memiliki kontrak terpisah. SP1/SP2 adalah HTML mandiri. S01 adalah HTML pembungkus satu H5P Interactive Video. S02 adalah H5P Question Set wajib. S01 memiliki sembilan segmen internal:
+S00, SP1, SP2, S01, S02-A, dan S02-B memiliki tujuan serta acceptance konten yang terpisah. SP1/SP2 adalah HTML mandiri. S01 adalah pengalaman Full HTML inti yang utuh dan wajib diselesaikan semua murid; H5P dapat menjadi komponen internal. S02-A dan S02-B adalah dua fase wajib dengan sasaran berbeda: presisi dibuktikan lebih dahulu pada S02-A, kemudian kelancaran/kecepatan/manajemen waktu pada S02-B. S01 memiliki sembilan segmen internal:
 1. Orientasi dan tujuan.
 2. Mengingat makna pecahan.
 3. Nilai sama, bentuk berbeda.
@@ -163,12 +164,18 @@ flowchart TD
   E -- "Ya" --> F["SP2 — penguatan operasi"]
   E -- "Tidak" --> G["S01 — pembelajaran inti wajib"]
   F --> G
-  G --> S["S02 — latihan mandiri wajib (8 item)"]
-  S --> H["S-FINAL — asesmen akhir dan transfer"]
+  G --> SA["S02-A — presisi teknik/proses dan jawaban (A1–A5)"]
+  SA --> P{"Semua Skill ID lulus presisi?"}
+  P -- "Belum" --> K["Remediasi S02-A per skill/error"]
+  K --> SA
+  P -- "Lulus" --> SB["S02-B — kelancaran, benchmark terkalibrasi, manajemen waktu (B1–B3)"]
+  SB --> Q{"Presisi tetap memenuhi guardrail?"}
+  Q -- "Tidak" --> K
+  Q -- "Ya" --> H["S-FINAL — asesmen akhir dan transfer"]
   H --> I{"Seluruh skill wajib memiliki bukti mastery konten?"}
   I -- "Ya" --> J["Bukti penguasaan bab lengkap"]
-  I -- "Tidak" --> K["S-REMED — dukungan per skill/error"]
-  K --> L["S-RETEST — item paralel"]
+  I -- "Tidak" --> R["S-REMED — dukungan per skill/error"]
+  R --> L["S-RETEST — item paralel"]
   L --> H
 ```
 
@@ -258,18 +265,37 @@ flowchart TD
   K --> L
 ```
 
-### 4.6 S02 — flowchart latihan mandiri wajib
+### 4.6 S02-A — flowchart latihan presisi
 
 ```mermaid
 flowchart TD
- A["S01 selesai; Gerbang PASS tetap terpisah"] --> B["Mulai S02 Question Set: delapan item wajib"]
- B --> C["Kerjakan item 01–08 secara mandiri"]
- C --> D{"Semua item memiliki respons yang dapat dinilai?"}
- D -- "Tidak" --> E["Catat evidence belum lengkap; jangan ubah BLANK/INVALID menjadi INCORRECT"]
- D -- "Ya" --> F["Nilai kunci, proses, alasan, dan rubrik"]
- E --> G["Kirim status evidence S02 untuk tindak lanjut LMS"]
- F --> G
- G --> H["Lanjut S-FINAL; S02 tidak menggantikan asesmen akhir"]
+ A["S01 selesai dan gate pedagogis terpenuhi"] --> B["A1 diagnosis skill/error presisi"]
+ B --> C["A2 latihan terbimbing tanpa tekanan timer"]
+ C --> D["A3 latihan mandiri: ketepatan proses dan jawaban"]
+ D --> E["A4 variasi representasi/konteks dan transfer"]
+ E --> F["A5 validasi dengan item baru"]
+ F --> G{"Presisi proses DAN jawaban terpenuhi pada bukti independen?"}
+ G -- "Tidak" --> H["Remediasi A2/A3 sesuai Skill ID dan error code"]
+ H --> F
+ G -- "Ya" --> I["S02-A PASS; izinkan transisi pedagogis ke S02-B"]
+```
+
+### 4.6B S02-B — flowchart kelancaran dan waktu
+
+```mermaid
+flowchart TD
+ A["S02-A PASS"] --> B["B1 kelancaran; tanpa tekanan timer ketat"]
+ B --> C{"Target waktu item sudah direview dan dikalibrasi?"}
+ C -- "Belum" --> D["Waktu hanya observasi non-penilaian; jangan aktifkan target paksa"]
+ C -- "Sudah" --> E["B2 benchmark per item dengan target terkalibrasi"]
+ D --> F["B3 latihan campuran tanpa skor timing; hanya observasi non-penilaian"]
+ E --> G["B3 latihan campuran/simulasi paket; latihan alokasi dan review"]
+ F --> H{"Akurasi dan presisi tetap memenuhi guardrail S02-A?"}
+ G --> H
+ H -- "Ya" --> I["S02-B selesai; lanjut S-FINAL"]
+ H -- "Tidak" --> J["Hentikan latihan timed; kembali ke fase S02-A relevan"]
+ J --> K["Validasi ulang dengan item baru"]
+ K --> A
 ```
 
 ### 4.7 S-FINAL — flowchart asesmen akhir
@@ -508,7 +534,7 @@ Kontrak paket: H5P.QuestionSet, delapan item dalam urutan tersebut, dengan ID st
 
 Pemetaan item gate pada segmen 2–7 menunjukkan jangkar tematis, bukan lokasi administrasi/pelaksanaan. Seluruh GATE-01A–GATE-01H tetap dikerjakan pada segmen 8. GATE-01H dipetakan secara tematis ke segmen 4 karena menguji whole, proporsi, dan kecukupan data kapasitas/volume.
 
-S02-01–S02-08 merupakan Question Set pasca-S01; SP1/SP2 adalah sesi prasyarat kondisional. Item S-FINAL/RETEST tetap dilaksanakan pada sesi masing-masing.
+S02-01–S02-08 merupakan bank item latihan core yang dipetakan ke S02-A sesuai konstruk; item tersebut bukan keseluruhan fase A1–A5 dan tidak otomatis merupakan bukti validasi A5. S02-B wajib memiliki latihan kelancaran, item bertarget waktu yang sudah dikalibrasi, dan paket campuran/simulasi dengan pemisahan metrik presisi serta waktu. SP1/SP2 tetap kondisional. Item S-FINAL/RETEST tetap dilaksanakan pada sesi masing-masing.
 
 ### 8.4 UX, microcopy, feedback, hint, dan retry
 
@@ -562,7 +588,7 @@ Kapan digunakan: ketika hubungan faktor pembilang/penyebut dapat diidentifikasi.
 
 ## 10. S-FINAL — spesifikasi lengkap asesmen akhir
 
-Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci atau rubrik, primary Skill ID, scoring_basis (AUTO_KEY atau RUBRIC_REVIEW), serta evidence. Tidak ada rujukan ke FT-01–FT-10 lama sebagai spesifikasi aktif. Set item ini berbeda dari worked examples, checkpoint, dan Gerbang PASS.
+Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci atau rubrik, primary Skill ID, scoring_basis (AUTO_KEY atau RUBRIC_REVIEW), serta evidence. S-FINAL adalah asesmen presisi/mastery dan transfer, bukan otomatis latihan waktu. Timer bertekanan tidak diaktifkan untuk item yang target waktunya belum dikalibrasi; gunakan ACCURACY_FIRST atau observasi waktu non-penilaian sesuai tujuan. Tidak ada rujukan ke FT-01–FT-10 lama sebagai spesifikasi aktif. Set item ini berbeda dari worked examples, checkpoint, dan Gerbang PASS.
 
 | Item ID | Skill | Cognitive level (provisional) | Stimulus/prompt | Format | Kunci/rubrik ringkas |
 |---|---|---|---|---|---|
@@ -858,14 +884,14 @@ Terdapat 84 item dengan ID unik. Pada v2.2, 20 item yang prompt/opsi/kunci/scori
 | SP2-RT-D01 | 1.5 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | hitung + cek; AUTO_KEY | KNOWING | ERR-DIVIDE | 24÷4=6; cek balik tepat | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-DIV |
 | SP2-C2-M01 | 1.5 | SP2 §6.2 | EQUIV-RULE / SD01-PRE-MULT | none | array + hitung; AUTO_KEY | KNOWING | ERR-MULTIPLY | 4×3=12 pada array baru | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-MULT |
 | SP2-C2-D01 | 1.5 | SP2 §6.2 | SIMPLIFY / SD01-PRE-DIV | none | pengelompokan + cek; AUTO_KEY | KNOWING | ERR-DIVIDE | 35÷5=7; cek 7×5=35 | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-DIV |
-| S02-01 | 2.1 | S02 §8.3 | FRAC-MEANING / N/A—core | SD01-V01 | PGK MCMA; AUTO_KEY | KNOWING | ERR-NOTATION | 5/8; penyebut 8 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MEANING |
-| S02-02 | 2.0 | S02 §8.3 | EQUIV-VISUAL / N/A—core | SD01-V02 | PGK MCMA; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | 3/11=6/22 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-VISUAL |
-| S02-03 | 1.6 | S02 §8.3 | EQUIV-RULE / N/A—core | none | isian pembilang + faktor; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 2/9=8/36; faktor 4 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
-| S02-04 | 1.6 | S02 §8.3 | SIMPLIFY / N/A—core | SD01-V07 | isian pembilang + penyebut + pembagi; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | 25/35=5/7; pembagi 5; FPB(5,7)=1 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
-| S02-05 | 2.0 | S02 §8.3 | EQUIV-NUMBERLINE / N/A—core | SD01-V06 | PGK MCMA; AUTO_KEY | APPLYING | ERR-NUMBERLINE | titik tengah bernilai 1/2; 3/10 bukan nilai titik tengah, sedangkan 3/10 berada sebelum 1/2 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-NUMBERLINE |
-| S02-06 | 2.0 | S02 §8.3 | EQUAL-WHOLE / N/A—core | SD01-V04 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | whole 14 cm dan 26 cm, masing-masing 1/2; bagian 7 cm dan 13 cm, pasti berbeda | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-WHOLE |
-| S02-07 | 2.0 | S02 §8.3 | TKA-MODEL / N/A—core | SD01-V09 | PGK MCMA; AUTO_KEY | REASONING | ERR-INSUFFICIENT-DATA | 3/5 dari whole tak diketahui → tidak dapat ditentukan | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL |
-| S02-08 | 2.0 | S02 §8.3 | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | Lembar kerja mengubah 3/8 menjadi 6/20; tunjukkan kesalahan faktor dan koreksi menjadi 6/16 dengan faktor ×2 pada keduanya | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
+| S02-01 | 2.1 | S02-A §8.3 | FRAC-MEANING / N/A—core | SD01-V01 | PGK MCMA; AUTO_KEY | KNOWING | ERR-NOTATION | 5/8; penyebut 8 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MEANING |
+| S02-02 | 2.0 | S02-A §8.3 | EQUIV-VISUAL / N/A—core | SD01-V02 | PGK MCMA; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | 3/11=6/22 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-VISUAL |
+| S02-03 | 1.6 | S02-A §8.3 | EQUIV-RULE / N/A—core | none | isian pembilang + faktor; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 2/9=8/36; faktor 4 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
+| S02-04 | 1.6 | S02-A §8.3 | SIMPLIFY / N/A—core | SD01-V07 | isian pembilang + penyebut + pembagi; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | 25/35=5/7; pembagi 5; FPB(5,7)=1 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
+| S02-05 | 2.0 | S02-A §8.3 | EQUIV-NUMBERLINE / N/A—core | SD01-V06 | PGK MCMA; AUTO_KEY | APPLYING | ERR-NUMBERLINE | titik tengah bernilai 1/2; 3/10 bukan nilai titik tengah, sedangkan 3/10 berada sebelum 1/2 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-NUMBERLINE |
+| S02-06 | 2.0 | S02-A §8.3 | EQUAL-WHOLE / N/A—core | SD01-V04 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | whole 14 cm dan 26 cm, masing-masing 1/2; bagian 7 cm dan 13 cm, pasti berbeda | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-WHOLE |
+| S02-07 | 2.0 | S02-A §8.3 | TKA-MODEL / N/A—core | SD01-V09 | PGK MCMA; AUTO_KEY | REASONING | ERR-INSUFFICIENT-DATA | 3/5 dari whole tak diketahui → tidak dapat ditentukan | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL |
+| S02-08 | 2.0 | S02-A §8.3 | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | Lembar kerja mengubah 3/8 menjadi 6/20; tunjukkan kesalahan faktor dan koreksi menjadi 6/16 dengan faktor ×2 pada keduanya | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
 | EX-W01 | 1.5 | S01 §8.1 | EQUIV-VISUAL / N/A—core | SD01-V02 | worked example; kunci + feedback; INSTRUCTIONAL_ONLY | APPLYING | ERR-EQUIVALENCE | arsiran 2/6 dan 1/3 sama pada whole sama | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-INSTRUCTION |
 | EX-W02 | 1.5 | S01 §8.1 | EQUIV-RULE / N/A—core | SD01-V05 | worked example; proses + kunci; INSTRUCTIONAL_ONLY | APPLYING | ERR-FACTOR-MISMATCH | 2/5×4/4=8/20; faktor sama | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-INSTRUCTION |
 | EX-W03 | 1.5 | S01 §8.1 | SIMPLIFY / N/A—core | SD01-V07 | worked example; proses + kunci; INSTRUCTIONAL_ONLY | APPLYING | ERR-REDUCTION-INCOMPLETE | 12/18=2/3 dan FPB(2,3)=1 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-INSTRUCTION |
@@ -887,22 +913,22 @@ Terdapat 84 item dengan ID unik. Pada v2.2, 20 item yang prompt/opsi/kunci/scori
 | GATE-01F | 2.1 | S01 §9.1 | EQUIV-NUMBERLINE / N/A—core | SD01-V06 | numberline interaction + PGK MCMA; AUTO_KEY | APPLYING | ERR-NUMBERLINE | 4/10=2/5 pada 0,4 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-NUMBERLINE |
 | GATE-01G | 2.0 | S01 §9.1 | EQUIV-JUSTIFY / N/A—core | SD01-V02 | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | Dari diagram partisi dengan whole sama, pilih model yang menunjukkan 5/12 dan 10/24 memiliki luas sama; bukti dengan menyandingkan/kelompok partisi | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
 | GATE-01H | 2.0 | S01 §9.1 | TKA-MODEL / N/A—core | SD01-V09 | PGK MCMA; AUTO_KEY | REASONING | ERR-INSUFFICIENT-DATA | tanpa kapasitas total, volume tidak dapat ditentukan | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL |
-| FT-01 | 2.1 | S-FINAL §10 | FRAC-MEANING / N/A—core | SD01-V01 | PGK MCMA; AUTO_KEY | KNOWING | ERR-NOTATION | Model 8/13; penyebut 13 menyatakan seluruh bagian sama besar | TKA_TIMED | NOT_CALIBRATED | CORE | R-MEANING |
-| FT-02 | 1.5 | S-FINAL §10 | EQUIV-RULE / N/A—core | SD01-V10 | PG; AUTO_KEY | KNOWING | ERR-EQUIVALENCE | 4/14 untuk 2/7 | TKA_TIMED | NOT_CALIBRATED | CORE | R-RULE |
-| FT-03 | 2.0 | S-FINAL §10 | EQUIV-RULE / N/A—core | SD01-V10 | PGK MCMA; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | Opsi A 8/18 benar; B 8/16 dan C 6/18 salah | TKA_TIMED | NOT_CALIBRATED | CORE | R-RULE |
-| FT-04 | 2.0 | S-FINAL §10 | EQUIV-NUMBERLINE / N/A—core | SD01-V06 | numberline interaction + PGK MCMA; AUTO_KEY | APPLYING | ERR-NUMBERLINE | Pada garis 0–1 berinterval persepuluhan, tempatkan 5/10 dan beri label pecahan lain yang tepat pada titik itu; titik tengah bernilai 1/2 | TKA_TIMED | NOT_CALIBRATED | CORE | R-NUMBERLINE |
-| FT-05 | 1.6 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian pembilang hilang + faktor; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 7/10=35/50; faktor 5 | TKA_TIMED | NOT_CALIBRATED | CORE | R-RULE |
-| FT-06 | 1.6 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian pembilang hilang + faktor; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 5/11=20/44; faktor 4 | TKA_TIMED | NOT_CALIBRATED | CORE | R-RULE |
-| FT-07 | 2.0 | S-FINAL §10 | SIMPLIFY / N/A—core | SD01-V07 | PGK MCMA; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | Pilih 3/4 sebagai bentuk paling sederhana yang setara dengan 6/8, 9/12, dan 12/16; jelaskan mengapa kandidat lain belum paling sederhana | TKA_TIMED | NOT_CALIBRATED | CORE | R-SIMPLIFY |
-| FT-08 | 2.0 | S-FINAL §10 | SIMPLIFY / N/A—core | SD01-V07 | PGK MCMA; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | 24/36=2/3; rute bertahap 12/18 → 6/9 → 2/3 dengan pembagi 2, 2, lalu 3; FPB hasil 1 | TKA_TIMED | NOT_CALIBRATED | CORE | R-SIMPLIFY |
-| FT-09 | 2.0 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | menilai klaim 4/10=8/20 dan faktor ×2 | TKA_TIMED | NOT_CALIBRATED | CORE | R-JUSTIFY |
-| FT-10 | 2.0 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | penyebut sama: 2/3=10/15 dan 3/5=9/15; 10/15>9/15 | TKA_TIMED | NOT_CALIBRATED | CORE | R-JUSTIFY |
-| FT-11 | 2.1 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | SD01-V04 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | Satu papan 18 cm diberi tanda 1/3. Klaim 9 cm salah; 1/3 dari 18 cm = 6 cm. 9 cm adalah 1/2 papan | TKA_TIMED | NOT_CALIBRATED | CORE | R-WHOLE |
-| FT-12 | 2.1 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | SD01-V09 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | wadah A: 2/5 × 20 L = 8 L; wadah B: 2/5 × 30 L = 12 L; bagian absolut berbeda | TKA_TIMED | NOT_CALIBRATED | CORE | R-WHOLE |
-| FT-13 | 2.0 | S-FINAL §10 | TKA-MODEL / N/A—core | none | PGK MCMA; AUTO_KEY | APPLYING | ERR-MODEL | 35 cm dari 45 cm = 35/45 = 7/9; pembilang dan penyebut dibagi 5 | TKA_TIMED | NOT_CALIBRATED | CORE | R-MODEL |
-| FT-14 | 2.1 | S-FINAL §10 | EQUIV-VISUAL + EQUIV-RULE / N/A—core | SD01-V08 | visual selection + PGK MCMA; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | tiga model whole identik; visual equality dan faktor ×2/×3 benar | TKA_TIMED | NOT_CALIBRATED | CORE | R-VISUAL + R-RULE |
-| FT-15 | 2.0 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | APPLYING | ERR-JUSTIFICATION | 4/15=12/45; faktor ×3 | TKA_TIMED | NOT_CALIBRATED | CORE | R-JUSTIFY |
-| FT-16 | 2.0 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | bantahan sah 5/8=10/16 pada whole yang sama | TKA_TIMED | NOT_CALIBRATED | CORE | R-JUSTIFY |
+| FT-01 | 2.1 | S-FINAL §10 | FRAC-MEANING / N/A—core | SD01-V01 | PGK MCMA; AUTO_KEY | KNOWING | ERR-NOTATION | Model 8/13; penyebut 13 menyatakan seluruh bagian sama besar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MEANING |
+| FT-02 | 1.5 | S-FINAL §10 | EQUIV-RULE / N/A—core | SD01-V10 | PG; AUTO_KEY | KNOWING | ERR-EQUIVALENCE | 4/14 untuk 2/7 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
+| FT-03 | 2.0 | S-FINAL §10 | EQUIV-RULE / N/A—core | SD01-V10 | PGK MCMA; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | Opsi A 8/18 benar; B 8/16 dan C 6/18 salah | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
+| FT-04 | 2.0 | S-FINAL §10 | EQUIV-NUMBERLINE / N/A—core | SD01-V06 | numberline interaction + PGK MCMA; AUTO_KEY | APPLYING | ERR-NUMBERLINE | Pada garis 0–1 berinterval persepuluhan, tempatkan 5/10 dan beri label pecahan lain yang tepat pada titik itu; titik tengah bernilai 1/2 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-NUMBERLINE |
+| FT-05 | 1.6 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian pembilang hilang + faktor; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 7/10=35/50; faktor 5 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
+| FT-06 | 1.6 | S-FINAL §10 | EQUIV-RULE / N/A—core | none | isian pembilang hilang + faktor; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 5/11=20/44; faktor 4 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
+| FT-07 | 2.0 | S-FINAL §10 | SIMPLIFY / N/A—core | SD01-V07 | PGK MCMA; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | Pilih 3/4 sebagai bentuk paling sederhana yang setara dengan 6/8, 9/12, dan 12/16; jelaskan mengapa kandidat lain belum paling sederhana | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
+| FT-08 | 2.0 | S-FINAL §10 | SIMPLIFY / N/A—core | SD01-V07 | PGK MCMA; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | 24/36=2/3; rute bertahap 12/18 → 6/9 → 2/3 dengan pembagi 2, 2, lalu 3; FPB hasil 1 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
+| FT-09 | 2.0 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | menilai klaim 4/10=8/20 dan faktor ×2 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
+| FT-10 | 2.0 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | penyebut sama: 2/3=10/15 dan 3/5=9/15; 10/15>9/15 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
+| FT-11 | 2.1 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | SD01-V04 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | Satu papan 18 cm diberi tanda 1/3. Klaim 9 cm salah; 1/3 dari 18 cm = 6 cm. 9 cm adalah 1/2 papan | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-WHOLE |
+| FT-12 | 2.1 | S-FINAL §10 | EQUAL-WHOLE / N/A—core | SD01-V09 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | wadah A: 2/5 × 20 L = 8 L; wadah B: 2/5 × 30 L = 12 L; bagian absolut berbeda | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-WHOLE |
+| FT-13 | 2.0 | S-FINAL §10 | TKA-MODEL / N/A—core | none | PGK MCMA; AUTO_KEY | APPLYING | ERR-MODEL | 35 cm dari 45 cm = 35/45 = 7/9; pembilang dan penyebut dibagi 5 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL |
+| FT-14 | 2.1 | S-FINAL §10 | EQUIV-VISUAL + EQUIV-RULE / N/A—core | SD01-V08 | visual selection + PGK MCMA; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | tiga model whole identik; visual equality dan faktor ×2/×3 benar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-VISUAL + R-RULE |
+| FT-15 | 2.0 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | APPLYING | ERR-JUSTIFICATION | 4/15=12/45; faktor ×3 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
+| FT-16 | 2.0 | S-FINAL §10 | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | bantahan sah 5/8=10/16 pada whole yang sama | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
 | RT-MEAN-A | 2.1 | S-RETEST §11 | FRAC-MEANING / N/A—core | SD01-V01 | PGK MCMA; AUTO_KEY | KNOWING | ERR-NOTATION | model 4/11 dan interpretasi benar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MEANING |
 | RT-MEAN-B | 2.1 | S-RETEST §11 | FRAC-MEANING / N/A—core | SD01-V01 | PGK MCMA; AUTO_KEY | KNOWING | ERR-NOTATION | model 7/12 dan interpretasi pembilang/penyebut benar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MEANING |
 | RT-WHOLE-A | 2.1 | S-RETEST §11 | EQUAL-WHOLE / N/A—core | SD01-V04 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | whole 15 vs 27 cm; bagian pada 27 cm lebih panjang | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-WHOLE |
@@ -1205,7 +1231,7 @@ Revisi v2.0 mengubah format bukti alasan pada jalur mandiri. Item yang meminta p
 
 ## 16. Timing, calibration, TKA, dan batas verifikasi
 
-Semua item belum diuji pilot; difficulty empiris tetap `NOT_CALIBRATED` dan `target_time_sec=NOT_CALIBRATED`. §15.3A memberi klasifikasi editorial provisional Mudah/Sedang; bukan hasil pilot atau dasar target waktu. Semua checkpoint/konteks dimulai `ACCURACY_FIRST`.
+Semua item SD-01 belum diuji pilot; difficulty empiris tetap `NOT_CALIBRATED` dan seluruh target waktu individual tetap `NOT_CALIBRATED`. Klasifikasi editorial Mudah/Sedang pada §15.3A hanya hipotesis desain, bukan hasil kalibrasi. Prasyarat, worked example, checkpoint, gate, S02-A, remediasi, dan retest memakai `ACCURACY_FIRST`. S02-B hanya memakai `GUIDED_TIMING`/`TKA_TIMED` setelah target individual ditetapkan melalui review difficulty dan pilot; sebelum itu waktu hanya observasi non-penilaian.
 
 **Protokol pilot dan kalibrasi (rencana; belum dilaksanakan):**
 1. **Cognitive walkthrough:** guru/peneliti mengamati murid kelas V–VI saat membaca instruksi, menafsirkan visual, memilih strategi, dan menjelaskan alasan. Catat salah paham instruksi, beban baca, strategi tak terduga, dan titik feedback tidak dipahami.
@@ -1217,7 +1243,7 @@ Semua item belum diuji pilot; difficulty empiris tetap `NOT_CALIBRATED` dan `tar
 7. **Dokumentasi:** simpan hasil agregat, instrumen, kondisi, versi item, dan keputusan revisi di repositori/arsip yang disetujui pemilik; blueprint ini hanya mencatat ringkasan keputusan. Data identitas, consent wali, privasi, retensi, dan akses data adalah tanggung jawab LMS/tata kelola sekolah, bukan spesifikasi di repository materi.
 8. **Kriteria keputusan:** item yang ambigu, terlalu mudah/sulit, memiliki distraktor tidak berfungsi, atau menimbulkan error yang tidak ditargetkan harus direvisi dan diuji ulang. Jangan menetapkan ambang numerik universal tanpa dasar dan protokol analisis yang terdokumentasi. Review ahli Matematika bukan prasyarat acceptance dokumen.
 
-**Status pilot:** NOT RUN. Tidak ada data siswa, hasil kalibrasi, atau bukti efektivitas yang dapat diklaim pada versi ini. Protokol di bagian ini adalah spesifikasi desain; pelaksanaan pilot, pengumpulan/analisis data siswa, dan keputusan implementasi merupakan validasi downstream di repository LMS/tata kelola sekolah. Repository materi tidak menyimpan data siswa dan tidak menjadikan pilot LMS sebagai syarat untuk menyatakan kelengkapan artefak konten.
+**Status pilot dan kalibrasi SD-01:** NOT RUN / NOT CALIBRATED. Persetujuan Owner atas kerangka benchmark internal Easy 60 detik, Medium 90 detik, Hard 120 detik pada 3 Januari 2027 tidak otomatis menetapkan difficulty atau target waktu bagi item SD-01. Seluruh 84 item tetap `target_time_sec=NOT_CALIBRATED` sampai penetapan item-level dan pengujian empiris yang relevan tersedia. Tidak ada data siswa, hasil kalibrasi, atau bukti efektivitas yang dapat diklaim pada versi ini. Protokol di bagian ini adalah spesifikasi desain; pelaksanaan pilot, pengumpulan/analisis data siswa, dan keputusan implementasi merupakan validasi downstream di repository LMS/tata kelola sekolah. Repository materi tidak menyimpan data siswa dan tidak menjadikan pilot LMS sebagai syarat untuk menyatakan kelengkapan artefak konten.
 
 Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi yang diperiksa. Portal resmi Kerangka Asesmen TKA SD (diakses 2 Januari 2027) memuat kompetensi pecahan senilai menggunakan gambar dan simbol matematika pada elemen Bilangan/sub-elemen Bilangan Rasional serta contoh soal No. 22 yang menyasar kompetensi tersebut: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/. Verifikasi ini mengonfirmasi keberadaan contoh dan relevansi cakupan; tidak membuktikan frekuensi kemunculan, profil 2027, atau distribusi resmi.
 
@@ -1255,12 +1281,16 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 
 ### 17.4 Status persetujuan
 
-- Empat standar pengendali yang menjadi dasar audit ini telah disetujui pemilik pada 2 Januari 2027: `master-blueprint.md` v2.6, `master-blueprint-mat.md` v1.8, `ai-audit-reference.md` v1.3, dan `ai-audit-reference-mat.md` v1.9. Persetujuan ini dicatat sebagai keputusan pemilik; tidak mengubah batas klaim independensi atau otorisasi produksi.
-- Blueprint Khusus Pecahan Senilai (Material ID SD-01) v2.2: **APPROVED — DISETUJUI PEMILIK pada 2 Januari 2027** sebagai dokumen desain, dengan dasar **PASS — AUDIT INTERNAL PENULIS** dan waiver re-audit independen fresh-room atas instruksi pemilik. Ini bukan verdict independen; verdict PASS WITH CONDITIONS terdahulu tetap hanya berlaku pada versi yang disebut dalam provenance audit historis. Aset final belum diproduksi. Produksi HTML/H5P/aset final dan deployment tetap memerlukan mandat/approval produksi terpisah.
-- Untuk SD-01 v2.2, pemilik telah memilih melewati re-audit independen. Status PASS dibatasi pada audit internal penulis yang terdokumentasi; tidak menyatakan novelty atau seluruh kualitas item telah diverifikasi pihak ketiga. Temuan dan batas yang belum diuji tetap dicatat transparan.
-- Approval pemilik SD-01 v2.2 telah diberikan pada 2 Januari 2027. Status ini mengesahkan dokumen desain SD-01 dalam ruang lingkup yang dinyatakan; tidak mengesahkan Master Blueprint Matematika yang masih DRAFT dan tidak memberi izin produksi/deployment.
+- Standar pengendali yang berlaku pada revisi v2.4: `master-blueprint.md` v2.9, `master-blueprint-mat.md` v2.0, `ai-audit-reference.md` v1.6, `ai-audit-reference-mat.md` v2.1, dan `acuan-tka-mat.md` v1.4. Owner menyetujui empat agenda utama standar dan kerangka benchmark desain pada 3 Januari 2027; persetujuan standar tidak otomatis mengesahkan blueprint bab atau otorisasi produksi.
+- **Approval historis:** SD-01 v2.2 disetujui Owner pada 2 Januari 2027 sebagai dokumen desain; approval tersebut hanya berlaku untuk v2.2 dan tidak otomatis berpindah ke v2.3 atau v2.4.
+- **Status versi aktif v2.4:** `REVISED — INTERNAL ALIGNMENT; NOT NEWLY OWNER-APPROVED`. Revisi ini menyelaraskan desain dengan standar master yang sekarang approved; approval Owner atas master blueprint tidak sama dengan approval blueprint bab.
+- Waiver re-audit fresh-room yang diberikan Owner hanya untuk SD-01 v2.2 tetap dibatasi pada objek/versi itu. v2.4 tidak mengklaim re-audit independen baru; status PASS audit internal historis tetap dibatasi pada lingkup pemeriksaan yang dicatat dan bukan verdict independen atas v2.4.
+- Produksi HTML/H5P/video/aset final dan deployment tetap terkunci sampai mandat/otorisasi produksi terpisah diberikan.
 
 ## 18. Riwayat dan provenance rekonstruksi
+
+- **v2.4 — 3 Januari 2027:** menyelaraskan blueprint SD-01 dengan `master-blueprint-mat.md` v2.0 dan `acuan-tka-mat.md` v1.4; memisahkan S02-A presisi A1–A5 dari S02-B kelancaran/waktu B1–B3; menambahkan guardrail pengembalian latihan timed ke S02-A bila presisi turun; melarang timer bertekanan pada item tanpa target waktu terkalibrasi; mengubah seluruh 16 item S-FINAL dari TKA_TIMED menjadi ACCURACY_FIRST karena target item masih NOT_CALIBRATED; merekonsiliasi approval master dan provenance approval khusus SD-01 v2.2. Revisi ini adalah penyelarasan internal, bukan audit independen baru, bukan pilot/kalibrasi empiris, bukan approval baru atas blueprint bab, dan bukan otorisasi produksi.
+
 
 - v0.1–v0.8.1: versi historis dan addenda yang telah digantikan. Isi lama tidak menjadi spesifikasi aktif.
 - v0.9 — 1 Januari 2027: rekonstruksi satu dokumen kanonis; aturan aktif dipindahkan ke §§1–18; konflik whole-size, final assessment, PASS gate, prerequisite mapping, routing, scoring, traceability, dan event schema ditangani secara eksplisit.
