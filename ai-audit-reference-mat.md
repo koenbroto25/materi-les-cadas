@@ -134,7 +134,7 @@ Pastikan S00 wajib untuk semua murid, berupa tepat satu HTML mandiri khusus diag
 - [ ] Gap prasyarat penguat tidak memblokir readiness; dukung secara non-blocking dalam sesi yang relevan.
 - [ ] Evidence tidak cukup/konflik/invalid → NEEDS_REVIEW atau probe alternatif, bukan auto-pass/auto-fail.
 - [ ] Setelah setiap SP, evaluasi ulang seluruh gap; sesi berikutnya hanya dilanjutkan jika gap terkait masih terkonfirmasi.
-- [ ] Semua murid tetap wajib menyelesaikan S01; segmen 9 hanya terbuka setelah Gerbang PASS dan tidak boleh tampil pada jalur belum PASS.
+- [ ] Semua murid tetap wajib menyelesaikan S01; segmen strategi cepat hanya terbuka setelah validasi penguasaan dasar pasca-Three-Step, bukan hanya setelah Gerbang PASS readiness.
 - [ ] Retest/probe memakai item baru/paralel; histori attempt dipertahankan.
 - [ ] Semua loop mempunyai batas, terminal state, dan fallback eksplisit.
 - [ ] HTML mengirim evidence; LMS menentukan routing lintas sesi dan mastery.
@@ -219,7 +219,7 @@ Uji kontra:
 
 ### 9.2 Tiga Langkah Cepat
 
-- [ ] Baru diperkenalkan setelah Gerbang PASS.
+- [ ] Baru diperkenalkan setelah validasi penguasaan dasar pasca-Three-Step memenuhi kriteria; Gerbang PASS readiness saja tidak cukup.
 - [ ] Kondisi penggunaan jelas.
 - [ ] Alasan matematis sahih.
 - [ ] Batas penggunaan jelas.
@@ -244,6 +244,7 @@ Periksa:
 - [ ] Item ID unik; kunci dan solusi diverifikasi terpisah dari penyusun melalui penyelesaian ulang independen oleh pemeriksa kedua yang kompeten atau pemeriksaan komputasional yang dapat direproduksi; metode, versi item, tanggal, hasil, dan disposition dicatat.
 - [ ] PGK kategori memiliki scoring rule eksplisit per item (all-or-nothing atau per pernyataan) dan error/evidence per pernyataan bila digunakan untuk diagnosis; jangan mengklaim skema internal sebagai aturan resmi TKA tanpa sumber normatif.
 - [ ] Bukti proses pada gate mandiri dapat dinilai otomatis secara deterministik; uraian bebas tidak menjadi satu-satunya bukti wajib tanpa guru penilai.
+- [ ] Bukti DITANYAKAN/DIKETAHUI/RELATION yang dihasilkan Question Detective dipetakan ke satu lokasi rubrik utama dan tidak dinilai ulang sebagai bukti terpisah pada SIAPKAN.
 - [ ] Rubrik memisahkan proses, alasan, representasi, cek, dan jawaban akhir sesuai konstruk.
 - [ ] Error code mengarah ke remediasi tertentu.
 - [ ] Retest menggunakan item paralel: Skill ID dan tuntutan kognitif sama, tingkat kesulitan sebanding, tetapi stimulus/representasi/angka/susunan informasi baru; tidak mengulang item yang sama.
