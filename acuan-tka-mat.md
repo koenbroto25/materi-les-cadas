@@ -1,11 +1,12 @@
 # ACUAN TKA MATEMATIKA — PROTOKOL TEKNIS LES CADAS
 
 - **Status:** DRAFT — protokol teknis untuk penyusunan dan audit blueprint Matematika; menunggu review pemilik.
-- **Versi:** 1.3
+- **Versi:** 1.4
 - **Tanggal verifikasi dokumen:** 2 Januari 2027
 - **Cakupan:** TKA Matematika SD/MI dan SMP/MTs; profil ujian harus dipilih per tahun.
 - **Dipakai oleh:** `master-blueprint-mat.md`, `ai-audit-reference-mat.md`, blueprint bab Matematika, dan rekomendasi LMS pada `lms-recommendation.md`.
-- **Prinsip:** dokumen ini memuat protokol dan data acuan TKA; master blueprint hanya merujuk ke dokumen ini.
+- **Prinsip:** dokumen ini memuat protokol dan data acuan TKA serta kerangka parameter untuk menyusun latihan Matematika berbasis waktu. Master blueprint mengoperasionalkan kerangka ini ke sesi dan bab.
+- **Keputusan desain Owner:** TKA menjadi model acuan utama untuk merancang latihan soal berbatas waktu dan ujian sekolah Matematika Les Cadas. Ini adalah keputusan desain Les Cadas, bukan klaim bahwa TKA menggantikan seluruh kurikulum atau semua bentuk ujian sekolah.
 
 ---
 
@@ -56,6 +57,20 @@ Interpretasi:
 - Jangan menetapkan hard limit per item berdasarkan pembagian durasi total.
 - Simulasi yang mengklaim mereplikasi profil resmi hanya boleh menetapkan jumlah item setelah parameter itu ditemukan pada sumber normatif primer yang dapat dikutip.
 - Untuk tahun selain 2026, verifikasi pedoman tahun tersebut sebelum menggunakan angka historis.
+
+## 2.1 Fungsi profil TKA dalam penyusunan latihan berbasis waktu
+
+Profil TKA bukan sekadar referensi untuk membuat simulasi ujian penuh. Profil tersebut menjadi model acuan untuk menyusun **latihan soal Matematika berbasis waktu** dan rancangan ujian sekolah Matematika Les Cadas. Setiap bab wajib memiliki jalur latihan waktu S02-B setelah presisi S02-A tervalidasi.
+
+Pisahkan empat lapisan parameter:
+1. **Profil paket TKA:** jenjang, tahun, jumlah butir, durasi resmi, format, cakupan dan konstruk. Profil 2026 adalah snapshot historis, bukan angka permanen.
+2. **Ritme rata-rata paket:** pada profil operasional TKA 2026, 75 menit ÷ 30 butir = 150 detik atau 2,5 menit per butir secara aritmetis. Angka ini menjadi titik orientasi ritme dan manajemen waktu paket, bukan jatah seragam atau hard limit per item.
+3. **Target desain latihan per item:** benchmark awal internal Easy 60 detik, Medium 90 detik, Hard 120 detik; item yang belum punya dasar target harus not_calibrated. Angka ini bukan standar resmi TKA dan harus dikalibrasi dengan uji coba.
+4. **Waktu aktual siswa:** data observasi yang dibandingkan dengan ketepatan jawaban, presisi proses, kesalahan, keyakinan dan strategi; bukan untuk mengubah difficulty item.
+
+Tujuan latihan adalah membangun kemampuan mengerjakan item secara akurat dan efisien, lalu mengelola keseluruhan paket secara adaptif. Siswa tidak dilatih untuk berhenti otomatis pada 150 detik per soal. Paket harus memberi ruang bagi variasi tuntutan item, penandaan/pelewatan bila format memungkinkan, kembali ke item, dan pemeriksaan akhir.
+
+Untuk ujian sekolah Matematika yang dirancang mengikuti model TKA, blueprint harus menyebut profil TKA tahun/jenjang yang dijadikan acuan dan menyesuaikan durasi, komposisi, cakupan, format, serta jumlah item. Jika tidak meniru keseluruhan profil, sebut sebagai latihan/paket berbasis model TKA, bukan simulasi TKA penuh.
 
 ## 3. Format item asesmen
 
@@ -277,4 +292,4 @@ Jangan membuat angka/kuota tahun baru dari asumsi atau berita tidak resmi.
 - 1.0 — 1 Januari 2027: protokol pertama; pemisahan profil resmi TKA, klasifikasi item internal, target waktu item, dan data aktual siswa.
 - 1.1 — 1 Januari 2027: memperjelas pemisahan bentuk respons dan stimulus, serta persyaratan evidence untuk klaim frekuensi kemunculan materi/jenis soal.
 - 1.2 — 2 Januari 2027: menandai jumlah 30 butir TKA 2026 sebagai belum terverifikasi dari sumber primer yang diperiksa; menghapus rata-rata turunan 2,5 menit/butir; menyelaraskan schema timing dan status kalibrasi.
-- 1.3 — 2 Januari 2027: memperbarui status jumlah 30 butir menjadi VERIFIED — OFFICIAL POST-ADMINISTRATION REPORT berdasarkan publikasi resmi BBPMP Kemendikdasmen dan siaran pers resmi Kemendikdasmen; mempertahankan pembedaan antara bukti operasional dan ketentuan normatif.
+- 1.4 — 2 Januari 2027: menetapkan fungsi profil TKA sebagai model acuan desain latihan Matematika berbasis waktu dan ujian sekolah Matematika Les Cadas; mengunci pemisahan profil paket, ritme agregat 2,5 menit, benchmark item 60/90/120 detik, dan waktu aktual siswa.
