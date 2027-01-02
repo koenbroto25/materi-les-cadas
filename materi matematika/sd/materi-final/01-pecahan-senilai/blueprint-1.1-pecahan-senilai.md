@@ -811,14 +811,14 @@ Terdapat 84 item dengan ID unik: 81 item `item_version = 1.5` dan tiga item yang
 | Item ID | item_version | Sesi / source reference | Skill / prerequisite | Asset | Format / scoring_basis | Cognitive level* | Error code | Evidence / accuracy criterion | Timing mode | target_time_sec | core_enrichment | rubric_profile |
 |---|---|---|---|---|---|---|---|---|---|
 | PRE-01A | 1.5 | S00 §5.1 | FRAC-MEANING / SD01-PRE-MEANING | SD01-V01 | pilih model; kunci; AUTO_KEY | NOT_MAPPED | ERR-PARTITION | model whole tunggal; 3/5 benar | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-MEANING |
-| PRE-02A | 1.5 | S00 §5.1 | FRAC-MEANING / SD01-PRE-MEANING | SD01-V01 | identifikasi + makna; kunci; AUTO_KEY | NOT_MAPPED | ERR-NOTATION | pembilang 4 dan penyebut 7 dimaknai benar | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-MEANING |
+| PRE-02A | 2.0 | S00 §5.1 | FRAC-MEANING / SD01-PRE-MEANING | SD01-V01 | PGK MCMA; AUTO_KEY | NOT_MAPPED | ERR-NOTATION | pembilang 4 dan penyebut 7 dimaknai benar | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-MEANING |
 | PRE-01B | 2.0 | S00 §5.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | SD01-V04 | PGK MCMA; AUTO_KEY | NOT_MAPPED | ERR-INSUFFICIENT-DATA | ukuran whole tidak diberikan → panjang absolut tidak dapat ditentukan | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-WHOLE |
 | PRE-02B | 2.0 | S00 §5.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | SD01-V04 | PGK MCMA; AUTO_KEY | NOT_MAPPED | ERR-WHOLE-MISMATCH | menyimpulkan bagian absolut pasti berbeda | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-WHOLE |
 | PROBE-NUM-01A | 1.5 | S00 §5.1 | EQUIV-RULE / SD01-PRE-MULT | none | hitung; kunci 28; AUTO_KEY | NOT_MAPPED | ERR-MULTIPLY | 7×4=28 | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-MULT |
 | PROBE-NUM-01B | 1.5 | S00 §5.1 | EQUIV-RULE / SD01-PRE-MULT | none | hitung; kunci 30; AUTO_KEY | NOT_MAPPED | ERR-MULTIPLY | 6×5=30 | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-MULT |
 | PROBE-NUM-02A | 1.5 | S00 §5.1 | SIMPLIFY / SD01-PRE-DIV | none | hitung; kunci 8; AUTO_KEY | NOT_MAPPED | ERR-DIVIDE | 32÷4=8 | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-DIV |
 | PROBE-NUM-02B | 1.5 | S00 §5.1 | SIMPLIFY / SD01-PRE-DIV | none | hitung; kunci 9; AUTO_KEY | NOT_MAPPED | ERR-DIVIDE | 45÷5=9 | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-DIV |
-| SP1-CF-MEAN-01 | 1.5 | SP1 §6.1 | FRAC-MEANING / SD01-PRE-MEANING | SD01-V01 | probe identifikasi; kunci; AUTO_KEY | KNOWING | ERR-NOTATION | model 5/8 dan penjelasan benar | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-MEANING |
+| SP1-CF-MEAN-01 | 2.0 | SP1 §6.1 | FRAC-MEANING / SD01-PRE-MEANING | SD01-V01 | PGK MCMA; AUTO_KEY | KNOWING | ERR-NOTATION | model 5/8 dan penjelasan benar | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-MEANING |
 | SP1-CF-WHOLE-01 | 2.0 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | SD01-V04 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | Tabel whole 18/30 cm; proporsi 1/3; bagian 6/10 cm. Identifikasi relasi kolom dan simpulkan perbedaan absolut | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-WHOLE |
 | SP1-TEACH-MEAN-01 | 1.5 | SP1 §6.1 | FRAC-MEANING / SD01-PRE-MEANING | SD01-V01 | identifikasi; kunci; AUTO_KEY | KNOWING | ERR-NOTATION | 6 dipilih dari 11 bagian sama besar | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-MEANING |
 | SP1-TEACH-WHOLE-01 | 2.0 | SP1 §6.1 | EQUAL-WHOLE / SD01-PRE-EQUAL-WHOLE | SD01-V04 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | 6 cm dan 10 cm; tidak menyamakan proporsi dengan panjang | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-WHOLE |
@@ -1039,7 +1039,7 @@ Pemeriksaan historis dilakukan terhadap isi blueprint, materi final bab, standar
 
 **Pemeriksaan struktural yang dijalankan:**
 - 84 baris item; 84 Item ID unik; tidak ada baris dengan jumlah kolom yang tidak sesuai.
-- Seluruh 84 baris memakai `target_time_sec=NOT_CALIBRATED` dan klasifikasi `PREREQUISITE` atau `CORE`; distribusi item_version v2.0 adalah 28 × 1.5 dan 56 × 2.0.
+- Seluruh 84 baris memakai `target_time_sec=NOT_CALIBRATED` dan klasifikasi `PREREQUISITE` atau `CORE`; distribusi item_version v2.0 adalah 26 × 1.5 dan 58 × 2.0.
 - Seluruh 84 baris memiliki rubric profile; seluruh profile tunggal terdefinisi pada §10.3. Profile gabungan `R-MEANING + R-VISUAL` kini memiliki aturan penerapan eksplisit.
 - Inventaris V01–V10 tetap berupa spesifikasi aset, bukan bukti file final. Tiga SVG lama tidak dipakai dan tetap dihapus.
 - Revisi internal menemukan dan memperbaiki metadata versi item/rubrik yang tertinggal di §15.1 serta ketidaksesuaian varian visual CP-02B antara tabel inventaris dan spesifikasi subvarian.
@@ -1109,7 +1109,7 @@ Revisi v2.0 mengubah format bukti alasan pada jalur mandiri. Item yang meminta p
 | Prerequisite/SP/retest/transfer | Prompt alasan pada PRE-01B/02B, SP1 whole/meaning, SP2-TEACH-M01, RT, dan CTX diselaraskan dengan aturan MCMA/bank opsi. | AUTHOR-FIXED; audit item-level independen pending |
 | §15.3 | 84 Item ID unik; item yang ditandai PGK MCMA dinaikkan ke item_version 2.0; item prosedural yang tidak berubah mempertahankan versi sebelumnya. | INTERNAL STRUCTURAL CHECK |
 
-**Hasil pemeriksaan statis penulis:** 84 baris item teridentifikasi pada matriks §15.3; 84 Item ID unik; tidak ada duplikasi ID. Sebanyak 56 item yang menggunakan PGK MCMA telah diberi item_version 2.0, sedangkan 28 item prosedural tetap 1.5. Item yang hanya menguji jawaban numerik/prosedur tanpa meminta alasan tetap memakai format isian/PG dan tidak dipaksa menjadi MCMA. Kunci aritmetika yang direvisi pada prompt S-FINAL, S02, CP, dan GATE diperiksa ulang terhadap operasi yang ditampilkan.
+**Hasil pemeriksaan statis penulis:** 84 baris item teridentifikasi pada matriks §15.3; 84 Item ID unik; tidak ada duplikasi ID. Sebanyak 58 item yang menggunakan PGK MCMA telah diberi item_version 2.0, sedangkan 26 item prosedural tetap 1.5. Item yang hanya menguji jawaban numerik/prosedur tanpa meminta alasan tetap memakai format isian/PG dan tidak dipaksa menjadi MCMA. Kunci aritmetika yang direvisi pada prompt S-FINAL, S02, CP, dan GATE diperiksa ulang terhadap operasi yang ditampilkan.
 
 **Batas verifikasi:** pemeriksaan ini adalah pemeriksaan internal penulis terhadap perubahan v2.0, bukan fresh-room re-audit independen. Sebelum approval, auditor independen tetap harus memeriksa 84 prompt lengkap, opsi, exact-set key, distractor, rubric profile, item_version, novelty, visual dependency, dan konsistensi antarbagian. Jangan mengklaim approval atau final readiness sampai re-audit independen selesai dan pemilik memberi keputusan. Review ahli Matematika, pilot siswa, produksi aset, dan runtime LMS bukan blocker acceptance dokumen blueprint.
 
