@@ -1,8 +1,8 @@
 # ACUAN TKA MATEMATIKA — PROTOKOL TEKNIS LES CADAS
 
 - **Status:** DRAFT — protokol teknis untuk penyusunan dan audit blueprint Matematika; menunggu review pemilik.
-- **Versi:** 1.1
-- **Tanggal verifikasi dokumen:** 1 Januari 2027
+- **Versi:** 1.2
+- **Tanggal verifikasi dokumen:** 2 Januari 2027
 - **Cakupan:** TKA Matematika SD/MI dan SMP/MTs; profil ujian harus dipilih per tahun.
 - **Dipakai oleh:** `master-blueprint-mat.md`, `ai-audit-reference-mat.md`, blueprint bab Matematika, dan rekomendasi LMS pada `lms-recommendation.md`.
 - **Prinsip:** dokumen ini memuat protokol dan data acuan TKA; master blueprint hanya merujuk ke dokumen ini.
@@ -210,6 +210,8 @@ Contoh konseptual:
   "item_difficulty": "medium",
   "difficulty_rationale": "Pemodelan kontekstual dan dua keputusan prosedural",
   "target_time_sec": 90,
+  "timing_mode": "GUIDED_TIMING",
+  "timing_start_stop_rule": "Mulai saat item tampil; berhenti saat respons dikirim",
   "response_format": "single_choice",
   "rubric_version": "1.0",
   "calibration_status": "reviewed_not_piloted",
@@ -222,7 +224,9 @@ Enum yang diizinkan:
 - `cognitive_level`: knowing / applying / reasoning / not_mapped
 - `item_difficulty`: easy / medium / hard / not_calibrated
 - `response_format`: single_choice / multiple_select / complex_category / constructed_response / interactive
-- `calibration_status`: draft / reviewed_not_piloted / piloted / recalibrated
+- `timing_mode`: ACCURACY_FIRST / GUIDED_TIMING / TKA_TIMED (field hanya wajib bila item menggunakan timing)
+- `timing_start_stop_rule`: aturan operasional pengukuran pada konteks penggunaan; implementasi instrumentasi berada di LMS
+- `calibration_status`: draft / not_calibrated / reviewed_not_piloted / piloted / recalibrated
 
 Schema final perlu JSON Schema dan validasi implementasi sebelum dipakai produksi.
 
@@ -267,3 +271,4 @@ Jangan membuat angka/kuota tahun baru dari asumsi atau berita tidak resmi.
 
 - 1.0 — 1 Januari 2027: protokol pertama; pemisahan profil resmi TKA, klasifikasi item internal, target waktu item, dan data aktual siswa.
 - 1.1 — 1 Januari 2027: memperjelas pemisahan bentuk respons dan stimulus, serta persyaratan evidence untuk klaim frekuensi kemunculan materi/jenis soal.
+- 1.2 — 2 Januari 2027: menandai jumlah 30 butir TKA 2026 sebagai belum terverifikasi dari sumber primer yang diperiksa; menghapus rata-rata turunan 2,5 menit/butir; menyelaraskan schema timing dan status kalibrasi.
