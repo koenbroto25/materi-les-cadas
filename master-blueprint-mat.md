@@ -134,6 +134,17 @@ Gunakan empat status operasional berikut pada profil kesiapan. Status adalah rin
 
 Jangan menetapkan ambang angka universal untuk semua bab. Kriteria evidence dan jumlah bukti ditetapkan per skill. Status SIAP tidak membebaskan murid dari S01.
 
+**Kontrak klasifikasi evidence untuk gap prasyarat (tanpa ambang universal):**
+1. Evidence dinilai pada Prerequisite ID/Skill ID, bukan dari skor total saja. Setiap blueprint harus menyatakan bentuk bukti, kriteria respons, dan jumlah observasi yang memadai untuk konstruk tersebut.
+2. `GAP_CONFIRMED` hanya boleh diberikan bila respons valid yang dapat ditafsirkan menunjukkan kesalahan/gap yang sama atau saling menguatkan pada bukti yang cukup untuk skill itu. Satu kesalahan yang mungkin disebabkan salah baca, tebakan, atau salah input tidak otomatis membuktikan miskonsepsi.
+3. `EVIDENCE_INSUFFICIENT` berlaku bila jumlah/kualitas observasi belum cukup untuk memutuskan. `INVALID` berlaku bila respons tidak dapat dinilai menurut format/aturan item. `INCOMPLETE`/kosong dicatat sebagai respons tersendiri dan tidak otomatis dihitung sebagai bukti gap konseptual; penyebabnya perlu diperiksa bila memengaruhi keputusan.
+4. Bukti valid yang saling bertentangan, atau hasil yang tidak dapat dipetakan ke skill secara andal, menghasilkan NEEDS_REVIEW/probe alternatif, bukan auto-pass atau auto-fail.
+5. Probe alternatif harus mengubah representasi, konteks, atau cara elicitation yang relevan, tetapi tetap mengukur skill yang sama. Jangan mengulang item identik sebagai konfirmasi.
+6. Blueprint boleh menetapkan kriteria/ambang lokal per skill dengan alasan konstruk dan risiko salah klasifikasi; tidak boleh menyalin satu persentase atau jumlah item sebagai aturan universal lintas bab.
+
+**Terminal pedagogis untuk kegagalan berulang:** bila dua siklus dukungan pada skill yang sama tidak menunjukkan kemajuan evidence, hentikan loop konten identik. Berikan satu jalur alternatif yang bermakna (representasi/penjelasan/probe berbeda) dan tampilkan keputusan yang dapat dipahami murid: lanjut bila bukti memenuhi kriteria, atau jeda pada skill tersebut dan minta bantuan guru/pendamping bila bukti tetap belum cukup. Pada pembelajaran mandiri tanpa guru, jangan membuka materi lanjutan yang bergantung pada prasyarat kritis yang belum terbukti; sediakan ringkasan gap dan aktivitas bantuan yang dapat dibawa ke sesi pendampingan. Status, notifikasi, penugasan, dan eskalasi manusia adalah tanggung jawab LMS; konten menetapkan materi alternatif, prasyarat, dan evidence yang dibutuhkan. Ini bukan hukuman atau kegagalan permanen murid.
+
+
 ## 4. Urutan pengajaran Matematika
 
 **Disambiguasi Gerbang PASS:** Gerbang PASS dalam standar Matematika adalah gerbang kesiapan prasyarat/readiness. Istilah PASS pada final test universal berarti lulus asesmen akhir. Keduanya bukan gerbang yang sama dan tidak boleh digabung dalam status, evidence, atau routing.
