@@ -3,7 +3,12 @@
 - Repository: `koenbroto25/materi-les-cadas`
 - Branch: `main` only.
 - Purpose: aturan kerja wajib bagi ChatGPT, developer, auditor, dan kontributor yang bekerja pada repository ini.
-- Status: aturan operasional repository. Dokumen ini tidak memberi persetujuan otomatis untuk mengubah keputusan pemilik, mengimplementasikan rekomendasi LMS, atau melakukan deployment.
+- Status: aturan operasional repository.
+- Versi: 1.1
+- Tanggal: 2 Januari 2027
+- Riwayat revisi: v1.1 — menyelaraskan hierarki otoritas dokumen, provenance approval per versi, dan ketersediaan dokumen rujukan.
+
+Dokumen ini tidak memberi persetujuan otomatis untuk mengubah keputusan pemilik, mengimplementasikan rekomendasi LMS, atau melakukan deployment.
 
 ## 1. Prinsip tertinggi: patuhi mandat dan jangan mengulang pekerjaan
 
@@ -54,7 +59,7 @@ Repository materi boleh menyatakan **kebutuhan pedagogis atau kontrak konten** y
 
 ## 4. Cara memperlakukan ide dan rekomendasi LMS
 
-1. Dokumen `lms-recommendation.md` adalah **dokumen usulan/desain LMS** dengan status **RECOMMENDATION / DESIGN INPUT**. Isinya bukan bukti fitur sudah tersedia, bukan persetujuan implementasi, dan bukan izin migration, cloud provisioning, atau deployment.
+1. Jika tersedia di repository LMS atau diberikan sebagai sumber yang relevan, `lms-recommendation.md` adalah **dokumen usulan/desain LMS** dengan status **RECOMMENDATION / DESIGN INPUT**. Keberadaan dan versi file harus diverifikasi sebelum dirujuk. Isinya bukan bukti fitur sudah tersedia, bukan persetujuan implementasi, dan bukan izin migration, cloud provisioning, atau deployment.
 2. Rekomendasi yang sudah tercantum di `lms-recommendation.md` harus diperlakukan sebagai bahan desain untuk tim LMS. Jangan memindahkan implementasinya ke repository materi.
 3. Jika saat mengerjakan materi ditemukan kebutuhan yang menjadi tanggung jawab LMS:
    - jelaskan kebutuhan dari sudut pandang konten/pedagogi;
@@ -164,8 +169,8 @@ Gunakan klasifikasi berikut di laporan kerja bila muncul temuan yang berdampak p
 | Kategori | Perlakuan | Lokasi |
 |---|---|---|
 | CONTENT — IN SCOPE | Boleh dikerjakan jika sesuai standar/approval yang berlaku | Repository ini |
-| LMS — ALREADY PROPOSED | Rujuk usulan yang sudah ada; jangan implementasikan di sini | `lms-recommendation.md` |
-| LMS — NEW PROPOSAL | Minta approval sebelum menambah usulan baru; setelah disetujui, tulis sebagai recommendation/design input | `lms-recommendation.md` |
+| LMS — ALREADY PROPOSED | Rujuk usulan yang sudah ada setelah lokasi/versinya diverifikasi; jangan implementasikan di sini | `lms-recommendation.md` bila tersedia |
+| LMS — NEW PROPOSAL | Minta approval sebelum menambah usulan baru; setelah disetujui, tulis sebagai recommendation/design input | `lms-recommendation.md` bila tersedia atau dokumen usulan yang ditetapkan Owner |
 | OWNER DECISION REQUIRED | Hentikan bagian yang terdampak dan minta keputusan eksplisit | Jangan implementasikan sebelum approval |
 | OUT OF SCOPE | Jangan dikerjakan dalam repository ini | Rujuk pemilik/repository yang tepat |
 | BLOCKED | Laporkan blocker dan bukti; jangan menggantinya dengan asumsi | Sesuai sumber blocker |
@@ -175,9 +180,10 @@ Gunakan klasifikasi berikut di laporan kerja bila muncul temuan yang berdampak p
 Jangan membaca semua file tanpa tujuan pada setiap tugas. Baca dokumen yang relevan dan perlu untuk keputusan yang sedang dikerjakan. Untuk pekerjaan umum, minimal periksa:
 
 - `project-rules.md` — aturan ini;
-- `master-blueprint.md` — standar universal yang telah disetujui;
-- `lms-recommendation.md` — batas dan usulan integrasi LMS;
-- `MATHEMATICS_CONTENT_SCOPE.md` — batas khusus repository konten Matematika.
+- `master-blueprint.md` — standar universal aktif; periksa status approval versi yang sedang berlaku dan jangan menganggapnya disetujui tanpa keputusan Owner;
+- `lms-recommendation.md` — hanya jika file tersedia di repository yang relevan atau diberikan sebagai sumber; verifikasi lokasi dan versi sebelum digunakan.
+
+`MATHEMATICS_CONTENT_SCOPE.md` tidak tersedia di repository ini dan bukan input wajib. Untuk pekerjaan Matematika, gunakan `acuan-tka-mat.md`, `master-blueprint-mat.md`, serta `ai-audit-reference-mat.md` sesuai kebutuhan dan versi aktual.
 
 Untuk pekerjaan Matematika, tambahkan sesuai relevansi:
 
