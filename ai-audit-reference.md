@@ -1,8 +1,8 @@
 # AI Audit Reference — Pedoman Audit Blueprint Pembelajaran Les Cadas
 
 - **Status:** Standar acuan audit AI; dokumen tata kelola dan pemeriksaan desain.
-- **Versi:** 1.1
-- **Tanggal:** 1 Januari 2027
+- **Versi:** 1.2
+- **Tanggal:** 2 Januari 2027
 - **Cakupan:** master blueprint universal dan seluruh blueprint mata pelajaran/bab Les Cadas.
 - **Berlaku untuk:** AI auditor, instructional designer, penulis materi, subject-matter reviewer, guru/akademisi, developer LMS, dan QA.
 - **Hubungan dokumen:** melengkapi `master-blueprint.md`, blueprint khusus mata pelajaran/bab, serta `lms-recommendation.md`.
