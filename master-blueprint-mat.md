@@ -482,7 +482,7 @@ Gunakan target editorial per item berikut sebagai parameter awal internal, bukan
 | Not calibrated | Tidak ditetapkan |
 
 Aturan penggunaan:
-1. Difficulty, cognitive level, target waktu, dan waktu aktual siswa adalah field terpisah. Untuk item yang belum memiliki dasar target memadai, gunakan status `not_calibrated` dan jangan menetapkan target numerik.
+1. Difficulty, cognitive level, target waktu, dan waktu aktual siswa adalah field terpisah. Untuk item yang belum memiliki dasar target memadai, gunakan status `not_calibrated` dan jangan menetapkan target numerik. Dalam item contract, `item_difficulty: not_calibrated` adalah nilai enum lowercase; `calibration_status` adalah field terpisah dengan enum pada `acuan-tka-mat.md` §8. Jangan memakai `NOT_CALIBRATED` sebagai nilai enum alternatif atau menyamakan status review (`reviewed_not_piloted`) dengan pilot empiris (`piloted`).
 2. Target berlaku untuk latihan kelancaran/performance practice dan perencanaan paket, bukan untuk memutus siswa saat belajar konsep. Target item ditentukan berdasarkan operasi, jumlah keputusan/langkah, representasi, beban baca, dan profil siswa.
 3. Pada concept learning, worked example, latihan terbimbing awal, dan remediasi, siswa diberi waktu memadai/tanpa timer paksa. Jangan menggunakan tekanan waktu untuk menggantikan pengajaran atau menutup gap prasyarat.
 4. Urutan pengembangan: akurasi dan penguasaan dasar → kelancaran tanpa tekanan waktu berlebihan → latihan dengan benchmark waktu → latihan campuran/timed practice → simulasi paket sesuai profil yang terverifikasi. Blueprint bab harus menyatakan kapan dan dengan bukti apa siswa siap naik ke tahap berikutnya.
