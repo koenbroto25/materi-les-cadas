@@ -5,7 +5,7 @@
 - **Tanggal pemeriksaan:** 2 Januari 2027
 - **Baseline pemeriksaan:** HEAD sebelum laporan dibuat `2eea59df6ebd4fdacc2661ae154b47582e39693e`
 - **Status:** AUDIT SINKRONISASI INTERNAL SELESAI UNTUK SCOPE YANG DICANTUMKAN; terdapat tindak lanjut governance/approval yang belum tertutup.
-- **Batas audit:** pemeriksaan dokumen dan konsistensi tekstual repository; bukan fresh-room independent review, bukan audit matematika item demi item, bukan runtime/UAT, bukan pilot atau kalibrasi empiris.
+- **Batas audit:** pemeriksaan dokumen dan konsistensi tekstual repository; bukan fresh-room independent review, bukan pengesahan strict key-blinded audit, bukan runtime/UAT, bukan pilot atau kalibrasi empiris.
 
 ## 1. Ringkasan hasil
 
@@ -34,8 +34,8 @@ Hierarki yang berlaku:
 | `acuan-tka-mat.md` | v1.4 — APPROVED, 2 Jan 2027 | Approval eksplisit Owner terverifikasi dan terbatas pada dokumen/versi ini. |
 | `master-blueprint-mat.md` | v2.0 — REVISED, menunggu approval Owner | v1.9 tetap versi terakhir yang disetujui; v2.0 belum boleh dianggap approved. |
 | `master-blueprint.md` | v2.9 — REVISED | Isi dan changelog menunjukkan revisi; approval Owner untuk v2.9 tidak tercatat secara eksplisit pada metadata yang diperiksa. |
-| `ai-audit-reference.md` | v1.6 — REVISED; approval NOT RECORDED / NOT VERIFIED | Tidak boleh diasumsikan approved. |
-| `ai-audit-reference-mat.md` | Header v2.1 — REVISED | Changelog yang terlihat berakhir di v2.0; entri v2.1 belum ada. Ini gap provenance versi yang harus ditutup. |
+| `ai-audit-reference.md` | v1.6 — REVISED; approval NOT RECORDED / NOT VERIFIED | v1.5 dan v1.6 merupakan revisi berurutan; metadata approval menyatakan belum tercatat/terverifikasi. |
+| `ai-audit-reference-mat.md` | v2.1 — REVISED | Isi v2.1 terverifikasi pada commit `634102b`; header/status disejajarkan pada `9d09cbf`. Entri changelog memang tertinggal dan perlu direkonsiliasi berbasis dua commit tersebut. |
 | `project-rules.md` | v1.1 | Aturan operasional repository. |
 | `acuan utama revisi TKA Matematika 2027` | dokumen riset panjang | Memuat histori, riset, dan status pekerjaan; bukan pengganti protokol TKA ringkas. |
 
@@ -51,7 +51,7 @@ Persetujuan SD-01 v2.2 yang dicatat dalam `ai-audit-reference-mat.md` §23.8 ada
 ### SYNC-02 — Provenance versi Audit Reference Matematika
 - **Temuan:** header menyebut v2.1, tetapi changelog §25 yang diperiksa hanya memuat sampai v2.0.
 - **Tindakan:** belum mengarang isi perubahan v2.1 atau merekonstruksi histori tanpa bukti.
-- **Status:** OPEN — perlu menelusuri commit/diff yang menghasilkan blob v2.1 dan menambahkan entri changelog berbasis bukti, atau mengoreksi metadata versi bila ternyata header keliru.
+- **Status:** AUTHOR-ADDRESSED melalui rekonsiliasi changelog berbasis bukti commit `634102b` (isi v2.1) dan `9d09cbf` (header/status v2.1); perlu verifikasi fetch ulang setelah commit.
 
 ### SYNC-03 — Approval Master Blueprint Matematika v2.0
 - **Temuan:** v2.0 adalah revisi substantif yang menegaskan TKA sebagai model acuan latihan berbasis waktu dan menetapkan S02-B wajib setiap bab; status dokumen secara eksplisit menunggu Owner.
@@ -105,11 +105,11 @@ Pemeriksaan prompt audit dilakukan untuk mendeteksi rujukan waktu atau versi mas
 
 | ID | Pekerjaan | Status | Syarat penutupan |
 |---|---|---|---|
-| R-01 | Rekonsiliasi header v2.1 dan changelog v2.0 pada `ai-audit-reference-mat.md` | OPEN | Verifikasi diff/commit historis, lalu koreksi metadata/changelog berbasis bukti. |
+| R-01 | Rekonsiliasi header v2.1 dan changelog pada `ai-audit-reference-mat.md` | AUTHOR-ADDRESSED | Entri v2.1 ditambahkan berdasarkan commit `634102b` dan `9d09cbf`; verifikasi pascaperubahan. |
 | R-02 | Approval Master Blueprint Matematika v2.0 | WAITING OWNER | Persetujuan eksplisit Owner atas versi 2.0. |
 | R-03 | Approval Master Blueprint universal v2.9 | NOT RECORDED / NOT VERIFIED | Keputusan eksplisit Owner dan pencatatan status sesuai aturan. |
 | R-04 | Approval Audit Reference universal v1.6 | NOT RECORDED / NOT VERIFIED | Keputusan eksplisit Owner jika diperlukan sebagai dokumen approved. |
-| R-05 | Penutupan Cross-Audit SMP CA-001–CA-008 dan gerbang §12 | OPEN | Verifikasi seluruh acceptance gate dalam dokumen cross-audit; jangan disamakan dengan audit sinkronisasi ini. |
+| R-05 | Penutupan Cross-Audit SMP CA-001–CA-008 dan gerbang §12 | OPEN — ACCEPTANCE HELD | Hasil CA-001–CA-008 telah dicatat, tetapi gerbang §12 belum lengkap; ledger menyatakan strict key-blinded acceptance belum tersertifikasi. Selesaikan worksheet key-hidden per item dan rekonsiliasi semua syarat §12. |
 | R-06 | Fresh-room independent review Master Blueprint Matematika v2.0 | NOT VERIFIED | Verdict reviewer independen atas baseline/commit yang tepat, sesuai project-rules. |
 | R-07 | Validasi empiris benchmark 60/90/120 detik dan performa murid | NOT DONE | Pilot/kalibrasi berbasis data; benchmark tetap berstatus awal sampai diuji. |
 
