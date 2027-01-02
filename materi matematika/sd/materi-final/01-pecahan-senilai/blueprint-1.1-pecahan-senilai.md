@@ -2,7 +2,7 @@
 
 - **Versi:** 2.6 — koreksi temuan fresh-room FR-01–FR-14; novelty lintas-bank dan retest path-aware; journey Pahami → prasyarat → PASS readiness → Three-Step → validasi dasar → strategi cepat → transfer; kontrak S02-A A1–A5 dan S02-B B1–B3; perbaikan evidence number line; flow interaksi S01; audit silang.
 - **Tanggal:** 3 Januari 2027.
-- **Status desain:** REVISED v2.6 — koreksi penulis atas temuan fresh-room FR-01–FR-14 telah diterapkan. Belum ada re-audit independen atas SHA revisi dan belum ada approval Owner baru. Produksi tetap terkunci.
+- **Status desain:** REVISED v2.6 — koreksi penulis atas temuan fresh-room FR-01–FR-14 telah diterapkan. Verifikasi statis penulis terbatas selesai; re-audit independen atas SHA revisi dan approval Owner masih pending. Produksi tetap terkunci.
 - **Status produksi:** TERKUNCI. Dokumen ini bukan izin membuat HTML, H5P, video, aset final, atau melakukan deployment.
 - **Material ID:** SD-01.
 - **Jenjang:** SD/MI kelas 6; persiapan TKA Matematika.
@@ -1306,7 +1306,7 @@ Audit novelty dibedakan menurut fungsi pedagogis. Pengulangan pada pengajaran/la
 | SP1-CF-MEAN-01 (7/9) ↔ S02-01 (5/8) | Probe prasyarat konfirmasi versus latihan mandiri core. | Tidak dipasangkan sebagai dua bukti mastery. |
 | PRE-02A (4/7) ↔ CP-01 (4/7) | Diagnosis prasyarat notasi versus pemilihan model formatif. | Tidak dipasangkan sebagai dua bukti mastery. |
 | S02-07 ↔ GATE-01H (konteks 3/5) | Latihan model dengan kapasitas B tidak diketahui versus evaluasi klaim dua tangki dan kecukupan data. | Bukan pasangan bukti mastery untuk satu Skill ID. |
-| EX-W01 ↔ RT-VIS-A (keluarga nilai 1/3); RT-VIS-B (8/20=2/5) | Worked example, grid, dan konstruksi array/titik. | Retest B tetap menuntut konstruksi kelompok; jangan menganggap nilai baru hanya dari perubahan representasi. Diversifikasi nilai pada revisi retest berikutnya bila retest ulang diperlukan. |
+| EX-W01 ↔ RT-VIS-A (keluarga nilai 1/3); RT-VIS-B (8/20=2/5) | Worked example, grid, dan konstruksi array/titik. | Retest B memakai relasi pecahan dan tugas konstruksi berbeda dari RT-VIS-A; pemilihan item tetap mengikuti exposure path-aware. |
 | CP-08 ↔ FT-13 | Keduanya memakai pita dan relasi bagian/whole; fungsi formatif versus final, dengan angka berbeda. | Struktur penalaran berdekatan; jangan menyatakan novelty hanya karena angka berbeda. |
 | S02-01 ↔ FT-01 | Menulis pecahan dari model dan menginterpretasikan pembilang/penyebut; nilai berbeda. | Fungsi latihan mandiri versus asesmen final; bukti mastery final tetap dinilai dalam konteks keseluruhan paket. |
 | FT-02, FT-04, FT-07, RT-MODEL-A ↔ contoh/latihan materi sumber | Nilai/representasi pernah muncul di materi sumber; tuntutan respons di blueprint berbeda. | Jangan gunakan kemunculan nilai yang sama sebagai klaim novelty; final/retest perlu menjaga perbedaan konstruk dan alasan. |
