@@ -1539,3 +1539,15 @@ Bila performa berbatas waktu relevan, blueprint juga wajib menetapkan: (10) gerb
 Bagian Three-Step, TKA modelling, contoh rumus, dan contoh pecahan tetap berlaku sebagai panduan Matematika jika sesuai sumber. Bagian tersebut bukan kewajiban universal. Blueprint mata pelajaran lain wajib memakai profil dan metode yang sesuai sumber serta keputusan pemilik.
 
 
+
+
+---
+
+## Persetujuan Owner
+
+- **Dokumen:** `master-blueprint.md`
+- **Versi yang disetujui:** 2.9
+- **Status persetujuan Owner:** `APPROVED`
+- **Tanggal persetujuan:** 3 Januari 2027
+- **Keputusan:** Owner memberikan persetujuan eksplisit atas versi 2.9.
+- **Batas persetujuan:** persetujuan berlaku untuk dokumen dan versi ini. Persetujuan tidak menyatakan bahwa seluruh blueprint bab, artefak produksi, implementasi/runtime LMS, atau efektivitas pembelajaran telah selesai atau tervalidasi. Fresh-room review, audit AI internal, otorisasi produksi, QA artefak, acceptance runtime, dan validasi empiris tetap merupakan gerbang terpisah sesuai ketentuan dokumen.
