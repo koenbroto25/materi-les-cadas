@@ -1,7 +1,7 @@
 # AI Audit Reference — Pedoman Audit Blueprint Pembelajaran Les Cadas
 
 - **Status:** Standar acuan audit AI; dokumen tata kelola dan pemeriksaan desain.
-- **Versi:** 1.2
+- **Versi:** 1.3
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** master blueprint universal dan seluruh blueprint mata pelajaran/bab Les Cadas.
 - **Berlaku untuk:** AI auditor, instructional designer, penulis materi, subject-matter reviewer, guru/akademisi, developer LMS, dan QA.
@@ -105,6 +105,9 @@ Sesi inti bukan sekadar kumpulan halaman. Murid harus memperoleh penjelasan dan 
 - Jangan membuat satu HTML raksasa yang memuat semua jalur bab.
 - Jangan memecah satu pengalaman belajar inti secara berlebihan hingga murid kehilangan konteks.
 - LMS mengorkestrasi perjalanan lintas sesi; HTML/H5P menjalankan sesi.
+- Bila target kompetensi mencakup performa berbatas waktu, periksa apakah blueprint memisahkan penguasaan presisi dari peningkatan kecepatan/manajemen waktu ketika keduanya merupakan tahap belajar berbeda. Jangan menerima latihan timed sebagai pengganti pembuktian presisi.
+- Pastikan siswa hanya masuk latihan kecepatan setelah bukti presisi proses/teknik dan jawaban memenuhi kriteria; bila presisi menurun, harus ada jalur kembali ke remediasi/latihan presisi yang relevan sebelum latihan timed dilanjutkan.
+- Rincian fase, jumlah artefak, metrik, dan nama sesi mengikuti blueprint domain. Jangan memaksakan label S02-A/S02-B atau teknik Matematika ke mata pelajaran lain.
 
 ### 3.5 Penguasaan harus berbasis evidence
 
@@ -189,6 +192,9 @@ Auditor harus memeriksa keseluruhan perjalanan, bukan hanya satu artefak:
 7. **Aktivitas tambahan guru:** dapat disisipkan sesuai kebutuhan kelas/kelompok/individu tanpa merusak jalur wajib.
 
 Master flowchart harus menunjukkan nama, ID, jenis artefak, status wajib/kondisional, dan kondisi routing. Flowchart per sesi harus menunjukkan entry, tindakan murid, validasi, feedback, cabang benar/salah/tidak lengkap, hint, retry, completion, evidence, dan transisi keluar.
+
+### Tambahan pemeriksaan perjalanan untuk performa berbatas waktu
+Bila target kompetensi memang mencakup performa berbatas waktu, auditor memeriksa bahwa: (1) presisi teknik/proses dan jawaban dibuktikan sebelum latihan kecepatan; (2) fase presisi dan fase waktu memiliki tujuan serta evidence yang jelas; (3) metrik presisi dan waktu dilaporkan terpisah; (4) kecepatan yang meningkat dengan kesalahan bertambah tidak dianggap kemajuan; dan (5) penurunan presisi memicu pengembalian ke latihan/remediasi yang relevan. Kriteria ini bersyarat dan tidak boleh dipaksakan pada domain/kompetensi yang tidak menargetkan performa berbatas waktu.
 
 ## 6. Peran LMS, HTML, H5P, dan konten
 
@@ -488,3 +494,4 @@ Dokumen pedoman audit ini juga harus diaudit. Sebelum digunakan pada blueprint b
 - **1.0 — 31 Desember 2026:** pedoman acuan audit AI lintas mata pelajaran berdasarkan prinsip dan keputusan pedagogi Les Cadas; mencakup universal-vs-subject-specific, adaptive journey, LMS orchestration, evidence, severity, traceability, approval, dan batas klaim.
 - **1.1 — 1 Januari 2027:** audit dan perbaikan tata kelola sumber berdasarkan domain otoritas, logika keputusan severity, rubrik skor, privasi dan perlindungan anak, bias/fairness, aksesibilitas teruji, serta self-audit dan change control.
 - **1.2 — 2 Januari 2027:** menyelaraskan urutan fresh-room review independen sebelum approval pemilik, audit AI internal setelah approval, serta batas klaim reviewer LLM eksternal.
+- **1.3 — 2 Januari 2027:** menambahkan kriteria audit universal bersyarat untuk kompetensi berbatas waktu: bukti presisi harus mendahului latihan kecepatan, presisi dipantau terpisah dari waktu, dan penurunan presisi harus memicu remediasi yang relevan. Rincian implementasi tetap mengikuti blueprint domain dan tidak menyeragamkan metode antar mata pelajaran.
