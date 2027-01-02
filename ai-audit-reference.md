@@ -1,7 +1,7 @@
 # AI Audit Reference — Pedoman Audit Blueprint Pembelajaran Les Cadas
 
 - **Status:** REVISED — versi 1.5 menyelaraskan batas audit blueprint/konten dengan pengujian runtime pada repository LMS. Status approval dokumen ini: NOT RECORDED / NOT VERIFIED dalam repository; jangan menyimpulkan approval dari changelog atau approval dokumen lain. Dokumen tunduk pada `master-blueprint.md` dan master blueprint domain yang relevan. Approval dokumen audit tidak menggantikan approval blueprint bab atau verifikasi independen.
-- **Versi:** 1.5
+- **Versi:** 1.6
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** master blueprint universal dan seluruh blueprint mata pelajaran/bab Les Cadas.
 - **Berlaku untuk:** AI auditor, instructional designer, penulis materi, subject-matter reviewer, guru/akademisi, developer LMS, dan QA.
@@ -110,6 +110,7 @@ Sesi inti bukan sekadar kumpulan halaman. Murid harus memperoleh penjelasan dan 
 - Bila target kompetensi mencakup performa berbatas waktu, periksa apakah blueprint memisahkan penguasaan presisi dari peningkatan kecepatan/manajemen waktu ketika keduanya merupakan tahap belajar berbeda. Jangan menerima latihan timed sebagai pengganti pembuktian presisi.
 - Pastikan siswa hanya masuk latihan kecepatan setelah bukti presisi proses/teknik dan jawaban memenuhi kriteria; bila presisi menurun, harus ada jalur kembali ke remediasi/latihan presisi yang relevan sebelum latihan timed dilanjutkan.
 - Rincian fase, jumlah artefak, metrik, dan nama sesi mengikuti blueprint domain. Jangan memaksakan label S02-A/S02-B atau teknik Matematika ke mata pelajaran lain.
+- Untuk domain Matematika, periksa aturan khusus bahwa S02-A dan S02-B wajib pada setiap bab serta TKA menjadi model acuan desain latihan soal berbasis waktu dan ujian sekolah Matematika. Gunakan master-blueprint-mat.md dan acuan-tka-mat.md; jangan menafsirkan rata-rata paket TKA sebagai hard limit item.
 
 ### 3.5 Penguasaan harus berbasis evidence
 
