@@ -5,7 +5,7 @@
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** audit terhadap `master-blueprint-mat.md` dan seluruh blueprint bab Matematika Les Cadas.
 - **Dokumen pendamping wajib:** `master-blueprint.md`, `master-blueprint-mat.md`, `acuan-tka-mat.md`, `ai-audit-reference.md`, materi final bab, dan sumber resmi Matematika yang relevan.
-- **Batas:** audit ini tidak berlaku untuk Bahasa Indonesia, IPA, IPS, PAI, atau mata pelajaran lain. Audit internal tidak boleh disebut audit independen. Jika pemilik secara eksplisit memberi waiver re-audit untuk objek dan versi tertentu, waiver hanya berlaku pada ruang lingkup yang dicatat; status harus tetap disebut OWNER-WAIVED / NOT INDEPENDENTLY VERIFIED, bukan INDEPENDENTLY-CLOSED. Waiver tidak otomatis mengubah gerbang proyek untuk dokumen lain. Approval pemilik tetap terpisah dari verdict audit. Review ahli Matematika bukan persyaratan acceptance dan bukan blocker. Validasi sumber normatif, runtime LMS, accessibility testing, serta uji/pilot murid harus dilaporkan terpisah; tahap downstream tersebut tidak menjadi blocker kelengkapan dokumen blueprint.
+- **Batas:** audit ini tidak berlaku untuk Bahasa Indonesia, IPA, IPS, PAI, atau mata pelajaran lain. Audit internal tidak boleh disebut audit independen. Jika pemilik secara eksplisit memberi waiver re-audit untuk objek dan versi tertentu, waiver hanya berlaku pada ruang lingkup yang dicatat; status harus tetap disebut OWNER-WAIVED / NOT INDEPENDENTLY VERIFIED, bukan INDEPENDENTLY-CLOSED. Waiver tidak otomatis mengubah gerbang proyek untuk dokumen lain. Approval pemilik tetap terpisah dari verdict audit. Review ahli Matematika bukan persyaratan universal untuk setiap blueprint. Item/penilaian non-deterministik yang membutuhkan pertimbangan manusia tetap memerlukan verifikator manusia yang kompeten; verifikasi ini bukan syarat ahli terpisah untuk seluruh dokumen. Validasi sumber normatif, runtime LMS, accessibility testing, serta uji/pilot murid harus dilaporkan terpisah; tahap downstream tersebut tidak menjadi blocker kelengkapan dokumen blueprint.
 
 ---
 
@@ -333,7 +333,7 @@ Jangan menggunakan skor total untuk menutupi BLOCKER/CRITICAL. Temuan substantif
 - semua kunci/operasi/representasi yang diperiksa benar;
 - prasyarat dan routing dapat dijalankan tanpa menebak;
 - Three-Step diterapkan substantif;
-- Gerbang PASS mendahului Tiga Langkah Cepat;
+- Gerbang PASS readiness mendahului penerapan Three-Step; validasi penguasaan dasar pasca-Three-Step mendahului Tiga Langkah Cepat;
 - transfer, remediasi, retest, dan evidence dapat ditelusuri;
 - flowchart dan tabel konsisten;
 - batas sumber dan verifikasi dinyatakan.
@@ -537,7 +537,7 @@ Periksa sekurang-kurangnya:
 
 Aturan pengisian:
 1. N/A hanya boleh dipakai dengan alasan spesifik; jangan mengosongkan field wajib.
-2. NOT_CALIBRATED bukan nilai waktu numerik dan tidak boleh dipresentasikan sebagai target yang telah ditetapkan.
+2. `not_calibrated` bukan nilai waktu numerik dan tidak boleh dipresentasikan sebagai target yang telah ditetapkan.
 3. Jika angka target belum memiliki dasar, jangan mengarang angka untuk menutup kolom. Tandai belum dikalibrasi dan nyatakan sebagai pekerjaan terbuka sebelum timed practice/approval yang mensyaratkannya.
 4. Draft, pending, atau not_reviewed adalah status, bukan bukti bahwa isi field sudah valid.
 5. Kelengkapan register tidak sama dengan validitas item; auditor tetap harus memeriksa kunci, rubrik, konstruk, dan provenance.
@@ -643,9 +643,9 @@ Temuan MAJOR/CRITICAL jika item wajib mengukur operasi atau konsep baru yang tid
 
 
 
-## 23. Kontrol acceptance hasil proses SD-01 v2.2
+## 23. Catatan acceptance historis SD-01 v2.2 — contoh non-normatif
 
-Bagian ini mengoperasionalkan pelajaran dari audit dan revisi internal SD-01 Pecahan Senilai v2.2. Kriteria ini wajib digunakan pada audit Matematika berikutnya. Kriteria tidak mengubah isi blueprint yang telah disetujui tanpa proses perubahan tersendiri.
+Bagian ini mendokumentasikan kontrol yang diterapkan pada SD-01 v2.2 sebagai contoh historis. **Checklist, ID, dan ketentuan yang khusus pada SD-01 tidak menjadi persyaratan lintas bab.** Untuk audit bab lain, gunakan kriteria umum §1–§22 dan blueprint aktif bab yang sedang diperiksa. Bagian ini tidak mengubah isi blueprint yang telah disetujui tanpa proses perubahan tersendiri.
 
 ### 23.1 Rekonsiliasi item end-to-end
 
