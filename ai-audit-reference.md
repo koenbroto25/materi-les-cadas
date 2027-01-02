@@ -5,7 +5,7 @@
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** master blueprint universal dan seluruh blueprint mata pelajaran/bab Les Cadas.
 - **Berlaku untuk:** AI auditor, instructional designer, penulis materi, subject-matter reviewer, guru/akademisi, developer LMS, dan QA.
-- **Hubungan dokumen:** melengkapi `master-blueprint.md`, blueprint khusus mata pelajaran/bab, serta `lms-recommendation.md`.
+- **Hubungan dokumen:** mengoperasionalkan `master-blueprint.md` dan wajib menguji blueprint bab terhadap master blueprint domain yang relevan. `lms-recommendation.md` adalah rekomendasi lintas repository bila tersedia/dirujuk, bukan standar pedagogis atau bukti implementasi.
 - **Batas:** audit AI menilai kelengkapan, konsistensi, keterlacakan, risiko, dan kesiapan desain. Audit AI bukan pengganti persetujuan manusia, verifikasi ahli bidang studi, uji murid, atau pengujian runtime.
 
 ---
@@ -244,6 +244,7 @@ Periksa:
 - urutan pedagogis serta beban kognitif;
 - pretest dan routing;
 - desain setiap sesi dan flowchart;
+- mutu item PG satu jawaban benar: distraktor salah secara deterministik, tidak ambigu/tumpang tindih, masuk akal, dan dipetakan ke miskonsepsi/error bila diagnostik;
 - narasi/video/checkpoint bila digunakan;
 - praktik terbimbing, latihan mandiri, dan H5P;
 - asesmen, rubrik, final test, remediasi, retest, transfer;
