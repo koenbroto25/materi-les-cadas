@@ -1,7 +1,7 @@
 # ACUAN TKA MATEMATIKA — PROTOKOL TEKNIS LES CADAS
 
 - **Status:** DRAFT — protokol teknis untuk penyusunan dan audit blueprint Matematika; menunggu review pemilik.
-- **Versi:** 1.2
+- **Versi:** 1.3
 - **Tanggal verifikasi dokumen:** 2 Januari 2027
 - **Cakupan:** TKA Matematika SD/MI dan SMP/MTs; profil ujian harus dipilih per tahun.
 - **Dipakai oleh:** `master-blueprint-mat.md`, `ai-audit-reference-mat.md`, blueprint bab Matematika, dan rekomendasi LMS pada `lms-recommendation.md`.
@@ -11,7 +11,7 @@
 
 ## 1. Source-of-truth dan aturan versi
 
-### 1.1 Sumber normatif
+### 1.1 Sumber normatif dan verifikasi operasional resmi
 
 | ID | Sumber | Pemakaian |
 |---|---|---|
@@ -44,7 +44,7 @@ Aturan:
 | Mata uji hari pertama | Matematika termasuk Numerasi | Matematika termasuk Numerasi |
 | Jumlah butir Matematika | 30 butir (terkonfirmasi melalui publikasi resmi BBPMP Kemendikdasmen pascapelaksanaan; bukan angka yang dinyatakan dalam Perkaban 047/H/AN/2025) | 30 butir (terkonfirmasi melalui publikasi resmi BBPMP Kemendikdasmen dan siaran pers Kemendikdasmen pascapelaksanaan; bukan angka yang dinyatakan dalam Perkaban 047/H/AN/2025) |
 | Alokasi Matematika | 75 menit | 75 menit |
-| Rata-rata alokasi per butir | Tidak dihitung sebelum jumlah butir terverifikasi | Tidak dihitung sebelum jumlah butir terverifikasi |
+| Rata-rata aritmetis (75 menit ÷ 30 butir) | 2,5 menit/butir; informasi agregat, bukan target atau hard limit per item | 2,5 menit/butir; informasi agregat, bukan target atau hard limit per item |
 | Latihan sebelum mata uji | 10 menit | 10 menit |
 | Survei setelah mata uji | Survei Karakter 20 menit | Survei Karakter 20 menit |
 
@@ -52,6 +52,7 @@ Interpretasi:
 - Alokasi 75 menit adalah durasi mata uji Matematika yang ditetapkan dalam Kepmendikdasmen No. 56 Tahun 2026, Pedoman Penyelenggaraan TKA dan AN.
 - Jumlah 30 butir dikonfirmasi oleh publikasi resmi BBPMP Kemendikdasmen pascapelaksanaan TKA SD/SMP 2026; siaran pers resmi Kemendikdasmen juga memuat kesaksian peserta SMP tentang 30 soal dalam 75 menit. Bukti ini mendukung profil operasional pelaksanaan 2026, tetapi tidak boleh dikutip seolah-olah jumlah 30 ditetapkan oleh Perkaban 047/H/AN/2025.
 - Dengan demikian, angka 30 berstatus VERIFIED — OFFICIAL POST-ADMINISTRATION REPORT, bukan NORMATIVE REQUIREMENT. Simpan provenance dan jenis sumber secara eksplisit.
+- Rata-rata 2,5 menit adalah pembagian aritmetis total waktu dengan jumlah butir; distribusi waktu aktual antaritem tidak diketahui dan angka ini tidak boleh dipakai sebagai hard limit atau target wajib per item.
 - Jangan menetapkan hard limit per item berdasarkan pembagian durasi total.
 - Simulasi yang mengklaim mereplikasi profil resmi hanya boleh menetapkan jumlah item setelah parameter itu ditemukan pada sumber normatif primer yang dapat dikutip.
 - Untuk tahun selain 2026, verifikasi pedoman tahun tersebut sebelum menggunakan angka historis.
