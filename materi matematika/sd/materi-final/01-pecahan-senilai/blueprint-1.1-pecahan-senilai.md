@@ -197,6 +197,15 @@ flowchart TD
   H --> J
   I --> J
   E --> J
+  J --> K{"Gap prasyarat terkonfirmasi?"}
+  K -- "Makna/whole" --> L["SP1"]
+  K -- "Operasi" --> M["SP2"]
+  K -- "Dua gap" --> L
+  K -- "Tidak ada gap" --> N["Gerbang PASS readiness"]
+  L --> O{"Gap operasi juga terkonfirmasi?"}
+  O -- "Ya" --> M
+  O -- "Tidak" --> N
+  M --> N
 ```
 
 ### 4.3 SP1 — flowchart penguatan makna dan whole
@@ -226,6 +235,8 @@ flowchart TD
   I -- "Ya" --> J["Ulangi dukungan dengan stimulus berbeda"]
   J --> E
   I -- "Tidak" --> K["Catat kebutuhan dukungan lanjutan; LMS menentukan tindak lanjut"]
+
+Setelah SP1 memenuhi kriteria, jika gap operasi lain juga terkonfirmasi siswa tetap harus menyelesaikan SP2. Setelah seluruh gap yang terkonfirmasi selesai, siswa mengikuti Gerbang PASS readiness §5.3; SP1 tidak membuka Three-Step secara langsung.
 ```
 
 ### 4.4 SP2 — flowchart penguatan operasi
@@ -246,6 +257,8 @@ flowchart TD
  K --> L{"Respons valid diperoleh?"}
  L -- "Ya" --> F
  L -- "Tidak" --> J["Catat NEEDS_REVIEW; tindak lanjut LMS"]
+
+Setelah SP2 memenuhi kriteria, siswa mengikuti Gerbang PASS readiness §5.3 hanya bila semua gap prasyarat yang terkonfirmasi sudah selesai.
 ```
 
 
