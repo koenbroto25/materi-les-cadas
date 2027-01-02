@@ -638,9 +638,12 @@ Untuk setiap sesi/aktivitas, blueprint harus merinci:
 Gunakan format yang tepat untuk tujuan:
 - PG/PGK untuk keputusan/asesmen terstruktur;
 - isian numerik untuk hasil pasti;
-- short essay untuk langkah, model, alasan, dan interpretasi;
+- respons terstruktur/short essay untuk langkah, model, alasan, dan interpretasi ketika ada guru yang menilai;
+- pengurutan langkah, pilihan kategori, pilihan diagnosis kesalahan, atau isian nilai antara untuk bukti proses yang perlu dinilai otomatis;
 - drag-and-drop/matching untuk pengelompokan atau urutan yang memang sesuai;
 - manipulasi visual untuk memahami relasi.
+
+**Batas pembelajaran mandiri:** respons uraian bebas tidak boleh menjadi satu-satunya bukti wajib untuk gate/mastery mandiri. Setiap konstruk proses yang menjadi bukti wajib mandiri harus dioperasionalkan ke format yang dapat dinilai otomatis secara deterministik (misalnya memilih urutan langkah, mengidentifikasi langkah salah, memilih model, atau mengisi nilai antara dengan aturan normalisasi per item). Jika konstruk proses tidak dapat diukur secara valid melalui format deterministik, nyatakan konstruk tersebut di luar gate mandiri dan gunakan hanya pada aktivitas yang dinilai guru. Jangan mengklaim bahwa pilihan jawaban otomatis membuktikan keseluruhan proses berpikir yang tidak benar-benar terobservasi.
 
 Jangan memaksakan semua format pada setiap materi.
 
@@ -854,19 +857,21 @@ Variasi harus tetap mengukur kompetensi yang sama. Perubahan dapat mencakup angk
 - mempunyai kunci dan rubrik;
 - diuji terhadap batas materi.
 
-### 9.4 Format short essay
+### 9.4 Respons terstruktur untuk penilaian proses
 
-Untuk soal yang menilai proses, minta respons terstruktur:
-- DITANYAKAN.
-- DIKETAHUI.
-- DATA RELEVAN.
-- MODEL/OPERASI.
-- SIAPKAN.
-- KERJAKAN.
-- SELESAIKAN.
+Untuk aktivitas yang dinilai guru, respons dapat meminta siswa menuliskan:
+- DITANYAKAN;
+- DIKETAHUI;
+- DATA RELEVAN;
+- MODEL/OPERASI;
+- SIAPKAN;
+- KERJAKAN;
+- SELESAIKAN;
 - FINAL ANSWER.
 
 Blueprint dapat menghilangkan field yang tidak relevan pada soal langsung, tetapi harus menyatakan alasannya.
+
+Untuk pembelajaran mandiri, jangan menjadikan short essay sebagai satu-satunya bukti wajib gate/mastery. Operasionalkan aspek proses yang dapat diamati ke format deterministik (misalnya memilih/mengurutkan langkah, mengidentifikasi kesalahan, memilih model, atau mengisi nilai antara). Jika proses tidak dapat direpresentasikan secara valid dengan format otomatis, tempatkan sebagai aktivitas pengayaan/latihan, bukan bukti kelulusan mandiri; gunakan penilaian guru bila aktivitas tersebut memang diperlukan.
 
 ---
 
@@ -885,7 +890,7 @@ Pisahkan:
 
 ### 10.2 Rubrik proses dan jawaban
 
-Nilai komponen terpisah:
+Nilai komponen terpisah sesuai konstruk:
 - Memahami pertanyaan.
 - Memilih data.
 - Membuat model.
@@ -895,6 +900,8 @@ Nilai komponen terpisah:
 - Final answer dan satuan.
 
 Jawaban akhir benar tidak otomatis menutup kesalahan model/prosedur. Model benar tetapi salah hitung memerlukan remediasi berbeda dari model yang salah.
+
+Untuk gate/mastery mandiri, setiap komponen proses yang menjadi bukti wajib harus memiliki indikator respons yang dapat dinilai otomatis secara deterministik. Rubrik tidak boleh menyimpulkan proses yang tidak terobservasi hanya dari jawaban akhir. Uraian bebas dan justifikasi terbuka dapat digunakan pada pembelajaran yang dinilai guru; keduanya bukan satu-satunya bukti wajib untuk kelulusan mandiri.
 
 ### 10.3 Final test per bab
 
@@ -1448,7 +1455,7 @@ lms-recommendation.md menerjemahkan blueprint menjadi kebutuhan implementasi LMS
 
 Seluruh audit AI terhadap master blueprint maupun blueprint khusus mata pelajaran/bab wajib menggunakan dokumen **`ai-audit-reference.md`** sebagai pedoman audit bersama. Pedoman tersebut menguraikan prinsip pedagogi Les Cadas, pembedaan standar universal dan penyesuaian mata pelajaran, protokol audit, severity, traceability, format laporan, serta batas klaim AI.
 
-Dokumen acuan audit tidak menggantikan hierarki sumber kebenaran materi/kurikulum dan tidak menggantikan persetujuan manusia, review guru/ahli, atau pengujian runtime. Audit AI dilakukan setelah persetujuan manusia sesuai gerbang approval pada master blueprint.
+Pisahkan dua aktivitas: **fresh-room review independen** untuk menguji dokumen sebelum diajukan kepada pemilik sesuai project-rules.md, dan **audit AI internal** untuk memeriksa konsistensi/acceptance sesuai pedoman audit. Fresh-room review oleh LLM eksternal dapat dicatat sebagai review AI independen, bukan sebagai review manusia/ahli atau validasi empiris. Audit AI internal dan fresh-room review tidak menggantikan approval pemilik, verifikasi sumber resmi, atau pengujian runtime. Approval pemilik tetap merupakan keputusan terpisah.
 
 
 
@@ -1512,3 +1519,4 @@ Bagian Three-Step, TKA modelling, contoh rumus, dan contoh pecahan tetap berlaku
 ### Riwayat revisi tambahan
 - **2.3 — 1 Januari 2027:** memperjelas cakupan universal lintas mata pelajaran, memisahkan pola khusus Matematika, memperbaiki penomoran bagian tambahan, serta menetapkan profil domain dan kewajiban adaptasi subject-specific.
 - **2.4 — 1 Januari 2027:** memperjelas otoritas master blueprint domain sebagai acuan utama pembuatan blueprint bab; dokumen acuan TKA berfungsi sebagai sumber pendukung konteks dan data.
+- **2.5 — 2 Januari 2027:** memperjelas bahwa bukti proses pada gate/mastery mandiri harus dapat dinilai otomatis secara deterministik; membedakan fresh-room review independen sebelum approval pemilik dari audit AI internal dan human approval.
