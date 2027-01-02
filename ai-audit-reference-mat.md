@@ -528,7 +528,7 @@ Periksa sekurang-kurangnya:
 - evidence_fields;
 - accuracy_criterion;
 - timing_mode bila item menggunakan timing;
-- target_time_sec bila target telah ditetapkan, atau status NOT_CALIBRATED bila belum ada dasar target;
+- target_time_sec bila target telah ditetapkan, atau status `not_calibrated` bila belum ada dasar target;
 - timing_start_stop_rule bila timing digunakan;
 - calibration_status menggunakan enum kanonis pada acuan-tka-mat.md;
 - review_status;
@@ -603,7 +603,7 @@ Sebelum mengeluarkan verdict, auditor wajib memastikan:
 - [ ] Semua Skill ID item cocok dengan registry.
 - [ ] Semua item individual tercatat dalam traceability register.
 - [ ] Cognitive level dan difficulty dipisahkan serta diberi alasan.
-- [ ] Jika timing digunakan, mode dan aturan mulai/berhenti tercatat; jika target belum memiliki dasar, status NOT_CALIBRATED digunakan tanpa angka rekaan.
+- [ ] Jika timing digunakan, mode dan aturan mulai/berhenti tercatat; jika target belum memiliki dasar, status `not_calibrated` digunakan tanpa angka rekaan.
 - [ ] Flowchart pedagogis ada untuk sesi/artefak yang diwajibkan; tidak menuntut implementasi runtime LMS di repository materi.
 - [ ] Novelty diperiksa lintas sumber, contoh, checkpoint, gate, final, dan retest dengan mempertimbangkan fungsi pedagogis item.
 - [ ] Kunci, rubrik, stimulus, visual, dan contoh dihitung/diperiksa ulang.
@@ -764,4 +764,5 @@ Sebelum menutup audit blueprint Matematika, auditor harus memastikan:
 
 - **v1.5 — 2 Januari 2027:** menghapus review ahli Matematika sebagai persyaratan acceptance/closure; membedakan re-audit independen fresh-room dan approval pemilik dari review ahli; memperjelas bahwa pilot, kalibrasi, runtime, aksesibilitas, dan produksi aset merupakan pemeriksaan/tahap terpisah dan tidak otomatis menjadi blocker kelengkapan dokumen; mengganti status `PENDING_EXPERT_REVIEW` menjadi `NOT_INDEPENDENTLY_REVIEWED`.
 - **v1.6 — 2 Januari 2027:** menyelaraskan checklist audit SP2 dengan kontrak SD-01 terkini: faktor/pembagi 2–5, prompt dan evidence Cycle A/B, serta pengecekan silang prompt–kunci–rubrik–traceability; review ahli tetap bukan gerbang acceptance.
+- **v1.7 — 2 Januari 2027:** menambahkan kontrol acceptance SD-01 v2.2 untuk MCMA exact-set, normalisasi jawaban, visual, novelty, status closure/waiver, dan pemisahan approval desain dari otorisasi produksi.
 - **v1.8 — 2 Januari 2027:** merekonsiliasi review fresh-room: menghapus kriteria sesi yang mengunci desain SD-01 dari acceptance lintas bab, memberi label non-normatif pada catatan historis SD-01 v1.0, menyelaraskan routing dan timing, menambahkan verifikasi kunci independen, bukti proses otomatis, scoring PGK kategori, serta definisi item paralel/transfer. Penomoran subbagian §22–§23 diselaraskan.
