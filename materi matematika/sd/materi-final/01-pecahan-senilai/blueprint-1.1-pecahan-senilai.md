@@ -589,32 +589,6 @@ Semua item di bawah aktif dan wajib memiliki prompt, format respons, satu kunci 
 
 
 
-### 10.4 Spesifikasi kanonis opsi MCMA dan item retest — v2.2
-
-Tabel ini menjadi spesifikasi kanonis untuk item yang sebelumnya hanya menyebut kategori opsi, ringkasan distraktor, atau kunci tanpa enumerasi lengkap. Jika ada ringkasan lama yang berbeda, tabel ini yang berlaku. Semua item menggunakan exact-set scoring: seluruh opsi benar harus dipilih dan tidak satu pun distraktor dipilih.
-
-| Item ID | Prompt dan opsi berlabel lengkap | Kunci exact-set |
-|---|---|---|
-| PRE-02A | Pada model 4/7, pilih semua pernyataan benar: (A) pembilang 4 menyatakan empat bagian dipilih; (B) penyebut 7 menyatakan tujuh bagian sama besar membentuk whole; (C) pembilang menyatakan seluruh bagian; (D) penyebut menyatakan bagian yang diarsir. | A, B |
-| SP1-CF-MEAN-01 | Pada model 5/8, pilih semua pernyataan benar: (A) 5 menyatakan bagian yang dipilih; (B) 8 menyatakan seluruh bagian sama besar; (C) 8 menyatakan bagian yang dipilih; (D) partisi boleh tidak sama besar. | A, B |
-| S02-01 | Pada model satu whole dengan 8 bagian sama besar dan 5 diarsir, pilih semua pernyataan benar: (A) 5 bagian dipilih; (B) 8 adalah jumlah seluruh bagian sama besar; (C) 8 bagian diarsir; (D) partisi tidak harus sama besar. | Isian 5/8; MCMA A, B |
-| CP-06 | Seorang murid mengubah 16/20 menjadi 8/10 lalu berhenti. Pilih satu kesimpulan: (A) belum paling sederhana; (B) sudah paling sederhana; (C) nilainya berubah. Pilih semua alasan benar: (D) 8 dan 10 masih dapat dibagi 2; (E) 8÷2=4 dan 10÷2=5; (F) FPB(4,5)=1; (G) cukup membagi pembilang saja. | A, D, E, F |
-| GATE-01A | Dua pita identik memiliki whole sama. Pita A dibagi 15 bagian sama besar dan 6 diarsir; pita B dibagi 5 bagian sama besar dan 2 diarsir. Pilih satu kesimpulan: (A) luas arsiran sama; (B) pita A lebih besar; (C) pita B lebih besar. Pilih semua alasan benar: (D) setiap 3 bagian kelima belas setara dengan 1 bagian kelima; (E) 6/15=2/5; (F) whole sama sehingga luas arsiran dapat dibandingkan langsung; (G) partisi berbeda berarti luas arsiran berbeda. | A, D, E, F |
-| GATE-01D | Pada 5/9, pilih semua pernyataan benar: (A) 5 adalah bagian yang dipilih; (B) 9 adalah jumlah seluruh bagian sama besar; (C) setiap satu bagian bernilai 1/9 dari whole; (D) 9 adalah bagian yang dipilih; (E) 5 adalah jumlah seluruh bagian. | A, B, C |
-| GATE-01F | Pada garis 0–1, 4/10 dan 2/5 berada pada titik yang sama. Pilih semua pernyataan benar: (A) 4/10 disederhanakan dengan membagi pembilang dan penyebut oleh 2; (B) 4/10=2/5; (C) pecahan senilai berada pada titik sama; (D) titik berbeda karena penyebut berbeda; (E) penyebut 10 membuat 4/10 lebih besar. | A, B, C |
-| FT-12 | Wadah A berkapasitas 20 L dan B 30 L; masing-masing terisi 2/5. Isi volume A dan B. Pilih semua alasan benar: (A) 20÷5×2=8 L; (B) 30÷5×2=12 L; (C) volume sama karena proporsi sama; (D) kapasitas whole berbeda dapat menghasilkan volume absolut berbeda; (E) volume masing-masing 2/5 L. | Isian A=8 L; B=12 L; MCMA A, B, D |
-| FT-14 | Gunakan tiga model visual whole identik yang mewakili 7/13, 14/26, dan 21/39. Pilih semua model yang luas arsirannya sama, lalu pilih semua alasan benar: (A) ketiga model memiliki proporsi arsiran sama; (B) 14/26 diperoleh dari 7/13 dengan ×2/×2; (C) 21/39 diperoleh dari 7/13 dengan ×3/×3; (D) penyebut lebih besar selalu berarti nilai lebih besar; (E) faktor sama pada pembilang dan penyebut mempertahankan nilai. | Ketiga model; A, B, C, E |
-| RT-MEAN-A | Model 4/11: pilih semua pernyataan benar: (A) 4 adalah bagian dipilih; (B) 11 adalah seluruh bagian sama besar; (C) 11 adalah bagian dipilih; (D) partisi boleh tidak sama besar. | A, B |
-| RT-MEAN-B | Model 7/12: pilih semua pernyataan benar: (A) 7 adalah bagian dipilih; (B) 12 adalah seluruh bagian sama besar; (C) 12 adalah bagian dipilih; (D) whole tidak perlu dipartisi sama besar. | A, B |
-| RT-WHOLE-A | Whole 15 cm dan 27 cm masing-masing diarsir 1/3. Pilih semua kesimpulan benar: (A) bagian pada whole 27 cm lebih panjang; (B) bagian pada whole 15 cm lebih panjang; (C) hasilnya 5 cm dan 9 cm; (D) proporsi sama menjamin panjang absolut sama; (E) ukuran whole memengaruhi panjang bagian. | A, C, E |
-| RT-WHOLE-B | Pita A 18 cm dengan 2/3 diarsir; pita B 24 cm dengan 1/2 diarsir. Pilih hasil dan semua alasan benar: (A) kedua arsiran masing-masing 12 cm; (B) 18÷3×2=12 dan 24÷2=12; (C) panjang sama hanya mungkin jika proporsi sama; (D) proporsi berbeda dapat menghasilkan kuantitas absolut sama. | A, B, D |
-| RT-RULE-B | Dari 7/15 diperoleh 21/45. Pilih faktor dan semua bukti benar: (A) faktor 3; (B) faktor 2; (C) faktor 4; (D) 7×3=21; (E) 15×3=45; (F) 21/45 dibagi 3/3 kembali menjadi 7/15; (G) faktor pembilang dan penyebut boleh berbeda. | A, D, E, F |
-| CTX-03 | Dua panjang ditulis 7/12 m dan 21/36 m. Pilih satu kesimpulan: (A) panjang sama; (B) panjang berbeda; (C) tidak dapat dibandingkan. Pilih semua alasan benar: (D) 7/12×3/3=21/36; (E) pembilang dan penyebut dikali faktor sama; (F) kedua pecahan senilai; (G) 21/36 lebih besar karena angkanya lebih besar. | A, D, E, F |
-
-**Aturan penerimaan isian:** jawaban pecahan ekuivalen diterima hanya jika prompt tidak meminta bentuk paling sederhana/format tertentu; bila diminta bentuk paling sederhana, hasil harus memiliki FPB pembilang-penyebut 1; jawaban kuantitas harus mengikuti satuan yang diminta; spasi dan simbol boleh dinormalisasi tetapi nilai, unit, dan bentuk matematis tidak boleh diubah. RT-SIMP-A menerima rute langsung ÷4 atau bertahap ÷2 lalu ÷2, dengan hasil antara dan akhir tervalidasi.
-
-**Pemisahan prompt-kunci:** teks siswa hanya memuat stimulus, instruksi, dan opsi. Kunci, feedback benar, serta penjelasan solusi disimpan sebagai data penilaian tersembunyi dan baru boleh ditampilkan setelah respons dikunci. CP-02 tetap satu item dengan dua komponen scoring terpisah; UI boleh menampilkan dua layar berurutan tanpa menggabungkan key set.
-
 ### 10.1 Scoring dan mastery
 
 - PG/isian terstruktur: kunci jawaban dan daftar bentuk jawaban ekuivalen yang dapat diterima harus dinyatakan eksplisit.
@@ -674,6 +648,32 @@ Kolom `rubric_profile` pada §15.3 menghubungkan setiap item dengan rubrik berik
 | R-PREREQ-DIV | Prasyarat pembagian S00/SP2 | (1) pembagian/faktor sesuai prompt; (2) hasil benar; (3) cek balik atau kelompok sama besar benar bila diminta. Hanya menilai prasyarat, bukan mastery penyederhanaan. |
 | R-KEY | Item pilihan tunggal/isian otomatis/PGK MCMA | PG: opsi kunci tepat = 1. Isian: jawaban cocok dengan kunci atau varian ekuivalen terdaftar = 1. MCMA: himpunan opsi terpilih harus identik dengan himpunan kunci (semua benar dipilih, tidak ada distraktor dipilih) = 1; subset benar atau pilihan distraktor = PARTIAL/INCORRECT sesuai aturan diagnostik. Jangan menginferensi proses yang tidak dikumpulkan. |
 | R-INSTRUCTION | EX-W01–EX-W04 | Contoh pengajaran dan feedback; tidak dinilai sebagai bukti siswa dan tidak dihitung dalam dua-evidence gate. |
+
+### 10.4 Spesifikasi kanonis opsi MCMA dan item retest — v2.2
+
+Tabel ini menjadi spesifikasi kanonis untuk item yang sebelumnya hanya menyebut kategori opsi, ringkasan distraktor, atau kunci tanpa enumerasi lengkap. Jika ada ringkasan lama yang berbeda, tabel ini yang berlaku. Semua item menggunakan exact-set scoring: seluruh opsi benar harus dipilih dan tidak satu pun distraktor dipilih.
+
+| Item ID | Prompt dan opsi berlabel lengkap | Kunci exact-set |
+|---|---|---|
+| PRE-02A | Pada model 4/7, pilih semua pernyataan benar: (A) pembilang 4 menyatakan empat bagian dipilih; (B) penyebut 7 menyatakan tujuh bagian sama besar membentuk whole; (C) pembilang menyatakan seluruh bagian; (D) penyebut menyatakan bagian yang diarsir. | A, B |
+| SP1-CF-MEAN-01 | Pada model 5/8, pilih semua pernyataan benar: (A) 5 menyatakan bagian yang dipilih; (B) 8 menyatakan seluruh bagian sama besar; (C) 8 menyatakan bagian yang dipilih; (D) partisi boleh tidak sama besar. | A, B |
+| S02-01 | Pada model satu whole dengan 8 bagian sama besar dan 5 diarsir, pilih semua pernyataan benar: (A) 5 bagian dipilih; (B) 8 adalah jumlah seluruh bagian sama besar; (C) 8 bagian diarsir; (D) partisi tidak harus sama besar. | Isian 5/8; MCMA A, B |
+| CP-06 | Seorang murid mengubah 16/20 menjadi 8/10 lalu berhenti. Pilih satu kesimpulan: (A) belum paling sederhana; (B) sudah paling sederhana; (C) nilainya berubah. Pilih semua alasan benar: (D) 8 dan 10 masih dapat dibagi 2; (E) 8÷2=4 dan 10÷2=5; (F) FPB(4,5)=1; (G) cukup membagi pembilang saja. | A, D, E, F |
+| GATE-01A | Dua pita identik memiliki whole sama. Pita A dibagi 15 bagian sama besar dan 6 diarsir; pita B dibagi 5 bagian sama besar dan 2 diarsir. Pilih satu kesimpulan: (A) luas arsiran sama; (B) pita A lebih besar; (C) pita B lebih besar. Pilih semua alasan benar: (D) setiap 3 bagian kelima belas setara dengan 1 bagian kelima; (E) 6/15=2/5; (F) whole sama sehingga luas arsiran dapat dibandingkan langsung; (G) partisi berbeda berarti luas arsiran berbeda. | A, D, E, F |
+| GATE-01D | Pada 5/9, pilih semua pernyataan benar: (A) 5 adalah bagian yang dipilih; (B) 9 adalah jumlah seluruh bagian sama besar; (C) setiap satu bagian bernilai 1/9 dari whole; (D) 9 adalah bagian yang dipilih; (E) 5 adalah jumlah seluruh bagian. | A, B, C |
+| GATE-01F | Pada garis 0–1, 4/10 dan 2/5 berada pada titik yang sama. Pilih semua pernyataan benar: (A) 4/10 disederhanakan dengan membagi pembilang dan penyebut oleh 2; (B) 4/10=2/5; (C) pecahan senilai berada pada titik sama; (D) titik berbeda karena penyebut berbeda; (E) penyebut 10 membuat 4/10 lebih besar. | A, B, C |
+| FT-12 | Wadah A berkapasitas 20 L dan B 30 L; masing-masing terisi 2/5. Isi volume A dan B. Pilih semua alasan benar: (A) 20÷5×2=8 L; (B) 30÷5×2=12 L; (C) volume sama karena proporsi sama; (D) kapasitas whole berbeda dapat menghasilkan volume absolut berbeda; (E) volume masing-masing 2/5 L. | Isian A=8 L; B=12 L; MCMA A, B, D |
+| FT-14 | Gunakan tiga model visual whole identik yang mewakili 7/13, 14/26, dan 21/39. Pilih semua model yang luas arsirannya sama, lalu pilih semua alasan benar: (A) ketiga model memiliki proporsi arsiran sama; (B) 14/26 diperoleh dari 7/13 dengan ×2/×2; (C) 21/39 diperoleh dari 7/13 dengan ×3/×3; (D) penyebut lebih besar selalu berarti nilai lebih besar; (E) faktor sama pada pembilang dan penyebut mempertahankan nilai. | Ketiga model; A, B, C, E |
+| RT-MEAN-A | Model 4/11: pilih semua pernyataan benar: (A) 4 adalah bagian dipilih; (B) 11 adalah seluruh bagian sama besar; (C) 11 adalah bagian dipilih; (D) partisi boleh tidak sama besar. | A, B |
+| RT-MEAN-B | Model 7/12: pilih semua pernyataan benar: (A) 7 adalah bagian dipilih; (B) 12 adalah seluruh bagian sama besar; (C) 12 adalah bagian dipilih; (D) whole tidak perlu dipartisi sama besar. | A, B |
+| RT-WHOLE-A | Whole 15 cm dan 27 cm masing-masing diarsir 1/3. Pilih semua kesimpulan benar: (A) bagian pada whole 27 cm lebih panjang; (B) bagian pada whole 15 cm lebih panjang; (C) hasilnya 5 cm dan 9 cm; (D) proporsi sama menjamin panjang absolut sama; (E) ukuran whole memengaruhi panjang bagian. | A, C, E |
+| RT-WHOLE-B | Pita A 18 cm dengan 2/3 diarsir; pita B 24 cm dengan 1/2 diarsir. Pilih hasil dan semua alasan benar: (A) kedua arsiran masing-masing 12 cm; (B) 18÷3×2=12 dan 24÷2=12; (C) panjang sama hanya mungkin jika proporsi sama; (D) proporsi berbeda dapat menghasilkan kuantitas absolut sama. | A, B, D |
+| RT-RULE-B | Dari 7/15 diperoleh 21/45. Pilih faktor dan semua bukti benar: (A) faktor 3; (B) faktor 2; (C) faktor 4; (D) 7×3=21; (E) 15×3=45; (F) 21/45 dibagi 3/3 kembali menjadi 7/15; (G) faktor pembilang dan penyebut boleh berbeda. | A, D, E, F |
+| CTX-03 | Dua panjang ditulis 7/12 m dan 21/36 m. Pilih satu kesimpulan: (A) panjang sama; (B) panjang berbeda; (C) tidak dapat dibandingkan. Pilih semua alasan benar: (D) 7/12×3/3=21/36; (E) pembilang dan penyebut dikali faktor sama; (F) kedua pecahan senilai; (G) 21/36 lebih besar karena angkanya lebih besar. | A, D, E, F |
+
+**Aturan penerimaan isian:** jawaban pecahan ekuivalen diterima hanya jika prompt tidak meminta bentuk paling sederhana/format tertentu; bila diminta bentuk paling sederhana, hasil harus memiliki FPB pembilang-penyebut 1; jawaban kuantitas harus mengikuti satuan yang diminta; spasi dan simbol boleh dinormalisasi tetapi nilai, unit, dan bentuk matematis tidak boleh diubah. RT-SIMP-A menerima rute langsung ÷4 atau bertahap ÷2 lalu ÷2, dengan hasil antara dan akhir tervalidasi.
+
+**Pemisahan prompt-kunci:** teks siswa hanya memuat stimulus, instruksi, dan opsi. Kunci, feedback benar, serta penjelasan solusi disimpan sebagai data penilaian tersembunyi dan baru boleh ditampilkan setelah respons dikunci. CP-02 tetap satu item dengan dua komponen scoring terpisah; UI boleh menampilkan dua layar berurutan tanpa menggabungkan key set.
 
 ## 11. Remediasi dan retest — spesifikasi konten
 
