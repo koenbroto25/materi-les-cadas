@@ -1209,19 +1209,19 @@ Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi ya
 
 ### 17.1 Acceptance dokumen
 
-- [ ] Audit matematika internal: seluruh prompt, kunci, operasi, dan transformasi yang tercantum diperiksa ulang; audit independen tetap pending.
-- [ ] Audit konstruk internal: Skill ID, prerequisite, evidence, gate, final, transfer, dan independensi dua bukti diperiksa ulang.
-- [ ] Audit flowchart internal: cabang respons valid, partial, blank, invalid, dan transisi pedagogis diperiksa; implementasi runtime tetap di LMS.
-- [ ] Matriks traceability 84/84 item lengkap untuk versi, source/session, skill/prerequisite, asset, format/scoring, cognitive level, error code, evidence criterion, timing mode, target_time_sec, core_enrichment, dan rubric_profile.
+- [x] Audit matematika internal penulis: prompt, kunci, operasi, transformasi, dan koreksi item diperiksa dalam audit internal v2.2; batas dan temuan yang belum diverifikasi pihak ketiga tetap dinyatakan.
+- [x] Audit konstruk internal penulis: Skill ID, prerequisite, evidence, gate, final, transfer, dan aturan dua bukti diperiksa terhadap spesifikasi aktif.
+- [x] Audit flowchart internal penulis: cabang respons valid, partial, blank, invalid, dan transisi pedagogis diperiksa pada tingkat spesifikasi; implementasi runtime tetap menjadi tanggung jawab LMS.
+- [x] Matriks traceability 84/84 item lengkap untuk versi, source/session, skill/prerequisite, asset, format/scoring, cognitive level, error code, evidence criterion, timing mode, target_time_sec, core_enrichment, dan rubric_profile.
 - [ ] Aset final V01–V10 belum diproduksi; spesifikasi visual tetap tersedia di blueprint. Pembuatan dan review aset dilakukan pada tahap produksi terpisah setelah persetujuan; bukan blocker acceptance dokumen.
 - [x] Re-audit independen fresh-room dikesampingkan atas instruksi eksplisit pemilik pada 2 Januari 2027. Verdict PASS yang dicatat adalah PASS audit internal penulis, bukan PASS independen. Review ahli Matematika bukan persyaratan.
-- [ ] Approval pemilik hanya setelah master-blueprint-mat.md dan blueprint bab melewati gerbang review independen serta seluruh temuan dinyatakan closed.
+- [ ] Approval pemilik SD-01: menunggu keputusan eksplisit pemilik atas dokumen v2.2. Waiver re-audit independen berlaku untuk SD-01 dan tidak mengubah status persetujuan Master Blueprint Matematika.
 
 **Bukan acceptance blocker repository materi:** pilot siswa, kalibrasi empiris, analytics, LMS runtime, integrasi HTML/H5P/xAPI, dan pengujian operasional. Semua itu adalah tahap downstream yang dilakukan/dicatat pada repository LMS atau tata kelola sekolah; tidak boleh digunakan untuk menahan kelengkapan dokumen konten.
 
 ### 17.2 Batas klaim
 
-Belum ada aset final, HTML, H5P, runtime, uji aksesibilitas, pilot siswa, kalibrasi, atau evaluasi efektivitas. Audit independen fresh-room terdahulu atas baseline `4cd86ba9565e009ab6850b62f3ef302fc4fde7c1` memberi verdict CHANGES REQUIRED (8 MAJOR, 8 MINOR, 11 OBSERVATION); verdict itu bukan verdict atas v2.2. Revisi penulis v2.2 telah menindaklanjuti AUD-01–AUD-14 sebagaimana dicatat pada §15.4I, tetapi penutupan temuan tetap memerlukan verifikasi independen. Audit internal/LLM tidak menggantikan re-audit independen fresh-room atau approval pemilik. Review ahli Matematika tidak diwajibkan.
+Belum ada aset final, HTML, H5P, runtime, uji aksesibilitas, pilot siswa, kalibrasi, atau evaluasi efektivitas. Audit independen fresh-room terdahulu atas baseline `4cd86ba9565e009ab6850b62f3ef302fc4fde7c1` memberi verdict CHANGES REQUIRED (8 MAJOR, 8 MINOR, 11 OBSERVATION); verdict itu bukan verdict atas v2.2. Revisi penulis v2.2 telah menindaklanjuti AUD-01–AUD-14 sebagaimana dicatat pada §15.4I. Atas instruksi pemilik, re-audit independen fresh-room untuk SD-01 v2.2 diwaive; karena itu penutupan temuan yang dinyatakan di sini adalah hasil audit internal penulis dan tidak boleh disebut verifikasi independen. Approval pemilik tetap diperlukan. Review ahli Matematika tidak diwajibkan.
 
 ### 17.3 Batas cakupan repository materi
 
@@ -1242,7 +1242,7 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 - Master Blueprint Matematika (master-blueprint-mat.md): DRAFT; masih menunggu review independen pihak ketiga sesuai project-rules.md §6.4 dan §7.2.
 - Blueprint Khusus Pecahan Senilai (Material ID SD-01) v2.2: **PASS — AUDIT INTERNAL PENULIS**. Atas instruksi pemilik tanggal 2 Januari 2027, re-audit independen fresh-room dilewati/diwaive. Ini bukan verdict independen; verdict PASS WITH CONDITIONS terdahulu tetap hanya berlaku pada versi yang disebut dalam provenance audit historis. Aset final belum diproduksi.
 - Untuk SD-01 v2.2, pemilik telah memilih melewati re-audit independen. Status PASS dibatasi pada audit internal penulis yang terdokumentasi; tidak menyatakan novelty atau seluruh kualitas item telah diverifikasi pihak ketiga. Temuan dan batas yang belum diuji tetap dicatat transparan.
-- Status progres, checklist internal, atau penutupan temuan oleh penulis bukan pengganti persetujuan pihak ketiga maupun persetujuan pemilik.
+- Status progres, checklist internal, dan PASS audit penulis bukan pengganti persetujuan pemilik. Untuk SD-01 v2.2, persetujuan pemilik adalah gerbang keputusan berikutnya; tidak ada lagi syarat re-audit independen untuk bab ini karena telah diwaive secara eksplisit. Persetujuan SD-01 tidak sekaligus mengesahkan Master Blueprint Matematika yang masih berstatus DRAFT.
 
 ## 18. Riwayat dan provenance rekonstruksi
 
