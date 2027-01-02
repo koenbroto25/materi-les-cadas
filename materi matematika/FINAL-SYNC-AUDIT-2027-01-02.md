@@ -167,3 +167,29 @@ Perubahan tekstual di atas **tidak** menutup approval Owner untuk Master Matemat
 ## 10. Addendum keputusan Owner — approval Master Matematika v2.0 (2 Januari 2027)
 
 Owner secara eksplisit menyatakan: **“Approval Master Matematika v2.0 = approved”.** Keputusan ini dicatat sebagai approval untuk `master-blueprint-mat.md` versi 2.0 saja. Dokumen master diperbarui untuk mencatat status APPROVED dan jejak keputusan tersebut. Approval ini tidak memperluas persetujuan ke blueprint bab, audit reference, materi, produksi aset/HTML/H5P, runtime/integrasi LMS, atau validasi empiris. Fresh-room independent review tetap berstatus terpisah sesuai bukti yang tersedia.
+
+## 11. Sinkronisasi seluruh 32 prompt audit Matematika — 2 Januari 2027
+
+Setelah Master Blueprint Matematika v2.0 disetujui Owner, dilakukan pemeriksaan terhadap 15 prompt SD dan 17 prompt SMP. Ditemukan bahwa sejumlah prompt masih menggunakan urutan/pemetaan sesi lama atau belum secara eksplisit memeriksa kontrak S02-B, evidence prasyarat, dan terminologi timing terbaru.
+
+### 11.1 Perbaikan yang diterapkan
+
+1. Dibuat `PROMPT-AUDIT-SYNC-ADDENDUM-2027-01-02.md` sebagai kontrak sinkronisasi bersama seluruh 32 prompt.
+2. Addendum menetapkan pemetaan urutan enam tahap ke orientasi Pahami, S00 diagnostik semua siswa, SP remediasi terarah, readiness PASS, S01 inti untuk semua siswa, S02-A presisi, S02-B wajib setelah presisi pada setiap bab, dan transfer.
+3. Addendum menyatukan aturan `GAP_CONFIRMED`/ `NEEDS_REVIEW`, bukti kosong/tidak cukup/bertentangan, probe alternatif, terminal setelah dua siklus dukungan, serta batas klaim timing dan enum.
+4. Seluruh 32 prompt diberi rujukan eksplisit ke addendum. Teks fokus matematika khusus setiap bab dipertahankan; rujukan tidak menyatakan prompt atau materi target telah diaudit ulang.
+
+### 11.2 Bukti commit
+
+- Addendum: `fcbf7f32fd7bfb83b679247ada014f4be172b50f`.
+- 15 prompt SD: `e4ee43726f971fe7f327363b09d950a8e0233d0a`, `d5752eed7fcc364b9392b50f75be15084cf21888`, `d700f875082bffe0498130d6f8dcd4564a553f4e`, `d1cf48e6a8437bd6af9387f1bae8d8b1268186cf`, `794ca5155d773e342e2bc84c9df03dff4183a74e`, `2a5930b70039f58efa1bc990ed56d5d5fcfeb1c8`, `f5e62b430f6f0403a7e70cec5874b85c9ed71712`, `db9071dfe38b8cb190e54e11a184bab644424d4d`, `42f503568b44218fd7fdea399fa3552744b87c90`, `4487dbff4a55855320a34b32df9f61c699ca79a3`, `7cf3e04220277f86c1194ac136f43a8066b5f381`, `5611926a5936bf65a889d9bf122da2af2d90bf15`, `1385e3a3ce0c68c46d6fde0f6fbd1bb7e005cd0d`, `ccac9b626c5ae005c82360e8a0586165612f159e`, `d8a2bb9cc800013fe95d0d5698539140f13569e3`.
+- 17 prompt SMP: `823ebba5c869475763557e8b6ca0ac6eb0139268`, `d984d37e9d0a0e74227eb4216cbbb36842e5333e`, `ec33e29ecc1c33f42e82bcbfaf6cd0ae7408056d`, `afb6039fc4dfce9728b41baf01a6e46b3653cf82`, `46ec4ad26a892c5c6ea25b7f1ceb6ff683a9a00d`, `e8e2c0423202e685581b99cbc742c7a1b44d1b81`, `535a71403b2ad2570c507423240fb94d3cb8199b`, `25ce60115c0540259de6932fca20c02326d6ad8d`, `aad2675f958c77670b9dc2d88df8535769e3c7af`, `ae2165bfcd94d9b33764c9e27025e83dbda7284a`, `c3ea9fe90c8f3ec87cba8666845295a18d36c706`, `27b0e7f349ad8c9de6f90722332234af55b41517`, `7c27f0e79186eda53d5e98db7200cb30073e7c22`, `ed8416caa4c8e436ecfd90b207714565cc8b2656`, `3e60ce4bf2b81dd63358ef886544d3dee735dcb9`, `0c6b91acf6b48d1b07d9e7fbfa72ca389ec5e8f0`, `9f2467c93b7f779654c1870b6cd10180fa5270da`.
+- Register update: `1637fee698a24c6944c54ac2643ef7849afd64bd`.
+
+### 11.3 Batas status dan jalur produksi
+
+- **Prompt sync:** 32/32 telah diberi rujukan ke addendum; ini menutup sinkronisasi rujukan prompt, bukan pelaksanaan ulang 32 audit.
+- **Materi final:** 15 SD dan 17 SMP sudah memiliki riwayat audit/desain sebelumnya dengan tingkat bukti berbeda. Status desain yang tercatat tidak otomatis membuktikan penerapan penuh kontrak baru, strict key-blinded review, atau production acceptance.
+- **SMP cross-audit:** tetap `NOT CLOSED / NOT PASS` sampai P0-SCR-10, P0-SCR-11, worksheet key-hidden 385 item, dan bukti §23.2 dipenuhi.
+- **Pembuatan materi baru:** dapat dimulai menggunakan Master Matematika v2.0 dan addendum sebagai standar authoring aktif. Materi baru tetap harus melewati audit bab dan acceptance yang berlaku; pekerjaan closure historis berjalan terpisah dan tidak boleh dianggap selesai.
+- **Approval lain:** Master Universal v2.9 dan Audit Universal v1.6 belum dinyatakan approved dalam addendum ini. Approval Master Matematika v2.0 tetap terbatas pada versi tersebut.
