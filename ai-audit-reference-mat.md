@@ -343,7 +343,7 @@ Status PASS audit desain tidak berarti:
 
 Audit ulang diperlukan setelah perubahan substantif pada kompetensi, prasyarat, routing, Three-Step, soal/kunci, PASS gate, quick strategy, transfer, mastery, atau kontrak event.
 
-## 15. Klarifikasi audit lintas bab pasca-audit independen — 1 Januari 2027
+## 16. Klarifikasi audit lintas bab pasca-audit independen — 1 Januari 2027
 
 ### 15.1 Jumlah artefak dan item
 
@@ -369,12 +369,12 @@ Auditor harus memeriksa pemisahan prerequisite evidence dari core mastery eviden
 
 Audit AI dapat dilakukan sebelum approval sebagai quality gate. Audit AI bukan approval pemilik, review guru/ahli, verifikasi sumber yang belum diakses, uji runtime, uji aksesibilitas, atau uji murid. Semua status tersebut harus dilaporkan terpisah.
 
-## 16. Batas domain
+## 17. Batas domain
 
 Dokumen ini khusus Matematika. Jangan menyalin teknik Three-Step, Question Detective, empat status kesiapan Matematika, atau rubrik operasi ke blueprint mata pelajaran lain. Mata pelajaran lain menggunakan metode domain masing-masing dan tetap tunduk pada standar universal Les Cadas.
 
 
-## 17. Gate K — TKA, klasifikasi item, dan timing
+## 18. Gate K — TKA, klasifikasi item, dan timing
 
 Gunakan `acuan-tka-mat.md`. Auditor wajib memeriksa tahun/jenjang profil dan sumber resmi yang dipakai.
 
@@ -394,7 +394,7 @@ Gunakan `acuan-tka-mat.md`. Auditor wajib memeriksa tahun/jenjang profil dan sum
 BLOCKER bila jumlah soal/durasi diklaim resmi tanpa sumber dan tahun yang cocok. MAJOR bila cognitive level dan difficulty dicampur atau waktu aktual menjadi satu-satunya penentu mastery.
 
 
-## 18. Gate L — pemeriksaan kemunculan TKA, bentuk soal, stimulus, dan aset
+## 19. Gate L — pemeriksaan kemunculan TKA, bentuk soal, stimulus, dan aset
 
 Auditor wajib menjawab pertanyaan substantif berikut untuk setiap bab, bukan sekadar memeriksa keberadaan kolom:
 
@@ -423,7 +423,7 @@ BLOCKER bila blueprint mengabaikan stimulus penting yang menjadi bagian konstruk
 
 ---
 
-## 19. Persyaratan audit khusus Blueprint Pecahan Senilai v1.0
+## 20. Persyaratan audit khusus Blueprint Pecahan Senilai v1.0
 
 Dokumen blueprint bab v1.0 adalah satu-satunya spesifikasi aktif. Jangan menggunakan versi historis v0.9 atau bagian lama sebagai sumber aturan. Auditor wajib menguji hal berikut secara langsung terhadap dokumen v1.0:
 
@@ -443,7 +443,7 @@ Dokumen blueprint bab v1.0 adalah satu-satunya spesifikasi aktif. Jangan menggun
 Temuan pada v0.9 tidak boleh dianggap CLOSED hanya karena tabel register atau riwayat revisi menyatakan telah ditangani. Setiap closure memerlukan bukti aktual dari konten dan/atau uji yang sesuai.
 
 
-## 20. Ketentuan TKA content scope dan presisi timing per item
+## 21. Ketentuan TKA content scope dan presisi timing per item
 
 1. Materi SD dikembangkan untuk persiapan TKA dengan target siswa kelas 6 SD. Struktur materi tetap berdasarkan kompetensi TKA, bukan urutan les reguler kelas 1–6.
 2. Penjelasan harus ringkas, jelas, sesuai bahasa siswa, dan langsung dapat diterapkan pada latihan soal.
@@ -455,7 +455,7 @@ Temuan pada v0.9 tidak boleh dianggap CLOSED hanya karena tabel register atau ri
 8. General/master blueprint telah owner-approved. Blueprint Matematika khusus belum diajukan kepada owner; tunggu semua temuan third-party review diperbaiki, diverifikasi, dan dinyatakan approved sebelum meminta owner review.
 ---
 
-## 21. Protokol audit presisi lintas blueprint Matematika
+## 22. Protokol audit presisi lintas blueprint Matematika
 
 Bagian ini berlaku untuk audit master blueprint dan blueprint bab Matematika berikutnya. Gunakan bersama project-rules.md, MATHEMATICS_CONTENT_SCOPE.md, master-blueprint-mat.md, acuan-tka-mat.md, dan standar audit universal. Bagian ini memperjelas cara memeriksa bukti dan batas kewenangan; tidak mengganti keputusan pemilik atau menambahkan kewajiban LMS ke repository materi.
 
@@ -636,7 +636,7 @@ Temuan MAJOR/CRITICAL jika item wajib mengukur operasi atau konsep baru yang tid
 
 
 
-## 22. Kontrol acceptance hasil proses SD-01 v2.2
+## 23. Kontrol acceptance hasil proses SD-01 v2.2
 
 Bagian ini mengoperasionalkan pelajaran dari audit dan revisi internal SD-01 Pecahan Senilai v2.2. Kriteria ini wajib digunakan pada audit Matematika berikutnya. Kriteria tidak mengubah isi blueprint yang telah disetujui tanpa proses perubahan tersendiri.
 
@@ -754,7 +754,7 @@ Sebelum menutup audit blueprint Matematika, auditor harus memastikan:
 - [ ] approval desain dipisahkan dari otorisasi produksi, QA, runtime, dan validasi empiris;
 - [ ] residual risk dan pekerjaan downstream tetap terlihat.
 
-## 23. Change log
+## 24. Change log
 
 - **v1.5 — 2 Januari 2027:** menghapus review ahli Matematika sebagai persyaratan acceptance/closure; membedakan re-audit independen fresh-room dan approval pemilik dari review ahli; memperjelas bahwa pilot, kalibrasi, runtime, aksesibilitas, dan produksi aset merupakan pemeriksaan/tahap terpisah dan tidak otomatis menjadi blocker kelengkapan dokumen; mengganti status `PENDING_EXPERT_REVIEW` menjadi `NOT_INDEPENDENTLY_REVIEWED`.
 - **v1.6 — 2 Januari 2027:** menyelaraskan checklist audit SP2 dengan kontrak SD-01 terkini: faktor/pembagi 2–5, prompt dan evidence Cycle A/B, serta pengecekan silang prompt–kunci–rubrik–traceability; review ahli tetap bukan gerbang acceptance.
