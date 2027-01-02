@@ -253,7 +253,7 @@ Semua butir adalah **simulasi Les Cadas**, bukan soal resmi TKA.
 | Pengurangan | Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa. | — | Bilangan negatif belum di Fase C | Hasil pengurangan inti selalu positif; termasuk pengurangan dari 1 | Selisih yang tetap positif dengan penyebut besar | Domain pecahan positif sesuai jenjang |
 | Jumlah operasi berurutan | Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa. | — | Soal cerita Fase C satu-dua langkah | Maksimum dua operasi berurutan pada satu soal konteks | Tiga operasi | Sesuai pola contoh resmi operasi gabungan; keputusan desain |
 | Representasi/stimulus | Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa. | Kerangka menyebut proses berpikir dan konteks matematika/keseharian | CP menekankan representasi berganda | Simbol, pita/garis bilangan, konteks panjang/massa/volume | Stimulus visual berpikir dua arah | Variasi representasi mendukung tiga level kognitif |
-| Target waktu per butir | Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa. | — | — | Tidak dipakai sebagai standar pada naskah ini | — | Angka 1/1,5/2/2,5 menit pada dokumen induk berstatus hipotesis simulasi internal, bukan standar resmi |
+| Target waktu per butir | Tidak ditetapkan secara eksplisit dalam sumber resmi yang diperiksa. | — | — | Tidak dipakai sebagai standar pada naskah ini | — | Benchmark item 1/1,5/2 menit adalah target editorial internal awal, bukan standar resmi TKA; 2,5 menit adalah rata-rata agregat profil TKA 2026 (75 menit/30 butir), bukan target atau batas per item. |
 
 ## 12. Kisi-kisi mini
 | Indikator | Stimulus | Bentuk respons yang cocok | Level kognitif (alasan) |
