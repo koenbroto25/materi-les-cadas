@@ -849,7 +849,7 @@ Terdapat 84 item dengan ID unik: 81 item `item_version = 1.5` dan tiga item yang
 | CP-05 | 2.0 | S01 §8.2 | EQUIV-NUMBERLINE / N/A—core | SD01-V06 | PGK MCMA; AUTO_KEY | APPLYING | ERR-NUMBERLINE | 5/14 dan 10/28 di titik sama | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-NUMBERLINE |
 | CP-06 | 2.0 | S01 §8.2 | SIMPLIFY / N/A—core | SD01-V07 | PGK MCMA; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | Murid berhenti pada 8/10 setelah membagi 16/20 dengan 2; tunjukkan bahwa 8/10 masih dapat dibagi 2 dan perbaiki menjadi 4/5 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
 | CP-07 | 2.0 | S01 §8.2 | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | 5/13≠10/25; koreksi 10/26 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
-| CP-08 | 1.5 | S01 §8.2 | TKA-MODEL / N/A—core | none | konteks + alasan; RUBRIC_REVIEW | APPLYING | ERR-MODEL | 6/9=2/3; bagi pembilang dan penyebut dengan 3 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL |
+| CP-08 | 2.0 | S01 §8.2 | TKA-MODEL / N/A—core | none | PGK MCMA; AUTO_KEY | APPLYING | ERR-MODEL | 6/9=2/3; 6 adalah bagian, 9 keseluruhan; pembilang dan penyebut dibagi 3 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL |
 | CP-09 | 2.0 | S01 §8.2 | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | 5/6=15/18; faktor ×3 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
 | GATE-01A | 2.0 | S01 §9.1 | EQUIV-VISUAL / N/A—core | SD01-V02-GATE01A | visual model + PGK MCMA; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | 6/15=2/5 (pengelompokan 3→1) dan alasan nilai/whole | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-VISUAL |
 | GATE-01B | 2.0 | S01 §9.1 | EQUIV-RULE / N/A—core | none | PGK MCMA; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 7/12=28/48; faktor ×4 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
@@ -1039,7 +1039,7 @@ Pemeriksaan historis dilakukan terhadap isi blueprint, materi final bab, standar
 
 **Pemeriksaan struktural yang dijalankan:**
 - 84 baris item; 84 Item ID unik; tidak ada baris dengan jumlah kolom yang tidak sesuai.
-- Seluruh 84 baris memakai `target_time_sec=NOT_CALIBRATED` dan klasifikasi `PREREQUISITE` atau `CORE`; distribusi item_version v2.0 adalah 29 × 1.5 dan 55 × 2.0.
+- Seluruh 84 baris memakai `target_time_sec=NOT_CALIBRATED` dan klasifikasi `PREREQUISITE` atau `CORE`; distribusi item_version v2.0 adalah 28 × 1.5 dan 56 × 2.0.
 - Seluruh 84 baris memiliki rubric profile; seluruh profile tunggal terdefinisi pada §10.3. Profile gabungan `R-MEANING + R-VISUAL` kini memiliki aturan penerapan eksplisit.
 - Inventaris V01–V10 tetap berupa spesifikasi aset, bukan bukti file final. Tiga SVG lama tidak dipakai dan tetap dihapus.
 - Revisi internal menemukan dan memperbaiki metadata versi item/rubrik yang tertinggal di §15.1 serta ketidaksesuaian varian visual CP-02B antara tabel inventaris dan spesifikasi subvarian.
@@ -1109,7 +1109,7 @@ Revisi v2.0 mengubah format bukti alasan pada jalur mandiri. Item yang meminta p
 | Prerequisite/SP/retest/transfer | Prompt alasan pada PRE-01B/02B, SP1 whole/meaning, SP2-TEACH-M01, RT, dan CTX diselaraskan dengan aturan MCMA/bank opsi. | AUTHOR-FIXED; audit item-level independen pending |
 | §15.3 | 84 Item ID unik; item yang ditandai PGK MCMA dinaikkan ke item_version 2.0; item prosedural yang tidak berubah mempertahankan versi sebelumnya. | INTERNAL STRUCTURAL CHECK |
 
-**Hasil pemeriksaan statis penulis:** 84 baris item teridentifikasi pada matriks §15.3; 84 Item ID unik; tidak ada duplikasi ID. Item yang menggunakan PGK MCMA telah diberi item_version 2.0. Item yang hanya menguji jawaban numerik/prosedur tanpa meminta alasan tetap memakai format isian/PG dan tidak dipaksa menjadi MCMA. Kunci aritmetika yang direvisi pada prompt S-FINAL, S02, CP, dan GATE diperiksa ulang terhadap operasi yang ditampilkan.
+**Hasil pemeriksaan statis penulis:** 84 baris item teridentifikasi pada matriks §15.3; 84 Item ID unik; tidak ada duplikasi ID. Sebanyak 56 item yang menggunakan PGK MCMA telah diberi item_version 2.0, sedangkan 28 item prosedural tetap 1.5. Item yang hanya menguji jawaban numerik/prosedur tanpa meminta alasan tetap memakai format isian/PG dan tidak dipaksa menjadi MCMA. Kunci aritmetika yang direvisi pada prompt S-FINAL, S02, CP, dan GATE diperiksa ulang terhadap operasi yang ditampilkan.
 
 **Batas verifikasi:** pemeriksaan ini adalah pemeriksaan internal penulis terhadap perubahan v2.0, bukan fresh-room re-audit independen. Sebelum approval, auditor independen tetap harus memeriksa 84 prompt lengkap, opsi, exact-set key, distractor, rubric profile, item_version, novelty, visual dependency, dan konsistensi antarbagian. Jangan mengklaim approval atau final readiness sampai re-audit independen selesai dan pemilik memberi keputusan. Review ahli Matematika, pilot siswa, produksi aset, dan runtime LMS bukan blocker acceptance dokumen blueprint.
 
