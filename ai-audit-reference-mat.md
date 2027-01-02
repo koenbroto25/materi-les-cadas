@@ -121,7 +121,8 @@ Pastikan S00 wajib untuk semua murid, berupa tepat satu HTML mandiri khusus diag
 | SP1 | Materi penguatan prasyarat konseptual/notasi yang dipicu oleh gap terverifikasi; format, jumlah contoh/latihan/retest, dan cakupan ditetapkan blueprint bab | Gap konseptual tidak ditargetkan atau materi/latihan yang diperlukan tidak tersedia |
 | SP2 | Materi penguatan prasyarat prosedural/operasi yang dipicu oleh gap terverifikasi; format, jumlah contoh/latihan/retest, dan cakupan ditetapkan blueprint bab | Gap prosedural tidak ditargetkan atau prosedur dituntut tanpa pengajaran yang memadai |
 | S01 | Satu pengalaman belajar inti yang wajib; dapat berupa HTML utuh atau video dengan H5P Interactive Video sesuai blueprint bab; Three-Step dan Gerbang PASS readiness ditempatkan sesuai urutan induk; validasi penguasaan dasar dilakukan setelah latihan Three-Step dan sebelum strategi cepat | S01 tidak memuat pengalaman inti/latihan terbimbing yang memadai, atau urutan tahap bertentangan dengan blueprint bab |
-| S02 | Paket latihan mandiri wajib tersedia di repository dengan item, skill, prompt, kunci/rubrik, feedback, timing, dan aset; LMS menentukan apakah/kapan ditampilkan | Konten S02 tidak dibuat atau item tidak memiliki kontrak lengkap |
+| S02-A | Paket latihan mandiri wajib untuk presisi teknik/proses dan jawaban; fase A1–A5, item baru, evidence per Skill ID, dan validasi presisi | S02-A tidak membuktikan presisi teknik/proses dan jawaban secara bersamaan, atau memakai kecepatan sebagai syarat lulus |
+| S02-B | Paket latihan kecepatan/manajemen waktu; hanya terbuka setelah S02-A lulus; presisi dipantau sebagai guardrail dan penurunan memicu pengembalian ke S02-A | S02-B terbuka sebelum S02-A lulus, tidak memantau presisi, atau tidak memiliki aturan pengembalian/validasi ulang |
 | S-FINAL | Asesmen tersendiri, cakupan skill dan transfer terpetakan | Tidak ada aturan exit/transfer |
 | S-REMED/S-RETEST | Gap/error-to-skill, aktivitas spesifik, item paralel, histori attempt, batas retry/fallback | Remediasi generik, item retest identik, atau loop tak berujung |
 
@@ -271,7 +272,7 @@ Cocokkan seluruh diagram dengan tabel, manifest, dan ID.
 
 Implementasi event, offline, network retry, resume, duplicate submit, authorization, H5P/xAPI, dan runtime merupakan audit repository LMS. Auditor materi hanya boleh mencatat kebutuhan integrasi konten yang relevan, tanpa meminta spesifikasi teknis tersebut ditambahkan ke repository ini.
 
-## 12. Gate J — 12 komponen blueprint Matematika
+## 12. Gate J — 14 komponen blueprint Matematika
 
 Berikan hasil PASS/FAIL/NOT VERIFIED untuk tiap komponen:
 
@@ -372,7 +373,7 @@ Auditor harus memeriksa pemisahan prerequisite evidence dari core mastery eviden
 
 ### 16.5 Status audit dan batas klaim
 
-Audit AI dapat dilakukan sebelum approval sebagai quality gate. Audit AI bukan approval pemilik, review guru/ahli, verifikasi sumber yang belum diakses, uji runtime, uji aksesibilitas, atau uji murid. Semua status tersebut harus dilaporkan terpisah.
+Audit AI internal yang menghasilkan verdict acceptance blueprint dilakukan setelah approval pemilik sesuai `master-blueprint.md` §1.2. Pemeriksaan AI sebelum approval hanya konsultasi/quality feedback, bukan audit acceptance formal. Audit AI bukan approval pemilik, review guru/ahli, verifikasi sumber yang belum diakses, uji runtime, uji aksesibilitas, atau uji murid. Semua status tersebut harus dilaporkan terpisah.
 
 ## 17. Batas domain
 
@@ -761,11 +762,11 @@ Sebelum menutup audit blueprint Matematika, auditor harus memastikan:
 - [ ] approval desain dipisahkan dari otorisasi produksi, QA, runtime, dan validasi empiris;
 - [ ] residual risk dan pekerjaan downstream tetap terlihat.
 
-## 23. Gate M — pemisahan S02-A presisi dan S02-B performa waktu
+## 24. Gate M — pemisahan S02-A presisi dan S02-B performa waktu
 
 Gate ini wajib digunakan untuk mengaudit `master-blueprint-mat.md` dan setiap blueprint bab Matematika yang menerapkan S02. Auditor tidak boleh menyamakan presisi teknik/jawaban dengan kecepatan.
 
-### 23.1 S02-A — penguasaan presisi teknik dan jawaban
+### 24.1 S02-A — penguasaan presisi teknik dan jawaban
 
 Periksa apakah S02-A dibagi menjadi fase latihan yang mempunyai tujuan, Skill ID, item, feedback, evidence, dan kondisi selesai yang dapat diperiksa:
 
@@ -779,7 +780,7 @@ Periksa apakah S02-A dibagi menjadi fase latihan yang mempunyai tujuan, Skill ID
 - [ ] Siswa yang belum memenuhi kriteria diarahkan ke fase remediasi yang sesuai dengan Skill ID/error code, kemudian menjalani validasi ulang menggunakan item paralel.
 - [ ] Bukti untuk keputusan presisi mencukupi dan independen sesuai lantai bukti §18.3; item validasi bukan salinan contoh/checkpoint.
 
-### 23.2 S02-B — peningkatan kecepatan dan manajemen waktu
+### 24.2 S02-B — peningkatan kecepatan dan manajemen waktu
 
 Periksa apakah S02-B hanya dibuka setelah gerbang presisi S02-A lulus dan memiliki progresi yang jelas:
 
@@ -792,7 +793,7 @@ Periksa apakah S02-B hanya dibuka setelah gerbang presisi S02-A lulus dan memili
 - [ ] Target waktu per item mengikuti status kalibrasi; rata-rata waktu paket TKA tidak diubah menjadi hard limit per item.
 - [ ] Jumlah item, paket, dan pengulangan ditentukan per Skill ID/blueprint bab; jangan mengunci jumlah universal tanpa dasar.
 
-### 23.3 Pengembalian dari S02-B ke S02-A
+### 24.3 Pengembalian dari S02-B ke S02-A
 
 - [ ] Blueprint menetapkan kondisi terukur yang menunjukkan presisi teknik/proses atau jawaban turun di bawah kriteria S02-A.
 - [ ] Saat presisi turun, progresi timed dihentikan dan siswa dikembalikan ke fase S02-A yang relevan berdasarkan Skill ID/error code.
@@ -802,7 +803,7 @@ Periksa apakah S02-B hanya dibuka setelah gerbang presisi S02-A lulus dan memili
 
 **Temuan MAJOR** bila S02-A dan S02-B masih mencampur sasaran presisi dan waktu, fase latihan tidak menghasilkan evidence yang dapat diverifikasi, atau aturan kembali tidak tersedia. **BLOCKER/CRITICAL** bila desain memaksa siswa mengejar waktu sebelum presisi terbukti sehingga berisiko mengukuhkan prosedur/jawaban yang salah, atau menganggap hasil cepat yang salah sebagai mastery. Tingkat severity akhir mengikuti dampak aktual pada blueprint yang diaudit.
 
-## 24. Change log
+## 25. Change log
 
 - **v1.5 — 2 Januari 2027:** menghapus review ahli Matematika sebagai persyaratan acceptance/closure; membedakan re-audit independen fresh-room dan approval pemilik dari review ahli; memperjelas bahwa pilot, kalibrasi, runtime, aksesibilitas, dan produksi aset merupakan pemeriksaan/tahap terpisah dan tidak otomatis menjadi blocker kelengkapan dokumen; mengganti status `PENDING_EXPERT_REVIEW` menjadi `NOT_INDEPENDENTLY_REVIEWED`.
 - **v1.6 — 2 Januari 2027:** menyelaraskan checklist audit SP2 dengan kontrak SD-01 terkini: faktor/pembagi 2–5, prompt dan evidence Cycle A/B, serta pengecekan silang prompt–kunci–rubrik–traceability; review ahli tetap bukan gerbang acceptance.
