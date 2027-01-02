@@ -1,7 +1,7 @@
 # MASTER BLUEPRINT MATEMATIKA — LES CADAS
 
-- **Status:** APPROVED — versi 1.9 disetujui Owner pada 2 Januari 2027. Approval historis v1.5 tetap dicatat sebagai persetujuan untuk versi tersebut; approval v1.9 adalah keputusan baru yang berlaku untuk versi 1.9. Status review independen dan verifikasi audit tetap dicatat terpisah. Approval ini tidak dengan sendirinya membuka otorisasi produksi artefak.
-- **Versi:** 1.9
+- **Status:** REVISED — versi 2.0; perubahan operasional tentang latihan berbasis waktu dan relasi TKA–ujian sekolah dicatat sebagai revisi baru, menunggu approval Owner. Approval v1.9 tetap berlaku hanya untuk versi 1.9; tidak diwariskan otomatis. Status review independen dan verifikasi audit tetap terpisah. Revisi ini tidak membuka otorisasi produksi artefak.
+- **Versi:** 2.0
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** seluruh jenjang, fase, bab, dan paket Matematika Les Cadas.
 - **Dokumen induk universal:** `master-blueprint.md`.
@@ -434,7 +434,9 @@ Untuk setiap jenis stimulus yang relevan, blueprint wajib menyertakan sekurang-k
 
 ### 13.4 Kompetensi performa berbatas waktu dan target waktu latihan
 
-Kemampuan menyelesaikan soal secara efisien dalam batas waktu merupakan kompetensi performa yang perlu dikembangkan secara bertahap, bukan sekadar efek dari memasang timer. Setiap blueprint bab wajib menilai relevansinya terhadap tujuan bab/paket dan, bila relevan, memetakan bukti kemampuan berikut:
+Kemampuan menyelesaikan soal secara efisien dalam batas waktu merupakan kompetensi yang sengaja dilatih melalui **kerangka penyusunan latihan soal Matematika berbasis waktu**. TKA menjadi model acuan utama Les Cadas untuk merancang latihan ini dan ujian sekolah Matematika. Karena S02-B wajib tersedia pada semua bab Matematika, setiap blueprint bab wajib menyusun latihan waktu yang sesuai dengan skill dan tingkat kesulitan bab; bentuk serta intensitas timer mengikuti tahap kesiapan siswa, bukan dipasang seragam pada semua aktivitas.
+
+Kerangka ini bukan hanya untuk simulasi ujian penuh. Ia mengatur pemilihan item, benchmark waktu, urutan latihan, pencatatan presisi dan waktu, serta latihan pengelolaan waktu paket. Setiap blueprint bab wajib memetakan bukti kemampuan berikut:
 
 1. **Kelancaran akurat:** menjalankan prosedur yang telah dikuasai dengan benar dan konsisten.
 2. **Efisiensi strategi:** memilih strategi dasar atau strategi cepat yang sahih sesuai struktur soal tanpa mengorbankan ketepatan.
@@ -465,7 +467,7 @@ Aturan penggunaan:
 9. cognitive_level Knowing/Applying/Reasoning tidak boleh dipakai untuk menetapkan difficulty atau target waktu secara otomatis.
 10. Target 60/90/120 adalah benchmark internal awal, bukan ketentuan resmi TKA dan bukan nilai universal lintas item. Kalibrasi memerlukan data uji coba yang representatif; jangan mengklaim standar waktu siswa hanya dari target editorial penyusun.
 
-Jika blueprint memakai profil TKA tertentu, gunakan durasi/jumlah item hanya sesuai profil tahun dan jenjang yang terverifikasi dalam `acuan-tka-mat.md`. Data historis TKA tidak otomatis menjadi target individual atau batas waktu per item. Rata-rata aritmetis durasi paket dibagi jumlah item hanya boleh dijelaskan sebagai rata-rata agregat, bukan alokasi wajib seragam.
+TKA adalah model acuan desain latihan waktu dan ujian sekolah Matematika Les Cadas. Gunakan profil tahun/jenjang yang terverifikasi dalam acuan-tka-mat.md. Profil TKA 2026 (75 menit/30 butir) menghasilkan ritme rata-rata agregat 2,5 menit per butir; angka ini menjadi orientasi pacing paket, bukan batas atau jatah seragam tiap item. Benchmark editorial 60/90/120 detik berfungsi untuk merancang latihan item Easy/Medium/Hard, bukan ketentuan resmi TKA. Waktu aktual siswa harus dievaluasi bersama akurasi dan presisi. Jangan menyamakan ketiga lapisan tersebut.
 
 ### 13.5 Standar soal TKA-like dalam latihan dan ujian akhir bab
 
@@ -570,6 +572,7 @@ Blueprint belum siap diajukan approval bila:
 
 ### 16.1 Riwayat versi
 
+- **v2.0 — 2 Januari 2027:** menegaskan bahwa Master Blueprint Matematika adalah kerangka untuk menyusun latihan soal berbasis waktu, bukan hanya panduan simulasi ujian; menetapkan TKA sebagai model acuan utama latihan waktu dan rancangan ujian sekolah Matematika Les Cadas; membedakan ritme paket agregat 2,5 menit dari benchmark editorial per item 60/90/120 detik dan waktu aktual siswa; memperjelas S02-B wajib untuk seluruh bab Matematika. Status revisi menunggu approval Owner dan review audit terpisah.
 - **v1.9 — 2 Januari 2027:** menyelaraskan kontrak S01 dengan Full HTML inti universal pada §1 dan §10.1; video/H5P hanya komponen internal, bukan alternatif artefak S01. Memperbaiki jumlah kartu spesifikasi menjadi 14; memperjelas landasan Three-Step dan disambiguasi Gerbang PASS; menambahkan standar mutu distraktor PG. Commit perubahan: `752a31148e2dee457630c2ee00cf76de042952cc`.
 - **Catatan baseline riwayat:** riwayat versi yang dapat diverifikasi dalam repository dimulai pada v1.4; entri v1.0–v1.3 tidak tersedia dan tidak direkonstruksi tanpa bukti.
 - **Jejak approval:** Owner mengonfirmasi **Master Matematika v1.5 APPROVED** sebagai jejak historis khusus versi v1.5. Selanjutnya, Owner memberikan persetujuan baru untuk **versi 1.9 pada 2 Januari 2027**. Persetujuan v1.5 tidak diwariskan otomatis ke v1.6–v1.8; v1.9 berstatus APPROVED berdasarkan keputusan Owner yang terpisah.
