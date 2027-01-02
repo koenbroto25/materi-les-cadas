@@ -1,7 +1,7 @@
 # MASTER BLUEPRINT MATEMATIKA — LES CADAS
 
 - **Status:** OWNER-APPROVED DESIGN STANDARD — v1.8; approval pemilik berlaku untuk standar desain Matematika v1.5. Revisi v1.6–v1.8 memperjelas kompetensi performa berbatas waktu, menetapkan S02-A sebagai jalur penguasaan presisi teknik dan jawaban melalui fase latihan bertahap, serta menetapkan S02-B khusus peningkatan kecepatan/manajemen waktu setelah presisi S02-A terbukti. Perubahan revisi v1.6–v1.8 tetap memerlukan review/re-audit sebelum dinyatakan terverifikasi independen. Tidak membuka produksi artefak.
-- **Versi:** 1.8
+- **Versi:** 1.9
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** seluruh jenjang, fase, bab, dan paket Matematika Les Cadas.
 - **Dokumen induk universal:** `master-blueprint.md`.
@@ -275,6 +275,8 @@ Setiap butir wajib punya Item ID, Skill ID, kunci, solusi, rubrik/scoring rule, 
 ### 9.3 Format respons dan penilaian otomatis
 
 Untuk pembelajaran mandiri tanpa guru, respons wajib yang menjadi dasar gate/mastery harus dapat dinilai otomatis secara deterministik. Gunakan format yang sesuai konstruk, misalnya PG, PGK MCMA, atau PGK kategori. Respons uraian bebas hanya digunakan sebagai aktivitas yang dinilai guru saat pengajaran langsung; jangan jadikan uraian bebas sebagai satu-satunya bukti wajib untuk membuka gate mandiri.
+
+Untuk PG satu jawaban benar, setiap distraktor wajib salah secara deterministik, tidak ambigu atau tumpang tindih dengan kunci/opsi lain, dan masuk akal sebagai pilihan siswa. Jika digunakan untuk diagnosis, petakan ke miskonsepsi atau pola kesalahan yang dapat dijelaskan; jangan gunakan opsi jebakan berbasis tafsir bahasa.
 
 Untuk setiap item MCMA:
 - prompt secara eksplisit menyatakan bahwa satu atau lebih opsi dapat benar;
