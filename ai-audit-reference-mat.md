@@ -243,6 +243,8 @@ CRITICAL jika shortcut diajarkan sebelum kompetensi dasar atau dipresentasikan s
 Periksa:
 - [ ] Final test memetakan semua skill target.
 - [ ] Item ID unik; kunci dan solusi diverifikasi terpisah dari penyusun melalui penyelesaian ulang independen oleh pemeriksa kedua yang kompeten atau pemeriksaan komputasional yang dapat direproduksi; metode, versi item, tanggal, hasil, dan disposition dicatat.
+- [ ] PG satu jawaban benar: setiap distraktor salah secara deterministik, tidak ambigu/tumpang tindih dengan kunci atau opsi lain, dan masuk akal; bila diagnostik, pemetaan miskonsepsi/error dapat dijelaskan.
+- [ ] PGK MCMA: instruksi multi-select eksplisit; exact-set key terikat ke versi dan urutan opsi; aturan exact-set/parsial dinyatakan; setiap opsi diperiksa terhadap stimulus; perubahan opsi/prompt memicu revalidasi key, scoring, feedback, dan traceability.
 - [ ] PGK kategori memiliki scoring rule eksplisit per item (all-or-nothing atau per pernyataan) dan error/evidence per pernyataan bila digunakan untuk diagnosis; jangan mengklaim skema internal sebagai aturan resmi TKA tanpa sumber normatif.
 - [ ] Bukti proses pada gate mandiri dapat dinilai otomatis secara deterministik; uraian bebas tidak menjadi satu-satunya bukti wajib tanpa guru penilai.
 - [ ] Bukti DITANYAKAN/DIKETAHUI/RELATION yang dihasilkan Question Detective dipetakan ke satu lokasi rubrik utama dan tidak dinilai ulang sebagai bukti terpisah pada SIAPKAN.
