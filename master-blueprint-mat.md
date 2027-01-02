@@ -430,7 +430,7 @@ Gunakan target editorial per item berikut sebagai parameter awal internal:
 | Not calibrated | Tidak ditetapkan |
 
 Aturan penggunaan:
-1. Difficulty dan target waktu adalah field terpisah. Untuk item yang belum memiliki dasar target memadai, gunakan status `NOT_CALIBRATED` dan jangan menetapkan target numerik.
+1. Difficulty dan target waktu adalah field terpisah. Untuk item yang belum memiliki dasar target memadai, gunakan status `not_calibrated` dan jangan menetapkan target numerik.
 2. Target berlaku untuk latihan kelancaran/performance practice dan perencanaan paket, bukan untuk memutus siswa saat belajar konsep.
 3. Pada concept learning, worked example, remediasi, dan latihan yang sedang membangun strategi, siswa diberi waktu memadai/tanpa timer paksa.
 4. Pada timed practice, target ditampilkan sebagai benchmark/indikator, bukan auto-fail. Definisi pengukuran active/elapsed merupakan detail instrumentasi LMS; blueprint konten hanya menjelaskan tujuan timing dan kondisi aktivitas.
