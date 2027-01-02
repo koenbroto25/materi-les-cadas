@@ -1,7 +1,7 @@
 # AI AUDIT REFERENCE — BLUEPRINT MATEMATIKA LES CADAS
 
 - **Status:** REVISED — protokol audit teknis khusus Matematika v2.0; diselaraskan dengan master universal dan master domain. Status approval pemilik dan verifikasi independen wajib dibaca terpisah.
-- **Versi:** 2.0
+- **Versi:** 2.1
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** audit terhadap `master-blueprint-mat.md` dan seluruh blueprint bab Matematika Les Cadas.
 - **Dokumen pendamping wajib:** `master-blueprint.md`, `master-blueprint-mat.md`, `acuan-tka-mat.md`, `ai-audit-reference.md`, materi final bab, dan sumber resmi Matematika yang relevan.
@@ -10,6 +10,8 @@
 ---
 
 ## 1. Aturan audit
+
+Rujukan timing Matematika wajib dibaca bersama acuan-tka-mat.md versi terbaru dan §13.4–13.5 master-blueprint-mat.md. Bila terdapat perbedaan, laporkan sebagai konflik dokumen; jangan membuat target waktu baru dari asumsi auditor.
 
 Auditor wajib:
 1. Membaca dokumen aktual dari repository `main`, bukan ringkasan/ingatan.
@@ -237,6 +239,23 @@ CRITICAL jika shortcut diajarkan sebelum kompetensi dasar atau dipresentasikan s
 - [ ] Menguji pemilihan strategi dan alasan.
 - [ ] Masih dalam batas kompetensi yang dinyatakan.
 - [ ] Retest dan transfer dibedakan: retest menguji skill yang diremediasi; transfer menguji penerapan lebih luas.
+
+## 9.4 Audit kerangka latihan Matematika berbasis waktu
+
+Auditor wajib memperlakukan latihan berbasis waktu sebagai bagian desain wajib setiap bab Matematika, bukan sekadar opsi simulasi ujian. TKA adalah model acuan utama Les Cadas untuk merancang latihan waktu dan ujian sekolah Matematika. Audit harus memeriksa:
+
+1. S02-B tersedia untuk setiap bab dan hanya dibuka setelah S02-A lulus.
+2. Item latihan dipetakan ke Skill ID, cakupan TKA/CP yang benar, format respons, difficulty internal, target waktu, dan status kalibrasi.
+3. Profil paket TKA tahun/jenjang yang digunakan dapat ditelusuri ke acuan-tka-mat.md.
+4. Ritme agregat paket (profil TKA 2026: 150 detik/butir secara aritmetis) tidak disalahartikan sebagai hard limit atau alokasi seragam per item.
+5. Benchmark editorial 60/90/120 detik dipisahkan dari standar resmi TKA dan waktu aktual siswa.
+6. Paket melatih alokasi waktu adaptif, keputusan lanjut/tandai/lewati bila format memungkinkan, kembali ke item, serta pemeriksaan akhir.
+7. Akurasi jawaban, presisi teknik/proses, waktu aktual, dan pola kesalahan dicatat/ditafsirkan terpisah.
+8. Kemajuan waktu tidak dinyatakan berhasil jika presisi atau akurasi turun; kegagalan guardrail mengembalikan siswa ke remediasi S02-A terkait dan validasi ulang.
+9. Concept learning, worked example, latihan terbimbing awal, dan remediasi tidak dipaksa menggunakan timer.
+10. Klaim efektivitas target waktu/strategi cepat memerlukan data pilot siswa; desk review saja tidak cukup.
+
+Temuan audit harus membedakan kesalahan rancangan latihan item, kesalahan pacing paket, ketidakakuratan matematika, dan ketiadaan data kalibrasi. Jangan menutup gap hanya karena angka target sudah ditulis di blueprint.
 
 ## 10. Gate H — asesmen, remediasi, retest, mastery
 
