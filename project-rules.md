@@ -93,15 +93,17 @@ Jangan memakai alasan “best practice”, “akan lebih baik”, atau “secara
 
 ## 6. Hierarki dokumen dan penyelesaian konflik
 
-Gunakan urutan otoritas berikut:
+Gunakan hierarki berikut dan bedakan otoritas pedagogis dari tata kelola repository:
 
 1. Instruksi dan keputusan eksplisit terbaru dari pemilik.
-2. `project-rules.md` untuk batas kewenangan, prosedur kerja, approval, dan pemisahan tanggung jawab repository.
-3. `master-blueprint.md` sebagai standar universal produksi pembelajaran lintas mata pelajaran. Status approval harus diperiksa per versi: approval versi sebelumnya tidak otomatis mengesahkan revisi v2.4 atau versi sesudahnya; header dan catatan keputusan pemilik pada versi terkini menjadi acuan.
-4. Blueprint khusus mata pelajaran yang telah melewati review dan approval pemilik. Untuk Matematika, `master-blueprint-mat.md` masih menunggu review independen pihak ketiga dan belum boleh diajukan untuk review pemilik sebelum semua temuan ditutup dan dinyatakan approved.
-5. Dokumen audit mata pelajaran dan blueprint bab, sesuai status persetujuan dan versi masing-masing.
-6. Materi final, ledger, prompt audit, register revisi, dan dokumen pendukung sesuai fungsi dan statusnya.
-7. `lms-recommendation.md` adalah jalur rekomendasi desain LMS yang terpisah; dokumen ini tidak mengesahkan implementasi LMS dan tidak mengalahkan keputusan pemilik.
+2. `master-blueprint.md` sebagai acuan universal tertinggi untuk prinsip pedagogis, desain pembelajaran, governance blueprint, terminologi, dan batas kewenangan lintas mata pelajaran.
+3. `master-blueprint-mat.md` sebagai elaborasi teknis-pedagogis Matematika; wajib konsisten dengan master universal dan tidak boleh membatalkan/ melemahkan ketentuannya.
+4. `ai-audit-reference.md` sebagai prosedur audit kepatuhan terhadap master universal dan master domain yang relevan.
+5. `ai-audit-reference-mat.md` sebagai prosedur audit domain Matematika yang tunduk pada audit universal serta master Matematika.
+6. Blueprint bab, materi final, ledger, prompt audit, register revisi, dan dokumen pendukung sesuai fungsi dan status masing-masing.
+7. `lms-recommendation.md` adalah jalur rekomendasi desain LMS lintas repository; bukan standar pedagogis, bukan bukti implementasi, dan tidak mengesahkan implementasi LMS.
+
+`project-rules.md` tetap mengatur prosedur kerja, branch, batas repository, otorisasi tindakan, dan kontrol perubahan repository. Untuk ketentuan pedagogis dan sinkronisasi empat dokumen acuan, `master-blueprint.md` adalah sumber otoritas tertinggi. Approval dan review dicatat per versi; approval versi lama tidak otomatis mengesahkan perubahan substantif setelahnya. Status approval harus mengikuti keputusan eksplisit pemilik yang paling baru, bukan disimpulkan hanya dari changelog atau metadata yang saling bertentangan.
 
 Jika ada konflik:
 - jangan memilih aturan secara diam-diam;
