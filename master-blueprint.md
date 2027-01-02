@@ -1200,7 +1200,7 @@ Blueprint setiap bab wajib mengikuti urutan ini. Jika suatu bagian tidak relevan
 25. Flowchart interactive exercise per jenis aktivitas.
 26. UX engagement, kepuasan, microcopy, feedback states, dan interaksi visual.
 27. Status approval, pekerjaan, gap, dan keputusan terbuka.
-25. Riwayat revisi.
+28. Riwayat revisi.
 
 ### 16.1 Template peta sesi
 
@@ -1407,6 +1407,8 @@ Blueprint khusus setiap kandidat harus dibuat dalam folder babnya masing-masing.
 - **1.0:** rancangan awal yang masih mencampur standar universal dengan pilihan pilot dan contoh materi.
 - **2.0 — 31 Desember 2026:** dipisahkan menjadi pedoman universal; ditambahkan standar folder per bab, template blueprint khusus, struktur sesi HTML utuh, spesifikasi naskah/storyboard video, checkpoint, bank soal, H5P, final test, remediasi, traceability sumber-ke-output, visual, integrasi Cadas, tata kelola versi, dan aturan bahwa pilot hanya registry, bukan norma universal.
 - **2.1 — 31 Desember 2026:** menambahkan hard approval gate yang melarang dokumen/artefak turunan sebelum blueprint disetujui eksplisit; mewajibkan student journey flowchart, interactive exercise flowchart, dan spesifikasi UX engagement/kepuasan siswa.
+- **2.2:** tidak ada entri perubahan terpisah yang dapat diverifikasi pada riwayat yang tersedia; isi versi tidak direkonstruksi tanpa bukti.
+- **2.7 — 2 Januari 2027:** menambahkan hierarki empat dokumen acuan; memperjelas kontrak Full HTML inti; menetapkan mutu distraktor PG dan definisi LMS; memperbaiki penomoran template.
 
 
 ---
