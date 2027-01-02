@@ -1,7 +1,7 @@
 # MASTER BLUEPRINT MATEMATIKA — LES CADAS
 
-- **Status:** REVISED AFTER EXTERNAL FRESH-ROOM REVIEW — v1.5; temuan F-01–F-13 telah direkonsiliasi pada dokumen terkait dan menunggu fresh-room re-review atas versi revisi serta approval pemilik. Belum menjadi standar APPROVED dan tidak membuka produksi artefak.
-- **Versi:** 1.5
+- **Status:** OWNER-APPROVED DESIGN STANDARD — v1.6; approval pemilik berlaku untuk standar desain Matematika. Revisi v1.6 menambahkan kompetensi performa berbatas waktu dan memperjelas penggunaan protokol TKA; revisi ini tetap memerlukan review/re-audit atas perubahan sebelum dinyatakan terverifikasi independen. Tidak membuka produksi artefak.
+- **Versi:** 1.6
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** seluruh jenjang, fase, bab, dan paket Matematika Les Cadas.
 - **Dokumen induk universal:** `master-blueprint.md`.
@@ -18,10 +18,13 @@
 Untuk setiap bab Matematika, baca berurutan:
 
 1. `master-blueprint.md` — aturan universal Les Cadas.
-2. Dokumen materi final bab dan sumber resmi CP/TKA yang relevan.
-3. Dokumen ini — aturan khusus Matematika.
-4. `ai-audit-reference.md` dan `ai-audit-reference-mat.md` — standar audit.
-5. Blueprint khusus bab yang sedang dirancang.
+2. `acuan-tka-mat.md` — protokol TKA, sumber normatif, profil tahun, matriks, bentuk asesmen, dan parameter pelaksanaan yang terverifikasi.
+3. Dokumen materi final bab dan sumber resmi CP/kurikulum yang relevan.
+4. Dokumen ini — standar teknis-pedagogis Matematika yang wajib mengoperasionalkan acuan TKA sesuai cakupan bab.
+5. `ai-audit-reference.md` dan `ai-audit-reference-mat.md` — standar audit.
+6. Blueprint khusus bab yang sedang dirancang.
+
+Urutan otoritas: ketentuan resmi kurikulum/asesmen dan sumber normatif tetap mengungguli dokumen internal; `master-blueprint-mat.md` menetapkan cara operasional desain; `acuan-tka-mat.md` menyediakan profil, provenance, dan konteks TKA. Bila ada perubahan sumber/profil yang berdampak pada standar operasional, revisi master blueprint melalui change control sebelum menerapkannya lintas bab.
 
 Blueprint bab harus menjadi spesifikasi operasional tunggal untuk bab tersebut. Jangan membuat artefak turunan sebelum blueprint mendapat approval eksplisit sesuai gerbang pada master universal.
 
@@ -240,6 +243,8 @@ Setiap strategi cepat wajib memuat:
 
 Jangan menyebut strategi “cepat” bila hanya menghilangkan langkah penting atau menurunkan ketepatan. Murid harus dapat memilih metode dasar saat strategi cepat tidak cocok.
 
+Efisiensi strategi harus dibuktikan melalui dua dimensi yang dicatat terpisah: ketepatan/kualitas penyelesaian dan waktu pengerjaan. Strategi cepat tidak dianggap dikuasai hanya karena siswa menyelesaikannya lebih cepat; hasil dan proses tetap harus benar. Latihan strategi cepat dapat mulai menggunakan benchmark waktu yang sesuai setelah penguasaan dasar tervalidasi, tetapi jangan memaksakan timer pada pengajaran konsep atau remediasi.
+
 ## 9. Desain contoh dan latihan
 
 Blueprint bab harus menyediakan contoh kerja dan latihan bertingkat.
@@ -418,11 +423,21 @@ Blueprint wajib mengaudit ragam stimulus yang dibutuhkan oleh materi dan profil 
 
 Untuk setiap jenis stimulus yang relevan, blueprint wajib menyertakan sekurang-kurangnya satu contoh rancangan item/representasi dan aset yang diperlukan. Jika jenis stimulus tidak relevan, nyatakan alasan. Visual tidak boleh hanya dekorasi; jelaskan data/relasi yang harus dibaca siswa. Aset gambar harus akurat, berlabel, dapat dibaca, memiliki alt text/aksesibilitas, dan ditautkan ke item serta Skill ID. Jangan membuat visual geometri/kuantitas presisi dengan gambar generatif tanpa verifikasi matematis.
 
-### 13.4 Target waktu latihan
+### 13.4 Kompetensi performa berbatas waktu dan target waktu latihan
 
-Gunakan target editorial per item berikut sebagai parameter awal internal:
+Kemampuan menyelesaikan soal secara efisien dalam batas waktu merupakan kompetensi performa yang perlu dikembangkan secara bertahap, bukan sekadar efek dari memasang timer. Setiap blueprint bab wajib menilai relevansinya terhadap tujuan bab/paket dan, bila relevan, memetakan bukti kemampuan berikut:
 
-| Difficulty internal | Target |
+1. **Kelancaran akurat:** menjalankan prosedur yang telah dikuasai dengan benar dan konsisten.
+2. **Efisiensi strategi:** memilih strategi dasar atau strategi cepat yang sahih sesuai struktur soal tanpa mengorbankan ketepatan.
+3. **Pengambilan keputusan waktu:** mengenali tuntutan item, menghindari kebuntuan yang tidak produktif, memutuskan kapan melanjutkan/menandai/melewati item bila format paket mengizinkan, dan kembali untuk meninjau.
+4. **Alokasi waktu paket:** membagi waktu secara adaptif menurut jumlah dan karakteristik item; tidak mengasumsikan semua item harus mendapat waktu sama.
+5. **Pemeriksaan dalam batas waktu:** menyisakan kesempatan untuk memeriksa jawaban dan memastikan respons telah menjawab pertanyaan.
+
+Pemetaan tersebut tidak berarti semua bab harus mengajarkan strategi melewati soal. Gunakan hanya pada latihan campuran atau paket yang memiliki beberapa item dan memungkinkan keputusan alokasi waktu. Pada satu soal tunggal, fokuskan pada kelancaran dan efisiensi strategi.
+
+Gunakan target editorial per item berikut sebagai parameter awal internal, bukan standar mutlak:
+
+| Difficulty internal | Target awal |
 |---|---:|
 | Easy | 60 detik |
 | Medium | 90 detik |
@@ -430,13 +445,18 @@ Gunakan target editorial per item berikut sebagai parameter awal internal:
 | Not calibrated | Tidak ditetapkan |
 
 Aturan penggunaan:
-1. Difficulty dan target waktu adalah field terpisah. Untuk item yang belum memiliki dasar target memadai, gunakan status `not_calibrated` dan jangan menetapkan target numerik.
-2. Target berlaku untuk latihan kelancaran/performance practice dan perencanaan paket, bukan untuk memutus siswa saat belajar konsep.
-3. Pada concept learning, worked example, remediasi, dan latihan yang sedang membangun strategi, siswa diberi waktu memadai/tanpa timer paksa.
-4. Pada timed practice, target ditampilkan sebagai benchmark/indikator, bukan auto-fail. Definisi pengukuran active/elapsed merupakan detail instrumentasi LMS; blueprint konten hanya menjelaskan tujuan timing dan kondisi aktivitas.
-5. Item belum dikalibrasi tidak boleh diberi target secara otomatis.
-6. cognitive_level Knowing/Applying/Reasoning tidak boleh dipakai untuk menetapkan difficulty.
-7. Target 60/90/120 adalah benchmark internal awal, bukan ketentuan resmi TKA dan bukan nilai universal lintas item.
+1. Difficulty, cognitive level, target waktu, dan waktu aktual siswa adalah field terpisah. Untuk item yang belum memiliki dasar target memadai, gunakan status `not_calibrated` dan jangan menetapkan target numerik.
+2. Target berlaku untuk latihan kelancaran/performance practice dan perencanaan paket, bukan untuk memutus siswa saat belajar konsep. Target item ditentukan berdasarkan operasi, jumlah keputusan/langkah, representasi, beban baca, dan profil siswa.
+3. Pada concept learning, worked example, latihan terbimbing awal, dan remediasi, siswa diberi waktu memadai/tanpa timer paksa. Jangan menggunakan tekanan waktu untuk menggantikan pengajaran atau menutup gap prasyarat.
+4. Urutan pengembangan: akurasi dan penguasaan dasar → kelancaran tanpa tekanan waktu berlebihan → latihan dengan benchmark waktu → latihan campuran/timed practice → simulasi paket sesuai profil yang terverifikasi. Blueprint bab harus menyatakan kapan dan dengan bukti apa siswa siap naik ke tahap berikutnya.
+5. Pada timed practice, target ditampilkan sebagai benchmark/indikator, bukan auto-fail. Catat akurasi dan waktu secara terpisah; waktu lebih cepat dengan akurasi/proses yang memburuk bukan kemajuan.
+6. Pada latihan campuran/paket, blueprint harus merancang praktik pengalokasian waktu, keputusan lanjut/menandai/melewati item bila relevan, dan pemeriksaan ulang. Jangan menganggap rata-rata waktu per item sebagai hard limit tiap item.
+7. Definisi pengukuran active/elapsed, event, penyimpanan, dan analitik siswa merupakan detail instrumentasi LMS; blueprint konten hanya menjelaskan tujuan timing, kondisi aktivitas, serta evidence yang diperlukan.
+8. Item belum dikalibrasi tidak boleh diberi target secara otomatis.
+9. cognitive_level Knowing/Applying/Reasoning tidak boleh dipakai untuk menetapkan difficulty atau target waktu secara otomatis.
+10. Target 60/90/120 adalah benchmark internal awal, bukan ketentuan resmi TKA dan bukan nilai universal lintas item. Kalibrasi memerlukan data uji coba yang representatif; jangan mengklaim standar waktu siswa hanya dari target editorial penyusun.
+
+Jika blueprint memakai profil TKA tertentu, gunakan durasi/jumlah item hanya sesuai profil tahun dan jenjang yang terverifikasi dalam `acuan-tka-mat.md`. Data historis TKA tidak otomatis menjadi target individual atau batas waktu per item. Rata-rata aritmetis durasi paket dibagi jumlah item hanya boleh dijelaskan sebagai rata-rata agregat, bukan alokasi wajib seragam.
 
 ### 13.5 Standar soal TKA-like dalam latihan dan ujian akhir bab
 
@@ -456,8 +476,10 @@ Setiap blueprint bab wajib menyediakan TKA-style item coverage matrix yang menca
 Minimal desain:
 - Latihan bertahap: memperkenalkan bentuk item TKA-like yang sesuai materi, dengan scaffold yang kemudian dikurangi.
 - Latihan campuran: menggabungkan format dan stimulus berbeda agar siswa tidak hanya mengenali satu pola.
-- Latihan mandiri/timed practice: berisi item baru dengan target waktu yang sesuai difficulty.
-- Ujian akhir bab: memuat sampel representatif dari submateri/skill inti, bentuk item relevan, dan ragam stimulus yang sesuai. Jangan menjadikan ujian akhir seluruhnya soal cerita bila konstruk bab memerlukan diagram, tabel, grafik, gambar, atau simbol.
+- Latihan mandiri tanpa timer: memeriksa akurasi, strategi, dan ketuntasan skill tanpa tekanan waktu.
+- Latihan kelancaran/benchmark waktu: berisi item baru dengan target waktu yang sesuai dan berstatus kalibrasi jelas; hasil dibaca sebagai feedback, bukan auto-fail.
+- Latihan campuran/timed practice: melatih pemilihan strategi, pengelolaan waktu antaritem, keputusan melanjutkan/menandai/melewati item bila relevan, dan pemeriksaan ulang. Pisahkan metrik akurasi, proses, dan waktu.
+- Ujian akhir bab: memuat sampel representatif dari submateri/skill inti, bentuk item relevan, ragam stimulus yang sesuai, serta kondisi waktu yang dinyatakan. Bila menggunakan timer, jelaskan konstruk performa berbatas waktu yang hendak diamati; jangan mengubahnya menjadi satu-satunya ukuran mastery konsep. Jangan menjadikan ujian akhir seluruhnya soal cerita bila konstruk bab memerlukan diagram, tabel, grafik, gambar, atau simbol.
 - Transfer: sekurang-kurangnya sebagian item memakai konteks, representasi, atau cara penyajian yang belum identik dengan contoh.
 
 Tidak ada kuota persentase universal untuk format, stimulus, elemen, atau cognitive level kecuali sumber resmi profil tahun menetapkannya. Blueprint bab wajib memberikan alasan distribusi berdasarkan cakupan bab, bukti kemunculan, dan tujuan belajar. Untuk klaim simulasi TKA penuh, gunakan jumlah item/durasi resmi pada profil jenjang/tahun yang terverifikasi; ujian akhir satu bab tidak boleh dilabeli simulasi TKA penuh.
@@ -485,6 +507,7 @@ Setiap blueprint Matematika wajib memiliki 12 kartu/komponen berikut:
 10. **Transfer & final assessment:** item baru, rubrik, mastery evidence.
 11. **Remediation & retest:** error-to-skill routing, parallel items, needs_review.
 12. **Content integration & QA contract:** flowchart pedagogis, kebutuhan evidence konten, aksesibilitas, spesifikasi H5P/HTML, versioning, dan acceptance konten. Detail runtime, event transport, API, storage, dan permission tetap milik repository LMS.
+13. **Timed Performance & Time Management:** kompetensi performa berbatas waktu yang relevan, prasyarat akurasi/penguasaan, progresi latihan tanpa timer → benchmark → timed practice/paket, target dan status kalibrasi per item, strategi alokasi waktu, metrik akurasi/proses/waktu yang terpisah, serta batas penggunaan timer.
 
 ## 15. Definition of Done blueprint Matematika
 
@@ -512,6 +535,9 @@ Blueprint belum siap diajukan approval bila:
 - bentuk item TKA-like yang relevan tidak dipetakan ke latihan dan ujian akhir bab;
 - ragam stimulus (gambar, diagram, tabel, grafik, garis bilangan, geometri, simbol) yang relevan tidak dianalisis atau tidak memiliki aset yang diperlukan;
 - target waktu per item tidak ditetapkan untuk timed practice atau dipakai sebagai auto-fail saat pembelajaran;
+- kompetensi performa berbatas waktu yang relevan tidak dipetakan ke latihan bertahap, timed practice, atau asesmen paket;
+- latihan timed tidak memisahkan akurasi, proses, dan waktu atau tidak memiliki aturan interpretasi hasil;
+- latihan campuran/paket tidak melatih keputusan alokasi waktu dan pemeriksaan ulang ketika konstruk tersebut relevan;
 - final test bab tidak memiliki coverage matrix untuk skill, cognitive level, format, stimulus, difficulty, waktu, dan evidence.
 
 ## 16. Status dan perubahan
@@ -527,6 +553,7 @@ Blueprint belum siap diajukan approval bila:
 
 ### 16.1 Riwayat versi
 
+- **v1.6 — 2 Januari 2027:** mencatat approval pemilik atas standar desain Matematika v1.5 dan memperluas standar menjadi kompetensi performa berbatas waktu: progresi akurasi → kelancaran → benchmark → timed practice/paket, pengelolaan waktu, pemeriksaan ulang, pemisahan metrik akurasi/proses/waktu, serta DoD dan kartu spesifikasi khusus. Memperjelas urutan baca agar `acuan-tka-mat.md` menjadi referensi wajib eksplisit. Perubahan v1.6 belum dinyatakan independently reviewed.
 - **v1.5 — 2 Januari 2027:** menutup/menangani temuan review F-01 sampai F-11 dan F-13: menyelaraskan urutan pedagogis dan makna Gerbang PASS, mendeterminiskan readiness/routing, mengoperasionalkan bukti proses otomatis, verifikasi kunci independen, scoring PGK kategori per item, novelty/lantai bukti, normalisasi lintas domain jawaban, batas LMS, serta kosakata timing/governance. F-12 ditangani pada Audit Reference Matematika v1.8.
 - **v1.4 — 2 Januari 2027:** revisi internal pasca-SD-01 v2.2; memperjelas urutan pedagogis induk, respons mandiri yang dapat dinilai otomatis, exact-set MCMA, normalisasi jawaban per item, evidence konten versus implementasi LMS, kontrol novelty/visual, serta pemisahan approval desain dari otorisasi produksi. Menunggu review independen pihak ketiga dan approval pemilik.
 
