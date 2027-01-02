@@ -1,0 +1,132 @@
+# FINAL SYNC AUDIT — DOKUMEN ACUAN DAN MATERI MATEMATIKA
+
+- **Repository:** `koenbroto25/materi-les-cadas`
+- **Branch:** `main` saja
+- **Tanggal pemeriksaan:** 2 Januari 2027
+- **Baseline pemeriksaan:** HEAD sebelum laporan dibuat `2eea59df6ebd4fdacc2661ae154b47582e39693e`
+- **Status:** AUDIT SINKRONISASI INTERNAL SELESAI UNTUK SCOPE YANG DICANTUMKAN; terdapat tindak lanjut governance/approval yang belum tertutup.
+- **Batas audit:** pemeriksaan dokumen dan konsistensi tekstual repository; bukan fresh-room independent review, bukan audit matematika item demi item, bukan runtime/UAT, bukan pilot atau kalibrasi empiris.
+
+## 1. Ringkasan hasil
+
+Empat dokumen acuan telah diperiksa silang bersama protokol TKA, acuan riset TKA 2027, project rules, cross-audit, ledger, 32 materi final SD/SMP, dan 32 prompt audit bab.
+
+**Kesimpulan substansi timing:** pada pemeriksaan terarah terhadap 32 materi final, tidak ditemukan benchmark lama 1/1,5/2 menit atau ketentuan timing lain yang secara eksplisit membatalkan kerangka terbaru. Rujukan yang muncul pada materi SD-05, SD-12, dan SMP-13 menyatakan bahwa sumber resmi yang diperiksa tidak menetapkan target waktu per butir; hal itu tidak bertentangan dengan benchmark editorial internal yang dicatat terpisah dalam acuan TKA dan Master Blueprint Matematika. Penyebutan 60 detik pada materi/prompt SD tentang waktu adalah konversi satuan menit-detik, bukan benchmark latihan.
+
+Acuan utama revisi dan pematangan TKA Matematika 2027 masih memuat sejumlah angka 1/1,5/2 menit dalam konteks historis/benchmark dan menyebut ritme 2,5 menit. Bagian-bagian yang diperiksa memberi klarifikasi bahwa 2,5 menit adalah rata-rata agregat paket TKA 2026 (75 menit/30 butir), sedangkan benchmark item internal 60/90/120 detik merupakan layer berbeda dan bukan standar resmi TKA. Tidak ditemukan kontradiksi langsung pada bagian-bagian yang diperiksa; dokumen ini tetap perlu diperlakukan sebagai acuan riset panjang dengan catatan historis, bukan menggantikan protokol ringkas `acuan-tka-mat.md`.
+
+## 2. Dokumen acuan dan hierarki
+
+Hierarki yang berlaku:
+1. `master-blueprint.md` — otoritas universal untuk prinsip, governance, dan batas lintas mata pelajaran.
+2. `master-blueprint-mat.md` — elaborasi teknis-pedagogis Matematika; tunduk pada master universal.
+3. `ai-audit-reference.md` — prosedur audit universal.
+4. `ai-audit-reference-mat.md` — prosedur audit Matematika; tunduk pada prosedur universal serta master domain.
+5. `acuan-tka-mat.md` — protokol pendukung data/profil TKA dan parameter latihan waktu; bukan pengganti master domain.
+6. Materi final, blueprint bab, prompt audit, ledger, cross-audit, dan dokumen pendukung menjalankan fungsi turunan masing-masing.
+
+`project-rules.md` mengatur tata kerja repository, branch, batas tanggung jawab, otorisasi, dan change control; ia tidak menggantikan otoritas pedagogis master universal.
+
+### Status versi dan approval yang terverifikasi
+
+| Dokumen | Versi/status yang terlihat di main | Kesimpulan |
+|---|---|---|
+| `acuan-tka-mat.md` | v1.4 — APPROVED, 2 Jan 2027 | Approval eksplisit Owner terverifikasi dan terbatas pada dokumen/versi ini. |
+| `master-blueprint-mat.md` | v2.0 — REVISED, menunggu approval Owner | v1.9 tetap versi terakhir yang disetujui; v2.0 belum boleh dianggap approved. |
+| `master-blueprint.md` | v2.9 — REVISED | Isi dan changelog menunjukkan revisi; approval Owner untuk v2.9 tidak tercatat secara eksplisit pada metadata yang diperiksa. |
+| `ai-audit-reference.md` | v1.6 — REVISED; approval NOT RECORDED / NOT VERIFIED | Tidak boleh diasumsikan approved. |
+| `ai-audit-reference-mat.md` | Header v2.1 — REVISED | Changelog yang terlihat berakhir di v2.0; entri v2.1 belum ada. Ini gap provenance versi yang harus ditutup. |
+| `project-rules.md` | v1.1 | Aturan operasional repository. |
+| `acuan utama revisi TKA Matematika 2027` | dokumen riset panjang | Memuat histori, riset, dan status pekerjaan; bukan pengganti protokol TKA ringkas. |
+
+Persetujuan SD-01 v2.2 yang dicatat dalam `ai-audit-reference-mat.md` §23.8 adalah preseden terbatas untuk blueprint SD-01, bukan approval terhadap dokumen audit Matematika itu sendiri atau terhadap Master Blueprint Matematika v2.0.
+
+## 3. Temuan sinkronisasi
+
+### SYNC-01 — Urutan changelog Master Blueprint universal
+- **Temuan:** entri v2.9 sebelumnya tercantum sebelum v2.8.
+- **Tindakan:** urutan diperbaiki menjadi kronologis v2.8 lalu v2.9.
+- **Status:** FIXED dan commit diverifikasi.
+
+### SYNC-02 — Provenance versi Audit Reference Matematika
+- **Temuan:** header menyebut v2.1, tetapi changelog §25 yang diperiksa hanya memuat sampai v2.0.
+- **Tindakan:** belum mengarang isi perubahan v2.1 atau merekonstruksi histori tanpa bukti.
+- **Status:** OPEN — perlu menelusuri commit/diff yang menghasilkan blob v2.1 dan menambahkan entri changelog berbasis bukti, atau mengoreksi metadata versi bila ternyata header keliru.
+
+### SYNC-03 — Approval Master Blueprint Matematika v2.0
+- **Temuan:** v2.0 adalah revisi substantif yang menegaskan TKA sebagai model acuan latihan berbasis waktu dan menetapkan S02-B wajib setiap bab; status dokumen secara eksplisit menunggu Owner.
+- **Tindakan:** tidak mengubah status menjadi APPROVED.
+- **Status:** WAITING OWNER APPROVAL. Approval v1.9 tidak diwariskan ke v2.0.
+
+### SYNC-04 — Status approval Master Blueprint universal dan Audit Reference universal
+- **Temuan:** Master Blueprint universal v2.9 dan Audit Reference universal v1.6 berstatus REVISED; approval dokumen untuk versi tersebut tidak terbukti pada metadata yang diperiksa. Audit Reference universal secara eksplisit menyatakan approval NOT RECORDED / NOT VERIFIED.
+- **Tindakan:** tidak menyimpulkan approval dari changelog atau approval dokumen lain.
+- **Status:** NOT RECORDED / NOT VERIFIED. Perlu keputusan Owner bila dokumen-dokumen ini akan diajukan sebagai versi final yang disetujui.
+
+### SYNC-05 — Batas fungsi dan konsistensi timing
+- **Temuan:** dokumen utama sudah memisahkan:
+  - S02-A: presisi teknik/proses dan jawaban, tanpa target kecepatan sebagai syarat kelulusan;
+  - S02-B: peningkatan kecepatan/manajemen waktu setelah S02-A lulus;
+  - 2,5 menit: rata-rata aritmetis paket TKA 2026, bukan hard limit per item;
+  - 60/90/120 detik: benchmark editorial internal awal Easy/Medium/Hard, bukan standar resmi TKA;
+  - waktu aktual murid: dicatat dan dievaluasi terpisah serta harus dijaga bersama presisi.
+- **Status:** CONSISTENT pada dokumen acuan utama yang diperiksa dan pada pemeriksaan terarah materi final.
+
+### SYNC-06 — Status Cross-Audit SMP
+- **Temuan:** `materi matematika/cross-audit.md` menyatakan tahap pertama dan mencatat CA-001–CA-008, tetapi dokumen itu sendiri menegaskan audit belum boleh dinyatakan selesai sampai seluruh gerbang §12 diverifikasi.
+- **Status:** OPEN sesuai status yang tertulis di dokumen. Audit sinkronisasi dokumen ini tidak menutup cross-audit substantif 17 materi SMP.
+
+## 4. Cakupan pemeriksaan
+
+Pemeriksaan dilakukan pada:
+- 5 dokumen acuan utama: `master-blueprint.md`, `master-blueprint-mat.md`, `ai-audit-reference.md`, `ai-audit-reference-mat.md`, dan `acuan-tka-mat.md`;
+- `project-rules.md` dan `review-brief-master-blueprint-mat-v1.4.md`;
+- `materi matematika/ACUAN-UTAMA-REVISI-DAN-PEMATANGAN-TKA-MATEMATIKA-2027.md`;
+- `materi matematika/cross-audit.md` dan `materi matematika/ledger-item-level-17-materi.md`;
+- 15 materi final SD dan 17 materi final SMP;
+- 15 prompt audit SD dan 17 prompt audit SMP;
+- dua HTML rangkuman TKA Matematika SD/SMP untuk pemeriksaan istilah/rujukan timing terarah.
+
+Pemeriksaan prompt audit dilakukan untuk mendeteksi rujukan waktu atau versi master yang berpotensi usang. Tidak ditemukan benchmark lama 1/1,5/2 menit pada hasil pencarian terarah prompt; prompt SD tentang waktu memakai 60 detik sebagai konversi satuan waktu.
+
+## 5. Aturan operasional yang harus dipertahankan
+
+1. Urutan pedagogis Matematika: Pahami → Matangkan Prasyarat → Lulus Gerbang PASS → Terapkan Tiga Langkah Dasar → Kuasai Strategi Cepat → Transfer ke Soal Baru.
+2. Gerbang PASS prasyarat/readiness tidak sama dengan kelulusan final test atau validasi presisi S02-A.
+3. S02-A wajib membuktikan presisi teknik/proses dan jawaban per Skill ID.
+4. S02-B wajib tersedia pada setiap bab, tetapi hanya terbuka setelah S02-A lulus.
+5. Jika presisi turun pada S02-B, progresi waktu dihentikan; murid kembali ke fase S02-A yang relevan dan menjalani validasi ulang.
+6. Timer tidak boleh mengganggu pembuktian konsep/prasyarat atau remediasi.
+7. 2,5 menit paket dan benchmark editorial 60/90/120 detik tidak boleh disatukan atau diklaim sebagai standar resmi yang sama.
+8. Keberhasilan waktu tidak boleh menutupi penurunan akurasi/presisi.
+9. Bentuk respons untuk belajar mandiri harus memiliki scoring otomatis yang deterministik; uraian bebas hanya bila guru menilai langsung.
+
+## 6. Sisa pekerjaan dan keputusan yang diperlukan
+
+| ID | Pekerjaan | Status | Syarat penutupan |
+|---|---|---|---|
+| R-01 | Rekonsiliasi header v2.1 dan changelog v2.0 pada `ai-audit-reference-mat.md` | OPEN | Verifikasi diff/commit historis, lalu koreksi metadata/changelog berbasis bukti. |
+| R-02 | Approval Master Blueprint Matematika v2.0 | WAITING OWNER | Persetujuan eksplisit Owner atas versi 2.0. |
+| R-03 | Approval Master Blueprint universal v2.9 | NOT RECORDED / NOT VERIFIED | Keputusan eksplisit Owner dan pencatatan status sesuai aturan. |
+| R-04 | Approval Audit Reference universal v1.6 | NOT RECORDED / NOT VERIFIED | Keputusan eksplisit Owner jika diperlukan sebagai dokumen approved. |
+| R-05 | Penutupan Cross-Audit SMP CA-001–CA-008 dan gerbang §12 | OPEN | Verifikasi seluruh acceptance gate dalam dokumen cross-audit; jangan disamakan dengan audit sinkronisasi ini. |
+| R-06 | Fresh-room independent review Master Blueprint Matematika v2.0 | NOT VERIFIED | Verdict reviewer independen atas baseline/commit yang tepat, sesuai project-rules. |
+| R-07 | Validasi empiris benchmark 60/90/120 detik dan performa murid | NOT DONE | Pilot/kalibrasi berbasis data; benchmark tetap berstatus awal sampai diuji. |
+
+## 7. Batas klaim
+
+Audit ini tidak menyatakan:
+- seluruh blueprint bab sudah approved;
+- seluruh materi sudah lulus audit matematika item-level terbaru;
+- seluruh temuan cross-audit SMP sudah closed;
+- seluruh benchmark timing telah terkalibrasi secara empiris;
+- HTML/H5P/LMS/runtime sudah dibuat atau diuji;
+- fresh-room independent review telah selesai.
+
+## 8. Jejak perubahan laporan
+
+Laporan ini dibuat untuk merekam pemeriksaan sinkronisasi dan sisa pekerjaan secara eksplisit. Perubahan korektif terpisah yang dilakukan selama sesi:
+- `master-blueprint.md`: urutan entri changelog v2.8/v2.9 diperbaiki tanpa mengubah isi normatif.
+- Commit koreksi: `a629595e3afeaac9f44082b0ee18ff3d1119cad5`.
+
+Laporan ini tidak mengubah status approval atau menggantikan dokumen acuan yang menjadi objek audit.
