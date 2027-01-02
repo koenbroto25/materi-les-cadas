@@ -161,12 +161,12 @@ flowchart TD
   C -- "Makna/whole" --> D["SP1 — pematangan makna dan whole"]
   C -- "Operasi" --> E["SP2 — pematangan perkalian/pembagian"]
   C -- "Dua gap" --> D
-  D --> E
-  D --> F{"Semua gap terkonfirmasi selesai?"}
-  E --> F
-  C -- "Tidak ada gap" --> G["Gerbang PASS readiness"]
-  F -- "Ya" --> G
-  F -- "Belum/evidence tidak cukup" --> H["Probe baru atau NEEDS_REVIEW; jangan auto-pass"]
+  D --> F{"Gap operasi juga terkonfirmasi?"}
+  F -- "Ya" --> E
+  F -- "Tidak" --> G["Gerbang PASS readiness"]
+  E --> G
+  C -- "Tidak ada gap" --> G
+  F -- "Evidence tidak cukup" --> H["Probe baru atau NEEDS_REVIEW; jangan auto-pass"]
   H --> D
   G --> I{"Readiness tiap skill terpenuhi?"}
   I -- "Tidak" --> D
@@ -671,12 +671,68 @@ Semua item di bawah adalah rancangan internal baru, bukan soal resmi TKA. Alasan
 |---|---|---|---|
 | S02-B1-01 | B1 / EQUIV-RULE | Lengkapi 3/5 = ?/15 dan pilih alasan benar. | 9; faktor ×3 sama; tanpa timer ketat. |
 | S02-B1-02 | B1 / SIMPLIFY | Sederhanakan 16/24 dan pilih rute sah. | 2/3; ÷2 lalu ÷4; tanpa timer ketat. |
-| S02-B2-01 | B2 / EQUIV-RULE | Lengkapi 5/8 = ?/40; tunjukkan faktor sama. | 25; faktor ×5; target waktu NOT_CALIBRATED, waktu observasi saja. |
+| S02-B2-01 | B2 / EQUIV-RULE | Lengkapi 7/10 = ?/50; tunjukkan faktor sama. | 35; faktor ×5; target waktu NOT_CALIBRATED, waktu observasi saja. |
 | S02-B2-02 | B2 / SIMPLIFY | Sederhanakan 20/25 sampai paling sederhana dan pilih bukti. | 4/5; ÷5; tidak ada skor kecepatan sebelum kalibrasi. |
 | S02-B3-01 | B3 / EQUIV-JUSTIFY | Hasil siswa: A benar 2/5=8/20; B salah 3/7=9/21; C benar 12/18=2/3. Pilih item yang harus ditinjau dan alasan. | Tinjau B; presisi lebih penting daripada waktu aktual. |
 | S02-B3-02 | B3 / TKA-MODEL + EQUAL-WHOLE | Catatan latihan: A akurat; B lebih cepat tetapi salah membaca whole; C benar setelah hint. Pilih prioritas review dan aturan lanjut. | Review B; C bukan bukti mandiri; kecepatan tidak mengalahkan presisi. |
 
 **Kriteria performa S02-B:** B1 minimal dua item per Skill ID yang ditetapkan, seluruh proses/jawaban benar, tanpa timer ketat. B2 hanya mengaktifkan target setelah review dan kalibrasi item-level; sebelumnya actual time observasi non-penilaian. B3 menilai strategi alokasi, review error, dan keputusan lanjut/berhenti; lebih cepat bukan otomatis lebih baik. S02-B PASS memerlukan presisi proses dan jawaban lulus; waktu adalah metrik terpisah. Jika presisi turun, hentikan timed practice, kembali ke A2/A3, lalu validasi ulang dengan item baru sebelum melanjutkan.
+
+### 8.3D Guided variants A2 dan exact-set option sets untuk item v2.5
+
+**Guided variants A2 (instructional-only; bukan evidence mastery):**
+
+| Variant ID | Prompt/representasi | Guided response dan feedback |
+|---|---|---|
+| A2-GUIDE-MEAN | Model baru menunjukkan 4 dari 9 bagian sama besar. Tandai whole, bagian dipilih, dan jumlah seluruh bagian. | 4/9; numerator=bagian dipilih, denominator=seluruh bagian sama besar. |
+| A2-GUIDE-NUMBERLINE | Pada garis 0–1 dengan delapan interval, tunjukkan 3/8 lalu letakkan label 6/16 pada titik yang sama. | Kedua label pada 3/8; dua interval keenam belas setara satu interval kedelapan. |
+| A2-GUIDE-JUSTIFY | Periksa 5/13 dan 10/26; pilih langkah pembuktian. | Benar; ×2 pada pembilang dan penyebut. |
+| A2-GUIDE-MODEL | Pita 12 cm, 9 cm diarsir. Tentukan pecahan bagian/whole. | 9/12=3/4; 9 bagian dari whole 12 cm. |
+
+**Exact-set options.** Setiap item MCMA menggunakan himpunan opsi stimulus-spesifik berikut. Semua opsi benar wajib dipilih dan tidak satu pun distraktor boleh dipilih. Isian numerik dinilai AUTO_KEY; alasan MCMA dinilai exact-set.
+
+| Item ID | Opsi stimulus-spesifik | Kunci |
+|---|---|---|
+| READY-01A | A: 4 bagian dipilih; B: 9 seluruh bagian sama besar; C: 9 bagian dipilih; D: ukuran bagian boleh berbeda. | A, B |
+| READY-01B | A: 5 bagian dipilih; B: 12 seluruh bagian sama besar; C: 12 bagian dipilih; D: penyebut menunjukkan bagian diarsir saja. | A, B |
+| READY-02A | A: bagian 4 cm dan 6 cm; B: kedua bagian 4 cm; C: kedua bagian 6 cm; D: proporsi sama selalu berarti panjang sama. | A |
+| READY-02B | A: volume 8 L dan 12 L; B: keduanya 8 L; C: keduanya 12 L; D: proporsi sama menjamin volume sama. | A |
+| READY-03A | A: arsiran sama luas; B: 2/6=4/12; C: 4/12 lebih besar karena penyebut 12; D: whole kedua model berbeda. | A, B |
+| READY-03B | A: 3/8=6/16; B: whole sama dan arsiran sama; C: penyebut lebih besar otomatis membuat nilai lebih kecil; D: whole harus berbeda agar pecahan senilai. | A, B |
+| READY-04A | A: kedua label pada koordinat 0,25; B: titik berbeda karena penyebut berbeda; C: 2/8=1/4; D: 2/8 lebih besar dari 1/4. | A, C |
+| READY-04B | A: 5/10=1/2; B: kedua label pada 0,5; C: titik berbeda karena penyebut berbeda; D: penyebut saja menentukan posisi. | A, B |
+| S02-A3-01 | A: 7 bagian dipilih; B: 12 seluruh bagian sama besar; C: 12 bagian dipilih; D: partisi tidak harus sama besar. | A, B |
+| S02-A3-02 | A: panjang 6 cm dan 10 cm; B: kedua arsiran sama panjang; C: whole lebih besar menghasilkan bagian 2/5 lebih panjang; D: proporsi sama menjamin panjang sama. | A, C |
+| S02-A3-03 | A: arsiran sama luas; B: 4/12=1/3; C: 4/12 lebih besar dari 1/3; D: whole kedua model identik. | A, B, D |
+| S02-A3-04 | A: kedua pecahan pada titik 3/8; B: 6/16=3/8; C: titik berbeda karena penyebut berbeda; D: pecahan senilai menempati titik sama. | A, B, D |
+| S02-A3-05 | A: 3×4=12; B: 7×4=28; C: faktor sama digunakan pada atas dan bawah; D: hanya penyebut yang diubah. | A, B, C |
+| S02-A3-06 | A: 12/18=2/3; B: ÷2 lalu ÷3; C: 6/9 sudah paling sederhana; D: FPB(2,3)=1. | A, B, D |
+| S02-A3-07 | A: klaim benar; B: 4×2=8; C: 9×2=18; D: hanya penyebut yang perlu diubah. | A, B, C |
+| S02-A3-08 | A: pecahan bagian/whole 12/18; B: bentuk sederhana 2/3; C: 12 adalah whole; D: pembilang dan penyebut dibagi 6. | A, B, D |
+| S02-A4-01 | A: pecahan 9/15; B: 15 adalah seluruh ubin; C: 9 adalah seluruh ubin; D: 9/15=3/5. | A, B, D |
+| S02-A4-02 | A: volume 8 L dan 12 L; B: volume sama; C: whole 18 L menghasilkan bagian lebih besar; D: proporsi sama menjamin volume sama. | A, C |
+| S02-A4-03 | A: arsiran sama luas; B: 2/6=4/12; C: whole identik; D: partisi berbeda selalu berarti nilai berbeda. | A, B, C |
+| S02-A4-04 | A: 6/15=2/5; B: keduanya pada 0,4; C: titik berbeda; D: 6/15=3/5. | A, B |
+| S02-A4-05 | A: 5×5=25; B: 8×5=40; C: faktor sama pada pembilang dan penyebut; D: 25/40 tidak senilai dengan 5/8. | A, B, C |
+| S02-A4-06 | A: 20/35=4/7; B: pembilang dan penyebut dibagi 5; C: FPB(4,7)=1; D: 20÷5=4 dan 35÷5=7. | A, B, C, D |
+| S02-A4-07 | A: klaim benar; B: 6/14=3/7; C: 9/21=3/7; D: kedua pecahan senilai dengan 3/7. | A, B, C, D |
+| S02-A4-08 | A: pecahan 24/32; B: bentuk sederhana 3/4; C: 24 adalah whole; D: pembilang dan penyebut dibagi 8. | A, B, D |
+| S02-A5-01 | A: 7 bagian dipilih; B: 12 seluruh bagian sama besar; C: 12 bagian dipilih; D: whole tidak perlu satu. | A, B |
+| S02-A5-02 | A: panjang arsiran 12 cm dan 16 cm; B: keduanya 12 cm; C: whole 24 cm menghasilkan bagian lebih panjang; D: proporsi sama menjamin panjang sama. | A, C |
+| S02-A5-03 | A: arsiran sama luas; B: 4/10=2/5; C: 2/5 lebih besar; D: dua persepuluh membentuk satu perlima. | A, B, D |
+| S02-A5-04 | A: kedua label pada koordinat 0,4; B: 6/15=2/5; C: titik berbeda karena penyebut berbeda; D: posisi dan label harus tersimpan. | A, B, D |
+| S02-A5-05 | A: 3×5=15; B: 8×5=40; C: faktor sama; D: 3/8=15/40. | A, B, C, D |
+| S02-A5-06 | A: 20/30=2/3; B: ÷2 lalu ÷5; C: 10/15 sudah paling sederhana; D: FPB(2,3)=1. | A, B, D |
+| S02-A5-07 | A: klaim benar; B: 7×3=21; C: 12×3=36; D: faktor sama diterapkan pada pembilang dan penyebut. | A, B, C, D |
+| S02-A5-08 | A: pecahan 18/30; B: bentuk sederhana 3/5; C: 18 adalah whole; D: pembilang dan penyebut dibagi 6. | A, B, D |
+| S02-B1-01 | A: 3×3=9; B: 5×3=15; C: faktor sama pada kedua bilangan; D: hanya penyebut dikalikan. | A, B, C |
+| S02-B1-02 | A: 16/24=2/3; B: ÷2 lalu ÷4; C: 8/12 sudah paling sederhana; D: FPB(2,3)=1. | A, B, D |
+| S02-B2-01 | A: 7×5=35; B: 10×5=50; C: faktor sama; D: hanya penyebut yang berubah. | A, B, C |
+| S02-B2-02 | A: 20/25=4/5; B: pembilang dan penyebut dibagi 5; C: 20÷5=4 dan 25÷5=5; D: 20/25=2/3. | A, B, C |
+| S02-B3-01 | A: tinjau B karena hasilnya salah; B: pilih B karena paling cepat; C: akurasi lebih penting daripada waktu aktual; D: A dan C tidak perlu remediasi untuk kesalahan yang diuji. | A, C, D |
+| S02-B3-02 | A: review B karena salah membaca whole; B: C bukan bukti mandiri karena memakai hint; C: lebih cepat berarti mastery; D: presisi adalah guardrail sebelum lanjut. | A, B, D |
+
+**Scoring:** MCMA exact-set; isian numerik/pecahan AUTO_KEY dengan nilai eksak dan bentuk ekuivalen hanya bila item tidak meminta bentuk paling sederhana. Number line menyimpan koordinat, label, dan konfirmasi; posisi tanpa label atau label tanpa posisi tidak lulus.
 
 ### 8.4 UX, microcopy, feedback, hint, retry, dan flow interaksi S01 (aktif v2.5)
 
@@ -1158,7 +1214,7 @@ Terdapat 122 item dengan ID unik. Delapan puluh empat item baseline mempertahank
 | S02-A5-08 | 1.0 | S02-A §8.3C | TKA-MODEL / N/A—core | SD01-V09 | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-MODEL | 18/30=3/5; bagian/whole benar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL |
 | S02-B1-01 | 1.0 | S02-B §8.3C | EQUIV-RULE / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 9/15; ×3 sama; tanpa timer ketat | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
 | S02-B1-02 | 1.0 | S02-B §8.3C | SIMPLIFY / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | 16/24=2/3; ÷2 lalu ÷4 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
-| S02-B2-01 | 1.0 | S02-B §8.3C | EQUIV-RULE / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 25/40; target waktu belum dikalibrasi | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
+| S02-B2-01 | 1.0 | S02-B §8.3C | EQUIV-RULE / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 35/50; target waktu belum dikalibrasi | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
 | S02-B2-02 | 1.0 | S02-B §8.3C | SIMPLIFY / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | 20/25=4/5; ÷5; target waktu belum dikalibrasi | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
 | S02-B3-01 | 1.0 | S02-B §8.3C | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | tinjau hasil salah B; presisi lebih penting daripada waktu | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
 | S02-B3-02 | 1.0 | S02-B §8.3C | TKA-MODEL + EQUAL-WHOLE / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-WHOLE-MISMATCH | prioritas review error whole; assisted evidence bukan mandiri | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL + R-WHOLE |
