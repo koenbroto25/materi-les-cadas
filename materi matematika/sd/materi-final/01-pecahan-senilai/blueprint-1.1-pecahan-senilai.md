@@ -1104,9 +1104,9 @@ Revisi v2.0 mengubah format bukti alasan pada jalur mandiri. Item yang meminta p
 | §1.1 | Format respons menjelaskan PGK MCMA sebagai bentuk utama alasan mandiri dan membatasi uraian bebas pada pengajaran langsung guru. | AUTHOR-FIXED |
 | §10.1–10.3A | Aturan scoring exact-set dan bank opsi alasan per rubric profile ditambahkan; opsi harus spesifik terhadap stimulus, bukan disalin mentah sebagai template. | AUTHOR-FIXED |
 | S02 | Prompt S02-01/02/05/06/07/08 diselaraskan menjadi alasan pilihan PGK MCMA; S02-03/04 tetap isian proses karena tidak meminta uraian alasan. | AUTHOR-FIXED |
-| CP dan GATE | CP-02/05/06/07/08/09 serta GATE-01A/B/D/F/G/H diselaraskan dengan PGK MCMA; CP-03/04 dan GATE-01C tetap prosedural numerik tanpa uraian alasan wajib. | AUTHOR-FIXED; audit item-level independen pending |
+| CP dan GATE | CP-02/05/06/07/08/09 serta GATE-01A/B/C/D/E/F/G/H diselaraskan dengan PGK MCMA; CP-03/04 tetap prosedural numerik tanpa uraian alasan wajib. | AUTHOR-FIXED; audit item-level independen pending |
 | S-FINAL | FT-01/03/04/07/08/09/10/11/12/13/14/15/16 dikonversi atau diselaraskan dengan PGK MCMA; FT-02 tetap PG, FT-05/06 tetap isian prosedural. | AUTHOR-FIXED; audit item-level independen pending |
-| Prerequisite/SP/retest/transfer | Prompt alasan pada PRE-01B/02B, SP1 whole/meaning, SP2-TEACH-M01, RT, dan CTX diselaraskan dengan aturan MCMA/bank opsi. | AUTHOR-FIXED; audit item-level independen pending |
+| Prerequisite/SP/retest/transfer | Prompt alasan pada PRE-01B/02A/02B, SP1 whole/meaning, SP2-TEACH-M01, RT, dan CTX diselaraskan dengan aturan MCMA/bank opsi. | AUTHOR-FIXED; audit item-level independen pending |
 | §15.3 | 84 Item ID unik; item yang ditandai PGK MCMA dinaikkan ke item_version 2.0; item prosedural yang tidak berubah mempertahankan versi sebelumnya. | INTERNAL STRUCTURAL CHECK |
 
 **Hasil pemeriksaan statis penulis:** 84 baris item teridentifikasi pada matriks §15.3; 84 Item ID unik; tidak ada duplikasi ID. Sebanyak 58 item yang menggunakan PGK MCMA telah diberi item_version 2.0, sedangkan 26 item prosedural tetap 1.5. Item yang hanya menguji jawaban numerik/prosedur tanpa meminta alasan tetap memakai format isian/PG dan tidak dipaksa menjadi MCMA. Kunci aritmetika yang direvisi pada prompt S-FINAL, S02, CP, dan GATE diperiksa ulang terhadap operasi yang ditampilkan.
