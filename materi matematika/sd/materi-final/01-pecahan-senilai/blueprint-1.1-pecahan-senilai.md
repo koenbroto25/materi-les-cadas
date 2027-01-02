@@ -1215,7 +1215,7 @@ Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi ya
 - [x] Matriks traceability 84/84 item lengkap untuk versi, source/session, skill/prerequisite, asset, format/scoring, cognitive level, error code, evidence criterion, timing mode, target_time_sec, core_enrichment, dan rubric_profile.
 - [ ] Aset final V01–V10 belum diproduksi; spesifikasi visual tetap tersedia di blueprint. Pembuatan dan review aset dilakukan pada tahap produksi terpisah setelah persetujuan; bukan blocker acceptance dokumen.
 - [x] Re-audit independen fresh-room dikesampingkan atas instruksi eksplisit pemilik pada 2 Januari 2027. Verdict PASS yang dicatat adalah PASS audit internal penulis, bukan PASS independen. Review ahli Matematika bukan persyaratan.
-- [ ] Approval pemilik SD-01: menunggu keputusan eksplisit pemilik atas dokumen v2.2. Waiver re-audit independen berlaku untuk SD-01 dan tidak mengubah status persetujuan Master Blueprint Matematika.
+- [x] Approval pemilik SD-01: DISETUJUI pada 2 Januari 2027 untuk Blueprint Khusus Pecahan Senilai v2.2 sebagai dokumen desain. Approval ini tidak mengesahkan Master Blueprint Matematika dan bukan izin produksi HTML/H5P/aset final atau deployment.
 
 **Bukan acceptance blocker repository materi:** pilot siswa, kalibrasi empiris, analytics, LMS runtime, integrasi HTML/H5P/xAPI, dan pengujian operasional. Semua itu adalah tahap downstream yang dilakukan/dicatat pada repository LMS atau tata kelola sekolah; tidak boleh digunakan untuk menahan kelengkapan dokumen konten.
 
@@ -1240,9 +1240,9 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 ### 17.4 Status persetujuan
 
 - Master Blueprint Matematika (master-blueprint-mat.md): DRAFT; masih menunggu review independen pihak ketiga sesuai project-rules.md §6.4 dan §7.2.
-- Blueprint Khusus Pecahan Senilai (Material ID SD-01) v2.2: **PASS — AUDIT INTERNAL PENULIS**. Atas instruksi pemilik tanggal 2 Januari 2027, re-audit independen fresh-room dilewati/diwaive. Ini bukan verdict independen; verdict PASS WITH CONDITIONS terdahulu tetap hanya berlaku pada versi yang disebut dalam provenance audit historis. Aset final belum diproduksi.
+- Blueprint Khusus Pecahan Senilai (Material ID SD-01) v2.2: **APPROVED — DISETUJUI PEMILIK pada 2 Januari 2027** sebagai dokumen desain, dengan dasar **PASS — AUDIT INTERNAL PENULIS** dan waiver re-audit independen fresh-room atas instruksi pemilik. Ini bukan verdict independen; verdict PASS WITH CONDITIONS terdahulu tetap hanya berlaku pada versi yang disebut dalam provenance audit historis. Aset final belum diproduksi. Produksi HTML/H5P/aset final dan deployment tetap memerlukan mandat/approval produksi terpisah.
 - Untuk SD-01 v2.2, pemilik telah memilih melewati re-audit independen. Status PASS dibatasi pada audit internal penulis yang terdokumentasi; tidak menyatakan novelty atau seluruh kualitas item telah diverifikasi pihak ketiga. Temuan dan batas yang belum diuji tetap dicatat transparan.
-- Status progres, checklist internal, dan PASS audit penulis bukan pengganti persetujuan pemilik. Untuk SD-01 v2.2, persetujuan pemilik adalah gerbang keputusan berikutnya; tidak ada lagi syarat re-audit independen untuk bab ini karena telah diwaive secara eksplisit. Persetujuan SD-01 tidak sekaligus mengesahkan Master Blueprint Matematika yang masih berstatus DRAFT.
+- Approval pemilik SD-01 v2.2 telah diberikan pada 2 Januari 2027. Status ini mengesahkan dokumen desain SD-01 dalam ruang lingkup yang dinyatakan; tidak mengesahkan Master Blueprint Matematika yang masih DRAFT dan tidak memberi izin produksi/deployment.
 
 ## 18. Riwayat dan provenance rekonstruksi
 
