@@ -304,3 +304,4 @@ Jangan membuat angka/kuota tahun baru dari asumsi atau berita tidak resmi.
 - **Tanggal persetujuan:** 2 Januari 2027
 - **Dasar persetujuan:** Owner menyatakan telah membaca dokumen dan memberikan persetujuan eksplisit ("approved").
 - **Batas persetujuan:** hanya berlaku untuk `acuan-tka-mat.md` versi 1.4; tidak otomatis menyetujui `master-blueprint-mat.md`, `ai-audit-reference-mat.md`, blueprint bab, implementasi LMS, atau versi dokumen berikutnya.
+- **Penegasan keputusan Owner — 3 Januari 2027:** Owner menyetujui kerangka/benchmark desain waktu internal Matematika (Easy 60 detik, Medium 90 detik, Hard 120 detik) sebagai benchmark desain yang perlu dikalibrasi. Persetujuan ini bukan bukti bahwa kalibrasi empiris telah selesai atau bahwa angka tersebut telah tervalidasi pada populasi murid; status kalibrasi item tetap harus mengikuti evidence pilot dan protokol dokumen.
