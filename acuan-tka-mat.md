@@ -292,6 +292,7 @@ Jangan membuat angka/kuota tahun baru dari asumsi atau berita tidak resmi.
 - 1.0 — 1 Januari 2027: protokol pertama; pemisahan profil resmi TKA, klasifikasi item internal, target waktu item, dan data aktual siswa.
 - 1.1 — 1 Januari 2027: memperjelas pemisahan bentuk respons dan stimulus, serta persyaratan evidence untuk klaim frekuensi kemunculan materi/jenis soal.
 - 1.2 — 2 Januari 2027: menandai jumlah 30 butir TKA 2026 sebagai belum terverifikasi dari sumber primer yang diperiksa; menghapus rata-rata turunan 2,5 menit/butir; menyelaraskan schema timing dan status kalibrasi.
+- 1.3 — 2 Januari 2027: memperbarui status jumlah 30 butir menjadi VERIFIED — OFFICIAL POST-ADMINISTRATION REPORT berdasarkan publikasi resmi BBPMP Kemendikdasmen dan siaran pers resmi Kemendikdasmen; mempertahankan pembedaan antara bukti operasional dan ketentuan normatif.
 - 1.4 — 2 Januari 2027: menetapkan fungsi profil TKA sebagai model acuan desain latihan Matematika berbasis waktu dan ujian sekolah Matematika Les Cadas; mengunci pemisahan profil paket, ritme agregat 2,5 menit, benchmark item 60/90/120 detik, dan waktu aktual siswa. Owner menyetujui versi 1.4 pada 2 Januari 2027; approval dicatat pada §12.
 
 ## 12. Persetujuan Owner
