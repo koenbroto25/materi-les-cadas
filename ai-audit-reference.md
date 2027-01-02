@@ -1,6 +1,6 @@
 # AI Audit Reference — Pedoman Audit Blueprint Pembelajaran Les Cadas
 
-- **Status:** REVISED — versi 1.5 menyelaraskan batas audit blueprint/konten dengan pengujian runtime pada repository LMS. Status approval dokumen ini: NOT RECORDED / NOT VERIFIED dalam repository; jangan menyimpulkan approval dari changelog atau approval dokumen lain. Dokumen tunduk pada `master-blueprint.md` dan master blueprint domain yang relevan. Approval dokumen audit tidak menggantikan approval blueprint bab atau verifikasi independen.
+- **Status:** REVISED — versi 1.6 menambahkan rujukan eksplisit pada aturan khusus domain Matematika: S02-A dan S02-B wajib di setiap bab, dengan TKA sebagai model acuan latihan soal berbasis waktu dan ujian sekolah Matematika Les Cadas. Status approval dokumen ini: NOT RECORDED / NOT VERIFIED dalam repository; jangan menyimpulkan approval dari changelog atau approval dokumen lain. Dokumen tunduk pada `master-blueprint.md` dan master blueprint domain yang relevan. Approval dokumen audit tidak menggantikan approval blueprint bab atau verifikasi independen.
 - **Versi:** 1.6
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** master blueprint universal dan seluruh blueprint mata pelajaran/bab Les Cadas.
