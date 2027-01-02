@@ -19,12 +19,15 @@
 | TKA-GUIDE-2026 | Kepmendikdasmen No. 56 Tahun 2026, Pedoman Penyelenggaraan TKA dan AN | Pelaksanaan, mata uji, jadwal dan alokasi waktu TKA 2026 |
 | TKA-SD-WEB | Portal resmi Pusat Asesmen Pendidikan, kerangka TKA Matematika SD | Interpretasi/cek silang matriks SD terkini |
 | TKA-SMP-WEB | Portal resmi Pusat Asesmen Pendidikan, kerangka TKA Matematika SMP | Interpretasi/cek silang matriks SMP terkini |
+| TKA-OPS-2026 | Publikasi resmi BBPMP Kemendikdasmen pascapelaksanaan TKA SD/SMP 2026 | Konfirmasi operasional jumlah 30 soal; bukan pengganti regulasi normatif |
 
 URL:
 - https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/6023_Salinan%20Perkaban%20Nomor%2047%20Tahun%202025%20tentang%20Kerangka%20Asesmen%20TKA_SD_MI%20dan%20SMP_MTs.pdf
 - https://pusmendik.kemendikdasmen.go.id/uploads/regulasi/Kepmendikdasmen_No_56_Tahun_2026_Pedoman_TKA_AN.pdf
 - https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/
 - https://pusmendik.kemendikdasmen.go.id/tka/kerangka/smp/
+- https://bbpmpjatim.kemendikdasmen.go.id/main/ini-jadwal-lengkap-tka-sd-dan-smp-2026-dan-sesinya/
+- https://www.kemendikdasmen.go.id/siaran-pers/15057-kepala-smpn-2-wates-akui-tka-jadi-kesempatan-murid-menguji-kemampuan-berpikir-tingkat-tinggi
 
 Aturan:
 1. Gunakan dokumen normatif sebagai rujukan utama; portal resmi menjadi cek silang konten dan pembaruan.
@@ -39,15 +42,16 @@ Aturan:
 | Parameter | SD/MI 2026 | SMP/MTs 2026 |
 |---|---|---|
 | Mata uji hari pertama | Matematika termasuk Numerasi | Matematika termasuk Numerasi |
-| Jumlah butir Matematika | NOT VERIFIED dari sumber primer yang berhasil diperiksa | NOT VERIFIED dari sumber primer yang berhasil diperiksa |
+| Jumlah butir Matematika | 30 butir (terkonfirmasi melalui publikasi resmi BBPMP Kemendikdasmen pascapelaksanaan; bukan angka yang dinyatakan dalam Perkaban 047/H/AN/2025) | 30 butir (terkonfirmasi melalui publikasi resmi BBPMP Kemendikdasmen dan siaran pers Kemendikdasmen pascapelaksanaan; bukan angka yang dinyatakan dalam Perkaban 047/H/AN/2025) |
 | Alokasi Matematika | 75 menit | 75 menit |
 | Rata-rata alokasi per butir | Tidak dihitung sebelum jumlah butir terverifikasi | Tidak dihitung sebelum jumlah butir terverifikasi |
 | Latihan sebelum mata uji | 10 menit | 10 menit |
 | Survei setelah mata uji | Survei Karakter 20 menit | Survei Karakter 20 menit |
 
 Interpretasi:
-- Alokasi 75 menit adalah durasi mata uji Matematika yang terverifikasi pada pedoman yang diperiksa.
-- Jumlah 30 butir dan rata-rata 2,5 menit/butir belum boleh dinyatakan sebagai ketentuan normatif karena sumber primer yang diperiksa belum membuktikannya.
+- Alokasi 75 menit adalah durasi mata uji Matematika yang ditetapkan dalam Kepmendikdasmen No. 56 Tahun 2026, Pedoman Penyelenggaraan TKA dan AN.
+- Jumlah 30 butir dikonfirmasi oleh publikasi resmi BBPMP Kemendikdasmen pascapelaksanaan TKA SD/SMP 2026; siaran pers resmi Kemendikdasmen juga memuat kesaksian peserta SMP tentang 30 soal dalam 75 menit. Bukti ini mendukung profil operasional pelaksanaan 2026, tetapi tidak boleh dikutip seolah-olah jumlah 30 ditetapkan oleh Perkaban 047/H/AN/2025.
+- Dengan demikian, angka 30 berstatus VERIFIED — OFFICIAL POST-ADMINISTRATION REPORT, bukan NORMATIVE REQUIREMENT. Simpan provenance dan jenis sumber secara eksplisit.
 - Jangan menetapkan hard limit per item berdasarkan pembagian durasi total.
 - Simulasi yang mengklaim mereplikasi profil resmi hanya boleh menetapkan jumlah item setelah parameter itu ditemukan pada sumber normatif primer yang dapat dikutip.
 - Untuk tahun selain 2026, verifikasi pedoman tahun tersebut sebelum menggunakan angka historis.
@@ -187,7 +191,7 @@ Pemeriksaan:
 1. Pastikan semua target skill yang dinyatakan benar-benar terwakili.
 2. Jangan menyimpulkan paket representatif dari jumlah soal saja.
 3. Jangan menyamakan distribusi difficulty dengan distribusi cognitive_level.
-4. Bila paket menyatakan simulasi TKA 2026 SD/SMP, gunakan durasi 75 menit yang terverifikasi; jumlah item wajib mengikuti sumber primer yang berhasil diverifikasi. Jangan mencantumkan 30 item sebagai ketentuan resmi sampai sumber normatif yang membuktikannya ditemukan.
+4. Bila paket menyatakan simulasi TKA 2026 SD/SMP, gunakan durasi 75 menit dan jumlah 30 item berdasarkan sumber operasional resmi pascapelaksanaan; jangan menyebut jumlah item sebagai ketentuan Perkaban 047/H/AN/2025.
 5. Komposisi item harus mengikuti blueprint paket dan materi yang relevan; jangan mengarang kuota per elemen jika tidak tersedia di sumber resmi.
 6. Untuk latihan akhir satu bab, tidak wajib memakai 30 item atau 75 menit; nyatakan bahwa itu asesmen bab, bukan simulasi TKA penuh.
 7. Total target item tidak harus sama dengan durasi paket; selisih adalah ruang alokasi untuk item yang memerlukan waktu lebih dan review.
@@ -272,3 +276,4 @@ Jangan membuat angka/kuota tahun baru dari asumsi atau berita tidak resmi.
 - 1.0 — 1 Januari 2027: protokol pertama; pemisahan profil resmi TKA, klasifikasi item internal, target waktu item, dan data aktual siswa.
 - 1.1 — 1 Januari 2027: memperjelas pemisahan bentuk respons dan stimulus, serta persyaratan evidence untuk klaim frekuensi kemunculan materi/jenis soal.
 - 1.2 — 2 Januari 2027: menandai jumlah 30 butir TKA 2026 sebagai belum terverifikasi dari sumber primer yang diperiksa; menghapus rata-rata turunan 2,5 menit/butir; menyelaraskan schema timing dan status kalibrasi.
+- 1.3 — 2 Januari 2027: memperbarui status jumlah 30 butir menjadi VERIFIED — OFFICIAL POST-ADMINISTRATION REPORT berdasarkan publikasi resmi BBPMP Kemendikdasmen dan siaran pers resmi Kemendikdasmen; mempertahankan pembedaan antara bukti operasional dan ketentuan normatif.
