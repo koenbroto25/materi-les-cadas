@@ -1,7 +1,7 @@
 # AI Audit Reference — Pedoman Audit Blueprint Pembelajaran Les Cadas
 
-- **Status:** REVISED — versi 1.4. Status approval dokumen ini: NOT RECORDED / NOT VERIFIED dalam repository; jangan menyimpulkan approval dari changelog atau approval dokumen lain. Dokumen tunduk pada `master-blueprint.md` dan master blueprint domain yang relevan. Approval dokumen audit tidak menggantikan approval blueprint bab atau verifikasi independen.
-- **Versi:** 1.4
+- **Status:** REVISED — versi 1.5 menyelaraskan batas audit blueprint/konten dengan pengujian runtime pada repository LMS. Status approval dokumen ini: NOT RECORDED / NOT VERIFIED dalam repository; jangan menyimpulkan approval dari changelog atau approval dokumen lain. Dokumen tunduk pada `master-blueprint.md` dan master blueprint domain yang relevan. Approval dokumen audit tidak menggantikan approval blueprint bab atau verifikasi independen.
+- **Versi:** 1.5
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** master blueprint universal dan seluruh blueprint mata pelajaran/bab Les Cadas.
 - **Berlaku untuk:** AI auditor, instructional designer, penulis materi, subject-matter reviewer, guru/akademisi, developer LMS, dan QA.
@@ -273,20 +273,28 @@ AI auditor harus menguji desain secara adversarial:
 - Apakah remediasi mengatasi akar kesalahan?
 - Apakah alur dapat diselesaikan murid sesuai usia dan kemampuan perangkat?
 
-### Tahap 5 — Audit teknis dan implementability
-Periksa apakah rancangan dapat diterjemahkan ke LMS/HTML/H5P tanpa menebak:
-- manifest dan ID;
-- status sesi dan dependensi;
-- input/output event;
-- evidence dan attempt;
-- routing dan fallback;
-- lazy loading dan ukuran sesi;
-- resume dan idempotensi;
-- keamanan, authorization, dan validasi payload;
-- accessibility dan perangkat low-end;
-- observability dan acceptance tests.
+### Tahap 5 — Audit implementability dan batas pengujian teknis
 
-Jangan mengklaim runtime pass dari pemeriksaan dokumen. Bedakan audit desain, static/schema validation, unit/integration/E2E, H5P runtime, accessibility testing, dan uji murid.
+**A. Pemeriksaan pada repository materi/blueprint**
+Periksa apakah rancangan konten dapat diterjemahkan tanpa menebak:
+- manifest konten dan konsistensi Session ID, Skill ID, Activity/Item ID, Error Code, serta versi;
+- status sesi, dependensi pedagogis, kondisi selesai, dan transisi;
+- definisi input/output evidence, rubrik, attempt secara semantik, dan kebutuhan data;
+- routing pedagogis, fallback konten, lazy loading sebagai kebutuhan, serta ukuran/modularitas sesi;
+- kebutuhan aksesibilitas dan perangkat yang harus dipenuhi;
+- acceptance criteria dan kebutuhan integrasi yang harus diuji di repository LMS.
+
+Pada tahap ini auditor hanya menilai kelengkapan kontrak konten dan implementability rancangan. Jangan menetapkan desain API/state machine, mekanisme penyimpanan, idempotensi, retry teknis, authorization, atau observability runtime sebagai kewajiban isi repository materi.
+
+**B. Pengujian pada repository LMS/artefak produksi**
+Pemeriksaan berikut dilakukan pada repository dan lingkungan implementasi yang sesuai, bukan disimpulkan dari blueprint:
+- input/output event aktual, attempt, penyimpanan, resume, idempotensi, dan duplicate submit;
+- routing/unlock nyata, fallback teknis, network retry, serta pemulihan gangguan;
+- keamanan, authorization, validasi payload, akses media, dan proteksi data;
+- integrasi H5P/xAPI, observability, browser/perangkat, dan performance;
+- unit, integration, E2E, accessibility, serta acceptance tests.
+
+Jangan mengklaim runtime PASS dari pemeriksaan dokumen atau checklist desain. Bedakan audit desain/konten, static/schema validation, unit/integration/E2E, H5P runtime, accessibility testing, dan uji murid. Setiap hasil harus menyebut objek, versi/commit, lingkungan, serta evidence pengujian.
 
 ### Tahap 6 — Laporan dan rekomendasi
 Untuk setiap temuan, berikan:
@@ -499,3 +507,4 @@ Dokumen pedoman audit ini juga harus diaudit. Sebelum digunakan pada blueprint b
 - **1.2 — 2 Januari 2027:** menyelaraskan urutan fresh-room review independen sebelum approval pemilik, audit AI internal setelah approval, serta batas klaim reviewer LLM eksternal.
 - **1.3 — 2 Januari 2027:** menambahkan kriteria audit universal bersyarat untuk kompetensi berbatas waktu: bukti presisi harus mendahului latihan kecepatan, presisi dipantau terpisah dari waktu, dan penurunan presisi harus memicu remediasi yang relevan. Rincian implementasi tetap mengikuti blueprint domain dan tidak menyeragamkan metode antar mata pelajaran.
 - **1.4 — 2 Januari 2027:** memperjelas hierarki audit dengan master blueprint domain dan acuan pendukung; menyelaraskan kontrak S01 Full HTML inti; menambahkan pemeriksaan kualitas distraktor PG; menempatkan aktivitas tambahan guru sebagai rekomendasi opsional kecuali diwajibkan blueprint; memperjelas status subordinasi dan approval dokumen audit. Commit perubahan: `6a61be604534fd8303b386d9fc5da1840f9fb7d7`.
+- **1.5 — 2 Januari 2027:** memisahkan audit implementability pada repository materi dari pengujian teknis/runtime pada repository LMS; memperjelas bahwa blueprint hanya menetapkan kontrak konten, kebutuhan integrasi, dan acceptance criteria, sedangkan event transport, penyimpanan, idempotensi, retry, authorization, observability, dan pengujian runtime harus diverifikasi pada implementasi.
