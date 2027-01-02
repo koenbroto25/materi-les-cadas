@@ -1,6 +1,6 @@
 # AI Audit Reference — Pedoman Audit Blueprint Pembelajaran Les Cadas
 
-- **Status:** Standar prosedur audit universal; tunduk pada `master-blueprint.md` dan master blueprint domain yang relevan. Approval dokumen audit tidak menggantikan approval blueprint bab atau verifikasi independen.
+- **Status:** REVISED — versi 1.4. Status approval dokumen ini: NOT RECORDED / NOT VERIFIED dalam repository; jangan menyimpulkan approval dari changelog atau approval dokumen lain. Dokumen tunduk pada `master-blueprint.md` dan master blueprint domain yang relevan. Approval dokumen audit tidak menggantikan approval blueprint bab atau verifikasi independen.
 - **Versi:** 1.4
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** master blueprint universal dan seluruh blueprint mata pelajaran/bab Les Cadas.
@@ -48,7 +48,7 @@ Daftar di atas bukan urutan yang membuat satu dokumen selalu mengalahkan semua d
 - **Kebenaran kurikulum dan asesmen:** sumber resmi yang berlaku dan telah diverifikasi. Keputusan pemilik tidak dapat mengubah fakta atau ketentuan resmi; konflik harus diangkat.
 - **Keputusan produk dan pedagogi Les Cadas:** keputusan eksplisit pemilik yang terdokumentasi, sepanjang tidak bertentangan dengan ketentuan kurikulum, keselamatan, atau hukum yang berlaku.
 - **Kebenaran materi bab:** materi sumber final dan rujukan bidang studi yang dapat diverifikasi. Jika materi sumber diduga salah, jangan menyalinnya sebagai fakta; tandai dan minta verifikasi ahli.
-- **Standar desain:** master blueprint menetapkan prinsip universal; blueprint bab menerapkannya secara spesifik dan tidak boleh menghapus persyaratan universal tanpa alasan dan persetujuan.
+- **Standar desain:** `master-blueprint.md` menetapkan prinsip universal; master blueprint domain (misalnya `master-blueprint-mat.md`) mengoperasionalkan prinsip untuk bidang studi; blueprint bab menerapkannya secara spesifik dan tidak boleh menghapus persyaratan universal/domain tanpa alasan dan persetujuan.
 - **Implementasi teknis:** spesifikasi LMS dan bukti implementasi aktual. lms-recommendation.md adalah rekomendasi desain, bukan bukti bahwa fitur sudah tersedia.
 - **Artefak turunan:** harus konsisten dengan blueprint yang telah disetujui dan tidak boleh menjadi sumber keputusan yang mengubahnya secara diam-diam.
 
@@ -498,3 +498,4 @@ Dokumen pedoman audit ini juga harus diaudit. Sebelum digunakan pada blueprint b
 - **1.1 — 1 Januari 2027:** audit dan perbaikan tata kelola sumber berdasarkan domain otoritas, logika keputusan severity, rubrik skor, privasi dan perlindungan anak, bias/fairness, aksesibilitas teruji, serta self-audit dan change control.
 - **1.2 — 2 Januari 2027:** menyelaraskan urutan fresh-room review independen sebelum approval pemilik, audit AI internal setelah approval, serta batas klaim reviewer LLM eksternal.
 - **1.3 — 2 Januari 2027:** menambahkan kriteria audit universal bersyarat untuk kompetensi berbatas waktu: bukti presisi harus mendahului latihan kecepatan, presisi dipantau terpisah dari waktu, dan penurunan presisi harus memicu remediasi yang relevan. Rincian implementasi tetap mengikuti blueprint domain dan tidak menyeragamkan metode antar mata pelajaran.
+- **1.4 — 2 Januari 2027:** memperjelas hierarki audit dengan master blueprint domain dan acuan pendukung; menyelaraskan kontrak S01 Full HTML inti; menambahkan pemeriksaan kualitas distraktor PG; menempatkan aktivitas tambahan guru sebagai rekomendasi opsional kecuali diwajibkan blueprint; memperjelas status subordinasi dan approval dokumen audit.
