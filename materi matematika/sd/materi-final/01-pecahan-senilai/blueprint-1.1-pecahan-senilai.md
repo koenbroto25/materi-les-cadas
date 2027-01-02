@@ -2,7 +2,7 @@
 
 - **Versi:** 2.2 — revisi internal pasca-audit independen: koreksi kunci MCMA, spesifikasi opsi kanonis, konsistensi CTX-02, aturan jawaban ekuivalen, dan cakupan asesmen visual.
 - **Tanggal:** 2 Januari 2027.
-- **Status desain:** REVISED v2.1 — audit struktural penulis memperbaiki delimiter matriks, opsi MCMA yang belum eksplisit, serta sembilan item proses yang masih memerlukan RUBRIC_REVIEW. Re-audit independen fresh-room v2.1 dan approval pemilik tetap pending; blueprint belum berstatus APPROVED. Review ahli Matematika bukan persyaratan acceptance. Aset final belum diproduksi; produksi tetap terkunci.
+- **Status desain:** REVISED v2.2 — revisi dan audit internal penulis selesai; 84 item terdaftar, 84 ID unik, 59 item PGK MCMA, dan tidak ada `RUBRIC_REVIEW` pada matriks aktif. Re-audit independen fresh-room atas v2.2 dan approval pemilik tetap pending; blueprint belum berstatus APPROVED. Review ahli Matematika bukan persyaratan acceptance. Aset final belum diproduksi; produksi tetap terkunci.
 - **Status produksi:** TERKUNCI. Dokumen ini bukan izin membuat HTML, H5P, video, aset final, atau melakukan deployment.
 - **Material ID:** SD-01.
 - **Jenjang:** SD/MI kelas 6; persiapan TKA Matematika.
@@ -671,7 +671,7 @@ Tabel ini menjadi spesifikasi kanonis untuk item yang sebelumnya hanya menyebut 
 | RT-RULE-B | Dari 7/15 diperoleh 21/45. Pilih faktor dan semua bukti benar: (A) faktor 3; (B) faktor 2; (C) faktor 4; (D) 7×3=21; (E) 15×3=45; (F) 21/45 dibagi 3/3 kembali menjadi 7/15; (G) faktor pembilang dan penyebut boleh berbeda. | A, D, E, F |
 | CTX-03 | Dua panjang ditulis 7/12 m dan 21/36 m. Pilih satu kesimpulan: (A) panjang sama; (B) panjang berbeda; (C) tidak dapat dibandingkan. Pilih semua alasan benar: (D) 7/12×3/3=21/36; (E) pembilang dan penyebut dikali faktor sama; (F) kedua pecahan senilai; (G) 21/36 lebih besar karena angkanya lebih besar. | A, D, E, F |
 
-**Aturan penerimaan isian:** jawaban pecahan ekuivalen diterima hanya jika prompt tidak meminta bentuk paling sederhana/format tertentu; bila diminta bentuk paling sederhana, hasil harus memiliki FPB pembilang-penyebut 1; jawaban kuantitas harus mengikuti satuan yang diminta; spasi dan simbol boleh dinormalisasi tetapi nilai, unit, dan bentuk matematis tidak boleh diubah. RT-SIMP-A menerima rute langsung ÷4 atau bertahap ÷2 lalu ÷2, dengan hasil antara dan akhir tervalidasi.
+**Aturan penerimaan dan normalisasi isian (spesifikasi konten):** (1) Isian bilangan bulat menerima nilai numerik yang tepat; nol di depan dan spasi tepi boleh diabaikan, tetapi tanda, digit, dan nilai tidak boleh berubah. (2) Isian pecahan menerima `a/b` atau bentuk pecahan ekuivalen hanya jika prompt tidak meminta bentuk paling sederhana; jika meminta bentuk paling sederhana, pembilang/penyebut harus positif, penyebut tidak nol, dan FPB = 1. (3) Isian kuantitas menerima nilai numerik yang tepat dengan unit yang diminta; variasi kapitalisasi/spasi unit boleh dinormalisasi (`L`/`l`, `cm`), tetapi unit berbeda, nilai berbeda, atau unit yang hilang tidak diterima bila prompt meminta unit. (4) Isian multi-kotak dinilai per field dan tidak boleh menggeser jawaban antarfield. (5) Tanda koma desimal tidak digunakan untuk jawaban pada item SD-01 ini; tidak ada toleransi pembulatan. (6) Respons kosong/format tak terbaca berstatus BLANK/INVALID, bukan INCORRECT. Pemetaan hasil dan field harus mengikuti kunci item di §§5–12 dan §15.3; aturan normalisasi ini tidak mengubah kunci matematis. RT-SIMP-A menerima rute langsung ÷4 atau bertahap ÷2 lalu ÷2, dengan kedua pembilang dan penyebut dibagi faktor sama pada setiap tahap dan hasil akhir 4/7.
 
 **Pemisahan prompt-kunci:** teks siswa hanya memuat stimulus, instruksi, dan opsi. Kunci, feedback benar, serta penjelasan solusi disimpan sebagai data penilaian tersembunyi dan baru boleh ditampilkan setelah respons dikunci. CP-02 tetap satu item dengan dua komponen scoring terpisah; UI boleh menampilkan dua layar berurutan tanpa menggabungkan key set.
 
@@ -805,7 +805,7 @@ Matriks ini berada di blueprint yang sama agar spesifikasi item, evidence, dan t
 - **Provenance:** seluruh 84 item adalah rancangan konten internal SD-01 pada blueprint v1.1. Tidak ada klaim bahwa item berasal dari bank soal resmi TKA. Status provenance per item: `INTERNAL_BLUEPRINT_DESIGN`.
 - **Review status:** seluruh item `DRAFT — MENUNGGU RE-AUDIT INDEPENDEN`. Label level kognitif di bawah bersifat pemetaan editorial awal; `NOT_MAPPED` berarti item diagnostik prasyarat dan bukan klaim level kognitif TKA.
 - **Novelty check:** `NOT_VERIFIED` untuk seluruh item sampai auditor membandingkan prompt, stimulus, angka, struktur penalaran, dan representasi terhadap materi sumber lengkap serta seluruh item lain dalam paket. ID berbeda saja tidak membuktikan novelty.
-- **Rubric/key version:** versi item bersifat per-item dan tercatat di §15.3. Revisi v2.2 menaikkan 19 item yang prompt/opsi/kunci/scoring/mapping-nya berubah menjadi `item_version = 2.1`; item lain mempertahankan versi historisnya. Versi dokumen blueprint tidak otomatis mengubah versi item.
+- **Rubric/key version:** versi item bersifat per-item dan tercatat di §15.3. Revisi v2.2 menaikkan 20 item yang prompt/opsi/kunci/scoring/mapping-nya berubah menjadi `item_version = 2.1`; 64 item lain mempertahankan versi historisnya. Versi dokumen blueprint tidak otomatis mengubah versi item.
 - **Evidence fields:** untuk semua item minimal `item_id, item_version, response, correctness, scoring_basis`; tambahkan `model_or_working, rationale, representation` jika prompt meminta proses/alasan/visual. Ini adalah spesifikasi bukti konten, bukan skema event atau API LMS.
 - **Timing start/stop:** untuk semua item, mulai ketika prompt dan stimulus lengkap sudah tampil dan item siap dikerjakan; waktu membaca termasuk. Berhenti ketika jawaban final dikirim atau manipulasi interaktif final dikonfirmasi. Tidak ada pause/resume atau aturan runtime yang ditetapkan di sini.
 - **Target time:** `target_time_sec = NOT_CALIBRATED` untuk setiap item. Tidak ditetapkan angka perkiraan tanpa klasifikasi kesulitan dan dasar kalibrasi item. Ini bukan berarti item bebas timing; artinya target numeriknya belum boleh diklaim.
@@ -834,7 +834,7 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 
 ### 15.3 Matriks traceability individual
 
-Terdapat 84 item dengan ID unik. Pada v2.2, 19 item yang prompt/opsi/kunci/scoring/mapping-nya berubah menggunakan `item_version = 2.1`; 65 item lainnya mempertahankan versi historis yang tercantum per baris. Setiap baris mencantumkan `target_time_sec = NOT_CALIBRATED`, klasifikasi `core_enrichment` (`PREREQUISITE` atau `CORE`), dan `rubric_profile` yang merujuk §10.3. Status review tetap `DRAFT — MENUNGGU RE-AUDIT INDEPENDEN`; pencatatan metadata bukan bukti novelty atau approval.
+Terdapat 84 item dengan ID unik. Pada v2.2, 20 item yang prompt/opsi/kunci/scoring/mapping-nya berubah menggunakan `item_version = 2.1`; 64 item lainnya mempertahankan versi historis yang tercantum per baris. Setiap baris mencantumkan `target_time_sec = NOT_CALIBRATED`, klasifikasi `core_enrichment` (`PREREQUISITE` atau `CORE`), dan `rubric_profile` yang merujuk §10.3. Delapan item diagnostik S00 diberi `cognitive level` NOT_MAPPED karena mengukur kesiapan prasyarat, bukan level tuntutan item inti; klasifikasi tersebut disengaja dan bukan data yang hilang. Status review tetap `DRAFT — MENUNGGU RE-AUDIT INDEPENDEN`; pencatatan metadata bukan bukti novelty atau approval.
 
 | Item ID | item_version | Sesi / source reference | Skill / prerequisite | Asset | Format / scoring_basis | Cognitive level* | Error code | Evidence / accuracy criterion | Timing mode | target_time_sec | core_enrichment | rubric_profile |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1168,7 +1168,7 @@ Revisi v2.0 mengubah format bukti alasan pada jalur mandiri. Item yang meminta p
 | AUD-04 | Perluas FT-14 menjadi bukti visual dan aturan; mapping EQUIV-VISUAL + EQUIV-RULE dan aset V02. | AUTHOR-FIXED; visual source belum diproduksi |
 | AUD-05 | Perjelas SP2-TEACH-M01: lima kelompok horizontal berisi empat titik; opsi D menyatakan empat kelompok horizontal berisi lima sehingga salah. | AUTHOR-FIXED |
 | AUD-06 | RT-SIMP-A menerima rute langsung ÷4 atau bertahap ÷2 lalu ÷2. | AUTHOR-FIXED |
-| AUD-07 | Tambahkan aturan penerimaan isian dan normalisasi satuan. | AUTHOR-FIXED; uji implementasi pending |
+| AUD-07 | Tetapkan normalisasi input konten: nilai numerik eksak; pecahan ekuivalen hanya bila bentuk paling sederhana tidak diminta; unit wajib cocok; multi-kotak dinilai per field; blank/invalid dipisahkan dari salah. | AUTHOR-SPECIFIED; runtime implementation/test out of scope |
 | AUD-08 | Faktor 6/7 hanya digunakan bila prior-learning terverifikasi sesuai §1.2. | DISPOSITIONED |
 | AUD-09 | Variasikan pasangan bukti EQUAL-WHOLE: CTX-02 memakai 2/3; GATE-01E memakai 3/4. Keduanya tetap menguji whole diketahui berbeda dengan stimulus berbeda. | AUTHOR-FIXED |
 | AUD-10 | Tegaskan versi item per baris terpisah dari versi dokumen. | AUTHOR-FIXED |
@@ -1213,7 +1213,7 @@ Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi ya
 
 ### 17.2 Batas klaim
 
-Belum ada aset final, HTML, H5P, runtime, uji aksesibilitas, pilot siswa, kalibrasi, atau evaluasi efektivitas. Audit independen fresh-room 1 Januari 2027 atas baseline `4cd86ba9565e009ab6850b62f3ef302fc4fde7c1` memberi verdict CHANGES REQUIRED (8 MAJOR, 8 MINOR, 11 OBSERVATION). Blueprint v1.2 telah menerima revisi penulis untuk AUD-01–AUD-16; seluruhnya AUTHOR-ADDRESSED, bukan CLOSED, dan menunggu re-audit independen pada commit terbaru. Audit internal/LLM tidak menggantikan re-audit independen fresh-room atau approval pemilik. Review ahli Matematika tidak diwajibkan.
+Belum ada aset final, HTML, H5P, runtime, uji aksesibilitas, pilot siswa, kalibrasi, atau evaluasi efektivitas. Audit independen fresh-room terdahulu atas baseline `4cd86ba9565e009ab6850b62f3ef302fc4fde7c1` memberi verdict CHANGES REQUIRED (8 MAJOR, 8 MINOR, 11 OBSERVATION); verdict itu bukan verdict atas v2.2. Revisi penulis v2.2 telah menindaklanjuti AUD-01–AUD-14 sebagaimana dicatat pada §15.4I, tetapi penutupan temuan tetap memerlukan verifikasi independen. Audit internal/LLM tidak menggantikan re-audit independen fresh-room atau approval pemilik. Review ahli Matematika tidak diwajibkan.
 
 ### 17.3 Batas cakupan repository materi
 
