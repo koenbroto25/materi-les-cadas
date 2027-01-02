@@ -829,7 +829,7 @@ Aturan ini berlaku untuk setiap item mandiri S00, SP1/SP2, S01 checkpoint/gate, 
 
 **Kontrak penskoran MCMA:** setiap item harus mencantumkan daftar opsi benar dan daftar distraktor secara eksplisit pada prompt/item spec. Skor penuh = semua opsi benar dipilih dan tidak ada distraktor dipilih. Jawaban yang hanya memilih sebagian opsi benar atau memilih opsi salah dicatat PARTIAL/INCORRECT sesuai komponen diagnostik dan tidak dihitung sebagai bukti positif mastery/PASS. Sistem tidak boleh memberi kredit proses yang tidak dikumpulkan. MCMA tidak boleh memaksa siswa memilih alasan yang tidak relevan dengan stimulus; pilih subset yang tepat dari bank di atas.
 
-**Pengecualian yang ketat:** item numerik yang hanya meminta hasil dan memiliki kunci otomatis boleh tetap berupa isian numerik tanpa alasan. Item manipulasi visual/garis bilangan boleh tetap interaktif, tetapi jika prompt meminta alasan, komponen alasan harus disajikan sebagai MCMA terpisah. Uraian bebas hanya aktivitas guru-led tambahan dan tidak termasuk 84 item mandiri wajib.
+**Pengecualian yang ketat:** item numerik yang hanya meminta hasil dan memiliki kunci otomatis boleh tetap berupa isian numerik tanpa alasan. Item manipulasi visual/garis bilangan boleh tetap interaktif, tetapi jika prompt meminta alasan, komponen alasan harus disajikan sebagai MCMA terpisah. Uraian bebas hanya aktivitas guru-led tambahan dan tidak termasuk item mandiri wajib.
 
 ### 10.3 Rubric profile operasional per Skill ID
 
@@ -976,7 +976,7 @@ Setiap komponen diberi deskriptor yang dapat diamati dan skor yang jelas. N/A ha
 
 ### 14.2 Ketepatan dan timing
 
-Setiap latihan soal wajib memiliki spesifikasi presisi jawaban DAN presisi timing. Tidak boleh ada latihan soal tanpa profil timing. Untuk setiap latihan, tentukan:
+Setiap latihan soal wajib memiliki field timing_mode dan target_time_sec individual, tetapi tidak semua fase melatih kecepatan. ACCURACY_FIRST mengutamakan ketepatan tanpa timer bertekanan; latihan timing baru aktif pada S02-B setelah presisi dan kalibrasi terpenuhi. Untuk setiap latihan, tentukan:
 - strategi/metode yang sedang dilatih;
 - indikator jawaban dan proses yang benar;
 - timing_mode: ACCURACY_FIRST, GUIDED_TIMING, atau TKA_TIMED;
@@ -1003,10 +1003,10 @@ Matriks ini berada di blueprint yang sama agar spesifikasi item, evidence, dan t
 
 - **Source reference:** rujukan sesi dan subbagian pada kolom kedua adalah lokasi spesifikasi item/prompt/kunci dalam blueprint ini. Dokumen materi final `materi matematika/sd/materi-final/01-pecahan-senilai.md` menjadi sumber pendukung konsep dan contoh; item yang mengubah stimulus/angka tetap harus dinilai sebagai adaptasi blueprint, bukan diklaim kutipan langsung dari sumber.
 - **Item version:** versi item dicatat per baris pada §15.3 dan tidak otomatis mengikuti versi dokumen. Pada v2.2, item yang prompt, opsi, kunci, scoring, atau mapping-nya direvisi dinaikkan ke `item_version = 2.1`; item lain mempertahankan versi sebelumnya. Daftar item v2.2: PRE-02A, SP1-CF-MEAN-01, S02-01, CP-06, GATE-01A, GATE-01D, GATE-01E, GATE-01F, FT-01, FT-11, FT-12, FT-14, RT-MEAN-A, RT-MEAN-B, RT-WHOLE-A, RT-WHOLE-B, RT-RULE-B, RT-SIMP-A, CTX-02, CTX-03.
-- **Provenance:** seluruh 84 item adalah rancangan konten internal SD-01 pada blueprint v1.1. Tidak ada klaim bahwa item berasal dari bank soal resmi TKA. Status provenance per item: `INTERNAL_BLUEPRINT_DESIGN`.
-- **Review status:** seluruh item `INTERNAL-REVIEWED / OWNER-WAIVED — NOT INDEPENDENTLY VERIFIED` sesuai audit internal v2.3 dan waiver pemilik atas re-audit independen fresh-room. Label level kognitif di bawah bersifat pemetaan editorial awal; `NOT_MAPPED` berarti item diagnostik prasyarat dan bukan klaim level kognitif TKA.
+- **Provenance:** seluruh 122 item aktif adalah rancangan konten internal SD-01; 84 item berasal dari baseline v2.4 dan 38 item READY/S02-A/S02-B ditambahkan pada v2.5. Tidak ada klaim bahwa item berasal dari bank soal resmi TKA. Status provenance: `INTERNAL_BLUEPRINT_DESIGN`.
+- **Review status:** 84 item baseline memiliki status historis `INTERNAL-REVIEWED / OWNER-WAIVED — NOT INDEPENDENTLY VERIFIED` sesuai audit v2.3/waiver khusus v2.2; 38 item baru v2.5 berstatus `AUTHOR-DRAFTED / INTERNAL-STATIC-REVIEWED — NOT INDEPENDENTLY VERIFIED`. Tidak ada item v2.5 yang memperoleh waiver atau approval Owner otomatis. Label level kognitif bersifat editorial; `NOT_MAPPED` berarti item diagnostik prasyarat.
 - **Novelty check:** `NOT_VERIFIED` untuk seluruh item sampai auditor membandingkan prompt, stimulus, angka, struktur penalaran, dan representasi terhadap materi sumber lengkap serta seluruh item lain dalam paket. ID berbeda saja tidak membuktikan novelty.
-- **Rubric/key version:** versi item bersifat per-item dan tercatat di §15.3. Revisi v2.2 menaikkan 20 item yang prompt/opsi/kunci/scoring/mapping-nya berubah menjadi `item_version = 2.1`; 64 item lain mempertahankan versi historisnya. Versi dokumen blueprint tidak otomatis mengubah versi item.
+- **Rubric/key version:** versi item bersifat per-item. Dua puluh item baseline yang berubah pada v2.2 memakai versi 2.1; item baseline lain mempertahankan versi historisnya. Seluruh 38 item baru v2.5 dimulai pada item_version 1.0. Versi dokumen blueprint tidak otomatis mengubah versi item.
 - **Evidence fields:** untuk semua item minimal `item_id, item_version, response, correctness, scoring_basis`; tambahkan `model_or_working, rationale, representation` jika prompt meminta proses/alasan/visual. Ini adalah spesifikasi bukti konten, bukan skema event atau API LMS.
 - **Timing start/stop:** untuk semua item, mulai ketika prompt dan stimulus lengkap sudah tampil dan item siap dikerjakan; waktu membaca termasuk. Berhenti ketika jawaban final dikirim atau manipulasi interaktif final dikonfirmasi. Tidak ada pause/resume atau aturan runtime yang ditetapkan di sini.
 - **Target time:** `target_time_sec = NOT_CALIBRATED` untuk setiap item. Tidak ditetapkan angka perkiraan tanpa klasifikasi kesulitan dan dasar kalibrasi item. Ini bukan berarti item bebas timing; artinya target numeriknya belum boleh diklaim.
@@ -1035,7 +1035,7 @@ Kode berikut adalah label diagnostik konten untuk membantu konsistensi feedback;
 
 ### 15.3 Matriks traceability individual
 
-Terdapat 122 item dengan ID unik setelah penambahan 38 item READY/S02-A/S02-B v2.5. Pada v2.2, 20 item yang prompt/opsi/kunci/scoring/mapping-nya berubah menggunakan `item_version = 2.1`; 64 item lainnya mempertahankan versi historis yang tercantum per baris. Setiap baris mencantumkan `target_time_sec = NOT_CALIBRATED`, klasifikasi `core_enrichment` (`PREREQUISITE` atau `CORE`), dan `rubric_profile` yang merujuk §10.3. Delapan item diagnostik S00 diberi `cognitive level` NOT_MAPPED karena mengukur kesiapan prasyarat, bukan level tuntutan item inti; klasifikasi tersebut disengaja dan bukan data yang hilang. Status review per item mengikuti hasil audit internal v2.3 dan waiver pemilik: `INTERNAL-REVIEWED / OWNER-WAIVED — NOT INDEPENDENTLY VERIFIED`. Metadata dan ID unik bukan bukti novelty pihak ketiga.
+Terdapat 122 item dengan ID unik. Delapan puluh empat item baseline mempertahankan versi historisnya; 38 item baru v2.5 memakai item_version 1.0. Setiap baris mencantumkan target_time_sec = NOT_CALIBRATED, core_enrichment, dan rubric_profile. Delapan item S00 diberi cognitive level NOT_MAPPED karena mengukur kesiapan prasyarat. Status review 84 item baseline dan 38 item baru dibedakan pada §15.1; tidak ada item baru yang memperoleh waiver/approval Owner otomatis. Metadata dan ID unik bukan bukti novelty pihak ketiga.
 
 | Item ID | item_version | Sesi / source reference | Skill / prerequisite | Asset | Format / scoring_basis | Cognitive level* | Error code | Evidence / accuracy criterion | Timing mode | target_time_sec | core_enrichment | rubric_profile |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -1307,7 +1307,7 @@ Pemeriksaan historis dilakukan terhadap isi blueprint, materi final bab, standar
 
 **Pemeriksaan struktural yang dijalankan:**
 - 84 baris item; 84 Item ID unik; tidak ada baris dengan jumlah kolom yang tidak sesuai.
-- Seluruh 84 baris memakai `target_time_sec=NOT_CALIBRATED` dan klasifikasi `PREREQUISITE` atau `CORE`; distribusi item_version v2.0 adalah 25 × 1.5 dan 59 × 2.0.
+- Baseline v2.4 memiliki 84 baris; matriks aktif v2.5 memiliki 122 baris. Seluruh 122 baris memakai target_time_sec=NOT_CALIBRATED; 38 item baru berstatus CORE dan item_version 1.0.
 - Seluruh 84 baris memiliki rubric profile; seluruh profile tunggal terdefinisi pada §10.3. Profile gabungan `R-MEANING + R-VISUAL` kini memiliki aturan penerapan eksplisit.
 - Inventaris V01–V10 tetap berupa spesifikasi aset, bukan bukti file final. Tiga SVG lama tidak dipakai dan tetap dihapus.
 - Revisi internal menemukan dan memperbaiki metadata versi item/rubrik yang tertinggal di §15.1 serta ketidaksesuaian varian visual CP-02B antara tabel inventaris dan spesifikasi subvarian.
@@ -1486,7 +1486,7 @@ Semua item SD-01 belum diuji pilot; difficulty empiris tetap `NOT_CALIBRATED` da
 7. **Dokumentasi:** simpan hasil agregat, instrumen, kondisi, versi item, dan keputusan revisi di repositori/arsip yang disetujui pemilik; blueprint ini hanya mencatat ringkasan keputusan. Data identitas, consent wali, privasi, retensi, dan akses data adalah tanggung jawab LMS/tata kelola sekolah, bukan spesifikasi di repository materi.
 8. **Kriteria keputusan:** item yang ambigu, terlalu mudah/sulit, memiliki distraktor tidak berfungsi, atau menimbulkan error yang tidak ditargetkan harus direvisi dan diuji ulang. Jangan menetapkan ambang numerik universal tanpa dasar dan protokol analisis yang terdokumentasi. Review ahli Matematika bukan prasyarat acceptance dokumen.
 
-**Status pilot dan kalibrasi SD-01:** NOT RUN / NOT CALIBRATED. Persetujuan Owner atas kerangka benchmark internal Easy 60 detik, Medium 90 detik, Hard 120 detik pada 3 Januari 2027 tidak otomatis menetapkan difficulty atau target waktu bagi item SD-01. Seluruh 84 item tetap `target_time_sec=NOT_CALIBRATED` sampai penetapan item-level dan pengujian empiris yang relevan tersedia. Tidak ada data siswa, hasil kalibrasi, atau bukti efektivitas yang dapat diklaim pada versi ini. Protokol di bagian ini adalah spesifikasi desain; pelaksanaan pilot, pengumpulan/analisis data siswa, dan keputusan implementasi merupakan validasi downstream di repository LMS/tata kelola sekolah. Repository materi tidak menyimpan data siswa dan tidak menjadikan pilot LMS sebagai syarat untuk menyatakan kelengkapan artefak konten.
+**Status pilot dan kalibrasi SD-01:** NOT RUN / NOT CALIBRATED. Persetujuan Owner atas kerangka benchmark internal Easy 60 detik, Medium 90 detik, Hard 120 detik pada 3 Januari 2027 tidak otomatis menetapkan difficulty atau target waktu bagi item SD-01. Seluruh 122 item tetap `target_time_sec=NOT_CALIBRATED` sampai penetapan item-level dan pengujian empiris yang relevan tersedia. Tidak ada data siswa, hasil kalibrasi, atau bukti efektivitas yang dapat diklaim pada versi ini. Protokol di bagian ini adalah spesifikasi desain; pelaksanaan pilot, pengumpulan/analisis data siswa, dan keputusan implementasi merupakan validasi downstream di repository LMS/tata kelola sekolah. Repository materi tidak menyimpan data siswa dan tidak menjadikan pilot LMS sebagai syarat untuk menyatakan kelengkapan artefak konten.
 
 Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi yang diperiksa. Portal resmi Kerangka Asesmen TKA SD (diakses 2 Januari 2027) memuat kompetensi pecahan senilai menggunakan gambar dan simbol matematika pada elemen Bilangan/sub-elemen Bilangan Rasional serta contoh soal No. 22 yang menyasar kompetensi tersebut: https://pusmendik.kemendikdasmen.go.id/tka/kerangka/sd/. Verifikasi ini mengonfirmasi keberadaan contoh dan relevansi cakupan; tidak membuktikan frekuensi kemunculan, profil 2027, atau distribusi resmi.
 
@@ -1503,7 +1503,7 @@ Kesesuaian materi dengan cakupan TKA tidak boleh diperluas tanpa sumber resmi ya
 - [x] Audit matematika internal penulis: prompt, kunci, operasi, transformasi, dan koreksi item diperiksa dalam audit internal v2.2; batas dan temuan yang belum diverifikasi pihak ketiga tetap dinyatakan.
 - [x] Audit konstruk internal penulis: Skill ID, prerequisite, evidence, gate, final, transfer, dan aturan dua bukti diperiksa terhadap spesifikasi aktif.
 - [x] Audit flowchart internal penulis: cabang respons valid, partial, blank, invalid, dan transisi pedagogis diperiksa pada tingkat spesifikasi; implementasi runtime tetap menjadi tanggung jawab LMS.
-- [x] Matriks traceability 84/84 item lengkap untuk versi, source/session, skill/prerequisite, asset, format/scoring, cognitive level, error code, evidence criterion, timing mode, target_time_sec, core_enrichment, dan rubric_profile.
+- [x] Matriks traceability 122/122 item memiliki versi, source/session, skill/prerequisite, asset, format/scoring, cognitive level, error code, evidence criterion, timing mode, target_time_sec, core_enrichment, dan rubric_profile.
 - [ ] Aset final V01–V10 belum diproduksi; spesifikasi visual tetap tersedia di blueprint. Pembuatan dan review aset dilakukan pada tahap produksi terpisah setelah persetujuan; bukan blocker acceptance dokumen.
 - [x] Re-audit independen fresh-room dikesampingkan atas instruksi eksplisit pemilik pada 2 Januari 2027. Verdict PASS yang dicatat adalah PASS audit internal penulis, bukan PASS independen. Review ahli Matematika bukan persyaratan.
 - [x] Approval pemilik SD-01: DISETUJUI pada 2 Januari 2027 untuk Blueprint Khusus Pecahan Senilai v2.2 sebagai dokumen desain. Approval ini tidak mengesahkan Master Blueprint Matematika dan bukan izin produksi HTML/H5P/aset final atau deployment.
@@ -1523,17 +1523,17 @@ Setiap topik, sesi, dan durasi harus memenuhi prinsip:
 2. Bahasa disesuaikan dengan siswa dan istilah matematika dijelaskan secara tepat.
 3. Setiap penjelasan bersifat implementatif: siswa dapat langsung menerapkan langkahnya pada latihan soal.
 4. Video bimbingan memperagakan cara berpikir, langkah, pemeriksaan, dan strategi yang benar-benar dapat dipakai saat mengerjakan soal.
-5. Semua latihan soal wajib melatih presisi jawaban dan presisi timing. Setiap item harus memiliki timing_mode dan target_time_sec individual; angka target yang belum dipilotkan harus ditandai PROVISIONAL/NOT_CALIBRATED. Timing dilatih bertahap setelah strategi dan ketepatan dipahami; tidak boleh mendorong tebakan atau mengorbankan akurasi.
+5. Semua latihan memiliki metadata timing individual, tetapi latihan presisi tidak dipaksa menjadi latihan kecepatan. S00, S01, validasi dasar, S02-A, remediasi, dan retest memakai ACCURACY_FIRST. Latihan waktu berada pada S02-B setelah presisi terpenuhi; target yang belum dipilotkan tetap NOT_CALIBRATED. Timing tidak boleh mendorong tebakan atau mengorbankan akurasi.
 6. Strategi cepat harus memiliki syarat penggunaan, batas, contoh, kontra-contoh, dan cara memeriksa hasil.
 
 **Di luar cakupan repository materi:** ketersediaan guru/reviewer, antrean dan SLA penilaian manusia, identitas/akun murid, consent wali, privasi dan keamanan data, retensi/penghapusan, role permission, infrastruktur, serta operasional LMS. Hal-hal tersebut dimiliki dan dirancang di repository LMS. Blueprint materi hanya boleh mendefinisikan kebutuhan pedagogis/evidence yang perlu dipenuhi LMS; jangan mendesain atau mengimplementasikan kebijakan LMS di repository ini.
 
 ### 17.4 Status persetujuan
 
-- Standar pengendali yang berlaku pada revisi v2.4: `master-blueprint.md` v2.9, `master-blueprint-mat.md` v2.0, `ai-audit-reference.md` v1.6, `ai-audit-reference-mat.md` v2.1, dan `acuan-tka-mat.md` v1.4. Owner menyetujui empat agenda utama standar dan kerangka benchmark desain pada 3 Januari 2027; persetujuan standar tidak otomatis mengesahkan blueprint bab atau otorisasi produksi.
-- **Approval historis:** SD-01 v2.2 disetujui Owner pada 2 Januari 2027 sebagai dokumen desain; approval tersebut hanya berlaku untuk v2.2 dan tidak otomatis berpindah ke v2.3 atau v2.4.
+- Standar pengendali yang berlaku pada revisi v2.5: `master-blueprint.md` v2.9, `master-blueprint-mat.md` v2.0, `ai-audit-reference.md` v1.6, `ai-audit-reference-mat.md` v2.1, dan `acuan-tka-mat.md` v1.4. Owner menyetujui empat agenda utama standar dan kerangka benchmark desain pada 3 Januari 2027; persetujuan standar tidak otomatis mengesahkan blueprint bab atau otorisasi produksi.
+- **Approval historis:** SD-01 v2.2 disetujui Owner pada 2 Januari 2027 sebagai dokumen desain; approval tersebut hanya berlaku untuk v2.2 dan tidak otomatis berpindah ke v2.3, v2.4, atau v2.5.
 - **Status versi aktif v2.5:** `REVISED — INTERNAL STATIC RE-AUDIT PASS WITH CONDITIONS; NOT NEWLY OWNER-APPROVED`. Approval Owner atas master blueprint tidak sama dengan approval blueprint bab.
-- Waiver re-audit fresh-room yang diberikan Owner hanya untuk SD-01 v2.2 tetap dibatasi pada objek/versi itu. v2.4 tidak mengklaim re-audit independen baru; status PASS audit internal historis tetap dibatasi pada lingkup pemeriksaan yang dicatat dan bukan verdict independen atas v2.4.
+- Waiver re-audit fresh-room yang diberikan Owner hanya untuk SD-01 v2.2 tetap dibatasi pada objek/versi itu. v2.5 tidak mengklaim re-audit independen baru; PASS WITH CONDITIONS pada §15.6 adalah audit statis internal dengan batas lingkup yang dinyatakan.
 - Produksi HTML/H5P/video/aset final dan deployment tetap terkunci sampai mandat/otorisasi produksi terpisah diberikan.
 
 ## 18. Riwayat dan provenance rekonstruksi
