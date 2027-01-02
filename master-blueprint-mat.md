@@ -553,7 +553,7 @@ Jumlah item S00, jumlah probe adaptif, jumlah segmen S01, jumlah item final, dan
 
 ### 17.3 Target waktu
 
-Difficulty, cognitive level, dan target waktu adalah field terpisah. Target editorial 60/90/120 detik pada §13.4 adalah benchmark internal awal, bukan target universal yang harus dipaksakan ke semua item. Blueprint bab menetapkan target per item berdasarkan operasi, jumlah langkah, representasi, beban baca, dan profil siswa; gunakan status kanonis `NOT_CALIBRATED` bila target belum memiliki dasar yang cukup. Jangan mengarang angka hanya untuk melengkapi tabel. Target internal bukan syarat lulus dan tidak menjadi auto-fail. Kosakata status kalibrasi item mengikuti `acuan-tka-mat.md`: `draft`, `reviewed_not_piloted`, `piloted`, atau `recalibrated`.
+Difficulty, cognitive level, dan target waktu adalah field terpisah. Target editorial 60/90/120 detik pada §13.4 adalah benchmark internal awal, bukan target universal yang harus dipaksakan ke semua item. Blueprint bab menetapkan target per item berdasarkan operasi, jumlah langkah, representasi, beban baca, dan profil siswa; gunakan status kanonis `not_calibrated` bila target belum memiliki dasar yang cukup. Jangan mengarang angka hanya untuk melengkapi tabel. Target internal bukan syarat lulus dan tidak menjadi auto-fail. Kosakata status kalibrasi item mengikuti `acuan-tka-mat.md`: `draft`, `reviewed_not_piloted`, `piloted`, atau `recalibrated`.
 
 ### 17.4 Fresh-room review, audit AI, dan approval
 
