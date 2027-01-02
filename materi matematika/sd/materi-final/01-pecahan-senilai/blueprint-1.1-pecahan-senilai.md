@@ -622,11 +622,11 @@ Semua item di bawah adalah rancangan internal baru, bukan soal resmi TKA. Alasan
 | S02-A3-01 | FRAC-MEANING | Model 7 dari 12 bagian sama besar diarsir. Pilih pecahan dan interpretasi benar. | 7/12; 7 bagian dipilih; 12 seluruh bagian sama besar. |
 | S02-A3-02 | EQUAL-WHOLE | Pita 15 cm dan 25 cm masing-masing 2/5 diarsir. Bandingkan panjang arsiran. | 6 cm dan 10 cm; whole berbeda menghasilkan panjang berbeda. |
 | S02-A3-03 | EQUIV-VISUAL | Dua whole identik menunjukkan 4/12 dan 1/3. Pilih kesimpulan dan alasan benar. | Arsiran sama; 4/12=1/3; empat bagian kedua belas setara satu bagian ketiga. |
-| S02-A3-04 | EQUIV-NUMBERLINE | Pada garis 0–1 delapan interval, tempatkan 3/8 dan 6/16. | Kedua label pada koordinat 3/8; posisi dan label benar. |
+| S02-A3-04 | EQUIV-NUMBERLINE | Pada garis 0–1 sepuluh interval, tempatkan 3/10 dan 6/20. | Kedua label pada koordinat 0,3; posisi dan label benar. |
 | S02-A3-05 | EQUIV-RULE | Lengkapi 3/7 = ?/28 dan pilih alasan benar. | 12; faktor ×4 pada pembilang dan penyebut. |
-| S02-A3-06 | SIMPLIFY | Sederhanakan 12/18; isi hasil dan rute faktor. | 2/3; ÷2 lalu ÷3; FPB hasil 1. |
+| S02-A3-06 | SIMPLIFY | Sederhanakan 15/20; isi hasil dan rute faktor. | 3/4; ÷5; FPB hasil 1. |
 | S02-A3-07 | EQUIV-JUSTIFY | Periksa klaim 4/9=8/18. Pilih keputusan dan bukti benar. | Benar; 4×2=8; 9×2=18; faktor sama. |
-| S02-A3-08 | TKA-MODEL | Pita 18 cm, bagian 12 cm ditandai. Tulis pecahan bagian/whole dan sederhanakan. | 12/18=2/3; bagian 12, whole 18; bagi keduanya 6. |
+| S02-A3-08 | TKA-MODEL | Papan 30 cm, bagian 21 cm ditandai. Tulis pecahan bagian/whole dan sederhanakan. | 21/30=7/10; bagian 21, whole 30; bagi keduanya 3. |
 
 **A4 — variasi representasi dan transfer**
 
@@ -634,7 +634,7 @@ Semua item di bawah adalah rancangan internal baru, bukan soal resmi TKA. Alasan
 |---|---|---|---|
 | S02-A4-01 | FRAC-MEANING | Dari 15 ubin sama besar, 9 dipilih. Pilih model dan interpretasi penyebut. | 9/15; 15 seluruh ubin sama besar; 9 dipilih. |
 | S02-A4-02 | EQUAL-WHOLE | Dua botol 12 L dan 18 L masing-masing terisi 2/3. Bandingkan volume. | 8 L dan 12 L; whole berbeda menghasilkan volume berbeda. |
-| S02-A4-03 | EQUIV-VISUAL | Dua grid identik: 2/6 dan 4/12 diarsir. Pilih diagram dan alasan. | Arsiran sama; 2/6=4/12; partisi setara. |
+| S02-A4-03 | EQUIV-VISUAL | Dua grid identik: 2/7 dan 4/14 diarsir. Pilih diagram dan alasan. | Arsiran sama; 2/7=4/14; partisi setara. |
 | S02-A4-04 | EQUIV-NUMBERLINE | Garis 0–1 memiliki titik di 0,4. Tempatkan 6/15 dan label ekuivalennya. | 6/15=2/5; kedua label pada 0,4. |
 | S02-A4-05 | EQUIV-RULE | Bentuk pecahan senilai dengan 5/8 yang penyebutnya 40. | 25/40; faktor ×5 sama. |
 | S02-A4-06 | SIMPLIFY | Sederhanakan 20/35; pilih semua langkah sah. | 4/7; ÷5; FPB(4,7)=1. |
@@ -646,12 +646,12 @@ Semua item di bawah adalah rancangan internal baru, bukan soal resmi TKA. Alasan
 | ID | Skill | Prompt | Kunci/evidence |
 |---|---|---|---|
 | S02-A5-01 | FRAC-MEANING | Model baru 5 dari 11 bagian sama besar diarsir; pilih seluruh interpretasi benar. | 5/11; 5 dipilih; 11 total sama besar; whole satu. |
-| S02-A5-02 | EQUAL-WHOLE | Papan 18 cm dan 24 cm masing-masing 2/3 diarsir. Tentukan panjang arsiran dan alasan. | 12 cm dan 16 cm; whole berbeda; proporsi sama, kuantitas berbeda. |
-| S02-A5-03 | EQUIV-VISUAL | Dua whole identik: 4/10 dan 2/5 diarsir. Pilih kesimpulan dan alasan visual. | Arsiran sama; 4/10=2/5; dua persepuluh membentuk satu perlima. |
+| S02-A5-02 | EQUAL-WHOLE | Dua papan 12 cm dan 20 cm masing-masing 3/4 diarsir. Tentukan panjang arsiran dan alasan. | 9 cm dan 15 cm; whole berbeda; proporsi sama, kuantitas berbeda. |
+| S02-A5-03 | EQUIV-VISUAL | Dua whole identik: 4/14 dan 2/7 diarsir. Pilih kesimpulan dan alasan visual. | Arsiran sama; 4/14=2/7; empat perempat belas setara dua per tujuh. |
 | S02-A5-04 | EQUIV-NUMBERLINE | Pada garis 0–1 dengan 9 interval, tempatkan 3/9 dan label 1/3 pada titik sama. | Koordinat 1/3; label pada titik identik; event posisi dan konfirmasi tersimpan. |
 | S02-A5-05 | EQUIV-RULE | Lengkapi 3/8 = ?/40 dan pilih alasan benar. | 15; faktor ×5 sama. |
 | S02-A5-06 | SIMPLIFY | Sederhanakan 12/20 sampai paling sederhana; tunjukkan rute pembagi. | 3/5; bagi pembilang dan penyebut dengan 4; FPB hasil 1. |
-| S02-A5-07 | EQUIV-JUSTIFY | Nilai klaim 7/12=21/36; pilih keputusan dan bukti. | Benar; ×3 pada pembilang dan penyebut. |
+| S02-A5-07 | EQUIV-JUSTIFY | Nilai klaim 7/13=21/39; pilih keputusan dan bukti. | Benar; ×3 pada pembilang dan penyebut. |
 | S02-A5-08 | TKA-MODEL | Papan 30 cm, bagian 18 cm ditandai. Tentukan pecahan dan bentuk sederhana. | 18/30=3/5; bagian/whole benar; bagi 6. |
 
 **S02-B — bank kelancaran, benchmark, dan manajemen waktu**
@@ -693,26 +693,26 @@ Semua item di bawah adalah rancangan internal baru, bukan soal resmi TKA. Alasan
 | S02-A3-01 | A: 7 bagian dipilih; B: 12 seluruh bagian sama besar; C: 12 bagian dipilih; D: partisi tidak harus sama besar. | A, B |
 | S02-A3-02 | A: panjang 6 cm dan 10 cm; B: kedua arsiran sama panjang; C: whole lebih besar menghasilkan bagian 2/5 lebih panjang; D: proporsi sama menjamin panjang sama. | A, C |
 | S02-A3-03 | A: arsiran sama luas; B: 4/12=1/3; C: 4/12 lebih besar dari 1/3; D: whole kedua model identik. | A, B, D |
-| S02-A3-04 | A: kedua pecahan pada titik 3/8; B: 6/16=3/8; C: titik berbeda karena penyebut berbeda; D: pecahan senilai menempati titik sama. | A, B, D |
+| S02-A3-04 | A: kedua pecahan pada titik 0,3; B: 6/20=3/10; C: titik berbeda karena penyebut berbeda; D: pecahan senilai menempati titik sama. | A, B, D |
 | S02-A3-05 | A: 3×4=12; B: 7×4=28; C: faktor sama digunakan pada atas dan bawah; D: hanya penyebut yang diubah. | A, B, C |
-| S02-A3-06 | A: 12/18=2/3; B: ÷2 lalu ÷3; C: 6/9 sudah paling sederhana; D: FPB(2,3)=1. | A, B, D |
+| S02-A3-06 | A: 15/20=3/4; B: pembilang dan penyebut dibagi 5; C: 15/20 sudah paling sederhana; D: FPB(3,4)=1. | A, B, D |
 | S02-A3-07 | A: klaim benar; B: 4×2=8; C: 9×2=18; D: hanya penyebut yang perlu diubah. | A, B, C |
-| S02-A3-08 | A: pecahan bagian/whole 12/18; B: bentuk sederhana 2/3; C: 12 adalah whole; D: pembilang dan penyebut dibagi 6. | A, B, D |
+| S02-A3-08 | A: pecahan bagian/whole 21/30; B: bentuk sederhana 7/10; C: 21 adalah whole; D: pembilang dan penyebut dibagi 3. | A, B, D |
 | S02-A4-01 | A: pecahan 9/15; B: 15 adalah seluruh ubin; C: 9 adalah seluruh ubin; D: 9/15=3/5. | A, B, D |
 | S02-A4-02 | A: volume 8 L dan 12 L; B: volume sama; C: whole 18 L menghasilkan bagian lebih besar; D: proporsi sama menjamin volume sama. | A, C |
-| S02-A4-03 | A: arsiran sama luas; B: 2/6=4/12; C: whole identik; D: partisi berbeda selalu berarti nilai berbeda. | A, B, C |
+| S02-A4-03 | A: arsiran sama luas; B: 2/7=4/14; C: whole identik; D: partisi berbeda selalu berarti nilai berbeda. | A, B, C |
 | S02-A4-04 | A: 6/15=2/5; B: keduanya pada 0,4; C: titik berbeda; D: 6/15=3/5. | A, B |
 | S02-A4-05 | A: 5×5=25; B: 8×5=40; C: faktor sama pada pembilang dan penyebut; D: 25/40 tidak senilai dengan 5/8. | A, B, C |
 | S02-A4-06 | A: 20/35=4/7; B: pembilang dan penyebut dibagi 5; C: FPB(4,7)=1; D: 20÷5=4 dan 35÷5=7. | A, B, C, D |
 | S02-A4-07 | A: klaim benar; B: 6/14=3/7; C: 9/21=3/7; D: kedua pecahan senilai dengan 3/7. | A, B, C, D |
 | S02-A4-08 | A: pecahan 24/32; B: bentuk sederhana 3/4; C: 24 adalah whole; D: pembilang dan penyebut dibagi 8. | A, B, D |
 | S02-A5-01 | A: 5 bagian dipilih; B: 11 seluruh bagian sama besar; C: 11 bagian dipilih; D: whole tidak perlu satu. | A, B |
-| S02-A5-02 | A: panjang arsiran 12 cm dan 16 cm; B: keduanya 12 cm; C: whole 24 cm menghasilkan bagian lebih panjang; D: proporsi sama menjamin panjang sama. | A, C |
-| S02-A5-03 | A: arsiran sama luas; B: 4/10=2/5; C: 2/5 lebih besar; D: dua persepuluh membentuk satu perlima. | A, B, D |
+| S02-A5-02 | A: panjang arsiran 9 cm dan 15 cm; B: keduanya 9 cm; C: whole 20 cm menghasilkan bagian lebih panjang; D: proporsi sama menjamin panjang sama. | A, C |
+| S02-A5-03 | A: arsiran sama luas; B: 4/14=2/7; C: 2/7 lebih besar; D: empat perempat belas setara dua per tujuh. | A, B, D |
 | S02-A5-04 | A: kedua label pada koordinat 1/3; B: 3/9=1/3; C: titik berbeda karena penyebut berbeda; D: posisi dan label harus tersimpan. | A, B, D |
 | S02-A5-05 | A: 3×5=15; B: 8×5=40; C: faktor sama; D: 3/8=15/40. | A, B, C, D |
 | S02-A5-06 | A: 12/20=3/5; B: pembilang dan penyebut dibagi 4; C: 6/10 sudah paling sederhana; D: FPB(3,5)=1. | A, B, D |
-| S02-A5-07 | A: klaim benar; B: 7×3=21; C: 12×3=36; D: faktor sama diterapkan pada pembilang dan penyebut. | A, B, C, D |
+| S02-A5-07 | A: klaim benar; B: 7×3=21; C: 13×3=39; D: faktor sama diterapkan pada pembilang dan penyebut. | A, B, C, D |
 | S02-A5-08 | A: pecahan 18/30; B: bentuk sederhana 3/5; C: 18 adalah whole; D: pembilang dan penyebut dibagi 6. | A, B, D |
 | S02-B1-01 | A: 3×3=9; B: 5×3=15; C: faktor sama pada kedua bilangan; D: hanya penyebut dikalikan. | A, B, C |
 | S02-B1-02 | A: 16/24=2/3; B: ÷2 lalu ÷4; C: 8/12 sudah paling sederhana; D: FPB(2,3)=1. | A, B, D |
@@ -1180,26 +1180,26 @@ Terdapat 122 item dengan ID unik. Delapan puluh empat item baseline mempertahank
 | S02-A3-01 | 1.0 | S02-A §8.3C | FRAC-MEANING / N/A—core | SD01-V01 | PGK MCMA; AUTO_KEY | APPLYING | ERR-NOTATION | 7/12; pembilang/penyebut benar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MEANING |
 | S02-A3-02 | 1.0 | S02-A §8.3C | EQUAL-WHOLE / N/A—core | SD01-V04 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | 6 cm dan 10 cm; whole berbeda | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-WHOLE |
 | S02-A3-03 | 1.0 | S02-A §8.3C | EQUIV-VISUAL / N/A—core | SD01-V02 | visual selection + PGK MCMA; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | 4/12=1/3 pada whole sama | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-VISUAL |
-| S02-A3-04 | 1.0 | S02-A §8.3C | EQUIV-NUMBERLINE / N/A—core | SD01-V06 | numberline placement + PGK MCMA; AUTO_KEY | APPLYING | ERR-NUMBERLINE | 3/8 dan 6/16 pada titik sama | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-NUMBERLINE |
+| S02-A3-04 | 1.0 | S02-A §8.3C | EQUIV-NUMBERLINE / N/A—core | SD01-V06 | numberline placement + PGK MCMA; AUTO_KEY | APPLYING | ERR-NUMBERLINE | 3/10 dan 6/20 pada 0,3; posisi/label benar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-NUMBERLINE |
 | S02-A3-05 | 1.0 | S02-A §8.3C | EQUIV-RULE / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 12/28; faktor ×4 sama | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
-| S02-A3-06 | 1.0 | S02-A §8.3C | SIMPLIFY / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | 12/18=2/3; ÷2 lalu ÷3; FPB hasil 1 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
+| S02-A3-06 | 1.0 | S02-A §8.3C | SIMPLIFY / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | 15/20=3/4; ÷5; FPB hasil 1 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
 | S02-A3-07 | 1.0 | S02-A §8.3C | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | 4/9=8/18; faktor ×2 sama | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
-| S02-A3-08 | 1.0 | S02-A §8.3C | TKA-MODEL / N/A—core | SD01-V09 | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-MODEL | 12/18=2/3; bagian dan whole benar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL |
+| S02-A3-08 | 1.0 | S02-A §8.3C | TKA-MODEL / N/A—core | SD01-V09 | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-MODEL | 21/30=7/10; bagian dan whole benar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL |
 | S02-A4-01 | 1.0 | S02-A §8.3C | FRAC-MEANING / N/A—core | SD01-V01 | PGK MCMA; AUTO_KEY | APPLYING | ERR-NOTATION | 9/15; 9 dipilih dari 15 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MEANING |
 | S02-A4-02 | 1.0 | S02-A §8.3C | EQUAL-WHOLE / N/A—core | SD01-V09 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | 8 L dan 12 L; whole berbeda | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-WHOLE |
-| S02-A4-03 | 1.0 | S02-A §8.3C | EQUIV-VISUAL / N/A—core | SD01-V03 | visual selection + PGK MCMA; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | 2/6=4/12; whole identik | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-VISUAL |
+| S02-A4-03 | 1.0 | S02-A §8.3C | EQUIV-VISUAL / N/A—core | SD01-V03 | visual selection + PGK MCMA; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | 2/7=4/14; whole identik | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-VISUAL |
 | S02-A4-04 | 1.0 | S02-A §8.3C | EQUIV-NUMBERLINE / N/A—core | SD01-V06 | numberline placement + PGK MCMA; AUTO_KEY | APPLYING | ERR-NUMBERLINE | 6/15=2/5 pada 0,4 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-NUMBERLINE |
 | S02-A4-05 | 1.0 | S02-A §8.3C | EQUIV-RULE / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 25/40; faktor ×5 sama | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
 | S02-A4-06 | 1.0 | S02-A §8.3C | SIMPLIFY / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | 20/35=4/7; ÷5; FPB hasil 1 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
 | S02-A4-07 | 1.0 | S02-A §8.3C | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | 6/14=9/21=3/7 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
 | S02-A4-08 | 1.0 | S02-A §8.3C | TKA-MODEL / N/A—core | SD01-V09 | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-MODEL | 24/32=3/4; bagian/whole benar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL |
 | S02-A5-01 | 1.0 | S02-A §8.3C | FRAC-MEANING / N/A—core | SD01-V01 | PGK MCMA; AUTO_KEY | APPLYING | ERR-NOTATION | 5/11; 5 dipilih; 11 total sama besar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MEANING |
-| S02-A5-02 | 1.0 | S02-A §8.3C | EQUAL-WHOLE / N/A—core | SD01-V04 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | 12 cm dan 16 cm; whole 18/24; 2/3 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-WHOLE |
-| S02-A5-03 | 1.0 | S02-A §8.3C | EQUIV-VISUAL / N/A—core | SD01-V02 | visual selection + PGK MCMA; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | 4/10=2/5; visual equality | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-VISUAL |
+| S02-A5-02 | 1.0 | S02-A §8.3C | EQUAL-WHOLE / N/A—core | SD01-V04 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | 9 cm dan 15 cm; whole 12/20; 3/4 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-WHOLE |
+| S02-A5-03 | 1.0 | S02-A §8.3C | EQUIV-VISUAL / N/A—core | SD01-V02 | visual selection + PGK MCMA; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | 4/14=2/7; visual equality | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-VISUAL |
 | S02-A5-04 | 1.0 | S02-A §8.3C | EQUIV-NUMBERLINE / N/A—core | SD01-V06 | numberline placement + PGK MCMA; AUTO_KEY | APPLYING | ERR-NUMBERLINE | 3/9=1/3 pada koordinat 1/3; posisi/label event | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-NUMBERLINE |
 | S02-A5-05 | 1.0 | S02-A §8.3C | EQUIV-RULE / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 15/40; faktor ×5 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
 | S02-A5-06 | 1.0 | S02-A §8.3C | SIMPLIFY / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | 12/20=3/5; ÷4 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
-| S02-A5-07 | 1.0 | S02-A §8.3C | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | 7/12=21/36; ×3 sama | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
+| S02-A5-07 | 1.0 | S02-A §8.3C | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | 7/13=21/39; ×3 sama | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
 | S02-A5-08 | 1.0 | S02-A §8.3C | TKA-MODEL / N/A—core | SD01-V09 | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-MODEL | 18/30=3/5; bagian/whole benar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL |
 | S02-B1-01 | 1.0 | S02-B §8.3C | EQUIV-RULE / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 9/15; ×3 sama; tanpa timer ketat | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
 | S02-B1-02 | 1.0 | S02-B §8.3C | SIMPLIFY / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | 16/24=2/3; ÷2 lalu ÷4 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
