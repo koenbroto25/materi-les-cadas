@@ -1423,8 +1423,8 @@ Blueprint khusus setiap kandidat harus dibuat dalam folder babnya masing-masing.
 - **2.5 — 2 Januari 2027:** memperjelas bahwa bukti proses pada gate/mastery mandiri harus dapat dinilai otomatis secara deterministik; membedakan fresh-room review independen sebelum approval pemilik dari audit AI internal dan human approval.
 - **2.6 — 2 Januari 2027:** menambahkan prinsip lintas domain untuk memisahkan gerbang penguasaan presisi dari latihan kecepatan/manajemen waktu bila performa berbatas waktu merupakan target; presisi harus dibuktikan lebih dahulu, dipantau sebagai guardrail, dan dipulihkan melalui remediasi bila menurun. Rincian sesi tetap ditetapkan blueprint domain; S02-A/S02-B dan Three-Step tidak dijadikan kewajiban universal.
 - **2.7 — 2 Januari 2027:** menambahkan hierarki empat dokumen acuan; menegaskan konsistensi lintas dokumen untuk kontrak Full HTML inti; menetapkan mutu distraktor PG dan definisi LMS; memperbaiki penomoran template.
-- **2.9 — 2 Januari 2027:** memperjelas pengecualian domain Matematika: S02-A/S02-B wajib di setiap bab Matematika dan TKA menjadi model acuan desain latihan waktu/ujian sekolah Matematika; detail tetap berada di master dan protokol TKA domain.
 - **2.8 — 2 Januari 2027:** menyelaraskan §3.5 sebagai contoh metode domain Matematika, mengubah §14.2 menjadi audit akurasi lintas bidang studi, memperluas audit visual menjadi representasi domain, dan memisahkan pemeriksaan implementability blueprint dari pengujian runtime yang menjadi tanggung jawab repository LMS.
+- **2.9 — 2 Januari 2027:** memperjelas pengecualian domain Matematika: S02-A/S02-B wajib di setiap bab Matematika dan TKA menjadi model acuan desain latihan waktu/ujian sekolah Matematika; detail tetap berada di master dan protokol TKA domain.
 
 
 ---
