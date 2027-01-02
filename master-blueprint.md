@@ -2,7 +2,7 @@
 ## Pedoman Universal Produksi Pembelajaran Digital Lintas Mata Pelajaran Les Cadas
 
 - **Status:** Standar induk wajib dibaca sebelum merancang, menulis, membuat, menguji, atau memperbarui paket pembelajaran digital untuk setiap bab.
-- **Status audit AI:** REVISED AFTER AUDIT — koreksi cakupan universal, bukti proses mandiri, dan gerbang review telah diterapkan pada v2.5; menunggu review/persetujuan pemilik untuk versi baru. Produksi tetap terkunci.
+- **Status audit AI:** REVISED — versi 2.7 menyelaraskan hierarki dokumen, kontrak S01, standar kualitas distraktor PG, dan terminologi LMS. Status approval pemilik, verifikasi independen, serta otorisasi produksi adalah gerbang terpisah; versi ini belum menyatakan hasil audit ulang independen.
 - **Versi:** 2.7
 - **Tanggal:** 2 Januari 2027
 - **Bahasa:** Indonesia.
