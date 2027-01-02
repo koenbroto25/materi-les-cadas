@@ -662,7 +662,7 @@ Semua item di bawah adalah rancangan internal baru, bukan soal resmi TKA. Alasan
 | S02-B1-02 | B1 / SIMPLIFY | Sederhanakan 16/24 dan pilih rute sah. | 2/3; ÷2 lalu ÷4; tanpa timer ketat. |
 | S02-B2-01 | B2 / EQUIV-RULE | Lengkapi 7/10 = ?/50; tunjukkan faktor sama. | 35; faktor ×5; target waktu NOT_CALIBRATED, waktu observasi saja. |
 | S02-B2-02 | B2 / SIMPLIFY | Sederhanakan 20/25 sampai paling sederhana dan pilih bukti. | 4/5; ÷5; tidak ada skor kecepatan sebelum kalibrasi. |
-| S02-B3-01 | B3 / EQUIV-JUSTIFY | Hasil siswa: A benar 2/5=8/20; B salah 3/7=9/21; C benar 12/18=2/3. Pilih item yang harus ditinjau dan alasan. | Tinjau B; presisi lebih penting daripada waktu aktual. |
+| S02-B3-01 | B3 / EQUIV-JUSTIFY | Hasil siswa: A benar 2/5=8/20; B salah 3/7=9/20; C benar 12/18=2/3. Pilih item yang harus ditinjau dan alasan. | Tinjau B; presisi lebih penting daripada waktu aktual. |
 | S02-B3-02 | B3 / TKA-MODEL + EQUAL-WHOLE | Catatan latihan: A akurat; B lebih cepat tetapi salah membaca whole; C benar setelah hint. Pilih prioritas review dan aturan lanjut. | Review B; C bukan bukti mandiri; kecepatan tidak mengalahkan presisi. |
 
 **Kriteria performa S02-B:** B1 minimal dua item per Skill ID yang ditetapkan, seluruh proses/jawaban benar, tanpa timer ketat. B2 hanya mengaktifkan target setelah review dan kalibrasi item-level; sebelumnya actual time observasi non-penilaian. B3 menilai strategi alokasi, review error, dan keputusan lanjut/berhenti; lebih cepat bukan otomatis lebih baik. S02-B PASS memerlukan presisi proses dan jawaban lulus; waktu adalah metrik terpisah. Jika presisi turun, hentikan timed practice, kembali ke A2/A3, lalu validasi ulang dengan item baru sebelum melanjutkan.
@@ -718,7 +718,7 @@ Semua item di bawah adalah rancangan internal baru, bukan soal resmi TKA. Alasan
 | S02-B1-02 | A: 16/24=2/3; B: ÷2 lalu ÷4; C: 8/12 sudah paling sederhana; D: FPB(2,3)=1. | A, B, D |
 | S02-B2-01 | A: 7×5=35; B: 10×5=50; C: faktor sama; D: hanya penyebut yang berubah. | A, B, C |
 | S02-B2-02 | A: 20/25=4/5; B: pembilang dan penyebut dibagi 5; C: 20÷5=4 dan 25÷5=5; D: 20/25=2/3. | A, B, C |
-| S02-B3-01 | A: tinjau B karena hasilnya salah; B: pilih B karena paling cepat; C: akurasi lebih penting daripada waktu aktual; D: A dan C tidak perlu remediasi untuk kesalahan yang diuji. | A, C, D |
+| S02-B3-01 | A: tinjau B karena 3/7≠9/20; B: pilih B karena paling cepat; C: akurasi lebih penting daripada waktu aktual; D: A dan C tidak perlu remediasi untuk kesalahan yang diuji. | A, C, D |
 | S02-B3-02 | A: review B karena salah membaca whole; B: C bukan bukti mandiri karena memakai hint; C: lebih cepat berarti mastery; D: presisi adalah guardrail sebelum lanjut. | A, B, D |
 
 **Scoring:** MCMA exact-set; isian numerik/pecahan AUTO_KEY dengan nilai eksak dan bentuk ekuivalen hanya bila item tidak meminta bentuk paling sederhana. Number line menyimpan koordinat, label, dan konfirmasi; posisi tanpa label atau label tanpa posisi tidak lulus.
@@ -1205,7 +1205,7 @@ Terdapat 122 item dengan ID unik. Delapan puluh empat item baseline mempertahank
 | S02-B1-02 | 1.0 | S02-B §8.3C | SIMPLIFY / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | 16/24=2/3; ÷2 lalu ÷4 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
 | S02-B2-01 | 1.0 | S02-B §8.3C | EQUIV-RULE / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 35/50; target waktu belum dikalibrasi | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
 | S02-B2-02 | 1.0 | S02-B §8.3C | SIMPLIFY / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | 20/25=4/5; ÷5; target waktu belum dikalibrasi | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
-| S02-B3-01 | 1.0 | S02-B §8.3C | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | tinjau hasil salah B; presisi lebih penting daripada waktu | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
+| S02-B3-01 | 1.0 | S02-B §8.3C | EQUIV-JUSTIFY / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-JUSTIFICATION | tinjau klaim salah 3/7=9/20; presisi lebih penting daripada waktu | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-JUSTIFY |
 | S02-B3-02 | 1.0 | S02-B §8.3C | TKA-MODEL + EQUAL-WHOLE / N/A—core | none | PGK MCMA; AUTO_KEY | REASONING | ERR-WHOLE-MISMATCH | prioritas review error whole; assisted evidence bukan mandiri | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL + R-WHOLE |
 
 *Level kognitif adalah pemetaan awal, bukan klasifikasi resmi atau hasil review independen. `NOT_MAPPED` digunakan untuk probe prasyarat S00 yang tidak dimaksudkan sebagai item TKA.*
@@ -1220,6 +1220,17 @@ Difficulty berikut merupakan klasifikasi editorial awal Mudah/Sedang, bukan hasi
 | PRE-01B, SP1-CF-WHOLE-01, S02-05, S02-06, S02-07, S02-08, CP-02, CP-05, CP-06, CP-07, GATE-01G, GATE-01H, FT-04, FT-07, FT-08, FT-10, FT-11, FT-12, FT-13, FT-14, FT-16, RT-WHOLE-B, RT-VIS-B, RT-NL-A, RT-NL-B, RT-RULE-B, RT-SIMP-B, RT-JUST-A, RT-JUST-B, CTX-01 | Sedang | Menggabungkan representasi/langkah, membaca data visual/konteks, atau memberi justifikasi; Reasoning memerlukan evaluasi klaim, bukti, atau contoh tandingan. |
 
 S00 tetap `NOT_MAPPED` karena merupakan probe prasyarat, bukan item TKA. Klasifikasi editorial bersifat provisional dan dapat ditinjau pada tahap kalibrasi; review ahli Matematika bukan persyaratan acceptance.
+### 15.3B Klasifikasi editorial awal item tambahan v2.5
+
+Klasifikasi berikut adalah hipotesis editorial Mudah/Sedang berdasarkan jumlah relasi, representasi, dan langkah; bukan hasil pilot, bukan difficulty resmi TKA, dan tidak menetapkan target waktu. Seluruh target waktu tetap NOT_CALIBRATED.
+
+| Difficulty editorial | Item ID | Alasan ringkas |
+|---|---|---|
+| Mudah | READY-01A, READY-01B, READY-02A, READY-02B, READY-03A, READY-04A, READY-04B, S02-A3-01, S02-A3-05, S02-A3-06, S02-A3-08, S02-B1-01, S02-B1-02 | Satu konstruk/operasi dominan; identifikasi, transformasi satu faktor, atau perbandingan langsung. |
+| Sedang | READY-03B, S02-A3-02, S02-A3-03, S02-A3-04, S02-A3-07, S02-A4-01–08, S02-A5-01–08, S02-B2-01, S02-B2-02, S02-B3-01, S02-B3-02 | Menggabungkan representasi/konteks, langkah lebih dari satu, transfer, atau evaluasi alasan/keputusan. |
+
+Klasifikasi ini dapat berubah setelah cognitive walkthrough dan pilot. Jangan gunakan kelompok Mudah/Sedang untuk mengaktifkan timer atau menetapkan benchmark 60/90/120 detik.
+
 ### Catatan status register historis
 
 §15.4 di bawah merupakan register historis revisi v1.1 dan bukan daftar temuan kanonis untuk re-audit v1.2. Daftar respons penulis terkini adalah §15.4B (AUD-01–AUD-16). Perbedaan nomor/isi pada register historis tidak boleh dipakai untuk menyatakan temuan v1.2 telah ditutup; semua closure memerlukan bukti re-audit pada versi yang diperbaiki.
