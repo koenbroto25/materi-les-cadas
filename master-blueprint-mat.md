@@ -1,6 +1,6 @@
 # MASTER BLUEPRINT MATEMATIKA — LES CADAS
 
-- **Status:** OWNER-APPROVED DESIGN STANDARD — v1.8; approval pemilik berlaku untuk standar desain Matematika v1.5. Revisi v1.6–v1.8 memperjelas kompetensi performa berbatas waktu, menetapkan S02-A sebagai jalur penguasaan presisi teknik dan jawaban melalui fase latihan bertahap, serta menetapkan S02-B khusus peningkatan kecepatan/manajemen waktu setelah presisi S02-A terbukti. Perubahan revisi v1.6–v1.8 tetap memerlukan review/re-audit sebelum dinyatakan terverifikasi independen. Tidak membuka produksi artefak.
+- **Status:** REVISED — versi 1.9. Riwayat approval pemilik untuk versi terdahulu harus dibedakan dari status revisi v1.6–v1.9; jangan menyimpulkan versi baru telah disetujui hanya dari approval versi lama. Review independen dan verifikasi audit dicatat terpisah. Tidak membuka produksi artefak.
 - **Versi:** 1.9
 - **Tanggal:** 2 Januari 2027
 - **Cakupan:** seluruh jenjang, fase, bab, dan paket Matematika Les Cadas.
