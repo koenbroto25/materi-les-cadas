@@ -32,14 +32,16 @@ Urutan sumber kebenaran untuk audit:
 1. Sumber resmi kurikulum/standar asesmen yang berlaku dan telah diverifikasi, termasuk CP/TP atau standar bidang studi yang relevan.
 2. Materi sumber final yang menjadi dasar bab.
 3. Keputusan eksplisit pemilik Les Cadas yang terdokumentasi.
-4. `master-blueprint.md` sebagai standar universal.
-5. Blueprint khusus mata pelajaran/bab.
-6. `lms-recommendation.md` untuk implikasi implementasi LMS.
-7. Dokumen/artefak turunan setelah blueprint disetujui.
+4. `master-blueprint.md` sebagai standar universal tertinggi.
+5. Master blueprint domain (misalnya `master-blueprint-mat.md`) sebagai elaborasi teknis-pedagogis yang wajib konsisten dengan standar universal.
+6. Dokumen acuan pendukung domain (misalnya `acuan-tka-mat.md`) untuk data/profil/konteks, bukan pengganti master domain.
+7. Blueprint khusus mata pelajaran/bab.
+8. `lms-recommendation.md` sebagai rekomendasi implementasi lintas repository bila tersedia/dirujuk, bukan standar pedagogis atau bukti implementasi.
+9. Dokumen/artefak turunan setelah blueprint disetujui.
 
 Jika sumber saling bertentangan, auditor tidak boleh diam-diam memilih salah satunya. Catat konflik, dampak, sumber yang bertentangan, dan keputusan yang diperlukan. Jangan mengarang standar kurikulum, fakta materi, jawaban, atau kebijakan yang tidak tersedia.
 
-### 2.2 Pisahkan otoritas berdasarkan jenis keputusan
+### 2.1 Pisahkan otoritas berdasarkan jenis keputusan
 
 Daftar di atas bukan urutan yang membuat satu dokumen selalu mengalahkan semua dokumen lain. Gunakan otoritas sesuai domain:
 
@@ -52,7 +54,7 @@ Daftar di atas bukan urutan yang membuat satu dokumen selalu mengalahkan semua d
 
 Auditor wajib menandai apakah suatu pernyataan adalah fakta terverifikasi, ketentuan resmi, keputusan pemilik, asumsi, atau rekomendasi. Jika statusnya tidak jelas, nyatakan sebagai belum terverifikasi.
 
-### 2.1 Prinsip provenance dan versi
+### 2.2 Prinsip provenance dan versi
 
 Setiap temuan faktual harus dapat menunjuk ke file, bagian, versi, atau sumber resmi yang mendukungnya. Audit harus mencatat:
 - repository dan branch yang diperiksa (standar kerja: `main`);
@@ -185,11 +187,11 @@ Auditor harus memeriksa keseluruhan perjalanan, bukan hanya satu artefak:
 
 1. **S00 — Pretest (HTML mandiri):** semua murid.
 2. **SP1/SP2 — Prasyarat (HTML terpisah):** kondisional berdasarkan hasil per kompetensi.
-3. **S01 — Full HTML inti:** wajib untuk semua murid; penjelasan, checkpoint, praktik terbimbing, dan tujuan inti terhubung.
+3. **S01 — Full HTML inti:** wajib untuk semua murid dalam satu pengalaman HTML utuh; video/H5P dapat disematkan sebagai komponen, bukan menggantikan kontrak HTML inti.
 4. **Sesi latihan mandiri:** HTML dan/atau H5P; satu flowchart per sesi/artefak.
 5. **Final test bab:** sesi asesmen tersendiri.
 6. **Remediasi dan retest:** kondisional, spesifik terhadap gap.
-7. **Aktivitas tambahan guru:** dapat disisipkan sesuai kebutuhan kelas/kelompok/individu tanpa merusak jalur wajib.
+7. **Aktivitas tambahan guru:** bila ada, perlakukan sebagai rekomendasi/fitur LMS opsional, bukan kriteria pedagogis wajib kecuali blueprint induk menetapkannya.
 
 Master flowchart harus menunjukkan nama, ID, jenis artefak, status wajib/kondisional, dan kondisi routing. Flowchart per sesi harus menunjukkan entry, tindakan murid, validasi, feedback, cabang benar/salah/tidak lengkap, hint, retry, completion, evidence, dan transisi keluar.
 
