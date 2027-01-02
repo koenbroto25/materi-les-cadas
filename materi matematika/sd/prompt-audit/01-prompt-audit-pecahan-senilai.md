@@ -1,20 +1,22 @@
 # PROMPT AUDIT — SD-01 Pecahan Senilai
 
-- **Versi prompt:** 2.0
+- **Versi prompt:** 2.1
 - **Tanggal:** 3 Januari 2027
 - **Objek utama:** Blueprint teknis-pedagogis SD-01 Pecahan Senilai
 - **Material ID:** SD-01
 - **Naskah siswa:** `materi matematika/sd/materi-final/01-pecahan-senilai.md`
 - **Blueprint bab:** `materi matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md`
 - **Branch kerja:** `main` saja. Jangan membuat branch lain.
-- **Status prompt:** REVISED — instruksi audit terpadu untuk audit internal dan auditor LLM eksternal. Status ini bukan verdict audit atas objek target.
+- **Status prompt:** REVISED — READY FOR FRESH-ROOM EXTERNAL LLM REVIEW setelah auditor memverifikasi baseline dan paket referensi. Approval Owner atas prompt ini tetap harus dicatat terpisah; status ini bukan verdict audit atas blueprint/naskah dan bukan approval produksi.
 - **Prinsip utama:** audit harus membaca artefak aktual pada branch `main`, menilai konstruk dan bukti secara mandiri, serta memisahkan hasil audit desain dari approval Owner, review independen, produksi, runtime, dan validasi empiris.
 
 ---
 
 ## 1. Mandat audit dan dua objek yang berbeda
 
-Prompt ini mengatur audit SD-01 dengan dua objek yang saling terkait, tetapi **tidak boleh dicampur status maupun verdict-nya**. Baseline blueprint yang dirujuk untuk audit sekarang adalah **v2.4**. Jika HEAD `main` menunjukkan versi lebih baru, auditor wajib mengikuti isi dan versi aktual serta mencatat perubahan; jangan memaksa audit memakai snapshot v2.4.
+**Default scope untuk penggunaan prompt ini: Objek A (blueprint) saja.** Objek B (naskah siswa) hanya diaudit jika Owner/mandat audit secara eksplisit memilih Objek B atau A+B. Auditor tidak boleh memperluas scope menjadi A+B secara otomatis. Jika hanya Objek A yang diaudit, jangan menyatakan keseluruhan paket SD-01 atau kualitas naskah siswa telah lulus.
+
+Prompt ini mengatur audit SD-01 dengan dua objek yang saling terkait, tetapi **tidak boleh dicampur status maupun verdict-nya**. Baseline blueprint yang diketahui saat prompt v2.1 disusun adalah **v2.5** pada `main`, commit `018e2bf3916455868fae90fc8de3e0e6e2e64d91`, blob SHA `c98c984f11b28960e96ca5bfb64ca305bfd6cb8c`. Ini hanya snapshot awal; auditor wajib mengambil HEAD dan isi aktual `main` saat audit dijalankan. Jika versi/commit berubah, audit versi aktual dan catat perubahan, jangan memaksakan v2.5.
 
 ### Objek A — Blueprint teknis-pedagogis
 
@@ -31,6 +33,9 @@ File:
 Audit mencakup ketepatan matematika, kesesuaian cakupan, kualitas penjelasan untuk SD, urutan konsep, worked examples, latihan, penyelesaian/kunci, miskonsepsi, strategi, transfer, keterbacaan, dan kesesuaian isi dengan blueprint.
 
 ### Hubungan dua objek
+
+**Aturan scope dan hasil:** Jika mandat hanya meminta audit blueprint, jalankan Objek A dan cross-reference ke naskah hanya sejauh diperlukan untuk memeriksa klaim yang dirujuk; jangan mengeluarkan verdict untuk Objek B. Jika audit A+B diminta, audit kedua objek secara terpisah, lalu crosswalk. Catat item yang memerlukan naskah sebagai sumber tetapi tidak termasuk verdict Objek B.
+
 
 1. Blueprint menetapkan apa yang harus diajarkan, dilatihkan, dinilai, dibuktikan, dan ditelusuri.
 2. Naskah materi menunjukkan bagaimana konsep dijelaskan dan diajarkan kepada siswa.
@@ -57,7 +62,7 @@ Ambil semua file dari branch `main` pada saat audit. Catat commit SHA, blob SHA,
 | 6 | `acuan-tka-mat.md` | v1.4 — APPROVED khusus versi 1.4 | Acuan kerangka TKA, profil paket, timing, benchmark, dan batas klaim |
 | 7 | `ai-audit-reference.md` | v1.6 — APPROVED khusus versi 1.6 | Aturan audit universal, severity, keputusan, evidence, dan governance |
 | 8 | `ai-audit-reference-mat.md` | v2.1; periksa status approval aktual | Checklist dan gerbang audit teknis khusus Matematika |
-| 9 | Blueprint bab SD-01 | v2.4 — REVISED; NOT NEWLY OWNER-APPROVED sebagaimana tercatat dalam dokumen | Objek utama audit teknis-pedagogis |
+| 9 | Blueprint bab SD-01 | v2.5 — REVISED; INTERNAL STATIC RE-AUDIT PASS WITH CONDITIONS; NOT NEWLY OWNER-APPROVED (snapshot saat prompt v2.1 disusun; wajib diverifikasi ulang) | Objek utama audit teknis-pedagogis |
 | 10 | `project-rules.md` | Baca versi aktual | Aturan repository, audit independen, approval, dan change control |
 | 11 | Dokumen rujukan lain yang disebut secara spesifik | Baca jika tersedia dan relevan | Konteks tambahan; bukan pengganti referensi pengendali |
 
@@ -66,8 +71,8 @@ Ambil semua file dari branch `main` pada saat audit. Catat commit SHA, blob SHA,
 - Approval `acuan-tka-mat.md` v1.4 hanya berlaku untuk versi 1.4; tidak mengesahkan blueprint bab atau dokumen audit.
 - Approval `ai-audit-reference.md` v1.6 hanya berlaku pada versi 1.6.
 - Jangan mengasumsikan `ai-audit-reference-mat.md` v2.1 telah disetujui bila bukti approval eksplisitnya tidak tersedia.
-- Blueprint SD-01 v2.4 mencatat approval historis Owner untuk v2.2, tetapi v2.4 berstatus NOT NEWLY OWNER-APPROVED. Jangan menulis bahwa v2.4 telah disetujui.
-- Waiver re-audit untuk SD-01 v2.2, bila dirujuk, hanya berlaku pada objek/versi dan batas yang disebut dalam keputusan Owner. Jangan memperluas waiver ke v2.4 atau dokumen lain.
+- Blueprint SD-01 v2.5 mencatat approval historis Owner untuk v2.2, tetapi v2.5 berstatus NOT NEWLY OWNER-APPROVED. Jangan menulis bahwa v2.5 telah disetujui. Approval historis v2.2 tidak diwariskan ke v2.5.
+- Waiver re-audit untuk SD-01 v2.2, bila dirujuk, hanya berlaku pada objek/versi dan batas yang disebut dalam keputusan Owner. Jangan memperluas waiver ke v2.5 atau dokumen lain.
 - Persetujuan standar tidak otomatis mengesahkan blueprint bab, perubahan baru, implementasi LMS, aset, produksi, atau deployment.
 
 ### Cara menangani konflik sumber
@@ -91,6 +96,19 @@ Ambil semua file dari branch `main` pada saat audit. Catat commit SHA, blob SHA,
 Pilih dan nyatakan satu mode sebelum membuka materi temuan terdahulu.
 
 ### Mode A — Fresh-room / re-audit independen LLM
+
+### 3.1 Protokol isolasi fresh-room untuk LLM eksternal
+
+Fresh-room adalah kondisi proses yang harus dibuktikan, bukan label yang cukup ditulis oleh auditor. Untuk Mode A:
+
+1. Jalankan audit pada percakapan/sesi baru yang tidak memuat percakapan penulis, laporan audit lama, register finding, atau hasil audit internal. Jika platform tidak dapat menjamin konteks baru, nyatakan keterbatasan dan jangan klaim fresh-room.
+2. Berikan hanya mandat, prompt audit, daftar/path referensi normatif, dan artefak target yang diperlukan. Jangan berikan §15.4, §15.6, register finding lama, changelog koreksi, atau verdict terdahulu sebelum verdict awal dibekukan.
+3. Auditor harus mencatat sendiri sumber yang berhasil/tidak berhasil diakses, versi, commit/blob SHA, dan batas akses. Jangan menganggap dokumen tersedia hanya karena disebut dalam prompt.
+4. Auditor menyerahkan dan mengunci (a) verdict awal, (b) daftar finding, (c) severity, (d) acceptance criteria, (e) ledger item-level, dan (f) daftar sumber sebelum menerima materi historis.
+5. Setelah paket awal dikunci, baru berikan temuan lama untuk reconciliation. Auditor tidak boleh menghapus finding awal hanya agar cocok dengan catatan penulis; perubahan penilaian harus disertai bukti baru dan alasan eksplisit.
+6. Catat nama/model LLM, provider/platform bila diketahui, tanggal, versi prompt, mode, scope, apakah sesi baru, file yang diberikan, dan apakah browsing/repository access tersedia. Jangan mengklaim isolasi teknis yang tidak dapat diverifikasi.
+7. Jika auditor telah melihat materi historis sebelum mengunci verdict, klasifikasikan sebagai Mode B / NON-BLIND, bukan Mode A.
+
 
 Tujuan: memperoleh penilaian mandiri atas baseline terbaru, tanpa bias dari verdict auditor sebelumnya.
 
@@ -121,9 +139,13 @@ Gunakan bila Objek A dan Objek B diperiksa bersama. Jalankan pemeriksaan bluepri
 
 ## 4. Prosedur awal dan penguncian baseline
 
+### 4.1 Manifest baseline wajib
+
+Buat tabel manifest untuk seluruh file yang benar-benar diakses: path kanonis, branch/ref, commit SHA, blob SHA, versi dokumen, tanggal dokumen, status approval, approver/scope bila tercatat, akses penuh/parsial, dan hasil verifikasi. Untuk snapshot penyusunan prompt v2.1, HEAD `main` yang teramati adalah `018e2bf3916455868fae90fc8de3e0e6e2e64d91`; auditor harus mengambil ulang HEAD. Bila tidak tersedia akses ke commit/blob SHA atau isi lengkap, tandai keterbatasan dan jangan mengklaim baseline terkunci.
+
 Sebelum memberi temuan:
 
-1. Ambil HEAD branch `main` dan commit SHA. Verifikasi bahwa path dan isi blueprint yang dibaca sesuai dengan `materi matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md` versi v2.4 atau versi lebih baru yang benar-benar ada di HEAD.
+1. Ambil HEAD branch `main` dan commit SHA. Snapshot prompt v2.1 adalah blueprint v2.5, blob SHA `c98c984f11b28960e96ca5bfb64ca305bfd6cb8c`; ini bukan pengganti fetch aktual. Jika HEAD memuat versi lebih baru, gunakan versi aktual dan dokumentasikan perbedaannya.
 2. Fetch semua dokumen wajib dan catat blob SHA setiap file.
 3. Catat versi, tanggal, status, approver, scope approval, waiver, serta perubahan sejak baseline audit terakhir.
 4. Verifikasi file target benar, bukan duplikat/versi lama.
@@ -229,7 +251,7 @@ Fase wajib A1–A5:
 - A4 variasi dan transfer;
 - A5 validasi presisi memakai item baru.
 
-Untuk setiap fase, periksa keberadaan tujuan, Skill ID, set item/varian, instruksi siswa, urutan aktivitas, bantuan/hint, feedback, evidence, exit criteria, dan aturan remediasi. A5 wajib memakai item baru yang tidak pernah digunakan sebagai bukti formatif sebelumnya. Delapan item S02-01–S02-08 dalam blueprint SD-01 v2.4 adalah bank latihan inti yang dipetakan ke S02-A; jangan otomatis menganggap delapan item itu telah mencakup seluruh fase A1–A5 atau telah menjadi validasi A5. Periksa crosswalk item ke fase yang benar dan identifikasi fase yang belum memiliki konten/item/evidence memadai.
+Untuk setiap fase, periksa keberadaan tujuan, Skill ID, set item/varian, instruksi siswa, urutan aktivitas, bantuan/hint, feedback, evidence, exit criteria, dan aturan remediasi. A5 wajib memakai item baru yang tidak pernah digunakan sebagai bukti formatif sebelumnya. Pada blueprint v2.5, periksa kontrak A1–A5 yang aktif dan crosswalk item aktual per fase. Snapshot v2.5 mencatat A1 diagnosis memakai item yang sudah ada; A2 guided variants; A3 delapan item baru; A4 delapan item baru; A5 delapan item validasi baru. Jangan menganggap label fase atau jumlah item sebagai bukti kelengkapan. Verifikasi satu per satu tujuan, Skill ID, prompt, stimulus, opsi/kunci, feedback, evidence, exit criteria, dan novelty A5 terhadap semua item formatif sebelumnya.
 
 Kelulusan harus menilai **presisi teknik/proses dan presisi jawaban secara bersamaan** per Skill ID. Kecepatan bukan kriteria lulus S02-A. Setiap fase memiliki tujuan, item, feedback, error code, evidence, exit criteria, dan remediasi yang dapat ditelusuri.
 
@@ -427,7 +449,7 @@ Buat crosswalk yang menghubungkan:
 
 Periksa:
 - jumlah item dan ID unik;
-- seluruh 84 item SD-01 pada matriks versi yang diaudit (atau jumlah aktual bila blueprint berubah);
+- seluruh item SD-01 pada matriks versi yang diaudit. Snapshot v2.5 memiliki 122 baris dan 122 Item ID unik; jumlah aktual wajib dihitung ulang dari file yang diambil.
 - 13 kolom matriks dan delimiter konsisten;
 - item_version berbeda dari versi dokumen;
 - setiap rubric_profile terdefinisi dan terhubung ke item;
@@ -441,6 +463,13 @@ Jangan menyatakan 84/84 lengkap hanya berdasarkan jumlah baris; cocokkan ID, fie
 ---
 
 ## 16. Riset eksternal dan pembandingan strategi
+
+### 16.1 Evidence log wajib untuk riset eksternal
+
+Untuk setiap klaim eksternal yang memengaruhi finding atau acceptance, buat evidence log dengan kolom: Claim ID; klaim yang diuji; lembaga/penerbit; judul sumber; URL yang benar-benar dibuka; nomor/tahun regulasi atau versi; tanggal publikasi/pembaruan; tanggal akses; halaman/bagian/paragraf; kutipan singkat atau ringkasan bukti; kesimpulan yang didukung; batas inferensi; status PRIMARY/SECONDARY/NOT VERIFIED. Sumber primer wajib untuk klaim regulasi, CP, kerangka asesmen TKA, dan contoh resmi. Sumber sekunder hanya konteks tambahan.
+
+Jika URL tidak dapat dibuka atau konten tidak dapat diperiksa, catat NOT VERIFIED. URL yang hanya tercantum dalam blueprint bukan bukti bahwa sumber telah diverifikasi. Jangan mengarang tanggal, halaman, nomor regulasi, atau isi sumber.
+
 
 Gunakan sumber aktual yang benar-benar dibuka/dibaca:
 - sumber resmi TKA dan regulasi untuk cakupan;
@@ -558,6 +587,8 @@ Bila diminta merevisi file:
 
 ## 20. Keluaran audit
 
+**Output harus cukup agar auditor lain dapat mereproduksi keputusan.** Sertakan manifest baseline, evidence log sumber eksternal, ledger item-level penuh, dan daftar file yang tidak tersedia. Jangan mengganti bukti dengan skor agregat.
+
 ### Ringkasan eksekutif
 
 - Mode audit: Fresh-room / Internal / Combined
@@ -597,6 +628,13 @@ Gunakan format temuan pada §18. Sertakan evidence aktual. Pisahkan temuan desai
 
 ### Audit item-level dan crosswalk
 
+### Ledger item-level wajib (untuk seluruh item aktif)
+
+Lampirkan satu baris untuk setiap Item ID aktif, bukan hanya sampel. Minimal kolom: Item ID; item_version; source/session; primary Skill ID; prerequisite bila ada; format; stimulus/Asset ID; prompt checked; options checked; exact key/answer checked; arithmetic checked; rubric/scoring checked; error code/feedback; evidence criterion; novelty cluster/pair checked; timing mode; target_time_sec; traceability checked; result PASS/FAIL/NOT VERIFIED; finding ID bila ada. Setiap sel harus berisi status yang dapat diaudit, bukan tanda centang tanpa bukti.
+
+Jumlah ledger harus sama dengan jumlah Item ID unik pada matriks aktif. Laporkan jumlah total, diperiksa penuh, tidak diperiksa, NOT VERIFIED, dan duplikat ID. Jika ada item tidak diperiksa penuh, jangan menyatakan item-level audit 100% atau PASS penuh untuk Gate F/J. Bila batas token/konteks menghalangi pemeriksaan, pecah pekerjaan menjadi batch terindeks dan rekonsiliasi seluruh ID; jangan mengurangi scope diam-diam.
+
+
 Tampilkan jumlah item aktual yang diperiksa, item yang tidak dapat diperiksa, aritmetika yang diuji, exact-set/normalisasi, rubric mapping, dan traceability. Jangan mengklaim seluruh item terverifikasi bila hanya sampel.
 
 ### Keputusan dan next action
@@ -621,7 +659,7 @@ Periksa secara khusus:
 - semua Skill ID, prerequisite, item, rubrik, error code, retest, transfer, dan Asset ID pada blueprint;
 - batas materi sumber dan cakupan TKA SD.
 
-Periksa seluruh 84 baris matriks yang tercantum pada blueprint v2.4 sebagai baseline awal, tetapi gunakan jumlah/ID aktual bila dokumen berubah. Jumlah 84 saja bukan bukti integritas; cocokkan satu per satu dengan prompt dan sumber spesifikasi. Cocokkan juga setiap item latihan S02-A terhadap fase A1–A5 dan setiap item/paket S02-B terhadap B1–B3. Bila bank latihan, mapping Skill ID, target waktu, atau evidence pada suatu fase belum disediakan, catat temuan spesifik; jangan menyatakan S02-A/S02-B lengkap hanya karena label sesi dan flowchart tersedia.
+Snapshot blueprint v2.5 memuat 122 baris matriks dan 122 Item ID unik: 8 READY, 8 A3, 8 A4, 8 A5, dan 6 S02-B (masing-masing dua item untuk B1, B2, B3). Angka ini adalah baseline snapshot, bukan hard-coded acceptance untuk revisi mendatang. Auditor wajib menghitung ulang jumlah/ID aktual dan membuat ledger per-item. Cocokkan setiap item S02-A terhadap A1–A5 dan setiap item S02-B terhadap B1–B3. Verifikasi bahwa keenam item S02-B tidak menggantikan bank presisi S02-A; waktu yang belum dikalibrasi tetap NOT_CALIBRATED dan tidak boleh menjadi kriteria lulus.
 
 ---
 
@@ -671,12 +709,13 @@ Jika evidence tidak tersedia, nyatakan **NOT VERIFIED**. Jika dokumen/artefak ya
 ## 24. Riwayat versi prompt
 
 - **v1.0–v1.2 — 2 Januari 2027:** prompt awal berfokus pada audit naskah siswa; versi sebelumnya membedakan audit naskah dari blueprint teknis tetapi hanya memberi rujukan ke standar audit lama.
-- **v2.0 — 3 Januari 2027:** rekonstruksi prompt menjadi protokol audit dua objek; memperbarui rujukan ke Master Blueprint Matematika v2.0, Acuan TKA v1.4, Audit Reference Universal v1.6, Audit Reference Matematika v2.1, dan blueprint SD-01 v2.4; menambahkan mode fresh-room/internal/combined; memperjelas governance dan approval per versi; mengoperasionalkan S01 Full HTML, S02-A/S02-B, Three-Step, dua jenis PASS, item-level exact-set MCMA, novelty, visual, timing, traceability, evidence, severity, closure, dan verifikasi pasca-revisi. Revisi prompt ini tidak menyatakan Objek A/B sudah diaudit ulang dan tidak mengubah status approval keduanya.
+- **v2.0 — 3 Januari 2027:** rekonstruksi prompt menjadi protokol audit dua objek; memperbarui rujukan standar dan blueprint SD-01 v2.4; menambahkan mode fresh-room/internal/combined serta governance dan kontrol item-level.
+- **v2.1 — 3 Januari 2027:** menyelaraskan baseline blueprint ke v2.5; menetapkan Objek A sebagai default scope dan Objek B sebagai scope opsional eksplisit; menambahkan path kanonis referensi; memperkuat isolasi fresh-room, penguncian baseline, ledger 100% item, pemeriksaan S02-A A1–A5/S02-B B1–B3, bukti riset eksternal, dan rekonsiliasi status approval/versi. Perubahan prompt ini tidak menyatakan blueprint atau naskah lulus audit, tidak memberi approval Owner, dan tidak mengizinkan produksi.
 
 ## 25. Approval dan batas penggunaan
 
-- Dokumen ini adalah instruksi audit yang dapat digunakan auditor internal Les Cadas maupun LLM eksternal.
-- Auditor harus menyatakan versi prompt yang dipakai, mode audit, scope, model/identitas reviewer bila relevan, tanggal, baseline commit, dan semua batas verifikasi.
+- Dokumen ini adalah instruksi audit untuk auditor internal Les Cadas maupun LLM eksternal. Default scope-nya Objek A (blueprint) saja; scope A+B harus diminta secara eksplisit.
+- Auditor harus menyatakan versi prompt yang dipakai, mode audit, scope, model/identitas reviewer bila relevan, tanggal, baseline commit, semua file/path/sha yang diakses, status sesi fresh-room, dan semua batas verifikasi.
 - Prompt ini tidak menggantikan dokumen standar pengendali. Jika referensi pengendali berubah, auditor wajib membaca versi aktual dan menandai prompt yang tertinggal.
-- Perubahan prompt ini tidak menyetujui blueprint SD-01 v2.4, tidak menyatakan naskah telah diaudit ulang, tidak menutup finding lama, dan tidak mengizinkan produksi.
-- Approval prompt hanya berlaku jika Owner menyetujuinya secara eksplisit pada versi yang disebutkan. Jangan mengarang approval atau menambahkan status APPROVED tanpa evidence.
+- Perubahan prompt ini tidak menyetujui blueprint SD-01 v2.5, tidak menyatakan naskah telah diaudit ulang, tidak menutup finding lama, dan tidak mengizinkan produksi.
+- Approval prompt hanya berlaku jika Owner menyetujuinya secara eksplisit pada versi yang disebutkan. Jangan mengarang approval atau menambahkan status APPROVED tanpa evidence. Pada saat revisi v2.1 ini dibuat, approval Owner untuk prompt v2.1 belum dicatat; statusnya REVISED / READY FOR EXTERNAL LLM REVIEW, bukan APPROVED.
