@@ -115,6 +115,7 @@ Jangan menganggap dokumen turunan, audit report, atau revision register dapat me
 
 1. `master-blueprint.md` telah disetujui pemilik. Jangan meminta persetujuan ulang tanpa perubahan substantif yang memang memerlukan keputusan baru.
 2. `master-blueprint-mat.md` dan blueprint Matematika terkait masih berada dalam proses review independen pihak ketiga. Jangan meminta pemilik meninjau atau menyetujui blueprint Matematika sebelum review pihak ketiga selesai, seluruh temuan ditangani, bukti closure diverifikasi, dan verdict akhir memenuhi gerbang yang ditetapkan.
+   - **Pengecualian terbatas yang telah diputuskan pemilik:** Blueprint SD-01 Pecahan Senilai v2.2 mendapat waiver re-audit independen fresh-room dan approval pemilik pada 2 Januari 2027. Keputusan ini hanya berlaku untuk SD-01 v2.2 sebagai dokumen desain; bukan perubahan gerbang umum, bukan preseden otomatis untuk master blueprint atau bab lain, dan bukan otorisasi produksi/deployment.
 3. Audit internal bukan review independen pihak ketiga.
 4. Audit AI bukan persetujuan pemilik, bukan uji murid, bukan uji guru, bukan runtime test, dan bukan bukti efektivitas empiris.
 5. Jangan mengklaim “all approved”, “independent review complete”, “PASS”, atau “closed” tanpa bukti yang sesuai dan provenance yang jelas.
