@@ -1414,6 +1414,10 @@ Blueprint khusus setiap kandidat harus dibuat dalam folder babnya masing-masing.
 - **2.0 — 31 Desember 2026:** dipisahkan menjadi pedoman universal; ditambahkan standar folder per bab, template blueprint khusus, struktur sesi HTML utuh, spesifikasi naskah/storyboard video, checkpoint, bank soal, H5P, final test, remediasi, traceability sumber-ke-output, visual, integrasi Cadas, tata kelola versi, dan aturan bahwa pilot hanya registry, bukan norma universal.
 - **2.1 — 31 Desember 2026:** menambahkan hard approval gate yang melarang dokumen/artefak turunan sebelum blueprint disetujui eksplisit; mewajibkan student journey flowchart, interactive exercise flowchart, dan spesifikasi UX engagement/kepuasan siswa.
 - **2.2:** tidak ada entri perubahan terpisah yang dapat diverifikasi pada riwayat yang tersedia; isi versi tidak direkonstruksi tanpa bukti.
+- **2.3 — 1 Januari 2027:** memperjelas cakupan universal lintas mata pelajaran, memisahkan pola khusus Matematika, memperbaiki penomoran bagian tambahan, serta menetapkan profil domain dan kewajiban adaptasi subject-specific.
+- **2.4 — 1 Januari 2027:** memperjelas otoritas master blueprint domain sebagai acuan utama pembuatan blueprint bab; dokumen acuan TKA berfungsi sebagai sumber pendukung konteks dan data.
+- **2.5 — 2 Januari 2027:** memperjelas bahwa bukti proses pada gate/mastery mandiri harus dapat dinilai otomatis secara deterministik; membedakan fresh-room review independen sebelum approval pemilik dari audit AI internal dan human approval.
+- **2.6 — 2 Januari 2027:** menambahkan prinsip lintas domain untuk memisahkan gerbang penguasaan presisi dari latihan kecepatan/manajemen waktu bila performa berbatas waktu merupakan target; presisi harus dibuktikan lebih dahulu, dipantau sebagai guardrail, dan dipulihkan melalui remediasi bila menurun. Rincian sesi tetap ditetapkan blueprint domain; S02-A/S02-B dan Three-Step tidak dijadikan kewajiban universal.
 - **2.7 — 2 Januari 2027:** menambahkan hierarki empat dokumen acuan; memperjelas kontrak Full HTML inti; menetapkan mutu distraktor PG dan definisi LMS; memperbaiki penomoran template.
 
 
@@ -1529,8 +1533,3 @@ Bila performa berbatas waktu relevan, blueprint juga wajib menetapkan: (10) gerb
 Bagian Three-Step, TKA modelling, contoh rumus, dan contoh pecahan tetap berlaku sebagai panduan Matematika jika sesuai sumber. Bagian tersebut bukan kewajiban universal. Blueprint mata pelajaran lain wajib memakai profil dan metode yang sesuai sumber serta keputusan pemilik.
 
 
-### Riwayat revisi tambahan
-- **2.3 — 1 Januari 2027:** memperjelas cakupan universal lintas mata pelajaran, memisahkan pola khusus Matematika, memperbaiki penomoran bagian tambahan, serta menetapkan profil domain dan kewajiban adaptasi subject-specific.
-- **2.4 — 1 Januari 2027:** memperjelas otoritas master blueprint domain sebagai acuan utama pembuatan blueprint bab; dokumen acuan TKA berfungsi sebagai sumber pendukung konteks dan data.
-- **2.5 — 2 Januari 2027:** memperjelas bahwa bukti proses pada gate/mastery mandiri harus dapat dinilai otomatis secara deterministik; membedakan fresh-room review independen sebelum approval pemilik dari audit AI internal dan human approval.
-- **2.6 — 2 Januari 2027:** menambahkan prinsip lintas domain untuk memisahkan gerbang penguasaan presisi dari latihan kecepatan/manajemen waktu bila performa berbatas waktu merupakan target; presisi harus dibuktikan lebih dahulu, dipantau sebagai guardrail, dan dipulihkan melalui remediasi bila menurun. Rincian sesi tetap ditetapkan blueprint domain; S02-A/S02-B dan Three-Step tidak dijadikan kewajiban universal.
