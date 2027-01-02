@@ -163,6 +163,8 @@ Lima operasi berpikir:
 4. **Choose the Strategy:** model/representasi/operasi apa yang sesuai dan mengapa?
 5. **Check the Answer:** apakah hasil menjawab pertanyaan dan masuk akal?
 
+**Pemetaan ke Lapisan D master universal:** Find the Question menghasilkan bukti DITANYAKAN; Find the Data menghasilkan bukti DIKETAHUI; Find the Relationship mengolah DATA RELEVAN dan HUBUNGAN; Choose the Strategy memilih MODEL/representasi/operasi yang sesuai. Check the Answer adalah pemeriksaan terhadap model, proses, dan hasil, bukan field Lapisan D keenam. Dengan demikian lima operasi Question Detective mengoperasionalkan lima field Lapisan D tanpa membuat dua daftar yang saling bersaing. Dalam §6.1, bukti DITANYAKAN/DIKETAHUI/DATA RELEVAN/HUBUNGAN-MODEL harus dipetakan ke satu lokasi rubrik utama; jangan menghitung ulang bukti yang sama pada SIAPKAN.
+
 Aturan:
 - Jangan mengajarkan pencocokan kata kunci mekanis (misalnya satu kata selalu berarti operasi tertentu).
 - Murid harus menjelaskan hubungan, bukan sekadar menandai kata.
