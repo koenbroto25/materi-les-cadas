@@ -455,11 +455,11 @@ Temuan pada v0.9 tidak boleh dianggap CLOSED hanya karena tabel register atau ri
 1. Materi SD dikembangkan untuk persiapan TKA dengan target siswa kelas 6 SD. Struktur materi tetap berdasarkan kompetensi TKA, bukan urutan les reguler kelas 1–6.
 2. Penjelasan harus ringkas, jelas, sesuai bahasa siswa, dan langsung dapat diterapkan pada latihan soal.
 3. Video, worked example, feedback, dan latihan harus mengajarkan strategi serta langkah yang konsisten.
-4. Setiap item yang menggunakan timing wajib mencatat timing_mode, target waktu bila sudah ditetapkan, aturan mulai/berhenti, kriteria akurasi, dan status kalibrasi. Item yang belum memiliki dasar target waktu ditandai NOT_CALIBRATED; jangan mengarang angka.
-5. Gunakan kosakata kanonis: timing_mode = ACCURACY_FIRST, GUIDED_TIMING, atau TKA_TIMED; calibration_status = draft, reviewed_not_piloted, piloted, atau recalibrated; NOT_CALIBRATED berarti target waktu belum ditetapkan, bukan angka.
+4. Setiap item wajib memiliki spesifikasi presisi jawaban. Spesifikasi timing wajib dilengkapi bila item/aktivitas memang menggunakan timing; field tersebut tidak wajib dipaksakan pada seluruh item.
+5. Jika timing digunakan, catat timing_mode (ACCURACY_FIRST, GUIDED_TIMING, atau TKA_TIMED), target_time_sec bila sudah ditetapkan, aturan mulai/berhenti, kriteria akurasi, serta calibration_status. Gunakan `not_calibrated` bila target belum memiliki dasar; jangan mengarang angka atau menghilangkan status.
 6. Jawaban cepat tetapi salah tidak menjadi mastery. Presisi timing harus dibangun setelah siswa memahami strategi dan dapat menerapkannya dengan benar.
 7. Ketersediaan guru/reviewer, privasi/consent murid, retention, roles, server scoring, event transport, state machine, infrastruktur, dan operasional LMS berada di luar audit repository materi. Catat kebutuhan integrasi konten saja; jangan meminta implementasi kebijakan LMS di repository materi.
-8. General/master blueprint telah owner-approved. Blueprint Matematika khusus belum diajukan kepada owner; tunggu semua temuan third-party review diperbaiki, diverifikasi, dan dinyatakan approved sebelum meminta owner review.
+8. Approval berlaku per versi. Master Blueprint universal v2.5 dan Master Blueprint Matematika v1.5 masih menunggu approval pemilik; review fresh-room atas revisi Matematika harus selesai dan temuan substantif dinyatakan tertutup sebelum pengajuan approval pemilik.
 ---
 
 ## 22. Protokol audit presisi lintas blueprint Matematika
