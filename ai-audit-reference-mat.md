@@ -245,6 +245,7 @@ Periksa:
 - [ ] Item ID unik; kunci dan solusi diverifikasi terpisah dari penyusun melalui penyelesaian ulang independen oleh pemeriksa kedua yang kompeten atau pemeriksaan komputasional yang dapat direproduksi; metode, versi item, tanggal, hasil, dan disposition dicatat.
 - [ ] PG satu jawaban benar: setiap distraktor salah secara deterministik, tidak ambigu/tumpang tindih dengan kunci atau opsi lain, dan masuk akal; bila diagnostik, pemetaan miskonsepsi/error dapat dijelaskan.
 - [ ] PGK MCMA: instruksi multi-select eksplisit; exact-set key terikat ke versi dan urutan opsi; aturan exact-set/parsial dinyatakan; setiap opsi diperiksa terhadap stimulus; perubahan opsi/prompt memicu revalidasi key, scoring, feedback, dan traceability.
+- [ ] Normalisasi jawaban per item ditetapkan secara eksplisit: bentuk kanonis, variasi/ekuivalensi yang diterima, variasi yang ditolak, aturan toleransi/satuan/pembulatan bila relevan, serta perilaku untuk respons blank, malformed, ambigu, dan out-of-domain. Jangan menerapkan normalisasi atau toleransi global tanpa justifikasi; cocokkan dengan `master-blueprint-mat.md` §9.3.
 - [ ] PGK kategori memiliki scoring rule eksplisit per item (all-or-nothing atau per pernyataan) dan error/evidence per pernyataan bila digunakan untuk diagnosis; jangan mengklaim skema internal sebagai aturan resmi TKA tanpa sumber normatif.
 - [ ] Bukti proses pada gate mandiri dapat dinilai otomatis secara deterministik; uraian bebas tidak menjadi satu-satunya bukti wajib tanpa guru penilai.
 - [ ] Bukti DITANYAKAN/DIKETAHUI/RELATION yang dihasilkan Question Detective dipetakan ke satu lokasi rubrik utama dan tidak dinilai ulang sebagai bukti terpisah pada SIAPKAN.
@@ -324,7 +325,7 @@ Laporan wajib mencantumkan:
 4. Status BLIND/NON-BLIND/PARTIAL-BLIND untuk audit item.
 5. Ringkasan keputusan.
 6. Temuan ber-ID, severity, lokasi, bukti, dampak, koreksi, dan verifikasi.
-7. Hasil 12 komponen.
+7. Hasil 14 komponen.
 8. Hasil adversarial tests.
 9. Batas klaim: desain, static checks, runtime, aksesibilitas, dan uji murid dipisahkan.
 10. Status akhir: PASS / PASS WITH CONDITIONS / CHANGES REQUIRED / NOT AUDITABLE sesuai standar universal.
@@ -650,7 +651,7 @@ Temuan MAJOR/CRITICAL jika item wajib mengukur operasi atau konsep baru yang tid
 
 ## 23. Catatan acceptance historis SD-01 v2.2 — contoh non-normatif
 
-Bagian ini mendokumentasikan kontrol yang diterapkan pada SD-01 v2.2 sebagai contoh historis. **Checklist, ID, dan ketentuan yang khusus pada SD-01 tidak menjadi persyaratan lintas bab.** Untuk audit bab lain, gunakan kriteria umum §1–§22 dan blueprint aktif bab yang sedang diperiksa. Bagian ini tidak mengubah isi blueprint yang telah disetujui tanpa proses perubahan tersendiri.
+Bagian ini mendokumentasikan kontrol yang diterapkan pada SD-01 v2.2 sebagai contoh historis. **Checklist, ID, dan ketentuan yang khusus pada SD-01 tidak menjadi persyaratan lintas bab.** Untuk audit bab lain, gunakan kriteria umum §1–§22 serta §24 dan blueprint aktif bab yang sedang diperiksa. Bagian ini tidak mengubah isi blueprint yang telah disetujui tanpa proses perubahan tersendiri.
 
 ### 23.1 Rekonsiliasi item end-to-end
 
@@ -814,3 +815,4 @@ Periksa apakah S02-B hanya dibuka setelah gerbang presisi S02-A lulus dan memili
 - **v1.7 — 2 Januari 2027:** menambahkan kontrol acceptance SD-01 v2.2 untuk MCMA exact-set, normalisasi jawaban, visual, novelty, status closure/waiver, dan pemisahan approval desain dari otorisasi produksi.
 - **v1.8 — 2 Januari 2027:** merekonsiliasi review fresh-room: menghapus kriteria sesi yang mengunci desain SD-01 dari acceptance lintas bab, memberi label non-normatif pada catatan historis SD-01 v1.0, menyelaraskan routing dan timing, menambahkan verifikasi kunci independen, bukti proses otomatis, scoring PGK kategori, serta definisi item paralel/transfer. Penomoran subbagian §22–§23 diselaraskan.
 - **v1.9 — 2 Januari 2027:** menambahkan Gate M untuk mengaudit pemisahan S02-A (fase A1–A5 guna membuktikan presisi teknik/proses dan jawaban) dari S02-B (fase B1–B3 khusus peningkatan kecepatan/manajemen waktu), gerbang presisi, pemantauan metrik terpisah, pengembalian ke fase S02-A yang relevan, dan validasi ulang sebelum kembali ke latihan waktu.
+- **v2.0 — 2 Januari 2027:** menyelaraskan Gate C untuk kontrak S01 Full HTML inti dan S02-A/S02-B; memperluas Gate H untuk standar distraktor PG, MCMA exact-set, dan normalisasi jawaban per item; memperbarui Gate J menjadi 14 komponen; memindahkan Gate M ke §24 dan Change log ke §25; menyelaraskan urutan audit pasca-approval serta provenance referensi.
