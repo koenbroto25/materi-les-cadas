@@ -127,7 +127,7 @@ Satuan/konversi diberi N/A bila tidak relevan. Jangan memberi nilai penuh hanya 
 
 | Session ID | Fungsi | Artefak | Assignment | Input/launch context | Output/evidence konten | Kondisi selesai konten | Transisi pedagogis |
 |---|---|---|---|---|---|---|---|
-| PAHAMI | Orientasi dan aktivasi pengetahuan awal sebelum diagnostik | Layar/intro singkat; bukan HTML pelajaran terpisah | Wajib semua murid | Tujuan, konteks familier, instruksi diagnostik | Konfirmasi tujuan/instruksi; tidak ada skor mastery | Orientasi selesai; tidak mengajarkan prosedur inti | → S00 |
+| PAHAMI | Orientasi dan grounding konsep awal sebelum diagnostik | Layar/intro singkat; bukan HTML pelajaran terpisah | Wajib semua murid | Tujuan, konteks familier, whole, bagian sama besar, contoh visual ekuivalensi, garis bilangan sederhana | Pemahaman awal/response check non-mastery; tidak ada skor mastery | Preview konsep selesai; tidak mengajarkan algoritma, Three-Step, atau shortcut | → S00 |
 | S00 | Pretest prasyarat saja | Tepat 1 HTML mandiri | Wajib semua murid | Tujuan bab, delapan item prerequisite, instruksi menjawab mandiri | Respons per item, komponen rubrik, bukti per Prerequisite ID | Seluruh item memiliki respons yang dapat dinilai atau ditandai belum lengkap; blank/invalid bukan bukti salah konsep | Gap makna/whole → SP1; gap operasi → SP2; tanpa gap → Gerbang PASS readiness |
 | SP1 | Penguatan/konfirmasi makna dan whole | Tepat 1 HTML mandiri | Kondisional, hanya gap konsep terkonfirmasi | Prerequisite gap dan probe konfirmasi yang relevan | Respons probe, model whole/partisi, alasan, hitungan kuantitas | Bukti skill memenuhi rubrik atau dua siklus instruksional selesai tanpa bukti memadai | Jika gap lain juga ada → SP2; seluruh gap selesai → readiness gate |
 | SP2 | Penguatan operasi perkalian/pembagian | Tepat 1 HTML mandiri | Kondisional, hanya gap operasi terkonfirmasi | Prerequisite gap operasi dan probe yang relevan | Hasil operasi, representasi kelompok/array, cek balik | Bukti skill memenuhi rubrik atau dua siklus instruksional selesai tanpa bukti memadai | Seluruh gap selesai → readiness gate |
@@ -365,7 +365,7 @@ Bagian ini menggantikan urutan lama pada §4.1, §4.5, §4.6A, §4.6B, §7, dan 
 
 #### 4.9.1 Pahami sebelum S00
 
-Sebelum S00, siswa menerima orientasi singkat: tujuan bab, konteks pecahan familier, pertanyaan pemantik, dan instruksi bahwa S00 memetakan prasyarat, bukan memberi nilai mastery bab. Tidak ada rumus, shortcut, latihan prosedural, atau pengajaran Three-Step. Pahami bukan HTML baru; dapat menjadi layar/intro orkestrasi LMS sebelum S00.
+Sebelum S00, siswa menerima orientasi dan grounding konsep: tujuan bab; satu whole dan bagian sama besar; contoh visual dua pecahan senilai pada whole identik; serta titik pecahan senilai pada garis bilangan 0–1. Ini adalah preview konseptual tanpa algoritma pembentukan/penyederhanaan pecahan, tanpa latihan prosedural, tanpa Three-Step, dan tanpa shortcut. Response check hanya mengaktifkan pemahaman awal, bukan mastery. Pahami bukan HTML baru; dapat menjadi layar/intro orkestrasi LMS sebelum S00.
 
 #### 4.9.2 Gerbang PASS readiness sebelum Three-Step
 
