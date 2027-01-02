@@ -3,7 +3,7 @@
 
 - **Status:** Standar induk wajib dibaca sebelum merancang, menulis, membuat, menguji, atau memperbarui paket pembelajaran digital untuk setiap bab.
 - **Status audit AI:** REVISED AFTER AUDIT — koreksi cakupan universal, bukti proses mandiri, dan gerbang review telah diterapkan pada v2.5; menunggu review/persetujuan pemilik untuk versi baru. Produksi tetap terkunci.
-- **Versi:** 2.5
+- **Versi:** 2.6
 - **Tanggal:** 2 Januari 2027
 - **Bahasa:** Indonesia.
 - **Cakupan:** seluruh jenjang dan mata pelajaran Les Cadas yang diputuskan untuk dikembangkan menjadi pengalaman belajar digital. Bagian Matematika adalah contoh domain, bukan batas cakupan.
@@ -317,6 +317,8 @@ Contoh struktur sesi:
 12. Gerbang untuk lanjut/ulang/remediasi.
 
 Blueprint khusus harus menentukan sesi mana yang memiliki struktur ini dan apa yang berbeda antar sesi.
+
+Untuk domain/kompetensi yang menargetkan performa berbatas waktu, blueprint wajib memisahkan **penguasaan presisi** dari **peningkatan kecepatan** bila keduanya merupakan konstruk/tahap belajar yang berbeda. Siswa harus lebih dahulu membuktikan ketepatan proses/teknik dan jawaban melalui latihan bertahap serta validasi; latihan kecepatan dan manajemen waktu baru dibuka setelah gerbang presisi terpenuhi. Jika presisi turun selama latihan berbatas waktu, jalur pembelajaran harus mengembalikan siswa ke latihan/remediasi presisi yang relevan sebelum melanjutkan peningkatan waktu. Ini adalah prinsip universal bersyarat, bukan kewajiban memakai nama sesi S02-A/S02-B atau metode Three-Step di semua mata pelajaran; rincian fase dan metrik mengikuti blueprint domain.
 
 ### 4.6 Flowchart interaksi dan routing HTML wajib
 
@@ -1512,6 +1514,8 @@ Setiap learning outcome dipetakan ke aktivitas dan evidence yang benar-benar men
 ### 26.7 Kewajiban blueprint lintas domain
 Setiap blueprint bab wajib menyertakan: (1) sumber/versi dan peta kompetensi; (2) alasan prasyarat dan diagnostik bila relevan; (3) peta sesi dan master flowchart; (4) flowchart setiap sesi HTML/H5P/asesmen mandiri; (5) aktivitas, feedback, evidence; (6) kisi-kisi asesmen, rubrik, mastery, remediasi, retest, transfer; (7) traceability sumber → kompetensi → sesi → aktivitas → evidence → keputusan LMS; (8) aksesibilitas, usia, fairness, privasi, learner safety; (9) acceptance criteria desain dan daftar pengujian runtime yang belum dilakukan.
 
+Bila performa berbatas waktu relevan, blueprint juga wajib menetapkan: (10) gerbang presisi teknik/proses dan jawaban sebelum latihan kecepatan; (11) fase latihan presisi dan validasi dengan item/evidence yang memadai; (12) fase peningkatan kelancaran, benchmark, dan/atau simulasi waktu sesuai konstruk; (13) metrik presisi dan waktu yang dicatat terpisah; serta (14) aturan remediasi/kembali ke fase presisi bila ketepatan menurun. Jangan memaksakan timer atau struktur ini pada mata pelajaran/kompetensi yang tidak menargetkan performa berbatas waktu.
+
 ### 26.8 Status pola domain Matematika
 Bagian Three-Step, TKA modelling, contoh rumus, dan contoh pecahan tetap berlaku sebagai panduan Matematika jika sesuai sumber. Bagian tersebut bukan kewajiban universal. Blueprint mata pelajaran lain wajib memakai profil dan metode yang sesuai sumber serta keputusan pemilik.
 
@@ -1520,3 +1524,4 @@ Bagian Three-Step, TKA modelling, contoh rumus, dan contoh pecahan tetap berlaku
 - **2.3 — 1 Januari 2027:** memperjelas cakupan universal lintas mata pelajaran, memisahkan pola khusus Matematika, memperbaiki penomoran bagian tambahan, serta menetapkan profil domain dan kewajiban adaptasi subject-specific.
 - **2.4 — 1 Januari 2027:** memperjelas otoritas master blueprint domain sebagai acuan utama pembuatan blueprint bab; dokumen acuan TKA berfungsi sebagai sumber pendukung konteks dan data.
 - **2.5 — 2 Januari 2027:** memperjelas bahwa bukti proses pada gate/mastery mandiri harus dapat dinilai otomatis secara deterministik; membedakan fresh-room review independen sebelum approval pemilik dari audit AI internal dan human approval.
+- **2.6 — 2 Januari 2027:** menambahkan prinsip lintas domain untuk memisahkan gerbang penguasaan presisi dari latihan kecepatan/manajemen waktu bila performa berbatas waktu merupakan target; presisi harus dibuktikan lebih dahulu, dipantau sebagai guardrail, dan dipulihkan melalui remediasi bila menurun. Rincian sesi tetap ditetapkan blueprint domain; S02-A/S02-B dan Three-Step tidak dijadikan kewajiban universal.
