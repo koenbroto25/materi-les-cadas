@@ -782,16 +782,16 @@ Untuk TKA, satu subbab tidak cukup berisi tiga soal prosedural yang serupa. Sete
 
 ### 24.1 Prinsip baru: cara cepat harus sahih sekaligus memenuhi target waktu
 
-Audit cara cepat tidak boleh berhenti pada pertanyaan “apakah prosedurnya benar?”. Untuk simulasi TKA, strategi juga harus dinilai dari apakah siswa yang telah menguasai prasyarat dapat menyelesaikan soal secara akurat dalam target waktu. Metode yang benar tetapi secara konsisten terlalu lambat bukan strategi ujian yang optimal.
+Audit cara cepat tidak boleh berhenti pada pertanyaan “apakah prosedurnya benar?”. Dokumen ini menjadi salah satu landasan riset untuk **kerangka penyusunan latihan soal Matematika berbasis waktu**. TKA menjadi model acuan utama Les Cadas untuk merancang latihan tersebut dan ujian sekolah Matematika. Strategi dinilai dari apakah siswa yang telah menguasai prasyarat dapat menyelesaikan soal secara akurat dan efisien, lalu menerapkan pengelolaan waktu pada paket. Metode yang benar tetapi secara konsisten terlalu lambat perlu dikembangkan; metode cepat yang menurunkan ketepatan tidak dapat dinyatakan unggul.
 
-Gunakan angka operasional awal yang diajukan dalam rancangan simulasi:
+Gunakan parameter desain latihan awal berikut dengan fungsi yang dibedakan:
 - anggaran rata-rata: **2,5 menit per soal**;
 - target soal yang dirasakan mudah: sekitar **1 menit**;
 - target soal yang dirasakan sedang: sekitar **1,5 menit**;
 - target soal yang dirasakan sulit: sekitar **2 menit**;
 - sisa anggaran dipertahankan sebagai cadangan untuk soal yang ternyata memerlukan waktu lebih panjang, perpindahan strategi, dan pemeriksaan ulang.
 
-Angka tersebut adalah **target latihan/simulasi yang diusulkan**, bukan klaim bahwa semua soal TKA resmi mempunyai batas waktu individual yang sama. Anggaran aktual harus dihitung dari durasi dan jumlah soal pada paket/sesi TKA resmi yang sedang digunakan. Jika anggaran 2,5 menit merupakan rata-rata sesi, jangan mengartikannya sebagai batas keras setiap butir. Target 1/1,5/2 menit menyediakan ruang cadangan terhadap rata-rata 2,5 menit.
+Ritme 2,5 menit adalah **rata-rata agregat paket** pada profil TKA 2026 yang terverifikasi dalam acuan-tka-mat.md; bukan batas individual. Target 1/1,5/2 menit adalah **benchmark editorial awal per item** untuk merancang latihan, bukan klaim target resmi TKA atau standar universal siswa. Anggaran aktual harus dihitung dari durasi dan jumlah soal pada paket/sesi TKA resmi yang sedang digunakan. Jika anggaran 2,5 menit merupakan rata-rata sesi, jangan mengartikannya sebagai batas keras setiap butir. Target 1/1,5/2 menit menyediakan ruang cadangan terhadap rata-rata 2,5 menit.
 
 ### 24.2 Kesulitan bersifat subjektif bagi siswa, tetapi perlu dikalibrasi dengan data
 
@@ -873,7 +873,18 @@ Materi final perlu menampilkan cara cepat sebagai strategi yang memiliki **profi
 - latihan bertahap diarahkan agar siswa menguasai strategi dan menggeser soal dari kategori sulit ke sedang/mudah;
 - sediakan latihan simulasi dengan keputusan lanjut, tandai, dan kembali, tanpa mendorong siswa meninggalkan soal secara prematur.
 
-### 24.8 Status Phase 4
+### 24.8 Hubungan dengan standar operasional Matematika Les Cadas
+
+Phase 4 ini adalah landasan riset/rasional desain, bukan sumber angka operasional yang berdiri sendiri. Untuk implementasi lintas bab, gunakan urutan otoritas dan parameter berikut:
+- master-blueprint-mat.md menetapkan S02-B wajib untuk semua bab Matematika, urutan unlock setelah S02-A, guardrail presisi, dan struktur latihan.
+- acuan-tka-mat.md menjadi sumber profil TKA per tahun/jenjang, definisi ritme agregat paket, benchmark editorial item, dan schema timing.
+- Profil TKA 2026 75 menit/30 butir = 150 detik rata-rata paket; bukan hard limit item.
+- Benchmark Easy/Medium/Hard 60/90/120 detik adalah titik awal desain item; target item wajib disesuaikan dengan tuntutan soal dan status kalibrasi.
+- Latihan satu item mengembangkan kelancaran/strategi; latihan campuran dan paket mengembangkan pacing, alokasi, keputusan lanjut/tandai/kembali, serta pemeriksaan.
+- S02-A tetap menguji presisi tanpa syarat waktu; S02-B menguji peningkatan waktu dengan presisi sebagai guardrail.
+- Ujian sekolah Matematika yang dirancang mengikuti model TKA harus menyebut profil tahun/jenjang yang digunakan dan tidak boleh disebut simulasi TKA penuh kecuali komposisi/durasi/cakupannya benar-benar mengikuti profil tersebut.
+
+### 24.9 Status Phase 4
 
 | Area | Status | Catatan |
 |---|---|---|
