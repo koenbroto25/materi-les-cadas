@@ -2,8 +2,8 @@
 ## Pedoman Universal Produksi Pembelajaran Digital Lintas Mata Pelajaran Les Cadas
 
 - **Status:** Standar induk wajib dibaca sebelum merancang, menulis, membuat, menguji, atau memperbarui paket pembelajaran digital untuk setiap bab.
-- **Status audit AI:** REVISED — versi 2.7 menyelaraskan hierarki dokumen, kontrak S01, standar kualitas distraktor PG, dan terminologi LMS. Status approval pemilik, verifikasi independen, serta otorisasi produksi adalah gerbang terpisah; versi ini belum menyatakan hasil audit ulang independen.
-- **Versi:** 2.7
+- **Status audit AI:** REVISED — versi 2.8 menyelaraskan QA lintas domain dan memisahkan pemeriksaan kontrak konten dari pengujian runtime LMS. Status approval pemilik, verifikasi independen, serta otorisasi produksi adalah gerbang terpisah; versi ini belum menyatakan hasil audit ulang independen.
+- **Versi:** 2.8
 - **Tanggal:** 2 Januari 2027
 - **Bahasa:** Indonesia.
 - **Cakupan:** seluruh jenjang dan mata pelajaran Les Cadas yang diputuskan untuk dikembangkan menjadi pengalaman belajar digital. Bagian Matematika adalah contoh domain, bukan batas cakupan.
@@ -182,9 +182,9 @@ Tidak semua soal membutuhkan semua sublangkah secara eksplisit. Blueprint harus 
 
 **Larangan kata kunci mekanis:** jangan mengajarkan bahwa satu kata tertentu selalu menentukan satu operasi. Siswa harus memahami relasi dalam soal.
 
-### 3.5 Lapisan E — Metode penyelesaian tiga langkah
+### 3.5 Lapisan E — Metode penyelesaian (contoh domain Matematika)
 
-Gunakan metode final materi/standar Les Cadas yang telah disetujui:
+Untuk Matematika, gunakan metode final materi/standar Les Cadas yang telah disetujui. Bagian ini merupakan contoh operasional domain Matematika, bukan kewajiban metode untuk mata pelajaran lain. Blueprint domain lain harus menetapkan metode berpikir/bertindak yang sesuai dengan kompetensi dan sumbernya:
 
 1. **SIAPKAN:** pastikan pertanyaan dan model dipahami, data/representasi tepat, unit selaras, dan strategi/operasi disiapkan.
 2. **KERJAKAN:** jalankan proses dengan benar, tulis perhitungan antara, dan tunjukkan keputusan penting.
@@ -1116,11 +1116,12 @@ Minimal:
 - Apakah pengayaan terpisah?
 - Apakah ada klaim/soal di luar cakupan?
 
-### 14.2 Audit matematika
-- Hitung ulang contoh, latihan, semua variasi, dan semua kunci.
-- Periksa domain rumus, tanda, urutan operasi, satuan, pembulatan, dan bentuk ekuivalen.
-- Verifikasi model soal.
-- Verifikasi feedback salah agar tidak memperkuat miskonsepsi.
+### 14.2 Audit akurasi bidang studi (domain-specific correctness)
+- Verifikasi fakta, konsep, istilah, prosedur, representasi, contoh, latihan, kunci, dan feedback sesuai disiplin ilmu serta sumber yang berlaku.
+- Periksa ketepatan model/argumen dan apakah kesimpulan didukung oleh stimulus atau sumber.
+- Verifikasi setiap jawaban dan alasan penilaian; pastikan feedback salah tidak memperkuat miskonsepsi atau informasi keliru.
+- **Khusus Matematika:** hitung ulang semua variasi dan kunci; periksa domain rumus, tanda, urutan operasi, satuan, pembulatan, dan bentuk ekuivalen.
+- **Untuk domain lain:** gunakan pemeriksaan akurasi yang relevan (misalnya validitas sumber dan interpretasi teks IPS/PAI, keselamatan eksperimen IPA, atau kaidah bahasa dan ketepatan makna Bahasa Indonesia). Jangan memaksakan checklist Matematika.
 
 ### 14.3 Audit pedagogi
 - Apakah prasyarat benar-benar diperlukan?
@@ -1131,20 +1132,23 @@ Minimal:
 - Apakah soal transfer benar-benar baru?
 - Apakah bantuan dikurangi secara bertahap?
 
-### 14.4 Audit visual
-- Periksa semua angka/label/skala.
-- Periksa proporsi dan relasi matematika.
-- Periksa mobile/kontras/aksesibilitas.
-- Pastikan visual terkait narasi yang benar.
+### 14.4 Audit visual dan representasi
+- Periksa akurasi seluruh label, angka, skala, legenda, relasi, proporsi, dan sumber visual sesuai domain.
+- Pastikan visual merepresentasikan konsep/stimulus secara benar dan konsisten dengan narasi, item, serta feedback.
+- Periksa keterbacaan pada perangkat sasaran, kontras, teks alternatif, dan kebutuhan aksesibilitas.
+- **Khusus Matematika:** verifikasi skala, proporsi, satuan, posisi, dan relasi geometris/numerik; jangan memakai ilustrasi dekoratif sebagai sumber data presisi.
 
-### 14.5 Audit teknis
-- Uji semua routing (lulus/gagal/retest).
-- Uji penyimpanan dan pemulihan progres.
-- Uji H5P event/data.
-- Uji deduplikasi dan retry.
-- Uji permission dan akses media.
-- Uji browser/perangkat target.
-- Uji package version dan backward compatibility.
+### 14.5 Audit implementability dan pengujian teknis
+**Pada repository materi/blueprint:**
+- Periksa apakah Session ID, Skill ID, Activity/Item ID, prasyarat, input/output evidence, kondisi selesai, dan transisi pedagogis cukup jelas untuk diterjemahkan tanpa menebak.
+- Periksa konsistensi flowchart, tabel sesi, rubrik, manifest konten, dan versi artefak.
+- Catat kebutuhan integrasi dan acceptance test yang harus dilaksanakan di repository LMS; jangan menyatakan runtime telah lulus.
+
+**Pada repository LMS/artefak produksi:**
+- Uji routing nyata, penyimpanan/pemulihan progres, H5P event/data, deduplikasi/retry, permission, akses media, browser/perangkat, package version, dan backward compatibility.
+- Uji keamanan, authorization, aksesibilitas teknis, observability, serta perilaku kegagalan sesuai spesifikasi sistem.
+
+Hasil pengujian runtime hanya boleh dilaporkan berdasarkan eksekusi pada artefak dan lingkungan yang disebutkan. Audit blueprint tidak menggantikan pengujian repository LMS.
 
 ### 14.6 Pisahkan tiga jenis status
 
@@ -1419,6 +1423,7 @@ Blueprint khusus setiap kandidat harus dibuat dalam folder babnya masing-masing.
 - **2.5 — 2 Januari 2027:** memperjelas bahwa bukti proses pada gate/mastery mandiri harus dapat dinilai otomatis secara deterministik; membedakan fresh-room review independen sebelum approval pemilik dari audit AI internal dan human approval.
 - **2.6 — 2 Januari 2027:** menambahkan prinsip lintas domain untuk memisahkan gerbang penguasaan presisi dari latihan kecepatan/manajemen waktu bila performa berbatas waktu merupakan target; presisi harus dibuktikan lebih dahulu, dipantau sebagai guardrail, dan dipulihkan melalui remediasi bila menurun. Rincian sesi tetap ditetapkan blueprint domain; S02-A/S02-B dan Three-Step tidak dijadikan kewajiban universal.
 - **2.7 — 2 Januari 2027:** menambahkan hierarki empat dokumen acuan; menegaskan konsistensi lintas dokumen untuk kontrak Full HTML inti; menetapkan mutu distraktor PG dan definisi LMS; memperbaiki penomoran template.
+- **2.8 — 2 Januari 2027:** menyelaraskan §3.5 sebagai contoh metode domain Matematika, mengubah §14.2 menjadi audit akurasi lintas bidang studi, memperluas audit visual menjadi representasi domain, dan memisahkan pemeriksaan implementability blueprint dari pengujian runtime yang menjadi tanggung jawab repository LMS.
 
 
 ---
