@@ -63,7 +63,7 @@ Keduanya wajib menjadi item yang berbeda. Jangan menggunakan kunci “tidak dapa
 
 **Batas verifikasi:** matriks TKA 047/H/AN/2025 dan CP Fase C 046/H/KR/2025 telah ditelaah sebagai sumber normatif untuk cakupan yang disebut di atas. Profil pelaksanaan TKA 2027, perubahan regulasi setelah sumber tersebut, dan korpus frekuensi soal belum diverifikasi; jangan membuat klaim tentang ketiganya.
 
-**Aturan respons mandiri (berlaku untuk seluruh sesi wajib S00, S01, S02, S-FINAL, dan S-RETEST):** setiap prompt yang meminta alasan matematis harus menyediakan opsi jawaban dan menggunakan PGK MCMA (pilih semua jawaban yang benar), atau PGK kategori bila tiap pernyataan memang perlu diklasifikasikan. Tidak boleh ada jawaban alasan berupa paragraf/uraian bebas yang wajib diketik siswa dalam alur mandiri. Kunci MCMA harus menyebut seluruh kombinasi opsi benar; penilaian otomatis menggunakan kecocokan himpunan jawaban. Respons parsial boleh diberi feedback diagnostik, tetapi tidak dihitung sebagai bukti mastery/PASS kecuali seluruh opsi benar dipilih dan tidak ada opsi salah dipilih. Isian angka/pecahan tetap boleh digunakan bila dapat dinilai otomatis dengan daftar jawaban ekuivalen yang eksplisit. Respons uraian bebas hanya boleh muncul sebagai aktivitas tambahan guru saat pembelajaran langsung; tidak masuk completion, mastery, PASS, atau retest wajib mandiri.
+**Aturan respons mandiri (berlaku untuk seluruh sesi wajib S00, S01, S02-A, S02-B, S-FINAL, dan S-RETEST):** setiap prompt yang meminta alasan matematis harus menyediakan opsi jawaban dan menggunakan PGK MCMA (pilih semua jawaban yang benar), atau PGK kategori bila tiap pernyataan memang perlu diklasifikasikan. Tidak boleh ada jawaban alasan berupa paragraf/uraian bebas yang wajib diketik siswa dalam alur mandiri. Kunci MCMA harus menyebut seluruh kombinasi opsi benar; penilaian otomatis menggunakan kecocokan himpunan jawaban. Respons parsial boleh diberi feedback diagnostik, tetapi tidak dihitung sebagai bukti mastery/PASS kecuali seluruh opsi benar dipilih dan tidak ada opsi salah dipilih. Isian angka/pecahan tetap boleh digunakan bila dapat dinilai otomatis dengan daftar jawaban ekuivalen yang eksplisit. Respons uraian bebas hanya boleh muncul sebagai aktivitas tambahan guru saat pembelajaran langsung; tidak masuk completion, mastery, PASS, atau retest wajib mandiri.
 
 ## 1.2 Prinsip riwayat pembelajaran dan batas numerik SD-01
 
@@ -502,9 +502,9 @@ Setiap worked example wajib memiliki prompt, respons benar, respons salah, feedb
 
 Checkpoint bersifat formatif dan tidak boleh dipakai sebagai dua bukti mastery independen bila item diulang.
 
-### 8.3 S02-A/S02-B — latihan mandiri wajib (H5P Question Set)
+### 8.3 S02-A — bank latihan presisi mandiri
 
-S02 dikerjakan semua murid setelah S01. Delapan item wajib tersedia sebagai satu H5P Question Set; bukan pengganti S-FINAL.
+Delapan item S02-01–S02-08 adalah bank latihan inti yang dipetakan ke S02-A. Bentuk paket/aktivitas interaktif ditetapkan saat perancangan produksi; jangan menganggap satu H5P Question Set sebagai kontrak wajib yang mencakup sekaligus S02-A dan S02-B. S02-B merupakan fase terpisah untuk kelancaran, benchmark waktu terkalibrasi, dan manajemen waktu.
 
 | ID | Skill | Prompt | Kunci |
 |---|---|---|---|
@@ -639,7 +639,7 @@ N/A hanya untuk komponen yang sejak desain dinyatakan tidak relevan. Item lulus 
 
 ### 10.3A Bank opsi alasan PGK MCMA — wajib untuk item mandiri
 
-Aturan ini berlaku untuk setiap item mandiri S00, SP1/SP2, S01 checkpoint/gate, S02, S-FINAL, dan S-RETEST yang meminta alasan, justifikasi, penjelasan, bukti, audit klaim, atau koreksi kesalahan. Item wajib memakai PGK MCMA dan menampilkan opsi yang spesifik terhadap stimulus. Bank berikut adalah pola isi opsi, bukan opsi generik yang boleh ditempel tanpa penyesuaian angka.
+Aturan ini berlaku untuk setiap item mandiri S00, SP1/SP2, S01 checkpoint/gate, S02-A, S02-B, S-FINAL, dan S-RETEST yang meminta alasan, justifikasi, penjelasan, bukti, audit klaim, atau koreksi kesalahan. Item wajib memakai PGK MCMA dan menampilkan opsi yang spesifik terhadap stimulus. Bank berikut adalah pola isi opsi, bukan opsi generik yang boleh ditempel tanpa penyesuaian angka.
 
 | Rubric profile | Opsi benar yang harus dipilih jika relevan | Distraktor wajib dipertimbangkan |
 |---|---|---|
@@ -836,7 +836,7 @@ Matriks ini berada di blueprint yang sama agar spesifikasi item, evidence, dan t
 - **Timing start/stop:** untuk semua item, mulai ketika prompt dan stimulus lengkap sudah tampil dan item siap dikerjakan; waktu membaca termasuk. Berhenti ketika jawaban final dikirim atau manipulasi interaktif final dikonfirmasi. Tidak ada pause/resume atau aturan runtime yang ditetapkan di sini.
 - **Target time:** `target_time_sec = NOT_CALIBRATED` untuk setiap item. Tidak ditetapkan angka perkiraan tanpa klasifikasi kesulitan dan dasar kalibrasi item. Ini bukan berarti item bebas timing; artinya target numeriknya belum boleh diklaim.
 - **Timing calibration:** seluruh item `NOT_PILOTED / NOT_CALIBRATED`. Target hanya dapat ditetapkan setelah review item, klasifikasi kesulitan internal sesuai `acuan-tka-mat.md` §6, dan uji coba yang memadai. Jangan memakai benchmark 60/90/120 detik secara otomatis tanpa penetapan difficulty per item.
-- **Timing mode:** S00, SP1, SP2, worked examples, gate, checkpoint, konteks, S02, dan retest memakai `ACCURACY_FIRST` sebagai default; tidak ada checkpoint/konteks yang otomatis berstatus `GUIDED_TIMING`.
+- **Timing mode:** S00, SP1, SP2, worked examples, gate, checkpoint, konteks, S02-A, dan retest memakai `ACCURACY_FIRST` sebagai default; S02-B memakai `ACCURACY_FIRST` pada B1 dan hanya memakai `GUIDED_TIMING`/`TKA_TIMED` pada B2/B3 jika target item/paket telah dikalibrasi; tidak ada checkpoint/konteks yang otomatis berstatus `GUIDED_TIMING`.
 - **Accuracy criterion:** kolom evidence/accuracy criterion menyatakan hasil/proses minimum per item. Jika item meminta alasan, model, atau langkah, jawaban akhir saja tidak cukup.
 
 ### 15.2 Kode kesalahan konten
@@ -1036,7 +1036,7 @@ Audit novelty dibedakan menurut fungsi pedagogis. Pengulangan pada pengajaran/la
 
 ### 15.5 Batas closure
 
-Matriks ini mencatat 84 item unik termasuk delapan item S02, versi item, rujukan, skill/prerequisite, aset, format/scoring, error code, evidence, accuracy criterion, dan timing mode. Pemeriksaan struktur/mapping internal telah dilakukan; novelty dan independensi evidence tetap menunggu re-audit independen fresh-room. Ketiadaan aset final bukan blocker acceptance dokumen, tetapi item yang bergantung pada visual belum siap produksi sebelum aset dibuat dan ditinjau.
+Matriks ini mencatat 84 item unik termasuk delapan item S02-A, versi item, rujukan, skill/prerequisite, aset, format/scoring, error code, evidence, accuracy criterion, dan timing mode. Pemeriksaan struktur/mapping internal telah dilakukan; novelty dan independensi evidence tetap menunggu re-audit independen fresh-room. Ketiadaan aset final bukan blocker acceptance dokumen, tetapi item yang bergantung pada visual belum siap produksi sebelum aset dibuat dan ditinjau.
 
 ### 15.4B Rekonsiliasi audit fresh-room 1 Januari 2027 — status revisi v1.2
 
@@ -1235,7 +1235,7 @@ Semua item SD-01 belum diuji pilot; difficulty empiris tetap `NOT_CALIBRATED` da
 
 **Protokol pilot dan kalibrasi (rencana; belum dilaksanakan):**
 1. **Cognitive walkthrough:** guru/peneliti mengamati murid kelas V–VI saat membaca instruksi, menafsirkan visual, memilih strategi, dan menjelaskan alasan. Catat salah paham instruksi, beban baca, strategi tak terduga, dan titik feedback tidak dipahami.
-2. **Pilot pembelajaran:** jalankan urutan S00 → SP1/SP2 bila diperlukan → S01 → Gerbang PASS → S02 → S-FINAL pada kelompok murid yang benar-benar telah menerima prasyarat yang relevan. Catat kelas/fase, materi yang telah diajarkan, kondisi pelaksanaan, bantuan/hint, dan item yang tidak selesai. Jangan gabungkan murid dengan riwayat belajar berbeda tanpa segmentasi.
+2. **Pilot pembelajaran:** jalankan urutan S00 → SP1/SP2 bila diperlukan → S01 → Gerbang PASS → S02-A → S02-B → S-FINAL pada kelompok murid yang benar-benar telah menerima prasyarat yang relevan. Catat kelas/fase, materi yang telah diajarkan, kondisi pelaksanaan, bantuan/hint, dan item yang tidak selesai. Jangan gabungkan murid dengan riwayat belajar berbeda tanpa segmentasi.
 3. **Metrik per item:** proporsi benar, partial, salah, blank/invalid; distribusi komponen rubrik; pola distraktor/error code; waktu median dan rentang (bukan hanya rata-rata); tingkat penggunaan hint; item non-completion; dan perbedaan akurasi sebelum/sesudah feedback.
 4. **Metrik per skill:** dua bukti positif pada item berbeda; konsistensi antarrepresentasi; perubahan error sebelum/sesudah remediasi; hasil retest paralel; serta transfer ke konteks/representasi baru. Jangan menyimpulkan efektivitas kausal dari pilot kecil tanpa desain pembanding yang sesuai.
 5. **Kalibrasi difficulty/time:** setelah cognitive walkthrough dan pilot empiris, estimasikan waktu target per item dari distribusi aktual, lalu uji kembali pada kelompok yang lebih luas. Pisahkan waktu membaca, waktu menjawab, dan waktu menggunakan interaksi. Revisi label difficulty bila tuntutan/hasil pilot tidak mendukung klasifikasi editorial.
