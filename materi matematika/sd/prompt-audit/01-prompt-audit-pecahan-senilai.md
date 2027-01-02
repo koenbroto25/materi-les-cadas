@@ -14,24 +14,28 @@
 > - Lakukan audit dan keluarkan laporan sesuai §20. Jangan mengubah file repository kecuali pengguna secara terpisah meminta revisi.
 >
 > **Urutan tindakan wajib:**
-> 1. Coba akses repository dan seluruh file yang diperlukan melalui URL GitHub publik/fitur browsing atau konektor repository yang tersedia. Jangan langsung menyatakan file tidak tersedia sebelum mencoba akses.
-> 2. Ambil HEAD terbaru `main`; jangan mengandalkan SHA snapshot lama pada prompt ini.
-> 3. Ambil blueprint target secara utuh, kemudian ambil dokumen pengendali yang tercantum pada §2 serta sumber resmi yang benar-benar relevan. Catat file yang berhasil/gagal dibaca.
-> 4. Jalankan audit atas baseline yang berhasil diakses. Buat manifest, matriks gate, daftar temuan, dan ledger item-level sesuai §20. Jangan hanya menjelaskan rencana audit.
-> 5. Jika repository atau file tertentu tidak dapat diakses setelah percobaan nyata, **jangan mengarang isi dan jangan menghentikan seluruh pekerjaan dengan pertanyaan terbuka**. Keluarkan laporan **AUDIT TERBATAS / NOT AUDITABLE untuk bagian yang terhalang**, sebutkan URL/path persis yang gagal, upaya akses yang dilakukan, serta daftar lampiran minimum yang perlu diberikan agar bagian itu dapat diselesaikan. Tetap selesaikan pemeriksaan yang didukung oleh file yang berhasil diakses.
-> 6. Jangan bertanya kepada pengguna apakah mereka ingin audit, review prompt, ringkasan, atau revisi. Jangan meminta pengguna memilih Mode A/B; tentukan berdasarkan bukti dan aturan §3. Klarifikasi hanya boleh diminta bila ada konflik mandat yang benar-benar tidak dapat diputuskan dari instruksi ini.
+> 1. Ambil metadata repository dan HEAD branch `main` melalui konektor GitHub/repository jika tersedia. Search engine bukan mekanisme utama untuk mengambil file; hasil pencarian kosong **bukan** bukti bahwa file GitHub tidak tersedia.
+> 2. Coba akses langsung halaman repository, halaman file target, raw content (`raw.githubusercontent.com`), GitHub API, dan konektor repository yang tersedia. Gunakan metode yang benar-benar didukung platform. Jangan mengklaim telah mencoba metode yang tidak tersedia.
+> 3. Ambil blueprint target secara utuh dan seluruh referensi yang relevan. Catat untuk setiap file metode akses, URL/path, hasil, versi, commit SHA, blob SHA, dan apakah pembacaan lengkap. Ambil HEAD `main` aktual; jangan mengandalkan snapshot lama.
+> 4. Jalankan audit pada seluruh bukti yang berhasil diperoleh. Buat manifest, matriks gate, findings, dan ledger item-level sesuai §20. Jangan hanya menjelaskan rencana audit.
+> 5. Jika suatu metode gagal, coba metode akses langsung lain yang tersedia sebelum menyatakan file gagal diakses. Jika konektor/platform tidak menyediakan metode tertentu, catat `NOT AVAILABLE IN THIS SESSION`, bukan `ATTEMPTED / FAILED`.
+> 6. Jika sebagian file tidak tersedia, **lanjutkan audit bagian yang didukung file yang berhasil dibaca**. Tandai hanya gate/temuan yang bergantung pada bukti yang hilang sebagai `NOT VERIFIED` atau `NOT AUDITABLE`. Gunakan verdict keseluruhan `PARTIAL AUDIT` bila penilaian substansial masih mungkin dilakukan; gunakan `NOT AUDITABLE` keseluruhan hanya bila artefak inti untuk objek audit tidak tersedia.
+> 7. Jika artefak diberikan sebagai lampiran atau salinan teks, audit boleh memakai artefak tersebut dengan label `USER-SUPPLIED SNAPSHOT — REPOSITORY HEAD NOT VERIFIED`, kecuali commit/blob SHA dan kecocokan kontennya berhasil diverifikasi terhadap `main`. Jangan meminta ulang file yang sudah tersedia. Jangan menyebut lampiran sebagai baseline terbaru `main` tanpa bukti.
+> 8. Jangan mengarang isi, SHA, error, metode akses, atau status file. Untuk setiap kegagalan, sebutkan URL/path persis, metode yang dicoba, hasil/error aktual, serta lampiran minimum yang masih diperlukan.
+> 9. Laporkan dua dimensi secara terpisah: **Independensi** (`FRESH-ROOM DECLARED`, `NON-BLIND`, atau `NOT VERIFIED`) dan **Akses baseline** (`REPOSITORY VERIFIED`, `USER-SUPPLIED SNAPSHOT`, `PARTIAL`, atau `FAILED`). Ketidakmampuan membuktikan isolasi sesi tidak otomatis membatalkan audit isi; ketidakmampuan akses repository juga bukan bukti bahwa sesi bukan fresh-room.
+> 10. Jangan bertanya kepada pengguna apakah mereka ingin audit, review prompt, ringkasan, atau revisi. Jangan meminta pengguna memilih Mode A/B; tentukan berdasarkan bukti dan aturan §3. Klarifikasi hanya boleh diminta bila ada konflik mandat yang benar-benar tidak dapat diputuskan dari instruksi ini.
 >
 > **Format respons pertama Anda:** langsung mulai dengan `AUDIT SD-01 — OBJEK A`, lalu tampilkan status akses repository/baseline. Setelah itu lanjutkan pekerjaan audit. Jangan membuka dengan ringkasan isi prompt atau daftar pilihan layanan.
 
-- **Versi prompt:** 2.2
+- **Versi prompt:** 2.3
 - **Tanggal:** 3 Januari 2027
 - **Objek utama:** Blueprint teknis-pedagogis SD-01 Pecahan Senilai
 - **Material ID:** SD-01
 - **Naskah siswa:** `materi matematika/sd/materi-final/01-pecahan-senilai.md`
 - **Blueprint bab:** `materi matematika/sd/materi-final/01-pecahan-senilai/blueprint-1.1-pecahan-senilai.md`
 - **Branch kerja:** `main` saja. Jangan membuat branch lain.
-- **Status prompt:** REVISED — READY FOR FRESH-ROOM EXTERNAL LLM REVIEW setelah auditor memverifikasi baseline dan paket referensi. Approval Owner atas prompt ini tetap harus dicatat terpisah; status ini bukan verdict audit atas blueprint/naskah dan bukan approval produksi.
-- **Prinsip utama:** audit harus membaca artefak aktual pada branch `main`, menilai konstruk dan bukti secara mandiri, serta memisahkan hasil audit desain dari approval Owner, review independen, produksi, runtime, dan validasi empiris.
+- **Status prompt:** REVISED v2.3 — READY FOR EXTERNAL LLM VALIDATION. Approval Owner atas prompt ini tetap harus dicatat terpisah; status ini bukan verdict audit atas blueprint/naskah dan bukan approval produksi.
+- **Prinsip utama:** audit harus membaca artefak aktual pada branch `main` bila dapat diakses; bila tidak, memanfaatkan bukti yang tersedia dengan provenance dan batas klaim eksplisit. Penilaian konstruk harus mandiri serta memisahkan hasil audit desain dari approval Owner, review independen, produksi, runtime, dan validasi empiris.
 
 ---
 
@@ -148,7 +152,7 @@ Tujuan: memperoleh penilaian mandiri atas baseline terbaru, tanpa bias dari verd
 4. Bandingkan hasil fresh-room dengan register lama hanya setelah verdict awal selesai. Perbedaan harus dijelaskan; jangan mengubah temuan hanya untuk menyamai register lama.
 5. Nyatakan secara eksplisit bahwa pemeriksaan dilakukan fresh-room oleh LLM; jangan mengklaim review manusia/ahli atau validasi empiris.
 
-Jika paket dokumen yang tersedia tidak cukup untuk fresh-room, nyatakan NOT AUDITABLE atau audit terbatas. Jangan mengisi kekosongan dengan ingatan.
+Jika isolasi fresh-room tidak dapat diverifikasi, laporkan Independensi = NOT VERIFIED dan lanjutkan penilaian isi sebagai audit terbatas/non-blind sesuai bukti yang tersedia. Gunakan NOT AUDITABLE hanya untuk bagian yang artefak intinya tidak tersedia. Jangan mengisi kekosongan dengan ingatan.
 
 ### Mode B — Audit internal / consistency audit
 
@@ -167,6 +171,69 @@ Gunakan bila Objek A dan Objek B diperiksa bersama. Jalankan pemeriksaan bluepri
 
 ---
 
+## 3.2 Protokol akses repository dan pemulihan akses
+
+### A. Search engine bukan bukti akses file
+
+Pencarian search engine yang tidak menghasilkan hasil bukan bukti bahwa repository/file GitHub tidak tersedia. Pengambilan file harus diuji melalui URL langsung atau konektor repository yang sesuai. Catat metode dan hasil aktual; jangan menyimpulkan seluruh repository gagal diakses hanya dari satu metode.
+
+### B. Klasifikasi akses per file
+
+Gunakan satu status untuk setiap file:
+
+- `FULLY_READ`: isi lengkap berhasil diperoleh dan dapat diperiksa.
+- `PARTIALLY_READ`: hanya sebagian isi berhasil diperoleh; catat rentang yang terbaca.
+- `METADATA_ONLY`: metadata/commit/blob tersedia, tetapi isi tidak diperoleh.
+- `ACCESS_FAILED`: upaya akses langsung yang tersedia telah dilakukan dan gagal; sebutkan metode serta error aktual.
+- `NOT_ATTEMPTED`: belum dicoba.
+- `NOT_AVAILABLE_IN_SESSION`: metode/konektor yang diperlukan memang tidak tersedia pada sesi/platform.
+- `NOT_REQUIRED`: tidak diperlukan untuk scope audit yang ditetapkan.
+
+Jangan menyatukan status file-file tersebut menjadi satu pernyataan umum bahwa repository tidak dapat diakses.
+
+### C. Prioritas dokumen dan dampak ketidaktersediaan
+
+Gunakan klasifikasi berikut untuk mengatur kelanjutan pekerjaan, bukan untuk mengubah hierarki otoritas pada §2:
+
+| Prioritas operasional | Dokumen | Dampak jika tidak tersedia |
+|---|---|---|
+| P0 | Blueprint SD-01 yang menjadi objek audit | Substansi Objek A tidak dapat diaudit tanpa isi blueprint. |
+| P1 | Master Blueprint universal dan Matematika | Gate yang bergantung pada standar tersebut menjadi NOT VERIFIED; kontrol internal blueprint yang tidak bergantung padanya tetap dapat diperiksa. |
+| P1 | AI Audit Reference universal dan Matematika | Severity/governance yang tidak dapat diverifikasi harus dibatasi atau NOT VERIFIED; jangan mengarang standar pengganti. |
+| P1 | Acuan TKA dan sumber resmi | Klaim kurikulum/TKA terkait tidak dapat dinyatakan terverifikasi; audit matematika/desain lain yang independen dari klaim tersebut tetap dapat dilakukan. |
+| P2 | Naskah siswa SD-01 | Batasi cross-reference yang memerlukan naskah; Objek B tetap NOT IN SCOPE pada mandat default. |
+| P2 | Project Rules dan bukti keputusan Owner | Status governance/approval yang memerlukan dokumen tersebut menjadi NOT VERIFIED. |
+
+Prioritas operasional ini tidak mengizinkan auditor mengabaikan sumber wajib untuk gate yang memang bergantung padanya.
+
+### D. Penggunaan lampiran dan snapshot pengguna
+
+Jika pengguna menyediakan file atau salinan dokumen:
+
+1. Periksa artefak yang benar-benar tersedia dan catat nama file serta cakupan isinya.
+2. Catat versi dokumen dan SHA-256 jika dapat dihitung; jangan mengarang SHA.
+3. Bedakan file lampiran dari baseline repository yang diverifikasi langsung.
+4. Gunakan lampiran untuk audit terbatas bila isi dan cakupannya memadai.
+5. Hanya nyatakan cocok dengan `main` jika commit/blob SHA atau isi dapat dicocokkan dengan bukti repository yang aktual.
+6. Jangan meminta ulang artefak yang telah tersedia dalam sesi.
+
+### E. Kapan verdict NOT AUDITABLE digunakan
+
+- `NOT AUDITABLE` berlaku untuk file/gate yang bukti intinya tidak tersedia.
+- `PARTIAL AUDIT` berlaku bila sebagian substansi objek tetap dapat dinilai dari bukti yang benar-benar dibaca.
+- Verdict keseluruhan `NOT AUDITABLE` hanya digunakan bila artefak inti objek audit tidak tersedia sehingga tidak ada penilaian substantif yang dapat dilakukan.
+- Jangan menyatakan PASS pada gate yang memerlukan bukti wajib yang hilang.
+
+### F. Independensi dan akses adalah dua dimensi terpisah
+
+Laporkan:
+- **Independensi:** `FRESH-ROOM DECLARED`, `NON-BLIND`, atau `NOT VERIFIED`.
+- **Akses baseline:** `REPOSITORY VERIFIED`, `USER-SUPPLIED SNAPSHOT`, `PARTIAL`, atau `FAILED`.
+
+Jangan menyimpulkan kegagalan akses repository sebagai bukti sesi bukan fresh-room. Jangan pula mengklaim isolasi teknis fresh-room jika platform tidak menyediakan bukti tersebut.
+
+---
+
 ## 4. Prosedur awal dan penguncian baseline
 
 ### 4.1 Manifest baseline wajib
@@ -181,7 +248,7 @@ Sebelum memberi temuan:
 4. Verifikasi file target benar, bukan duplikat/versi lama.
 5. Baca setiap file target secara utuh. Jika terpotong oleh limit pembacaan, lanjutkan rentang sampai lengkap.
 6. Buat inventory artefak: sesi, skill, prerequisite, item, opsi, kunci, rubric profile, Asset ID, evidence, target_time, flowchart, dan referensi sumber.
-7. Catat semua file yang tidak tersedia sebagai NOT FOUND / NOT VERIFIED. Jangan mengarang pengganti.
+7. Catat semua file dengan klasifikasi akses per-file pada §3.2. Bedakan ACCESS_FAILED, NOT_AVAILABLE_IN_SESSION, PARTIALLY_READ, dan NOT_ATTEMPTED; jangan mengarang pengganti.
 8. Jangan mengubah branch selain `main`. Jangan melakukan push, commit, merge, deploy, atau mutasi produksi bila tidak ada izin yang eksplisit.
 9. Jika tugas meminta revisi langsung, lakukan perubahan dengan perubahan sekecil dan sekonsisten mungkin, lalu fetch ulang file dan verifikasi blob SHA/HEAD.
 
@@ -745,6 +812,7 @@ Jika evidence tidak tersedia, nyatakan **NOT VERIFIED**. Jika dokumen/artefak ya
 - **v1.0–v1.2 — 2 Januari 2027:** prompt awal berfokus pada audit naskah siswa; versi sebelumnya membedakan audit naskah dari blueprint teknis tetapi hanya memberi rujukan ke standar audit lama.
 - **v2.0 — 3 Januari 2027:** rekonstruksi prompt menjadi protokol audit dua objek; memperbarui rujukan standar dan blueprint SD-01 v2.4; menambahkan mode fresh-room/internal/combined serta governance dan kontrol item-level.
 - **v2.1 — 3 Januari 2027:** menyelaraskan baseline blueprint ke v2.5; menetapkan Objek A sebagai default scope dan Objek B sebagai scope opsional eksplisit; menambahkan path kanonis referensi; memperkuat isolasi fresh-room, penguncian baseline, ledger 100% item, pemeriksaan S02-A A1–A5/S02-B B1–B3, bukti riset eksternal, dan rekonsiliasi status approval/versi.\n- **v2.2 — 3 Januari 2027:** menambahkan blok eksekusi wajib di halaman pertama agar LLM langsung menjalankan audit Objek A, tidak meminta klarifikasi mandat yang sudah ditetapkan, mencoba akses GitHub sebelum menyatakan sumber tidak tersedia, melanjutkan audit terbatas bila sebagian sumber gagal, dan memilih mode audit berdasarkan bukti. Perubahan ini memperjelas alur pemakaian; bukan hasil audit blueprint, bukan approval Owner, dan bukan izin produksi.
+- **v2.3 — 3 Januari 2027:** memperkuat ketahanan akses repository: membedakan pencarian search engine dari pengambilan file langsung; menetapkan urutan upaya akses yang dapat diverifikasi; mengklasifikasikan status akses per file; menambahkan prioritas operasional dokumen; mengizinkan audit berbasis lampiran dengan provenance yang eksplisit; memisahkan status independensi dari status akses; dan membedakan PARTIAL AUDIT dari NOT AUDITABLE. Kriteria pedagogis, matematika, severity, acceptance, serta scope substantif v2.2 dipertahankan.
 
 ## 25. Approval dan batas penggunaan
 
