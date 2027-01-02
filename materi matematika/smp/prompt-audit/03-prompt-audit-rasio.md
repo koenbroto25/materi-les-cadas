@@ -55,3 +55,6 @@ Identitas/cakupan; sumber; kelengkapan; definisi/notasi/domain; prosedur; prasya
 
 ## Riwayat prompt
 - 2.0 (30 Desember 2026): prompt diperbarui sesuai §30.21, §30.32, dan §30.12; audit strategi dan asumsi model diperketat.
+
+## Sinkronisasi standar 2 Januari 2027
+Prompt ini wajib dijalankan bersama [PROMPT-AUDIT-SYNC-ADDENDUM-2027-01-02.md](../../../PROMPT-AUDIT-SYNC-ADDENDUM-2027-01-02.md). Jika ada teks lama yang bertentangan, addendum dan Master Blueprint Matematika v2.0 berlaku. Rujukan ini tidak menyatakan prompt atau materi target telah diaudit ulang.
