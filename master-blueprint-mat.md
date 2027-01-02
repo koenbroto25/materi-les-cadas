@@ -110,7 +110,7 @@ Gunakan empat status operasional berikut pada profil kesiapan. Status adalah rin
 | **PERLU PEMATANGAN** | Dua atau lebih prasyarat kritis memiliki gap terkonfirmasi berdasarkan evidence memadai | Berikan penguatan bertahap sesuai daftar gap; evaluasi ulang setelah setiap sesi |
 | **NEEDS_REVIEW** | Evidence tidak cukup, saling bertentangan, invalid/tidak dapat ditafsirkan, atau gap tidak dapat dipetakan secara andal | Tidak auto-pass dan tidak auto-fail; gunakan probe alternatif atau pemeriksaan guru |
 
-**Matriks keputusan LMS wajib**
+**Matriks keputusan pedagogis/routing konten wajib (implementasi state dan unlock berada di LMS)**
 
 | Kondisi evidence | Keputusan konten/routing |
 |---|---|
@@ -171,19 +171,19 @@ Gunakan istilah baku: **SIAPKAN → KERJAKAN → SELESAIKAN**. Ketiga langkah ha
 
 ### 6.1 Sebelum Three-Step: pahami soal
 
-Untuk soal konteks, murid lebih dahulu mengidentifikasi:
+Untuk soal konteks, Question Detective terlebih dahulu menghasilkan bukti pemahaman/pemodelan:
 - **DITANYAKAN** — target yang harus dijawab;
 - **DIKETAHUI** — data/informasi yang diberikan;
 - **DATA RELEVAN** — data yang diperlukan, pengalih, atau informasi yang belum cukup;
 - **HUBUNGAN/MODEL** — relasi matematika yang mewakili situasi.
 
-Untuk soal simbolik langsung, cukup identifikasi target dan data dari ekspresi; jangan memaksakan format soal cerita.
+Untuk soal simbolik langsung, cukup identifikasi target dan data dari ekspresi; jangan memaksakan format soal cerita. Bukti Question Detective menjadi input untuk SIAPKAN, bukan skor kedua atas respons yang sama. Blueprint harus menetapkan satu lokasi rubrik utama untuk setiap evidence dimension agar DITANYAKAN/DIKETAHUI, pemilihan model/operasi, dan pemeriksaan tidak dihitung dua kali.
 
 ### 6.2 Tiga langkah dasar
 
 | Langkah | Tindakan murid | Prompt pemandu | Bukti yang dicatat |
 |---|---|---|---|
-| **SIAPKAN** | Memastikan apa yang ditanyakan; memilih data/operasi/model; menyamakan satuan atau menyiapkan representasi bila diperlukan | “Apa yang dicari? Informasi mana yang dipakai? Operasi/model apa yang sesuai? Apakah satuannya sudah sama?” | Target, data, model/operasi, persiapan/satuan |
+| **SIAPKAN** | Menggunakan hasil pemahaman/pemodelan untuk menyiapkan strategi, operasi, representasi, dan satuan yang diperlukan | “Berdasarkan model yang sudah dipilih, apa yang perlu disiapkan sebelum menghitung?” | Persiapan operasi/representasi/satuan; jangan menilai ulang DITANYAKAN/DIKETAHUI yang sudah dinilai pada Question Detective |
 | **KERJAKAN** | Menjalankan operasi/prosedur secara benar; menulis langkah antara yang relevan | “Tunjukkan prosesnya. Apa yang kamu lakukan terlebih dahulu dan mengapa?” | Langkah hitung, transformasi, intermediate values |
 | **SELESAIKAN** | Menyederhanakan/mengonversi bila perlu; memeriksa kewajaran atau operasi balik; menulis satuan dan jawaban akhir yang tepat | “Apakah hasilnya masuk akal? Bagaimana memeriksanya? Apakah sudah menjawab pertanyaan?” | Pemeriksaan, interpretasi, satuan, final answer |
 
