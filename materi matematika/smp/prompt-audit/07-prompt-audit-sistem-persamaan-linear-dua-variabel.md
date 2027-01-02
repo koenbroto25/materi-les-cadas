@@ -68,3 +68,6 @@ Periksa dan revisi materi target langsung. Jangan mengubah HTML sumber, membuat 
 
 ## Riwayat
 Versi 1.0 — 30 Desember 2026; dibuat untuk audit materi SPLDV batch ketiga.
+
+## Sinkronisasi standar 2 Januari 2027
+Prompt ini wajib dijalankan bersama [PROMPT-AUDIT-SYNC-ADDENDUM-2027-01-02.md](../../../PROMPT-AUDIT-SYNC-ADDENDUM-2027-01-02.md). Jika ada teks lama yang bertentangan, addendum dan Master Blueprint Matematika v2.0 berlaku. Rujukan ini tidak menyatakan prompt atau materi target telah diaudit ulang.
