@@ -324,7 +324,7 @@ flowchart TD
 | Item ID | Prerequisite ID | Skill ID | Prompt ringkas | Kunci |
 |---|---|---|---|---|
 | PRE-01A | SD01-PRE-MEANING | SD01-FRAC-MEANING | Pilih model 3/5: A) satu whole dengan lima partisi sama besar dan tiga diarsir; B) lima bidang dengan partisi tidak sama dan tiga diarsir; C) satu whole dengan lima partisi sama besar dan empat diarsir. | A; 3 dari 5 bagian sama besar. |
-| PRE-02A | SD01-PRE-MEANING | SD01-FRAC-MEANING | Pada representasi baru 4/7, identifikasi pembilang dan penyebut beserta maknanya | Pembilang 4 = bagian dipilih; penyebut 7 = seluruh bagian sama besar |
+| PRE-02A | SD01-PRE-MEANING | SD01-FRAC-MEANING | Pada representasi baru 4/7, pilih semua pernyataan benar tentang pembilang dan penyebut. | Pembilang 4 = bagian dipilih; penyebut 7 = seluruh bagian sama besar. Distraktor: pembilang 7; penyebut hanya bagian dipilih. |
 | PRE-01B | SD01-PRE-EQUAL-WHOLE | SD01-EQUAL-WHOLE | Dua gambar memiliki ukuran whole yang tidak dicantumkan. Pilih semua pernyataan benar: (A) panjang absolut tidak dapat ditentukan; (B) ukuran whole diperlukan; (C) proporsi sama memastikan panjang sama. | A dan B. C salah. |
 | PRE-02B | SD01-PRE-EQUAL-WHOLE | SD01-EQUAL-WHOLE | Dua whole berbeda ukuran; masing-masing 1/2 diarsir. Pilih semua pernyataan benar: (A) arsiran pada whole lebih besar lebih panjang; (B) proporsi sama menjamin panjang sama; (C) bagian absolut bergantung ukuran whole. | A dan C. B salah. |
 | PROBE-NUM-01A | SD01-PRE-MULT | SD01-EQUIV-RULE | Hitung 7 × 4 | 28 |
@@ -389,7 +389,7 @@ LMS menggunakan empat status dari Master Blueprint Matematika: SIAP, HAMPIR SIAP
 
 | Item ID | Fungsi/prompt | Kunci/evidence | Feedback |
 |---|---|---|---|
-| SP1-CF-MEAN-01 | Probe konfirmasi: identifikasi 5/8 pada model baru. | Lima dari delapan bagian sama besar. | Salah → gap makna terkonfirmasi; benar → keluar untuk skill ini. |
+| SP1-CF-MEAN-01 | Probe konfirmasi: identifikasi 5/8 pada model baru dan pilih semua pernyataan benar tentang maknanya. | Lima bagian dipilih dari delapan bagian sama besar; whole tunggal. Distraktor: delapan bagian dipilih; bagian tidak perlu sama besar. | Salah → gap makna terkonfirmasi; benar → keluar untuk skill ini. |
 | SP1-CF-WHOLE-01 | Tabel menunjukkan whole 18 cm dan 30 cm, keduanya 1/3 ditandai. Pilih semua pernyataan benar tentang whole, proporsi, dan bagian absolut. | Whole 18/30 cm; bagian 6/10 cm. Alasan benar: 18÷3=6; 30÷3=10; whole lebih besar menghasilkan bagian lebih besar pada proporsi sama. Distraktor: kedua bagian 6 cm karena pecahan sama. | Salah mengidentifikasi relasi → gap whole terkonfirmasi. |
 | SP1-TEACH-MEAN-01 | Tandai whole dan identifikasi pembilang/penyebut pada model 6/11. | 6 dipilih, 11 bagian total sama besar. | ERR-NOTATION: penyebut menghitung semua bagian sama besar; pembilang menghitung bagian dipilih. |
 | SP1-TEACH-WHOLE-01 | Bandingkan dua pita berbeda panjang, keduanya 1/2; pita 12 cm dan 20 cm. | Bagian arsiran 6 cm dan 10 cm; pasti berbeda. | ERR-WHOLE-MISMATCH: proporsi sama tidak berarti panjang absolut sama. |
