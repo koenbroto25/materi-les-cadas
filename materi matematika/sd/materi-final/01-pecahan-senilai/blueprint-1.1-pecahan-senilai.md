@@ -365,11 +365,11 @@ Bagian ini menggantikan urutan lama pada §4.1, §4.5, §4.6A, §4.6B, §7, dan 
 
 #### 4.9.1 Pahami sebelum S00
 
-Sebelum S00, siswa menerima orientasi dan grounding konsep: tujuan bab; satu whole dan bagian sama besar; contoh visual dua pecahan senilai pada whole identik; serta titik pecahan senilai pada garis bilangan 0–1. Ini adalah preview konseptual tanpa algoritma pembentukan/penyederhanaan pecahan, tanpa latihan prosedural, tanpa Three-Step, dan tanpa shortcut. Response check hanya mengaktifkan pemahaman awal, bukan mastery. Pahami bukan HTML baru; dapat menjadi layar/intro orkestrasi LMS sebelum S00.
+Sebelum S00, siswa menerima orientasi singkat: tujuan bab, konteks pecahan familier, pertanyaan pemantik, dan instruksi bahwa S00 memetakan prasyarat, bukan memberi nilai mastery bab. Pahami hanya mengaktifkan pengetahuan awal; tidak mengajarkan konsep/representasi yang diuji S00, algoritma, Three-Step, atau shortcut. Pahami bukan HTML baru; dapat menjadi layar/intro orkestrasi LMS sebelum S00.
 
 #### 4.9.2 Gerbang PASS readiness sebelum Three-Step
 
-Gerbang readiness dijalankan setelah S00 dan semua SP1/SP2 yang diperlukan selesai. Konstruk yang diuji hanya prasyarat dan kesiapan konsep yang sudah diajarkan: FRAC-MEANING, EQUAL-WHOLE, EQUIV-VISUAL, dan EQUIV-NUMBERLINE. Gerbang ini tidak menguji kemampuan prosedural Three-Step, pembentukan pecahan senilai, atau penyederhanaan yang belum diajarkan.
+Gerbang readiness dijalankan setelah S00 dan semua SP1/SP2 yang diperlukan selesai. Konstruk yang diuji hanya prasyarat yang sudah diajarkan: FRAC-MEANING, EQUAL-WHOLE, SD01-PRE-MULT, dan SD01-PRE-DIV. EQUIV-VISUAL dan EQUIV-NUMBERLINE bukan konstruk readiness gate; keduanya diajarkan pada S01 segmen 3–4 sebelum Three-Step. Gerbang ini tidak menguji kemampuan prosedural Three-Step, pembentukan pecahan senilai, atau penyederhanaan yang belum diajarkan.
 
 | Item ID | Skill | Prompt/stimulus dan respons | Kunci/evidence |
 |---|---|---|---|
@@ -377,10 +377,10 @@ Gerbang readiness dijalankan setelah S00 dan semua SP1/SP2 yang diperlukan seles
 | READY-01B | FRAC-MEANING | Pada model baru 5 dari 12 bagian sama besar diarsir, pilih pecahan dan semua interpretasi benar. | 5/12; 5 pembilang/bagian dipilih; 12 penyebut/seluruh bagian sama besar. |
 | READY-02A | EQUAL-WHOLE | Dua pita 12 cm dan 18 cm masing-masing menunjukkan 1/3. Pilih panjang bagian yang diarsir dan alasan benar. | 4 cm dan 6 cm; whole berbeda menghasilkan panjang absolut berbeda. |
 | READY-02B | EQUAL-WHOLE | Dua wadah 20 L dan 30 L masing-masing 2/5 penuh. Pilih pernyataan benar. | 8 L dan 12 L; proporsi sama tidak berarti volume absolut sama. |
-| READY-03A | EQUIV-VISUAL | Dua whole identik: model A 2/6 diarsir, model B 4/12 diarsir. Pilih kesimpulan dan alasan benar. | Arsiran sama; 2/6=4/12; setiap 1/6 setara 2/12. |
-| READY-03B | EQUIV-VISUAL | Pilih diagram yang menunjukkan 3/8 dan 6/16 sama luas pada whole identik; pilih alasan benar. | Diagram 3/8 dan 6/16 pada whole sama; faktor partisi 2; arsiran sama. |
-| READY-04A | EQUIV-NUMBERLINE | Pada garis 0–1 berinterval delapan sama besar, tempatkan 2/8 dan 1/4. Konfirmasi apakah keduanya pada titik sama. | Keduanya pada 1/4; posisi/koordinat dan label tersimpan. |
-| READY-04B | EQUIV-NUMBERLINE | Pada garis 0–1, titik 0,5 diberi label kandidat 5/10 dan 1/2. Tempatkan/konfirmasi kedua label dan pilih alasan benar. | Dua label pada titik sama; 5/10=1/2; posisi dan alasan tersimpan. |
+| READY-03A | PREREQ-MULT | Ada 8 kelompok, masing-masing berisi 3 benda. Isi jumlah seluruh benda dan pilih operasi yang sesuai. | 24; 8×3=24; delapan kelompok berisi tiga. |
+| READY-03B | PREREQ-MULT | Ada 9 kelompok, masing-masing berisi 4 benda. Isi jumlah seluruh benda dan pilih representasi yang sesuai. | 36; 9×4=36; sembilan kelompok berisi empat. |
+| READY-04A | PREREQ-DIV | Ada 36 benda dibagi sama rata ke dalam 4 kelompok. Isi banyak benda per kelompok dan hasil cek balik. | 9; 9×4=36. |
+| READY-04B | PREREQ-DIV | Ada 40 benda dibagi sama rata ke dalam 5 kelompok. Isi banyak benda per kelompok dan hasil cek balik. | 8; 8×5=40. |
 
 Semua delapan item memakai stimulus baru dan format otomatis (interaksi penempatan + PGK MCMA, atau PGK MCMA pada stimulus garis yang tetap terbaca). Setiap skill memiliki dua bukti pada dua item berbeda. PASS readiness mensyaratkan kedua item pada setiap skill benar secara exact-set dan bukti interaksi lengkap bila diwajibkan. Blank, invalid, atau interaksi tidak terekam berarti evidence belum cukup, bukan miskonsepsi. Gap terkonfirmasi kembali ke SP1; bila dua siklus penguatan tidak menghasilkan evidence cukup, NEEDS_REVIEW.
 
@@ -485,8 +485,8 @@ LMS menggunakan empat status dari Master Blueprint Matematika: SIAP, HAMPIR SIAP
 |---|---|---|---|---|
 | FRAC-MEANING | READY-01A | READY-01B | Whole, partisi sama, pembilang dan penyebut benar pada dua model. | SP1 meaning; probe baru. |
 | EQUAL-WHOLE | READY-02A | READY-02B | Proporsi dibedakan dari kuantitas absolut pada dua konteks. | SP1 whole; latihan banding ukuran whole. |
-| EQUIV-VISUAL | READY-03A | READY-03B | Kesamaan arsiran pada whole identik dibuktikan dengan model/partisi. | SP1 visual; pita/grid baru. |
-| EQUIV-NUMBERLINE | READY-04A | READY-04B | Posisi dan label pecahan senilai benar pada dua garis berbeda. | SP1 number line; partisi garis baru. |
+| SD01-PRE-MULT | READY-03A | READY-03B | Fakta perkalian dan representasi kelompok benar pada dua item berbeda. | SP2 perkalian; array/kelompok baru. |
+| SD01-PRE-DIV | READY-04A | READY-04B | Hasil pembagian dan cek balik benar pada dua item berbeda. | SP2 pembagian; kelompok sama banyak baru. |
 
 PASS readiness hanya jika kedua item setiap skill benar dan bukti interaksi lengkap. Tidak ada kompensasi antar-skill. Salah memicu penguatan terarah; BLANK/INVALID/interaksi tidak terekam berarti evidence tidak cukup dan perlu probe baru atau NEEDS_REVIEW. Semua siswa tetap wajib menyelesaikan S01 Full HTML setelah lulus readiness.
 
@@ -699,10 +699,10 @@ Semua item di bawah adalah rancangan internal baru, bukan soal resmi TKA. Alasan
 | READY-01B | A: 5 bagian dipilih; B: 12 seluruh bagian sama besar; C: 12 bagian dipilih; D: penyebut menunjukkan bagian diarsir saja. | A, B |
 | READY-02A | A: bagian 4 cm dan 6 cm; B: kedua bagian 4 cm; C: kedua bagian 6 cm; D: proporsi sama selalu berarti panjang sama. | A |
 | READY-02B | A: volume 8 L dan 12 L; B: keduanya 8 L; C: keduanya 12 L; D: proporsi sama menjamin volume sama. | A |
-| READY-03A | A: arsiran sama luas; B: 2/6=4/12; C: 4/12 lebih besar karena penyebut 12; D: whole kedua model berbeda. | A, B |
-| READY-03B | A: 3/8=6/16; B: whole sama dan arsiran sama; C: penyebut lebih besar otomatis membuat nilai lebih kecil; D: whole harus berbeda agar pecahan senilai. | A, B |
-| READY-04A | A: kedua label pada koordinat 0,25; B: titik berbeda karena penyebut berbeda; C: 2/8=1/4; D: 2/8 lebih besar dari 1/4. | A, C |
-| READY-04B | A: 5/10=1/2; B: kedua label pada 0,5; C: titik berbeda karena penyebut berbeda; D: penyebut saja menentukan posisi. | A, B |
+| READY-03A | A: 8 kelompok berisi 3; B: 8×3=24; C: 3 kelompok berisi 8; D: 8+3=24. | A, B |
+| READY-03B | A: 9 kelompok berisi 4; B: 9×4=36; C: 4 kelompok berisi 9; D: 9+4=36. | A, B |
+| READY-04A | A: 36 dibagi rata ke 4 kelompok menghasilkan 9; B: 9×4=36; C: hasilnya 8; D: 36÷4=8. | A, B |
+| READY-04B | A: 40 dibagi rata ke 5 kelompok menghasilkan 8; B: 8×5=40; C: hasilnya 9; D: 40÷5=9. | A, B |
 | S02-A3-01 | A: 7 bagian dipilih; B: 12 seluruh bagian sama besar; C: 12 bagian dipilih; D: partisi tidak harus sama besar. | A, B |
 | S02-A3-02 | A: panjang 6 cm dan 10 cm; B: kedua arsiran sama panjang; C: whole lebih besar menghasilkan bagian 2/5 lebih panjang; D: proporsi sama menjamin panjang sama. | A, C |
 | S02-A3-03 | A: arsiran sama luas; B: 4/12=1/3; C: 4/12 lebih besar dari 1/3; D: whole kedua model identik. | A, B, D |
@@ -1186,10 +1186,10 @@ Terdapat 122 item dengan ID unik. Delapan puluh empat item baseline mempertahank
 | READY-01B | 1.0 | S01 §4.9.2 | FRAC-MEANING / N/A—core | SD01-V01 | PGK MCMA; AUTO_KEY | APPLYING | ERR-NOTATION | 5/12; 5 dipilih; 12 seluruh bagian sama besar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MEANING |
 | READY-02A | 1.0 | S01 §4.9.2 | EQUAL-WHOLE / N/A—core | SD01-V04 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | 12/3=4 cm; 18/3=6 cm; bagian absolut berbeda | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-WHOLE |
 | READY-02B | 1.0 | S01 §4.9.2 | EQUAL-WHOLE / N/A—core | SD01-V09 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | 2/5×20 L=8 L; 2/5×30 L=12 L | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-WHOLE |
-| READY-03A | 1.0 | S01 §4.9.2 | EQUIV-VISUAL / N/A—core | SD01-V02 | visual selection + PGK MCMA; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | 2/6=4/12; whole identik; arsiran sama | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-VISUAL |
-| READY-03B | 1.0 | S01 §4.9.2 | EQUIV-VISUAL / N/A—core | SD01-V03 | visual selection + PGK MCMA; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | 3/8=6/16; whole identik; alasan partisi benar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-VISUAL |
-| READY-04A | 1.0 | S01 §4.9.2 | EQUIV-NUMBERLINE / N/A—core | SD01-V06 | numberline placement + PGK MCMA; AUTO_KEY | APPLYING | ERR-NUMBERLINE | 2/8 dan 1/4 pada 0,25; posisi/label benar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-NUMBERLINE |
-| READY-04B | 1.0 | S01 §4.9.2 | EQUIV-NUMBERLINE / N/A—core | SD01-V06 | numberline placement + PGK MCMA; AUTO_KEY | APPLYING | ERR-NUMBERLINE | 5/10 dan 1/2 pada 0,5; posisi/label benar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-NUMBERLINE |
+| READY-03A | 1.0 | S01 §4.9.2 | PREREQ-MULT / SD01-PRE-MULT | none | numeric fill + structured check; AUTO_KEY | NOT_MAPPED | ERR-MULTIPLY | 8×3=24; kelompok 8 berisi 3 | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-MULT |
+| READY-03B | 1.0 | S01 §4.9.2 | PREREQ-MULT / SD01-PRE-MULT | none | numeric fill + structured check; AUTO_KEY | NOT_MAPPED | ERR-MULTIPLY | 9×4=36; kelompok 9 berisi 4 | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-MULT |
+| READY-04A | 1.0 | S01 §4.9.2 | PREREQ-DIV / SD01-PRE-DIV | none | numeric fill + structured check; AUTO_KEY | NOT_MAPPED | ERR-DIVIDE | 36÷4=9; cek 9×4=36 | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-DIV |
+| READY-04B | 1.0 | S01 §4.9.2 | PREREQ-DIV / SD01-PRE-DIV | none | numeric fill + structured check; AUTO_KEY | NOT_MAPPED | ERR-DIVIDE | 40÷5=8; cek 8×5=40 | ACCURACY_FIRST | NOT_CALIBRATED | PREREQUISITE | R-PREREQ-DIV |
 | S02-A3-01 | 1.0 | S02-A §8.3C | FRAC-MEANING / N/A—core | SD01-V01 | PGK MCMA; AUTO_KEY | APPLYING | ERR-NOTATION | 7/12; pembilang/penyebut benar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MEANING |
 | S02-A3-02 | 1.0 | S02-A §8.3C | EQUAL-WHOLE / N/A—core | SD01-V04 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | 6 cm dan 10 cm; whole berbeda | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-WHOLE |
 | S02-A3-03 | 1.0 | S02-A §8.3C | EQUIV-VISUAL / N/A—core | SD01-V02 | visual selection + PGK MCMA; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | 4/12=1/3 pada whole sama | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-VISUAL |
