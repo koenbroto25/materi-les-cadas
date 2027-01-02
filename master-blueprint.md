@@ -2,7 +2,7 @@
 ## Pedoman Universal Produksi Pembelajaran Digital Lintas Mata Pelajaran Les Cadas
 
 - **Status:** Standar induk wajib dibaca sebelum merancang, menulis, membuat, menguji, atau memperbarui paket pembelajaran digital untuk setiap bab.
-- **Status audit AI:** REVISED — versi 2.9 menyelaraskan QA lintas domain dan pengecualian timing khusus Matematika dan memisahkan pemeriksaan kontrak konten dari pengujian runtime LMS. Status approval pemilik, verifikasi independen, serta otorisasi produksi adalah gerbang terpisah; versi ini belum menyatakan hasil audit ulang independen.
+- **Status audit AI:** REVISED — versi 2.9 memperjelas pengecualian timing khusus domain Matematika, melanjutkan penyelarasan QA lintas domain serta pemisahan pemeriksaan kontrak konten dari pengujian runtime LMS yang dimulai pada v2.8. Status approval pemilik, verifikasi independen, serta otorisasi produksi adalah gerbang terpisah; versi ini belum menyatakan hasil audit ulang independen.
 - **Versi:** 2.9
 - **Tanggal:** 2 Januari 2027
 - **Bahasa:** Indonesia.
