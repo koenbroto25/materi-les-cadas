@@ -86,7 +86,7 @@ Batas editorial di atas merupakan profil konservatif untuk paket SD-01, bukan kl
 
 ## 2. Standar pengajaran dan Three-Step
 
-Urutan pembelajaran: pahami makna dan prasyarat → representasi → prosedur → latihan terbimbing → Gerbang PASS → Tiga Langkah Cepat → transfer.
+Urutan pembelajaran: Pahami → Matangkan Prasyarat → Gerbang PASS readiness → Three-Step (SIAPKAN → KERJAKAN → SELESAIKAN) → Validasi Penguasaan Dasar → Strategi Cepat → Transfer.
 
 Untuk soal konteks, sebelum Three-Step murid mengidentifikasi DITANYAKAN, DIKETAHUI, data relevan, dan hubungan/model. Jangan memaksakan format cerita pada soal simbolik langsung.
 
@@ -127,28 +127,19 @@ Satuan/konversi diberi N/A bila tidak relevan. Jangan memberi nilai penuh hanya 
 
 | Session ID | Fungsi | Artefak | Assignment | Input/launch context | Output/evidence konten | Kondisi selesai konten | Transisi pedagogis |
 |---|---|---|---|---|---|---|---|
-| S00 | Pretest prasyarat saja | Tepat 1 HTML mandiri | Wajib semua murid | Tujuan bab, delapan item prerequisite, instruksi menjawab mandiri | Respons per item, komponen rubrik, bukti per Prerequisite ID | Seluruh item memiliki respons yang dapat dinilai atau ditandai belum lengkap; blank/invalid bukan bukti salah konsep | Gap konsep terkonfirmasi → SP1; gap operasi terkonfirmasi → SP2; semua murid → S01 |
-| SP1 | Penguatan/konfirmasi makna dan whole | Tepat 1 HTML mandiri | Kondisional, hanya gap konsep terkonfirmasi | Prerequisite gap dan probe konfirmasi yang relevan | Respons probe, model whole/partisi, alasan, hitungan kuantitas | Bukti skill memenuhi rubrik atau dua siklus instruksional selesai tanpa bukti memadai | Bukti cukup → S01; belum cukup → rekomendasi tindak lanjut LMS |
-| SP2 | Penguatan operasi perkalian/pembagian | Tepat 1 HTML mandiri | Kondisional, hanya gap operasi terkonfirmasi | Prerequisite gap operasi dan probe yang relevan | Hasil operasi, representasi kelompok/array, cek balik | Bukti skill memenuhi rubrik atau dua siklus instruksional selesai tanpa bukti memadai | Bukti cukup → S01; belum cukup → rekomendasi tindak lanjut LMS |
-| S01 | Pembelajaran inti dalam satu Full HTML utuh | 1 Full HTML per sesi inti; H5P Interactive Video dapat menjadi komponen di dalam Full HTML, bukan pengganti keseluruhan pengalaman | Wajib semua murid | Tujuan, materi inti, hasil prasyarat | Penjelasan/video, visual, checkpoint, praktik terbimbing, feedback, gate per skill, ringkasan | Segmen inti dan praktik terbimbing selesai; segmen 9 strategi cepat hanya setelah PASS | PASS → segmen 9; belum PASS → remediasi skill terkait |
-| S02-A | Penguasaan presisi teknik/proses dan jawaban | Fase latihan terstruktur A1–A5; paket latihan mandiri terversi, item baru untuk validasi A5 | Wajib semua murid setelah S01; tidak memakai timer sebagai syarat lulus | Skill ID, hasil S01/gate, kesalahan spesifik, dan tujuan presisi | Respons, jawaban, faktor/prosedur yang digunakan, alasan bila diminta, error code, akurasi proses dan hasil | A1 diagnosis → A2 terbimbing → A3 mandiri → A4 variasi/transfer → A5 validasi presisi dengan item baru; PASS hanya bila presisi proses dan jawaban terpenuhi | S02-A PASS → buka S02-B; belum PASS → remediasi S02-A per skill/error |
-| S02-B | Kelancaran, kecepatan, dan manajemen waktu | Fase B1–B3: kelancaran tanpa tekanan ketat, latihan benchmark per item terkalibrasi, dan latihan campuran/simulasi paket | Wajib semua murid setelah lulus S02-A; aktivasi timer bertekanan hanya pada item dengan target waktu yang sudah dikalibrasi | Skill ID yang lulus S02-A, difficulty/item profile, target waktu terverifikasi, dan profil paket TKA yang relevan | Actual time, akurasi jawaban, presisi proses, penggunaan strategi, alokasi waktu, dan keputusan pemeriksaan | B1 kelancaran → B2 benchmark item terkalibrasi → B3 latihan campuran/paket; keputusan performa memakai metrik presisi dan waktu terpisah | Jika presisi turun di bawah kriteria S02-A, hentikan progresi timed dan kembali ke fase S02-A yang relevan; setelah lulus validasi presisi ulang, boleh lanjut S02-B |
-| S-FINAL | Asesmen akhir termasuk transfer | Sesi asesmen tersendiri; transfer menjadi segmen di dalamnya | Wajib | Blueprint item final, instruksi, dan aturan respons | Respons item, skor/rubrik per skill, alasan dan transfer | Semua item yang ditetapkan selesai atau status evidence belum lengkap dinyatakan | Semua skill mastered → bukti penguasaan; gap skill → S-REMED |
-| S-REMED | Dukungan terarah per skill/error | Penjelasan/aktivitas konten yang dipetakan pada §4.8A, ditambah assignment terversi oleh LMS | Kondisional | Skill ID dan error code yang belum dikuasai | Bukti latihan dan perbaikan miskonsepsi sesuai aktivitas terpilih | Kriteria konten remediasi dipenuhi atau batas dua siklus tercapai | Bukti cukup → S-RETEST; belum cukup → tindak lanjut LMS |
-| S-RETEST | Asesmen paralel setelah remediasi | Item baru/paralel | Kondisional | Skill/error target dan item set yang belum pernah dilihat | Respons item baru, alasan, model, dan rubrik | Bukti baru memenuhi kriteria skill atau tetap belum memadai | Kirim evidence untuk penilaian bab; routing berikutnya milik LMS |
+| PAHAMI | Orientasi dan aktivasi pengetahuan awal sebelum diagnostik | Layar/intro singkat; bukan HTML pelajaran terpisah | Wajib semua murid | Tujuan, konteks familier, instruksi diagnostik | Konfirmasi tujuan/instruksi; tidak ada skor mastery | Orientasi selesai; tidak mengajarkan prosedur inti | → S00 |
+| S00 | Pretest prasyarat saja | Tepat 1 HTML mandiri | Wajib semua murid | Tujuan bab, delapan item prerequisite, instruksi menjawab mandiri | Respons per item, komponen rubrik, bukti per Prerequisite ID | Seluruh item memiliki respons yang dapat dinilai atau ditandai belum lengkap; blank/invalid bukan bukti salah konsep | Gap makna/whole → SP1; gap operasi → SP2; tanpa gap → Gerbang PASS readiness |
+| SP1 | Penguatan/konfirmasi makna dan whole | Tepat 1 HTML mandiri | Kondisional, hanya gap konsep terkonfirmasi | Prerequisite gap dan probe konfirmasi yang relevan | Respons probe, model whole/partisi, alasan, hitungan kuantitas | Bukti skill memenuhi rubrik atau dua siklus instruksional selesai tanpa bukti memadai | Jika gap lain juga ada → SP2; seluruh gap selesai → readiness gate |
+| SP2 | Penguatan operasi perkalian/pembagian | Tepat 1 HTML mandiri | Kondisional, hanya gap operasi terkonfirmasi | Prerequisite gap operasi dan probe yang relevan | Hasil operasi, representasi kelompok/array, cek balik | Bukti skill memenuhi rubrik atau dua siklus instruksional selesai tanpa bukti memadai | Seluruh gap selesai → readiness gate |
+| GERBANG-READINESS | PASS readiness sebelum Three-Step | 8 item READY-01A–READY-04B; tidak menjadi HTML terpisah | Wajib semua murid setelah S00/SP yang diperlukan | Bukti readiness per 4 Skill ID | Dua evidence positif per skill; exact-set/position | 8/8 item lulus dan interaksi lengkap | PASS → S01; gap → SP1/probe; evidence tidak cukup → NEEDS_REVIEW |
+| S01 | Pembelajaran inti dalam satu Full HTML utuh | 1 Full HTML; H5P dapat menjadi komponen internal | Wajib semua murid setelah readiness PASS | Tujuan, hasil prasyarat, readiness evidence | Konsep, Three-Step, worked examples, checkpoint, feedback, validasi dasar | Segmen 1–8 selesai dan validasi dasar lulus; segmen 9 strategi cepat hanya setelah validasi | Lulus validasi → strategi cepat/segmen 9; gap → S-REMED/S-RETEST |
+| S02-A | Penguasaan presisi teknik/proses dan jawaban | Fase A1–A5; bank latihan dan item validasi baru | Wajib semua murid setelah validasi dasar S01 | Skill ID, error, tujuan presisi | Response, proses, jawaban, faktor, alasan, error code | A1 diagnosis → A2 terbimbing → A3 mandiri → A4 variasi/transfer → A5 8 item baru; PASS hanya jika proses dan jawaban benar | PASS → S02-B; gagal → remediasi per skill/error |
+| S02-B | Kelancaran dan manajemen waktu | Fase B1–B3; 6 item baru/paket campuran | Wajib semua murid setelah S02-A PASS | Skill lulus, profile item, target waktu bila terkalibrasi | Actual time, akurasi, presisi proses, strategi, alokasi/review | B1 tanpa timer ketat; B2 benchmark hanya setelah kalibrasi; B3 mixed package; presisi dan waktu dinilai terpisah | Presisi turun → kembali S02-A; lulus → S-FINAL |
+| S-FINAL | Asesmen akhir termasuk transfer | Sesi asesmen tersendiri | Wajib | Blueprint item final, instruksi, aturan respons | Respons item, skor/rubrik per skill, transfer | Semua item selesai atau evidence belum lengkap dinyatakan | Semua skill mastered → bukti penguasaan; gap → S-REMED |
+| S-REMED | Dukungan terarah per skill/error | Aktivitas konten §4.8A + assignment terversi LMS | Kondisional | Skill ID dan error code yang belum dikuasai | Bukti latihan/perbaikan miskonsepsi | Kriteria konten terpenuhi atau batas dua siklus tercapai | Bukti cukup → S-RETEST; belum cukup → tindak lanjut LMS |
+| S-RETEST | Asesmen paralel setelah remediasi | Item baru/paralel | Kondisional | Skill/error target dan item set belum pernah dilihat | Respons item baru, alasan, model, rubrik | Bukti baru memenuhi kriteria skill atau tetap belum memadai | Kirim evidence untuk penilaian bab; routing berikutnya milik LMS |
 
-S00, SP1, SP2, S01, S02-A, dan S02-B memiliki tujuan serta acceptance konten yang terpisah. SP1/SP2 adalah HTML mandiri. S01 adalah pengalaman Full HTML inti yang utuh dan wajib diselesaikan semua murid; H5P dapat menjadi komponen internal. S02-A dan S02-B adalah dua fase wajib dengan sasaran berbeda: presisi dibuktikan lebih dahulu pada S02-A, kemudian kelancaran/kecepatan/manajemen waktu pada S02-B. S01 memiliki sembilan segmen internal:
-1. Orientasi dan tujuan.
-2. Mengingat makna pecahan.
-3. Nilai sama, bentuk berbeda.
-4. Laboratorium pita/whole.
-5. Membentuk pecahan senilai.
-6. Garis bilangan.
-7. Penyederhanaan.
-8. Gerbang PASS.
-9. Tiga Langkah Cepat dan pengantar transfer.
-
-**Gerbang penting:** segmen 9 tidak boleh ditampilkan kepada murid yang belum lulus Gerbang PASS. Diagram di bawah adalah flowchart pedagogis/konten: diagram menjelaskan urutan belajar, sasaran sesi, bukti konten, dan transisi pembelajaran. Diagram ini bukan spesifikasi state machine, assignment, retry orchestration, status runtime, atau kebijakan reviewer LMS. Penanganan respons kosong/tidak valid, evidence conflict, gangguan teknis, dan keputusan routing operasional tetap menjadi tanggung jawab repository LMS.
+S00, SP1, SP2, GERBANG-READINESS, S01, S02-A, dan S02-B memiliki tujuan/acceptance terpisah. SP1/SP2 adalah HTML mandiri. S01 adalah satu Full HTML utuh dan wajib untuk semua siswa setelah readiness PASS; H5P dapat menjadi komponen internal. S01 memiliki sembilan segmen sesuai §4.9.3: orientasi; makna; visual; number line; Three-Step SIAPKAN; Three-Step KERJAKAN; Three-Step SELESAIKAN; validasi penguasaan dasar; strategi cepat/transfer preview. Gerbang readiness berada sebelum Three-Step; GATE-01A–H adalah validasi dasar setelah Three-Step. S02-A menguji presisi, S02-B mengembangkan kelancaran/manajemen waktu setelah S02-A PASS. Diagram adalah flowchart pedagogis/konten, bukan spesifikasi state machine atau runtime LMS.
 
 ### 4.1 Master journey — OVERVIEW alur konten bab (aktif v2.5)
 
@@ -593,22 +584,20 @@ Delapan item S02-01–S02-08 adalah bank latihan inti yang dipetakan ke S02-A. B
 
 **Kontrak konten S02-A:** delapan item memiliki ID stabil, primary Skill ID, prompt/stimulus, format respons yang dapat dinilai otomatis, kunci exact-set atau aturan normalisasi, feedback untuk CORRECT/PARTIAL/INCORRECT/BLANK/INVALID, serta evidence per komponen. Delapan item ini merupakan bank latihan core, bukan keseluruhan fase A1–A5 dan bukan item validasi A5 secara otomatis. Bentuk artefak (HTML/H5P/Question Set atau komposisi aktivitas) diputuskan pada tahap produksi setelah kemampuan platform/library aktual diverifikasi. S02-B bukan bagian dari delapan item ini; ia memerlukan bank latihan kelancaran, item benchmark dengan target terkalibrasi, dan latihan campuran/paket terpisah. Validitas ZIP H5P maupun ketersediaan library belum diverifikasi dan tidak boleh diklaim.
 
-### 8.3A Pemetaan item ke segmen S01
+### 8.3A Pemetaan item ke segmen S01 (aktif v2.5)
 
 | Segmen | Item yang dipetakan | Alasan penempatan |
 |---|---|---|
-| 2 | CP-01, CP-02 bagian A, GATE-01D | Makna whole, partisi sama besar, pembilang/penyebut, dan diagnosis partisi tidak sah. |
-| 3 | EX-W01, CP-02 bagian B, GATE-01A | Kesetaraan visual pada whole sama; CP-02B menjadi bukti formatif EQUIV-VISUAL. |
-| 4 | EX-W04, GATE-01E, GATE-01H, CTX-01, CTX-02 | Whole, proporsi, kuantitas absolut, serta kecukupan data kapasitas/volume pada konteks tangki. |
-| 5 | EX-W02, CP-03, CP-04, CP-07, CP-08, CP-09, CTX-03, GATE-01B, GATE-01G | Faktor sama, pembentukan pecahan senilai, koreksi faktor, kesetaraan ukuran, model bagian-keseluruhan, dan justifikasi. |
-| 6 | CP-05, GATE-01F | Posisi dan kesetaraan pada garis bilangan. |
-| 7 | EX-W03, CP-06, GATE-01C | Penyederhanaan dan bentuk paling sederhana. |
-| 8 | GATE-01A–GATE-01H | Lokasi pelaksanaan seluruh item gerbang; pemetaan segmen 2–7 di atas hanya menunjukkan jangkar tematis. |
-| 9 | Tidak ada checkpoint tambahan | Strategi cepat dan transfer diajarkan setelah PASS. |
+| 2 | CP-01, CP-02 bagian A, GATE-01D | Makna whole, partisi sama besar, pembilang/penyebut. |
+| 3 | EX-W01, CP-02 bagian B, GATE-01A | Kesetaraan visual pada whole sama. |
+| 4 | CP-05, GATE-01F | Posisi/koordinat pecahan pada garis bilangan. |
+| 5–7 | EX-W01–W04, CP-03/04/06/07/08/09, CTX-01/02/03, GATE-01B/C/E/G/H | Penerapan Three-Step, prosedur faktor sama, penyederhanaan, whole, model, dan justifikasi. |
+| 8 | GATE-01A–GATE-01H | Validasi penguasaan dasar setelah Three-Step; bukan readiness gate. |
+| 9 | SD01-FAST-01 | Strategi cepat hanya setelah validasi dasar lulus; transfer formal berada di S-FINAL. |
 
-Pemetaan item gate pada segmen 2–7 menunjukkan jangkar tematis, bukan lokasi administrasi/pelaksanaan. Seluruh GATE-01A–GATE-01H tetap dikerjakan pada segmen 8. GATE-01H dipetakan secara tematis ke segmen 4 karena menguji whole, proporsi, dan kecukupan data kapasitas/volume.
+READY-01A–READY-04B dilaksanakan sebelum S01 pada Gerbang PASS readiness (§5.3), bukan pada segmen S01. GATE-01A–H dilaksanakan di segmen 8 setelah Three-Step. GATE-01H menjadi jangkar whole/data cukup; GATE-01F membutuhkan penempatan marker/label dan event konfirmasi.
 
-S02-01–S02-08 merupakan bank item latihan core yang dipetakan ke S02-A sesuai konstruk; item tersebut bukan keseluruhan fase A1–A5 dan tidak otomatis merupakan bukti validasi A5. S02-B wajib memiliki latihan kelancaran, item bertarget waktu yang sudah dikalibrasi, dan paket campuran/simulasi dengan pemisahan metrik presisi serta waktu. SP1/SP2 tetap kondisional. Item S-FINAL/RETEST tetap dilaksanakan pada sesi masing-masing.
+S02-01–S02-08 adalah diagnosis A1; EX-W01–W04 dan empat guided variants adalah A2; S02-A3-01–08 adalah latihan mandiri A3; S02-A4-01–08 adalah variasi/transfer A4; S02-A5-01–08 adalah validasi presisi A5 yang baru. S02-B memiliki enam item B1–B3 sesuai §8.3C.
 
 ### 8.3B Kontrak fase S02-A A1–A5 (aktif v2.5)
 
@@ -1534,7 +1523,7 @@ Semua item SD-01 belum diuji pilot; difficulty empiris tetap `NOT_CALIBRATED` da
 
 **Protokol pilot dan kalibrasi (rencana; belum dilaksanakan):**
 1. **Cognitive walkthrough:** guru/peneliti mengamati murid kelas V–VI saat membaca instruksi, menafsirkan visual, memilih strategi, dan menjelaskan alasan. Catat salah paham instruksi, beban baca, strategi tak terduga, dan titik feedback tidak dipahami.
-2. **Pilot pembelajaran:** jalankan urutan S00 → SP1/SP2 bila diperlukan → S01 → Gerbang PASS → S02-A → S02-B → S-FINAL pada kelompok murid yang benar-benar telah menerima prasyarat yang relevan. Catat kelas/fase, materi yang telah diajarkan, kondisi pelaksanaan, bantuan/hint, dan item yang tidak selesai. Jangan gabungkan murid dengan riwayat belajar berbeda tanpa segmentasi.
+2. **Pilot pembelajaran:** jalankan urutan Pahami → S00 → SP1/SP2 bila diperlukan → Gerbang PASS readiness → S01 (Three-Step → validasi dasar) → S02-A → S02-B → S-FINAL pada kelompok murid yang benar-benar telah menerima prasyarat yang relevan. Catat kelas/fase, materi yang telah diajarkan, kondisi pelaksanaan, bantuan/hint, dan item yang tidak selesai. Jangan gabungkan murid dengan riwayat belajar berbeda tanpa segmentasi.
 3. **Metrik per item:** proporsi benar, partial, salah, blank/invalid; distribusi komponen rubrik; pola distraktor/error code; waktu median dan rentang (bukan hanya rata-rata); tingkat penggunaan hint; item non-completion; dan perbedaan akurasi sebelum/sesudah feedback.
 4. **Metrik per skill:** dua bukti positif pada item berbeda; konsistensi antarrepresentasi; perubahan error sebelum/sesudah remediasi; hasil retest paralel; serta transfer ke konteks/representasi baru. Jangan menyimpulkan efektivitas kausal dari pilot kecil tanpa desain pembanding yang sesuai.
 5. **Kalibrasi difficulty/time:** setelah cognitive walkthrough dan pilot empiris, estimasikan waktu target per item dari distribusi aktual, lalu uji kembali pada kelompok yang lebih luas. Pisahkan waktu membaca, waktu menjawab, dan waktu menggunakan interaksi. Revisi label difficulty bila tuntutan/hasil pilot tidak mendukung klasifikasi editorial.
