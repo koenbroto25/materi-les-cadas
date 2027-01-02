@@ -660,7 +660,7 @@ Semua item di bawah adalah rancangan internal baru, bukan soal resmi TKA. Alasan
 |---|---|---|---|
 | S02-A5-01 | FRAC-MEANING | Model baru 5 dari 11 bagian sama besar diarsir; pilih seluruh interpretasi benar. | 5/11; 5 dipilih; 11 total sama besar; whole satu. |
 | S02-A5-02 | EQUAL-WHOLE | Dua papan 12 cm dan 20 cm masing-masing 3/4 diarsir. Tentukan panjang arsiran dan alasan. | 9 cm dan 15 cm; whole berbeda; proporsi sama, kuantitas berbeda. |
-| S02-A5-03 | EQUIV-VISUAL | Dua whole identik: 8/20 dan 2/5 diarsir. Pilih kesimpulan dan alasan visual. | Arsiran sama; 8/20=2/5; delapan per dua puluh setara dua per lima. |
+| S02-A5-03 | EQUIV-VISUAL | Dua whole identik: 6/18 dan 1/3 diarsir. Pilih kesimpulan dan alasan visual. | Arsiran sama; 6/18=1/3; enam per delapan belas setara satu per tiga. |
 | S02-A5-04 | EQUIV-NUMBERLINE | Pada garis 0–1 dengan 15 interval, tempatkan 5/15 dan label 1/3 pada titik sama. | Koordinat 1/3; label pada titik identik; event posisi dan konfirmasi tersimpan. |
 | S02-A5-05 | EQUIV-RULE | Lengkapi 3/8 = ?/40 dan pilih alasan benar serta satu pernyataan salah. | 15; faktor ×5 sama; distraktor: 3×5=8. |
 | S02-A5-06 | SIMPLIFY | Sederhanakan 12/20 sampai paling sederhana; tunjukkan rute pembagi. | 3/5; bagi pembilang dan penyebut dengan 4; FPB hasil 1. |
@@ -721,7 +721,7 @@ Semua item di bawah adalah rancangan internal baru, bukan soal resmi TKA. Alasan
 | S02-A4-08 | A: pecahan 24/32; B: bentuk sederhana 3/4; C: 24 adalah whole; D: pembilang dan penyebut dibagi 8. | A, B, D |
 | S02-A5-01 | A: 5 bagian dipilih; B: 11 seluruh bagian sama besar; C: 11 bagian dipilih; D: whole tidak perlu satu. | A, B |
 | S02-A5-02 | A: panjang arsiran 9 cm dan 15 cm; B: keduanya 9 cm; C: whole 20 cm menghasilkan bagian lebih panjang; D: proporsi sama menjamin panjang sama. | A, C |
-| S02-A5-03 | A: arsiran sama luas; B: 8/20=2/5; C: 2/5 lebih besar; D: delapan per dua puluh setara dua per lima. | A, B, D |
+| S02-A5-03 | A: arsiran sama luas; B: 6/18=1/3; C: 1/3 lebih besar; D: enam per delapan belas setara satu per tiga. | A, B, D |
 | S02-A5-04 | A: kedua label pada koordinat 1/3; B: 5/15=1/3; C: titik berbeda karena penyebut berbeda; D: posisi dan label harus tersimpan. | A, B, D |
 | S02-A5-05 | A: 3×5=15; B: 8×5=40; C: faktor sama; D: 3/8=15/40; E: 3×5=8. | A, B, C, D |
 | S02-A5-06 | A: 12/20=3/5; B: pembilang dan penyebut dibagi 4; C: 6/10 sudah paling sederhana; D: FPB(3,5)=1. | A, B, D |
@@ -1213,7 +1213,7 @@ Terdapat 122 item dengan ID unik. Delapan puluh empat item baseline mempertahank
 | S02-A4-08 | 1.0 | S02-A §8.3C | TKA-MODEL / N/A—core | SD01-V09 | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-MODEL | 24/32=3/4; bagian/whole benar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MODEL |
 | S02-A5-01 | 1.0 | S02-A §8.3C | FRAC-MEANING / N/A—core | SD01-V01 | PGK MCMA; AUTO_KEY | APPLYING | ERR-NOTATION | 5/11; 5 dipilih; 11 total sama besar | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-MEANING |
 | S02-A5-02 | 1.0 | S02-A §8.3C | EQUAL-WHOLE / N/A—core | SD01-V04 | PGK MCMA; AUTO_KEY | APPLYING | ERR-WHOLE-MISMATCH | 9 cm dan 15 cm; whole 12/20; 3/4 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-WHOLE |
-| S02-A5-03 | 1.1 | S02-A §8.3C | EQUIV-VISUAL / N/A—core | SD01-V02 | visual selection + PGK MCMA; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | 8/20=2/5; visual equality | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-VISUAL |
+| S02-A5-03 | 1.1 | S02-A §8.3C | EQUIV-VISUAL / N/A—core | SD01-V02 | visual selection + PGK MCMA; AUTO_KEY | APPLYING | ERR-EQUIVALENCE | 6/18=1/3; visual equality | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-VISUAL |
 | S02-A5-04 | 1.0 | S02-A §8.3C | EQUIV-NUMBERLINE / N/A—core | SD01-V06 | numberline placement + PGK MCMA; AUTO_KEY | APPLYING | ERR-NUMBERLINE | 5/15=1/3 pada koordinat 1/3; posisi/label event | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-NUMBERLINE |
 | S02-A5-05 | 1.1 | S02-A §8.3C | EQUIV-RULE / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-FACTOR-MISMATCH | 15/40; faktor ×5 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-RULE |
 | S02-A5-06 | 1.0 | S02-A §8.3C | SIMPLIFY / N/A—core | none | numeric fill + PGK MCMA; AUTO_KEY | APPLYING | ERR-REDUCTION-INCOMPLETE | 12/20=3/5; ÷4 | ACCURACY_FIRST | NOT_CALIBRATED | CORE | R-SIMPLIFY |
